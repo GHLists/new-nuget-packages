@@ -1,0 +1,44 @@
+created_at,package,version,authors,description
+2026-11-28T22:27:13.327Z,AbpDocuments.HttpApi,0.11.0,AbpAi contributors,"AbpDocuments.HttpApi: AbpDocuments' API over HTTP, under a route prefix the host sets. A scope's documents with how their reading stands, adding a file (checked by its bytes), a document's pages and its file, reading it again, renaming it or changing its class, deleting it, and search, each checked…"
+2026-11-28T22:27:14.983Z,AbpDocuments,0.11.0,AbpAi contributors,"AbpDocuments: documents people add, read in the background and searched by meaning and by words together, for ABP apps on .NET 10 and PostgreSQL with pgvector. PDF (its text layer, and scanned pages through a model that reads images), Word, plain text and Markdown, and pictures; passages within a p…"
+2026-11-28T22:28:07.227Z,Torii.Game.Resources,2026.1129.0,Shikkesora / Torii Project,Package Description
+2026-11-28T22:29:07.16Z,ZeroCSharp.Dotnet,0.16.0,Zero C# contributors,"Zero C#'s lib/ built for .NET, with lib/'s own Task, streams and sockets, and zero's F# task, async and MailboxProcessor on them: what F# projects built with ZeroCSharp.Sdk and ZeroTarget=dotnet reference."
+2026-11-28T22:29:12.533Z,ZeroCSharp.Dotnet.Net,0.16.0,Zero C# contributors,"Zero C#'s lib/ built for .NET, with .NET's own Task, streams and sockets: what F# projects built with ZeroCSharp.Sdk, ZeroTarget=dotnet and ZeroDotnetTypes=Net reference. Libraries built this way work in any .NET project."
+2026-11-28T22:36:36.363Z,Specular.Scanning,0.5.0,"David Driscoll,Rocket Surgeons Guild contributors","Compile-time assembly and type scanning for Roslyn source generators: a symbol-based mirror of Specular's selectors, with results cached across builds."
+2026-11-28T22:36:37.35Z,Specular.Scanning.Sources,0.5.0,"David Driscoll,Rocket Surgeons Guild contributors","Source-only build of Specular.Scanning: compiles the scanning library into your source generator as internal types, so no separate assembly is loaded beside it."
+2026-11-28T22:39:56.06Z,OneGTMLab.SalesCycleLength,1.0.0,OneGTMLab,"Sales cycle length by segment from a CSV of deals: deals, average days, median, 75th percentile and longest, won, lost or all deals. .NET library and the salescyclelength command. Offline, no dependencies."
+2026-11-28T22:39:58.633Z,OneGTMLab.ForecastAccuracy,1.0.0,OneGTMLab,"Forecast accuracy from a CSV of forecast and actual per period: error and percent error per period, then MAPE, bias, weighted accuracy and over and under counts. .NET library and the forecastaccuracy command. Offline, no dependencies."
+2026-11-28T22:45:53.46Z,Dotnetstore.IntegrationFlow.SqlServer,0.4.0,hasse29,"SQL Server provider for Dotnetstore.IntegrationFlow, based on Testcontainers and Respawn."
+2026-11-28T22:54:39.057Z,Gloaming.Persistence.EntityFrameworkCore,0.1.0,oxface,Independently adoptable Gloaming.Persistence.EntityFrameworkCore capabilities for native .NET applications.
+2026-11-28T22:54:39.743Z,Gloaming.Messaging.RabbitMQ,0.1.0,oxface,Independently adoptable Gloaming.Messaging.RabbitMQ capabilities for native .NET applications.
+2026-11-28T22:54:40.513Z,Gloaming.CommandReceipts.EntityFrameworkCore.Postgres,0.1.0,oxface,Independently adoptable Gloaming.CommandReceipts.EntityFrameworkCore.Postgres capabilities for native .NET applications.
+2026-11-28T22:54:41.227Z,Gloaming.Events.History,0.1.0,oxface,Independently adoptable Gloaming.Events.History capabilities for native .NET applications.
+2026-11-28T22:54:41.867Z,Gloaming.Messaging,0.1.0,oxface,Independently adoptable Gloaming.Messaging capabilities for native .NET applications.
+2026-11-28T22:54:42.603Z,Gloaming.Conversations.EntityFrameworkCore,0.1.0,oxface,Independently adoptable Gloaming.Conversations.EntityFrameworkCore capabilities for native .NET applications.
+2026-11-28T22:54:43.343Z,Gloaming.EventReactions.EntityFrameworkCore,0.1.0,oxface,Independently adoptable Gloaming.EventReactions.EntityFrameworkCore capabilities for native .NET applications.
+2026-11-28T22:54:44.17Z,Gloaming.Tenancy.EntityFrameworkCore.Postgres,0.1.0,oxface,Independently adoptable Gloaming.Tenancy.EntityFrameworkCore.Postgres capabilities for native .NET applications.
+2026-11-28T22:54:44.96Z,Gloaming.EventSourcing.EntityFrameworkCore,0.1.0,oxface,Independently adoptable Gloaming.EventSourcing.EntityFrameworkCore capabilities for native .NET applications.
+2026-11-28T22:54:45.697Z,Gloaming.Agents.EntityFrameworkCore,0.1.0,oxface,Independently adoptable Gloaming.Agents.EntityFrameworkCore capabilities for native .NET applications.
+2026-11-28T22:54:46.363Z,Gloaming.Agents.Workflows,0.1.0,oxface,Independently adoptable Gloaming.Agents.Workflows capabilities for native .NET applications.
+2026-11-28T22:54:47.033Z,Gloaming.EventSourcing,0.1.0,oxface,Independently adoptable Gloaming.EventSourcing capabilities for native .NET applications.
+2026-11-28T22:54:47.857Z,Gloaming.Messaging.Recurrence.EntityFrameworkCore.Postgres,0.1.0,oxface,Independently adoptable Gloaming.Messaging.Recurrence.EntityFrameworkCore.Postgres capabilities for native .NET applications.
+2026-11-28T22:54:48.57Z,Gloaming.Evaluations,0.1.0,oxface,Independently adoptable Gloaming.Evaluations capabilities for native .NET applications.
+2026-11-28T22:54:49.27Z,Gloaming.Events.Serialization,0.1.0,oxface,Independently adoptable Gloaming.Events.Serialization capabilities for native .NET applications.
+2026-11-28T22:54:50.113Z,Gloaming.Messaging.EntityFrameworkCore.Postgres,0.1.0,oxface,Independently adoptable Gloaming.Messaging.EntityFrameworkCore.Postgres capabilities for native .NET applications.
+2026-11-28T22:54:50.86Z,Gloaming.ActorIdentity.AspNetCore,0.1.0,oxface,Independently adoptable Gloaming.ActorIdentity.AspNetCore capabilities for native .NET applications.
+2026-11-28T22:54:51.77Z,Gloaming.Agents.Workflows.EntityFrameworkCore,0.1.0,oxface,Independently adoptable Gloaming.Agents.Workflows.EntityFrameworkCore capabilities for native .NET applications.
+2026-11-28T22:54:52.55Z,Gloaming.Persistence.EntityFrameworkCore.Postgres,0.1.0,oxface,Independently adoptable Gloaming.Persistence.EntityFrameworkCore.Postgres capabilities for native .NET applications.
+2026-11-28T22:54:53.38Z,Gloaming.EventSourcing.EntityFrameworkCore.Postgres,0.1.0,oxface,Independently adoptable Gloaming.EventSourcing.EntityFrameworkCore.Postgres capabilities for native .NET applications.
+2026-11-28T22:54:54.12Z,Gloaming.EventReactions,0.1.0,oxface,Independently adoptable Gloaming.EventReactions capabilities for native .NET applications.
+2026-11-28T22:54:54.94Z,Gloaming.Messaging.EntityFrameworkCore,0.1.0,oxface,Independently adoptable Gloaming.Messaging.EntityFrameworkCore capabilities for native .NET applications.
+2026-11-28T22:54:55.593Z,Gloaming.Tenancy,0.1.0,oxface,Independently adoptable Gloaming.Tenancy capabilities for native .NET applications.
+2026-11-28T22:54:56.28Z,Gloaming.ActorIdentity,0.1.0,oxface,Independently adoptable Gloaming.ActorIdentity capabilities for native .NET applications.
+2026-11-28T22:54:57.057Z,Gloaming.Messaging.Workflows.EntityFrameworkCore,0.1.0,oxface,Independently adoptable Gloaming.Messaging.Workflows.EntityFrameworkCore capabilities for native .NET applications.
+2026-11-28T22:54:57.757Z,Gloaming.EntityFrameworkCore,0.1.0,oxface,Independently adoptable Gloaming.EntityFrameworkCore capabilities for native .NET applications.
+2026-11-28T22:54:58.433Z,Gloaming.Tenancy.AspNetCore,0.1.0,oxface,Independently adoptable Gloaming.Tenancy.AspNetCore capabilities for native .NET applications.
+2026-11-28T22:54:59.177Z,Gloaming.Auditing.EntityFrameworkCore,0.1.0,oxface,Independently adoptable Gloaming.Auditing.EntityFrameworkCore capabilities for native .NET applications.
+2026-11-28T22:54:59.947Z,Gloaming.Messaging.EntityFrameworkCore.Hosting,0.1.0,oxface,Independently adoptable Gloaming.Messaging.EntityFrameworkCore.Hosting capabilities for native .NET applications.
+2026-11-28T23:02:34.513Z,AdaskoTheBeAsT.Dapper.NodaTime.MySqlConnector,7.0.0,"Adam ""AdaskoTheBeAsT"" Pluciński",MySQL configuration for AdaskoTheBeAsT.Dapper.NodaTime.
+2026-11-28T23:03:57.97Z,ServiceBroker.Net.Abstractions,2.0.1,ServiceBroker.NET Contributors,"Shared public messaging contracts, envelope types, attributes, OpenTelemetry diagnostics, management DTOs, and exceptions for ServiceBroker.NET."
+2026-11-28T23:03:59.31Z,ServiceBroker.Net.Client,2.0.1,ServiceBroker.NET Contributors,"Zero-SQL gRPC client SDK for publishing, sending, requesting, and consuming durable messages via ServiceBroker.Net.Service."
+2026-11-28T23:07:28.97Z,Chibyshev.PaketDlyaSdachi,1.0.0,PaketDlyaSdachi,Package Description
