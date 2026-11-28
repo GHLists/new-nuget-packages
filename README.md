@@ -12,28 +12,34 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 12:21 UTC
+## Latest list — 2026-11-28 13:19 UTC
 
-New packages created between 2026-11-28 11:19 UTC and 2026-11-28 12:21 UTC.
+New packages created between 2026-11-28 12:21 UTC and 2026-11-28 13:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-11-28T12-21-04-136266Z.csv)
+[Full CSV](data/new-nuget-packages-2026-11-28T13-19-18-922763Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-11-28 11:38:24 | [SmartCore.IO](https://www.nuget.org/packages/SmartCore.IO) | 1.0.0 | SmartCore Contributors | Lightweight .NET I/O utilities for file, text, JSON, XML, and stream operations. |
-| 2026-11-28 11:53:24 | [LongCatNetRuntime](https://www.nuget.org/packages/LongCatNetRuntime) | 0.0.2 | dongfangzhizhu | Python-free .NET 8 P/Invoke runtime for the LongCat 1.6 Video Avatar pipeline (… |
-| 2026-11-28 11:55:23 | [Libo11y.Spec](https://www.nuget.org/packages/Libo11y.Spec) | 0.1.0 | James Ainslie | The libo11y telemetry specification for .NET: generated attribute, event and me… |
-| 2026-11-28 11:55:25 | [Libo11y](https://www.nuget.org/packages/Libo11y) | 0.1.0 | James Ainslie | Opinionated observability for .NET built on OpenTelemetry: one-call setup of tr… |
-| 2026-11-28 11:55:26 | [Libo11y.AspNetCore](https://www.nuget.org/packages/Libo11y.AspNetCore) | 0.1.0 | James Ainslie | libo11y instrumentation for ASP.NET Core and HttpClient: server middleware and… |
-| 2026-11-28 11:55:27 | [Libo11y.Db](https://www.nuget.org/packages/Libo11y.Db) | 0.1.0 | James Ainslie | libo11y database client instrumentation for .NET: parent-gated client spans, sa… |
-| 2026-11-28 11:55:28 | [Libo11y.Testing](https://www.nuget.org/packages/Libo11y.Testing) | 0.1.0 | James Ainslie | Hermetic test harness for libo11y on .NET: an in-memory recorder with conforman… |
-| 2026-11-28 11:55:30 | [Libo11y.Cli](https://www.nuget.org/packages/Libo11y.Cli) | 0.1.0 | James Ainslie | The libo11y command line tool for .NET: `libo11y registry check FILE...` valida… |
-| 2026-11-28 11:57:24 | [ToucanHub.EventStore.Outbox.ChannelBus](https://www.nuget.org/packages/ToucanHub.EventStore.Outbox.ChannelBus) | 1.0.0 | junglistkirss | Channel-based Outbox bus |
-| 2026-11-28 11:57:25 | [ToucanHub.EventStore.Outbox.Client.Abstractions](https://www.nuget.org/packages/ToucanHub.EventStore.Outbox.Client.Abstractions) | 1.0.0 | junglistkirss | Outbox store client abstractions |
-| 2026-11-28 11:57:26 | [ToucanHub.EventStore.Outbox.ReactiveBus](https://www.nuget.org/packages/ToucanHub.EventStore.Outbox.ReactiveBus) | 1.0.0 | junglistkirss | Reactive Outbox bus |
-| 2026-11-28 11:57:28 | [ToucanHub.EventStore.Subscriptions.ChannelBus](https://www.nuget.org/packages/ToucanHub.EventStore.Subscriptions.ChannelBus) | 1.0.0 | junglistkirss | Channel-based subscription store observer bus |
-| 2026-11-28 11:57:29 | [ToucanHub.EventStore.Subscriptions.ReactiveBus](https://www.nuget.org/packages/ToucanHub.EventStore.Subscriptions.ReactiveBus) | 1.0.0 | junglistkirss | Reactive subscription store observer bus |
-| 2026-11-28 12:04:04 | [Surly.Surl.Console](https://www.nuget.org/packages/Surly.Surl.Console) | 0.1.13 | Stewart Scott Rogers | surl, the server-side mate of curl: for each request upstream curl makes, surl… |
+| 2026-11-28 12:26:18 | [Arc4u.LicManager.Core.ServiceApi.Sdk](https://www.nuget.org/packages/Arc4u.LicManager.Core.ServiceApi.Sdk) | 2.2.0 | Gilles Flisch | Package Description |
+| 2026-11-28 12:29:18 | [BusinessUnitHierarchySecurityStudio](https://www.nuget.org/packages/BusinessUnitHierarchySecurityStudio) | 1.0.1 | Apoorv Gupta | Enterprise-grade Business Unit hierarchy visualizer, user & team security audit… |
+| 2026-11-28 12:29:35 | [WebResourceManagerStudio](https://www.nuget.org/packages/WebResourceManagerStudio) | 1.0.6 | Apoorv Gupta | Modern, high-performance WebResource Manager & Live Code Studio for Microsoft D… |
+| 2026-11-28 12:30:06 | [EntitySecurityMatrixStudio](https://www.nuget.org/packages/EntitySecurityMatrixStudio) | 1.0.1 | Apoorv Gupta | Entity Security Matrix & Dataverse Access Studio for Microsoft Dataverse & Dyna… |
+| 2026-11-28 12:30:18 | [FormVersionHistoryRollbackStudio](https://www.nuget.org/packages/FormVersionHistoryRollbackStudio) | 1.0.0 | Apoorv Gupta | Form Version History, Snapshot Timeline, Side-by-Side Visual Diff, and 1-Click… |
+| 2026-11-28 12:30:34 | [FormJavaScriptEventInspector](https://www.nuget.org/packages/FormJavaScriptEventInspector) | 1.0.0 | Apoorv Gupta | Flat Event Matrix and 360° Dependency Inspector for Microsoft Dataverse & Dynam… |
+| 2026-11-28 12:34:35 | [Reeve.Adapters.Protocol.MockGateway](https://www.nuget.org/packages/Reeve.Adapters.Protocol.MockGateway) | 1.0.0 | grzonu | Mock workload-gateway conformance fixtures for Reeve adapter and sidecar sessio… |
+| 2026-11-28 12:34:36 | [Reeve.Contracts](https://www.nuget.org/packages/Reeve.Contracts) | 1.0.0 | grzonu | Shared DTOs and contract types of the Reeve platform, for plugin authors, front… |
+| 2026-11-28 12:34:37 | [Reeve.PluginAbstractions](https://www.nuget.org/packages/Reeve.PluginAbstractions) | 1.0.0 | grzonu | Plugin authoring SDK for Reeve: the interfaces, attributes and base types a fir… |
+| 2026-11-28 12:34:37 | [Reeve.Discovery.Contracts](https://www.nuget.org/packages/Reeve.Discovery.Contracts) | 1.0.0 | grzonu | Discovery contracts (discovered-device records, provider/matcher types) shared… |
+| 2026-11-28 12:34:38 | [Reeve.Ble.Decoding](https://www.nuget.org/packages/Reeve.Ble.Decoding) | 1.0.0 | grzonu | Transport-agnostic BLE advertisement decode core: encrypted MiBeacon (0xFE95, A… |
+| 2026-11-28 12:34:42 | [Reeve.PluginDev](https://www.nuget.org/packages/Reeve.PluginDev) | 1.0.0 | grzonu | Reeve plugin development tool: watches a plugin project, rebuilds on change, as… |
+| 2026-11-28 12:34:43 | [Reeve.PluginAuthoring](https://www.nuget.org/packages/Reeve.PluginAuthoring) | 1.0.0 | grzonu | Convenience helpers for Reeve plugin authors (drivers): inbound vendor-to-canon… |
+| 2026-11-28 12:34:43 | [Reeve.MatterBridge.Protocol](https://www.nuget.org/packages/Reeve.MatterBridge.Protocol) | 1.0.0 | grzonu | Message records, topic helpers and session-frame mappings shared by the Reeve b… |
+| 2026-11-28 12:34:44 | [Reeve.Adapters.Protocol](https://www.nuget.org/packages/Reeve.Adapters.Protocol) | 1.0.0 | grzonu | Wire protocol and crypto primitives shared between the Reeve backend and adapte… |
+| 2026-11-28 12:43:04 | [OneGTMLab.LeadScoring](https://www.nuget.org/packages/OneGTMLab.LeadScoring) | 1.0.0 | OneGTMLab | Points-based lead scoring for B2B teams: write rules such as "title:contains:vp… |
+| 2026-11-28 12:43:06 | [OneGTMLab.SalesVelocity](https://www.nuget.org/packages/OneGTMLab.SalesVelocity) | 1.0.0 | OneGTMLab | Sales velocity calculator for B2B teams: opportunities x win rate x average dea… |
+| 2026-11-28 12:49:00 | [Npt.UiKit](https://www.nuget.org/packages/Npt.UiKit) | 0.1.0 | npt | Avalonia 12 共用 UI：语义色板（浅色/深色）、工具栏与输入框样式、窗口标题栏按钮、Growl 浮窗提示、剪贴板助手。 |
+| 2026-11-28 13:10:13 | [CSharpCDT](https://www.nuget.org/packages/CSharpCDT) | 2.1.0 | Aidan Newsome | C# bindings for Artem Ogre's CDT, constrained Delaunay triangulation, as Python… |
+| 2026-11-28 13:11:51 | [TerraFluent.Barcode.Mcp](https://www.nuget.org/packages/TerraFluent.Barcode.Mcp) | 1.3.0 | Saheb Ansari | A Model Context Protocol (MCP) server, installed as a .NET tool, that lets AI a… |
 
 ## Data source
 
