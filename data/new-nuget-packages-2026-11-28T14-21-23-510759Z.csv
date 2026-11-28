@@ -1,0 +1,15 @@
+created_at,package,version,authors,description
+2026-11-28T13:22:39.337Z,Inertia.Net.Postgres,1.10.0,Inertia.Net contributors,"A PostgreSQL LISTEN/NOTIFY backplane for Inertia.Net live props: SSE and SignalR across app instances and workers, with publish on commit (Native AOT compatible)."
+2026-11-28T13:26:15.287Z,Cemsamy.AspNetCore.ApiShieldPack,2.0.0,Cem Samy,"API hardening primitives for ASP.NET Core including CORS, compression, security headers, and validation problem responses."
+2026-11-28T13:26:17.023Z,Cemsamy.AspNetCore.JwtSecurityCore,2.0.0,Cem Samy,JWT authentication primitives and Argon2 password hashing for ASP.NET Core APIs.
+2026-11-28T13:26:18.677Z,Cemsamy.AspNetCore.RateLimitingPolicyPack,2.0.0,Cem Samy,"Named ASP.NET Core rate-limiting policies, subnet/user partitioning, and RFC 9457 ProblemDetails 429 responses for public APIs."
+2026-11-28T13:26:20.373Z,Cemsamy.AspNetCore.ResilientHttpClientPack,2.0.0,Cem Samy,HTTP client resilience primitives for ASP.NET Core using the modern .NET resilience stack.
+2026-11-28T13:26:22.017Z,Cemsamy.AspNetCore.TokenRevocationKit,2.0.0,Cem Samy,"Distributed token revocation and blacklist services for ASP.NET Core JWT APIs with in-memory, Redis, and hybrid providers."
+2026-11-28T13:38:05.713Z,OneGTMLab.ShowRate,1.0.0,OneGTMLab,"Meeting show-rate report for sales teams: from a CSV of booked meetings (status held, no_show, cancelled or rescheduled) get the show rate overall and by source, rep or any column. .NET library and the showrate command. Offline, no dependencies."
+2026-11-28T13:38:07.527Z,OneGTMLab.DiscountImpact,1.0.0,OneGTMLab,"Discount impact calculator for SaaS and services sales: what a discount costs in gross profit per deal and how many extra deals you must win to break even. .NET library and the discountimpact command. Offline, no dependencies."
+2026-11-28T13:38:37.007Z,Reeve.PluginAuthoring.TestKit,1.0.0,grzonu,"In-process test harness and recording fakes for Reeve plugins. Loads a plugin DLL into its own load context, creates it through its factory, and records what it does through fakes of IPluginHostServices, the issue registry, the audit sink and the device event sink."
+2026-11-28T13:52:33.66Z,ADT.DevDailyKit,1.1.1,Mazen Qasem,"ASP.NET Core developer toolkit for .NET 8+ and .NET 10 providing DI access via IDDKit, source-generated typed configuration, data and mapping helpers, session/cookie, HTML, email, RDLC PDF, JWT, time-zone, QR, enum, paging, and JSON services."
+2026-11-28T13:58:44.21Z,Sze.Base.OtherQuote,2.3.0,Sze.Base.OtherQuote,Package Description
+2026-11-28T14:03:52.63Z,ISRPO_AppLogger_Lab5,1.0.0,Splinter,Библиотека логирования.
+2026-11-28T14:06:00.683Z,PaymentProviders.Api.Core,1.0.0,Roman Lytvyn,Package Description
+2026-11-28T14:14:33.603Z,PaymentProviders.Api.SumUp,1.0.0,Roman Lytvyn,Package Description
