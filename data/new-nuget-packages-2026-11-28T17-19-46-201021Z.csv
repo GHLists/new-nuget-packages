@@ -1,0 +1,3 @@
+created_at,package,version,authors,description
+2026-11-28T16:37:53.17Z,JMI.Net11.Aspire.IoTSimulator.DPS.SingleDevice.Template,11.0.2836,Jon Mikel Inza,"Accelerate and simplify the creation of IoT device simulators with Azure DPS, Azure IoT Hub, with Aspire."
+2026-11-28T17:04:53.94Z,Axlis.Customizations.Handlers.Sitecore102,1.0.0,Mario Arce,"Axlis Sitecore request handler customizations, compiled against Sitecore 10.2.x (Sitecore.Kernel + Sitecore.Web [10.2.0,10.3.0)). First handler: MissingMediaRequestHandler, a replacement for the stock media request handler that answers media requests it cannot serve (not found, no content, not acce…"
