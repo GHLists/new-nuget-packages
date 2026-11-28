@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2026-11-28T15:21:11.113Z,PatTech.Localization.Avalonia12,1.7.0,Patrick Zahra,"Puts Words in the AXAML of an Avalonia 12 app: the {l:Words key} markup extension, WordsInline for markdown-rendered strings, converters and image schemes over PatTech.Localization.Core. For Avalonia 11, take PatTech.Localization.Avalonia."
+2026-11-28T15:23:39.59Z,RunesHela,1.0.0,karlmoriaty,"Compile-time CLI framework for .NET: declare commands once and generate parsing, binding, help, completion, man pages, JSON Schema, and MCP tools with zero reflection and zero third-party runtime dependencies."
+2026-11-28T15:27:07.487Z,SvetlanaPivovarovaMathLib2026,1.0.0,Svetlana Pivovarova,Test library for Lab 5 — demonstrates public and internal classes
+2026-11-28T15:27:42.387Z,Incursa.Types.Primitives,2026.11.28.926,Incursa,Dependency-free shared value types and foundational contracts for Incursa .NET libraries.
+2026-11-28T15:40:04.05Z,JMI.Net11.Aspire.IoTSimulator.DPS.MultiDevice.Template,11.0.2827,Jon Mikel Inza,"Accelerate and simplify the creation of IoT device simulators with Azure DPS, Azure IoT Hub, with Aspire."
+2026-11-28T15:44:02.477Z,Doka.Tabular,1.0.0,Dominic Kalkbrenner,"Typed CSV and Excel import and export with immutable column maps, without third-party libraries."
+2026-11-28T15:44:25.45Z,Doka.Tabular.EntityFrameworkCore,1.0.0,Dominic Kalkbrenner,"EF Core insert, upsert, lookup and journals for Doka.Tabular imports and exports."
+2026-11-28T15:46:01.943Z,Wry.NET,1.0.0,George Samartzidis,"Cross-platform native webview library built on wry + tao, with a managed .NET P/Invoke wrapper."
+2026-11-28T15:46:32.117Z,Wry.NET.Bridge,1.0.0,George Samartzidis,"Typed RPC bridge with auto-generated TypeScript bindings for Wry.NET-based webview applications. Provides reflection-based method dispatch, cancellation support, and a .NET-to-JS event system."
+2026-11-28T16:00:52.27Z,Packata.Ossie,1.40.0,Cédric L. Charlier,Read and write native Apache Ossie Layer 1 semantic models in YAML and JSON.
