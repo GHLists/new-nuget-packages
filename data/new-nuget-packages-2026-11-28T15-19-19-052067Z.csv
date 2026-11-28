@@ -1,0 +1,4 @@
+created_at,package,version,authors,description
+2026-11-28T15:09:44.023Z,net3000.content.client,1.0.1,Net3000.ca,"Typed client for the Content Management (cm) routes on api.net3000.ca. One method per live /cm/ route, returning the same apiResponse<T> models the api serialises, over the apiConnectorCore transport. A client website reads CMS pages, categories, menus, banners, videos, forms and testimonials with…"
+2026-11-28T15:10:09.26Z,ShambleLog.RCL,1.0.0,Adam O'Neil,A log viewer UI made with Radzen Components used with ShambleLog
+2026-11-28T15:11:41.96Z,Narity.Reporter,0.33.1,Yavor Shahpasov,"Reads a Crystal Reports .rpt file directly, with no SAP runtime, and renders it to PDF: the binary parser, the open report model, and the layout and render engine in one package."

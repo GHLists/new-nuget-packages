@@ -12,28 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 14:21 UTC
+## Latest list — 2026-11-28 15:19 UTC
 
-New packages created between 2026-11-28 13:19 UTC and 2026-11-28 14:21 UTC.
+New packages created between 2026-11-28 14:21 UTC and 2026-11-28 15:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-11-28T14-21-23-510759Z.csv)
+[Full CSV](data/new-nuget-packages-2026-11-28T15-19-19-052067Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-11-28 13:22:39 | [Inertia.Net.Postgres](https://www.nuget.org/packages/Inertia.Net.Postgres) | 1.10.0 | Inertia.Net contributors | A PostgreSQL LISTEN/NOTIFY backplane for Inertia.Net live props: SSE and Signal… |
-| 2026-11-28 13:26:15 | [Cemsamy.AspNetCore.ApiShieldPack](https://www.nuget.org/packages/Cemsamy.AspNetCore.ApiShieldPack) | 2.0.0 | Cem Samy | API hardening primitives for ASP.NET Core including CORS, compression, security… |
-| 2026-11-28 13:26:17 | [Cemsamy.AspNetCore.JwtSecurityCore](https://www.nuget.org/packages/Cemsamy.AspNetCore.JwtSecurityCore) | 2.0.0 | Cem Samy | JWT authentication primitives and Argon2 password hashing for ASP.NET Core APIs. |
-| 2026-11-28 13:26:18 | [Cemsamy.AspNetCore.RateLimitingPolicyPack](https://www.nuget.org/packages/Cemsamy.AspNetCore.RateLimitingPolicyPack) | 2.0.0 | Cem Samy | Named ASP.NET Core rate-limiting policies, subnet/user partitioning, and RFC 94… |
-| 2026-11-28 13:26:20 | [Cemsamy.AspNetCore.ResilientHttpClientPack](https://www.nuget.org/packages/Cemsamy.AspNetCore.ResilientHttpClientPack) | 2.0.0 | Cem Samy | HTTP client resilience primitives for ASP.NET Core using the modern .NET resili… |
-| 2026-11-28 13:26:22 | [Cemsamy.AspNetCore.TokenRevocationKit](https://www.nuget.org/packages/Cemsamy.AspNetCore.TokenRevocationKit) | 2.0.0 | Cem Samy | Distributed token revocation and blacklist services for ASP.NET Core JWT APIs w… |
-| 2026-11-28 13:38:05 | [OneGTMLab.ShowRate](https://www.nuget.org/packages/OneGTMLab.ShowRate) | 1.0.0 | OneGTMLab | Meeting show-rate report for sales teams: from a CSV of booked meetings (status… |
-| 2026-11-28 13:38:07 | [OneGTMLab.DiscountImpact](https://www.nuget.org/packages/OneGTMLab.DiscountImpact) | 1.0.0 | OneGTMLab | Discount impact calculator for SaaS and services sales: what a discount costs i… |
-| 2026-11-28 13:38:37 | [Reeve.PluginAuthoring.TestKit](https://www.nuget.org/packages/Reeve.PluginAuthoring.TestKit) | 1.0.0 | grzonu | In-process test harness and recording fakes for Reeve plugins. Loads a plugin D… |
-| 2026-11-28 13:52:33 | [ADT.DevDailyKit](https://www.nuget.org/packages/ADT.DevDailyKit) | 1.1.1 | Mazen Qasem | ASP.NET Core developer toolkit for .NET 8+ and .NET 10 providing DI access via… |
-| 2026-11-28 13:58:44 | [Sze.Base.OtherQuote](https://www.nuget.org/packages/Sze.Base.OtherQuote) | 2.3.0 | Sze.Base.OtherQuote | Package Description |
-| 2026-11-28 14:03:52 | [ISRPO_AppLogger_Lab5](https://www.nuget.org/packages/ISRPO_AppLogger_Lab5) | 1.0.0 | Splinter | Библиотека логирования. |
-| 2026-11-28 14:06:00 | [PaymentProviders.Api.Core](https://www.nuget.org/packages/PaymentProviders.Api.Core) | 1.0.0 | Roman Lytvyn | Package Description |
-| 2026-11-28 14:14:33 | [PaymentProviders.Api.SumUp](https://www.nuget.org/packages/PaymentProviders.Api.SumUp) | 1.0.0 | Roman Lytvyn | Package Description |
+| 2026-11-28 15:09:44 | [net3000.content.client](https://www.nuget.org/packages/net3000.content.client) | 1.0.1 | Net3000.ca | Typed client for the Content Management (cm) routes on api.net3000.ca. One meth… |
+| 2026-11-28 15:10:09 | [ShambleLog.RCL](https://www.nuget.org/packages/ShambleLog.RCL) | 1.0.0 | Adam O'Neil | A log viewer UI made with Radzen Components used with ShambleLog |
+| 2026-11-28 15:11:41 | [Narity.Reporter](https://www.nuget.org/packages/Narity.Reporter) | 0.33.1 | Yavor Shahpasov | Reads a Crystal Reports .rpt file directly, with no SAP runtime, and renders it… |
 
 ## Data source
 
