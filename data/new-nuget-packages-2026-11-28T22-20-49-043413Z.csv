@@ -1,0 +1,4 @@
+created_at,package,version,authors,description
+2026-11-28T21:32:08.327Z,Dotnetstore.IntegrationFlow.MassTransit,0.3.0,hasse29,"MassTransit v8 adapter for Dotnetstore.IntegrationFlow: observes published, consumed and faulted messages."
+2026-11-28T21:48:55.477Z,Hi3Helper.Plugin.Core,0.1.7,neon-nyan,"API contracts, COM interop and utilities for Collapse Launcher plugins."
+2026-11-28T21:55:44.907Z,AndanteTribe.DiscordClient,0.1.0,AndanteTribe,Discord API client for .NET.
