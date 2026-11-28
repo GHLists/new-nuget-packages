@@ -1,0 +1,10 @@
+created_at,package,version,authors,description
+2026-11-28T19:35:15.013Z,LsMsgPack.Explorer,2026.11.28.1,Louis Somers,"MsgPack Explorer for Linux, macOS and Windows: explore and validate MsgPack data from files or the clipboard (tree, hex view, properties, the objects it was written from with LsMsgPack's indexed schema and type ids, search). A .NET tool: lsmsgpack-explorer [file]."
+2026-11-28T19:36:47.363Z,Ohirok.Variants.ReqnrollPlugin,0.0.1,Oles Menzer (Oleksandr Menzerov),"Reqnroll plugin that runs a scenario once per variant: @Browser:Chrome @Browser:Firefox on a scenario, rule or feature becomes one test per value, with correct Cucumber messages on every test runner. Built on the Ohirok Reqnroll plugin SDK."
+2026-11-28T19:37:21.913Z,GovUk.Frontend.AspNetCore.Testing,0.1.0,James Gunn,Helpers for testing ASP.NET Core apps built with GovUk.Frontend.AspNetCore.
+2026-11-28T19:37:23.6Z,GovUk.Frontend.AspNetCore.Testing.Xunit.v3,0.1.0,James Gunn,xUnit v3 assertions for testing ASP.NET Core apps built with GovUk.Frontend.AspNetCore.
+2026-11-28T19:37:25.267Z,GovUk.Frontend.AspNetCore.Testing.NUnit,0.1.0,James Gunn,NUnit constraints for testing ASP.NET Core apps built with GovUk.Frontend.AspNetCore.
+2026-11-28T19:37:26.95Z,GovUk.Frontend.AspNetCore.Testing.Playwright,0.1.0,James Gunn,"Playwright locators, actions and assertions for testing apps that use the GOV.UK Design system."
+2026-11-28T19:49:09.403Z,Pervaxis.Genesis.Integrations.Frappe,3.5.0,Clarivex Technologies,Package Description
+2026-11-28T19:53:10.807Z,RocketMonsters.Heimdall.WebCheckin.Client,0.1.0,Rocket Monsters,"First-party .NET client for the Heimdall web check-in public API: create, update and cancel web check-ins, download guest documents, and verify Heimdall webhook signatures."
+2026-11-28T20:06:32.247Z,ARmunro.VellumUI,1.2.0,ARmunro,High-density dark slate WPF UI framework and controls library.
