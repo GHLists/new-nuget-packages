@@ -1,0 +1,3 @@
+created_at,package,version,authors,description
+2026-11-29T21:31:07.747Z,OrmSight,0.0.1-alpha,Reda,"N+1 query detection for EF Core, EF6 and NHibernate. Coming soon at https://ormsight.com"
+2026-11-29T22:03:04.917Z,Limbo.Umbraco.Tasks,17.0.0-alpha001,Anders Bjerner,Small Umbraco package for helping running tasks.

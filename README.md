@@ -12,32 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 21:19 UTC
+## Latest list — 2026-11-29 22:20 UTC
 
-New packages created between 2026-11-29 20:21 UTC and 2026-11-29 21:19 UTC.
+New packages created between 2026-11-29 21:19 UTC and 2026-11-29 22:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-11-29T21-19-28-978052Z.csv)
+[Full CSV](data/new-nuget-packages-2026-11-29T22-20-04-091079Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-11-29 20:33:25 | [PayVouch.Storage.PostgreSql](https://www.nuget.org/packages/PayVouch.Storage.PostgreSql) | 0.1.1 | PayVouch | PayVouch PostgreSQL storage: operations, idempotency, ledger, webhook inbox. |
-| 2026-11-29 20:33:28 | [PayVouch.Testing](https://www.nuget.org/packages/PayVouch.Testing) | 0.1.1 | PayVouch | PayVouch testing utilities: fake provider, terminal simulator, clocks, scenario… |
-| 2026-11-29 20:33:30 | [PayVouch.Conformance](https://www.nuget.org/packages/PayVouch.Conformance) | 0.1.1 | PayVouch | Public conformance suite for third-party PayVouch provider adapters. Framework-… |
-| 2026-11-29 20:33:31 | [PayVouch.Webhooks](https://www.nuget.org/packages/PayVouch.Webhooks) | 0.1.1 | PayVouch | PayVouch webhook handling: signature verification, inbox, outcome resolution. |
-| 2026-11-29 20:33:35 | [PayVouch.Providers.Privy](https://www.nuget.org/packages/PayVouch.Providers.Privy) | 0.1.1 | PayVouch | Privy custody adapter: wallet signing, quorum authorization signatures, Svix we… |
-| 2026-11-29 20:33:38 | [PayVouch.Core](https://www.nuget.org/packages/PayVouch.Core) | 0.1.1 | PayVouch | PayVouch core: money, intents, operations, idempotency, ledger, custody contrac… |
-| 2026-11-29 20:33:41 | [PayVouch.AspNetCore](https://www.nuget.org/packages/PayVouch.AspNetCore) | 0.1.1 | PayVouch | PayVouch ASP.NET Core integration: charge/status/webhook endpoints, Privy webho… |
-| 2026-11-29 20:33:42 | [PayVouch.Providers.Paystack](https://www.nuget.org/packages/PayVouch.Providers.Paystack) | 0.1.1 | PayVouch | Paystack provider adapter: checkout, verify, webhooks, and terminal (POS) clien… |
-| 2026-11-29 20:33:45 | [PayVouch.Providers](https://www.nuget.org/packages/PayVouch.Providers) | 0.1.1 | PayVouch | PayVouch provider contracts: IProviderAdapter, profiles, retry/rate-limit polic… |
-| 2026-11-29 20:34:40 | [PowerForge.Versioning](https://www.nuget.org/packages/PowerForge.Versioning) | 3.0.196 | Przemyslaw Klys | Discover and update versions declared in PowerForge project files. |
-| 2026-11-29 20:36:40 | [PowerForge.Compiler](https://www.nuget.org/packages/PowerForge.Compiler) | 3.0.196 | Przemyslaw Klys | PowerShell compiler and artifact build services. |
-| 2026-11-29 20:53:05 | [Hcoona.Nanopass](https://www.nuget.org/packages/Hcoona.Nanopass) | 0.1.0 | Shuai Zhang | Strongly typed Nanopass compiler framework for C# 15 and .NET 11 with increment… |
-| 2026-11-29 20:59:12 | [AppLogger_Alekseev](https://www.nuget.org/packages/AppLogger_Alekseev) | 1.0.0 | Иванов Иван | Простой логгер для лабораторной работы |
-| 2026-11-29 21:01:00 | [Togglemint](https://www.nuget.org/packages/Togglemint) | 0.0.1 | Togglemint | Reserved for the official Togglemint feature flag SDK. Not yet functional - see… |
-| 2026-11-29 21:10:38 | [Aimock](https://www.nuget.org/packages/Aimock) | 0.1.0 | Yauhen Pyl | OpenAI-shaped mock endpoints for ASP.NET Core tests: fake answers, record real… |
-| 2026-11-29 21:10:57 | [Xpandables.Handlers](https://www.nuget.org/packages/Xpandables.Handlers) | 11.0.0 | Francescolis | Mediator, request handlers and pipeline behaviors (pre, post, exception, author… |
-| 2026-11-29 21:10:58 | [Xpandables.Sagas](https://www.nuget.org/packages/Xpandables.Sagas) | 11.0.0 | Francescolis | Distributed sagas over Xpandables.Events: orchestrated, observed and hybrid sag… |
-| 2026-11-29 21:10:59 | [Xpandables.Generators](https://www.nuget.org/packages/Xpandables.Generators) | 11.0.0 | Francescolis | Roslyn source generators for the Xpandables libraries: AOT-safe handler registr… |
+| 2026-11-29 21:31:07 | [OrmSight](https://www.nuget.org/packages/OrmSight) | 0.0.1-alpha | Reda | N+1 query detection for EF Core, EF6 and NHibernate. Coming soon at https://orm… |
+| 2026-11-29 22:03:04 | [Limbo.Umbraco.Tasks](https://www.nuget.org/packages/Limbo.Umbraco.Tasks) | 17.0.0-alpha001 | Anders Bjerner | Small Umbraco package for helping running tasks. |
 
 ## Data source
 
