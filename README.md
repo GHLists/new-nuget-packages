@@ -12,24 +12,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 05:20 UTC
+## Latest list — 2026-11-29 06:19 UTC
 
-New packages created between 2026-11-29 04:20 UTC and 2026-11-29 05:20 UTC.
+New packages created between 2026-11-29 05:20 UTC and 2026-11-29 06:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-11-29T05-20-30-351127Z.csv)
+[Full CSV](data/new-nuget-packages-2026-11-29T06-19-30-034139Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-11-29 04:36:45 | [SXM.NetFramework.Payment.Driver](https://www.nuget.org/packages/SXM.NetFramework.Payment.Driver) | 1.0.0 | SXM.com | Single-package multi-gateway payment driver for SXM services: one-call registra… |
-| 2026-11-29 04:51:37 | [StringTemplate5.Extensions.DependencyInjection](https://www.nuget.org/packages/StringTemplate5.Extensions.DependencyInjection) | 1.0.0 | Sergey Kalinichenko | Registers a StringTemplate5 template library and renderer with Microsoft.Extens… |
-| 2026-11-29 04:51:41 | [StringTemplate5.Abstractions](https://www.nuget.org/packages/StringTemplate5.Abstractions) | 1.0.0 | Sergey Kalinichenko | The interfaces of StringTemplate5: template libraries, templates, renderers, ru… |
-| 2026-11-29 04:51:46 | [StringTemplate5](https://www.nuget.org/packages/StringTemplate5) | 1.0.0 | Sergey Kalinichenko | A C# implementation of the StringTemplate 4 template language: template librari… |
-| 2026-11-29 04:57:38 | [Kakemono](https://www.nuget.org/packages/Kakemono) | 0.22.2 | Cao Minh Tiến | Convert PDF papers, Word documents, Excel workbooks, EPUB books and web pages t… |
-| 2026-11-29 05:02:11 | [MattEland.HopeLab.Avalonia](https://www.nuget.org/packages/MattEland.HopeLab.Avalonia) | 0.1.24 | Matt Eland | The UI pieces the HopeLab Avalonia apps share: applying a shared theme (with an… |
-| 2026-11-29 05:02:14 | [MattEland.HopeLab.Avalonia.Connect](https://www.nuget.org/packages/MattEland.HopeLab.Avalonia.Connect) | 0.1.24 | Matt Eland | The connect flow the HopeLab apps that talk to a server share: check the saved… |
-| 2026-11-29 05:02:43 | [OneGTMLab.EmailPatternGuess](https://www.nuget.org/packages/OneGTMLab.EmailPatternGuess) | 1.0.0 | OneGTMLab | Lists candidate work email addresses for each row of a CSV (first name, last na… |
-| 2026-11-29 05:02:47 | [OneGTMLab.StackCostRollup](https://www.nuget.org/packages/OneGTMLab.StackCostRollup) | 1.0.0 | OneGTMLab | Rolls up a CSV of tool lines (seats, price per seat per month, optional flat mo… |
-| 2026-11-29 05:12:24 | [xw.OpenCvSharp4.Barcode](https://www.nuget.org/packages/xw.OpenCvSharp4.Barcode) | 4.11.0 | OpenCvSharp4.Barcode contribu… | 为 OpenCvSharp4 补上 cv::barcode::BarcodeDetector 能力（EAN13/EAN8/UPCA/UPCE 条形码检测与解码… |
+| 2026-11-29 05:49:12 | [Isam.Data.EntityFrameworkCore](https://www.nuget.org/packages/Isam.Data.EntityFrameworkCore) | 1.0.0.26333 | pieroviano | The Entity Framework Core provider for Isam.Data.IsamClient: maps a DbContext o… |
+| 2026-11-29 05:50:55 | [Paradox.Data.EntityFrameworkCore](https://www.nuget.org/packages/Paradox.Data.EntityFrameworkCore) | 1.0.0.26333 | pieroviano | The Entity Framework Core provider for Paradox.Data.ParadoxClient: maps a DbCon… |
+| 2026-11-29 05:58:39 | [Frameset.Web](https://www.nuget.org/packages/Frameset.Web) | 1.3.1 | robinhoodjim | .Net Framework Web Package including WebMvc fundmental and Models. |
+| 2026-11-29 06:08:23 | [Celly.Json](https://www.nuget.org/packages/Celly.Json) | 0.1.0 | Brad Westness | High-performance, minimal-allocation System.Text.Json adapter, JSON Schema stat… |
+| 2026-11-29 06:12:36 | [OneGTMLab.SeatUtilization](https://www.nuget.org/packages/OneGTMLab.SeatUtilization) | 1.0.0 | OneGTMLab | Seat utilization from a CSV of seats paid, seats active and your own price per… |
+| 2026-11-29 06:12:38 | [OneGTMLab.TieredCommission](https://www.nuget.org/packages/OneGTMLab.TieredCommission) | 1.0.0 | OneGTMLab | Tiered commission payout from a CSV of closed amount and quota per rep, using o… |
+| 2026-11-29 06:13:18 | [Fantasy-Next.Server](https://www.nuget.org/packages/Fantasy-Next.Server) | 1.0.0 | qq362946 | Fantasy-Next 服务器框架。 |
+| 2026-11-29 06:13:44 | [Fantasy-Next.DotNet](https://www.nuget.org/packages/Fantasy-Next.DotNet) | 1.0.0 | qq362946 | Fantasy-Next .NET 客户端。 |
 
 ## Data source
 

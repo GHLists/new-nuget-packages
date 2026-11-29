@@ -1,0 +1,9 @@
+created_at,package,version,authors,description
+2026-11-29T05:49:12.35Z,Isam.Data.EntityFrameworkCore,1.0.0.26333,pieroviano,"The Entity Framework Core provider for Isam.Data.IsamClient: maps a DbContext onto Text/CSV, dBASE, FoxPro, Excel, HTML and Lotus files through the managed Jet ISAM provider. EF Core 3.1 on .NET Framework and .NET Standard 2.0, EF Core 5.0 on .NET Standard 2.1."
+2026-11-29T05:50:55.933Z,Paradox.Data.EntityFrameworkCore,1.0.0.26333,pieroviano,"The Entity Framework Core provider for Paradox.Data.ParadoxClient: maps a DbContext onto a directory of Paradox (.DB) tables, without BDE or ODBC. EF Core 3.1 on .NET Framework and .NET Standard 2.0, EF Core 5.0 on .NET Standard 2.1."
+2026-11-29T05:58:39.33Z,Frameset.Web,1.3.1,robinhoodjim,.Net Framework Web Package including WebMvc fundmental and Models.
+2026-11-29T06:08:23.263Z,Celly.Json,0.1.0,Brad Westness,"High-performance, minimal-allocation System.Text.Json adapter, JSON Schema static type checker, and result serializer for Celly (Common Expression Language for .NET)."
+2026-11-29T06:12:36.427Z,OneGTMLab.SeatUtilization,1.0.0,OneGTMLab,"Seat utilization from a CSV of seats paid, seats active and your own price per seat: unused seats, utilization, money wasted per month and over a period you choose. .NET library and the seatuse command. Offline, no dependencies."
+2026-11-29T06:12:38.82Z,OneGTMLab.TieredCommission,1.0.0,OneGTMLab,"Tiered commission payout from a CSV of closed amount and quota per rep, using only the marginal tiers you pass: attainment, payout and effective rate per rep plus totals. .NET library and the tiercommission command. Offline, no dependencies."
+2026-11-29T06:13:18.33Z,Fantasy-Next.Server,1.0.0,qq362946,Fantasy-Next 服务器框架。
+2026-11-29T06:13:44.8Z,Fantasy-Next.DotNet,1.0.0,qq362946,Fantasy-Next .NET 客户端。
