@@ -1,0 +1,19 @@
+created_at,package,version,authors,description
+2026-11-29T20:33:25.347Z,PayVouch.Storage.PostgreSql,0.1.1,PayVouch,"PayVouch PostgreSQL storage: operations, idempotency, ledger, webhook inbox."
+2026-11-29T20:33:28.807Z,PayVouch.Testing,0.1.1,PayVouch,"PayVouch testing utilities: fake provider, terminal simulator, clocks, scenarios. Labelled fake � not for production."
+2026-11-29T20:33:30.267Z,PayVouch.Conformance,0.1.1,PayVouch,"Public conformance suite for third-party PayVouch provider adapters. Framework-agnostic: call from xUnit, NUnit, MSTest or any runner."
+2026-11-29T20:33:31.87Z,PayVouch.Webhooks,0.1.1,PayVouch,"PayVouch webhook handling: signature verification, inbox, outcome resolution."
+2026-11-29T20:33:35.377Z,PayVouch.Providers.Privy,0.1.1,PayVouch,"Privy custody adapter: wallet signing, quorum authorization signatures, Svix webhook verification."
+2026-11-29T20:33:38.95Z,PayVouch.Core,0.1.1,PayVouch,"PayVouch core: money, intents, operations, idempotency, ledger, custody contracts. Zero dependencies."
+2026-11-29T20:33:41.527Z,PayVouch.AspNetCore,0.1.1,PayVouch,"PayVouch ASP.NET Core integration: charge/status/webhook endpoints, Privy webhook receiver."
+2026-11-29T20:33:42.94Z,PayVouch.Providers.Paystack,0.1.1,PayVouch,"Paystack provider adapter: checkout, verify, webhooks, and terminal (POS) client."
+2026-11-29T20:33:45.017Z,PayVouch.Providers,0.1.1,PayVouch,"PayVouch provider contracts: IProviderAdapter, profiles, retry/rate-limit policies."
+2026-11-29T20:34:40.3Z,PowerForge.Versioning,3.0.196,Przemyslaw Klys,Discover and update versions declared in PowerForge project files.
+2026-11-29T20:36:40.54Z,PowerForge.Compiler,3.0.196,Przemyslaw Klys,PowerShell compiler and artifact build services.
+2026-11-29T20:53:05.797Z,Hcoona.Nanopass,0.1.0,Shuai Zhang,"Strongly typed Nanopass compiler framework for C# 15 and .NET 11 with incremental grammar definitions, automatic pass synthesis, catamorphisms, S-expression tooling, and Roslyn diagnostics and code fixes."
+2026-11-29T20:59:12.037Z,AppLogger_Alekseev,1.0.0,Иванов Иван,Простой логгер для лабораторной работы
+2026-11-29T21:01:00.197Z,Togglemint,0.0.1,Togglemint,Reserved for the official Togglemint feature flag SDK. Not yet functional - see https://togglemint.com.
+2026-11-29T21:10:38.617Z,Aimock,0.1.0,Yauhen Pyl,"OpenAI-shaped mock endpoints for ASP.NET Core tests: fake answers, record real traffic once, replay it forever. Mount in-process with AddAimock/MapAimock, or run the host."
+2026-11-29T21:10:57.46Z,Xpandables.Handlers,11.0.0,Francescolis,"Mediator, request handlers and pipeline behaviors (pre, post, exception, authorization, caching) for requests, streams and paged streams; Native AOT compatible with Xpandables.Generators."
+2026-11-29T21:10:58.487Z,Xpandables.Sagas,11.0.0,Francescolis,"Distributed sagas over Xpandables.Events: orchestrated, observed and hybrid sagas, state machines, compensation, timeouts, retries, auditing and OpenTelemetry, on the transactional outbox and the idempotent inbox; Native AOT compatible."
+2026-11-29T21:10:59.95Z,Xpandables.Generators,11.0.0,Francescolis,"Roslyn source generators for the Xpandables libraries: AOT-safe handler registration and mediator dispatch for Xpandables.Handlers, compiled-query argument types for Xpandables.Data, service and cache-type registration for Xpandables.Net, and REST requests completed by generation (with a ""Make part…"
