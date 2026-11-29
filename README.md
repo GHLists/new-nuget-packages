@@ -12,20 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 04:20 UTC
+## Latest list — 2026-11-29 05:20 UTC
 
-New packages created between 2026-11-29 03:21 UTC and 2026-11-29 04:20 UTC.
+New packages created between 2026-11-29 04:20 UTC and 2026-11-29 05:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-11-29T04-20-18-207363Z.csv)
+[Full CSV](data/new-nuget-packages-2026-11-29T05-20-30-351127Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-11-29 03:34:40 | [TKWF.Ext.UI.Abstractions](https://www.nuget.org/packages/TKWF.Ext.UI.Abstractions) | 0.1.1 | LoongBa.cn 龙爸出品 | TKWF 扩展：表现层页面装配契约抽象（UI.Abstractions——IPageContributor 页面贡献者契约）——ADR106 决策 1 / D… |
-| 2026-11-29 03:34:40 | [Themia.Pdf.Typst](https://www.nuget.org/packages/Themia.Pdf.Typst) | 0.72.1 | Sarawut Phaekuntod | Themia neutral Typst PDF renderer — runs the pinned typst CLI out of process wi… |
-| 2026-11-29 03:37:58 | [OneGTMLab.CitationShare](https://www.nuget.org/packages/OneGTMLab.CitationShare) | 1.0.0 | OneGTMLab | Citation share from a CSV of AI answers you checked by hand: how often your sit… |
-| 2026-11-29 03:38:01 | [OneGTMLab.SamCrmCoverage](https://www.nuget.org/packages/OneGTMLab.SamCrmCoverage) | 1.0.0 | OneGTMLab | CRM coverage of a serviceable addressable market from a CSV of segments: accoun… |
-| 2026-11-29 04:00:22 | [FuzzyFinder](https://www.nuget.org/packages/FuzzyFinder) | 0.0.1 | mammothb | Placeholder package reserving the FuzzyFinder package ID. C# fuzzy finder libra… |
-| 2026-11-29 04:01:45 | [Glesity.Wasm.Data.Abstractions](https://www.nuget.org/packages/Glesity.Wasm.Data.Abstractions) | 0.1.0-alpha | Glesity | Zero-reflection, NativeAOT-compatible data attributes and repository abstractio… |
+| 2026-11-29 04:36:45 | [SXM.NetFramework.Payment.Driver](https://www.nuget.org/packages/SXM.NetFramework.Payment.Driver) | 1.0.0 | SXM.com | Single-package multi-gateway payment driver for SXM services: one-call registra… |
+| 2026-11-29 04:51:37 | [StringTemplate5.Extensions.DependencyInjection](https://www.nuget.org/packages/StringTemplate5.Extensions.DependencyInjection) | 1.0.0 | Sergey Kalinichenko | Registers a StringTemplate5 template library and renderer with Microsoft.Extens… |
+| 2026-11-29 04:51:41 | [StringTemplate5.Abstractions](https://www.nuget.org/packages/StringTemplate5.Abstractions) | 1.0.0 | Sergey Kalinichenko | The interfaces of StringTemplate5: template libraries, templates, renderers, ru… |
+| 2026-11-29 04:51:46 | [StringTemplate5](https://www.nuget.org/packages/StringTemplate5) | 1.0.0 | Sergey Kalinichenko | A C# implementation of the StringTemplate 4 template language: template librari… |
+| 2026-11-29 04:57:38 | [Kakemono](https://www.nuget.org/packages/Kakemono) | 0.22.2 | Cao Minh Tiến | Convert PDF papers, Word documents, Excel workbooks, EPUB books and web pages t… |
+| 2026-11-29 05:02:11 | [MattEland.HopeLab.Avalonia](https://www.nuget.org/packages/MattEland.HopeLab.Avalonia) | 0.1.24 | Matt Eland | The UI pieces the HopeLab Avalonia apps share: applying a shared theme (with an… |
+| 2026-11-29 05:02:14 | [MattEland.HopeLab.Avalonia.Connect](https://www.nuget.org/packages/MattEland.HopeLab.Avalonia.Connect) | 0.1.24 | Matt Eland | The connect flow the HopeLab apps that talk to a server share: check the saved… |
+| 2026-11-29 05:02:43 | [OneGTMLab.EmailPatternGuess](https://www.nuget.org/packages/OneGTMLab.EmailPatternGuess) | 1.0.0 | OneGTMLab | Lists candidate work email addresses for each row of a CSV (first name, last na… |
+| 2026-11-29 05:02:47 | [OneGTMLab.StackCostRollup](https://www.nuget.org/packages/OneGTMLab.StackCostRollup) | 1.0.0 | OneGTMLab | Rolls up a CSV of tool lines (seats, price per seat per month, optional flat mo… |
+| 2026-11-29 05:12:24 | [xw.OpenCvSharp4.Barcode](https://www.nuget.org/packages/xw.OpenCvSharp4.Barcode) | 4.11.0 | OpenCvSharp4.Barcode contribu… | 为 OpenCvSharp4 补上 cv::barcode::BarcodeDetector 能力（EAN13/EAN8/UPCA/UPCE 条形码检测与解码… |
 
 ## Data source
 
