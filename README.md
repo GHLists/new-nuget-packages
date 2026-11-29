@@ -12,22 +12,26 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 06:19 UTC
+## Latest list — 2026-11-29 07:19 UTC
 
-New packages created between 2026-11-29 05:20 UTC and 2026-11-29 06:19 UTC.
+New packages created between 2026-11-29 06:19 UTC and 2026-11-29 07:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-11-29T06-19-30-034139Z.csv)
+[Full CSV](data/new-nuget-packages-2026-11-29T07-19-38-848752Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-11-29 05:49:12 | [Isam.Data.EntityFrameworkCore](https://www.nuget.org/packages/Isam.Data.EntityFrameworkCore) | 1.0.0.26333 | pieroviano | The Entity Framework Core provider for Isam.Data.IsamClient: maps a DbContext o… |
-| 2026-11-29 05:50:55 | [Paradox.Data.EntityFrameworkCore](https://www.nuget.org/packages/Paradox.Data.EntityFrameworkCore) | 1.0.0.26333 | pieroviano | The Entity Framework Core provider for Paradox.Data.ParadoxClient: maps a DbCon… |
-| 2026-11-29 05:58:39 | [Frameset.Web](https://www.nuget.org/packages/Frameset.Web) | 1.3.1 | robinhoodjim | .Net Framework Web Package including WebMvc fundmental and Models. |
-| 2026-11-29 06:08:23 | [Celly.Json](https://www.nuget.org/packages/Celly.Json) | 0.1.0 | Brad Westness | High-performance, minimal-allocation System.Text.Json adapter, JSON Schema stat… |
-| 2026-11-29 06:12:36 | [OneGTMLab.SeatUtilization](https://www.nuget.org/packages/OneGTMLab.SeatUtilization) | 1.0.0 | OneGTMLab | Seat utilization from a CSV of seats paid, seats active and your own price per… |
-| 2026-11-29 06:12:38 | [OneGTMLab.TieredCommission](https://www.nuget.org/packages/OneGTMLab.TieredCommission) | 1.0.0 | OneGTMLab | Tiered commission payout from a CSV of closed amount and quota per rep, using o… |
-| 2026-11-29 06:13:18 | [Fantasy-Next.Server](https://www.nuget.org/packages/Fantasy-Next.Server) | 1.0.0 | qq362946 | Fantasy-Next 服务器框架。 |
-| 2026-11-29 06:13:44 | [Fantasy-Next.DotNet](https://www.nuget.org/packages/Fantasy-Next.DotNet) | 1.0.0 | qq362946 | Fantasy-Next .NET 客户端。 |
+| 2026-11-29 06:20:32 | [DotBlaze.UI](https://www.nuget.org/packages/DotBlaze.UI) | 1.4.0 | Moh Ali | Optional UI component catalog for DotBlaze: install assets and copy editable Bl… |
+| 2026-11-29 06:20:37 | [DotBlaze.Icon](https://www.nuget.org/packages/DotBlaze.Icon) | 1.4.0 | Moh Ali | Inline SVG components for DotBlaze with bundled Heroicons, Lucide, and Feather… |
+| 2026-11-29 06:21:13 | [RDCore.UnitTesting.Protocol](https://www.nuget.org/packages/RDCore.UnitTesting.Protocol) | 0.1.0-alpha | 9562-7303 Québec inc. | The names and records of RDCore.UnitTesting's test protocol: its annotations, i… |
+| 2026-11-29 06:24:26 | [OpenConnect.Storage.Minio](https://www.nuget.org/packages/OpenConnect.Storage.Minio) | 1.2.3 | OpenConnect.Storage.Minio | Package Description |
+| 2026-11-29 06:24:29 | [OpenConnect.Documents](https://www.nuget.org/packages/OpenConnect.Documents) | 1.2.3 | OpenConnect.Documents | Package Description |
+| 2026-11-29 06:24:34 | [OpenConnect.Analytics](https://www.nuget.org/packages/OpenConnect.Analytics) | 1.2.3 | OpenConnect.Analytics | Package Description |
+| 2026-11-29 06:24:36 | [OpenConnect.Knowledge](https://www.nuget.org/packages/OpenConnect.Knowledge) | 1.2.3 | OpenConnect.Knowledge | Package Description |
+| 2026-11-29 06:24:37 | [OpenConnect.IMessaging](https://www.nuget.org/packages/OpenConnect.IMessaging) | 1.2.3 | OpenConnect.IMessaging | Package Description |
+| 2026-11-29 06:33:34 | [GitWorktreeMonitor](https://www.nuget.org/packages/GitWorktreeMonitor) | 0.1.0 | coldhighsun | A local web dashboard that shows what AI agents are doing across several git wo… |
+| 2026-11-29 07:05:23 | [HagiCode.ModScanner.Host](https://www.nuget.org/packages/HagiCode.ModScanner.Host) | 0.1.0 | HagiCode | Windows-only host for the HagiCode Mod Scanner. It runs the Scanner under a res… |
+| 2026-11-29 07:06:04 | [HagiCode.ModScanner](https://www.nuget.org/packages/HagiCode.ModScanner) | 0.1.0 | HagiCode | Offline static scanner for Unity mods. It reports which capabilities the manage… |
+| 2026-11-29 07:12:48 | [FluentTypedSql.Schema](https://www.nuget.org/packages/FluentTypedSql.Schema) | 0.2.0 | marafiq | The fluent-typed-sql-schema tool: reads a SQL Server catalog and writes the Flu… |
 
 ## Data source
 

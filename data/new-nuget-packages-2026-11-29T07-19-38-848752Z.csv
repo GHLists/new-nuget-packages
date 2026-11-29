@@ -1,0 +1,13 @@
+created_at,package,version,authors,description
+2026-11-29T06:20:32.24Z,DotBlaze.UI,1.4.0,Moh Ali,Optional UI component catalog for DotBlaze: install assets and copy editable Blade components into your app.
+2026-11-29T06:20:37.63Z,DotBlaze.Icon,1.4.0,Moh Ali,"Inline SVG components for DotBlaze with bundled Heroicons, Lucide, and Feather icons."
+2026-11-29T06:21:13.447Z,RDCore.UnitTesting.Protocol,0.1.0-alpha,9562-7303 Québec inc.,"The names and records of RDCore.UnitTesting's test protocol: its annotations, its diagnostic codes, and the tests it finds."
+2026-11-29T06:24:26.583Z,OpenConnect.Storage.Minio,1.2.3,OpenConnect.Storage.Minio,Package Description
+2026-11-29T06:24:29.79Z,OpenConnect.Documents,1.2.3,OpenConnect.Documents,Package Description
+2026-11-29T06:24:34.123Z,OpenConnect.Analytics,1.2.3,OpenConnect.Analytics,Package Description
+2026-11-29T06:24:36.74Z,OpenConnect.Knowledge,1.2.3,OpenConnect.Knowledge,Package Description
+2026-11-29T06:24:37.49Z,OpenConnect.IMessaging,1.2.3,OpenConnect.IMessaging,Package Description
+2026-11-29T06:33:34.59Z,GitWorktreeMonitor,0.1.0,coldhighsun,"A local web dashboard that shows what AI agents are doing across several git worktrees at once: branch, changed files, live diffs, activity timeline, overlap warnings and a position ruler against the base branch. Read-only towards your repositories."
+2026-11-29T07:05:23.697Z,HagiCode.ModScanner.Host,0.1.0,HagiCode,"Windows-only host for the HagiCode Mod Scanner. It runs the Scanner under a restricted token inside a job object, feeds it the scan request, and opens the files being scanned through verified, read-only handles. It refuses to start the Scanner when isolation cannot be set up."
+2026-11-29T07:06:04.917Z,HagiCode.ModScanner,0.1.0,HagiCode,"Offline static scanner for Unity mods. It reports which capabilities the managed code can call (file writes, networking, process startup, dynamic assembly loading, P/Invoke), lists the files it analyzed, and states where its coverage is incomplete. It reads the mod on disk and never runs it."
+2026-11-29T07:12:48.187Z,FluentTypedSql.Schema,0.2.0,marafiq,The fluent-typed-sql-schema tool: reads a SQL Server catalog and writes the FluentTypedSql table classes an app checks in.
