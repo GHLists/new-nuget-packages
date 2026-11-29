@@ -1,0 +1,9 @@
+created_at,package,version,authors,description
+2026-11-29T18:30:24.523Z,Scxy.Baiyi.Ocr.Contracts,2.0.2,Scxy.Baiyi.Ocr.Contracts,Package Description
+2026-11-29T18:31:16.197Z,Scxy.Baiyi.Ocr,2.0.2,Scxy.Baiyi.Ocr,Scxy.Baiyi 离线OCR识别类库 - 基于 .NET 11 的 PaddleOCRSharp 证件识别
+2026-11-29T18:31:21.357Z,Scxy.Baiyi.Ocr.Balancer,2.0.2,Scxy.Baiyi.Ocr.Balancer,Package Description
+2026-11-29T18:40:59.613Z,Sunmeat.Diff,1.0.0,Олександр Загоруйко,"Every change tells a story. Universal object, text, file and structured data comparison for .NET with patch generation and standalone reports."
+2026-11-29T18:47:33.283Z,NermNermNerm.ModPublisher,1.0.1,Steve Benz,A dotnet tool for releasing Stardew Valley mods.
+2026-11-29T19:01:09.8Z,TrValidators,1.0.0,Mehmet Fatih İçin,"Zero-dependency validators for Turkish identifiers: T.C. kimlik numarası (TCKN), vergi kimlik numarası (VKN) and IBAN (TR and international), with TR bank code extraction."
+2026-11-29T19:12:36.697Z,PixelSimd,0.1.0,Filip Dudziec,"Zero-allocation, SIMD-accelerated (AVX-512/AVX2/Vector128) pure .NET image processing library for .NET 8-11."
+2026-11-29T19:12:54.347Z,SIPSorcery.VP9,10.0.20-pre,Aaron Clauson,A pure .NET (no native code) port of the libvpx VP9 video codec: the full 8-bit decoder and the realtime encoder. Intended as a video encoder and decoder for the SIPSorcery real-time communications library.

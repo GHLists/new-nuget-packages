@@ -12,19 +12,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 18:22 UTC
+## Latest list — 2026-11-29 19:21 UTC
 
-New packages created between 2026-11-29 17:20 UTC and 2026-11-29 18:22 UTC.
+New packages created between 2026-11-29 18:22 UTC and 2026-11-29 19:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-11-29T18-22-02-366764Z.csv)
+[Full CSV](data/new-nuget-packages-2026-11-29T19-21-42-6756Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-11-29 17:30:11 | [MattEland.HopeLab.Avalonia.Docs](https://www.nuget.org/packages/MattEland.HopeLab.Avalonia.Docs) | 0.2.42 | Matt Eland | A repo's Markdown docs as a browsable, themed reader for the HopeLab Avalonia a… |
-| 2026-11-29 17:33:04 | [Fuaran.UI.Renderer.Feliz](https://www.nuget.org/packages/Fuaran.UI.Renderer.Feliz) | 0.110.0 | Andrew J. Willshire | Feliz interop for the Fuaran client renderer: converts the renderer's opaque Re… |
-| 2026-11-29 17:46:45 | [Sunmeat.Guard](https://www.nuget.org/packages/Sunmeat.Guard) | 1.0.0 | Олександр Загоруйко | Validate everything. Complicate nothing. Guard clauses, boolean checks, fluent… |
-| 2026-11-29 17:56:52 | [Docket](https://www.nuget.org/packages/Docket) | 0.6.0 | docket | Stable document and decision IDs for markdown docs, with a reference linter and… |
-| 2026-11-29 18:13:23 | [reubwa.Markd](https://www.nuget.org/packages/reubwa.Markd) | 1.0.0 | Reuben Waring | Simple Markdown outputting library |
+| 2026-11-29 18:30:24 | [Scxy.Baiyi.Ocr.Contracts](https://www.nuget.org/packages/Scxy.Baiyi.Ocr.Contracts) | 2.0.2 | Scxy.Baiyi.Ocr.Contracts | Package Description |
+| 2026-11-29 18:31:16 | [Scxy.Baiyi.Ocr](https://www.nuget.org/packages/Scxy.Baiyi.Ocr) | 2.0.2 | Scxy.Baiyi.Ocr | Scxy.Baiyi 离线OCR识别类库 - 基于 .NET 11 的 PaddleOCRSharp 证件识别 |
+| 2026-11-29 18:31:21 | [Scxy.Baiyi.Ocr.Balancer](https://www.nuget.org/packages/Scxy.Baiyi.Ocr.Balancer) | 2.0.2 | Scxy.Baiyi.Ocr.Balancer | Package Description |
+| 2026-11-29 18:40:59 | [Sunmeat.Diff](https://www.nuget.org/packages/Sunmeat.Diff) | 1.0.0 | Олександр Загоруйко | Every change tells a story. Universal object, text, file and structured data co… |
+| 2026-11-29 18:47:33 | [NermNermNerm.ModPublisher](https://www.nuget.org/packages/NermNermNerm.ModPublisher) | 1.0.1 | Steve Benz | A dotnet tool for releasing Stardew Valley mods. |
+| 2026-11-29 19:01:09 | [TrValidators](https://www.nuget.org/packages/TrValidators) | 1.0.0 | Mehmet Fatih İçin | Zero-dependency validators for Turkish identifiers: T.C. kimlik numarası (TCKN)… |
+| 2026-11-29 19:12:36 | [PixelSimd](https://www.nuget.org/packages/PixelSimd) | 0.1.0 | Filip Dudziec | Zero-allocation, SIMD-accelerated (AVX-512/AVX2/Vector128) pure .NET image proc… |
+| 2026-11-29 19:12:54 | [SIPSorcery.VP9](https://www.nuget.org/packages/SIPSorcery.VP9) | 10.0.20-pre | Aaron Clauson | A pure .NET (no native code) port of the libvpx VP9 video codec: the full 8-bit… |
 
 ## Data source
 
