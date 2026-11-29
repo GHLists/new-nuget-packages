@@ -12,26 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 07:19 UTC
+## Latest list — 2026-11-29 08:19 UTC
 
-New packages created between 2026-11-29 06:19 UTC and 2026-11-29 07:19 UTC.
+New packages created between 2026-11-29 07:19 UTC and 2026-11-29 08:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-11-29T07-19-38-848752Z.csv)
+[Full CSV](data/new-nuget-packages-2026-11-29T08-19-13-347242Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-11-29 06:20:32 | [DotBlaze.UI](https://www.nuget.org/packages/DotBlaze.UI) | 1.4.0 | Moh Ali | Optional UI component catalog for DotBlaze: install assets and copy editable Bl… |
-| 2026-11-29 06:20:37 | [DotBlaze.Icon](https://www.nuget.org/packages/DotBlaze.Icon) | 1.4.0 | Moh Ali | Inline SVG components for DotBlaze with bundled Heroicons, Lucide, and Feather… |
-| 2026-11-29 06:21:13 | [RDCore.UnitTesting.Protocol](https://www.nuget.org/packages/RDCore.UnitTesting.Protocol) | 0.1.0-alpha | 9562-7303 Québec inc. | The names and records of RDCore.UnitTesting's test protocol: its annotations, i… |
-| 2026-11-29 06:24:26 | [OpenConnect.Storage.Minio](https://www.nuget.org/packages/OpenConnect.Storage.Minio) | 1.2.3 | OpenConnect.Storage.Minio | Package Description |
-| 2026-11-29 06:24:29 | [OpenConnect.Documents](https://www.nuget.org/packages/OpenConnect.Documents) | 1.2.3 | OpenConnect.Documents | Package Description |
-| 2026-11-29 06:24:34 | [OpenConnect.Analytics](https://www.nuget.org/packages/OpenConnect.Analytics) | 1.2.3 | OpenConnect.Analytics | Package Description |
-| 2026-11-29 06:24:36 | [OpenConnect.Knowledge](https://www.nuget.org/packages/OpenConnect.Knowledge) | 1.2.3 | OpenConnect.Knowledge | Package Description |
-| 2026-11-29 06:24:37 | [OpenConnect.IMessaging](https://www.nuget.org/packages/OpenConnect.IMessaging) | 1.2.3 | OpenConnect.IMessaging | Package Description |
-| 2026-11-29 06:33:34 | [GitWorktreeMonitor](https://www.nuget.org/packages/GitWorktreeMonitor) | 0.1.0 | coldhighsun | A local web dashboard that shows what AI agents are doing across several git wo… |
-| 2026-11-29 07:05:23 | [HagiCode.ModScanner.Host](https://www.nuget.org/packages/HagiCode.ModScanner.Host) | 0.1.0 | HagiCode | Windows-only host for the HagiCode Mod Scanner. It runs the Scanner under a res… |
-| 2026-11-29 07:06:04 | [HagiCode.ModScanner](https://www.nuget.org/packages/HagiCode.ModScanner) | 0.1.0 | HagiCode | Offline static scanner for Unity mods. It reports which capabilities the manage… |
-| 2026-11-29 07:12:48 | [FluentTypedSql.Schema](https://www.nuget.org/packages/FluentTypedSql.Schema) | 0.2.0 | marafiq | The fluent-typed-sql-schema tool: reads a SQL Server catalog and writes the Flu… |
+| 2026-11-29 07:23:59 | [AnointedAutomation.Voice](https://www.nuget.org/packages/AnointedAutomation.Voice) | 0.1.0 | Anointed Automation Corporati… | Open source voice relay: TLS over TCP, token authenticated rooms, server-driven… |
+| 2026-11-29 07:25:19 | [OneGTMLab.PlanBreakEven](https://www.nuget.org/packages/OneGTMLab.PlanBreakEven) | 1.0.0 | OneGTMLab | Monthly cost of several plans at different seat counts from your own price figu… |
+| 2026-11-29 07:25:21 | [OneGTMLab.OverageCost](https://www.nuget.org/packages/OneGTMLab.OverageCost) | 1.0.0 | OneGTMLab | Overage cost per tool from your own plan figures: units above the included amou… |
+| 2026-11-29 07:44:13 | [Okisioli.Teacups.Core](https://www.nuget.org/packages/Okisioli.Teacups.Core) | 0.1.0 | Okisioli.Teacups.Core | Platform-neutral helpers shared across .NET applications. |
+| 2026-11-29 07:44:16 | [Okisioli.Teacups.Sharing](https://www.nuget.org/packages/Okisioli.Teacups.Sharing) | 0.2.0 | Okisioli.Teacups.Sharing | Generate short public IDs and readable random codes. |
+| 2026-11-29 07:51:53 | [Quick.Redis](https://www.nuget.org/packages/Quick.Redis) | 10.2.4 | YANGLI | High-performance, AOT-friendly Redis connection client with standalone, sentine… |
 
 ## Data source
 

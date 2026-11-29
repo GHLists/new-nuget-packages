@@ -1,0 +1,7 @@
+created_at,package,version,authors,description
+2026-11-29T07:23:59.47Z,AnointedAutomation.Voice,0.1.0,"Anointed Automation Corporation, Alexander Fields","Open source voice relay: TLS over TCP, token authenticated rooms, server-driven allowed sets, Opus frame forwarding with bounded drop-oldest queues, rate and size limits. No recording, no storage. Includes the voice client and the control-channel client."
+2026-11-29T07:25:19.5Z,OneGTMLab.PlanBreakEven,1.0.0,OneGTMLab,"Monthly cost of several plans at different seat counts from your own price figures, and the seat counts where the cheapest plan changes. .NET library and the planbreakeven command. Offline, no dependencies."
+2026-11-29T07:25:21.627Z,OneGTMLab.OverageCost,1.0.0,OneGTMLab,"Overage cost per tool from your own plan figures: units above the included amount, the overage charge, the total, the effective price per used unit and the tools above a usage line you set. .NET library and the overagecost command. Offline, no dependencies."
+2026-11-29T07:44:13.39Z,Okisioli.Teacups.Core,0.1.0,Okisioli.Teacups.Core,Platform-neutral helpers shared across .NET applications.
+2026-11-29T07:44:16.123Z,Okisioli.Teacups.Sharing,0.2.0,Okisioli.Teacups.Sharing,Generate short public IDs and readable random codes.
+2026-11-29T07:51:53.137Z,Quick.Redis,10.2.4,YANGLI,"High-performance, AOT-friendly Redis connection client with standalone, sentinel, cluster and master/replica topology support. Zero reflection, span-based RESP codec."
