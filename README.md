@@ -12,18 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 03:21 UTC
+## Latest list — 2026-11-29 04:20 UTC
 
-New packages created between 2026-11-29 02:19 UTC and 2026-11-29 03:21 UTC.
+New packages created between 2026-11-29 03:21 UTC and 2026-11-29 04:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-11-29T03-21-37-359857Z.csv)
+[Full CSV](data/new-nuget-packages-2026-11-29T04-20-18-207363Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-11-29 02:37:13 | [SimdImaging.Abstractions](https://www.nuget.org/packages/SimdImaging.Abstractions) | 0.1.0-alpha | Wall | Contracts for SimdImaging: the three working formats, pooled pixel buffers with… |
-| 2026-11-29 02:37:19 | [SimdImaging.Processing](https://www.nuget.org/packages/SimdImaging.Processing) | 0.1.0-alpha | Wall | Pixel operators for SimdImaging: geometry (crop, pad, flip, rotate, resample),… |
-| 2026-11-29 02:37:20 | [SimdImaging](https://www.nuget.org/packages/SimdImaging) | 0.1.0-alpha | Wall | Managed .NET image processing layer over Sdcb.SimdCodecs: load, save and the op… |
-| 2026-11-29 02:42:27 | [Lemon.Templates.Desktop](https://www.nuget.org/packages/Lemon.Templates.Desktop) | 1.0.0 | Tracy Ma | Lightweight, Native AOT ready, cross-platform (Windows / macOS / Linux) Avaloni… |
+| 2026-11-29 03:34:40 | [TKWF.Ext.UI.Abstractions](https://www.nuget.org/packages/TKWF.Ext.UI.Abstractions) | 0.1.1 | LoongBa.cn 龙爸出品 | TKWF 扩展：表现层页面装配契约抽象（UI.Abstractions——IPageContributor 页面贡献者契约）——ADR106 决策 1 / D… |
+| 2026-11-29 03:34:40 | [Themia.Pdf.Typst](https://www.nuget.org/packages/Themia.Pdf.Typst) | 0.72.1 | Sarawut Phaekuntod | Themia neutral Typst PDF renderer — runs the pinned typst CLI out of process wi… |
+| 2026-11-29 03:37:58 | [OneGTMLab.CitationShare](https://www.nuget.org/packages/OneGTMLab.CitationShare) | 1.0.0 | OneGTMLab | Citation share from a CSV of AI answers you checked by hand: how often your sit… |
+| 2026-11-29 03:38:01 | [OneGTMLab.SamCrmCoverage](https://www.nuget.org/packages/OneGTMLab.SamCrmCoverage) | 1.0.0 | OneGTMLab | CRM coverage of a serviceable addressable market from a CSV of segments: accoun… |
+| 2026-11-29 04:00:22 | [FuzzyFinder](https://www.nuget.org/packages/FuzzyFinder) | 0.0.1 | mammothb | Placeholder package reserving the FuzzyFinder package ID. C# fuzzy finder libra… |
+| 2026-11-29 04:01:45 | [Glesity.Wasm.Data.Abstractions](https://www.nuget.org/packages/Glesity.Wasm.Data.Abstractions) | 0.1.0-alpha | Glesity | Zero-reflection, NativeAOT-compatible data attributes and repository abstractio… |
 
 ## Data source
 
