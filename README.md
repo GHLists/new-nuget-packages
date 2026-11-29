@@ -12,30 +12,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 00:20 UTC
+## Latest list — 2026-11-29 01:21 UTC
 
-New packages created between 2026-11-28 23:20 UTC and 2026-11-29 00:20 UTC.
+New packages created between 2026-11-29 00:20 UTC and 2026-11-29 01:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-11-29T00-20-31-298234Z.csv)
+[Full CSV](data/new-nuget-packages-2026-11-29T01-21-37-669437Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-11-28 23:45:34 | [StroykaDlyaNischety](https://www.nuget.org/packages/StroykaDlyaNischety) | 1.0.0 | StroykaDlyaNischety | Package Description |
-| 2026-11-28 23:48:47 | [AltTextGeneratorAI.Optimizely](https://www.nuget.org/packages/AltTextGeneratorAI.Optimizely) | 1.0.0-beta1 | AltTextGeneratorAI | Writes SEO-friendly alt text for the images in your Optimizely CMS media librar… |
-| 2026-11-28 23:51:47 | [Shojy.TypedIds](https://www.nuget.org/packages/Shojy.TypedIds) | 1.0.0 | TypedIds | Strongly typed IDs generated from an attribute. UUIDv7, UUIDv4, ULID and Nano I… |
-| 2026-11-28 23:51:48 | [Shojy.TypedIds.EfCore](https://www.nuget.org/packages/Shojy.TypedIds.EfCore) | 1.0.0 | TypedIds.EfCore | EF Core value converters, key generation and registration for TypedIds. |
-| 2026-11-28 23:52:47 | [Bitbound.LocalNotesMcp](https://www.nuget.org/packages/Bitbound.LocalNotesMcp) | 0.1.3 | Jared Goodwin | A Model Context Protocol (MCP) server for creating, reading, editing, and searc… |
-| 2026-11-28 23:56:52 | [Custodian.AspNetCore](https://www.nuget.org/packages/Custodian.AspNetCore) | 1.0.0 | Custodian | Custodian for ASP.NET Core: processing-context middleware and rights, break-gla… |
-| 2026-11-28 23:56:54 | [Custodian.Core](https://www.nuget.org/packages/Custodian.Core) | 1.0.0 | Custodian | Custodian core: personal-data model, processing context, policies, crypto, data… |
-| 2026-11-28 23:56:56 | [Custodian.Dapper](https://www.nuget.org/packages/Custodian.Dapper) | 1.0.0 | Custodian | Custodian adapter for Dapper: connection decorator, type handlers, personal que… |
-| 2026-11-28 23:56:57 | [Custodian.EntityFrameworkCore](https://www.nuget.org/packages/Custodian.EntityFrameworkCore) | 1.0.0 | Custodian | Custodian adapter for Entity Framework Core: conventions, interceptors, query f… |
-| 2026-11-28 23:56:59 | [Custodian.KeyStores.Local](https://www.nuget.org/packages/Custodian.KeyStores.Local) | 1.0.0 | Custodian | Custodian local key store for development and tests. |
-| 2026-11-28 23:57:01 | [Custodian.Onboarding](https://www.nuget.org/packages/Custodian.Onboarding) | 1.0.0 | Custodian | Custodian onboarding: scans a legacy database and proposes a GDPR classificatio… |
-| 2026-11-28 23:57:02 | [Custodian.PostgreSql](https://www.nuget.org/packages/Custodian.PostgreSql) | 1.0.0 | Custodian | Custodian provider for PostgreSQL: transaction-local session context, row-level… |
-| 2026-11-28 23:57:04 | [Custodian.SqlServer](https://www.nuget.org/packages/Custodian.SqlServer) | 1.0.0 | Custodian | Custodian provider for SQL Server: session context, row-level-security template… |
-| 2026-11-28 23:57:08 | [Custodian.Tool](https://www.nuget.org/packages/Custodian.Tool) | 1.0.0 | Custodian | Custodian command-line tool: Art. 30 report, dry-run purge, audit verify, break… |
-| 2026-11-29 00:10:43 | [OneGTMLab.WaterfallFillRate](https://www.nuget.org/packages/OneGTMLab.WaterfallFillRate) | 1.0.0 | OneGTMLab | Waterfall enrichment fill rate from a CSV of provider results: per provider fou… |
-| 2026-11-29 00:10:45 | [OneGTMLab.TechnographicAdoption](https://www.nuget.org/packages/OneGTMLab.TechnographicAdoption) | 1.0.0 | OneGTMLab | Technographic adoption from a CSV of accounts and their technologies: accounts… |
+| 2026-11-29 00:39:08 | [Nacha.Net](https://www.nuget.org/packages/Nacha.Net) | 0.1.0 | Israel Iyonsi | NACHA ACH file parser and writer for .NET. Parses fixed-width 94-character file… |
+| 2026-11-29 00:39:12 | [DoubleEntry](https://www.nuget.org/packages/DoubleEntry) | 0.1.0 | Israel Iyonsi | Double-entry bookkeeping and ledger primitives for .NET. A pure in-memory core… |
+| 2026-11-29 00:39:25 | [Chargebacks.Net](https://www.nuget.org/packages/Chargebacks.Net) | 0.1.0 | Israel Iyonsi | Card chargeback and dispute toolkit for .NET. A deterministic deadline calculat… |
+| 2026-11-29 00:47:11 | [Octopus.IntegrationTesting.SqlServer](https://www.nuget.org/packages/Octopus.IntegrationTesting.SqlServer) | 0.0.10 | Octopus Deploy | Fast, isolated SQL Server databases for integration tests: a pool of databases… |
+| 2026-11-29 00:53:59 | [Dotnetstore.IntegrationFlow.Wolverine](https://www.nuget.org/packages/Dotnetstore.IntegrationFlow.Wolverine) | 0.6.0 | hasse29 | Wolverine adapter for Dotnetstore.IntegrationFlow: observes sent, handled and f… |
+| 2026-11-29 01:01:54 | [DDaarcon.EnumClasses](https://www.nuget.org/packages/DDaarcon.EnumClasses) | 0.1.4 | DDaarcon | Source-generated enum-class types for C#. |
+| 2026-11-29 01:04:15 | [Kuestenlogik.Bowire.Desktop](https://www.nuget.org/packages/Kuestenlogik.Bowire.Desktop) | 2.11.0 | Kuestenlogik | Bowire desktop handle (#687): a tray item that shows the running workbench, ope… |
+| 2026-11-29 01:04:18 | [Kuestenlogik.Bowire.Scripting](https://www.nuget.org/packages/Kuestenlogik.Bowire.Scripting) | 2.11.0 | Kuestenlogik | Runs Bowire's pre-request and post-response scripts outside the browser (bowire… |
+| 2026-11-29 01:04:23 | [Kuestenlogik.Bowire.ManualEntry](https://www.nuget.org/packages/Kuestenlogik.Bowire.ManualEntry) | 2.11.0 | Kuestenlogik | Bowire manual entry — the hand-entry forms the protocol plugins describe, serve… |
 
 ## Data source
 
