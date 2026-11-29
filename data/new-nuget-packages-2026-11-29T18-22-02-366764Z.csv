@@ -1,0 +1,6 @@
+created_at,package,version,authors,description
+2026-11-29T17:30:11.86Z,MattEland.HopeLab.Avalonia.Docs,0.2.42,Matt Eland,"A repo's Markdown docs as a browsable, themed reader for the HopeLab Avalonia apps: the doc list, ADR front matter, Mermaid diagrams drawn natively, links kept inside the repo, and search. It wears the shared Lab.* theme keys, so it follows whichever theme the app applies."
+2026-11-29T17:33:04.713Z,Fuaran.UI.Renderer.Feliz,0.110.0,Andrew J. Willshire,"Feliz interop for the Fuaran client renderer: converts the renderer's opaque RenderedElement to and from a Feliz ReactElement, and registers Custom renderers written in Feliz. Fuaran.UI.Renderer itself carries no Feliz; a host that authors in Feliz takes this package beside it. Apache-2.0 licensed."
+2026-11-29T17:46:45.987Z,Sunmeat.Guard,1.0.0,Олександр Загоруйко,"Validate everything. Complicate nothing. Guard clauses, boolean checks, fluent validation, and extensible data validation for .NET."
+2026-11-29T17:56:52.84Z,Docket,0.6.0,docket,"Stable document and decision IDs for markdown docs, with a reference linter and a CI ratchet."
+2026-11-29T18:13:23.467Z,reubwa.Markd,1.0.0,Reuben Waring,Simple Markdown outputting library
