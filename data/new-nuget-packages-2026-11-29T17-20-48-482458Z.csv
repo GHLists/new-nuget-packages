@@ -1,0 +1,20 @@
+created_at,package,version,authors,description
+2026-11-29T16:33:58.987Z,bottlenoselabs.SDL.Native,2026.11.29-rc,bottlenoselabs,"The native SDL library for Windows, macOS and Linux (x64 and Arm64). Built from https://github.com/libsdl-org/SDL by https://github.com/bottlenoselabs/sdk."
+2026-11-29T16:35:45.94Z,Wafish.Plugin.Media,1.2.1-pre,Wafish Team,Wafish.Plugin.Media read-only media delivery for Wafish.
+2026-11-29T16:36:09.503Z,Wafish.Plugin.Media.AzureBlob,1.2.1-pre,Wafish Team,Wafish.Plugin.Media.AzureBlob read-only media delivery for Wafish.
+2026-11-29T16:36:12.843Z,Wafish.Plugin.Media.S3,1.2.1-pre,Wafish Team,Wafish.Plugin.Media.S3 read-only media delivery for Wafish.
+2026-11-29T16:37:42.807Z,Sunmeat.Pulse,1.0.0,Олександр Загоруйко,"Feel the heartbeat of your application. Structured .NET logging for terminals, files, and custom destinations."
+2026-11-29T16:38:05.07Z,ParquetNeo.OpenTelemetry,0.3.0,Luigi Grilli,Adds the traces and the metrics of ParquetNeo to an OpenTelemetry setup with one call: AddParquetNeoInstrumentation() on the tracer provider and on the meter provider.
+2026-11-29T16:41:33.51Z,Oxidized,1.0.1,Brad Westness,"Metapackage bundling all Oxidized runtime libraries, source generators, and Roslyn analyzers."
+2026-11-29T16:41:33.95Z,Oxidized.Core,1.0.1,Brad Westness,"Shared attribute contracts for the Oxidized suite ([MustUse], [DiscriminatedUnion], [Consuming], [ConsumesSelf])."
+2026-11-29T16:41:34.64Z,Oxidized.Guard,1.0.1,Brad Westness,Zero-allocation stack-allocated RAII scope guards for .NET (Rust drop/defer pattern).
+2026-11-29T16:41:35.283Z,Oxidized.Results,1.0.1,Brad Westness,"Allocation-free Result<T, TError> and Option<T> structs inspired by Rust."
+2026-11-29T16:45:26.253Z,Year2OOP.Library,1.0.0,Year2OOP.Library,Package Description
+2026-11-29T16:48:06.45Z,OpenReceive,0.6.5,OpenReceive,"Receive Lightning payments into your own wallet with a receive-only NWC code, and optionally accept USDT, USDC, SOL and ETH through a swap provider that converts them to BTC over Lightning. The .NET engine behind OpenReceive.AspNetCore: payment attempts in your own database over ADO.NET, write-once…"
+2026-11-29T16:48:11.81Z,OpenReceive.AspNetCore,0.6.5,OpenReceive,"Accept Bitcoin over Lightning in an ASP.NET Core app, paid straight into your own wallet with a receive-only NWC code, plus optional USDT, USDC, SOL and ETH payments that a swap provider converts to BTC over Lightning. AddOpenReceive and MapOpenReceive mount the checkout routes over payment rows in…"
+2026-11-29T16:50:06.157Z,Oxidized.Annotations,1.0.1,Brad Westness,"Roslyn diagnostic analyzer enforcing [MustUse] on methods, constructors, and types (Rust #[must_use] equivalent)."
+2026-11-29T16:50:24.547Z,Oxidized.Unions,1.0.1,Brad Westness,"Roslyn incremental source generator for zero-boxing discriminated unions with exhaustive Match, structural equality, and automatic .NET 11+ [Union] light-up."
+2026-11-29T16:53:08.677Z,SpawnDev.Swarm,0.1.0,LostBeard,"Membership, identity, authority and transport for a swarm of trusted devices on WebRTC. Browser and desktop .NET."
+2026-11-29T16:58:46.433Z,Oxidized.Ownership,1.0.1,Brad Westness,Flow-sensitive Roslyn analyzer enforcing Rust-style affine move semantics ([Consuming] and [ConsumesSelf]).
+2026-11-29T16:58:47.42Z,Oxidized.States,1.0.1,Brad Westness,Roslyn diagnostic analyzer enforcing linear typestate protocols ([Typestate] and [ConsumesSelf]) alongside Oxidized.Ownership.
+2026-11-29T16:58:54.42Z,SonnetDB.Abp.EntityFrameworkCore,0.1.0,maikebing,SonnetDB 的 ABP Entity Framework Core 集成，提供模块声明、Provider 配置与工作单元连接复用。
