@@ -1,0 +1,17 @@
+created_at,package,version,authors,description
+2026-11-28T23:45:34.383Z,StroykaDlyaNischety,1.0.0,StroykaDlyaNischety,Package Description
+2026-11-28T23:48:47.737Z,AltTextGeneratorAI.Optimizely,1.0.0-beta1,AltTextGeneratorAI,"Writes SEO-friendly alt text for the images in your Optimizely CMS media library with AI, in bulk and in 131 languages."
+2026-11-28T23:51:47.453Z,Shojy.TypedIds,1.0.0,TypedIds,"Strongly typed IDs generated from an attribute. UUIDv7, UUIDv4, ULID and Nano ID backing, optional prefixes, and System.Text.Json support."
+2026-11-28T23:51:48.01Z,Shojy.TypedIds.EfCore,1.0.0,TypedIds.EfCore,"EF Core value converters, key generation and registration for TypedIds."
+2026-11-28T23:52:47.993Z,Bitbound.LocalNotesMcp,0.1.3,Jared Goodwin,"A Model Context Protocol (MCP) server for creating, reading, editing, and searching markdown notes stored in a folder."
+2026-11-28T23:56:52.573Z,Custodian.AspNetCore,1.0.0,Custodian,"Custodian for ASP.NET Core: processing-context middleware and rights, break-glass and assisted-access endpoints."
+2026-11-28T23:56:54.463Z,Custodian.Core,1.0.0,Custodian,"Custodian core: personal-data model, processing context, policies, crypto, data-subject rights and audit."
+2026-11-28T23:56:56.073Z,Custodian.Dapper,1.0.0,Custodian,"Custodian adapter for Dapper: connection decorator, type handlers, personal query helpers and the row-level-security startup check."
+2026-11-28T23:56:57.777Z,Custodian.EntityFrameworkCore,1.0.0,Custodian,"Custodian adapter for Entity Framework Core: conventions, interceptors, query filters and migrations."
+2026-11-28T23:56:59.403Z,Custodian.KeyStores.Local,1.0.0,Custodian,Custodian local key store for development and tests.
+2026-11-28T23:57:01.09Z,Custodian.Onboarding,1.0.0,Custodian,Custodian onboarding: scans a legacy database and proposes a GDPR classification. Reads catalogues and samples; never writes.
+2026-11-28T23:57:02.8Z,Custodian.PostgreSql,1.0.0,Custodian,"Custodian provider for PostgreSQL: transaction-local session context, row-level-security templates and provider SQL."
+2026-11-28T23:57:04.403Z,Custodian.SqlServer,1.0.0,Custodian,"Custodian provider for SQL Server: session context, row-level-security templates and provider SQL."
+2026-11-28T23:57:08.703Z,Custodian.Tool,1.0.0,Custodian,"Custodian command-line tool: Art. 30 report, dry-run purge, audit verify, break-glass list, onboarding of a legacy database."
+2026-11-29T00:10:43.817Z,OneGTMLab.WaterfallFillRate,1.0.0,OneGTMLab,"Waterfall enrichment fill rate from a CSV of provider results: per provider found, added and repeated records, cumulative fill rate and the unfilled total. .NET library and the waterfall command. Offline, no dependencies."
+2026-11-29T00:10:45.84Z,OneGTMLab.TechnographicAdoption,1.0.0,OneGTMLab,"Technographic adoption from a CSV of accounts and their technologies: accounts using each technology, share of all accounts and the most common technology pairs. .NET library and the techadopt command. Offline, no dependencies."
