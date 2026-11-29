@@ -1,0 +1,10 @@
+created_at,package,version,authors,description
+2026-11-29T12:47:09.827Z,AbpRadzen.HttpApi,3.5.0,ShaoHans,Opt-in HTTP API controllers for ABP RadzenUI built-in modules
+2026-11-29T12:48:57.963Z,xw.OpenCvSharp4.YuNet,4.11.0,OpenCvSharp4.YuNet contributors,为 OpenCvSharp4 补上 cv::FaceDetectorYN（YuNet）人脸检测能力，基于 OpenCV 4.11 原生库，随包附带 ONNX 模型，提供多目标框架支持。
+2026-11-29T12:51:21.037Z,SharpCommon.Mvvm,0.3.0,myd7349,Common library for .NET projects.
+2026-11-29T13:01:38.67Z,xw.OpenCvSharp4.LineMod,4.11.0,OpenCvSharp4.LineMod contributors,为 OpenCvSharp4 补上 cv::linemod::Detector（LINE-MOD 模板匹配）能力，基于 OpenCV 4.11 + opencv_contrib rgbd 原生库，提供多目标框架支持。
+2026-11-29T13:04:36.66Z,CanFx.FakeData,0.6.0,Oğuzhan Can,"Belirlenimci (tekrar üretilebilir) sahte veri: Türkçe ad, adres, telefon, şirket, ürün, metin, tarih, IBAN, barkod ve kural tabanlı nesne üretimi. Her değer (tohum, entity, alan, sıra) girdisinin özetinden üretilir; kural eklemek ya da sırasını değiştirmek diğer değerleri değiştirmez. Dış paket ger…"
+2026-11-29T13:04:42.493Z,CanFx.Reporting.Jobs,0.6.0,Oğuzhan Can,"Belge raporları için arka plan işleri: kuyruklu dışa aktarma (büyük raporlar, sonuç dosyası saklanır), zamanlanmış gönderim (cron, e-posta eki), işin isteyen kullanıcı adına çalışması (yetki ve satır düzeyi güvenlik korunur)."
+2026-11-29T13:05:36.553Z,CanFx.Reporting.Documents,0.6.0,Oğuzhan Can,"Sayfalı belge raporları (fatura, liste, ekstre): bantlar (rapor/sayfa/grup başlığı ve altlığı, detay), gruplar, toplamlar (Sum, Count ... grup ve rapor kapsamında), büyüyen metin, sayfalama (KeepTogether, başlık tekrarı, sayfa sonu), Sayfa X / Y. Tanım JSON (.cfxreport); çıktı HTML ve PDF. Dış pake…"
+2026-11-29T13:06:56.297Z,CanFx.Reporting.Skia,0.6.0,Oğuzhan Can,"Belge raporları için PNG / JPEG dışa aktarma (SkiaSharp, MIT): sayfa başına görüntü (ZIP) ya da tek görüntü, çözünürlük, JPEG kalitesi, saydam arka plan; raporun gömülü TrueType yazı tipleriyle çizilir. AddSkiaImageExport()."
+2026-11-29T13:13:21.777Z,Wrap.Either.Testing,2.0.0,bfren,Either.Testing library
