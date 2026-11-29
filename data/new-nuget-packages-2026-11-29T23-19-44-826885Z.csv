@@ -1,0 +1,17 @@
+created_at,package,version,authors,description
+2026-11-29T22:36:10.1Z,EigenScope.Sdk,0.2.19,"Aikhomu L F Okoedion,Guardian AI Inc.","Fail-closed .NET 8 enterprise client for EigenScope OrthoCore Internal (/v1/decompose, /v1/rehydrate, /v1/vault/scrub, /v1/health). Enforces decompose -> customer provider call -> rehydrate -> scrub."
+2026-11-29T22:37:20.7Z,EigenScope.SemanticKernel,0.2.19,"Aikhomu L F Okoedion,Guardian AI Inc.","Fail-closed .NET 8 two-axis (SIR + instruction-intent) RAG retrieval filter for Microsoft Semantic Kernel backed by EigenScope OrthoCore Internal (/v1/rag/ingest, /v1/rag/retrieve, /v1/decompose, /v1/vault/scrub). Zero LLM provider middleware."
+2026-11-29T22:42:18.813Z,Bardiya.Map,0.1.0,Bardiya Map,"Official Bardiya Map SDK for .NET: Places, Geocoding, Directions, Matrix, Tracking, Realtime and webhooks."
+2026-11-29T22:42:28.747Z,Sufficit.Graphics.WebGpu.Native,1.0.46,Sufficit,"Native desktop executor for the Sufficit.Graphics WebGPU renderer: replays the same C#-built frame packet and C#-owned WGSL through Dawn (Vulkan, Metal or Direct3D 12) and renders offscreen images without a browser."
+2026-11-29T22:45:06.59Z,Sufficit.Graphics.Formats.Gltf.Draco,1.0.46,Sufficit,"KHR_draco_mesh_compression decoder for Sufficit.Graphics.Formats.Gltf: a pure C# port of the Draco mesh decoder (bitstream 2.2; sequential and edgebreaker connectivity, quantization, octahedral normals and the mesh prediction schemes). Works in Blazor WebAssembly."
+2026-11-29T22:45:08.16Z,Sufficit.Graphics.Formats.Blender,1.0.46,Sufficit,"Offline FBX and USD (usd, usda, usdc, usdz) import for Sufficit.Graphics: runs a local Blender in background mode to convert the file to GLB, then reads it with the glTF reader. Desktop and server only; Blender is an external program, not a dependency."
+2026-11-29T22:50:34.527Z,Dashkora.AspNetCore,0.0.1-beta,Dashkora,"Dashkora ASP.NET Core components: HTTP endpoints (app.MapDashkora), designer and viewer tag helpers, and client assets (_content/Dashkora.AspNetCore)."
+2026-11-29T22:52:51.197Z,Dashkora.Core,0.0.1-beta,Dashkora,"Dashkora reporting engine: report definition models, query compilers, element types and data/storage abstractions. Independent of the database and web layers."
+2026-11-29T22:53:06.207Z,BehaviorLock.StackExchangeRedis,0.3.0,Vadim Albarov,BehaviorLock for StackExchange.Redis. Records the Redis commands and key shapes of each endpoint and blocks everything else.
+2026-11-29T22:53:17.317Z,BehaviorLock.Tool,0.3.0,Vadim Albarov,Command line tool for BehaviorLock profiles. Turns the outbound calls of a profile into an egress allowlist for the network.
+2026-11-29T22:53:40.083Z,Dashkora.PostgreSql,0.0.1-beta,Dashkora,"Dashkora PostgreSQL provider: SQL dialect, read-only query executor (Npgsql) and schema reader."
+2026-11-29T22:53:49.923Z,Dashkora.SqlServer,0.0.1-beta,Dashkora,"Dashkora SQL Server provider: SQL dialect, read-only query executor (Microsoft.Data.SqlClient) and schema reader."
+2026-11-29T22:58:40.557Z,F4Forge.Net,0.4.1,F4Forge contributors,Managed SDK for writing C# Fallout 4 plugins for the F4Forge F4SE host.
+2026-11-29T23:07:44.783Z,Terminal.Gui.Elminal,3.0.0,Amine Mejaouel,"An Elmish wrapper around Terminal.Gui with a typed, Feliz-style view DSL and retained native-view reconciliation. A fork of Terminal.Gui.Elmish."
+2026-11-29T23:09:22.56Z,akilin.Utils.Bootstrap,14.0.0,akilin,Package Description
+2026-11-29T23:09:25.563Z,akilin.Utils.Testing,14.0.0,akilin,Package Description
