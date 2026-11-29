@@ -1,0 +1,12 @@
+created_at,package,version,authors,description
+2026-11-29T15:50:01.017Z,Fusi.Api.DataServices.PgSql,0.2.0,Daniele Fusi,"PostgreSQL support for data services: a base seeder creating a database and importing binary table dumps into it in a single transaction, never changing databases not belonging to the service."
+2026-11-29T15:50:12.553Z,NewLife.Imaging,1.0.2026.1129-beta1…,新生命开发团队,"Pure managed image codec, processing and drawing foundation library. 纯托管图像编解码、像素处理与绘制基础库。"
+2026-11-29T16:04:07.83Z,CloudKosh,1.0.3,CloudKosh,Package Description
+2026-11-29T16:08:07.513Z,MemQuery,0.1.0,Marlon Reis,"Consultas fluentes em memória com semântica SQL (WHERE, JOIN, GROUP BY, janelas, CASE...) sobre coleções .NET."
+2026-11-29T16:08:12.943Z,MemQuery.Csv,0.1.0,Marlon Reis,"Entrada e saída CSV (RFC 4180) para o MemQuery, sem dependências: CsvQuery.FromCsv(texto).As<T>(). Parser em streaming, mapeamento compatível com Native AOT e proteção contra injeção de CSV."
+2026-11-29T16:08:15.9Z,MemQuery.Extensions.DependencyInjection,0.1.0,Marlon Reis,Registro do MemQuery na injeção de dependência: services.AddMemQuery().
+2026-11-29T16:08:20.747Z,MemQuery.InPlace,0.1.0,Marlon Reis,"DML no lugar para o MemQuery: InsertInPlace, UpdateInPlace, DeleteInPlace, UpsertInPlace e MergeInPlace alteram a própria IList<T>, com a mesma semântica SQL do núcleo."
+2026-11-29T16:08:23.117Z,MemQuery.Json,0.1.0,Marlon Reis,Entrada por JSON e JSON Lines para o MemQuery com System.Text.Json: JsonQuery.FromJson(json).As<T>().FromArray(). Caminho principal compatível com Native AOT via JsonTypeInfo<T>.
+2026-11-29T16:08:28.227Z,MemQuery.Xml,0.1.0,Marlon Reis,Entrada por XML para o MemQuery: Query.FromXml(xml).As<T>().
+2026-11-29T16:08:52.95Z,CloudKoshCli,1.0.3,CloudKoshCli,Package Description
+2026-11-29T16:10:01.577Z,XamlToolkit.WinUI.Markdown,0.1.0-alpha,lgztx96,"WinUI Markdown controls with XAML and Direct2D renderers, implemented in Rust."
