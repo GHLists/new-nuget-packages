@@ -1,0 +1,8 @@
+created_at,package,version,authors,description
+2026-11-29T11:23:12.77Z,TeaSuite.MapReduce,0.0.1,rokeller,Package Description
+2026-11-29T11:36:20.61Z,Canducci.SelectList,1.0.0,Fulvio Canducci,Package Description
+2026-11-29T11:46:18.38Z,PocketCsvReader.Parquet,2.99.0,Cédric L. Charlier,Read flat Apache Parquet files through an ADO.NET data reader.
+2026-11-29T11:48:24.01Z,squirix,0.2.0,Squirix Team,"Distributed cache client SDK for .NET 10. Typed ICache<T> API, binary TLS connectivity, custom serialization, and bootstrap failover to Squirix.Server nodes."
+2026-11-29T11:48:32.03Z,squirix.extensions.caching,0.2.0,Squirix Team,Squirix provider for Microsoft.Extensions.Caching.Distributed.IDistributedCache.
+2026-11-29T11:48:34.85Z,squirix.server,0.2.0,Squirix Team,"Server runtime for Squirix — consistent-hash routing, durable journal, snapshots, compaction, recovery, native TLS client and peer listeners, health endpoints, Prometheus metrics, and OpenTelemetry journal tracing."
+2026-11-29T11:48:46.427Z,squirix.server.tool,0.2.0,Squirix Team,Standalone squirix-server CLI and process host for deploying Squirix.Server nodes.
