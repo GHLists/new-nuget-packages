@@ -1,0 +1,5 @@
+created_at,package,version,authors,description
+2026-11-29T02:37:13.993Z,SimdImaging.Abstractions,0.1.0-alpha,Wall,"Contracts for SimdImaging: the three working formats, pooled pixel buffers with stride, and the operator contract every processing kernel implements. Depends only on Sdcb.SimdCodecs.Abstractions for PixelFormat / SampleFormat / ImageInfo."
+2026-11-29T02:37:19.313Z,SimdImaging.Processing,0.1.0-alpha,Wall,"Pixel operators for SimdImaging: geometry (crop, pad, flip, rotate, resample), alpha handling and composition. Operators take PixelView and never know about files or codecs."
+2026-11-29T02:37:20.623Z,SimdImaging,0.1.0-alpha,Wall,"Managed .NET image processing layer over Sdcb.SimdCodecs: load, save and the operator pipeline. Pure managed, NativeAOT-first, three working formats (Rgba8 / Rgba16 / Rgba32F)."
+2026-11-29T02:42:27.57Z,Lemon.Templates.Desktop,1.0.0,Tracy Ma,"Lightweight, Native AOT ready, cross-platform (Windows / macOS / Linux) Avalonia desktop starter with Material Design: the lemon-desktop dotnet new template."
