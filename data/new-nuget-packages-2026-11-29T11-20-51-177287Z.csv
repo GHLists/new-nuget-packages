@@ -1,0 +1,14 @@
+created_at,package,version,authors,description
+2026-11-29T10:19:58.99Z,TerraFluent.Barcode.Reader,1.5.0,Saheb Ansari,"Reads barcodes and QR codes from images, with no third-party dependencies: QR codes, Micro QR, rMQR, Data Matrix, PDF417, Aztec and MaxiCode (with Reed-Solomon error correction, ECI and GS1, at any rotation), and Code 128, GS1-128, Code 39, EAN-13, EAN-8, UPC-A (with EAN-2/EAN-5 add-ons), ITF, ITF-…"
+2026-11-29T10:40:07.517Z,OmniEurope.Mail,1.0.0,OmniEurope contributors,"SMTP sending for .NET applications: text and HTML messages, attachments, batches over one connection, bounded retries, a typed result for every message, a connection test and a health check. Built on MailKit."
+2026-11-29T10:40:29.31Z,OmniEurope.Identity.Contracts,1.0.0,OmniEurope contributors,Request and response types shared by the OmniEurope.Identity server and its Blazor client. No dependency.
+2026-11-29T10:40:35.11Z,OmniEurope.Identity,1.0.0,OmniEurope contributors,"Accounts, sign-in, sessions, optional organizations, roles and resource permissions for ASP.NET Core, stored with EF Core."
+2026-11-29T10:40:39.44Z,OmniEurope.Identity.Blazor,1.0.0,OmniEurope contributors,"Blazor client of OmniEurope.Identity: API client, authentication state with in-memory access token and single-flight renewal, navigation guard and unstyled account pages."
+2026-11-29T10:42:26.113Z,ITBees.FiservPolcard,8.0.1,ITBees.FiservPolcard,Package Description
+2026-11-29T10:50:21.51Z,spectar,0.0.1,siddhantsr,spectar
+2026-11-29T10:50:23.177Z,basescale,0.0.1,siddhantsr,basescale
+2026-11-29T11:02:51.883Z,Wafish.Plugin.Aggregation,1.2.0-pre,Wafish Team,Bounded parallel JSON aggregation for Wafish routes.
+2026-11-29T11:02:59.5Z,Wafish.Plugin.ClaimsTransform,1.2.0-pre,Wafish Team,Validated authenticated claims mappings for Wafish downstream requests.
+2026-11-29T11:03:10.057Z,Wafish.Plugin.ExternalLogin,1.2.0-pre,Wafish Team,OIDC and GitHub visitor sessions and controlled API token forwarding for Wafish.
+2026-11-29T11:03:28.597Z,Wafish.Plugin.Redirect,1.2.0-pre,Wafish Team,Validated route redirects and HTTPS enforcement for Wafish.
+2026-11-29T11:03:36.35Z,Wafish.Plugin.RouteAuthorization,1.2.0-pre,Wafish Team,Declarative authenticated scope and claim requirements for Wafish routes.

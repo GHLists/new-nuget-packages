@@ -12,23 +12,27 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 10:19 UTC
+## Latest list — 2026-11-29 11:20 UTC
 
-New packages created between 2026-11-29 09:19 UTC and 2026-11-29 10:19 UTC.
+New packages created between 2026-11-29 10:19 UTC and 2026-11-29 11:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-11-29T10-19-18-108898Z.csv)
+[Full CSV](data/new-nuget-packages-2026-11-29T11-20-51-177287Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-11-29 09:26:34 | [InkCanvas.PPTAgent.Contracts](https://www.nuget.org/packages/InkCanvas.PPTAgent.Contracts) | 0.1.0 | InkCanvasForClass-net462 Devs | Shared protocol types for the InkCanvas PowerPoint Agent and Linkage Core. |
-| 2026-11-29 09:26:37 | [InkCanvas.Linkage.Core](https://www.nuget.org/packages/InkCanvas.Linkage.Core) | 0.1.0 | InkCanvasForClass-net462 Devs | Wrapper for PowerPoint and WPS. |
-| 2026-11-29 09:29:11 | [Rider.Cli](https://www.nuget.org/packages/Rider.Cli) | 2.2.0 | ChiranYun | Rider 本机联调 CLI 与网页。 |
-| 2026-11-29 09:35:17 | [Twodogs.OptiLib](https://www.nuget.org/packages/Twodogs.OptiLib) | 0.0.1 | Twodogs | Clean, resilient, bilingually documented foundation library mod for Slay the Sp… |
-| 2026-11-29 09:40:23 | [HanumanInstitute.MvvmDialogs.Generators](https://www.nuget.org/packages/HanumanInstitute.MvvmDialogs.Generators) | 3.0.0-beta1 | Etienne Charland | Generate compile-time view mappings for MVVM Dialogs. |
-| 2026-11-29 09:40:31 | [HanumanInstitute.MvvmDialogs.Maui](https://www.nuget.org/packages/HanumanInstitute.MvvmDialogs.Maui) | 3.0.0-beta1 | Etienne Charland | Navigate views and show framework dialogs from MAUI view models. |
-| 2026-11-29 09:40:37 | [HanumanInstitute.MvvmDialogs.Maui.Toolkit](https://www.nuget.org/packages/HanumanInstitute.MvvmDialogs.Maui.Toolkit) | 3.0.0-beta1 | Etienne Charland | Present CommunityToolkit.Maui popups through the MAUI dialog service. |
-| 2026-11-29 09:40:39 | [HanumanInstitute.MvvmDialogs.Uno](https://www.nuget.org/packages/HanumanInstitute.MvvmDialogs.Uno) | 3.0.0-beta1 | Etienne Charland | Navigate views and show framework dialogs from Uno Platform view models. |
-| 2026-11-29 09:40:42 | [HanumanInstitute.MvvmDialogs.WinUI](https://www.nuget.org/packages/HanumanInstitute.MvvmDialogs.WinUI) | 3.0.0-beta1 | Etienne Charland | Navigate pages, show content dialogs, and file and folder pickers from WinUI 3… |
+| 2026-11-29 10:19:58 | [TerraFluent.Barcode.Reader](https://www.nuget.org/packages/TerraFluent.Barcode.Reader) | 1.5.0 | Saheb Ansari | Reads barcodes and QR codes from images, with no third-party dependencies: QR c… |
+| 2026-11-29 10:40:07 | [OmniEurope.Mail](https://www.nuget.org/packages/OmniEurope.Mail) | 1.0.0 | OmniEurope contributors | SMTP sending for .NET applications: text and HTML messages, attachments, batche… |
+| 2026-11-29 10:40:29 | [OmniEurope.Identity.Contracts](https://www.nuget.org/packages/OmniEurope.Identity.Contracts) | 1.0.0 | OmniEurope contributors | Request and response types shared by the OmniEurope.Identity server and its Bla… |
+| 2026-11-29 10:40:35 | [OmniEurope.Identity](https://www.nuget.org/packages/OmniEurope.Identity) | 1.0.0 | OmniEurope contributors | Accounts, sign-in, sessions, optional organizations, roles and resource permiss… |
+| 2026-11-29 10:40:39 | [OmniEurope.Identity.Blazor](https://www.nuget.org/packages/OmniEurope.Identity.Blazor) | 1.0.0 | OmniEurope contributors | Blazor client of OmniEurope.Identity: API client, authentication state with in-… |
+| 2026-11-29 10:42:26 | [ITBees.FiservPolcard](https://www.nuget.org/packages/ITBees.FiservPolcard) | 8.0.1 | ITBees.FiservPolcard | Package Description |
+| 2026-11-29 10:50:21 | [spectar](https://www.nuget.org/packages/spectar) | 0.0.1 | siddhantsr | spectar |
+| 2026-11-29 10:50:23 | [basescale](https://www.nuget.org/packages/basescale) | 0.0.1 | siddhantsr | basescale |
+| 2026-11-29 11:02:51 | [Wafish.Plugin.Aggregation](https://www.nuget.org/packages/Wafish.Plugin.Aggregation) | 1.2.0-pre | Wafish Team | Bounded parallel JSON aggregation for Wafish routes. |
+| 2026-11-29 11:02:59 | [Wafish.Plugin.ClaimsTransform](https://www.nuget.org/packages/Wafish.Plugin.ClaimsTransform) | 1.2.0-pre | Wafish Team | Validated authenticated claims mappings for Wafish downstream requests. |
+| 2026-11-29 11:03:10 | [Wafish.Plugin.ExternalLogin](https://www.nuget.org/packages/Wafish.Plugin.ExternalLogin) | 1.2.0-pre | Wafish Team | OIDC and GitHub visitor sessions and controlled API token forwarding for Wafish. |
+| 2026-11-29 11:03:28 | [Wafish.Plugin.Redirect](https://www.nuget.org/packages/Wafish.Plugin.Redirect) | 1.2.0-pre | Wafish Team | Validated route redirects and HTTPS enforcement for Wafish. |
+| 2026-11-29 11:03:36 | [Wafish.Plugin.RouteAuthorization](https://www.nuget.org/packages/Wafish.Plugin.RouteAuthorization) | 1.2.0-pre | Wafish Team | Declarative authenticated scope and claim requirements for Wafish routes. |
 
 ## Data source
 
