@@ -12,23 +12,26 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 01:21 UTC
+## Latest list — 2026-11-29 02:19 UTC
 
-New packages created between 2026-11-29 00:20 UTC and 2026-11-29 01:21 UTC.
+New packages created between 2026-11-29 01:21 UTC and 2026-11-29 02:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-11-29T01-21-37-669437Z.csv)
+[Full CSV](data/new-nuget-packages-2026-11-29T02-19-11-76498Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-11-29 00:39:08 | [Nacha.Net](https://www.nuget.org/packages/Nacha.Net) | 0.1.0 | Israel Iyonsi | NACHA ACH file parser and writer for .NET. Parses fixed-width 94-character file… |
-| 2026-11-29 00:39:12 | [DoubleEntry](https://www.nuget.org/packages/DoubleEntry) | 0.1.0 | Israel Iyonsi | Double-entry bookkeeping and ledger primitives for .NET. A pure in-memory core… |
-| 2026-11-29 00:39:25 | [Chargebacks.Net](https://www.nuget.org/packages/Chargebacks.Net) | 0.1.0 | Israel Iyonsi | Card chargeback and dispute toolkit for .NET. A deterministic deadline calculat… |
-| 2026-11-29 00:47:11 | [Octopus.IntegrationTesting.SqlServer](https://www.nuget.org/packages/Octopus.IntegrationTesting.SqlServer) | 0.0.10 | Octopus Deploy | Fast, isolated SQL Server databases for integration tests: a pool of databases… |
-| 2026-11-29 00:53:59 | [Dotnetstore.IntegrationFlow.Wolverine](https://www.nuget.org/packages/Dotnetstore.IntegrationFlow.Wolverine) | 0.6.0 | hasse29 | Wolverine adapter for Dotnetstore.IntegrationFlow: observes sent, handled and f… |
-| 2026-11-29 01:01:54 | [DDaarcon.EnumClasses](https://www.nuget.org/packages/DDaarcon.EnumClasses) | 0.1.4 | DDaarcon | Source-generated enum-class types for C#. |
-| 2026-11-29 01:04:15 | [Kuestenlogik.Bowire.Desktop](https://www.nuget.org/packages/Kuestenlogik.Bowire.Desktop) | 2.11.0 | Kuestenlogik | Bowire desktop handle (#687): a tray item that shows the running workbench, ope… |
-| 2026-11-29 01:04:18 | [Kuestenlogik.Bowire.Scripting](https://www.nuget.org/packages/Kuestenlogik.Bowire.Scripting) | 2.11.0 | Kuestenlogik | Runs Bowire's pre-request and post-response scripts outside the browser (bowire… |
-| 2026-11-29 01:04:23 | [Kuestenlogik.Bowire.ManualEntry](https://www.nuget.org/packages/Kuestenlogik.Bowire.ManualEntry) | 2.11.0 | Kuestenlogik | Bowire manual entry — the hand-entry forms the protocol plugins describe, serve… |
+| 2026-11-29 01:26:19 | [LicenseLock](https://www.nuget.org/packages/LicenseLock) | 0.1.1 | Ahmed Mohamed | Detects NuGet package license changes between restores. init records the licens… |
+| 2026-11-29 01:27:15 | [Ranvier.Dag](https://www.nuget.org/packages/Ranvier.Dag) | 0.1.0 | shayanhabibi | Bounded incremental Merkle computation graphs on Ranvier.MemoTable: reflection-… |
+| 2026-11-29 01:27:16 | [Ranvier.Dag.Traced](https://www.nuget.org/packages/Ranvier.Dag.Traced) | 0.1.0 | shayanhabibi | The traced build of Ranvier.Dag: bounded incremental Merkle computation graphs… |
+| 2026-11-29 01:30:16 | [RDCore.Runtime.Hosting](https://www.nuget.org/packages/RDCore.Runtime.Hosting) | 0.2.8-alpha | 9562-7303 Québec inc. | What a host runs an RD-VBA program with: the composition rdc compose wrote, loa… |
+| 2026-11-29 01:32:12 | [FlowHealthRepairCenter](https://www.nuget.org/packages/FlowHealthRepairCenter) | 1.2026.11.11 | Abhishek Bhansali | By Abhishek Bhansali, 365solution (www.365solution.dk). XrmToolBox tool for Pow… |
+| 2026-11-29 01:46:26 | [TKWF.Ext.AuditLogging.Abstractions](https://www.nuget.org/packages/TKWF.Ext.AuditLogging.Abstractions) | 0.2.2 | LoongBa.cn 龙爸出品 | TKWF 扩展抽象：审计契约（业务事实审计门面 + 脱敏/失败信号/访问策略 + 事件载荷 + 业务审计查询）——依赖倒置（ADR48 D7），消费方只引契约包 |
+| 2026-11-29 01:52:45 | [Eternet.Connected.Contracts](https://www.nuget.org/packages/Eternet.Connected.Contracts) | 1.0.0 | Eternet.Connected.Contracts | HTTP and OData contracts for Eternet Connected CPE provisioning, observed deplo… |
+| 2026-11-29 01:58:04 | [TKWF.Ext.Captcha](https://www.nuget.org/packages/TKWF.Ext.Captcha) | 0.1.0 | LoongBa.cn 龙爸出品 | TKWF 扩展：人机验证（Captcha）——ICaptchaProvider SPI + 本地图形 Provider（v1 SVG 零第三方依赖）+ 挑战门… |
+| 2026-11-29 01:58:05 | [TKWF.Ext.Captcha.Abstractions](https://www.nuget.org/packages/TKWF.Ext.Captcha.Abstractions) | 0.1.0 | LoongBa.cn 龙爸出品 | TKWF 人机验证契约抽象（Captcha.Abstractions——ICaptchaProvider / ICaptchaService / Captch… |
+| 2026-11-29 01:58:12 | [TKWF.Ext.SmsCode](https://www.nuget.org/packages/TKWF.Ext.SmsCode) | 0.1.0 | LoongBa.cn 龙爸出品 | TKWF 扩展：短信验证码引擎（手机号持有权验证）——发送/校验/频控/落库/场景注册表/CAPTCHA 门禁内联（M3）——Subject 不透明键控 +… |
+| 2026-11-29 02:02:44 | [OneGTMLab.LinkAuthorityBands](https://www.nuget.org/packages/OneGTMLab.LinkAuthorityBands) | 1.0.0 | OneGTMLab | Group linking domains into authority bands from a CSV of domain and authority s… |
+| 2026-11-29 02:02:46 | [OneGTMLab.SqlAcceptance](https://www.nuget.org/packages/OneGTMLab.SqlAcceptance) | 1.0.0 | OneGTMLab | Sales acceptance of marketing handed leads from a CSV: accepted, rejected and p… |
 
 ## Data source
 
