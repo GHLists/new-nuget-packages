@@ -1,0 +1,28 @@
+created_at,package,version,authors,description
+2026-11-29T13:27:33.37Z,Bielu.AspNetCore.Scalar.Plugins.Shared,3.4.0,Arkadiusz Biel,"Shared internals for the Bielu Scalar document-type plugin packages (Arazzo, LikeC4) and their Aspire helpers: validating and passing a plugin's options to its bundle. Framework-free; not useful on its own."
+2026-11-29T13:27:38.89Z,Bielu.AspNetCore.AsyncApi.LikeC4,3.4.0,Arkadiusz Biel,"Generates a LikeC4 architecture model (.c4) from AsyncAPI documents: every service, the channels it sends to and receives from, the service-to-service flows they imply, and views of them, plus a dynamic view per Arazzo workflow. Framework-free."
+2026-11-29T13:27:41.747Z,Bielu.AspNetCore.LikeC4.Scalar.Aspire,3.4.0,Arkadiusz Biel,Aspire hosting helper that draws LikeC4 architecture models in a Scalar.Aspire API Reference resource by pointing it at the @bielu/scalar-likec4 bundle.
+2026-11-29T13:27:42.08Z,Bielu.AspNetCore.LikeC4.Scalar,3.4.0,Arkadiusz Biel,"LikeC4 architecture models in the Scalar API Reference for ASP.NET Core. Serves a Scalar plugin that draws the views of a LikeC4 model, from the JSON likec4 export json writes, next to the API documents they describe."
+2026-11-29T13:29:58.727Z,net3000.aerodatabox,1.0.0,Net3000,"AeroDataBox flight status client for Net3000 solutions. Supports the direct, API.Market and RapidAPI gateways."
+2026-11-29T13:30:00.77Z,net3000.gnet,1.0.0,Net3000,GNet Platform client for farm-out (send trips) and farm-in (receive trips and push status).
+2026-11-29T13:35:29.063Z,Fusi.Api.DataServices,0.1.0,Daniele Fusi,"Infrastructure for data services (lookup databases seeded from third-party data) to be integrated in ASP.NET Core hosts: data status, background initialization and seeding with retries, health checks."
+2026-11-29T13:35:32.53Z,Fusi.Api.DataServices.Mvc,0.1.0,Daniele Fusi,"ASP.NET Core MVC components for data services: a filter returning 503 until data are ready, and a status endpoint."
+2026-11-29T13:41:05.633Z,EsUtil.Feature.Annotation.Core,0.9.0,tomokuni,注釈（枠線・吹き出し・テキスト）の UI 非依存の計算層と提示層（外観・描画計画）。
+2026-11-29T13:41:21.317Z,EsUtil.Feature.StyledText.Core,0.9.0,tomokuni,書式付きの文字列（run 単位の書式・折り返し・書記素クラスタ・行と文字位置の対応）の UI 非依存の計算層。
+2026-11-29T13:41:46.137Z,EsUtil.Ui.AvaloniaUI.Annotation,0.9.0,tomokuni,注釈（枠線・吹き出し・テキスト）の Avalonia UI 版コントロール。
+2026-11-29T13:41:58.453Z,EsUtil.Ui.AvaloniaUI.StyledText,0.9.0,tomokuni,書式付き文字列（run 単位の書式）を表示・編集する Avalonia UI 版コントロール。
+2026-11-29T13:42:03.433Z,EsUtil.Ui.MewUI.Annotation,0.9.0,tomokuni,注釈（枠線・吹き出し・テキスト）の MewUI 版コントロール。
+2026-11-29T13:42:16.523Z,EsUtil.Ui.MewUI.StyledText,0.9.0,tomokuni,書式付き文字列（run 単位の書式）を表示・編集する MewUI 版コントロール。
+2026-11-29T13:42:20.943Z,EsUtil.Ui.WinForms.Annotation,0.9.0,tomokuni,注釈（枠線・吹き出し・テキスト）の WinForms 版コントロール。
+2026-11-29T13:42:25.73Z,EsUtil.Ui.WinForms.StyledText,0.9.0,tomokuni,書式付き文字列（run 単位の書式）を表示・編集する WinForms 版コントロール。
+2026-11-29T13:42:28.657Z,EsUtil.Ui.WinUI3.Annotation,0.9.0,tomokuni,注釈（枠線・吹き出し・テキスト）の WinUI 3 版コントロール。
+2026-11-29T13:42:41.64Z,EsUtil.Ui.WinUI3.StyledText,0.9.0,tomokuni,書式付き文字列（run 単位の書式）を表示・編集する WinUI 3 版コントロール。
+2026-11-29T13:44:56.437Z,Ohirok.AutoTags.ReqnrollPlugin,0.0.2,Oles Menzer (Oleksandr Menzerov),"Reqnroll plugin that tags scenarios by their steps: configure step-text patterns in reqnroll.json and every scenario using such a step (directly or in its Background) gets the tag, in the generated test, in runner categories, for tag-scoped hooks and in Cucumber messages. Built on the Ohirok Reqnro…"
+2026-11-29T13:44:58.6Z,Ohirok.Ignore.ReqnrollPlugin,0.0.2,Oles Menzer (Oleksandr Menzerov),"Reqnroll plugin for ignoring with a reason: your own tags such as @ignore:bug ignore scenarios with that reason shown by every test runner, and #ignore or your own step hashtags such as #ignore:bug skip single steps with their reason in the output and the report. Built on the Ohirok Reqnroll plugin…"
+2026-11-29T13:50:08.453Z,Pleiades.Api.Controllers,4.1.0,Pleiades.Api.Controllers,"Pleiades API controllers and services (AddPleiadesServices), to be integrated in ASP.NET Core hosts."
+2026-11-29T14:11:09.103Z,Novis.EntityFrameworkCore.PostgreSql,0.1.3-preview,Joakim Dangården,"Novis's EF Core store on PostgreSQL, with its migrations."
+2026-11-29T14:11:11.263Z,Novis,0.1.3-preview,Joakim Dangården,"Recurring jobs for .NET, declared on the class that runs them: cron with seconds, time zones, retries and timeouts, run once across all your instances. Includes the source generator that registers and checks your jobs, and the in-memory store."
+2026-11-29T14:11:12.267Z,Novis.Dashboard.WebAssembly,0.1.3-preview,Joakim Dangården,"The Novis dashboard as a Blazor WebAssembly app, served by any ASP.NET Core app together with the Novis HTTP API. The host needs no Blazor setup; the dashboard runs in the browser."
+2026-11-29T14:11:12.887Z,Novis.AspNetCore,0.1.3-preview,Joakim Dangården,"HTTP endpoints for Novis: query jobs and runs, send commands, and follow events over server-sent events. Minimal APIs, OpenAPI metadata, trimming- and AOT-compatible."
+2026-11-29T14:11:13.477Z,Novis.Client,0.1.3-preview,Joakim Dangården,"Typed .NET client for the Novis HTTP API: jobs, runs, history, commands, and live events. Trimming- and AOT-compatible."
+2026-11-29T14:11:14.197Z,Novis.Dashboard.Components,0.1.3-preview,Joakim Dangården,"The Novis dashboard's Razor components, shared by Novis.Dashboard.Server and Novis.Dashboard.WebAssembly."
