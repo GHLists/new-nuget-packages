@@ -1,0 +1,10 @@
+created_at,package,version,authors,description
+2026-11-29T14:34:34.84Z,Bevel,0.2.0,Khalid Abuhakmeh,Static site generation for ASP.NET Core with Razor components and build-time typed data.
+2026-11-29T14:37:04.5Z,Celly.Json.Query,1.1.0,Brad Westness,"Zero-dependency CEL-to-database query translator: translates Celly ASTs into parameterized Cosmos DB NoSQL, PostgreSQL jsonb, SQL Server JSON, SQLite JSON, MongoDB filter queries, and EF Core / IQueryable LINQ expression trees."
+2026-11-29T14:40:45.41Z,Typesense.Aspire.Client,0.1.0,PENGUIN,"Aspire-style Typesense client integration for any .NET application: resilient, health-checked, telemetry-enabled ITypesenseClient registration."
+2026-11-29T14:40:46.003Z,Typesense.Aspire.Simulation,0.1.0,PENGUIN,"Zero-infrastructure in-memory simulation of Typesense with Typesense-compatible search semantics, for use with CommunityToolkit.Aspire.Typesense.Client."
+2026-11-29T14:48:17.683Z,Gs1Barcodes.Net,1.0.1,Israel Iyonsi,"Correct, zero-dependency parser and builder for GS1 Application Identifier (AI) element strings. Reads the human-readable bracketed form and the GS1-128 / scan form with FNC1 variable-length termination, validates GTIN and SSCC mod-10 check digits, parses YYMMDD dates, and reads and builds GS1 Digi…"
+2026-11-29T14:58:29.27Z,Bevel.Templates,0.2.0,Khalid Abuhakmeh,Starter templates for Bevel: dotnet new bevel (minimal site) and dotnet new bevel-blog (blog).
+2026-11-29T15:05:02.763Z,Sunmeat.Prism,1.0.0,Олександр Загоруйко,"One object. Any format. Serialization for Prism Binary, JSON, XML, YAML, TOML, and CBOR."
+2026-11-29T15:13:13.23Z,Proxar.Abstractions,0.0.1,Proxar,Package Description
+2026-11-29T15:15:56.68Z,DeverLabs.MongoMigrator,1.1.0,Dever Labs,"A simple, production-ready MongoDB migration library for .NET. Manage database schema changes with versioned, idempotent, rollback-capable migrations that run automatically on application startup."
