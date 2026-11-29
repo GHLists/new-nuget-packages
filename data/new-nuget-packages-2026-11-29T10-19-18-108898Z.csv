@@ -1,0 +1,10 @@
+created_at,package,version,authors,description
+2026-11-29T09:26:34.837Z,InkCanvas.PPTAgent.Contracts,0.1.0,InkCanvasForClass-net462 Devs,Shared protocol types for the InkCanvas PowerPoint Agent and Linkage Core.
+2026-11-29T09:26:37.797Z,InkCanvas.Linkage.Core,0.1.0,InkCanvasForClass-net462 Devs,Wrapper for PowerPoint and WPS.
+2026-11-29T09:29:11.527Z,Rider.Cli,2.2.0,ChiranYun,Rider 本机联调 CLI 与网页。
+2026-11-29T09:35:17.42Z,Twodogs.OptiLib,0.0.1,Twodogs,"Clean, resilient, bilingually documented foundation library mod for Slay the Spire 2 built on BaseLib."
+2026-11-29T09:40:23.94Z,HanumanInstitute.MvvmDialogs.Generators,3.0.0-beta1,Etienne Charland,Generate compile-time view mappings for MVVM Dialogs.
+2026-11-29T09:40:31.21Z,HanumanInstitute.MvvmDialogs.Maui,3.0.0-beta1,Etienne Charland,Navigate views and show framework dialogs from MAUI view models.
+2026-11-29T09:40:37.4Z,HanumanInstitute.MvvmDialogs.Maui.Toolkit,3.0.0-beta1,Etienne Charland,Present CommunityToolkit.Maui popups through the MAUI dialog service.
+2026-11-29T09:40:39.633Z,HanumanInstitute.MvvmDialogs.Uno,3.0.0-beta1,Etienne Charland,Navigate views and show framework dialogs from Uno Platform view models.
+2026-11-29T09:40:42.717Z,HanumanInstitute.MvvmDialogs.WinUI,3.0.0-beta1,Etienne Charland,"Navigate pages, show content dialogs, and file and folder pickers from WinUI 3 view models."
