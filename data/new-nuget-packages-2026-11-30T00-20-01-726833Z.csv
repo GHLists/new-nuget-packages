@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2026-11-29T23:21:43.753Z,ScipSharp.Indexer.Cap,26.11.8721,SCIP Maintainers,"Native C# SCIP indexer for SAP CAP CDS (CDL, CSN)."
+2026-11-29T23:22:25.9Z,ScipSharp.Indexer.Ui5,26.11.8721,SCIP Maintainers,"Native C# SCIP indexer for SAP UI5 / Fiori (XML views, manifest.json, OData EDMX and annotations)."
+2026-11-29T23:33:42.763Z,Neemle.JsonLite,0.1.0,Neemle,"A source generator that writes a System.Text.Json reader and writer for each of your types at build time, with the small runtime the generated code calls: JsonCodec, an immutable JSON value of any shape (JsonLiteValue) and model attributes of its own. NativeAOT-friendly: no reflection and no serial…"
+2026-11-29T23:43:20.333Z,Adinet.Mapping,0.1.0,Adinet.Mapping contributors,Independent object mapper with a source-compatible subset of the AutoMapper 14 API.
+2026-11-29T23:47:03.14Z,Flax,2026.11.29,Alexander Lindsay,"A UI layout library for FSharp, based on the Clay library for C. Allows for the creation of a Element tree that is then turned into a list of render commands."
+2026-11-29T23:48:32.86Z,Linen,2026.11.29,Alexander Lindsay,Combines Flax with Elmish in a nice package to make it easy to use them both with various graphics libraries and/or game engines.
+2026-11-29T23:48:44.397Z,Flax.Renderers.Monogame,2026.11.29,Alexander Lindsay,A flax renderer for Monogame
+2026-11-29T23:49:04.347Z,Flax.Renderers.Raylib,2026.11.29,Alexander Lindsay,A flax renderer for Raylib
+2026-11-29T23:53:12.663Z,Flax.Renderers.Brutal,2026.11.29,Alexander Lindsay,A flax renderer for BRUTAL
+2026-11-30T00:05:18.75Z,FindUnusedMembers,1.0.0,Kirill Osenkov,"Lists types and members of an assembly that are not reachable from a set of consumer assemblies. Reads IL, metadata and compiled XAML (BAML)."

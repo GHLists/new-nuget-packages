@@ -12,30 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 23:19 UTC
+## Latest list — 2026-11-30 00:20 UTC
 
-New packages created between 2026-11-29 22:20 UTC and 2026-11-29 23:19 UTC.
+New packages created between 2026-11-29 23:19 UTC and 2026-11-30 00:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-11-29T23-19-44-826885Z.csv)
+[Full CSV](data/new-nuget-packages-2026-11-30T00-20-01-726833Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-11-29 22:36:10 | [EigenScope.Sdk](https://www.nuget.org/packages/EigenScope.Sdk) | 0.2.19 | Aikhomu L F Okoedion,Guardian… | Fail-closed .NET 8 enterprise client for EigenScope OrthoCore Internal (/v1/dec… |
-| 2026-11-29 22:37:20 | [EigenScope.SemanticKernel](https://www.nuget.org/packages/EigenScope.SemanticKernel) | 0.2.19 | Aikhomu L F Okoedion,Guardian… | Fail-closed .NET 8 two-axis (SIR + instruction-intent) RAG retrieval filter for… |
-| 2026-11-29 22:42:18 | [Bardiya.Map](https://www.nuget.org/packages/Bardiya.Map) | 0.1.0 | Bardiya Map | Official Bardiya Map SDK for .NET: Places, Geocoding, Directions, Matrix, Track… |
-| 2026-11-29 22:42:28 | [Sufficit.Graphics.WebGpu.Native](https://www.nuget.org/packages/Sufficit.Graphics.WebGpu.Native) | 1.0.46 | Sufficit | Native desktop executor for the Sufficit.Graphics WebGPU renderer: replays the… |
-| 2026-11-29 22:45:06 | [Sufficit.Graphics.Formats.Gltf.Draco](https://www.nuget.org/packages/Sufficit.Graphics.Formats.Gltf.Draco) | 1.0.46 | Sufficit | KHR_draco_mesh_compression decoder for Sufficit.Graphics.Formats.Gltf: a pure C… |
-| 2026-11-29 22:45:08 | [Sufficit.Graphics.Formats.Blender](https://www.nuget.org/packages/Sufficit.Graphics.Formats.Blender) | 1.0.46 | Sufficit | Offline FBX and USD (usd, usda, usdc, usdz) import for Sufficit.Graphics: runs… |
-| 2026-11-29 22:50:34 | [Dashkora.AspNetCore](https://www.nuget.org/packages/Dashkora.AspNetCore) | 0.0.1-beta | Dashkora | Dashkora ASP.NET Core components: HTTP endpoints (app.MapDashkora), designer an… |
-| 2026-11-29 22:52:51 | [Dashkora.Core](https://www.nuget.org/packages/Dashkora.Core) | 0.0.1-beta | Dashkora | Dashkora reporting engine: report definition models, query compilers, element t… |
-| 2026-11-29 22:53:06 | [BehaviorLock.StackExchangeRedis](https://www.nuget.org/packages/BehaviorLock.StackExchangeRedis) | 0.3.0 | Vadim Albarov | BehaviorLock for StackExchange.Redis. Records the Redis commands and key shapes… |
-| 2026-11-29 22:53:17 | [BehaviorLock.Tool](https://www.nuget.org/packages/BehaviorLock.Tool) | 0.3.0 | Vadim Albarov | Command line tool for BehaviorLock profiles. Turns the outbound calls of a prof… |
-| 2026-11-29 22:53:40 | [Dashkora.PostgreSql](https://www.nuget.org/packages/Dashkora.PostgreSql) | 0.0.1-beta | Dashkora | Dashkora PostgreSQL provider: SQL dialect, read-only query executor (Npgsql) an… |
-| 2026-11-29 22:53:49 | [Dashkora.SqlServer](https://www.nuget.org/packages/Dashkora.SqlServer) | 0.0.1-beta | Dashkora | Dashkora SQL Server provider: SQL dialect, read-only query executor (Microsoft.… |
-| 2026-11-29 22:58:40 | [F4Forge.Net](https://www.nuget.org/packages/F4Forge.Net) | 0.4.1 | F4Forge contributors | Managed SDK for writing C# Fallout 4 plugins for the F4Forge F4SE host. |
-| 2026-11-29 23:07:44 | [Terminal.Gui.Elminal](https://www.nuget.org/packages/Terminal.Gui.Elminal) | 3.0.0 | Amine Mejaouel | An Elmish wrapper around Terminal.Gui with a typed, Feliz-style view DSL and re… |
-| 2026-11-29 23:09:22 | [akilin.Utils.Bootstrap](https://www.nuget.org/packages/akilin.Utils.Bootstrap) | 14.0.0 | akilin | Package Description |
-| 2026-11-29 23:09:25 | [akilin.Utils.Testing](https://www.nuget.org/packages/akilin.Utils.Testing) | 14.0.0 | akilin | Package Description |
+| 2026-11-29 23:21:43 | [ScipSharp.Indexer.Cap](https://www.nuget.org/packages/ScipSharp.Indexer.Cap) | 26.11.8721 | SCIP Maintainers | Native C# SCIP indexer for SAP CAP CDS (CDL, CSN). |
+| 2026-11-29 23:22:25 | [ScipSharp.Indexer.Ui5](https://www.nuget.org/packages/ScipSharp.Indexer.Ui5) | 26.11.8721 | SCIP Maintainers | Native C# SCIP indexer for SAP UI5 / Fiori (XML views, manifest.json, OData EDM… |
+| 2026-11-29 23:33:42 | [Neemle.JsonLite](https://www.nuget.org/packages/Neemle.JsonLite) | 0.1.0 | Neemle | A source generator that writes a System.Text.Json reader and writer for each of… |
+| 2026-11-29 23:43:20 | [Adinet.Mapping](https://www.nuget.org/packages/Adinet.Mapping) | 0.1.0 | Adinet.Mapping contributors | Independent object mapper with a source-compatible subset of the AutoMapper 14… |
+| 2026-11-29 23:47:03 | [Flax](https://www.nuget.org/packages/Flax) | 2026.11.29 | Alexander Lindsay | A UI layout library for FSharp, based on the Clay library for C. Allows for the… |
+| 2026-11-29 23:48:32 | [Linen](https://www.nuget.org/packages/Linen) | 2026.11.29 | Alexander Lindsay | Combines Flax with Elmish in a nice package to make it easy to use them both wi… |
+| 2026-11-29 23:48:44 | [Flax.Renderers.Monogame](https://www.nuget.org/packages/Flax.Renderers.Monogame) | 2026.11.29 | Alexander Lindsay | A flax renderer for Monogame |
+| 2026-11-29 23:49:04 | [Flax.Renderers.Raylib](https://www.nuget.org/packages/Flax.Renderers.Raylib) | 2026.11.29 | Alexander Lindsay | A flax renderer for Raylib |
+| 2026-11-29 23:53:12 | [Flax.Renderers.Brutal](https://www.nuget.org/packages/Flax.Renderers.Brutal) | 2026.11.29 | Alexander Lindsay | A flax renderer for BRUTAL |
+| 2026-11-30 00:05:18 | [FindUnusedMembers](https://www.nuget.org/packages/FindUnusedMembers) | 1.0.0 | Kirill Osenkov | Lists types and members of an assembly that are not reachable from a set of con… |
 
 ## Data source
 
