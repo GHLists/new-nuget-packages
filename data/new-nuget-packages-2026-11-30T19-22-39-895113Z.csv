@@ -1,0 +1,29 @@
+created_at,package,version,authors,description
+2026-11-30T18:19:47.877Z,Dowel,0.1.0,futurenanigans,"Source-generated EF Core repositories. A class lists the storage actions it offers, and the projection and the writes are written and checked at compile time."
+2026-11-30T18:20:11.13Z,AlibabaCloud.SDK.QwenCreate20261120,1.0.0,Alibaba Cloud,Alibaba Cloud QwenCreate (20261120) SDK Library for .NET
+2026-11-30T18:20:16.43Z,AlibabaCloud.SDK.Waf-openapi20170930,1.0.0,Alibaba Cloud,Alibaba Cloud waf-openapi (20170930) SDK Library for .NET
+2026-11-30T18:21:13.02Z,Znak.Wpf,0.1.1,Ruan Melo,"SF Symbols for WPF: 4491 symbols as frozen Geometry, a SymbolIcon that sizes like text, and XAML markup extensions."
+2026-11-30T18:22:03.007Z,2dog.browser-wasm.debug.net11,4.8.0.225,Moritz Voss,Godot web-net11 debug static library and browser glue for net11.
+2026-11-30T18:22:06.917Z,2dog.browser-wasm.debug.net11.double,4.8.0.225,Moritz Voss,Godot web-net11 debug static library and browser glue for net11.
+2026-11-30T18:22:13.03Z,2dog.browser-wasm.threads.release.net10.double,4.8.0.225,Moritz Voss,Godot web-threads release static library and browser glue for net10.
+2026-11-30T18:22:16.87Z,Infokom.SVG.NET,10.0.0,Redjan Shabani,A .NET library for creating and serializing SVG documents.
+2026-11-30T18:23:48.62Z,2dog.browser-wasm.threads.debug.double,4.8.0.225,Moritz Voss,Godot browser WebAssembly debug package. Restores native libraries for the host framework.
+2026-11-30T18:27:56.477Z,2dog.browser-wasm.threads.release.net11.double,4.8.0.225,Moritz Voss,Godot web-threads-net11 release static library and browser glue for net11.
+2026-11-30T18:28:32.18Z,2dog.browser-wasm.debug.net10,4.8.0.225,Moritz Voss,Godot web debug static library and browser glue for net10.
+2026-11-30T18:29:27.99Z,2dog.browser-wasm.release.net11,4.8.0.225,Moritz Voss,Godot web-net11 release static library and browser glue for net11.
+2026-11-30T18:29:31.19Z,2dog.browser-wasm.debug.net10.double,4.8.0.225,Moritz Voss,Godot web debug static library and browser glue for net10.
+2026-11-30T18:29:44.273Z,2dog.browser-wasm.threads.debug,4.8.0.225,Moritz Voss,Godot browser WebAssembly debug package. Restores native libraries for the host framework.
+2026-11-30T18:29:50.3Z,2dog.browser-wasm.threads.debug.net10,4.8.0.225,Moritz Voss,Godot web-threads debug static library and browser glue for net10.
+2026-11-30T18:30:23.087Z,2dog.browser-wasm.threads,4.8.0.225,Moritz Voss,Godot browser WebAssembly package. Restores native libraries for the host framework.
+2026-11-30T18:35:52.377Z,NiceShell.UserPathVariable.Cli,2026.111.130.2-cli-…,NiceShell.UserPathVariable.Cli,Package Description
+2026-11-30T18:37:00.55Z,Odradek.WpfStyles,0.3.0,Timbuhtuk,"Reusable Odradek WPF themes, controls, typography and motion for .NET 8 applications. Compatible with the Tessera.WpfStyles assembly and API."
+2026-11-30T18:41:01.787Z,2dog.browser-wasm.threads.debug.net11.double,4.8.0.225,Moritz Voss,Godot web-threads-net11 debug static library and browser glue for net11.
+2026-11-30T18:42:14.39Z,2dog.browser-wasm.threads.debug.net11,4.8.0.225,Moritz Voss,Godot web-threads-net11 debug static library and browser glue for net11.
+2026-11-30T18:47:44.013Z,Majorsilence.CrystalCmd.Storage,2.0.15,Majorsilence,"File stores for CrystalCmd's v2 reports: a local or shared directory, any S3-compatible object store (raw SigV4 over HttpClient, no SDK), and SFTP. The same provider code is kept in the Fileupload repository; changes to one belong in the other."
+2026-11-30T18:47:48.577Z,Majorsilence.CrystalCmd.WorkQueues,2.0.15,Majorsilence,"The CrystalCmd work queue (SQL Server, PostgreSQL or SQLite) and the loop a rendering worker runs on it."
+2026-11-30T18:49:03.59Z,OpRail.Sdk,0.1.0,OpRail,Typed client for the OpRail Telcoin REST v1 API.
+2026-11-30T18:49:45.757Z,Ferrous.AspNetCore,2.2.0,Brad Westness,ASP.NET Core Minimal API integrations for Ferrous: Result/Option to RFC 7807 ProblemDetails IResult mapping and automatic endpoint filter unwrapping.
+2026-11-30T18:49:49.36Z,Ferrous.EntityFrameworkCore,2.2.0,Brad Westness,"Entity Framework Core integrations for Ferrous: ValueConverters for NonEmptyString, NonZero<T>, and [Newtype] structs, plus Result/Option-returning async query helpers."
+2026-11-30T19:01:59.69Z,EpicMorg.VGUI.Avalonia,0.1.0,EpicMorg,"Valve VGUI-style theme for Avalonia: GoldSrc / Steam-era look for stock controls, a VGUI window frame, and a loader for VGUI scheme .res files."
+2026-11-30T19:06:14.747Z,Muzzle.Templates,1.2.1,Mr. Squirrely,"Project templates for Muzzle, the cozy pastel design system for WPF. ""dotnet new muzzle-wpf"" creates an app with the theme merged, a MuzzleWindow, and theme and accent switching wired up."
+2026-11-30T19:07:35.88Z,AbpNotify.Guard,0.12.0,AbpGuard contributors,"AbpNotify.Guard: AbpGuard's mail (sign-up, password reset, codes, alerts) through AbpNotify's outbox, to email and the person's other channels, with Guard's texts as templates in English and Arabic. A link or a code is a secret: sent once, never kept or tried again. Declares the message log in Guar…"
