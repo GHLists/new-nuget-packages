@@ -1,0 +1,8 @@
+created_at,package,version,authors,description
+2026-11-30T15:25:59.107Z,FreakyKit.Forge.Templates,1.5.3-pre,FreakyAli,"dotnet new templates for Forge, the compile-time object mapper. `dotnet new forge-mapper` scaffolds a [Forge] mapper class."
+2026-11-30T15:35:30.627Z,CrissCross.Plot.Core,6.0.0,Chris Pulman,"CrissCross Plot is a free and open-source plotting library for .NET. This package can be used to create static plots, and user controls for displaying plots interactively are available as separate NuGet packages."
+2026-11-30T15:43:02.44Z,Pondhawk.One.Sdk,4.4.0,Pond Hawk Technologies Inc.,"Pondhawk One SDK: builds and missions in the repository bucket, deploying, rollback, fleet status, the deploy lease and session keys"
+2026-11-30T15:46:39.137Z,Ferrous.Templates,1.7.3,Ferrous.Templates,"dotnet new templates pre-wired with Ferrous, Central Package Management, lockfiles, NativeAOT readiness, and FerrousPedantic strict safety."
+2026-11-30T15:46:40.633Z,Ferrous.Testing,1.7.3,Brad Westness,"Rust-grade testing utilities for .NET: in-memory compile-fail assertions (CompileAssert, like Rust's trybuild), framework-agnostic Result/Option assertions, and zero-allocation assertions (AllocAssert)."
+2026-11-30T15:48:28.17Z,DotNetDiag.HealthChecks.KurrentDB,11.0.3,Xabaril Contributors,"HealthChecks.KurrentDB is the health check package for KurrentDB, using the gRPC client."
+2026-11-30T15:58:25.37Z,SharpOra,0.1.0,SharpOra contributors,"Fully managed thin ADO.NET driver for Oracle Database. Speaks the Oracle Net (TNS/TTC) protocol directly: no Oracle Client, no native libraries."

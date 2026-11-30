@@ -12,24 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 15:22 UTC
+## Latest list — 2026-11-30 16:18 UTC
 
-New packages created between 2026-11-30 14:21 UTC and 2026-11-30 15:22 UTC.
+New packages created between 2026-11-30 15:22 UTC and 2026-11-30 16:18 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-11-30T15-22-13-016661Z.csv)
+[Full CSV](data/new-nuget-packages-2026-11-30T16-18-48-65332Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-11-30 14:27:00 | [Csag.Extensions.DataSeeding.Abstractions](https://www.nuget.org/packages/Csag.Extensions.DataSeeding.Abstractions) | 3.0.0 | collana solutions AG | The contracts of Csag.Extensions.DataSeeding: the ISeed and ISeeder interfaces… |
-| 2026-11-30 14:30:36 | [MkvBlockCipher](https://www.nuget.org/packages/MkvBlockCipher) | 0.0.0 | MkvBlockCipher | Unofficial, unaudited .NET implementation of the MKV block cipher: single-block… |
-| 2026-11-30 14:38:52 | [Sunmeat.Lens](https://www.nuget.org/packages/Sunmeat.Lens) | 1.0.0 | Олександр Загоруйко | See beyond the code. Inspect .NET types, objects and assemblies, generate UML a… |
-| 2026-11-30 14:39:32 | [Sunmeat.Lens.Raster](https://www.nuget.org/packages/Sunmeat.Lens.Raster) | 1.0.0 | Олександр Загоруйко | High-resolution PNG and JPEG export for Sunmeat.Lens diagrams, with the same la… |
-| 2026-11-30 14:40:13 | [Sunmeat.Lens.Roslyn](https://www.nuget.org/packages/Sunmeat.Lens.Roslyn) | 1.0.0 | Олександр Загоруйко | Optional Roslyn-based C# source, project and solution analysis for Sunmeat.Lens. |
-| 2026-11-30 14:42:54 | [Bluehands.StructuralDiff](https://www.nuget.org/packages/Bluehands.StructuralDiff) | 1.0.0 | Implemented with 💙 by bluehan… | Source-generated structural comparisons with typed property paths for immutable… |
-| 2026-11-30 14:58:50 | [MoreFortniteReplayDecompression.OozSharp](https://www.nuget.org/packages/MoreFortniteReplayDecompression.OozSharp) | 3.0.0 | SL-x-TnT, Shiqan, Cristiano31… | Optional managed Oodle (Kraken) decompressor for MoreFortniteReplayDecompressio… |
-| 2026-11-30 14:59:31 | [DominiqueBoerner.Meerkat.Abstractions](https://www.nuget.org/packages/DominiqueBoerner.Meerkat.Abstractions) | 1.3.0 | Dominique Börner | The contracts a Meerkat widget implements, and the theme of the shell. Referenc… |
-| 2026-11-30 14:59:33 | [DominiqueBoerner.Meerkat.Ssh](https://www.nuget.org/packages/DominiqueBoerner.Meerkat.Ssh) | 1.3.0 | Dominique Börner | SSH access and the shared list of machines for Meerkat widgets that reach other… |
-| 2026-11-30 15:08:48 | [Indice.Scalefin.KybModule](https://www.nuget.org/packages/Indice.Scalefin.KybModule) | 2.41.0 | Indice Platform | Package Description |
+| 2026-11-30 15:25:59 | [FreakyKit.Forge.Templates](https://www.nuget.org/packages/FreakyKit.Forge.Templates) | 1.5.3-pre | FreakyAli | dotnet new templates for Forge, the compile-time object mapper. `dotnet new for… |
+| 2026-11-30 15:35:30 | [CrissCross.Plot.Core](https://www.nuget.org/packages/CrissCross.Plot.Core) | 6.0.0 | Chris Pulman | CrissCross Plot is a free and open-source plotting library for .NET. This packa… |
+| 2026-11-30 15:43:02 | [Pondhawk.One.Sdk](https://www.nuget.org/packages/Pondhawk.One.Sdk) | 4.4.0 | Pond Hawk Technologies Inc. | Pondhawk One SDK: builds and missions in the repository bucket, deploying, roll… |
+| 2026-11-30 15:46:39 | [Ferrous.Templates](https://www.nuget.org/packages/Ferrous.Templates) | 1.7.3 | Ferrous.Templates | dotnet new templates pre-wired with Ferrous, Central Package Management, lockfi… |
+| 2026-11-30 15:46:40 | [Ferrous.Testing](https://www.nuget.org/packages/Ferrous.Testing) | 1.7.3 | Brad Westness | Rust-grade testing utilities for .NET: in-memory compile-fail assertions (Compi… |
+| 2026-11-30 15:48:28 | [DotNetDiag.HealthChecks.KurrentDB](https://www.nuget.org/packages/DotNetDiag.HealthChecks.KurrentDB) | 11.0.3 | Xabaril Contributors | HealthChecks.KurrentDB is the health check package for KurrentDB, using the gRP… |
+| 2026-11-30 15:58:25 | [SharpOra](https://www.nuget.org/packages/SharpOra) | 0.1.0 | SharpOra contributors | Fully managed thin ADO.NET driver for Oracle Database. Speaks the Oracle Net (T… |
 
 ## Data source
 
