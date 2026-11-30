@@ -12,38 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 14:21 UTC
+## Latest list — 2026-11-30 15:22 UTC
 
-New packages created between 2026-11-30 13:21 UTC and 2026-11-30 14:21 UTC.
+New packages created between 2026-11-30 14:21 UTC and 2026-11-30 15:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-11-30T14-21-15-423374Z.csv)
+[Full CSV](data/new-nuget-packages-2026-11-30T15-22-13-016661Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-11-30 13:22:53 | [Sunmeat.Forge](https://www.nuget.org/packages/Sunmeat.Forge) | 1.0.0 | Олександр Загоруйко | Forge your data. Fuel your ideas. Reproducible synthetic data and type-driven f… |
-| 2026-11-30 13:25:09 | [VirtoCommerce.MarketplaceReturn.Data.MySql](https://www.nuget.org/packages/VirtoCommerce.MarketplaceReturn.Data.MySql) | 3.1000.0 | VirtoCommerce.MarketplaceRetu… | Package Description |
-| 2026-11-30 13:25:13 | [VirtoCommerce.MarketplaceReturn.Core](https://www.nuget.org/packages/VirtoCommerce.MarketplaceReturn.Core) | 3.1000.0 | VirtoCommerce.MarketplaceRetu… | Package Description |
-| 2026-11-30 13:25:17 | [VirtoCommerce.MarketplaceReturn.Data](https://www.nuget.org/packages/VirtoCommerce.MarketplaceReturn.Data) | 3.1000.0 | VirtoCommerce.MarketplaceRetu… | Package Description |
-| 2026-11-30 13:25:25 | [VirtoCommerce.MarketplaceReturn.Data.SqlServer](https://www.nuget.org/packages/VirtoCommerce.MarketplaceReturn.Data.SqlServer) | 3.1000.0 | VirtoCommerce.MarketplaceRetu… | Package Description |
-| 2026-11-30 13:25:29 | [VirtoCommerce.MarketplaceReturn.Data.PostgreSql](https://www.nuget.org/packages/VirtoCommerce.MarketplaceReturn.Data.PostgreSql) | 3.1000.0 | VirtoCommerce.MarketplaceRetu… | Package Description |
-| 2026-11-30 13:27:47 | [BashChelik](https://www.nuget.org/packages/BashChelik) | 3.0.0 | neman | Reads Serbian identity cards, foreigner identity cards and residence permits fr… |
-| 2026-11-30 13:30:36 | [BigLog.Localization.Translate](https://www.nuget.org/packages/BigLog.Localization.Translate) | 1.0.0 | BigLog.me | A few interfaces and realization for the popular translation APIs: Google, Micr… |
-| 2026-11-30 13:34:28 | [WestyxNexus](https://www.nuget.org/packages/WestyxNexus) | 0.22.3 | Westyx | Official .NET SDK for the Westyx Nexus secrets, configs, and feature flags plat… |
-| 2026-11-30 13:34:33 | [WestyxNexus.Extensions.Configuration](https://www.nuget.org/packages/WestyxNexus.Extensions.Configuration) | 0.22.3 | Westyx | IConfiguration provider for Westyx Nexus - exposes Nexus configs through IConfi… |
-| 2026-11-30 13:34:37 | [WestyxNexus.Extensions.DependencyInjection](https://www.nuget.org/packages/WestyxNexus.Extensions.DependencyInjection) | 0.22.3 | Westyx | Hosting integration for Westyx Nexus: AddWestyxNexus() wires the client through… |
-| 2026-11-30 13:34:44 | [WestyxNexus.FeatureManagement](https://www.nuget.org/packages/WestyxNexus.FeatureManagement) | 0.22.3 | Westyx | Microsoft.FeatureManagement provider for Westyx Nexus - serves Nexus feature fl… |
-| 2026-11-30 13:34:49 | [WestyxNexus.OpenFeature](https://www.nuget.org/packages/WestyxNexus.OpenFeature) | 0.22.3 | Westyx | OpenFeature provider for Westyx Nexus (.NET). |
-| 2026-11-30 13:34:53 | [WestyxNexus.Wif.Aws](https://www.nuget.org/packages/WestyxNexus.Wif.Aws) | 0.22.3 | Westyx | aws_iam workload-identity credential source for the Westyx Nexus .NET SDK. Sign… |
-| 2026-11-30 13:35:16 | [TiaLink.Mcp](https://www.nuget.org/packages/TiaLink.Mcp) | 0.1.1 | hubwiz.com | stdio to Streamable HTTP bridge for TiaLink, the TIA Portal MCP gateway by hubw… |
-| 2026-11-30 13:40:46 | [Nxa.Avalonia.Cli](https://www.nuget.org/packages/Nxa.Avalonia.Cli) | 0.1.0 | NxaLab | CLI for creating and managing Nxa Avalonia projects. |
-| 2026-11-30 13:41:15 | [BlazorFeatures.Tools.Operations.EntityFrameworkCore](https://www.nuget.org/packages/BlazorFeatures.Tools.Operations.EntityFrameworkCore) | 1.0.0 | Federico Mangini | Entity Framework Core persistence for BlazorFeatures durable operations. |
-| 2026-11-30 13:41:17 | [BlazorFeatures.Tools.Operations.Hangfire](https://www.nuget.org/packages/BlazorFeatures.Tools.Operations.Hangfire) | 1.0.0 | Federico Mangini | Hangfire scheduler adapter for BlazorFeatures durable operations. |
-| 2026-11-30 13:41:19 | [BlazorFeatures.Tools.Hangfire](https://www.nuget.org/packages/BlazorFeatures.Tools.Hangfire) | 1.0.0 | Federico Mangini | Reusable Hangfire execution context and filters for BlazorFeatures applications. |
-| 2026-11-30 13:45:45 | [ReactiveUI.AspNetCore.SignalR.Client.Rx](https://www.nuget.org/packages/ReactiveUI.AspNetCore.SignalR.Client.Rx) | 2.1.0 | ReactiveUI and Contributors | An extension of the Microsoft.AspNetCore.SignalR.Client library that exposes hu… |
-| 2026-11-30 13:45:46 | [ReactiveUI.AspNetCore.SignalR.Client.Rx.Reactive](https://www.nuget.org/packages/ReactiveUI.AspNetCore.SignalR.Client.Rx.Reactive) | 2.1.0 | ReactiveUI and Contributors | An extension of the Microsoft.AspNetCore.SignalR.Client library that exposes hu… |
-| 2026-11-30 13:58:52 | [Darp.CodeEditor.CSharpScript](https://www.nuget.org/packages/Darp.CodeEditor.CSharpScript) | 0.3.0 | rosslight GmbH | C# scripts in Darp.CodeEditor: a host-defined script environment, the C# langua… |
-| 2026-11-30 13:59:17 | [Darp.CodeEditor.CSharpScript.Runner](https://www.nuget.org/packages/Darp.CodeEditor.CSharpScript.Runner) | 0.3.0 | rosslight GmbH | Runs compiled C# scripts in sessions: separate processes with a typed bridge be… |
-| 2026-11-30 14:06:01 | [Formfeed](https://www.nuget.org/packages/Formfeed) | 0.3.34 | Formfeed | .NET client for the Formfeed API: PDFs and images from templates, HTML, URLs or… |
+| 2026-11-30 14:27:00 | [Csag.Extensions.DataSeeding.Abstractions](https://www.nuget.org/packages/Csag.Extensions.DataSeeding.Abstractions) | 3.0.0 | collana solutions AG | The contracts of Csag.Extensions.DataSeeding: the ISeed and ISeeder interfaces… |
+| 2026-11-30 14:30:36 | [MkvBlockCipher](https://www.nuget.org/packages/MkvBlockCipher) | 0.0.0 | MkvBlockCipher | Unofficial, unaudited .NET implementation of the MKV block cipher: single-block… |
+| 2026-11-30 14:38:52 | [Sunmeat.Lens](https://www.nuget.org/packages/Sunmeat.Lens) | 1.0.0 | Олександр Загоруйко | See beyond the code. Inspect .NET types, objects and assemblies, generate UML a… |
+| 2026-11-30 14:39:32 | [Sunmeat.Lens.Raster](https://www.nuget.org/packages/Sunmeat.Lens.Raster) | 1.0.0 | Олександр Загоруйко | High-resolution PNG and JPEG export for Sunmeat.Lens diagrams, with the same la… |
+| 2026-11-30 14:40:13 | [Sunmeat.Lens.Roslyn](https://www.nuget.org/packages/Sunmeat.Lens.Roslyn) | 1.0.0 | Олександр Загоруйко | Optional Roslyn-based C# source, project and solution analysis for Sunmeat.Lens. |
+| 2026-11-30 14:42:54 | [Bluehands.StructuralDiff](https://www.nuget.org/packages/Bluehands.StructuralDiff) | 1.0.0 | Implemented with 💙 by bluehan… | Source-generated structural comparisons with typed property paths for immutable… |
+| 2026-11-30 14:58:50 | [MoreFortniteReplayDecompression.OozSharp](https://www.nuget.org/packages/MoreFortniteReplayDecompression.OozSharp) | 3.0.0 | SL-x-TnT, Shiqan, Cristiano31… | Optional managed Oodle (Kraken) decompressor for MoreFortniteReplayDecompressio… |
+| 2026-11-30 14:59:31 | [DominiqueBoerner.Meerkat.Abstractions](https://www.nuget.org/packages/DominiqueBoerner.Meerkat.Abstractions) | 1.3.0 | Dominique Börner | The contracts a Meerkat widget implements, and the theme of the shell. Referenc… |
+| 2026-11-30 14:59:33 | [DominiqueBoerner.Meerkat.Ssh](https://www.nuget.org/packages/DominiqueBoerner.Meerkat.Ssh) | 1.3.0 | Dominique Börner | SSH access and the shared list of machines for Meerkat widgets that reach other… |
+| 2026-11-30 15:08:48 | [Indice.Scalefin.KybModule](https://www.nuget.org/packages/Indice.Scalefin.KybModule) | 2.41.0 | Indice Platform | Package Description |
 
 ## Data source
 

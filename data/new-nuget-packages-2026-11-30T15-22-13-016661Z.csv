@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2026-11-30T14:27:00.68Z,Csag.Extensions.DataSeeding.Abstractions,3.0.0,collana solutions AG,The contracts of Csag.Extensions.DataSeeding: the ISeed and ISeeder interfaces and the DependsOn attribute. Reference this package in a project that only defines seeds. The Csag.Extensions.DataSeeding package runs them.
+2026-11-30T14:30:36.907Z,MkvBlockCipher,0.0.0,MkvBlockCipher,"Unofficial, unaudited .NET implementation of the MKV block cipher: single-block, CBC (PKCS#7, unpadded or ciphertext stealing), CTR and authenticated CTR with HMAC-SHA256 on 128-bit and 256-bit blocks; GCM (SP 800-38D) with segmented streams, CCM (SP 800-38C), MKV key wrap (KW, KWP) and XTS sector…"
+2026-11-30T14:38:52.47Z,Sunmeat.Lens,1.0.0,Олександр Загоруйко,"See beyond the code. Inspect .NET types, objects and assemblies, generate UML and explore architecture offline."
+2026-11-30T14:39:32.41Z,Sunmeat.Lens.Raster,1.0.0,Олександр Загоруйко,"High-resolution PNG and JPEG export for Sunmeat.Lens diagrams, with the same layout and styles as SVG."
+2026-11-30T14:40:13.85Z,Sunmeat.Lens.Roslyn,1.0.0,Олександр Загоруйко,"Optional Roslyn-based C# source, project and solution analysis for Sunmeat.Lens."
+2026-11-30T14:42:54.193Z,Bluehands.StructuralDiff,1.0.0,Implemented with 💙 by bluehands,Source-generated structural comparisons with typed property paths for immutable .NET models. No event store dependency.
+2026-11-30T14:58:50.033Z,MoreFortniteReplayDecompression.OozSharp,3.0.0,"SL-x-TnT, Shiqan, Cristiano3120","Optional managed Oodle (Kraken) decompressor for MoreFortniteReplayDecompression, for programs that cannot use the native Oodle library. GPL-3.0: programs that ship it must follow the GPL."
+2026-11-30T14:59:31.92Z,DominiqueBoerner.Meerkat.Abstractions,1.3.0,Dominique Börner,"The contracts a Meerkat widget implements, and the theme of the shell. Reference it to build a widget as a plugin."
+2026-11-30T14:59:33.957Z,DominiqueBoerner.Meerkat.Ssh,1.3.0,Dominique Börner,SSH access and the shared list of machines for Meerkat widgets that reach other computers.
+2026-11-30T15:08:48.217Z,Indice.Scalefin.KybModule,2.41.0,Indice Platform,Package Description
