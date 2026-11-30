@@ -1,0 +1,25 @@
+created_at,package,version,authors,description
+2026-11-30T13:22:53.593Z,Sunmeat.Forge,1.0.0,Олександр Загоруйко,Forge your data. Fuel your ideas. Reproducible synthetic data and type-driven fixture generation for .NET.
+2026-11-30T13:25:09.4Z,VirtoCommerce.MarketplaceReturn.Data.MySql,3.1000.0,VirtoCommerce.MarketplaceReturn.Data.MySql,Package Description
+2026-11-30T13:25:13.853Z,VirtoCommerce.MarketplaceReturn.Core,3.1000.0,VirtoCommerce.MarketplaceReturn.Core,Package Description
+2026-11-30T13:25:17.967Z,VirtoCommerce.MarketplaceReturn.Data,3.1000.0,VirtoCommerce.MarketplaceReturn.Data,Package Description
+2026-11-30T13:25:25.163Z,VirtoCommerce.MarketplaceReturn.Data.SqlServer,3.1000.0,VirtoCommerce.MarketplaceReturn.Data.SqlServer,Package Description
+2026-11-30T13:25:29.817Z,VirtoCommerce.MarketplaceReturn.Data.PostgreSql,3.1000.0,VirtoCommerce.MarketplaceReturn.Data.PostgreSql,Package Description
+2026-11-30T13:27:47.08Z,BashChelik,3.0.0,neman,"Reads Serbian identity cards, foreigner identity cards and residence permits from their chip through a PC/SC card reader, without the Ministry of Interior's CelikAPI. Built for Windows, Linux and macOS; reading a card has been tried on Windows and on Ubuntu under WSL 2."
+2026-11-30T13:30:36.713Z,BigLog.Localization.Translate,1.0.0,BigLog.me,"A few interfaces and realization for the popular translation APIs: Google, Microsoft and DeepL. Connect them to your desktop or web-application."
+2026-11-30T13:34:28.61Z,WestyxNexus,0.22.3,Westyx,"Official .NET SDK for the Westyx Nexus secrets, configs, and feature flags platform. Core client with no framework integration - see WestyxNexus.Extensions.DependencyInjection for the hosting integration."
+2026-11-30T13:34:33.437Z,WestyxNexus.Extensions.Configuration,0.22.3,Westyx,IConfiguration provider for Westyx Nexus - exposes Nexus configs through IConfiguration so they bind with IOptions<T> and IOptionsMonitor<T>. Secrets are NOT included by default; see WestyxNexus.Extensions.DependencyInjection for the secret binding path.
+2026-11-30T13:34:37.57Z,WestyxNexus.Extensions.DependencyInjection,0.22.3,Westyx,"Hosting integration for Westyx Nexus: AddWestyxNexus() wires the client through IHttpClientFactory and ILoggerFactory, and AddWestyxNexusSecrets<T>() binds secrets to IOptions<T> without placing them in IConfiguration."
+2026-11-30T13:34:44.25Z,WestyxNexus.FeatureManagement,0.22.3,Westyx,"Microsoft.FeatureManagement provider for Westyx Nexus - serves Nexus feature flags to IFeatureManager from the SDK's in-memory cache, with no network call per evaluation."
+2026-11-30T13:34:49.753Z,WestyxNexus.OpenFeature,0.22.3,Westyx,OpenFeature provider for Westyx Nexus (.NET).
+2026-11-30T13:34:53.96Z,WestyxNexus.Wif.Aws,0.22.3,Westyx,"aws_iam workload-identity credential source for the Westyx Nexus .NET SDK. Signs an STS GetCallerIdentity request the Nexus backend replays, for AWS compute that has IAM credentials but no OIDC token (ECS/Fargate, Lambda, plain EC2). Separate from WestyxNexus so only consumers using it carry AWSSDK…"
+2026-11-30T13:35:16.037Z,TiaLink.Mcp,0.1.1,hubwiz.com,"stdio to Streamable HTTP bridge for TiaLink, the TIA Portal MCP gateway by hubwiz.com."
+2026-11-30T13:40:46.93Z,Nxa.Avalonia.Cli,0.1.0,NxaLab,CLI for creating and managing Nxa Avalonia projects.
+2026-11-30T13:41:15.55Z,BlazorFeatures.Tools.Operations.EntityFrameworkCore,1.0.0,Federico Mangini,Entity Framework Core persistence for BlazorFeatures durable operations.
+2026-11-30T13:41:17.707Z,BlazorFeatures.Tools.Operations.Hangfire,1.0.0,Federico Mangini,Hangfire scheduler adapter for BlazorFeatures durable operations.
+2026-11-30T13:41:19.55Z,BlazorFeatures.Tools.Hangfire,1.0.0,Federico Mangini,Reusable Hangfire execution context and filters for BlazorFeatures applications.
+2026-11-30T13:45:45.73Z,ReactiveUI.AspNetCore.SignalR.Client.Rx,2.1.0,ReactiveUI and Contributors,"An extension of the Microsoft.AspNetCore.SignalR.Client library that exposes hub methods, streams and connection state as observables."
+2026-11-30T13:45:46.92Z,ReactiveUI.AspNetCore.SignalR.Client.Rx.Reactive,2.1.0,ReactiveUI and Contributors,"An extension of the Microsoft.AspNetCore.SignalR.Client library that exposes hub methods, streams and connection state as observables."
+2026-11-30T13:58:52.907Z,Darp.CodeEditor.CSharpScript,0.3.0,rosslight GmbH,"C# scripts in Darp.CodeEditor: a host-defined script environment, the C# language server, and compiling scripts to run them."
+2026-11-30T13:59:17.987Z,Darp.CodeEditor.CSharpScript.Runner,0.3.0,rosslight GmbH,Runs compiled C# scripts in sessions: separate processes with a typed bridge between the app and its scripts.
+2026-11-30T14:06:01.89Z,Formfeed,0.3.34,Formfeed,".NET client for the Formfeed API: PDFs and images from templates, HTML, URLs or Markdown, and tools for existing PDFs."
