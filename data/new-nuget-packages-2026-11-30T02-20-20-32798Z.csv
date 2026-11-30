@@ -1,0 +1,18 @@
+created_at,package,version,authors,description
+2026-11-30T01:27:51.44Z,F4Forge,0.4.2,F4Forge contributors,Managed SDK for writing C# Fallout 4 plugins for the F4Forge F4SE host.
+2026-11-30T01:29:49.487Z,FiscalTributarioBrasil,0.3.1,FiscalTributarioBrasil,Package Description
+2026-11-30T01:48:28.117Z,Ferrous,1.2.0,Brad Westness,"Metapackage bundling all Ferrous runtime libraries, source generators, and Roslyn analyzers."
+2026-11-30T01:48:28.83Z,Ferrous.Annotations,1.2.0,Brad Westness,"Roslyn diagnostic analyzer enforcing [MustUse] on methods, constructors, and types (Rust #[must_use] equivalent)."
+2026-11-30T01:48:29.39Z,Ferrous.CodeFixes,1.2.0,Brad Westness,"Roslyn IDE code fix providers for Ferrous diagnostics (FE0001 explicit discard, FE0301 [ConsumesSelf])."
+2026-11-30T01:48:29.937Z,Ferrous.Core,1.2.0,Brad Westness,"Shared attribute contracts for the Ferrous suite ([MustUse], [DiscriminatedUnion], [Consuming], [ConsumesSelf])."
+2026-11-30T01:48:30.733Z,Ferrous.Guard,1.2.0,Brad Westness,Zero-allocation stack-allocated RAII scope guards for .NET (Rust drop/defer pattern).
+2026-11-30T01:48:34.84Z,Ferrous.Ownership,1.2.0,Brad Westness,Flow-sensitive Roslyn analyzer enforcing Rust-style affine move semantics ([Consuming] and [ConsumesSelf]).
+2026-11-30T01:48:35.453Z,Ferrous.Pedantic,1.2.0,Brad Westness,"Clippy-style pedantic Roslyn analyzers for .NET (FE0400 exhaustive enums, FE0401 unwrap_used, FE0402 panic_in_result_fn, FE0403 capturing ScopeGuard closures, FE0404 uninitialized Result/Union default) plus <FerrousPedantic>true</FerrousPedantic> preset."
+2026-11-30T01:48:36.23Z,Ferrous.Results,1.2.0,Brad Westness,"Allocation-free Result<T, TError> and Option<T> structs inspired by Rust."
+2026-11-30T01:48:37.123Z,Ferrous.States,1.2.0,Brad Westness,Roslyn diagnostic analyzer enforcing linear typestate protocols ([Typestate] and [ConsumesSelf]) alongside Ferrous.Ownership.
+2026-11-30T01:48:38.677Z,Ferrous.Tool,1.2.0,Brad Westness,"The `dotnet fe` CLI tool: expand [DiscriminatedUnion] generated code, visualize [Typestate] graphs as Mermaid diagrams, initialize .editorconfig rules, and audit repositories for Rust-strict .NET hygiene."
+2026-11-30T01:48:39.34Z,Ferrous.Unions,1.2.0,Brad Westness,"Roslyn incremental source generator for zero-boxing discriminated unions with exhaustive Match, structural equality, and automatic .NET 11+ [Union] light-up."
+2026-11-30T01:49:56.32Z,F4Forge.Templates,0.4.2,F4Forge contributors,Project templates for writing C# Fallout 4 plugins for F4Forge.
+2026-11-30T01:52:24.55Z,Gabonet.Hubble.MySql,0.6.0,Gabriel Caraballo,"MySQL and MariaDB storage provider for Gabonet.Hubble: stores HTTP logs, ILogger entries, database queries, attachments, jobs and emails in MySQL without requiring MongoDB."
+2026-11-30T02:05:31.92Z,FunGoo.Metro,0.10.0,Angel D. Munoz,Native Metro design system for Goo and FunGoo.
+2026-11-30T02:07:11.397Z,TensorStack.VisionCpp,0.16.0,sa_ddam213,.NET Wrapper API for vision.cpp and ncnn

@@ -12,25 +12,31 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 01:20 UTC
+## Latest list — 2026-11-30 02:20 UTC
 
-New packages created between 2026-11-30 00:20 UTC and 2026-11-30 01:20 UTC.
+New packages created between 2026-11-30 01:20 UTC and 2026-11-30 02:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-11-30T01-20-15-755972Z.csv)
+[Full CSV](data/new-nuget-packages-2026-11-30T02-20-20-32798Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-11-30 00:23:19 | [TossInvestSharp](https://www.nuget.org/packages/TossInvestSharp) | 0.1.0 | HanJaeJoon | Unofficial .NET client for the Toss Securities (tossinvest) Open API: OAuth tok… |
-| 2026-11-30 00:29:23 | [Sufficit.Graphics.WebGpu.Native.Ktx2](https://www.nuget.org/packages/Sufficit.Graphics.WebGpu.Native.Ktx2) | 1.0.61 | Sufficit | KTX2 / Basis Universal textures (ETC1S and UASTC, BasisLZ and Zstandard superco… |
-| 2026-11-30 00:39:08 | [NetWasm.Microsoft.Extensions.Diagnostics.Abstractions](https://www.nuget.org/packages/NetWasm.Microsoft.Extensions.Diagnostics.Abstractions) | 0.16.0 | Zion Sati | NetWasm port of Microsoft.Extensions.Diagnostics.Abstractions: metrics and trac… |
-| 2026-11-30 00:39:14 | [NetWasm.Microsoft.Extensions.Logging.Configuration](https://www.nuget.org/packages/NetWasm.Microsoft.Extensions.Logging.Configuration) | 0.16.0 | Zion Sati | NetWasm port of Microsoft.Extensions.Logging.Configuration: logging configurati… |
-| 2026-11-30 00:39:15 | [NetWasm.Microsoft.Extensions.Diagnostics](https://www.nuget.org/packages/NetWasm.Microsoft.Extensions.Diagnostics) | 0.16.0 | Zion Sati | NetWasm port of Microsoft.Extensions.Diagnostics: the default meter and activit… |
-| 2026-11-30 00:39:15 | [NetWasm.Microsoft.Extensions.Logging.Debug](https://www.nuget.org/packages/NetWasm.Microsoft.Extensions.Logging.Debug) | 0.16.0 | Zion Sati | NetWasm port of Microsoft.Extensions.Logging.Debug: a logger that writes to Sys… |
-| 2026-11-30 00:39:16 | [NetWasm.Microsoft.Extensions.Hosting.Abstractions](https://www.nuget.org/packages/NetWasm.Microsoft.Extensions.Hosting.Abstractions) | 0.16.0 | Zion Sati | NetWasm port of Microsoft.Extensions.Hosting.Abstractions: hosting and hosted s… |
-| 2026-11-30 00:39:19 | [NetWasm.Microsoft.Extensions.Hosting](https://www.nuget.org/packages/NetWasm.Microsoft.Extensions.Hosting) | 0.16.0 | Zion Sati | NetWasm port of Microsoft.Extensions.Hosting: the generic host and its applicat… |
-| 2026-11-30 00:40:29 | [LANCommander.Community.Launcher.MQTT](https://www.nuget.org/packages/LANCommander.Community.Launcher.MQTT) | 0.2.2 | LANCommander Community contri… | Generic MQTT command and state integration for the LANCommander GUI Launcher, w… |
-| 2026-11-30 00:43:57 | [VL.Skia.Renderer.CrossPlatform](https://www.nuget.org/packages/VL.Skia.Renderer.CrossPlatform) | 0.1.0 | zeos | GPU-accelerated Skia windows and off-screen rendering for vvvv gamma on Windows… |
-| 2026-11-30 00:58:37 | [VL.ImGui.CrossPlatform](https://www.nuget.org/packages/VL.ImGui.CrossPlatform) | 1.90.0.1 | zeos | vvvv's VL.ImGui on macOS arm64 and Linux x64/arm64: native cimgui (Dear ImGui 1… |
+| 2026-11-30 01:27:51 | [F4Forge](https://www.nuget.org/packages/F4Forge) | 0.4.2 | F4Forge contributors | Managed SDK for writing C# Fallout 4 plugins for the F4Forge F4SE host. |
+| 2026-11-30 01:29:49 | [FiscalTributarioBrasil](https://www.nuget.org/packages/FiscalTributarioBrasil) | 0.3.1 | FiscalTributarioBrasil | Package Description |
+| 2026-11-30 01:48:28 | [Ferrous](https://www.nuget.org/packages/Ferrous) | 1.2.0 | Brad Westness | Metapackage bundling all Ferrous runtime libraries, source generators, and Rosl… |
+| 2026-11-30 01:48:28 | [Ferrous.Annotations](https://www.nuget.org/packages/Ferrous.Annotations) | 1.2.0 | Brad Westness | Roslyn diagnostic analyzer enforcing [MustUse] on methods, constructors, and ty… |
+| 2026-11-30 01:48:29 | [Ferrous.CodeFixes](https://www.nuget.org/packages/Ferrous.CodeFixes) | 1.2.0 | Brad Westness | Roslyn IDE code fix providers for Ferrous diagnostics (FE0001 explicit discard,… |
+| 2026-11-30 01:48:29 | [Ferrous.Core](https://www.nuget.org/packages/Ferrous.Core) | 1.2.0 | Brad Westness | Shared attribute contracts for the Ferrous suite ([MustUse], [DiscriminatedUnio… |
+| 2026-11-30 01:48:30 | [Ferrous.Guard](https://www.nuget.org/packages/Ferrous.Guard) | 1.2.0 | Brad Westness | Zero-allocation stack-allocated RAII scope guards for .NET (Rust drop/defer pat… |
+| 2026-11-30 01:48:34 | [Ferrous.Ownership](https://www.nuget.org/packages/Ferrous.Ownership) | 1.2.0 | Brad Westness | Flow-sensitive Roslyn analyzer enforcing Rust-style affine move semantics ([Con… |
+| 2026-11-30 01:48:35 | [Ferrous.Pedantic](https://www.nuget.org/packages/Ferrous.Pedantic) | 1.2.0 | Brad Westness | Clippy-style pedantic Roslyn analyzers for .NET (FE0400 exhaustive enums, FE040… |
+| 2026-11-30 01:48:36 | [Ferrous.Results](https://www.nuget.org/packages/Ferrous.Results) | 1.2.0 | Brad Westness | Allocation-free Result<T, TError> and Option<T> structs inspired by Rust. |
+| 2026-11-30 01:48:37 | [Ferrous.States](https://www.nuget.org/packages/Ferrous.States) | 1.2.0 | Brad Westness | Roslyn diagnostic analyzer enforcing linear typestate protocols ([Typestate] an… |
+| 2026-11-30 01:48:38 | [Ferrous.Tool](https://www.nuget.org/packages/Ferrous.Tool) | 1.2.0 | Brad Westness | The `dotnet fe` CLI tool: expand [DiscriminatedUnion] generated code, visualize… |
+| 2026-11-30 01:48:39 | [Ferrous.Unions](https://www.nuget.org/packages/Ferrous.Unions) | 1.2.0 | Brad Westness | Roslyn incremental source generator for zero-boxing discriminated unions with e… |
+| 2026-11-30 01:49:56 | [F4Forge.Templates](https://www.nuget.org/packages/F4Forge.Templates) | 0.4.2 | F4Forge contributors | Project templates for writing C# Fallout 4 plugins for F4Forge. |
+| 2026-11-30 01:52:24 | [Gabonet.Hubble.MySql](https://www.nuget.org/packages/Gabonet.Hubble.MySql) | 0.6.0 | Gabriel Caraballo | MySQL and MariaDB storage provider for Gabonet.Hubble: stores HTTP logs, ILogge… |
+| 2026-11-30 02:05:31 | [FunGoo.Metro](https://www.nuget.org/packages/FunGoo.Metro) | 0.10.0 | Angel D. Munoz | Native Metro design system for Goo and FunGoo. |
+| 2026-11-30 02:07:11 | [TensorStack.VisionCpp](https://www.nuget.org/packages/TensorStack.VisionCpp) | 0.16.0 | sa_ddam213 | .NET Wrapper API for vision.cpp and ncnn |
 
 ## Data source
 
