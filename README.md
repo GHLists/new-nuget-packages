@@ -12,26 +12,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 17:23 UTC
+## Latest list — 2026-11-30 18:19 UTC
 
-New packages created between 2026-11-30 16:18 UTC and 2026-11-30 17:23 UTC.
+New packages created between 2026-11-30 17:23 UTC and 2026-11-30 18:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-11-30T17-23-07-580667Z.csv)
+[Full CSV](data/new-nuget-packages-2026-11-30T18-19-31-440852Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-11-30 16:22:16 | [PhexToken](https://www.nuget.org/packages/PhexToken) | 1.0.0 | kallioderso | C# BPE Tokenizer for Normal use, File use and Console use |
-| 2026-11-30 16:23:41 | [Honua.Sdk.Coverages](https://www.nuget.org/packages/Honua.Sdk.Coverages) | 5.4.0 | Honua | OGC API Coverages and WCS 2.0 client SDK for Honua Server |
-| 2026-11-30 16:30:46 | [Moonad.Units](https://www.nuget.org/packages/Moonad.Units) | 0.1.0 | William Santos | F#'s units of measure for C#: compile-time, zero-cost unit checking |
-| 2026-11-30 16:31:29 | [TervForge.HtmlRenderer](https://www.nuget.org/packages/TervForge.HtmlRenderer) | 0.11.2 | TervForge | Backend-neutral HTML and CSS layout and display lists for .NET 10. |
-| 2026-11-30 16:32:46 | [HFL.Device.Transfer](https://www.nuget.org/packages/HFL.Device.Transfer) | 1.0.0 | HFL | HFL单片机数据转发类 |
-| 2026-11-30 16:37:19 | [uSync.FolderChecks](https://www.nuget.org/packages/uSync.FolderChecks) | 18.3.4 | Kevin Jump | Offline checks for a uSync folder (merge conflicts, invalid xml, key and alias… |
-| 2026-11-30 16:51:40 | [Paradigm.Enterprise.Templates.WebApi](https://www.nuget.org/packages/Paradigm.Enterprise.Templates.WebApi) | 1.1.2 | Miracle Devs | A layered Paradigm.Enterprise Web API solution with NuGet Central Package Manag… |
-| 2026-11-30 16:56:43 | [ElElIsrael.Domain](https://www.nuget.org/packages/ElElIsrael.Domain) | 1.0.3 | El-El-Israel | Domain library for El-El-Israel training bank (ILS ledger value objects and rul… |
-| 2026-11-30 16:56:47 | [ElElIsrael.Portfolio.Client](https://www.nuget.org/packages/ElElIsrael.Portfolio.Client) | 1.0.3 | El-El-Israel | Typed HTTP client for the El-El-Israel Portfolio valuation service. |
-| 2026-11-30 17:00:58 | [Honua.Sdk.AI](https://www.nuget.org/packages/Honua.Sdk.AI) | 5.4.0 | Honua | AOT-safe Microsoft.Extensions.AI and MCP tool adapters with safety guardrails f… |
-| 2026-11-30 17:01:03 | [Honua.Sdk.Arrow](https://www.nuget.org/packages/Honua.Sdk.Arrow) | 5.4.0 | Honua | Opt-in Apache Arrow columnar streaming extensions for Honua OGC API Features an… |
-| 2026-11-30 17:01:38 | [Honua.Sdk.Cog](https://www.nuget.org/packages/Honua.Sdk.Cog) | 5.4.0 | Honua | Cloud-Optimized GeoTIFF (COG) managed tile client and bounded HTTP Range sessio… |
+| 2026-11-30 17:23:08 | [Luces.Indicator](https://www.nuget.org/packages/Luces.Indicator) | 1.0.0 | Luces.Indicator | 技术指标库，提供趋势、动量、波动率、成交量、价格形态、市场数据指标与信号检测器。 |
+| 2026-11-30 17:24:24 | [dotnet-crypt](https://www.nuget.org/packages/dotnet-crypt) | 1.0.0 | Thomas Galliker | Encrypt and decrypt files and folders with a password (AES-GCM or ChaCha20-Poly… |
+| 2026-11-30 17:25:34 | [AlvorKit.Slang.Native](https://www.nuget.org/packages/AlvorKit.Slang.Native) | 2026.23.1 | AlvorKit | Native Shader Slang compiler binaries (slang-compiler and slang-glslang) for Al… |
+| 2026-11-30 17:36:53 | [SwiftBindings.Apple.MusicUnderstanding](https://www.nuget.org/packages/SwiftBindings.Apple.MusicUnderstanding) | 27.2.0 | Justin Wojciechowski | Native Swift interop bindings for Apple MusicUnderstanding |
+| 2026-11-30 17:37:14 | [AlexGamingDev.SweepIt](https://www.nuget.org/packages/AlexGamingDev.SweepIt) | 1.1.0 | Alex Gaming Studio | Organize files into folders by file type. |
+| 2026-11-30 17:39:59 | [MSUO.Kernel](https://www.nuget.org/packages/MSUO.Kernel) | 0.1.0 | Reza Aghideh | MSUO™ Kernel - Developer-Preview |
+| 2026-11-30 17:40:01 | [MSUO.Templates](https://www.nuget.org/packages/MSUO.Templates) | 0.1.0 | Reza Aghideh | MSUO developer application template for net9.0. |
+| 2026-11-30 17:40:03 | [AlexGamingDev.ArchIt](https://www.nuget.org/packages/AlexGamingDev.ArchIt) | 1.1.0 | Alex Gaming Studio | Generate project files from JSON blueprints. |
+| 2026-11-30 17:41:35 | [Faithlife.Security.Cryptography.Argon2](https://www.nuget.org/packages/Faithlife.Security.Cryptography.Argon2) | 2.0.0 | Keef Aragon,Faithlife | Argon2 password hashing (RFC 9106). |
 
 ## Data source
 

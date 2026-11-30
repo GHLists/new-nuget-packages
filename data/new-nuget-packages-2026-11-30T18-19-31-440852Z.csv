@@ -1,0 +1,10 @@
+created_at,package,version,authors,description
+2026-11-30T17:23:08.86Z,Luces.Indicator,1.0.0,Luces.Indicator,技术指标库，提供趋势、动量、波动率、成交量、价格形态、市场数据指标与信号检测器。
+2026-11-30T17:24:24.92Z,dotnet-crypt,1.0.0,Thomas Galliker,"Encrypt and decrypt files and folders with a password (AES-GCM or ChaCha20-Poly1305, PBKDF2-SHA256)."
+2026-11-30T17:25:34.54Z,AlvorKit.Slang.Native,2026.23.1,AlvorKit,Native Shader Slang compiler binaries (slang-compiler and slang-glslang) for AlvorKit.
+2026-11-30T17:36:53.633Z,SwiftBindings.Apple.MusicUnderstanding,27.2.0,Justin Wojciechowski,Native Swift interop bindings for Apple MusicUnderstanding
+2026-11-30T17:37:14.7Z,AlexGamingDev.SweepIt,1.1.0,Alex Gaming Studio,Organize files into folders by file type.
+2026-11-30T17:39:59.78Z,MSUO.Kernel,0.1.0,Reza Aghideh,MSUO™ Kernel - Developer-Preview
+2026-11-30T17:40:01.81Z,MSUO.Templates,0.1.0,Reza Aghideh,MSUO developer application template for net9.0.
+2026-11-30T17:40:03.027Z,AlexGamingDev.ArchIt,1.1.0,Alex Gaming Studio,Generate project files from JSON blueprints.
+2026-11-30T17:41:35.42Z,Faithlife.Security.Cryptography.Argon2,2.0.0,"Keef Aragon,Faithlife",Argon2 password hashing (RFC 9106).
