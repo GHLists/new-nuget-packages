@@ -1,0 +1,17 @@
+created_at,package,version,authors,description
+2026-11-30T11:19:23.91Z,SpatialFocus.Blazor.Micromark.Server.V8,0.1.0,Spatial Focus,"Renders markdown on the server with micromark in V8, for static server rendering and prerendering with SpatialFocus.Blazor.Micromark."
+2026-11-30T11:19:24.643Z,SpatialFocus.Blazor.Micromark,0.1.0,Spatial Focus,A Blazor component that renders markdown in the browser with micromark.
+2026-11-30T11:19:25.16Z,SpatialFocus.Blazor.Micromark.Server.Jint,0.1.0,Spatial Focus,"Renders markdown on the server with micromark in Jint, for static server rendering and prerendering with SpatialFocus.Blazor.Micromark."
+2026-11-30T11:21:56.713Z,Flap.Console,0.0.2,Devon Burriss,"Pure, pipe-friendly ANSI colour styling for F# console apps. Native AOT and Fable compatible. No dependency on Flap."
+2026-11-30T11:32:53.863Z,Fajfield.Reports,0.1.0,Fajfield,"Render invoices, statements and multi-page reports from Fajfield templates (.fjt) to PDF from .NET, through a self-hosted Fajfield report server. An RDLC / Crystal Reports alternative that runs anywhere. Works on .NET Framework 4.6.1+ and .NET 6/8+. No dependencies."
+2026-11-30T11:38:41.52Z,CitizenId.Outpost.Domain.Shared,2.2.0,Citizen iD contributors,Shared RSI organization models and Citizen iD Outpost contracts.
+2026-11-30T11:39:01.813Z,TickerQ.Scripting,10.6.0,Arcenox LLC,"JavaScript functions for TickerQ: write, validate, test and publish scripts from the dashboard and schedule them like any other function."
+2026-11-30T11:39:29.143Z,Nxa.Avalonia.Router,0.1.0,Nxa Lab,"Routing and navigation utilities for Avalonia UI, including nested router support."
+2026-11-30T11:41:42.45Z,ApprovalAdministrationTool,1.2026.11.1,Tony Dai,"Empower your Approval Administration Functions: Delegate, Approve on behalf of another user and more! Find Power Automate approvals across the environment, see who they are waiting on and the flow they came from, then approve, reject, cancel, reassign or send a reminder for one or many at once."
+2026-11-30T11:54:11.557Z,FabricClientX.PowerBI,0.1.1,Przemyslaw Klys,Typed Microsoft Power BI semantic-model and refresh workflows
+2026-11-30T11:54:16.477Z,FabricClientX.OfficeIMO,0.1.1,Przemyslaw Klys,Optional OfficeIMO tabular-artifact workflows for Microsoft Fabric and Power BI
+2026-11-30T11:54:22.863Z,FabricClientX.Core,0.1.1,Przemyslaw Klys,Microsoft Fabric REST transport and shared control-plane contracts
+2026-11-30T11:55:40.723Z,GAWS.DocWriter,1.5.0,Sujanto,"Zero-dependency document generation for .NET: build one document model and save it as PDF, Word (.docx) or OpenDocument Text (.odt)."
+2026-11-30T12:05:37.123Z,PANiXiDA.Core.Backend.CodeGenerator,1.0.2,PANiXiDA,A Scriban-based code generator that scaffolds editable C# CRUD code for .NET backends from domain aggregates and their child entity collections.
+2026-11-30T12:11:00.627Z,Resilion.Chaos,1.0.0,FreakyAli,"Chaos engineering strategies for Resilion. Inject faults, outcomes, latency and custom behaviour into a pipeline to verify your resilience actually works."
+2026-11-30T12:11:08.23Z,Resilion.Http,1.0.0,FreakyAli,"HttpClient and IHttpClientFactory resilience for Resilion. AddStandardResilienceHandler, AddStandardHedgingHandler, and custom per-client resilience pipelines."
