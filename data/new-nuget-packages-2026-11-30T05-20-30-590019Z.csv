@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2026-11-30T04:30:12.137Z,MagicEF.Analyzers,0.1.1,Lance Wright,Roslyn analyzers that enforce the MagicEF repository protocol.
+2026-11-30T04:30:13.543Z,MagicEF.Cli,0.1.1,Lance Wright,EF-aware repository protocol scaffolding and validation tool.
+2026-11-30T04:30:14.523Z,MagicEF.Protocol,0.1.1,Lance Wright,Runtime repository abstractions and DI helpers for the MagicEF protocol.
+2026-11-30T04:42:07.42Z,Dignite.Abp.BlobStoring.Imaging.SkiaSharp,10.7.7,Dignite,"SkiaSharp image contributors for ABP BlobStoring: store a JPEG as WebP, and turn a photo upright by its EXIF orientation before ABP's SkiaSharp resizer shrinks it."
+2026-11-30T04:44:18.93Z,TKCode.Arc.Editor,1.3.2,TKCode.Arc contributors,"Code editor engine for .NET, modelled on the Monaco editor: piece tree text buffer, text model with edits, undo and decorations, cursors, view model, tokenization, language features and diff. No UI dependency; TKCode.Arc.Editor.Controls hosts it in Avalonia."
+2026-11-30T04:44:48.82Z,TKCode.Arc.Editor.Controls,1.3.2,TKCode.Arc contributors,"Avalonia controls for the TKCode.Arc.Editor engine: CodeEditor, a code editor modelled on the Monaco editor (piece tree buffer, multi-cursor editing, undo, auto-closing, auto-indent, word wrap, keybindings), themed with Arc tokens."
+2026-11-30T04:45:04.79Z,TKCode.Arc.Editor.Lsp,1.3.2,TKCode.Arc contributors,"Language Server Protocol client for the TKCode.Arc.Editor engine: JSON-RPC over streams, document sync, diagnostics and the language features (completion, hover, navigation, rename, code actions, formatting, semantic tokens, inlay hints and more) from any language server. No UI dependency; AOT and…"
+2026-11-30T04:50:25.737Z,TKCode.Arc.QrCode,1.3.2,TKCode.Arc contributors,"QR code generator and control for TKCode.Arc: zero-dependency ISO/IEC 18004 encoder (versions 1–40, L/M/Q/H error correction, automatic mode optimization, payload builders and SVG export) and a themed, AOT-safe QrCode control with square/rounded/dot modules, finder styling, safe center icon excavat…"
+2026-11-30T04:56:29.413Z,CutsceneML.Formatter,1.0.0,CutsceneML.Formatter,Package Description
+2026-11-30T05:06:13.52Z,ArcWpf,0.1.0,imnbwd,"Lightweight WPF UI library with native control styles, adaptive themes, accent colors, window chrome, and reusable application controls."

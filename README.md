@@ -12,18 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 04:21 UTC
+## Latest list — 2026-11-30 05:20 UTC
 
-New packages created between 2026-11-30 03:19 UTC and 2026-11-30 04:21 UTC.
+New packages created between 2026-11-30 04:21 UTC and 2026-11-30 05:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-11-30T04-21-07-001317Z.csv)
+[Full CSV](data/new-nuget-packages-2026-11-30T05-20-30-590019Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-11-30 03:37:14 | [Jh.Pipeline](https://www.nuget.org/packages/Jh.Pipeline) | 1.0.0 | 诸葛建国 | 轻量级业务流程管道引擎（零第三方依赖）：把一次业务调用拆分为「校验阶段 → 事务前 → 事务中 → 事务后」四段流水线。 支持 Key/Dependencie… |
-| 2026-11-30 03:45:23 | [OpenRobot.Edge.Decision.Client](https://www.nuget.org/packages/OpenRobot.Edge.Decision.Client) | 0.1.0 | OpenRobot | 业务应用接入 EdgeWebApi 决策规则的客户端：规则拉取、应用启动声明。 |
-| 2026-11-30 03:48:00 | [XISOSharp.Cli](https://www.nuget.org/packages/XISOSharp.Cli) | 2.2.0 | purelogiccode | XISOSharp command-line tool: create, extract, list, rewrite, compress and archi… |
-| 2026-11-30 03:55:06 | [Universal.EcmaScriptModule.AspNetCore](https://www.nuget.org/packages/Universal.EcmaScriptModule.AspNetCore) | 1.0.0 | Andrew Ong | Build and host private local ECMAScript module projects in .NET and ASP.NET Cor… |
+| 2026-11-30 04:30:12 | [MagicEF.Analyzers](https://www.nuget.org/packages/MagicEF.Analyzers) | 0.1.1 | Lance Wright | Roslyn analyzers that enforce the MagicEF repository protocol. |
+| 2026-11-30 04:30:13 | [MagicEF.Cli](https://www.nuget.org/packages/MagicEF.Cli) | 0.1.1 | Lance Wright | EF-aware repository protocol scaffolding and validation tool. |
+| 2026-11-30 04:30:14 | [MagicEF.Protocol](https://www.nuget.org/packages/MagicEF.Protocol) | 0.1.1 | Lance Wright | Runtime repository abstractions and DI helpers for the MagicEF protocol. |
+| 2026-11-30 04:42:07 | [Dignite.Abp.BlobStoring.Imaging.SkiaSharp](https://www.nuget.org/packages/Dignite.Abp.BlobStoring.Imaging.SkiaSharp) | 10.7.7 | Dignite | SkiaSharp image contributors for ABP BlobStoring: store a JPEG as WebP, and tur… |
+| 2026-11-30 04:44:18 | [TKCode.Arc.Editor](https://www.nuget.org/packages/TKCode.Arc.Editor) | 1.3.2 | TKCode.Arc contributors | Code editor engine for .NET, modelled on the Monaco editor: piece tree text buf… |
+| 2026-11-30 04:44:48 | [TKCode.Arc.Editor.Controls](https://www.nuget.org/packages/TKCode.Arc.Editor.Controls) | 1.3.2 | TKCode.Arc contributors | Avalonia controls for the TKCode.Arc.Editor engine: CodeEditor, a code editor m… |
+| 2026-11-30 04:45:04 | [TKCode.Arc.Editor.Lsp](https://www.nuget.org/packages/TKCode.Arc.Editor.Lsp) | 1.3.2 | TKCode.Arc contributors | Language Server Protocol client for the TKCode.Arc.Editor engine: JSON-RPC over… |
+| 2026-11-30 04:50:25 | [TKCode.Arc.QrCode](https://www.nuget.org/packages/TKCode.Arc.QrCode) | 1.3.2 | TKCode.Arc contributors | QR code generator and control for TKCode.Arc: zero-dependency ISO/IEC 18004 enc… |
+| 2026-11-30 04:56:29 | [CutsceneML.Formatter](https://www.nuget.org/packages/CutsceneML.Formatter) | 1.0.0 | CutsceneML.Formatter | Package Description |
+| 2026-11-30 05:06:13 | [ArcWpf](https://www.nuget.org/packages/ArcWpf) | 0.1.0 | imnbwd | Lightweight WPF UI library with native control styles, adaptive themes, accent… |
 
 ## Data source
 
