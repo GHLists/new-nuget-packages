@@ -1,0 +1,19 @@
+created_at,package,version,authors,description
+2026-11-30T06:20:53.31Z,AtomUI.Icons.Int,6.3.1,Qinware,JetBrains Int UI icon package for Avalonia and AtomUI.
+2026-11-30T06:21:20.563Z,AtomUI.Fonts.Inter,6.3.1,Qinware,Embedded Inter UI fonts for Avalonia and AtomUI Int design language.
+2026-11-30T06:21:22.247Z,AtomUI.Fonts.JetBrainsMono,6.3.1,Qinware,Embedded JetBrains Mono code fonts for Avalonia and AtomUI Int design language.
+2026-11-30T06:21:23.53Z,AtomUI.Controls.Themes.Int,6.3.1,Qinware,Int UI values for shared AtomUI controls.
+2026-11-30T06:21:24.91Z,AtomUI.Desktop.Controls.Themes.Int,6.3.1,Qinware,Int UI values for AtomUI desktop controls.
+2026-11-30T06:21:26.29Z,AtomUI.Desktop.Controls.ColorPicker.Themes.Int,6.3.1,Qinware,Int UI values for AtomUI ColorPicker controls.
+2026-11-30T06:21:32.293Z,AtomUI.Desktop.Controls.DataGrid.Themes.Int,6.3.1,Qinware,Int UI values for AtomUI DataGrid controls.
+2026-11-30T06:22:39.953Z,Hakiri,0.3.1,Jattac,"Hakiri in one package: the AI interop contract, tool catalog, OpenAI-compatible provider, CLI adapters, scripted runtime and redacted diagnostics."
+2026-11-30T06:23:52.553Z,Oakrey.Applications.Settings.Secure,8.0.0,Oakrey,"Readable JSON secure settings service for critical values stored in SecuredSettings.json, with HMAC integrity protection, Windows-user authorization, audit history, and an explicit ISecuredSettingsService API that can run beside regular Settings.json settings."
+2026-11-30T06:24:04.957Z,Oakrey.Applications.UserRoles,8.0.0,Oakrey,"User and role provider for application privileges, role tokens, audit identity information, and pluggable user authorities."
+2026-11-30T06:31:23.643Z,ShadPay.Sdk,1.2.0,ShadPay,Official .NET client library for the ShadPay merchant API (/v1). All amounts are integer Rial.
+2026-11-30T06:40:50.297Z,Temp.Vision.UI,1.1.1130.339,Temp.Vision.UI,Package Description
+2026-11-30T06:41:53.01Z,Bzbs.NetCore.Common.Seq,4.3.4,Buzzebees,Buzzebees Common Library - SEQ structured logging with Serilog. Supports configurable request/response capture and error-only mode.
+2026-11-30T06:55:45.917Z,GitHubMetaLib,1.0.1,David Jones,"Shared library for GitHub traffic API access, SQLite data access, and secure PAT storage used by GitHubMeta applications."
+2026-11-30T07:03:25.727Z,EncDotNet.S100.Datasets.Nis,0.31.0,Phillip Hoff,"Reads an Esri ArcGIS Maritime S-57 Nautical Information System (NIS) and converts it to S-57 ENC cells. A source-neutral NIS model and INisSource interface, a managed read-only file geodatabase reader (no native dependencies), and a translator from the model to an EncDotNet.S57 document. Not for na…"
+2026-11-30T07:07:42.09Z,C1.Blazor.ColorPicker.Cn,10.0.20262.75-beta,"GrapeCity Software, Inc.","Using ComponentOne ColorPicker™ for Blazor, select colors from professionally-designed palettes, or build your own custom colors with support for transparency."
+2026-11-30T07:07:52.287Z,C1.Blazor.Diagram.Cn,10.0.20262.75-beta,"GrapeCity Software, Inc.","Flexchart是笛卡尔图表控件。 支持line, area, scatter, bubble, candle, column, bar 和 HLOCHLOC财务图表类型。"
+2026-11-30T07:08:35.12Z,Nai.AvalonEdit,1.1.1,linuxsand,Nai.AvalonEdit 是一个通用、开箱即用的 C# 代码编辑器控件库（基于 ICSharpCode.AvalonEdit 与 NRefactory），提供语法高亮、代码折叠、智能补全（点号触发 / Ctrl+Space）、方法参数提示、搜索面板（Ctrl+F）、CSharpier 代码格式化（Ctrl+Alt+F）、跳转到行（Ctrl+G）与 Ctrl+滚轮缩放字号。内含 NRefactory 与 Mono.Cecil，安装即用。
