@@ -1,0 +1,23 @@
+created_at,package,version,authors,description
+2026-11-30T09:29:50.873Z,Bezysoftware.Collections,2.0.3,bezysoftware,Library with custom collections and extensions.
+2026-11-30T09:29:53.233Z,Bezysoftware.Logging.Core,1.0.2,bezysoftware,Library for logging custom events in UWP apps.
+2026-11-30T09:29:56.823Z,Bezysoftware.Logging.Presentation,1.0.2,bezysoftware,Logging presenter.
+2026-11-30T09:30:00.41Z,Bezysoftware.Login,1.0.23,bezysoftware,Base library for authenticating user against social networks with pluggable providers.
+2026-11-30T09:30:03.957Z,Bezysoftware.Login.Facebook,1.0.6,bezysoftware,Login to facebook.
+2026-11-30T09:30:17.37Z,Bezysoftware.Navigation.Dialogs.About,1.1.3,bezysoftware,About dialog built on top of MVVM Dialogs.
+2026-11-30T09:30:21.253Z,PINGWorks.SitecoreAI.TransferSDK,1.0.0,PING Works,PING Works' .NET SDK for working with SitecoreAI's Content Transfer and Item Transfer APIs.
+2026-11-30T09:30:21.61Z,Bezysoftware.Navigation.Dialogs.Settings,1.1.8,bezysoftware,Settings dialog built on top of MVVM Dialogs.
+2026-11-30T09:30:23.75Z,Bezysoftware.Platform.Communication.Calls,1.1.5,bezysoftware,Decorator over UWP calls.
+2026-11-30T09:30:26.133Z,Bezysoftware.Platform.Communication.Chat,1.1.4,bezysoftware,Decorator over UWP messaging.
+2026-11-30T09:30:28.303Z,Bezysoftware.Platform.Contacts,1.1.15,bezysoftware,Library for reading contacts in UWP apps.
+2026-11-30T09:30:31.087Z,Bezysoftware.Platform.Contacts.Core,1.0.11,bezysoftware,Basic abstractions of contacts.
+2026-11-30T09:30:35.113Z,Bezysoftware.Repository.About,1.1.1,bezysoftware,Base library for working with 'about' data and other apps.
+2026-11-30T09:30:38.963Z,Bezysoftware.Repository.Settings,1.1.15,bezysoftware,Base library for persisting settings into local storage.
+2026-11-30T09:30:40.413Z,PINGWorks.SitecoreAI.ComponentsSDK,1.0.0,PING Works,PING Works' .NET SDK for working with SitecoreAI's Components API.
+2026-11-30T09:30:41.507Z,Bezysoftware.UI.Xaml.Behaviors,1.0.10,bezysoftware,Set of UWP Behaviors for UI.
+2026-11-30T09:30:44.587Z,Bezysoftware.UI.Xaml.Controls.HamburgerControl,1.2.1,bezysoftware,Hamburger control.
+2026-11-30T09:30:47.96Z,Bezysoftware.UI.Xaml.Converters,1.1.3,bezysoftware,Set of UWP Converters for UI.
+2026-11-30T09:30:51.653Z,Bezysoftware.Validation,1.0.9,bezysoftware,Library facilitating object validation according to set up business rules.
+2026-11-30T09:31:01.587Z,PINGWorks.SitecoreAI.ContentItemsSDK,1.0.0,PING Works,PING Works' .NET SDK for working with SitecoreAI's Content Items API.
+2026-11-30T09:31:22.767Z,PINGWorks.SitecoreAI.ContentTypesSDK,1.0.0,PING Works,PING Works' .NET SDK for working with SitecoreAI's Content Types API.
+2026-11-30T10:10:26.103Z,OnTheFlySettings.AWSLambda,1.0.0,Shantanu,AWS Lambda Client for OnTheFlySettings endpoints.
