@@ -12,21 +12,26 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 16:18 UTC
+## Latest list — 2026-11-30 17:23 UTC
 
-New packages created between 2026-11-30 15:22 UTC and 2026-11-30 16:18 UTC.
+New packages created between 2026-11-30 16:18 UTC and 2026-11-30 17:23 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-11-30T16-18-48-65332Z.csv)
+[Full CSV](data/new-nuget-packages-2026-11-30T17-23-07-580667Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-11-30 15:25:59 | [FreakyKit.Forge.Templates](https://www.nuget.org/packages/FreakyKit.Forge.Templates) | 1.5.3-pre | FreakyAli | dotnet new templates for Forge, the compile-time object mapper. `dotnet new for… |
-| 2026-11-30 15:35:30 | [CrissCross.Plot.Core](https://www.nuget.org/packages/CrissCross.Plot.Core) | 6.0.0 | Chris Pulman | CrissCross Plot is a free and open-source plotting library for .NET. This packa… |
-| 2026-11-30 15:43:02 | [Pondhawk.One.Sdk](https://www.nuget.org/packages/Pondhawk.One.Sdk) | 4.4.0 | Pond Hawk Technologies Inc. | Pondhawk One SDK: builds and missions in the repository bucket, deploying, roll… |
-| 2026-11-30 15:46:39 | [Ferrous.Templates](https://www.nuget.org/packages/Ferrous.Templates) | 1.7.3 | Ferrous.Templates | dotnet new templates pre-wired with Ferrous, Central Package Management, lockfi… |
-| 2026-11-30 15:46:40 | [Ferrous.Testing](https://www.nuget.org/packages/Ferrous.Testing) | 1.7.3 | Brad Westness | Rust-grade testing utilities for .NET: in-memory compile-fail assertions (Compi… |
-| 2026-11-30 15:48:28 | [DotNetDiag.HealthChecks.KurrentDB](https://www.nuget.org/packages/DotNetDiag.HealthChecks.KurrentDB) | 11.0.3 | Xabaril Contributors | HealthChecks.KurrentDB is the health check package for KurrentDB, using the gRP… |
-| 2026-11-30 15:58:25 | [SharpOra](https://www.nuget.org/packages/SharpOra) | 0.1.0 | SharpOra contributors | Fully managed thin ADO.NET driver for Oracle Database. Speaks the Oracle Net (T… |
+| 2026-11-30 16:22:16 | [PhexToken](https://www.nuget.org/packages/PhexToken) | 1.0.0 | kallioderso | C# BPE Tokenizer for Normal use, File use and Console use |
+| 2026-11-30 16:23:41 | [Honua.Sdk.Coverages](https://www.nuget.org/packages/Honua.Sdk.Coverages) | 5.4.0 | Honua | OGC API Coverages and WCS 2.0 client SDK for Honua Server |
+| 2026-11-30 16:30:46 | [Moonad.Units](https://www.nuget.org/packages/Moonad.Units) | 0.1.0 | William Santos | F#'s units of measure for C#: compile-time, zero-cost unit checking |
+| 2026-11-30 16:31:29 | [TervForge.HtmlRenderer](https://www.nuget.org/packages/TervForge.HtmlRenderer) | 0.11.2 | TervForge | Backend-neutral HTML and CSS layout and display lists for .NET 10. |
+| 2026-11-30 16:32:46 | [HFL.Device.Transfer](https://www.nuget.org/packages/HFL.Device.Transfer) | 1.0.0 | HFL | HFL单片机数据转发类 |
+| 2026-11-30 16:37:19 | [uSync.FolderChecks](https://www.nuget.org/packages/uSync.FolderChecks) | 18.3.4 | Kevin Jump | Offline checks for a uSync folder (merge conflicts, invalid xml, key and alias… |
+| 2026-11-30 16:51:40 | [Paradigm.Enterprise.Templates.WebApi](https://www.nuget.org/packages/Paradigm.Enterprise.Templates.WebApi) | 1.1.2 | Miracle Devs | A layered Paradigm.Enterprise Web API solution with NuGet Central Package Manag… |
+| 2026-11-30 16:56:43 | [ElElIsrael.Domain](https://www.nuget.org/packages/ElElIsrael.Domain) | 1.0.3 | El-El-Israel | Domain library for El-El-Israel training bank (ILS ledger value objects and rul… |
+| 2026-11-30 16:56:47 | [ElElIsrael.Portfolio.Client](https://www.nuget.org/packages/ElElIsrael.Portfolio.Client) | 1.0.3 | El-El-Israel | Typed HTTP client for the El-El-Israel Portfolio valuation service. |
+| 2026-11-30 17:00:58 | [Honua.Sdk.AI](https://www.nuget.org/packages/Honua.Sdk.AI) | 5.4.0 | Honua | AOT-safe Microsoft.Extensions.AI and MCP tool adapters with safety guardrails f… |
+| 2026-11-30 17:01:03 | [Honua.Sdk.Arrow](https://www.nuget.org/packages/Honua.Sdk.Arrow) | 5.4.0 | Honua | Opt-in Apache Arrow columnar streaming extensions for Honua OGC API Features an… |
+| 2026-11-30 17:01:38 | [Honua.Sdk.Cog](https://www.nuget.org/packages/Honua.Sdk.Cog) | 5.4.0 | Honua | Cloud-Optimized GeoTIFF (COG) managed tile client and bounded HTTP Range sessio… |
 
 ## Data source
 
