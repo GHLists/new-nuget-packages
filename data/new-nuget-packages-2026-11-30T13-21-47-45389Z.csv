@@ -1,0 +1,32 @@
+created_at,package,version,authors,description
+2026-11-30T12:32:45.467Z,Krypton.Toolkit.Suite.Extended.BottomSheet,110.26.11.334,"Peter Wagner (A.K.A Wagnerp) and Simon Coghlan (A.K.A Smurf-IV), Phil Wright (A.K.A ComponentFactor…","An extension to the Standard Toolkit, which supports .NET Framework 4.6.2 - 4.8.1, .NET 8 - 10. This package implements a KryptonBottomSheet control. This package supports all .NET Framework versions starting .NET Framework 4.6.2 - 4.8.1, .NET 8 - 10. Also, all libraries are included targeting each…"
+2026-11-30T12:32:49.457Z,Krypton.Toolkit.Suite.Extended.Debug.Tools,110.26.11.334,"Peter Wagner (A.K.A Wagnerp) and Simon Coghlan (A.K.A Smurf-IV), Phil Wright (A.K.A ComponentFactor…","An extension to the Standard Toolkit, which supports .NET Framework 4.6.2 - 4.8.1, .NET 8 - 10. This package implements debug utilities that are fundamental to the extended toolkit. This package supports all .NET Framework versions starting .NET Framework 4.6.2 - 4.8.1, .NET 8 - 10. Also, all libra…"
+2026-11-30T12:32:59.093Z,Krypton.Toolkit.Suite.Extended.Shared,110.26.11.334,"Peter Wagner (A.K.A Wagnerp) and Simon Coghlan (A.K.A Smurf-IV), Phil Wright (A.K.A ComponentFactor…","An extension to the Standard Toolkit, which supports .NET Framework 4.6.2 - 4.8.1, .NET 8 - 10. This package implements APIs that are in the standard toolkit, but are inaccessible outside of it. This package supports all .NET Framework versions starting .NET Framework 4.6.2 - 4.8.1, .NET 8 - 10. Al…"
+2026-11-30T12:34:54.387Z,Krypton.Toolkit.Suite.Extended.Software.Updater.Core,110.26.11.334,"Peter Wagner (A.K.A Wagnerp) and Simon Coghlan (A.K.A Smurf-IV), Phil Wright (A.K.A ComponentFactor…","An extension to the Standard Toolkit, which supports .NET Framework 4.7.2 - 4.8.1, .NET 8 - 10. This package implements software updater core utilities for the extended toolkit. This package supports all .NET Framework versions starting .NET Framework 4.7.2 - 4.8.1, .NET 8 - 10. Also, all libraries…"
+2026-11-30T12:38:07.807Z,CrissCross.Avalonia.Plot,6.0.0,Chris Pulman,A Reactive Navigation Framework for ReactiveUI
+2026-11-30T12:38:19.507Z,CrissCross.Avalonia.Plot.Reactive,6.0.0,Chris Pulman,A Reactive Navigation Framework for ReactiveUI
+2026-11-30T12:39:15.337Z,CrissCross.Avalonia.UI.Reactive,6.0.0,Chris Pulman,A Reactive Navigation Framework for ReactiveUI
+2026-11-30T12:40:07.157Z,CrissCross.Maui.Plot,6.0.0,Chris Pulman,"Native MAUI CrissCross.Plot live charts, reactive bindings, indicators, and editable series settings."
+2026-11-30T12:40:36.17Z,CrissCross.Maui.Plot.Reactive,6.0.0,Chris Pulman,"Native MAUI CrissCross.Plot live charts, reactive bindings, indicators, and editable series settings."
+2026-11-30T12:40:58.017Z,CrissCross.Maui.UI,6.0.0,Chris Pulman,"MAUI controls, resources, and reactive state projections for CrissCross applications."
+2026-11-30T12:41:21.613Z,CrissCross.Maui.UI.Reactive,6.0.0,Chris Pulman,"MAUI controls, resources, and reactive state projections for CrissCross applications."
+2026-11-30T12:44:32.083Z,CrissCross.WPF.Plot.Reactive,6.0.0,Chris Pulman,A Reactive Navigation Framework for ReactiveUI
+2026-11-30T12:49:03.287Z,Wovl.Barcode.Core,0.1.0,WOVL,多码（二维码/一维码）定位与识别公共库：OpenCV 区域粗定位 + ZXing 精解码 + 版式行列分析。
+2026-11-30T12:49:19.933Z,Wovl.Barcode.Host.ZxingCpp,0.1.0,WOVL,WOVL zxing-cpp 宿主兜底适配器（托管 P/Invoke 绑定；原生 zxingcpp_native.dll 由宿主应用按平台部署）
+2026-11-30T12:49:43.39Z,MyJetWallet.Service.Contact.Client,2.2.0,MyJetWallet,Package Description
+2026-11-30T12:49:50.81Z,CrissCross.WPF.UI.Reactive,6.0.0,Chris Pulman,A Reactive Navigation Framework for ReactiveUI
+2026-11-30T12:50:09.03Z,Wovl.Barcode.Workstation,0.1.0,WOVL,WOVL 多码定位识别的应用层内核：模板期望集合、批量调度、缺件/多余三态与报告（依赖 Wovl.Barcode.Core）。
+2026-11-30T12:52:28.06Z,Nxa.Avalonia.Modern,1.0.0,Nxa Lab,Modern cross-platform Avalonia application template.
+2026-11-30T12:54:03.173Z,AlbertoMonteiro.BeyondTrustLite.Aspire.Hosting,0.1.0,Alberto Monteiro,"An unofficial Aspire integration that runs BeyondTrust Lite, a local simulator of the BeyondTrust Secrets Safe API, for development and CI. Not affiliated with BeyondTrust."
+2026-11-30T12:54:46.41Z,Leistd.EventBus.Distributed,2.0.0,zengql,Package Description
+2026-11-30T12:54:53.217Z,Leistd.Settings.ServiceClient,2.0.0,zengql,Package Description
+2026-11-30T12:55:06.517Z,Leistd.Webhooks.EntityFrameworkCore,2.0.0,zengql,Package Description
+2026-11-30T12:55:22.537Z,Leistd.Webhooks.AspNetCore,2.0.0,zengql,Package Description
+2026-11-30T12:55:25.453Z,Dynamicweb.Ecommerce.Feeds.Providers.CsvProvider,10.31.4-PreRelease,Dynamicweb Software A/S,CSV Feed Provider
+2026-11-30T12:55:28.09Z,Dynamicweb.Ecommerce.Feeds.Providers.ExcelProvider,10.31.4-PreRelease,Dynamicweb Software A/S,Excel Feed Provider
+2026-11-30T12:56:14.387Z,Leistd.EventBus.RabbitMQ,2.0.0,zengql,Package Description
+2026-11-30T12:56:58.407Z,Leistd.Webhooks.Core,2.0.0,zengql,Package Description
+2026-11-30T12:57:07.347Z,Leistd.EventBus.EntityFrameworkCore,2.0.0,zengql,Package Description
+2026-11-30T12:57:09.39Z,Leistd.EventBus.Kafka,2.0.0,zengql,Package Description
+2026-11-30T12:57:21.313Z,Leistd.EventBus.AspNetCore,2.0.0,zengql,Package Description
+2026-11-30T13:10:25.26Z,Moka.Red.StaticFonts,0.13.0,"jacobwi, BCat, Moka","Inter, Space Grotesk and JetBrains Mono for Moka.Red as a file per weight, for apps that print or save PDFs. MokaThemeProvider links them when FontFiles is Static."
