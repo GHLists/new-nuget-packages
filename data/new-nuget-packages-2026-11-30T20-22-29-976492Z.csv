@@ -1,0 +1,40 @@
+created_at,package,version,authors,description
+2026-11-30T19:23:10.447Z,2dog.browser-wasm.threads.release.net11,4.8.0.225,Moritz Voss,Godot web-threads-net11 release static library and browser glue for net11.
+2026-11-30T19:25:34.69Z,Deployify.Target.NomadConsul,1.0.1,lv3rmeulen,Deployify deployment target for HashiCorp Nomad with Consul Connect.
+2026-11-30T19:25:40.67Z,Deployify.ResourceServer,1.0.1,lv3rmeulen,A standalone Aspire dashboard resource service: serves the resources of a deployed environment (from any IResourceSource) to the Aspire dashboard over gRPC.
+2026-11-30T19:25:50.067Z,Deployify.Target.Host,1.0.1,lv3rmeulen,Deployify deployment target for plain machines: each project runs as a systemd unit on Linux or a Windows service on Windows.
+2026-11-30T19:25:54.267Z,Deployify.Target.CloudRun,1.0.1,lv3rmeulen,Deployify deployment target for Google Cloud Run.
+2026-11-30T19:25:59.62Z,Deployify.Target.Kubernetes,1.0.1,lv3rmeulen,Deployify deployment target for Kubernetes.
+2026-11-30T19:26:04.303Z,Deployify.Target.Nomad,1.0.1,lv3rmeulen,Deployify deployment target for HashiCorp Nomad.
+2026-11-30T19:26:17.837Z,2dog.browser-wasm.release.net10.double,4.8.0.225,Moritz Voss,Godot web release static library and browser glue for net10.
+2026-11-30T19:26:50.827Z,Deployify.Target.Radius,1.0.1,lv3rmeulen,"Deployify target plugin for Radius: deploys an Aspire app as one Radius application (containers, secret stores and a gateway) with the rad CLI."
+2026-11-30T19:26:56.363Z,Deployify.Target.AzureContainerApps,1.0.1,lv3rmeulen,Deployify deployment target for Azure Container Apps.
+2026-11-30T19:27:01.937Z,Deployify.Targets,1.0.1,lv3rmeulen,Registers Deployify's core services and every built-in deployment target in one call.
+2026-11-30T19:27:02.57Z,Pernix.OutboxRelay.Credentials.Google,1.2.0,Pernix,Package Description
+2026-11-30T19:27:06.24Z,Deployify.Target.Iis,1.0.1,lv3rmeulen,Deployify deployment target for IIS on Windows Server: each project becomes an IIS site.
+2026-11-30T19:27:09.77Z,Deployify.Plugin.Contracts,1.0.1,lv3rmeulen,The wire contract between Deployify and an out-of-process target plugin: JSON-RPC method names and message shapes. Has no dependency on Deployify itself.
+2026-11-30T19:27:14.35Z,Deployify.Plugin.Testing,1.0.1,lv3rmeulen,"Conformance checks for Deployify target plugins: run them from a plugin's own tests to check it keeps the contracts Deployify's rollouts, prune and destroy rely on."
+2026-11-30T19:27:18.193Z,Deployify.Target.AwsEcs,1.0.1,lv3rmeulen,Deployify deployment target for AWS ECS (Fargate).
+2026-11-30T19:27:21.42Z,Deployify.Target.OpenShift,1.0.1,lv3rmeulen,Deployify deployment target for Red Hat OpenShift.
+2026-11-30T19:27:25.66Z,Deployify.Plugins,1.0.1,lv3rmeulen,"Runs Deployify target plugins out of process: finds them, starts them, and presents each plugin target as an IDeploymentTarget."
+2026-11-30T19:27:29.233Z,Deployify.Target.Compose,1.0.1,lv3rmeulen,Deployify deployment target for Docker Compose.
+2026-11-30T19:28:09.13Z,2dog.browser-wasm.release.net11.double,4.8.0.225,Moritz Voss,Godot web-net11 release static library and browser glue for net11.
+2026-11-30T19:28:24.757Z,Deployify.Target.DigitalOcean,1.0.1,lv3rmeulen,"Deployify target plugin for DigitalOcean App Platform: deploys an Aspire app as one App Platform app, with Postgres and Redis mapped to DigitalOcean Managed Databases."
+2026-11-30T19:28:33.493Z,Deployify.Core,1.0.1,lv3rmeulen,"Deployify's core: the Aspire manifest model, expression and parameter resolution, deployment state, rollouts and the deployment target interfaces."
+2026-11-30T19:28:38.783Z,Deployify.Target.GitOps,1.0.1,lv3rmeulen,Deployify deployment targets for Kubernetes through GitOps: Argo CD and Flux.
+2026-11-30T19:28:43.573Z,Deployify.Hosting,1.0.1,lv3rmeulen,Runs Deployify inside 'aspire deploy' through Aspire's deployment pipeline.
+2026-11-30T19:30:21.44Z,Deployify.Target.Helm,1.0.1,lv3rmeulen,"Deployify deployment target for Kubernetes, with each service installed as a Helm release."
+2026-11-30T19:30:23.493Z,2dog.browser-wasm.threads.debug.net10.double,4.8.0.225,Moritz Voss,Godot web-threads debug static library and browser glue for net10.
+2026-11-30T19:30:26.84Z,Deployify.Target.OvhCloud,1.0.1,lv3rmeulen,Deployify deployment target for OVHcloud Managed Kubernetes Service.
+2026-11-30T19:30:30.977Z,Deployify.Plugin.Sdk,1.0.1,lv3rmeulen,Write a Deployify deployment target as an out-of-process plugin: implement IDeploymentTarget (and optionally IRolloutTarget and IResourceLifecycle) and call DeployifyPlugin.RunAsync.
+2026-11-30T19:32:26.15Z,Kernelium,1.0.0,Raphael Hinterdorfer,"GPU computing for C# and .NET 10. Compile and launch ILGPU kernels on CUDA, OpenCL, or CPU with automatic array transfers and reusable device buffers."
+2026-11-30T19:41:05.207Z,drm-viewer,0.8.0,drm-viewer,MonoGame glTF viewer for the DigitalRiseModel library.
+2026-11-30T19:42:47.51Z,AutoWire.Templates,1.27.1,Justin Bannister,"dotnet new templates for AutoWire, the compile-time, Native AOT-safe DI registration source generator. Includes autowire-webapi: a minimal API with AutoWire wired up."
+2026-11-30T19:48:41.683Z,DuplicateFinderToolkit,1.0.0,Denis Kolaj,A lightweight .NET library for detecting duplicate objects and records using customizable matching strategies.
+2026-11-30T19:57:26.877Z,StrataUI.Themes,0.1.0,Duško,"A compact, dark, tool-oriented theme for Avalonia, suited to editors and dense developer UIs."
+2026-11-30T19:57:31.85Z,StrataUI.Themes.ColorPicker,0.1.0,Duško,"Optional add-on for the Strata theme: styles for Avalonia.Controls.ColorPicker (ColorView, ColorPicker and its primitives)."
+2026-11-30T19:57:34.177Z,StrataUI.Themes.Core,0.1.0,Duško,"Shared design tokens (color roles, typography, spacing, shape) and the theme contract used by every Strata theme for Avalonia. You normally reference a theme package, which brings this in."
+2026-11-30T19:57:39.947Z,StrataUI.Themes.DataGrid,0.1.0,Duško,"Optional add-on for the Strata theme: styles for Avalonia.Controls.DataGrid (cells, headers, rows and row groups)."
+2026-11-30T20:03:40.47Z,AbpTemplates.Notify,0.14.0,AbpGuard contributors,"AbpTemplates.Notify: AbpNotify's outbox renders through AbpTemplates (Liquid, admins' texts for the site and a scope, each reader's language), in place of its own placeholders. The templates AbpNotify and the packages on it register (AbpGuard's mail among them) come along, so admins can word them t…"
+2026-11-30T20:03:49.003Z,AbpTemplates.HttpApi,0.14.0,AbpGuard contributors,"AbpTemplates.HttpApi: the templates' HTTP API (api/templates): message templates and their admins' texts for the site and a scope, with previews; document templates, made, changed, removed and previewed as HTML or a PDF. Who may manage which is the host's (ITemplateRights); site admins by default."
+2026-11-30T20:04:24.263Z,AbpTemplates,0.14.0,AbpGuard contributors,"AbpTemplates: templates for an ABP app on .NET 10 and EF Core. Liquid, sandboxed (no files, no reflection, capped steps and output), over Markdown whose values can't change its structure; texts by language that admins word for the site or a scope over the built-in ones, checked before they're saved…"
