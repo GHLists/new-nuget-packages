@@ -1,0 +1,27 @@
+created_at,package,version,authors,description
+2026-11-30T07:24:56.35Z,C1.Win.Command.HamburgerMenu.Cn,10.0.20262.832,GrapeCity Software inc.,ComponentOne WinForms HamburgerMenu 是高度可自定义的导航控件，提供现代化的可折叠侧边菜单，并支持自适应显示模式和集成导航项。
+2026-11-30T07:37:09.82Z,AbyssEngine.Sdk.Native.linux-x64,0.9.0,Null Software,"The AbyssEngine SDK's native library for linux-x64, which a game built with AbyssEngine.Sdk on such a machine is given."
+2026-11-30T07:37:44.83Z,Oppo.Heytap.Widget,7.0.18,OPPO,".NET for Android binding of the OPPO HeyTap wearable widget SDK (heytap-widget), providing watch-face widgets and controls for OPPO/HeyTap wearable devices."
+2026-11-30T07:40:14.24Z,AbyssEngine.Sdk.Native.osx-arm64,0.9.0,Null Software,"The AbyssEngine SDK's native library for osx-arm64, which a game built with AbyssEngine.Sdk on such a machine is given."
+2026-11-30T07:45:33.007Z,AbyssEngine.Sdk.Native.win-x64,0.9.0,Null Software,"The AbyssEngine SDK's native library for win-x64, which a game built with AbyssEngine.Sdk on such a machine is given."
+2026-11-30T07:48:16.277Z,AbyssEngine.Sdk,0.9.0,Null Software,"The AbyssEngine SDK: a game's project is <Project Sdk=""AbyssEngine.Sdk/0.9.0"">."
+2026-11-30T07:56:06.807Z,TensorSharp.Studio,2026.11.29,Zhongkai Fu,"Shared local video studio project, command, job, and rendering services."
+2026-11-30T07:56:10.58Z,TensorSharp.Telemetry,2026.11.29,Zhongkai Fu,"Opt-in OpenTelemetry traces, metrics and logs for TensorSharp hosts: OTLP to any collector, or Azure Monitor (Application Insights) with one setting."
+2026-11-30T07:56:36.837Z,MediatrZ.Contracts,1.0.1,pastillazz,"Contracts for MediatrZ, a modified fork of MediatR 12.5.0."
+2026-11-30T07:56:39.307Z,MediatrZ,1.0.1,pastillazz,"Fork of MediatR 12.5.0 with MediatrZ namespaces. Provides in-process messaging with request/response, notifications and pipelines."
+2026-11-30T08:02:31.72Z,YAFNET.Data.Sqlite.Data,4.1.0,Ingo Herbote,YAF.NET SQLite Data Layer for Microsoft.Data.Sqlite.
+2026-11-30T08:08:57.943Z,SealedEnv.DotEnv,1.0.2,SealedEnv.DotEnv,.env file provider for SealedEnv — layer dotenv files under the process environment via the IEnvProvider seam.
+2026-11-30T08:09:04.843Z,SealedEnv,1.0.2,Algorithman,"Source-generated, AOT-friendly, strongly-typed environment variable configuration for .NET."
+2026-11-30T08:12:00.347Z,Zenze.Tool,0.3.1,Luca Pasquini,"The zenze command line tool: generates entities, table maps and crudders from the schema of a MySQL, MariaDB, PostgreSQL or SQLite database, and applies its migration scripts"
+2026-11-30T08:12:03.257Z,Zenze.Orm,0.3.1,Luca Pasquini,"Zenze micro-ORM: the base of the crudders, table maps and entities generated from the database schema by the zenze tool, with change tracking, joins, hooks and dependency injection"
+2026-11-30T08:12:04.637Z,Zenze.Providers.Sqlite,0.3.1,Luca Pasquini,SQLite support for Zenze: dialect and the AddZenzeSqlite extension with the Microsoft.Data.Sqlite driver
+2026-11-30T08:12:06.703Z,Zenze.Providers.PostgreSql,0.3.1,Luca Pasquini,PostgreSQL support for Zenze: dialect and the AddZenzePostgreSql extension with the Npgsql driver
+2026-11-30T08:12:08.46Z,Zenze.Ado,0.3.1,Luca Pasquini,"Zenze database session: one connection and transaction for a unit of work, SQL text with parameters, rows, scalars, data tables and batches on any ADO.NET driver"
+2026-11-30T08:12:12.03Z,Zenze.Providers.MariaDb,0.3.1,Luca Pasquini,"MariaDB support for Zenze: the MariaDB dialect (RETURNING, upsert with VALUES()) on top of Zenze.Providers.MySql, and the AddZenzeMariaDb extension"
+2026-11-30T08:12:14.177Z,Zenze.Providers.MySql,0.3.1,Luca Pasquini,"MySQL support for Zenze: dialect, MySQL functions and optimizer hints, named locks, and the AddZenzeMySql extension with the MySqlConnector driver"
+2026-11-30T08:12:16.26Z,Zenze.Migrations.Sqlite,0.3.1,Luca Pasquini,"The migrations of Zenze on SQLite: the history table, each script in an immediate transaction"
+2026-11-30T08:12:17.68Z,Zenze.Migrations.MySql,0.3.1,Luca Pasquini,The migrations of Zenze on MySQL: the history table and a named lock of the server (GET_LOCK)
+2026-11-30T08:12:20.453Z,Zenze.Migrations.PostgreSql,0.3.1,Luca Pasquini,"The migrations of Zenze on PostgreSQL: the history table and an advisory lock, the schema chosen with the search path"
+2026-11-30T08:12:24.797Z,Zenze.Queries,0.3.1,Luca Pasquini,"Zenze query builder: SELECT, INSERT, UPDATE and DELETE written fluently and parametrized, with expressions, window functions, joins, CTEs, upserts, locks and hints, for every database dialect"
+2026-11-30T08:12:26.623Z,Zenze.Migrations.MariaDb,0.3.1,Luca Pasquini,"The migrations of Zenze on MariaDB: the history table and the named lock of the server, on top of Zenze.Migrations.MySql"
+2026-11-30T08:12:28.55Z,Zenze.Migrations,0.3.1,Luca Pasquini,"Migrations for Zenze: SQL scripts applied in order to the databases registered with Zenze, with a history table, a check of the scripts already applied and a lock between instances"

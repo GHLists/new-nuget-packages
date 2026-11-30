@@ -12,32 +12,40 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 07:21 UTC
+## Latest list — 2026-11-30 08:20 UTC
 
-New packages created between 2026-11-30 06:20 UTC and 2026-11-30 07:21 UTC.
+New packages created between 2026-11-30 07:21 UTC and 2026-11-30 08:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-11-30T07-21-16-042934Z.csv)
+[Full CSV](data/new-nuget-packages-2026-11-30T08-20-06-077837Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-11-30 06:20:53 | [AtomUI.Icons.Int](https://www.nuget.org/packages/AtomUI.Icons.Int) | 6.3.1 | Qinware | JetBrains Int UI icon package for Avalonia and AtomUI. |
-| 2026-11-30 06:21:20 | [AtomUI.Fonts.Inter](https://www.nuget.org/packages/AtomUI.Fonts.Inter) | 6.3.1 | Qinware | Embedded Inter UI fonts for Avalonia and AtomUI Int design language. |
-| 2026-11-30 06:21:22 | [AtomUI.Fonts.JetBrainsMono](https://www.nuget.org/packages/AtomUI.Fonts.JetBrainsMono) | 6.3.1 | Qinware | Embedded JetBrains Mono code fonts for Avalonia and AtomUI Int design language. |
-| 2026-11-30 06:21:23 | [AtomUI.Controls.Themes.Int](https://www.nuget.org/packages/AtomUI.Controls.Themes.Int) | 6.3.1 | Qinware | Int UI values for shared AtomUI controls. |
-| 2026-11-30 06:21:24 | [AtomUI.Desktop.Controls.Themes.Int](https://www.nuget.org/packages/AtomUI.Desktop.Controls.Themes.Int) | 6.3.1 | Qinware | Int UI values for AtomUI desktop controls. |
-| 2026-11-30 06:21:26 | [AtomUI.Desktop.Controls.ColorPicker.Themes.Int](https://www.nuget.org/packages/AtomUI.Desktop.Controls.ColorPicker.Themes.Int) | 6.3.1 | Qinware | Int UI values for AtomUI ColorPicker controls. |
-| 2026-11-30 06:21:32 | [AtomUI.Desktop.Controls.DataGrid.Themes.Int](https://www.nuget.org/packages/AtomUI.Desktop.Controls.DataGrid.Themes.Int) | 6.3.1 | Qinware | Int UI values for AtomUI DataGrid controls. |
-| 2026-11-30 06:22:39 | [Hakiri](https://www.nuget.org/packages/Hakiri) | 0.3.1 | Jattac | Hakiri in one package: the AI interop contract, tool catalog, OpenAI-compatible… |
-| 2026-11-30 06:23:52 | [Oakrey.Applications.Settings.Secure](https://www.nuget.org/packages/Oakrey.Applications.Settings.Secure) | 8.0.0 | Oakrey | Readable JSON secure settings service for critical values stored in SecuredSett… |
-| 2026-11-30 06:24:04 | [Oakrey.Applications.UserRoles](https://www.nuget.org/packages/Oakrey.Applications.UserRoles) | 8.0.0 | Oakrey | User and role provider for application privileges, role tokens, audit identity… |
-| 2026-11-30 06:31:23 | [ShadPay.Sdk](https://www.nuget.org/packages/ShadPay.Sdk) | 1.2.0 | ShadPay | Official .NET client library for the ShadPay merchant API (/v1). All amounts ar… |
-| 2026-11-30 06:40:50 | [Temp.Vision.UI](https://www.nuget.org/packages/Temp.Vision.UI) | 1.1.1130.339 | Temp.Vision.UI | Package Description |
-| 2026-11-30 06:41:53 | [Bzbs.NetCore.Common.Seq](https://www.nuget.org/packages/Bzbs.NetCore.Common.Seq) | 4.3.4 | Buzzebees | Buzzebees Common Library - SEQ structured logging with Serilog. Supports config… |
-| 2026-11-30 06:55:45 | [GitHubMetaLib](https://www.nuget.org/packages/GitHubMetaLib) | 1.0.1 | David Jones | Shared library for GitHub traffic API access, SQLite data access, and secure PA… |
-| 2026-11-30 07:03:25 | [EncDotNet.S100.Datasets.Nis](https://www.nuget.org/packages/EncDotNet.S100.Datasets.Nis) | 0.31.0 | Phillip Hoff | Reads an Esri ArcGIS Maritime S-57 Nautical Information System (NIS) and conver… |
-| 2026-11-30 07:07:42 | [C1.Blazor.ColorPicker.Cn](https://www.nuget.org/packages/C1.Blazor.ColorPicker.Cn) | 10.0.20262.75-beta | GrapeCity Software, Inc. | Using ComponentOne ColorPicker™ for Blazor, select colors from professionally-d… |
-| 2026-11-30 07:07:52 | [C1.Blazor.Diagram.Cn](https://www.nuget.org/packages/C1.Blazor.Diagram.Cn) | 10.0.20262.75-beta | GrapeCity Software, Inc. | Flexchart是笛卡尔图表控件。 支持line, area, scatter, bubble, candle, column, bar 和 HLOCHLO… |
-| 2026-11-30 07:08:35 | [Nai.AvalonEdit](https://www.nuget.org/packages/Nai.AvalonEdit) | 1.1.1 | linuxsand | Nai.AvalonEdit 是一个通用、开箱即用的 C# 代码编辑器控件库（基于 ICSharpCode.AvalonEdit 与 NRefactory），… |
+| 2026-11-30 07:24:56 | [C1.Win.Command.HamburgerMenu.Cn](https://www.nuget.org/packages/C1.Win.Command.HamburgerMenu.Cn) | 10.0.20262.832 | GrapeCity Software inc. | ComponentOne WinForms HamburgerMenu 是高度可自定义的导航控件，提供现代化的可折叠侧边菜单，并支持自适应显示模式和集成导航项。 |
+| 2026-11-30 07:37:09 | [AbyssEngine.Sdk.Native.linux-x64](https://www.nuget.org/packages/AbyssEngine.Sdk.Native.linux-x64) | 0.9.0 | Null Software | The AbyssEngine SDK's native library for linux-x64, which a game built with Aby… |
+| 2026-11-30 07:37:44 | [Oppo.Heytap.Widget](https://www.nuget.org/packages/Oppo.Heytap.Widget) | 7.0.18 | OPPO | .NET for Android binding of the OPPO HeyTap wearable widget SDK (heytap-widget)… |
+| 2026-11-30 07:40:14 | [AbyssEngine.Sdk.Native.osx-arm64](https://www.nuget.org/packages/AbyssEngine.Sdk.Native.osx-arm64) | 0.9.0 | Null Software | The AbyssEngine SDK's native library for osx-arm64, which a game built with Aby… |
+| 2026-11-30 07:45:33 | [AbyssEngine.Sdk.Native.win-x64](https://www.nuget.org/packages/AbyssEngine.Sdk.Native.win-x64) | 0.9.0 | Null Software | The AbyssEngine SDK's native library for win-x64, which a game built with Abyss… |
+| 2026-11-30 07:48:16 | [AbyssEngine.Sdk](https://www.nuget.org/packages/AbyssEngine.Sdk) | 0.9.0 | Null Software | The AbyssEngine SDK: a game's project is <Project Sdk="AbyssEngine.Sdk/0.9.0">. |
+| 2026-11-30 07:56:06 | [TensorSharp.Studio](https://www.nuget.org/packages/TensorSharp.Studio) | 2026.11.29 | Zhongkai Fu | Shared local video studio project, command, job, and rendering services. |
+| 2026-11-30 07:56:10 | [TensorSharp.Telemetry](https://www.nuget.org/packages/TensorSharp.Telemetry) | 2026.11.29 | Zhongkai Fu | Opt-in OpenTelemetry traces, metrics and logs for TensorSharp hosts: OTLP to an… |
+| 2026-11-30 07:56:36 | [MediatrZ.Contracts](https://www.nuget.org/packages/MediatrZ.Contracts) | 1.0.1 | pastillazz | Contracts for MediatrZ, a modified fork of MediatR 12.5.0. |
+| 2026-11-30 07:56:39 | [MediatrZ](https://www.nuget.org/packages/MediatrZ) | 1.0.1 | pastillazz | Fork of MediatR 12.5.0 with MediatrZ namespaces. Provides in-process messaging… |
+| 2026-11-30 08:02:31 | [YAFNET.Data.Sqlite.Data](https://www.nuget.org/packages/YAFNET.Data.Sqlite.Data) | 4.1.0 | Ingo Herbote | YAF.NET SQLite Data Layer for Microsoft.Data.Sqlite. |
+| 2026-11-30 08:08:57 | [SealedEnv.DotEnv](https://www.nuget.org/packages/SealedEnv.DotEnv) | 1.0.2 | SealedEnv.DotEnv | .env file provider for SealedEnv — layer dotenv files under the process environ… |
+| 2026-11-30 08:09:04 | [SealedEnv](https://www.nuget.org/packages/SealedEnv) | 1.0.2 | Algorithman | Source-generated, AOT-friendly, strongly-typed environment variable configurati… |
+| 2026-11-30 08:12:00 | [Zenze.Tool](https://www.nuget.org/packages/Zenze.Tool) | 0.3.1 | Luca Pasquini | The zenze command line tool: generates entities, table maps and crudders from t… |
+| 2026-11-30 08:12:03 | [Zenze.Orm](https://www.nuget.org/packages/Zenze.Orm) | 0.3.1 | Luca Pasquini | Zenze micro-ORM: the base of the crudders, table maps and entities generated fr… |
+| 2026-11-30 08:12:04 | [Zenze.Providers.Sqlite](https://www.nuget.org/packages/Zenze.Providers.Sqlite) | 0.3.1 | Luca Pasquini | SQLite support for Zenze: dialect and the AddZenzeSqlite extension with the Mic… |
+| 2026-11-30 08:12:06 | [Zenze.Providers.PostgreSql](https://www.nuget.org/packages/Zenze.Providers.PostgreSql) | 0.3.1 | Luca Pasquini | PostgreSQL support for Zenze: dialect and the AddZenzePostgreSql extension with… |
+| 2026-11-30 08:12:08 | [Zenze.Ado](https://www.nuget.org/packages/Zenze.Ado) | 0.3.1 | Luca Pasquini | Zenze database session: one connection and transaction for a unit of work, SQL… |
+| 2026-11-30 08:12:12 | [Zenze.Providers.MariaDb](https://www.nuget.org/packages/Zenze.Providers.MariaDb) | 0.3.1 | Luca Pasquini | MariaDB support for Zenze: the MariaDB dialect (RETURNING, upsert with VALUES()… |
+| 2026-11-30 08:12:14 | [Zenze.Providers.MySql](https://www.nuget.org/packages/Zenze.Providers.MySql) | 0.3.1 | Luca Pasquini | MySQL support for Zenze: dialect, MySQL functions and optimizer hints, named lo… |
+| 2026-11-30 08:12:16 | [Zenze.Migrations.Sqlite](https://www.nuget.org/packages/Zenze.Migrations.Sqlite) | 0.3.1 | Luca Pasquini | The migrations of Zenze on SQLite: the history table, each script in an immedia… |
+| 2026-11-30 08:12:17 | [Zenze.Migrations.MySql](https://www.nuget.org/packages/Zenze.Migrations.MySql) | 0.3.1 | Luca Pasquini | The migrations of Zenze on MySQL: the history table and a named lock of the ser… |
+| 2026-11-30 08:12:20 | [Zenze.Migrations.PostgreSql](https://www.nuget.org/packages/Zenze.Migrations.PostgreSql) | 0.3.1 | Luca Pasquini | The migrations of Zenze on PostgreSQL: the history table and an advisory lock,… |
+| 2026-11-30 08:12:24 | [Zenze.Queries](https://www.nuget.org/packages/Zenze.Queries) | 0.3.1 | Luca Pasquini | Zenze query builder: SELECT, INSERT, UPDATE and DELETE written fluently and par… |
+| 2026-11-30 08:12:26 | [Zenze.Migrations.MariaDb](https://www.nuget.org/packages/Zenze.Migrations.MariaDb) | 0.3.1 | Luca Pasquini | The migrations of Zenze on MariaDB: the history table and the named lock of the… |
+| 2026-11-30 08:12:28 | [Zenze.Migrations](https://www.nuget.org/packages/Zenze.Migrations) | 0.3.1 | Luca Pasquini | Migrations for Zenze: SQL scripts applied in order to the databases registered… |
 
 ## Data source
 
