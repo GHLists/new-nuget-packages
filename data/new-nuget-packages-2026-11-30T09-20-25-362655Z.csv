@@ -1,0 +1,14 @@
+created_at,package,version,authors,description
+2026-11-30T08:25:36.803Z,Intent.Modules.Metadata.ApiGateway,1.0.0,Intent Architect,Package for accessing the Api Gateway elements.
+2026-11-30T08:26:55.263Z,VpnHood.Manager.Console.Client,5.0.0,OmegaHood LLC,"The client of VpnHood! MANAGER's console API: projects, servers and access keys."
+2026-11-30T08:40:38.85Z,Marmotte.Devops,0.1.3-beta,rflechner,A minimalist C# DSL for scripting builds with .NET file-based apps.
+2026-11-30T08:40:39.407Z,Marmotte.Devops.Build,0.1.3-beta,rflechner,A minimalist C# DSL for scripting builds with .NET file-based apps.
+2026-11-30T08:40:39.967Z,Marmotte.Devops.Deploy,0.1.3-beta,rflechner,Package Description
+2026-11-30T08:41:45.647Z,JsonSchema.Net.hu-HU,1.0.0,Greg Dennis,JsonSchema.Net Locale Hungarian (hu-HU)
+2026-11-30T08:59:47.36Z,MusselGantt.Core,1.0.0,machi_pon,"Model, calendars, scheduling, undo and JSON of MusselGantt, without UI"
+2026-11-30T08:59:57.237Z,MusselGantt,1.0.0,machi_pon,"Gantt chart for Blazor with a task table and a timeline, edited by typing and dragging"
+2026-11-30T09:02:37.867Z,AIKernel.Providers.Svs,0.3.0,Takuya Sogawa,AIKernel 0.3.0 capability adapter for an externally provisioned score singing engine.
+2026-11-30T09:05:44.253Z,AutoGrpc,1.0.0,AutoGrpc,AutoGrpc Core Abstractions - Mark your services with [GrpcService] and let the generator do the rest.
+2026-11-30T09:05:47.987Z,AutoGrpc.AspNetCore,1.0.0,AutoGrpc,"AutoGrpc ASP.NET Core server-side integration - AddAutoGrpc(), MapAutoGrpcServices()."
+2026-11-30T09:05:50.92Z,AutoGrpc.Client,1.0.0,AutoGrpc,AutoGrpc strong-typed gRPC client registration - AddAutoGrpcClient<T>().
+2026-11-30T09:07:20.887Z,GroupDocs.Merger.Net48,26.11.0,Aspose,Runtime assemblies for GroupDocs.Merger targeting .NET Framework 4.8. Install directly or through the GroupDocs.Merger metapackage.
