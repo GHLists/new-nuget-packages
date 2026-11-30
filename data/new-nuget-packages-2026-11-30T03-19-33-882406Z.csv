@@ -1,0 +1,3 @@
+created_at,package,version,authors,description
+2026-11-30T02:24:12.09Z,Alternet.UI.Controls,1.2.3,AlterNET Software,AlterNET UI Controls: XControls for multi-platform use.
+2026-11-30T02:39:42.077Z,Av.Design,0.5.0,Av.Design,"Av Avalonia 组件库单包分发：39 个组件程序集 + 内置默认主题，一行 AvDesignHost.Configure() 全库可用。目标框架 net10.0（消费方项目也须为 net10.0）。XAML 用 xmlns:av=""https://av.design/ui""。安装步骤与常见问题见包内 README。"
