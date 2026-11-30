@@ -1,0 +1,5 @@
+created_at,package,version,authors,description
+2026-11-30T03:37:14.313Z,Jh.Pipeline,1.0.0,诸葛建国,轻量级业务流程管道引擎（零第三方依赖）：把一次业务调用拆分为「校验阶段 → 事务前 → 事务中 → 事务后」四段流水线。 支持 Key/Dependencies 依赖校验、按 ExecutionMode 自动排序、IsBreak/IsSubmit 短路、WarningData 警告短路、逐步耗时统计，以及可插拔事务（Begin/Commit/Rollback）。 目标框架 .NET 6 ~ .NET 11，只依赖 BCL。
+2026-11-30T03:45:23.207Z,OpenRobot.Edge.Decision.Client,0.1.0,OpenRobot,业务应用接入 EdgeWebApi 决策规则的客户端：规则拉取、应用启动声明。
+2026-11-30T03:48:00.15Z,XISOSharp.Cli,2.2.0,purelogiccode,"XISOSharp command-line tool: create, extract, list, rewrite, compress and archive Xbox XISO/XDVDFS images. Reads ISO, split ISO, CISO, CCI and ZAR; writes XISO, CISO, CCI and ZAR; includes Redump/XboxKit archival modes."
+2026-11-30T03:55:06.217Z,Universal.EcmaScriptModule.AspNetCore,1.0.0,Andrew Ong,Build and host private local ECMAScript module projects in .NET and ASP.NET Core applications.

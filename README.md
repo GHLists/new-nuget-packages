@@ -12,16 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 03:19 UTC
+## Latest list — 2026-11-30 04:21 UTC
 
-New packages created between 2026-11-30 02:20 UTC and 2026-11-30 03:19 UTC.
+New packages created between 2026-11-30 03:19 UTC and 2026-11-30 04:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-11-30T03-19-33-882406Z.csv)
+[Full CSV](data/new-nuget-packages-2026-11-30T04-21-07-001317Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-11-30 02:24:12 | [Alternet.UI.Controls](https://www.nuget.org/packages/Alternet.UI.Controls) | 1.2.3 | AlterNET Software | AlterNET UI Controls: XControls for multi-platform use. |
-| 2026-11-30 02:39:42 | [Av.Design](https://www.nuget.org/packages/Av.Design) | 0.5.0 | Av.Design | Av Avalonia 组件库单包分发：39 个组件程序集 + 内置默认主题，一行 AvDesignHost.Configure() 全库可用。目标框架 ne… |
+| 2026-11-30 03:37:14 | [Jh.Pipeline](https://www.nuget.org/packages/Jh.Pipeline) | 1.0.0 | 诸葛建国 | 轻量级业务流程管道引擎（零第三方依赖）：把一次业务调用拆分为「校验阶段 → 事务前 → 事务中 → 事务后」四段流水线。 支持 Key/Dependencie… |
+| 2026-11-30 03:45:23 | [OpenRobot.Edge.Decision.Client](https://www.nuget.org/packages/OpenRobot.Edge.Decision.Client) | 0.1.0 | OpenRobot | 业务应用接入 EdgeWebApi 决策规则的客户端：规则拉取、应用启动声明。 |
+| 2026-11-30 03:48:00 | [XISOSharp.Cli](https://www.nuget.org/packages/XISOSharp.Cli) | 2.2.0 | purelogiccode | XISOSharp command-line tool: create, extract, list, rewrite, compress and archi… |
+| 2026-11-30 03:55:06 | [Universal.EcmaScriptModule.AspNetCore](https://www.nuget.org/packages/Universal.EcmaScriptModule.AspNetCore) | 1.0.0 | Andrew Ong | Build and host private local ECMAScript module projects in .NET and ASP.NET Cor… |
 
 ## Data source
 
