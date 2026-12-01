@@ -1,0 +1,12 @@
+created_at,package,version,authors,description
+2026-12-01T22:36:50.03Z,Hexalith.Folders.Cli,2.4.0,Hexalith Contributors,"Compatibility binary, not retired; see ""Legacy compatibility surfaces"" in the repository README for its removal gate. Hexalith Folders command-line adapter scaffold."
+2026-12-01T22:36:55.577Z,Hexalith.Folders.ServiceDefaults,2.4.0,Hexalith Contributors,Tenant-scoped repository-backed folder management module for .NET built on Hexalith.EventStore.
+2026-12-01T22:37:31.953Z,A2UI.Agent,1.0.0,A2UI.Agent,Provider-neutral A2UI Agent SDK for .NET.
+2026-12-01T22:38:00.083Z,A2UI.Core,1.0.0,A2UI.Core,Headless A2UI protocol and state engine for .NET.
+2026-12-01T22:46:42.573Z,AnyCli,1.0.0,Adam Shirt,"A source-generated, AOT-friendly command-line framework for .NET"
+2026-12-01T22:46:44.79Z,AnyCli.SpectreConsole,1.0.0,Adam Shirt,"Spectre.Console adaptor for AnyCli command-line applications, including ANSI console output."
+2026-12-01T22:53:09.37Z,SharpCoder.Cli,0.25.0,Rob,"Interactive terminal coding agent built on SharpCoder, with streaming output, inline tool-call display, automatic managed sessions and YAML/dotenv configuration."
+2026-12-01T22:53:19.44Z,JRK.JevRunner.Imaging,0.9.1,Jeppe Roi Kristensen,"Optional image helpers for JRK.JevRunner. Validate image files, proportionally upscale or downscale them, and render normalized Jev bounding-box answers without modifying source files."
+2026-12-01T22:58:07.31Z,Ambystech.Relate.AgentFramework,1.1.0,Ambystech,Graph recall for Microsoft Agent Framework using embedded Relate.
+2026-12-01T23:02:00.473Z,CODE.Framework.Services.Dsl,2.4.0,Markus Egger Inc.,Build-time tooling for the CODE Framework Services contract DSL
+2026-12-01T23:08:27.647Z,Xyo.Client,0.1.0,Arie Trouw,Primary C#/.NET SDK for XYO Protocol 2.0 and the XL1 Chain Protocol

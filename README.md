@@ -12,28 +12,25 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 22:20 UTC
+## Latest list — 2026-12-01 23:21 UTC
 
-New packages created between 2026-12-01 21:21 UTC and 2026-12-01 22:20 UTC.
+New packages created between 2026-12-01 22:20 UTC and 2026-12-01 23:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-01T22-20-52-092875Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-01T23-21-00-826912Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-01 21:24:47 | [Atli.Reports.Blazor.Tailwind](https://www.nuget.org/packages/Atli.Reports.Blazor.Tailwind) | 0.26.1 | Atli | Compile a small Tailwind CSS v4 stylesheet for each Blazor report during build… |
-| 2026-12-01 21:24:50 | [Atli.Reports.Blazor.Components](https://www.nuget.org/packages/Atli.Reports.Blazor.Components) | 0.26.1 | Atli | Blazor components for Atli.Reports.Blazor report templates. |
-| 2026-12-01 21:26:30 | [Atli.Reports.Blazor.Tailwind.Discovery](https://www.nuget.org/packages/Atli.Reports.Blazor.Tailwind.Discovery) | 0.26.1 | Atli | Build-time component and Tailwind candidate manifests for Razor component libra… |
-| 2026-12-01 21:26:31 | [Atli.Reports.Aspire.Hosting](https://www.nuget.org/packages/Atli.Reports.Aspire.Hosting) | 0.26.1 | Atli | An Aspire hosting integration for the Atli Reports server, the HTML to PDF cont… |
-| 2026-12-01 21:26:36 | [Atli.Reports.Client](https://www.nuget.org/packages/Atli.Reports.Client) | 0.26.1 | Atli | A typed client for the Atli Reports server. Implements IHtmlToPdfConverter over… |
-| 2026-12-01 21:26:40 | [Atli.Reports.Engine](https://www.nuget.org/packages/Atli.Reports.Engine) | 0.26.1 | Atli | HTML-to-PDF conversion for .NET. Renders HTML in headless Chrome or Edge over t… |
-| 2026-12-01 21:26:44 | [Atli.Reports.Blazor](https://www.nuget.org/packages/Atli.Reports.Blazor) | 0.26.1 | Atli | Generate PDF reports from Blazor components. Map a component to an HTTP endpoin… |
-| 2026-12-01 21:26:47 | [Atli.Reports.Aspire.Hosting.Azure](https://www.nuget.org/packages/Atli.Reports.Aspire.Hosting.Azure) | 0.26.1 | Atli | Aspire deployment of the hosted Reports gateway, provisioning service and isola… |
-| 2026-12-01 21:42:46 | [StarInterpreter](https://www.nuget.org/packages/StarInterpreter) | 1.0.0 | Lisyaka46 | Библиотека интерпретатора, основаный на "Команда* Параметр". |
-| 2026-12-01 21:45:54 | [BlazorFeatures.Tools.Client.Web](https://www.nuget.org/packages/BlazorFeatures.Tools.Client.Web) | 3.0.0 | Federico Mangini | Browser event channels and durable operation cursors for BlazorFeatures. |
-| 2026-12-01 21:45:55 | [BlazorFeatures.Tools.Server.Web](https://www.nuget.org/packages/BlazorFeatures.Tools.Server.Web) | 3.0.0 | Federico Mangini | Interactive Server circuit integration for events and durable operations. |
-| 2026-12-01 21:59:09 | [NetCoreWebKit](https://www.nuget.org/packages/NetCoreWebKit) | 1.0.0 | NetCore_Web_Structure | Asistente paso a paso para crear aplicaciones web ASP.NET Core Razor Pages con… |
-| 2026-12-01 22:14:46 | [PlayerFrisk.OpenMod](https://www.nuget.org/packages/PlayerFrisk.OpenMod) | 1.0.0 | Nasiva | Unturned OpenMod plugin for live player inventory inspection and item managemen… |
-| 2026-12-01 22:15:31 | [NPCCommands.OpenMod](https://www.nuget.org/packages/NPCCommands.OpenMod) | 1.0.0 | Nasiva | Unturned OpenMod plugin that automatically executes configured console or playe… |
+| 2026-12-01 22:36:50 | [Hexalith.Folders.Cli](https://www.nuget.org/packages/Hexalith.Folders.Cli) | 2.4.0 | Hexalith Contributors | Compatibility binary, not retired; see "Legacy compatibility surfaces" in the r… |
+| 2026-12-01 22:36:55 | [Hexalith.Folders.ServiceDefaults](https://www.nuget.org/packages/Hexalith.Folders.ServiceDefaults) | 2.4.0 | Hexalith Contributors | Tenant-scoped repository-backed folder management module for .NET built on Hexa… |
+| 2026-12-01 22:37:31 | [A2UI.Agent](https://www.nuget.org/packages/A2UI.Agent) | 1.0.0 | A2UI.Agent | Provider-neutral A2UI Agent SDK for .NET. |
+| 2026-12-01 22:38:00 | [A2UI.Core](https://www.nuget.org/packages/A2UI.Core) | 1.0.0 | A2UI.Core | Headless A2UI protocol and state engine for .NET. |
+| 2026-12-01 22:46:42 | [AnyCli](https://www.nuget.org/packages/AnyCli) | 1.0.0 | Adam Shirt | A source-generated, AOT-friendly command-line framework for .NET |
+| 2026-12-01 22:46:44 | [AnyCli.SpectreConsole](https://www.nuget.org/packages/AnyCli.SpectreConsole) | 1.0.0 | Adam Shirt | Spectre.Console adaptor for AnyCli command-line applications, including ANSI co… |
+| 2026-12-01 22:53:09 | [SharpCoder.Cli](https://www.nuget.org/packages/SharpCoder.Cli) | 0.25.0 | Rob | Interactive terminal coding agent built on SharpCoder, with streaming output, i… |
+| 2026-12-01 22:53:19 | [JRK.JevRunner.Imaging](https://www.nuget.org/packages/JRK.JevRunner.Imaging) | 0.9.1 | Jeppe Roi Kristensen | Optional image helpers for JRK.JevRunner. Validate image files, proportionally… |
+| 2026-12-01 22:58:07 | [Ambystech.Relate.AgentFramework](https://www.nuget.org/packages/Ambystech.Relate.AgentFramework) | 1.1.0 | Ambystech | Graph recall for Microsoft Agent Framework using embedded Relate. |
+| 2026-12-01 23:02:00 | [CODE.Framework.Services.Dsl](https://www.nuget.org/packages/CODE.Framework.Services.Dsl) | 2.4.0 | Markus Egger Inc. | Build-time tooling for the CODE Framework Services contract DSL |
+| 2026-12-01 23:08:27 | [Xyo.Client](https://www.nuget.org/packages/Xyo.Client) | 0.1.0 | Arie Trouw | Primary C#/.NET SDK for XYO Protocol 2.0 and the XL1 Chain Protocol |
 
 ## Data source
 
