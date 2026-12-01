@@ -1,0 +1,6 @@
+created_at,package,version,authors,description
+2026-12-01T10:32:23.277Z,Vord.AspNetCore.Mcp,1.0.0,Vord,"Accept Vord agent tokens at your ASP.NET Core MCP server: AddVordMcpAuthentication() validates RFC 8693 delegated tokens from Vord (the signature, the actor, and a delegation target that must be this server), serves RFC 9728 protected-resource metadata, and makes [RequiresPermission] on MCP tools r…"
+2026-12-01T10:32:27.46Z,Vord.Sdk,1.0.0,Vord,"Relying-party .NET SDK for the Vord service: OIDC authentication wiring, JWT-bearer validation, claims helpers, and a typed management API client."
+2026-12-01T10:32:30.36Z,Vord.AspNetCore.Authorization,1.0.0,Vord,"Permission-based authorization for ASP.NET Core apps secured by Vord: the [RequiresPermission] attribute, a policy provider and requirement handler, a code-declared permission manifest synced to Vord on boot, and a choice of permission source — the permissions access-token claim by default, or an o…"
+2026-12-01T11:12:40.773Z,NovoDwarf.Utilities,1.0.0,NovoDwarf,Reusable helpers for disposable resources and collections.
+2026-12-01T11:12:54.707Z,NovoDwarf.FS,2.0.0,NovoDwarf,Interfaces and local implementations for file system operations.
