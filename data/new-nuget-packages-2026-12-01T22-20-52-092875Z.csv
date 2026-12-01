@@ -1,0 +1,15 @@
+created_at,package,version,authors,description
+2026-12-01T21:24:47.007Z,Atli.Reports.Blazor.Tailwind,0.26.1,Atli,"Compile a small Tailwind CSS v4 stylesheet for each Blazor report during build and publish, without Node.js."
+2026-12-01T21:24:50.25Z,Atli.Reports.Blazor.Components,0.26.1,Atli,Blazor components for Atli.Reports.Blazor report templates.
+2026-12-01T21:26:30.39Z,Atli.Reports.Blazor.Tailwind.Discovery,0.26.1,Atli,Build-time component and Tailwind candidate manifests for Razor component libraries.
+2026-12-01T21:26:31.943Z,Atli.Reports.Aspire.Hosting,0.26.1,Atli,"An Aspire hosting integration for the Atli Reports server, the HTML to PDF container: builder.AddReportsServer(""reports"") runs the ghcr.io/atlitech/reports-server image released with this package, with its health check, telemetry, typed engine settings, and the connection string Atli.Reports.Client…"
+2026-12-01T21:26:36.837Z,Atli.Reports.Client,0.26.1,Atli,"A typed client for the Atli Reports server. Implements IHtmlToPdfConverter over HTTP, so an app switches between the in-process engine and a remote server by registration only. NativeAOT compatible."
+2026-12-01T21:26:40.583Z,Atli.Reports.Engine,0.26.1,Atli,HTML-to-PDF conversion for .NET. Renders HTML in headless Chrome or Edge over the Chrome DevTools Protocol and returns the PDF. NativeAOT compatible.
+2026-12-01T21:26:44.26Z,Atli.Reports.Blazor,0.26.1,Atli,Generate PDF reports from Blazor components. Map a component to an HTTP endpoint or render it from your own code.
+2026-12-01T21:26:47.83Z,Atli.Reports.Aspire.Hosting.Azure,0.26.1,Atli,"Aspire deployment of the hosted Reports gateway, provisioning service and isolated Azure Container Apps Sandbox renderers."
+2026-12-01T21:42:46.8Z,StarInterpreter,1.0.0,Lisyaka46,"Библиотека интерпретатора, основаный на ""Команда* Параметр""."
+2026-12-01T21:45:54.163Z,BlazorFeatures.Tools.Client.Web,3.0.0,Federico Mangini,Browser event channels and durable operation cursors for BlazorFeatures.
+2026-12-01T21:45:55.937Z,BlazorFeatures.Tools.Server.Web,3.0.0,Federico Mangini,Interactive Server circuit integration for events and durable operations.
+2026-12-01T21:59:09.027Z,NetCoreWebKit,1.0.0,NetCore_Web_Structure,"Asistente paso a paso para crear aplicaciones web ASP.NET Core Razor Pages con el kit NetCore_Web_Structure: EF Core (Repository + Unit of Work), Identity local con cookie + 2FA opcional, CSP estricta, SQL Server o PostgreSQL, guía para IA incluida."
+2026-12-01T22:14:46.063Z,PlayerFrisk.OpenMod,1.0.0,Nasiva,"Unturned OpenMod plugin for live player inventory inspection and item management. Supports direct admin frisking (take and place items), consent-based frisk requests (/friskaccept, /friskdeny), police and staff chat alerts, item take/place audit logs, and non-blocking Discord webhook logging. Autho…"
+2026-12-01T22:15:31.347Z,NPCCommands.OpenMod,1.0.0,Nasiva,"Unturned OpenMod plugin that automatically executes configured console or player commands when an NPC quest flag reaches a target value. Supports custom flag matching, cooldowns, optional permissions, and live config reload without requiring Cheats. Author: Nasiva | Discord: nasiva"
