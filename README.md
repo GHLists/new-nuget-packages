@@ -12,31 +12,27 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 17:20 UTC
+## Latest list — 2026-12-01 18:22 UTC
 
-New packages created between 2026-12-01 16:19 UTC and 2026-12-01 17:20 UTC.
+New packages created between 2026-12-01 17:20 UTC and 2026-12-01 18:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-01T17-20-51-424116Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-01T18-22-13-880672Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-01 16:27:20 | [Tooark.Media.Video](https://www.nuget.org/packages/Tooark.Media.Video) | 5.0.0 | Paulo Sergio de Freitas Junior | Library that turns one uploaded video into streaming renditions by calling the… |
-| 2026-12-01 16:27:29 | [Tooark.Mediator.Caching](https://www.nuget.org/packages/Tooark.Mediator.Caching) | 5.0.0 | Paulo Sergio de Freitas Junior | Library that caches Tooark.Mediator queries with Tooark.Caching and removes the… |
-| 2026-12-01 16:27:56 | [TLS](https://www.nuget.org/packages/TLS) | 0.6.0 | HMBSbige | Fully managed TLS and DTLS for .NET |
-| 2026-12-01 16:30:51 | [Tooark.Caching.Distributed](https://www.nuget.org/packages/Tooark.Caching.Distributed) | 5.0.0 | Paulo Sergio de Freitas Junior | Library that adds the distributed level to Tooark.Caching over one connection s… |
-| 2026-12-01 16:31:38 | [Tooark.Caching](https://www.nuget.org/packages/Tooark.Caching) | 5.0.0 | Paulo Sergio de Freitas Junior | Library for application caching in .NET projects: get-or-set with stampede prot… |
-| 2026-12-01 16:31:42 | [Tooark.Media.Image](https://www.nuget.org/packages/Tooark.Media.Image) | 5.0.0 | Paulo Sergio de Freitas Junior | Library that turns one uploaded image into resized variants with Magick.NET: HE… |
-| 2026-12-01 16:40:01 | [ArchitectureGuardrails](https://www.nuget.org/packages/ArchitectureGuardrails) | 0.1.0 | jmfloreszazo | Small BCL-only reflection helpers, MSBuild project discovery and a configurable… |
-| 2026-12-01 16:49:22 | [AWSSDK.Context](https://www.nuget.org/packages/AWSSDK.Context) | 4.1.0 | Amazon Web Services | The Amazon Web Services SDK for .NET - AWS Context |
-| 2026-12-01 16:50:44 | [AWSSDK.Assurance](https://www.nuget.org/packages/AWSSDK.Assurance) | 4.1.0 | Amazon Web Services | The Amazon Web Services SDK for .NET - AWS Assurance |
-| 2026-12-01 16:52:38 | [NewLife.Imaging.Native](https://www.nuget.org/packages/NewLife.Imaging.Native) | 1.0.2026.1202 | 新生命开发团队 | Third-party native codec adapters for NewLife.Imaging: libjpeg-turbo, libpng, l… |
-| 2026-12-01 16:55:46 | [Hirondelle](https://www.nuget.org/packages/Hirondelle) | 0.4.0 | JB Wautier | Light migration tool for SQLite: runs embedded SQL scripts in order, one transa… |
-| 2026-12-01 16:57:13 | [DotNetDiag.HealthChecks.Milvus](https://www.nuget.org/packages/DotNetDiag.HealthChecks.Milvus) | 11.0.4 | Xabaril Contributors | HealthChecks.Milvus is the health check package for Milvus. |
-| 2026-12-01 17:03:55 | [OracleSqlParser.Fluent](https://www.nuget.org/packages/OracleSqlParser.Fluent) | 1.0.0 | aklein53 | Fluent builders that create and edit OracleSqlParser syntax trees (SELECT, INSE… |
-| 2026-12-01 17:05:07 | [SQLScriptDOM.Fluent](https://www.nuget.org/packages/SQLScriptDOM.Fluent) | 1.0.0 | aklein53 | Fluent builders that create and edit Microsoft ScriptDom T-SQL syntax trees (SE… |
-| 2026-12-01 17:05:44 | [NewLife.Vision](https://www.nuget.org/packages/NewLife.Vision) | 1.0.2026.1202 | 新生命开发团队 | Turn pixels into structured results such as text, barcodes, objects and faces,… |
-| 2026-12-01 17:07:51 | [Aiursoft.EmployeeCenter.Client](https://www.nuget.org/packages/Aiursoft.EmployeeCenter.Client) | 10.0.0 | empl | Access Aiursoft EmployeeCenter APIs from the command line using a personal API… |
-| 2026-12-01 17:08:05 | [Aiursoft.EmployeeCenter.SDK](https://www.nuget.org/packages/Aiursoft.EmployeeCenter.SDK) | 10.0.0 | Aiursoft.EmployeeCenter.SDK | Access EmployeeCenter APIs using a personal API key. |
+| 2026-12-01 17:21:26 | [ARX.AIRO.SDK.AdaptiveService](https://www.nuget.org/packages/ARX.AIRO.SDK.AdaptiveService) | 1.0.1 | X-Rising Lab Technologies OPC | The AIRO contract for records and Mekanisms: IArxAdaptiveService, the Mekanism… |
+| 2026-12-01 17:21:33 | [ARX.AIRO.SDK.Pulsar](https://www.nuget.org/packages/ARX.AIRO.SDK.Pulsar) | 1.0.1 | X-Rising Lab Technologies OPC | The AIRO Pulsar document (version 2): the definition model, its hand-written re… |
+| 2026-12-01 17:21:38 | [ARX.AIRO.SDK.Identity](https://www.nuget.org/packages/ARX.AIRO.SDK.Identity) | 1.0.1 | X-Rising Lab Technologies OPC | AIRO sign-in tokens: the claim names, the caller's identity, access levels, and… |
+| 2026-12-01 17:21:42 | [ARX.AIRO.SDK.Identity.AspNetCore](https://www.nuget.org/packages/ARX.AIRO.SDK.Identity.AspNetCore) | 1.0.1 | X-Rising Lab Technologies OPC | AIRO sign-in for ASP.NET Core services: the bearer-token scheme, the settings,… |
+| 2026-12-01 17:21:47 | [ARX.AIRO.SDK.AdaptiveService.Client](https://www.nuget.org/packages/ARX.AIRO.SDK.AdaptiveService.Client) | 1.0.1 | X-Rising Lab Technologies OPC | The remote AIRO client: IArxAdaptiveService and IArxQueue over the Adaptive ser… |
+| 2026-12-01 17:21:51 | [ARX.AIRO.SDK](https://www.nuget.org/packages/ARX.AIRO.SDK) | 1.0.1 | X-Rising Lab Technologies OPC | AIRO's .NET SDK in one install: the Mekanism and record contract, the remote cl… |
+| 2026-12-01 17:24:38 | [Asteroid.GodotTestSdk](https://www.nuget.org/packages/Asteroid.GodotTestSdk) | 0.1.2 | Asteroid.GodotTestSdk | MSBuild SDK for Godot test libraries loaded by a Godot host. |
+| 2026-12-01 17:45:52 | [NuvTools.Data.EntityFrameworkCore.Sqlite](https://www.nuget.org/packages/NuvTools.Data.EntityFrameworkCore.Sqlite) | 11.0.0 | Nuv Tools | SQLite integration for NuvTools.Data.EntityFrameworkCore with simplified DbCont… |
+| 2026-12-01 17:50:00 | [DominiqueBoerner.Meerkat.Templates](https://www.nuget.org/packages/DominiqueBoerner.Meerkat.Templates) | 1.17.0 | Dominique Börner | A template for "dotnet new" that creates a widget for Meerkat as a plugin: dotn… |
+| 2026-12-01 18:05:23 | [Doconut.NET8.Engines.Ocr](https://www.nuget.org/packages/Doconut.NET8.Engines.Ocr) | 26.11.0 | Smallize | OCR engine for Doconut .NET 8. With a licence that includes Search, it makes sc… |
+| 2026-12-01 18:05:45 | [Doconut.NET6.Engines.Ocr](https://www.nuget.org/packages/Doconut.NET6.Engines.Ocr) | 26.11.0 | Smallize | OCR engine for Doconut .NET 6. With a licence that includes Search, it makes sc… |
+| 2026-12-01 18:06:12 | [Doconut.NETStandard.Engines.Ocr](https://www.nuget.org/packages/Doconut.NETStandard.Engines.Ocr) | 26.11.0 | Smallize | OCR engine for Doconut .NET Standard 2.1. With a licence that includes Search,… |
+| 2026-12-01 18:06:59 | [Doconut.NETFramework.Engines.Ocr](https://www.nuget.org/packages/Doconut.NETFramework.Engines.Ocr) | 26.11.0 | Smallize | OCR engine for Doconut .NET Framework 4.7.2 (64-bit). With a licence that inclu… |
 
 ## Data source
 
