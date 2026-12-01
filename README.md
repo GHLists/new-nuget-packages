@@ -12,16 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 23:19 UTC
+## Latest list — 2026-12-01 00:21 UTC
 
-New packages created between 2026-11-30 22:20 UTC and 2026-11-30 23:19 UTC.
+New packages created between 2026-11-30 23:19 UTC and 2026-12-01 00:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-11-30T23-19-48-468027Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-01T00-21-25-952916Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-11-30 22:32:39 | [Supertext.Kentico.Xperience.Translation](https://www.nuget.org/packages/Supertext.Kentico.Xperience.Translation) | 1.0.0 | Supertext AG | Translate Xperience by Kentico content items and web pages into other languages… |
-| 2026-11-30 22:58:32 | [Waring.Maui.Carbon.Drive](https://www.nuget.org/packages/Waring.Maui.Carbon.Drive) | 0.5.0 | Joshua Waring | Drive mode for .NET MAUI apps built with Waring.Maui.Carbon: a script or an AI… |
+| 2026-11-30 23:21:35 | [Material.Design.3](https://www.nuget.org/packages/Material.Design.3) | 1.0.1 | Samse1337 | Complete Material Design 3 & Material 3 Expressive control library for Avalonia… |
+| 2026-11-30 23:24:10 | [Webority.Pdf.Cli](https://www.nuget.org/packages/Webority.Pdf.Cli) | 0.23.0 | webority-pdf | Package Description |
+| 2026-11-30 23:27:06 | [Webority.Pdf.Cli.linux-x64](https://www.nuget.org/packages/Webority.Pdf.Cli.linux-x64) | 0.23.0 | webority-pdf | Package Description |
+| 2026-11-30 23:33:08 | [Webority.Social.Inbox.Ai](https://www.nuget.org/packages/Webority.Social.Inbox.Ai) | 0.36.0 | Webority Technologies | The AI drafter that judges which inbox items get a thank you or a saved link re… |
+| 2026-12-01 00:02:19 | [Isotope](https://www.nuget.org/packages/Isotope) | 0.1.0 | Atypical Consulting | A small, AOT-friendly build automation library for C#: targets as code, failure… |
+| 2026-12-01 00:02:20 | [Isotope.Mcp](https://www.nuget.org/packages/Isotope.Mcp) | 0.1.0 | Atypical Consulting | Serves an Isotope build's targets to agents over the Model Context Protocol (st… |
+| 2026-12-01 00:09:12 | [Corfedo.Engine.Protocol](https://www.nuget.org/packages/Corfedo.Engine.Protocol) | 0.0.1 | Corfedo contributors | Internal infrastructure contracts between Corfedo Platform and Corfedo Search. |
 
 ## Data source
 
