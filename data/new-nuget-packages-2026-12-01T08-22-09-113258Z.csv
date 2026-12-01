@@ -1,0 +1,12 @@
+created_at,package,version,authors,description
+2026-12-01T07:43:16.003Z,SharpMUSH.Plugins.Scene.Abstractions,1.0.0,SharpMUSH.Plugins.Scene.Abstractions,"Interfaces and models of the SharpMUSH Scene System, for plugins that build on the Scene plugin."
+2026-12-01T07:43:17.237Z,SharpMUSH.Plugins.World.Abstractions,1.0.0,SharpMUSH.Plugins.World.Abstractions,"Read access to the SharpMUSH World plugin's stored maps, for plugins that build on the World plugin."
+2026-12-01T07:43:18.01Z,SharpMUSH.Plugins.Discord.Abstractions,1.0.0,SharpMUSH.Plugins.Discord.Abstractions,"Interfaces of the SharpMUSH Discord plugin: its bot's gateway client, members' messages and linked accounts, for plugins that build on the Discord plugin."
+2026-12-01T08:01:29.44Z,SharpPersistence.Migrator.Oracle,1.0.0,Md. Redwan Hossain,"Oracle dialect, DDL generator, and compatibility options for SharpPersistence.Migrator."
+2026-12-01T08:01:31.16Z,SharpPersistence.Migrator.PostgreSql,1.0.0,Md. Redwan Hossain,"PostgreSQL dialect, DDL generator, and fluent schema extensions for SharpPersistence.Migrator."
+2026-12-01T08:01:32.95Z,SharpPersistence.Migrator,1.0.0,Md. Redwan Hossain,"Core reflection-based, DI-first schema diffing and C#-first database migration runner. Install SharpPersistence.Migrator.PostgreSql or SharpPersistence.Migrator.Oracle for provider support."
+2026-12-01T08:01:33.7Z,SharpPersistence.Migrator.EfCore.Oracle,10.0.0,Md. Redwan Hossain,Oracle EF Core runtime model bridge for SharpPersistence.Migrator.
+2026-12-01T08:01:34.79Z,SharpPersistence.Migrator.EfCore.PostgreSql,11.0.0,Md. Redwan Hossain,PostgreSQL EF Core runtime model bridge for SharpPersistence.Migrator.
+2026-12-01T08:01:35.43Z,SharpPersistence.Migrator.EfCore,11.0.0,Md. Redwan Hossain,EF Core runtime model bridge and ValueConverter extensions for SharpPersistence.Migrator.
+2026-12-01T08:01:37.84Z,SharpPersistence.Migrator.Cli,1.0.0,Md. Redwan Hossain,"CLI tool (db-migrator) for SharpPersistence.Migrator schema diffing, idempotent SQL migration generation, drift verification, and execution."
+2026-12-01T08:11:35.9Z,Boiledgas.Pdf-Cloud,26.10.0,Boiledgas,"New version of Aspose.PDF Cloud is a REST API for creating and editing PDF files. It can also be used to convert PDF files to different formats like DOC, HTML, XPS, TIFF and many more. Aspose.PDF Cloud gives you control: create PDFs from scratch or from HTML, XML, template, database, XPS or an imag…"

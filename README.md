@@ -12,24 +12,25 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 07:19 UTC
+## Latest list — 2026-12-01 08:22 UTC
 
-New packages created between 2026-12-01 06:21 UTC and 2026-12-01 07:19 UTC.
+New packages created between 2026-12-01 07:19 UTC and 2026-12-01 08:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-01T07-19-53-276015Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-01T08-22-09-113258Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-01 06:51:50 | [Karu.Extensions.Testing](https://www.nuget.org/packages/Karu.Extensions.Testing) | 0.1.2 | Karu contributors | Test helpers for Karu extension unit tests; works with any test framework. |
-| 2026-12-01 06:51:50 | [Karu.Metamodel](https://www.nuget.org/packages/Karu.Metamodel) | 0.1.2 | Karu contributors | The Karu metamodel built from a loaded model. Brought in by Karu.Extensions.Tes… |
-| 2026-12-01 06:51:51 | [Karu.Extensions](https://www.nuget.org/packages/Karu.Extensions) | 0.1.2 | Karu contributors | The Karu in-process extension host: loading and contract matching. Brought in b… |
-| 2026-12-01 06:51:52 | [Karu.Extensions.Sdk](https://www.nuget.org/packages/Karu.Extensions.Sdk) | 0.1.2 | Karu contributors | Contracts and record types for Karu C# extensions: calculations, rules, handler… |
-| 2026-12-01 06:51:52 | [Karu.Model](https://www.nuget.org/packages/Karu.Model) | 0.1.2 | Karu contributors | Loads and validates a Karu model folder (application, UI and infrastructure YAM… |
-| 2026-12-01 06:51:53 | [Karu.Extensions.Generator](https://www.nuget.org/packages/Karu.Extensions.Generator) | 0.1.2 | Karu contributors | Roslyn generator for typed Karu extension authoring from the application YAML (… |
-| 2026-12-01 06:55:14 | [Buyanov.Lab5.LessonTime](https://www.nuget.org/packages/Buyanov.Lab5.LessonTime) | 1.0.0 | Буянов Никита Романович | Calculates the finish time of a set of 45-minute lessons. |
-| 2026-12-01 06:56:12 | [YouTrack.DotNet.Contracts](https://www.nuget.org/packages/YouTrack.DotNet.Contracts) | 0.1.3 | IvanMarkitan | Request and response models for the YouTrack.DotNet client, generated from the… |
-| 2026-12-01 06:56:13 | [YouTrack.DotNet](https://www.nuget.org/packages/YouTrack.DotNet) | 0.1.3 | IvanMarkitan | Typed .NET client for the YouTrack REST API, generated from the YouTrack 2026.3… |
-| 2026-12-01 07:00:58 | [StudentLab.NugetDemo](https://www.nuget.org/packages/StudentLab.NugetDemo) | 1.0.0 | a_aghh | Демонстрационный пакет для лабораторной работы |
+| 2026-12-01 07:43:16 | [SharpMUSH.Plugins.Scene.Abstractions](https://www.nuget.org/packages/SharpMUSH.Plugins.Scene.Abstractions) | 1.0.0 | SharpMUSH.Plugins.Scene.Abstr… | Interfaces and models of the SharpMUSH Scene System, for plugins that build on… |
+| 2026-12-01 07:43:17 | [SharpMUSH.Plugins.World.Abstractions](https://www.nuget.org/packages/SharpMUSH.Plugins.World.Abstractions) | 1.0.0 | SharpMUSH.Plugins.World.Abstr… | Read access to the SharpMUSH World plugin's stored maps, for plugins that build… |
+| 2026-12-01 07:43:18 | [SharpMUSH.Plugins.Discord.Abstractions](https://www.nuget.org/packages/SharpMUSH.Plugins.Discord.Abstractions) | 1.0.0 | SharpMUSH.Plugins.Discord.Abs… | Interfaces of the SharpMUSH Discord plugin: its bot's gateway client, members'… |
+| 2026-12-01 08:01:29 | [SharpPersistence.Migrator.Oracle](https://www.nuget.org/packages/SharpPersistence.Migrator.Oracle) | 1.0.0 | Md. Redwan Hossain | Oracle dialect, DDL generator, and compatibility options for SharpPersistence.M… |
+| 2026-12-01 08:01:31 | [SharpPersistence.Migrator.PostgreSql](https://www.nuget.org/packages/SharpPersistence.Migrator.PostgreSql) | 1.0.0 | Md. Redwan Hossain | PostgreSQL dialect, DDL generator, and fluent schema extensions for SharpPersis… |
+| 2026-12-01 08:01:32 | [SharpPersistence.Migrator](https://www.nuget.org/packages/SharpPersistence.Migrator) | 1.0.0 | Md. Redwan Hossain | Core reflection-based, DI-first schema diffing and C#-first database migration… |
+| 2026-12-01 08:01:33 | [SharpPersistence.Migrator.EfCore.Oracle](https://www.nuget.org/packages/SharpPersistence.Migrator.EfCore.Oracle) | 10.0.0 | Md. Redwan Hossain | Oracle EF Core runtime model bridge for SharpPersistence.Migrator. |
+| 2026-12-01 08:01:34 | [SharpPersistence.Migrator.EfCore.PostgreSql](https://www.nuget.org/packages/SharpPersistence.Migrator.EfCore.PostgreSql) | 11.0.0 | Md. Redwan Hossain | PostgreSQL EF Core runtime model bridge for SharpPersistence.Migrator. |
+| 2026-12-01 08:01:35 | [SharpPersistence.Migrator.EfCore](https://www.nuget.org/packages/SharpPersistence.Migrator.EfCore) | 11.0.0 | Md. Redwan Hossain | EF Core runtime model bridge and ValueConverter extensions for SharpPersistence… |
+| 2026-12-01 08:01:37 | [SharpPersistence.Migrator.Cli](https://www.nuget.org/packages/SharpPersistence.Migrator.Cli) | 1.0.0 | Md. Redwan Hossain | CLI tool (db-migrator) for SharpPersistence.Migrator schema diffing, idempotent… |
+| 2026-12-01 08:11:35 | [Boiledgas.Pdf-Cloud](https://www.nuget.org/packages/Boiledgas.Pdf-Cloud) | 26.10.0 | Boiledgas | New version of Aspose.PDF Cloud is a REST API for creating and editing PDF file… |
 
 ## Data source
 
