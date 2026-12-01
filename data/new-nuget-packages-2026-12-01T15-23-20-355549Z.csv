@@ -1,0 +1,9 @@
+created_at,package,version,authors,description
+2026-12-01T14:21:28.7Z,RedBird.Extensions.InlineC,1.6.0,Viktor Legodzinski,Compile C source with TinyCC and call it from RedBird x86 and x64 inline hooks.
+2026-12-01T14:22:30.813Z,DocKiln,0.1.0,MORB,"Fill Word (.docx) templates with data. Write {{Customer.Name}}, {{#each Items}} and {{#if Paid}} directly in Word, render from POCOs, dictionaries or JSON. Tags split across runs, table row repetition, nested loops, headers, footers and footnotes are handled. No Office installation required."
+2026-12-01T14:29:06.9Z,Marmotte.Devops.Mcp,0.1.9-beta,rflechner,MCP server for Marmotte.Devops.
+2026-12-01T14:34:43.947Z,SupportService.Integration,2.0.0,Alex Cole,Package Description
+2026-12-01T14:35:27.92Z,SupportService.Integration.IGaming,2.0.0,Alex Cole,Package Description
+2026-12-01T14:35:43.143Z,Albatross.EFCore.Admin,10.0.2,Rushui Guan,Package Description
+2026-12-01T14:42:09.327Z,KeyShot.Optimizely.Cms12,5.1.0,KeyShot,"KeyShot DAM plugin for Optimizely CMS 12 on .NET 8, 9 and 10"
+2026-12-01T15:07:20.93Z,MonacoLabs.DragDrop,0.7.0-preview1,Stephen Monaco,"MVVM-friendly drag and drop for Avalonia: attached drag and drop operations for single values, lists and trees, with insertion adorners, drag previews, auto-scroll and platform file and text drops."

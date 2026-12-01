@@ -12,22 +12,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 14:21 UTC
+## Latest list — 2026-12-01 15:23 UTC
 
-New packages created between 2026-12-01 13:19 UTC and 2026-12-01 14:21 UTC.
+New packages created between 2026-12-01 14:21 UTC and 2026-12-01 15:23 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-01T14-21-16-592899Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-01T15-23-20-355549Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-01 13:26:24 | [nmdbx](https://www.nuget.org/packages/nmdbx) | 0.15.0.2 | Anatoly Zhmur | .NET bindings for libmdbx, a fast, compact, embedded transactional key-value da… |
-| 2026-12-01 13:32:51 | [AITS.XReport](https://www.nuget.org/packages/AITS.XReport) | 0.1.0-preview | AITS | XReport - AITS internal .NET reporting engine (PDF, Excel, CSV, HTML). |
-| 2026-12-01 13:33:26 | [AITS.XReport.Viewer](https://www.nuget.org/packages/AITS.XReport.Viewer) | 0.1.0-preview | AITS | XReport - AITS internal .NET reporting engine (PDF, Excel, CSV, HTML). |
-| 2026-12-01 13:39:00 | [Naravel.Templates](https://www.nuget.org/packages/Naravel.Templates) | 0.3.0 | Naravel contributors | dotnet new templates for Naravel: a ready application with a Laravel-like folde… |
-| 2026-12-01 13:46:09 | [Bitwarden.Server.Sdk.Http](https://www.nuget.org/packages/Bitwarden.Server.Sdk.Http) | 0.1.0 | Bitwarden Inc. | Outbound HTTP for Bitwarden services: SSRF protection and trust of an internal… |
-| 2026-12-01 13:51:38 | [Heroku.AppLink](https://www.nuget.org/packages/Heroku.AppLink) | 0.1.0 | Heroku | Heroku AppLink SDK: parse invocations from Salesforce and look up Heroku AppLin… |
-| 2026-12-01 13:55:26 | [VeloLinq](https://www.nuget.org/packages/VeloLinq) | 0.1.0 | Maksim MsiGrib | High-performance, low-allocation LINQ to Objects library for .NET 11 built on v… |
-| 2026-12-01 14:01:13 | [Umbraco.Community.Automate.GitHub](https://www.nuget.org/packages/Umbraco.Community.Automate.GitHub) | 18.0.0 | Pascal Meyer | Automate actions for GitHub: dispatch workflows, create issues and comments, an… |
+| 2026-12-01 14:21:28 | [RedBird.Extensions.InlineC](https://www.nuget.org/packages/RedBird.Extensions.InlineC) | 1.6.0 | Viktor Legodzinski | Compile C source with TinyCC and call it from RedBird x86 and x64 inline hooks. |
+| 2026-12-01 14:22:30 | [DocKiln](https://www.nuget.org/packages/DocKiln) | 0.1.0 | MORB | Fill Word (.docx) templates with data. Write {{Customer.Name}}, {{#each Items}}… |
+| 2026-12-01 14:29:06 | [Marmotte.Devops.Mcp](https://www.nuget.org/packages/Marmotte.Devops.Mcp) | 0.1.9-beta | rflechner | MCP server for Marmotte.Devops. |
+| 2026-12-01 14:34:43 | [SupportService.Integration](https://www.nuget.org/packages/SupportService.Integration) | 2.0.0 | Alex Cole | Package Description |
+| 2026-12-01 14:35:27 | [SupportService.Integration.IGaming](https://www.nuget.org/packages/SupportService.Integration.IGaming) | 2.0.0 | Alex Cole | Package Description |
+| 2026-12-01 14:35:43 | [Albatross.EFCore.Admin](https://www.nuget.org/packages/Albatross.EFCore.Admin) | 10.0.2 | Rushui Guan | Package Description |
+| 2026-12-01 14:42:09 | [KeyShot.Optimizely.Cms12](https://www.nuget.org/packages/KeyShot.Optimizely.Cms12) | 5.1.0 | KeyShot | KeyShot DAM plugin for Optimizely CMS 12 on .NET 8, 9 and 10 |
+| 2026-12-01 15:07:20 | [MonacoLabs.DragDrop](https://www.nuget.org/packages/MonacoLabs.DragDrop) | 0.7.0-preview1 | Stephen Monaco | MVVM-friendly drag and drop for Avalonia: attached drag and drop operations for… |
 
 ## Data source
 
