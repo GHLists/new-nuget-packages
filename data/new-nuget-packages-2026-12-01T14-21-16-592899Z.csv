@@ -1,0 +1,9 @@
+created_at,package,version,authors,description
+2026-12-01T13:26:24.35Z,nmdbx,0.15.0.2,Anatoly Zhmur,".NET bindings for libmdbx, a fast, compact, embedded transactional key-value database. Includes native libmdbx builds for linux-x64, linux-arm64, win-x64, win-arm64 and osx-arm64."
+2026-12-01T13:32:51.82Z,AITS.XReport,0.1.0-preview,AITS,"XReport - AITS internal .NET reporting engine (PDF, Excel, CSV, HTML)."
+2026-12-01T13:33:26.753Z,AITS.XReport.Viewer,0.1.0-preview,AITS,"XReport - AITS internal .NET reporting engine (PDF, Excel, CSV, HTML)."
+2026-12-01T13:39:00.153Z,Naravel.Templates,0.3.0,Naravel contributors,"dotnet new templates for Naravel: a ready application with a Laravel-like folder structure, a sample configuration for each module and generators for jobs, events, listeners, mailables and controllers."
+2026-12-01T13:46:09.77Z,Bitwarden.Server.Sdk.Http,0.1.0,Bitwarden Inc.,Outbound HTTP for Bitwarden services: SSRF protection and trust of an internal certificate authority.
+2026-12-01T13:51:38.84Z,Heroku.AppLink,0.1.0,Heroku,Heroku AppLink SDK: parse invocations from Salesforce and look up Heroku AppLink authorizations.
+2026-12-01T13:55:26.733Z,VeloLinq,0.1.0,Maksim MsiGrib,"High-performance, low-allocation LINQ to Objects library for .NET 11 built on value-type sequences, struct enumerators, and structural metadata."
+2026-12-01T14:01:13.77Z,Umbraco.Community.Automate.GitHub,18.0.0,Pascal Meyer,"Automate actions for GitHub: dispatch workflows, create issues and comments, and commit files, with package-owned credentials."
