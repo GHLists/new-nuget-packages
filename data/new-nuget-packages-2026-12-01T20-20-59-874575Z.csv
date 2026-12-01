@@ -1,0 +1,9 @@
+created_at,package,version,authors,description
+2026-12-01T19:30:16.453Z,FeTL,0.1.0,mushed Research,"Idempotent ETL pipelines in F#: each step gets a hash of its parameters and of the steps before it, the file names come from that hash, and a second run with the same inputs does no work. Plug-ins save and load the outputs; process and HTTP nodes are included."
+2026-12-01T19:36:12.393Z,MetaObjects.AspNetCore,1.3.0,Doug Mealing,"The helper runtime the routes MetaObjects generates for ASP.NET Core call: the filter parser, the EF Core filter dispatch, validation and constraint-error mapping, and the decimal, duration and timestamp wire forms. Your app references it; the MetaObjects.Codegen package and the dotnet meta tool do…"
+2026-12-01T19:41:37.42Z,Sashwqzz.MyMathLib,1.0.0,Александра,Package Description
+2026-12-01T19:44:19.02Z,Pmad.DiffGuard,0.1.0,Julien Etelain,"Git diff security, supply-chain, blast-radius, and cross-model LLM judge CLI guardrail tool."
+2026-12-01T20:00:36.007Z,NightCodeForge.Assay,0.1.0,Pmad,Lightweight zero-VRAM exploratory testing companion for NightCodeForge and standalone QA sessions
+2026-12-01T20:01:28.06Z,CK.Observable.PersistentDomainDriver,21.0.0,Signature Code,Package Description
+2026-12-01T20:05:03.083Z,TitanCSA.InterceptorKeyboardMouseRead.Native,1.0.11.26,TitanCSA,Windows x64 C++17 source SDK for Interceptor Keyboard Mouse READ. Install the matching demo driver separately.
+2026-12-01T20:06:28.157Z,Musictopia2.BibleBlazorLibrary,11.0.6,BibleBlazorLibrary,Package Description

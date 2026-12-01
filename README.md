@@ -12,24 +12,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 19:21 UTC
+## Latest list — 2026-12-01 20:20 UTC
 
-New packages created between 2026-12-01 18:22 UTC and 2026-12-01 19:21 UTC.
+New packages created between 2026-12-01 19:21 UTC and 2026-12-01 20:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-01T19-21-14-033342Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-01T20-20-59-874575Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-01 18:22:34 | [LibMagic.Managed.Database](https://www.nuget.org/packages/LibMagic.Managed.Database) | 1.0.0 | SeNS | Embedded compiled upstream magic database for LibMagic.Managed. |
-| 2026-12-01 18:22:37 | [LibMagic.Managed](https://www.nuget.org/packages/LibMagic.Managed) | 1.0.0 | SeNS | Fully managed C# port of libmagic (file type identification engine and magic(5)… |
-| 2026-12-01 18:39:44 | [Ranvier.View.Preview](https://www.nuget.org/packages/Ranvier.View.Preview) | 0.1.0 | shayanhabibi | The live component preview of Ranvier.View: the pipe protocol, the knob model a… |
-| 2026-12-01 18:39:47 | [Ranvier.View.Preview.Traced](https://www.nuget.org/packages/Ranvier.View.Preview.Traced) | 0.1.0 | shayanhabibi | The traced build of Ranvier.View.Preview, the live component preview of Ranvier… |
-| 2026-12-01 18:40:11 | [Keboo.127Cache](https://www.nuget.org/packages/Keboo.127Cache) | 0.0.1 | Keboo | A local NuGet feed for packages produced by GitHub Actions pull request builds. |
-| 2026-12-01 18:45:40 | [EcoSQL.Request.NET10](https://www.nuget.org/packages/EcoSQL.Request.NET10) | 2.0.0 | Sleddie | Package Description |
-| 2026-12-01 18:50:15 | [HijriCalendar](https://www.nuget.org/packages/HijriCalendar) | 1.0.0 | ahmadnedal | A cross-platform Hijri and Gregorian calendar conversion library for .NET and J… |
-| 2026-12-01 18:51:05 | [AIKernel.Hosting.DenseModels](https://www.nuget.org/packages/AIKernel.Hosting.DenseModels) | 0.3.1 | Takuya Sogawa | Configuration binding, startup admission and Hosting registration for AIKernel… |
-| 2026-12-01 19:07:01 | [Foxpaws](https://www.nuget.org/packages/Foxpaws) | 4.0.1 | The Ameed | Package Description |
-| 2026-12-01 19:14:07 | [DotSwift](https://www.nuget.org/packages/DotSwift) | 0.1.0 | Brandon Wong | Automatic C ABI, XCFramework, and idiomatic Swift package generator for .NET Na… |
+| 2026-12-01 19:30:16 | [FeTL](https://www.nuget.org/packages/FeTL) | 0.1.0 | mushed Research | Idempotent ETL pipelines in F#: each step gets a hash of its parameters and of… |
+| 2026-12-01 19:36:12 | [MetaObjects.AspNetCore](https://www.nuget.org/packages/MetaObjects.AspNetCore) | 1.3.0 | Doug Mealing | The helper runtime the routes MetaObjects generates for ASP.NET Core call: the… |
+| 2026-12-01 19:41:37 | [Sashwqzz.MyMathLib](https://www.nuget.org/packages/Sashwqzz.MyMathLib) | 1.0.0 | Александра | Package Description |
+| 2026-12-01 19:44:19 | [Pmad.DiffGuard](https://www.nuget.org/packages/Pmad.DiffGuard) | 0.1.0 | Julien Etelain | Git diff security, supply-chain, blast-radius, and cross-model LLM judge CLI gu… |
+| 2026-12-01 20:00:36 | [NightCodeForge.Assay](https://www.nuget.org/packages/NightCodeForge.Assay) | 0.1.0 | Pmad | Lightweight zero-VRAM exploratory testing companion for NightCodeForge and stan… |
+| 2026-12-01 20:01:28 | [CK.Observable.PersistentDomainDriver](https://www.nuget.org/packages/CK.Observable.PersistentDomainDriver) | 21.0.0 | Signature Code | Package Description |
+| 2026-12-01 20:05:03 | [TitanCSA.InterceptorKeyboardMouseRead.Native](https://www.nuget.org/packages/TitanCSA.InterceptorKeyboardMouseRead.Native) | 1.0.11.26 | TitanCSA | Windows x64 C++17 source SDK for Interceptor Keyboard Mouse READ. Install the m… |
+| 2026-12-01 20:06:28 | [Musictopia2.BibleBlazorLibrary](https://www.nuget.org/packages/Musictopia2.BibleBlazorLibrary) | 11.0.6 | BibleBlazorLibrary | Package Description |
 
 ## Data source
 
