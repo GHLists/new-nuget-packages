@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2026-12-01T06:51:50.537Z,Karu.Extensions.Testing,0.1.2,Karu contributors,Test helpers for Karu extension unit tests; works with any test framework.
+2026-12-01T06:51:50.987Z,Karu.Metamodel,0.1.2,Karu contributors,The Karu metamodel built from a loaded model. Brought in by Karu.Extensions.Testing.
+2026-12-01T06:51:51.52Z,Karu.Extensions,0.1.2,Karu contributors,The Karu in-process extension host: loading and contract matching. Brought in by Karu.Extensions.Testing.
+2026-12-01T06:51:52.04Z,Karu.Extensions.Sdk,0.1.2,Karu contributors,"Contracts and record types for Karu C# extensions: calculations, rules, handlers, subscribers, resolvers, ports and jobs."
+2026-12-01T06:51:52.547Z,Karu.Model,0.1.2,Karu contributors,"Loads and validates a Karu model folder (application, UI and infrastructure YAML). Brought in by Karu.Extensions.Testing."
+2026-12-01T06:51:53.09Z,Karu.Extensions.Generator,0.1.2,Karu contributors,Roslyn generator for typed Karu extension authoring from the application YAML (analyzer only).
+2026-12-01T06:55:14.72Z,Buyanov.Lab5.LessonTime,1.0.0,Буянов Никита Романович,Calculates the finish time of a set of 45-minute lessons.
+2026-12-01T06:56:12.813Z,YouTrack.DotNet.Contracts,0.1.3,IvanMarkitan,"Request and response models for the YouTrack.DotNet client, generated from the YouTrack 2026.3 OpenAPI document."
+2026-12-01T06:56:13.313Z,YouTrack.DotNet,0.1.3,IvanMarkitan,"Typed .NET client for the YouTrack REST API, generated from the YouTrack 2026.3 OpenAPI document."
+2026-12-01T07:00:58.777Z,StudentLab.NugetDemo,1.0.0,a_aghh,Демонстрационный пакет для лабораторной работы
