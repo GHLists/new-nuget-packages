@@ -1,0 +1,23 @@
+created_at,package,version,authors,description
+2026-12-01T20:21:37.79Z,TitanCSA.InterceptorKeyboardMouseRead.SDK,1.0.11.26,TitanCSA,Windows x64 .NET SDK for the matching Interceptor Keyboard Mouse READ demo driver.
+2026-12-01T20:25:00.693Z,BlazorFeatures.Base.Shared.Web,3.0.0,Federico Mangini,Shared Blazor component discovery and render-mode support for client and server applications.
+2026-12-01T20:25:01.277Z,BlazorFeatures.Base,3.0.0,Federico Mangini,"The base classes, interfaces and logic for the feature system"
+2026-12-01T20:25:03.123Z,BlazorFeatures.Base.Shared.Client,3.0.0,Federico Mangini,Shared feature registration for client applications.
+2026-12-01T20:25:03.627Z,BlazorFeatures.Base.Client.Web,3.0.0,Federico Mangini,"The base classes, interfaces and logic for the feature system. Import only in the client-side project"
+2026-12-01T20:25:04.877Z,BlazorFeatures.Base.Shared.Server,3.0.0,Federico Mangini,"Shared server feature execution, HTTP endpoints, and database configuration."
+2026-12-01T20:25:05.547Z,BlazorFeatures.Base.Server.Web,3.0.0,Federico Mangini,"The base classes, interfaces and logic for the feature system. Import only in the server-side project"
+2026-12-01T20:30:48.54Z,Tralys.Ui.Core,0.3.0,Tralys.Ui contributors,"The runtime under every Tralys.Ui package: the [FramePath] and [ColdPath] markers its analyzers hold frame code to, the pools a frame rents its storage from, and the seam that sends a throw in an app's code to OnFault."
+2026-12-01T20:50:12.67Z,Arcanic.FluentValidation,0.1.0,Intello Solutions,"A fluent, strongly-typed validation library for .NET: define rules with AbstractValidator and RuleFor, with built-in validators, conditions, collections, nested validators, rule sets, async rules and dependency injection registration."
+2026-12-01T20:50:13.343Z,Arcanic.FluentValidation.Abstractions,0.1.0,Intello Solutions,"Abstractions for Arcanic.FluentValidation: IValidator, ValidationResult, ValidationFailure and ValidationException. Reference this package from code that consumes validators without defining rules."
+2026-12-01T20:50:14.137Z,Arcanic.FluentValidation.Testing,0.1.0,Intello Solutions,"Test helpers for Arcanic.FluentValidation validators: TestValidate, ShouldHaveValidationErrorFor, ShouldNotHaveAnyValidationErrors and chained assertions on messages, codes and severities. Works with any test framework."
+2026-12-01T21:00:48.1Z,KevInc.Rendering,0.1.0,MrKev312,"A backend-neutral GPU device: buffers, images, samplers, shader programs, pipelines, render passes, draws and dispatches, copies, submission and shared images. KevInc.Rendering.Vulkan and KevInc.Rendering.D3D12 implement it."
+2026-12-01T21:00:51.323Z,KevInc.Rendering.Shaders,0.1.0,MrKev312,"A shader compiler: an intermediate representation in SSA form, its simplification and structuring, SPIR-V and HLSL emitters, and a SPIR-V reader."
+2026-12-01T21:00:53.507Z,KevInc.Rendering.Vulkan,0.1.0,MrKev312,"The Vulkan device for KevInc.Rendering: Vulkan 1.3 with dynamic rendering, synchronization2 and timeline semaphores."
+2026-12-01T21:00:55.98Z,KevInc.Rendering.D3D11,0.1.0,MrKev312,"The Direct3D 11 device for KevInc.Rendering: feature level 11 (or 10.x, reduced), HLSL from the shared shader IR compiled by FXC to shader model 5.0 (or 4.x)."
+2026-12-01T21:00:58.847Z,KevInc.Rendering.D3D12,0.1.0,MrKev312,The Direct3D 12 device for KevInc.Rendering: HLSL from the shared shader IR compiled to DXIL by DXC.
+2026-12-01T21:01:01.633Z,KevInc.Rendering.D3D9,0.1.0,MrKev312,"The Direct3D 9Ex device for KevInc.Rendering: Shader Model 3 HLSL from the shared shader IR compiled by FXC (D3DCompile), for hardware as old as the Direct3D 9 games it serves."
+2026-12-01T21:01:04.53Z,KevInc.Rendering.OpenGL,0.1.0,MrKev312,"The OpenGL device for KevInc.Rendering: OpenGL 4.5 core with direct state access, its commands replayed on a thread that owns a hidden context, and GLSL from the shared shader IR."
+2026-12-01T21:01:07.25Z,KevInc.Rendering.Software,0.1.0,MrKev312,"A CPU device for KevInc.Rendering: buffers and images in host memory, SPIR-V run by an interpreter of the shared shader IR, and a deterministic rasterizer."
+2026-12-01T21:07:38.51Z,Jobby.Dashboard,1.1.0,Jobby.Dashboard,Package Description
+2026-12-01T21:07:41.307Z,Jobby.Dashboard.Authorization.Basic,1.1.0,Jobby.Dashboard.Authorization.Basic,Package Description
+2026-12-01T21:12:33.29Z,Karu.Cli,0.1.3,Karu contributors,"The Karu CLI as a .NET tool: validate, test, format and migrate a Karu model, and print its UI metadata."
