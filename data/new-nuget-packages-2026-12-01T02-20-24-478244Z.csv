@@ -1,0 +1,5 @@
+created_at,package,version,authors,description
+2026-12-01T01:23:52.437Z,DZen.Ed448,1.0.0,DZen.Ed448,Managed scalar edwards448 arithmetic and RFC 8032 Ed448/Ed448ph signatures. Automated review only; no independent cryptographic audit.
+2026-12-01T01:29:16.61Z,RoslynRules.SourceGenerator,1.0.261201.129,Aaron Sulwer,"Build-time source generator for RoslynRules. Emits pre-compiled rule delegates (ICompiledRuleProvider) from assembly attributes, a partial rules class, or JSON definition files, so rules execute under Native AOT with no runtime Roslyn compilation."
+2026-12-01T01:29:17.67Z,AggioLabs.Assistant.Core,0.1.1,Aggio Labs,"The core of the Claude Assistant plug-ins of Aggio Labs for Autodesk software: runs Claude Code signed in by the user, serves the tools of the host application over a local MCP server, and asks the user before every change."
+2026-12-01T01:53:08.177Z,Beep.Pipeline.Templates,1.0.0,Beep.Pipeline.Templates,Package Description
