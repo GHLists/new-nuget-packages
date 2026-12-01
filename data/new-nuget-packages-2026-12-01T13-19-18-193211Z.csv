@@ -1,0 +1,18 @@
+created_at,package,version,authors,description
+2026-12-01T12:26:13.45Z,Netnr.DuckDB,1.5.6,netnr,基于 DuckDB.NET 1.5.6.1 源码合并的单一类库，命名空间保持原样（DuckDB.NET.Native / DuckDB.NET.Data）。 原生库由使用方自行部署，NuGet 包不含任何原生库文件；支持通过 SetLibraryPath、DUCKDB_LIBRARY_PATH、 应用根目录及 runtimes/{rid}/native/ 定位。提供 CentOS7（glibc 2.17）预编译原生库。 wget https://r2.netnr.eu.org/assets/bin/libduckdb-v1.5.6.centos7.so -O libduckdb.so
+2026-12-01T12:33:33.75Z,OmniCore.Workflows,1.11.0,OmniCore,Build custom OmniCore workflow nodes: mark a method with [WorkflowNode]; its parameters are the node's inputs and its return value's properties its outputs. Building the project produces an .opl file to upload.
+2026-12-01T12:33:36.72Z,JazzCash.Sdk,1.0.0,Muhammad Sajjad,.NET Client SDK for the JazzCash Payment Gateway REST & Portal APIs with automatic pp_SecureHash signing and Dependency Injection.
+2026-12-01T12:35:15.6Z,Brutor.AgentAuth,0.2.0,Brutor AI Ltd,"Workload identity for agents calling Brutor Agent Control: a short-lived token from the platform the agent runs on, bound to a key (DPoP) or presented over mutual TLS. Sources: SPIFFE (Brutor.AgentAuth.Spiffe), a projected token file, GitHub Actions, GCP, Microsoft Entra and AWS IAM (Brutor.AgentAu…"
+2026-12-01T12:35:16.813Z,Brutor.AgentAuth.Aws,0.2.0,Brutor AI Ltd,"AWS IAM for Brutor.AgentAuth: the aws source, a SigV4-signed sts:GetCallerIdentity request from the AWS SDK's default credential chain, exchanged at the gateway."
+2026-12-01T12:35:17.693Z,Brutor.AgentAuth.Spiffe,0.2.0,Brutor AI Ltd,"The SPIFFE Workload API for Brutor.AgentAuth: the spiffe source (a JWT-SVID) and mutual TLS with the X.509-SVID, over gRPC on the Workload API's Unix socket."
+2026-12-01T12:45:26.063Z,TervForge.HtmlRenderer.Skia,0.11.2,TervForge,"Standalone HTML and CSS rasterization with SkiaSharp, including PNG output, SVG and text shaping."
+2026-12-01T12:47:38.58Z,DCoding.Xml.Providers.Http,1.2.0,d-coding,Explicit HTTP origin registration for DCoding.Xml resources.
+2026-12-01T12:50:16.443Z,DCoding.Xml.XQuery.RestXq,1.2.0,d-coding,Optional host adapter for selected EXQuery RESTXQ 1.0 draft annotations.
+2026-12-01T12:55:46.44Z,SmartSoftware.Application,3.0.16,SmartSoftware.Application,SmartSoftware.Application
+2026-12-01T12:55:48.64Z,SmartSoftware.Application.Contracts,3.0.16,SmartSoftware.Application.Contracts,SmartSoftware.Application.Contracts
+2026-12-01T12:55:51.457Z,SmartSoftware.Blazor.Ui,3.0.16,SmartSoftware.Blazor.Ui,SmartSoftware.Blazor.Ui
+2026-12-01T12:55:54.527Z,SmartSoftware.Domain,3.0.16,SmartSoftware.Domain,SmartSoftware.Domain
+2026-12-01T12:55:57.347Z,SmartSoftware.Domain.Shared,3.0.16,SmartSoftware.Domain.Shared,SmartSoftware.Domain.Shared
+2026-12-01T12:56:00.153Z,SmartSoftware.EntityFrameworkCore,3.0.16,SmartSoftware.EntityFrameworkCore,SmartSoftware.EntityFrameworkCore
+2026-12-01T12:56:03.76Z,SmartSoftware.HttpApi,3.0.16,SmartSoftware.HttpApi,SmartSoftware.HttpApi
+2026-12-01T12:56:06.75Z,SmartSoftware.HttpApi.Client,3.0.16,SmartSoftware.HttpApi.Client,SmartSoftware.HttpApi.Client
