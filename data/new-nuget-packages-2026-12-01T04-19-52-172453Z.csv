@@ -1,0 +1,66 @@
+created_at,package,version,authors,description
+2026-12-01T03:20:18.54Z,Zerra.Repository.KurrentDB,6.0.0,Steven Zawaski,KurrentDB event store provider for Zerra.Repository.
+2026-12-01T03:20:26.34Z,Zerra.Repository.MariaDb,6.0.0,Steven Zawaski,MariaDB provider for Zerra.Repository.
+2026-12-01T03:20:35.507Z,Zerra.Repository.Memory,6.0.0,Steven Zawaski,"In-memory provider for Zerra.Repository, for tests and prototyping."
+2026-12-01T03:20:41.187Z,Zerra.Repository.MongoDB,6.0.0,Steven Zawaski,MongoDB provider for Zerra.Repository.
+2026-12-01T03:22:09.69Z,CVEScanner,0.2.0,Banana Coding,"Scan cve.org for new CVEs affecting your components and notify MS Teams, Azure DevOps and more."
+2026-12-01T03:32:16.477Z,XiHan.Framework.AI.Conformance,5.0.0,XiHanFun,曦寒框架 AI 一致性测试套件
+2026-12-01T03:32:19.82Z,XiHan.Framework.AI.OpenAI,5.0.0,XiHanFun,曦寒框架 AI 的 OpenAI 兼容提供程序
+2026-12-01T03:32:20.8Z,XiHan.Framework.AI.VectorData,5.0.0,XiHanFun,曦寒框架 AI 知识库的向量存储提供程序
+2026-12-01T03:32:22.43Z,XiHan.Framework.Auditing.Abstractions,5.0.0,XiHanFun,曦寒框架审计抽象包
+2026-12-01T03:32:23.957Z,XiHan.Framework.Auditing.Conformance,5.0.0,XiHanFun,曦寒框架审计一致性测试套件
+2026-12-01T03:32:28.433Z,XiHan.Framework.Auditing.Database,5.0.0,XiHanFun,曦寒框架审计的数据库提供程序
+2026-12-01T03:32:37.97Z,XiHan.Framework.Caching.Hybrid,5.0.0,XiHanFun,曦寒框架缓存的两级缓存提供程序
+2026-12-01T03:32:40.493Z,XiHan.Framework.Caching.InMemory,5.0.0,XiHanFun,曦寒框架缓存的内存默认实现
+2026-12-01T03:32:42.457Z,XiHan.Framework.Caching.Redis,5.0.0,XiHanFun,曦寒框架缓存的 Redis 提供程序
+2026-12-01T03:32:45.283Z,XiHan.Framework.Caching.Remote,5.0.0,XiHanFun,曦寒框架缓存的远程插件提供程序
+2026-12-01T03:32:52.123Z,XiHan.Framework.Configuration.Abstractions,5.0.0,XiHanFun,曦寒框架配置抽象包
+2026-12-01T03:32:54.84Z,XiHan.Framework.Configuration.Conformance,5.0.0,XiHanFun,曦寒框架配置一致性测试套件
+2026-12-01T03:32:56.65Z,XiHan.Framework.Configuration.Nacos,5.0.0,XiHanFun,曦寒框架配置的 Nacos 提供程序
+2026-12-01T03:33:00.447Z,XiHan.Framework.Hosting.AspNetCore,5.0.0,XiHanFun,曦寒框架 ASP.NET Core 宿主
+2026-12-01T03:33:03.917Z,XiHan.Framework.Hosting.CommandLine,5.0.0,XiHanFun,曦寒框架命令行宿主
+2026-12-01T03:33:09.66Z,XiHan.Framework.Kernel,5.0.0,XiHanFun,曦寒框架微内核
+2026-12-01T03:33:10.897Z,XiHan.Framework.Kernel.Analyzers,5.0.0,XiHanFun,曦寒框架 Roslyn 分析器
+2026-12-01T03:33:13.28Z,XiHan.Framework.Kernel.Generators,5.0.0,XiHanFun,曦寒框架操作契约源生成器
+2026-12-01T03:33:17.283Z,XiHan.Framework.Localization.Conformance,5.0.0,XiHanFun,曦寒框架本地化一致性测试套件
+2026-12-01T03:33:25.99Z,XiHan.Framework.Localization.InMemory,5.0.0,XiHanFun,曦寒框架本地化的内存默认实现
+2026-12-01T03:33:36.193Z,XiHan.Framework.Messaging.Conformance,5.0.0,XiHanFun,曦寒框架消息一致性测试套件
+2026-12-01T03:33:38.04Z,XiHan.Framework.Messaging.InMemory,5.0.0,XiHanFun,曦寒框架消息的内存默认实现
+2026-12-01T03:33:45.423Z,XiHan.Framework.Messaging.RabbitMQ,5.0.0,XiHanFun,曦寒框架消息的 RabbitMQ 提供程序
+2026-12-01T03:33:52.217Z,XiHan.Framework.Messaging.Redis,5.0.0,XiHanFun,曦寒框架消息的 Redis Streams 提供程序
+2026-12-01T03:33:57.84Z,XiHan.Framework.MultiTenancy.Conformance,5.0.0,XiHanFun,曦寒框架多租户一致性测试套件
+2026-12-01T03:34:04.847Z,XiHan.Framework.ObjectStorage.Abstractions,5.0.0,XiHanFun,曦寒框架对象存储抽象包
+2026-12-01T03:34:10.78Z,XiHan.Framework.ObjectStorage.FileSystem,5.0.0,XiHanFun,曦寒框架对象存储的文件系统默认实现
+2026-12-01T03:34:14.347Z,XiHan.Framework.ObjectStorage.S3,5.0.0,XiHanFun,曦寒框架对象存储的 S3 提供程序
+2026-12-01T03:34:15.403Z,XiHan.Framework.Observability.Abstractions,5.0.0,XiHanFun,曦寒框架可观测性抽象包
+2026-12-01T03:34:18.97Z,XiHan.Framework.Observability.Host,5.0.0,XiHanFun,曦寒框架进程与主机运行信息库
+2026-12-01T03:34:21.907Z,XiHan.Framework.Observability.OpenTelemetry,5.0.0,XiHanFun,曦寒框架可观测性的 OpenTelemetry 提供程序
+2026-12-01T03:34:26.66Z,XiHan.Framework.Persistence.Conformance,5.0.0,XiHanFun,曦寒框架持久化一致性测试套件
+2026-12-01T03:34:30.387Z,XiHan.Framework.Persistence.EntityFrameworkCore,5.0.0,XiHanFun,曦寒框架持久化的 Entity Framework Core 提供程序
+2026-12-01T03:34:32.487Z,XiHan.Framework.Persistence.Generators,5.0.0,XiHanFun,曦寒框架持久化源生成器
+2026-12-01T03:34:34.427Z,XiHan.Framework.Persistence.InMemory,5.0.0,XiHanFun,曦寒框架持久化的内存默认实现
+2026-12-01T03:34:36.57Z,XiHan.Framework.Persistence.SqlSugar,5.0.0,XiHanFun,曦寒框架持久化的 SqlSugar 提供程序
+2026-12-01T03:34:41.863Z,XiHan.Framework.Plugins.InProcess,5.0.0,XiHanFun,曦寒框架进程内插件宿主
+2026-12-01T03:34:47.853Z,XiHan.Framework.Plugins.Protocol,5.0.0,XiHanFun,曦寒框架插件协议包
+2026-12-01T03:34:49.09Z,XiHan.Framework.Plugins.Wasm,5.0.0,XiHanFun,曦寒框架 Wasm 插件宿主
+2026-12-01T03:34:51.537Z,XiHan.Framework.Primitives,5.0.0,XiHanFun,曦寒框架原语包
+2026-12-01T03:34:54.58Z,XiHan.Framework.Profiles.Full,5.0.0,XiHanFun,曦寒框架 Full 组合包
+2026-12-01T03:34:56.067Z,XiHan.Framework.Profiles.Minimal,5.0.0,XiHanFun,曦寒框架 Minimal 组合包
+2026-12-01T03:34:58.387Z,XiHan.Framework.Profiles.Standard,5.0.0,XiHanFun,曦寒框架 Standard 组合包
+2026-12-01T03:35:02.75Z,XiHan.Framework.Protocols.Grpc,5.0.0,XiHanFun,曦寒框架 gRPC 协议适配器
+2026-12-01T03:35:05.23Z,XiHan.Framework.Protocols.Http,5.0.0,XiHanFun,曦寒框架 HTTP 协议适配器
+2026-12-01T03:35:09.627Z,XiHan.Framework.Protocols.Webhooks,5.0.0,XiHanFun,曦寒框架入站 Webhook 协议适配器
+2026-12-01T03:35:14.987Z,XiHan.Framework.Scheduling.Abstractions,5.0.0,XiHanFun,曦寒框架调度抽象包
+2026-12-01T03:35:18.957Z,XiHan.Framework.Scheduling.Conformance,5.0.0,XiHanFun,曦寒框架调度一致性测试套件
+2026-12-01T03:35:20.557Z,XiHan.Framework.Scheduling.Database,5.0.0,XiHanFun,曦寒框架调度的数据库提供程序
+2026-12-01T03:35:22.473Z,XiHan.Framework.Scheduling.InMemory,5.0.0,XiHanFun,曦寒框架调度的内存默认实现
+2026-12-01T03:35:30.193Z,XiHan.Framework.Security.Abstractions,5.0.0,XiHanFun,曦寒框架安全抽象包
+2026-12-01T03:35:31.823Z,XiHan.Framework.Security.Conformance,5.0.0,XiHanFun,曦寒框架安全一致性测试套件
+2026-12-01T03:35:34.577Z,XiHan.Framework.Security.Database,5.0.0,XiHanFun,曦寒框架授权的数据库提供程序
+2026-12-01T03:35:38.47Z,XiHan.Framework.Security.InMemory,5.0.0,XiHanFun,曦寒框架安全的内存默认实现
+2026-12-01T03:35:42.447Z,XiHan.Framework.Security.Jwt,5.0.0,XiHanFun,曦寒框架认证的 JWT 提供程序
+2026-12-01T03:35:44.31Z,XiHan.Framework.Security.OpenIdConnect,5.0.0,XiHanFun,曦寒框架认证的 OpenID Connect 提供程序
+2026-12-01T03:35:47.967Z,XiHan.Framework.Security.WebAuthn,5.0.0,XiHanFun,曦寒框架的通行密钥（WebAuthn）注册与认证校验
+2026-12-01T03:35:53.02Z,XiHan.Framework.Testing,5.0.0,XiHanFun,曦寒框架测试工具库
+2026-12-01T03:36:03.87Z,XiHan.Framework.Workflow.Database,5.0.0,XiHanFun,曦寒框架工作流的数据库提供程序
+2026-12-01T03:36:05.553Z,XiHan.Framework.Workflow.InMemory,5.0.0,XiHanFun,曦寒框架工作流的内存默认实现
