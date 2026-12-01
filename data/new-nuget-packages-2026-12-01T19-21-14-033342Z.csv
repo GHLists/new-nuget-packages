@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2026-12-01T18:22:34.097Z,LibMagic.Managed.Database,1.0.0,SeNS,Embedded compiled upstream magic database for LibMagic.Managed.
+2026-12-01T18:22:37.83Z,LibMagic.Managed,1.0.0,SeNS,Fully managed C# port of libmagic (file type identification engine and magic(5) compiler).
+2026-12-01T18:39:44.44Z,Ranvier.View.Preview,0.1.0,shayanhabibi,"The live component preview of Ranvier.View: the pipe protocol, the knob model and the reflection the preview host and the editor extension share. Applications never reference it."
+2026-12-01T18:39:47.333Z,Ranvier.View.Preview.Traced,0.1.0,shayanhabibi,"The traced build of Ranvier.View.Preview, the live component preview of Ranvier.View. Depends on Ranvier.View.Traced."
+2026-12-01T18:40:11.907Z,Keboo.127Cache,0.0.1,Keboo,A local NuGet feed for packages produced by GitHub Actions pull request builds.
+2026-12-01T18:45:40.793Z,EcoSQL.Request.NET10,2.0.0,Sleddie,Package Description
+2026-12-01T18:50:15.15Z,HijriCalendar,1.0.0,ahmadnedal,"A cross-platform Hijri and Gregorian calendar conversion library for .NET and JavaScript, featuring Umm al-Qura, Islamic calendar calculations, and Arabic and English formatting."
+2026-12-01T18:51:05.607Z,AIKernel.Hosting.DenseModels,0.3.1,Takuya Sogawa,"Configuration binding, startup admission and Hosting registration for AIKernel dense models."
+2026-12-01T19:07:01.633Z,Foxpaws,4.0.1,The Ameed,Package Description
+2026-12-01T19:14:07.98Z,DotSwift,0.1.0,Brandon Wong,"Automatic C ABI, XCFramework, and idiomatic Swift package generator for .NET NativeAOT backends."
