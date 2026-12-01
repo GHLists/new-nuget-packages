@@ -12,25 +12,25 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 08:22 UTC
+## Latest list — 2026-12-01 09:22 UTC
 
-New packages created between 2026-12-01 07:19 UTC and 2026-12-01 08:22 UTC.
+New packages created between 2026-12-01 08:22 UTC and 2026-12-01 09:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-01T08-22-09-113258Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-01T09-22-41-082107Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-01 07:43:16 | [SharpMUSH.Plugins.Scene.Abstractions](https://www.nuget.org/packages/SharpMUSH.Plugins.Scene.Abstractions) | 1.0.0 | SharpMUSH.Plugins.Scene.Abstr… | Interfaces and models of the SharpMUSH Scene System, for plugins that build on… |
-| 2026-12-01 07:43:17 | [SharpMUSH.Plugins.World.Abstractions](https://www.nuget.org/packages/SharpMUSH.Plugins.World.Abstractions) | 1.0.0 | SharpMUSH.Plugins.World.Abstr… | Read access to the SharpMUSH World plugin's stored maps, for plugins that build… |
-| 2026-12-01 07:43:18 | [SharpMUSH.Plugins.Discord.Abstractions](https://www.nuget.org/packages/SharpMUSH.Plugins.Discord.Abstractions) | 1.0.0 | SharpMUSH.Plugins.Discord.Abs… | Interfaces of the SharpMUSH Discord plugin: its bot's gateway client, members'… |
-| 2026-12-01 08:01:29 | [SharpPersistence.Migrator.Oracle](https://www.nuget.org/packages/SharpPersistence.Migrator.Oracle) | 1.0.0 | Md. Redwan Hossain | Oracle dialect, DDL generator, and compatibility options for SharpPersistence.M… |
-| 2026-12-01 08:01:31 | [SharpPersistence.Migrator.PostgreSql](https://www.nuget.org/packages/SharpPersistence.Migrator.PostgreSql) | 1.0.0 | Md. Redwan Hossain | PostgreSQL dialect, DDL generator, and fluent schema extensions for SharpPersis… |
-| 2026-12-01 08:01:32 | [SharpPersistence.Migrator](https://www.nuget.org/packages/SharpPersistence.Migrator) | 1.0.0 | Md. Redwan Hossain | Core reflection-based, DI-first schema diffing and C#-first database migration… |
-| 2026-12-01 08:01:33 | [SharpPersistence.Migrator.EfCore.Oracle](https://www.nuget.org/packages/SharpPersistence.Migrator.EfCore.Oracle) | 10.0.0 | Md. Redwan Hossain | Oracle EF Core runtime model bridge for SharpPersistence.Migrator. |
-| 2026-12-01 08:01:34 | [SharpPersistence.Migrator.EfCore.PostgreSql](https://www.nuget.org/packages/SharpPersistence.Migrator.EfCore.PostgreSql) | 11.0.0 | Md. Redwan Hossain | PostgreSQL EF Core runtime model bridge for SharpPersistence.Migrator. |
-| 2026-12-01 08:01:35 | [SharpPersistence.Migrator.EfCore](https://www.nuget.org/packages/SharpPersistence.Migrator.EfCore) | 11.0.0 | Md. Redwan Hossain | EF Core runtime model bridge and ValueConverter extensions for SharpPersistence… |
-| 2026-12-01 08:01:37 | [SharpPersistence.Migrator.Cli](https://www.nuget.org/packages/SharpPersistence.Migrator.Cli) | 1.0.0 | Md. Redwan Hossain | CLI tool (db-migrator) for SharpPersistence.Migrator schema diffing, idempotent… |
-| 2026-12-01 08:11:35 | [Boiledgas.Pdf-Cloud](https://www.nuget.org/packages/Boiledgas.Pdf-Cloud) | 26.10.0 | Boiledgas | New version of Aspose.PDF Cloud is a REST API for creating and editing PDF file… |
+| 2026-12-01 08:29:09 | [ND.FW.Observability](https://www.nuget.org/packages/ND.FW.Observability) | 0.0.11 | NDApplicationFrameworkTeam | Version: 0.0.11 Added: - Ambient log context via new INDLogContextAccessor / ND… |
+| 2026-12-01 08:32:11 | [XCode.Presto](https://www.nuget.org/packages/XCode.Presto) | 11.25.2026.1201 | 新生命开发团队 | Provides Presto and Trino database driver integration and SQL dialect support f… |
+| 2026-12-01 08:32:21 | [XCode.TDengine](https://www.nuget.org/packages/XCode.TDengine) | 11.25.2026.1201 | 新生命开发团队 | Provides TDengine database driver integration and SQL dialect support for XCode… |
+| 2026-12-01 08:34:19 | [ApeFree.PyramidMenu](https://www.nuget.org/packages/ApeFree.PyramidMenu) | 2.0.0 | GuijieLi | A lightweight, decoupled hierarchical text menu and navigation state machine en… |
+| 2026-12-01 08:34:27 | [ApeFree.PyramidMenu.Visual.Forms](https://www.nuget.org/packages/ApeFree.PyramidMenu.Visual.Forms) | 2.0.0 | GuijieLi | Windows Forms visual controls and Cake2D-powered rendering for ApeFree.PyramidM… |
+| 2026-12-01 08:43:47 | [Fajfield.EInvoice](https://www.nuget.org/packages/Fajfield.EInvoice) | 0.1.0 | Fajfield | Build, check and read UAE e-invoices (Peppol PINT AE, UBL 2.1) from .NET. Plain… |
+| 2026-12-01 08:48:53 | [TesseractOCR.Barcodes](https://www.nuget.org/packages/TesseractOCR.Barcodes) | 1.0.0 | Kees van Spelde | Barcode reading and hOCR integration for TesseractOCR using ZXing.Net. |
+| 2026-12-01 08:52:33 | [TcHmiVirtualCursor](https://www.nuget.org/packages/TcHmiVirtualCursor) | 1.1.0 | Abdullah Omar | TwinCAT HMI control: a D-pad that moves a virtual mouse cursor over the HMI. Ho… |
+| 2026-12-01 08:55:08 | [SverigeId](https://www.nuget.org/packages/SverigeId) | 0.0.2 | SverigeId | Unofficial SverigeID client library (under development). Not affiliated with or… |
+| 2026-12-01 08:55:33 | [com.IvanMurzak.McpPlugin.Rql](https://www.nuget.org/packages/com.IvanMurzak.McpPlugin.Rql) | 9.0.0 | Ivan Murzak | RQL as the value layer of McpPlugin tools: argument types described, arguments… |
+| 2026-12-01 09:01:27 | [Reglet.Ods](https://www.nuget.org/packages/Reglet.Ods) | 1.9.0 | Maik Rehder | ODS (OpenDocument Spreadsheet, LibreOffice Calc) workbook writer and reader for… |
 
 ## Data source
 
