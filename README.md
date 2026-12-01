@@ -12,22 +12,25 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 15:23 UTC
+## Latest list — 2026-12-01 16:19 UTC
 
-New packages created between 2026-12-01 14:21 UTC and 2026-12-01 15:23 UTC.
+New packages created between 2026-12-01 15:23 UTC and 2026-12-01 16:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-01T15-23-20-355549Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-01T16-19-20-067919Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-01 14:21:28 | [RedBird.Extensions.InlineC](https://www.nuget.org/packages/RedBird.Extensions.InlineC) | 1.6.0 | Viktor Legodzinski | Compile C source with TinyCC and call it from RedBird x86 and x64 inline hooks. |
-| 2026-12-01 14:22:30 | [DocKiln](https://www.nuget.org/packages/DocKiln) | 0.1.0 | MORB | Fill Word (.docx) templates with data. Write {{Customer.Name}}, {{#each Items}}… |
-| 2026-12-01 14:29:06 | [Marmotte.Devops.Mcp](https://www.nuget.org/packages/Marmotte.Devops.Mcp) | 0.1.9-beta | rflechner | MCP server for Marmotte.Devops. |
-| 2026-12-01 14:34:43 | [SupportService.Integration](https://www.nuget.org/packages/SupportService.Integration) | 2.0.0 | Alex Cole | Package Description |
-| 2026-12-01 14:35:27 | [SupportService.Integration.IGaming](https://www.nuget.org/packages/SupportService.Integration.IGaming) | 2.0.0 | Alex Cole | Package Description |
-| 2026-12-01 14:35:43 | [Albatross.EFCore.Admin](https://www.nuget.org/packages/Albatross.EFCore.Admin) | 10.0.2 | Rushui Guan | Package Description |
-| 2026-12-01 14:42:09 | [KeyShot.Optimizely.Cms12](https://www.nuget.org/packages/KeyShot.Optimizely.Cms12) | 5.1.0 | KeyShot | KeyShot DAM plugin for Optimizely CMS 12 on .NET 8, 9 and 10 |
-| 2026-12-01 15:07:20 | [MonacoLabs.DragDrop](https://www.nuget.org/packages/MonacoLabs.DragDrop) | 0.7.0-preview1 | Stephen Monaco | MVVM-friendly drag and drop for Avalonia: attached drag and drop operations for… |
+| 2026-12-01 15:27:07 | [E2e4.Office.Reflow](https://www.nuget.org/packages/E2e4.Office.Reflow) | 0.1.0 | E2e4 | Fills in the layout-dependent parts of Office documents through Microsoft Graph… |
+| 2026-12-01 15:34:04 | [Gemli2Cypher](https://www.nuget.org/packages/Gemli2Cypher) | 1.0.0 | Gemli2Cypher | Gremlin-style graph API to Cypher string translator. No database connection req… |
+| 2026-12-01 15:43:23 | [Peppers.GooglePlay.Requirements.Small](https://www.nuget.org/packages/Peppers.GooglePlay.Requirements.Small) | 1.0.0 | Jonathan Peppers | An Android library (Small) with fields that R8 can rename, optimize, and shrink… |
+| 2026-12-01 15:43:43 | [Peppers.GooglePlay.Requirements.Medium](https://www.nuget.org/packages/Peppers.GooglePlay.Requirements.Medium) | 1.0.0 | Jonathan Peppers | An Android library (Medium) with fields that R8 can rename, optimize, and shrin… |
+| 2026-12-01 15:44:04 | [Palate](https://www.nuget.org/packages/Palate) | 0.1.0 | TheCrystalize | Checks code and changes against the SPICE, SWEETS, and SALTY engineering princi… |
+| 2026-12-01 15:44:13 | [Peppers.GooglePlay.Requirements.Large](https://www.nuget.org/packages/Peppers.GooglePlay.Requirements.Large) | 1.0.0 | Jonathan Peppers | An Android library (Large) with fields that R8 can rename, optimize, and shrink… |
+| 2026-12-01 15:44:37 | [Palate.Analyzers](https://www.nuget.org/packages/Palate.Analyzers) | 0.1.0 | TheCrystalize | Roslyn analyzers for the SPICE, SWEETS, and SALTY engineering principles: the S… |
+| 2026-12-01 15:44:55 | [Darp.CodeEditor.CSharpScript.Runner.Abstractions](https://www.nuget.org/packages/Darp.CodeEditor.CSharpScript.Runner.Abstractions) | 0.5.0 | rosslight GmbH | The interfaces that the runner side of a C# script API implements for Darp.Code… |
+| 2026-12-01 15:51:23 | [Anarchy.Toolkit.Runtime.Workers.Caching](https://www.nuget.org/packages/Anarchy.Toolkit.Runtime.Workers.Caching) | 1.0.0 | Leandro Melão Medeiros | Snapshot refresher worker: loads registered snapshots on an interval, in parall… |
+| 2026-12-01 15:51:27 | [Voltern.Starling](https://www.nuget.org/packages/Voltern.Starling) | 0.1.0 | Cody Mullins | Starling, an experimental web engine written in .NET. Load, drive and render pa… |
+| 2026-12-01 15:57:31 | [Arcanic.Mediator.OpenTelemetry](https://www.nuget.org/packages/Arcanic.Mediator.OpenTelemetry) | 11.1.0 | Intello Solutions | OpenTelemetry integration for Arcanic.Mediator: call AddTelemetry() on the medi… |
 
 ## Data source
 
