@@ -12,25 +12,31 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 16:19 UTC
+## Latest list — 2026-12-01 17:20 UTC
 
-New packages created between 2026-12-01 15:23 UTC and 2026-12-01 16:19 UTC.
+New packages created between 2026-12-01 16:19 UTC and 2026-12-01 17:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-01T16-19-20-067919Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-01T17-20-51-424116Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-01 15:27:07 | [E2e4.Office.Reflow](https://www.nuget.org/packages/E2e4.Office.Reflow) | 0.1.0 | E2e4 | Fills in the layout-dependent parts of Office documents through Microsoft Graph… |
-| 2026-12-01 15:34:04 | [Gemli2Cypher](https://www.nuget.org/packages/Gemli2Cypher) | 1.0.0 | Gemli2Cypher | Gremlin-style graph API to Cypher string translator. No database connection req… |
-| 2026-12-01 15:43:23 | [Peppers.GooglePlay.Requirements.Small](https://www.nuget.org/packages/Peppers.GooglePlay.Requirements.Small) | 1.0.0 | Jonathan Peppers | An Android library (Small) with fields that R8 can rename, optimize, and shrink… |
-| 2026-12-01 15:43:43 | [Peppers.GooglePlay.Requirements.Medium](https://www.nuget.org/packages/Peppers.GooglePlay.Requirements.Medium) | 1.0.0 | Jonathan Peppers | An Android library (Medium) with fields that R8 can rename, optimize, and shrin… |
-| 2026-12-01 15:44:04 | [Palate](https://www.nuget.org/packages/Palate) | 0.1.0 | TheCrystalize | Checks code and changes against the SPICE, SWEETS, and SALTY engineering princi… |
-| 2026-12-01 15:44:13 | [Peppers.GooglePlay.Requirements.Large](https://www.nuget.org/packages/Peppers.GooglePlay.Requirements.Large) | 1.0.0 | Jonathan Peppers | An Android library (Large) with fields that R8 can rename, optimize, and shrink… |
-| 2026-12-01 15:44:37 | [Palate.Analyzers](https://www.nuget.org/packages/Palate.Analyzers) | 0.1.0 | TheCrystalize | Roslyn analyzers for the SPICE, SWEETS, and SALTY engineering principles: the S… |
-| 2026-12-01 15:44:55 | [Darp.CodeEditor.CSharpScript.Runner.Abstractions](https://www.nuget.org/packages/Darp.CodeEditor.CSharpScript.Runner.Abstractions) | 0.5.0 | rosslight GmbH | The interfaces that the runner side of a C# script API implements for Darp.Code… |
-| 2026-12-01 15:51:23 | [Anarchy.Toolkit.Runtime.Workers.Caching](https://www.nuget.org/packages/Anarchy.Toolkit.Runtime.Workers.Caching) | 1.0.0 | Leandro Melão Medeiros | Snapshot refresher worker: loads registered snapshots on an interval, in parall… |
-| 2026-12-01 15:51:27 | [Voltern.Starling](https://www.nuget.org/packages/Voltern.Starling) | 0.1.0 | Cody Mullins | Starling, an experimental web engine written in .NET. Load, drive and render pa… |
-| 2026-12-01 15:57:31 | [Arcanic.Mediator.OpenTelemetry](https://www.nuget.org/packages/Arcanic.Mediator.OpenTelemetry) | 11.1.0 | Intello Solutions | OpenTelemetry integration for Arcanic.Mediator: call AddTelemetry() on the medi… |
+| 2026-12-01 16:27:20 | [Tooark.Media.Video](https://www.nuget.org/packages/Tooark.Media.Video) | 5.0.0 | Paulo Sergio de Freitas Junior | Library that turns one uploaded video into streaming renditions by calling the… |
+| 2026-12-01 16:27:29 | [Tooark.Mediator.Caching](https://www.nuget.org/packages/Tooark.Mediator.Caching) | 5.0.0 | Paulo Sergio de Freitas Junior | Library that caches Tooark.Mediator queries with Tooark.Caching and removes the… |
+| 2026-12-01 16:27:56 | [TLS](https://www.nuget.org/packages/TLS) | 0.6.0 | HMBSbige | Fully managed TLS and DTLS for .NET |
+| 2026-12-01 16:30:51 | [Tooark.Caching.Distributed](https://www.nuget.org/packages/Tooark.Caching.Distributed) | 5.0.0 | Paulo Sergio de Freitas Junior | Library that adds the distributed level to Tooark.Caching over one connection s… |
+| 2026-12-01 16:31:38 | [Tooark.Caching](https://www.nuget.org/packages/Tooark.Caching) | 5.0.0 | Paulo Sergio de Freitas Junior | Library for application caching in .NET projects: get-or-set with stampede prot… |
+| 2026-12-01 16:31:42 | [Tooark.Media.Image](https://www.nuget.org/packages/Tooark.Media.Image) | 5.0.0 | Paulo Sergio de Freitas Junior | Library that turns one uploaded image into resized variants with Magick.NET: HE… |
+| 2026-12-01 16:40:01 | [ArchitectureGuardrails](https://www.nuget.org/packages/ArchitectureGuardrails) | 0.1.0 | jmfloreszazo | Small BCL-only reflection helpers, MSBuild project discovery and a configurable… |
+| 2026-12-01 16:49:22 | [AWSSDK.Context](https://www.nuget.org/packages/AWSSDK.Context) | 4.1.0 | Amazon Web Services | The Amazon Web Services SDK for .NET - AWS Context |
+| 2026-12-01 16:50:44 | [AWSSDK.Assurance](https://www.nuget.org/packages/AWSSDK.Assurance) | 4.1.0 | Amazon Web Services | The Amazon Web Services SDK for .NET - AWS Assurance |
+| 2026-12-01 16:52:38 | [NewLife.Imaging.Native](https://www.nuget.org/packages/NewLife.Imaging.Native) | 1.0.2026.1202 | 新生命开发团队 | Third-party native codec adapters for NewLife.Imaging: libjpeg-turbo, libpng, l… |
+| 2026-12-01 16:55:46 | [Hirondelle](https://www.nuget.org/packages/Hirondelle) | 0.4.0 | JB Wautier | Light migration tool for SQLite: runs embedded SQL scripts in order, one transa… |
+| 2026-12-01 16:57:13 | [DotNetDiag.HealthChecks.Milvus](https://www.nuget.org/packages/DotNetDiag.HealthChecks.Milvus) | 11.0.4 | Xabaril Contributors | HealthChecks.Milvus is the health check package for Milvus. |
+| 2026-12-01 17:03:55 | [OracleSqlParser.Fluent](https://www.nuget.org/packages/OracleSqlParser.Fluent) | 1.0.0 | aklein53 | Fluent builders that create and edit OracleSqlParser syntax trees (SELECT, INSE… |
+| 2026-12-01 17:05:07 | [SQLScriptDOM.Fluent](https://www.nuget.org/packages/SQLScriptDOM.Fluent) | 1.0.0 | aklein53 | Fluent builders that create and edit Microsoft ScriptDom T-SQL syntax trees (SE… |
+| 2026-12-01 17:05:44 | [NewLife.Vision](https://www.nuget.org/packages/NewLife.Vision) | 1.0.2026.1202 | 新生命开发团队 | Turn pixels into structured results such as text, barcodes, objects and faces,… |
+| 2026-12-01 17:07:51 | [Aiursoft.EmployeeCenter.Client](https://www.nuget.org/packages/Aiursoft.EmployeeCenter.Client) | 10.0.0 | empl | Access Aiursoft EmployeeCenter APIs from the command line using a personal API… |
+| 2026-12-01 17:08:05 | [Aiursoft.EmployeeCenter.SDK](https://www.nuget.org/packages/Aiursoft.EmployeeCenter.SDK) | 10.0.0 | Aiursoft.EmployeeCenter.SDK | Access EmployeeCenter APIs using a personal API key. |
 
 ## Data source
 
