@@ -1,0 +1,7 @@
+created_at,package,version,authors,description
+2026-12-01T05:42:26.553Z,Rechunk.Storage.SqlServer,0.4.0,Challa Ravindranath,"SQL Server and Azure SQL storage for Rechunk fingerprints, revisions, audit, dead letters, the subject index and wrapped scope keys."
+2026-12-01T05:46:56.483Z,Smspva.Sdk,0.1.0,SMSPVA,"Official C# and .NET SDK for SMSPVA SMS activation, phone number rental and private email rental APIs."
+2026-12-01T05:52:10.757Z,SoftwareFirst.Stoa.Templates,0.1.0,Software First,"dotnet new stoa: Domain, Application, Infrastructure and Api projects, Aspire with PostgreSQL, Switchboard, FluentValidation, Mapster and EF Core, with unit, architecture and end-to-end tests and an access matrix that checks every role against every endpoint."
+2026-12-01T05:56:16.477Z,NiceShell.Shims.Cli,2026.112.101.2,NiceShell.Shims.Cli,Package Description
+2026-12-01T06:00:00.88Z,NiceShell.Shims,2026.112.101.2,NiceShell.Shims,Package Description
+2026-12-01T06:06:10.907Z,QuantiveCorp.Infrastructure.Common,1.0.0,KatanaSGC,"Shared .NET 10 infrastructure building blocks for QuantiveCorp services: PostgreSQL and Redis caching/ephemeral/distributed locks, transactional Outbox, S3/MinIO object storage, AES-GCM secret vault, SMTP/OTP delivery, and deterministic Markdown rendering."
