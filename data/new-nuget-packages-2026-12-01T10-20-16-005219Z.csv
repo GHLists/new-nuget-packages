@@ -1,0 +1,14 @@
+created_at,package,version,authors,description
+2026-12-01T09:25:17.367Z,Rsk.Bff,1.0.0-preview1,Rock Solid Knowledge Ltd,"A component for adding BFF (Backend for Frontend) to your application. To purchase a license or get a demo license, contact sales@identityserver.com."
+2026-12-01T09:25:19.677Z,Rsk.Bff.EntityFramework,1.0.0-preview1,Rock Solid Knowledge Ltd,"EntityFramework support for the Rsk.Bff package. To purchase a license or get a demo license, contact sales@identityserver.com."
+2026-12-01T09:29:07.36Z,ViewModelPlus.Annotations,1.0.10,Mohamed Hamdy Merzban,"Attributes for the ViewModelPlus source generator: notified properties, computed properties, notified tasks and validation for MVVM view models."
+2026-12-01T09:29:09.347Z,ViewModelPlus,1.1.88,Mohamed Hamdy Merzban,"Roslyn incremental source generator that writes view-model boilerplate: notified properties, computed properties, notified tasks and validation. Requires the ViewModelPlus.Annotations package."
+2026-12-01T09:34:34.933Z,Underdog.LicenseCore,2.0.0,Underdog,跨平台授权核心：机器码格式、RSA 签名、AES 授权时间、机器码解析。
+2026-12-01T09:39:54.467Z,Indiko.Imaging,1.0.0,INDIKO,"Fully managed, cross-platform image decoding, encoding and processing for .NET. No native dependencies; trimming- and AOT-compatible."
+2026-12-01T09:45:31.097Z,ShxToolkit,1.0.0,Tibor Váncza,"Reads AutoCAD .shx fonts (shapes, unifont, big font, extended big font) and measures glyphs and text with AutoCAD 2026's rules."
+2026-12-01T09:46:04.33Z,TypedXaml.Wpf,0.1.0,rosapanter98,Compile-time checked XAML bindings and shorter XAML for WPF.
+2026-12-01T09:46:12.603Z,Compze.Serialization.SystemTextJson,0.1.0-alpha,Lidbom Solutions AB,"Compze's serializer on System.Text.Json, for Tessaging, Typermedia, the tevent store, the document db and taggregate snapshots: it writes and reads the same JSON as Compze.Serialization.Newtonsoft."
+2026-12-01T09:46:26.947Z,ShxToolkit.AutoCAD,1.0.0,Tibor Váncza,"Measures AutoCAD text entities (DBText, attributes, MText) with SHX fonts the way AutoCAD does, in the open drawing and in drawings read with ReadDwgFile. For AutoCAD 2025 and later (.NET 8)."
+2026-12-01T09:50:47.183Z,ITBees.GooglePlayPurchase,8.0.1,ITBees.GooglePlayPurchase,"Google Play Billing for ITBees FAS applications: a platform subscription plan bought in the Android app as a one-time product is checked with the Google Play Developer API, granted through ITBees.FAS.Payments (payment operator ""GooglePlay"") and acknowledged; purchases refunded in Google Play lose t…"
+2026-12-01T10:08:17.833Z,CustomJsonParser,1.0.0,ramona,A customizable JSON reader and parser for .NET.
+2026-12-01T10:10:06.22Z,NewLife.ML.Onnx,1.0.2026.1201,新生命开发团队,"ONNX Runtime adapter for NewLife.ML: load externally trained .onnx models and score tabular inputs through the same prediction contract, with model metadata embedded. 面向 NewLife.ML 的 ONNX 推理适配包：复用外部训练的文本、图像、语音与深度模型，统一模型存取与批量评分，不在 .NET 内训练。"
