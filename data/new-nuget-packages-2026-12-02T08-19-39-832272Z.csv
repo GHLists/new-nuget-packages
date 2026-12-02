@@ -1,0 +1,7 @@
+created_at,package,version,authors,description
+2026-12-02T07:25:01.443Z,Polochon.Messaging.SqlServer,0.7.0,Shinboku.io,"Durable, transactional SQL Server outbox for the Polochon kernel: integration events are saved in the same transaction as the module's data and relayed with at-least-once delivery."
+2026-12-02T07:27:12.777Z,Frun.Cli,0.1.0,Devon Burriss,Package Description
+2026-12-02T07:33:46.93Z,Kuestenlogik.Bowire.Sequence,2.12.0,Kuestenlogik,"Bowire UI extension — a sequence view of a stream: lifelines per party, an arrow per message, requests paired with their replies and the time between. Mounts on frames that name a message.sender and a message.recipient."
+2026-12-02T07:35:15.633Z,HAKICODE.Workbench.Plugin.Observability,1.0.11,HAKICODE,"Theo dõi sức khoẻ máy chủ, dịch vụ kết nối, lưu trữ cơ sở dữ liệu, hiệu năng Trợ lý AI và nhật ký lỗi cho quản trị hệ thống. — gói workbench.observability dựng sẵn, chép ra workbench-plugins/workbench.observability/ cạnh vỏ nhúng lõi Workbench."
+2026-12-02T07:37:42.773Z,Shirabe.Plugins.Abstractions,0.1.0,zimavi,"The contract between Shirabe and its plugins: entry point, host API, providers, data types and permissions."
+2026-12-02T07:58:15.663Z,Defra.Livestock.Sdk.FeatureFlags,0.1.0,Defra,"Client for the Livestock Information Service (LIS) feature flag API: retrieves feature flag and feature flag group statuses for a product and environment, with in-memory caching and dependency injection registration."
