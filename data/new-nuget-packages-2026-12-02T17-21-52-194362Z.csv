@@ -1,0 +1,18 @@
+created_at,package,version,authors,description
+2026-12-02T16:31:03.5Z,Fuju.WebView.WPE,2.54.4,Fuju contributors,"WPE WebKit for Fuju.WebView on Linux, carried with the application: the engine built from wpewebkit.org's release (with the patch that lets it run from any directory), its helper processes and the libraries whose sonames differ between distributions. Fuju.WebView loads it from the application's dir…"
+2026-12-02T16:31:45.447Z,PactNet.Extensions.Grpc,0.1.0,"Pact Foundation,Max Lancaster",gRPC consumer contract testing with PactNet and the Pact protobuf plugin.
+2026-12-02T16:34:56.567Z,ParlotJsoncParser,2026.1203.131.39,"JavaCommons,Gemini(Google Large Language Model)",ParlotJsoncParser Library
+2026-12-02T16:35:20.45Z,Metapsi.JsonSerializer,0.69.0,qwebsolutions.eu,Abstraction for the Metapsi JSON Serializer
+2026-12-02T16:39:41.233Z,Zenze.Orm.Sqlite,0.5.0,Luca Pasquini,The crudder extensions of Zenze for SQLite: update that skips the refused rows (OR IGNORE)
+2026-12-02T16:39:44.29Z,Zenze.Orm.PostgreSql,0.5.0,Luca Pasquini,"The crudder extensions of Zenze for PostgreSQL: BulkCopyAsync, which loads entities with the binary COPY of Npgsql"
+2026-12-02T16:39:59.033Z,Zenze.Orm.MySql,0.5.0,Luca Pasquini,The crudder extensions of Zenze for MySQL and MariaDB: update and delete that skip the refused rows (IGNORE)
+2026-12-02T16:44:56.057Z,Platform.Maui.Web.Templates,0.8.0-beta1,"aritchie,redth","dotnet new templates for Platform.Maui.Web: maui-browser (a .NET MAUI single project for Android, iOS, Mac Catalyst and the browser) and mauiweb (a .NET MAUI app for the browser only)."
+2026-12-02T16:44:56.32Z,Platform.Maui.Web.Sdk,0.8.0-beta1,"aritchie,redth",MSBuild SDK for .NET MAUI single projects that also target the browser (net11.0-browser) with Platform.Maui.Web. Builds the browser target framework as a WebAssembly app and every other target framework as usual.
+2026-12-02T16:57:24.237Z,SmartSolrSchema.SC105,2.0.0,Mark Gibbons,Smart Solr Schema Populate Module for Sitecore 10.5 (Solr 10). Extends the Sitecore 10.5 schema with custom language and sortable date dynamic fields. For Sitecore 10.1 - 10.4 use SmartSolrSchema.SC101 1.x.
+2026-12-02T17:02:45.54Z,BPS.Canvario,0.1.0,BPS,"Turns a small JSON recipe into one self-contained HTML report page (charts, tiles, tables; no script). You supply the function that runs a SQL query, so your database connection stays in your own code."
+2026-12-02T17:03:43.743Z,BPS.Canvario.Tool,0.1.0,BPS,"canvasctl: check a Canvario report recipe, draw it to an HTML page, print the schema and the AI prompts."
+2026-12-02T17:08:53.637Z,HorusStudio.DotMotion.Maui.Core,1.0.0,Horus Studio,Shared rendering contracts and registration for DotMotion effects on .NET MAUI. Installed transitively by effects and rendering connectors.
+2026-12-02T17:08:54.343Z,HorusStudio.DotMotion.Maui.SkiaSharp,1.0.0,Horus Studio,Direct SkiaSharp rendering connector for DotMotion effects on .NET MAUI iOS and Android. Uses Metal on iOS and OpenGL on Android.
+2026-12-02T17:08:55.15Z,HorusStudio.DotMotion.Maui.DrawnUI,1.0.0,Horus Studio,DrawnUI rendering connector for DotMotion effects on .NET MAUI iOS and Android. Supports native MAUI views and supported DrawnUI controls.
+2026-12-02T17:08:56.197Z,HorusStudio.DotMotion.BorderBeam.Maui,1.0.0,Horus Studio,Add an animated gradient border and optional inner and outer glow to existing .NET MAUI controls on iOS and Android. Install with one DotMotion rendering connector.
+2026-12-02T17:08:57.06Z,HorusStudio.DotMotion.BorderBeam.Uno,1.0.0,Horus Studio,Add an animated gradient border and optional glow to Uno Platform controls on iOS and Android with the Skia renderer.

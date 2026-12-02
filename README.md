@@ -12,39 +12,31 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 16:21 UTC
+## Latest list — 2026-12-02 17:21 UTC
 
-New packages created between 2026-12-02 15:21 UTC and 2026-12-02 16:21 UTC.
+New packages created between 2026-12-02 16:21 UTC and 2026-12-02 17:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-02T16-21-46-439829Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-02T17-21-52-194362Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-02 15:22:16 | [NewLife.Cube.Soybean](https://www.nuget.org/packages/NewLife.Cube.Soybean) | 1.1.2026.1202 | 新生命开发团队 | 魔方 Soybean 前端皮肤：Vue 3 + Soybean Admin + Element Plus。动态菜单、字段元数据驱动的列表与表单、CRUD、工作… |
-| 2026-12-02 15:32:05 | [Bevel.Markdown](https://www.nuget.org/packages/Bevel.Markdown) | 0.5.0 | Khalid Abuhakmeh | Opt-in Markdown rendering for Bevel: a Markdig-based service, build-time proces… |
-| 2026-12-02 15:32:06 | [Bevel.Formats](https://www.nuget.org/packages/Bevel.Formats) | 0.5.0 | Khalid Abuhakmeh | Every optional Bevel data format in one package: CSV, TSV and TOML, enabled wit… |
-| 2026-12-02 15:32:07 | [Bevel.Toml](https://www.nuget.org/packages/Bevel.Toml) | 0.5.0 | Khalid Abuhakmeh | Opt-in TOML data files for Bevel: a Tomlyn-based format reader that maps tables… |
-| 2026-12-02 15:32:08 | [Bevel.Csv](https://www.nuget.org/packages/Bevel.Csv) | 0.5.0 | Khalid Abuhakmeh | Opt-in CSV and TSV data files for Bevel: a CsvHelper-based format reader with h… |
-| 2026-12-02 15:38:21 | [FourConnected.EuCustoms](https://www.nuget.org/packages/FourConnected.EuCustoms) | 1.0.0 | FourConnected | Client for the European Commission DG TAXUD EOS SOAP services: EORI validation,… |
-| 2026-12-02 15:39:14 | [DubUrl.Provider.SqlServer.BulkCopy](https://www.nuget.org/packages/DubUrl.Provider.SqlServer.BulkCopy) | 0.76.0 | Cédric L. Charlier | Native SQL Server bulk copy for DubUrl using Microsoft.Data.SqlClient. |
-| 2026-12-02 15:40:45 | [Pagath.Sdk](https://www.nuget.org/packages/Pagath.Sdk) | 0.1.0-alpha | ATHENDAT | SDK de .NET para la API de pagos de Pagath: OAuth, órdenes de pago, devolucione… |
-| 2026-12-02 15:41:09 | [GHIElectronics.Endpoint.Devices.Sai](https://www.nuget.org/packages/GHIElectronics.Endpoint.Devices.Sai) | 0.5.6-preview | GHI Electronics, LLC | Live audio on Endpoint's SAI (I2S/TDM): SaiPlayback and SaiRecording stream 16-… |
-| 2026-12-02 15:45:53 | [Sundex.Audio](https://www.nuget.org/packages/Sundex.Audio) | 0.0.1-n202612021543… | Sundex contributors | Sundex graphics, UI and game development libraries for .NET. |
-| 2026-12-02 15:49:44 | [OIU.Libs.Tests](https://www.nuget.org/packages/OIU.Libs.Tests) | 3.5.0.65 | Lester Pastrana | Package Description |
-| 2026-12-02 15:51:52 | [Ataraxia.DesignPatterns](https://www.nuget.org/packages/Ataraxia.DesignPatterns) | 0.1.1 | Ataraxia-Hare | A collection of commonly used and well-designed software design patterns implem… |
-| 2026-12-02 15:52:38 | [dcli](https://www.nuget.org/packages/dcli) | 0.4.0 | daemonicai | Inline terminal-rendering library. Claude-Code-style styled output flows into t… |
-| 2026-12-02 15:52:41 | [dcli.testing](https://www.nuget.org/packages/dcli.testing) | 0.4.0 | daemonicai | Headless test harness for the dcli inline terminal-rendering library. |
-| 2026-12-02 15:55:54 | [Faultline](https://www.nuget.org/packages/Faultline) | 0.1.0 | Brad Westness | Deterministic simulation testing (DST) runtime for .NET — single-threaded discr… |
-| 2026-12-02 15:55:54 | [Faultline.Analyzers](https://www.nuget.org/packages/Faultline.Analyzers) | 0.1.0 | Brad Westness | Roslyn analyzers for Faultline that flag non-deterministic escapes (new Thread,… |
-| 2026-12-02 15:55:55 | [Faultline.Rewriter](https://www.nuget.org/packages/Faultline.Rewriter) | 0.1.0 | Brad Westness | AsmResolver-based IL rewriter and automatic MSBuild targets for Faultline deter… |
-| 2026-12-02 15:55:56 | [Faultline.Testing](https://www.nuget.org/packages/Faultline.Testing) | 0.1.0 | Brad Westness | xUnit and multi-seed simulation runner helpers for Faultline deterministic simu… |
-| 2026-12-02 16:00:18 | [youtubetranscript-net](https://www.nuget.org/packages/youtubetranscript-net) | 0.1.0 | YouTubeTranscript.net | Official .NET client for the YouTubeTranscript.net API: YouTube transcripts wit… |
-| 2026-12-02 16:02:55 | [NewLife.Cube.ArcoVue](https://www.nuget.org/packages/NewLife.Cube.ArcoVue) | 1.1.2026.1202 | 新生命开发团队 | 魔方 ArcoVue 前端皮肤：Vue 3 + Arco Design Vue。动态菜单、字段元数据驱动的列表与表单、CRUD、OAuth 登录与多皮肤切换；… |
-| 2026-12-02 16:06:16 | [Lab5Tools-Egorov-2026](https://www.nuget.org/packages/Lab5Tools-Egorov-2026) | 1.0.0 | Твоё имя | Библиотека для лабораторной работы № 5 |
-| 2026-12-02 16:08:15 | [HoneyDrunk.Knowledge](https://www.nuget.org/packages/HoneyDrunk.Knowledge) | 0.1.0 | HoneyDrunk Studios | HoneyDrunk knowledge runtime: splits plain text and Markdown documents into bou… |
-| 2026-12-02 16:08:22 | [HoneyDrunk.Knowledge.Abstractions](https://www.nuget.org/packages/HoneyDrunk.Knowledge.Abstractions) | 0.1.0 | HoneyDrunk Studios | Contracts for HoneyDrunk knowledge retrieval: sources, documents, chunks, the s… |
-| 2026-12-02 16:08:28 | [HoneyDrunk.Knowledge.Providers.Data](https://www.nuget.org/packages/HoneyDrunk.Knowledge.Providers.Data) | 0.1.0 | HoneyDrunk Studios | Durable HoneyDrunk knowledge store over HoneyDrunk.Data's Entity Framework laye… |
-| 2026-12-02 16:08:34 | [HoneyDrunk.Knowledge.Providers.InMemory](https://www.nuget.org/packages/HoneyDrunk.Knowledge.Providers.InMemory) | 0.1.0 | HoneyDrunk Studios | In-memory HoneyDrunk knowledge store for tests and local development. Not for p… |
+| 2026-12-02 16:31:03 | [Fuju.WebView.WPE](https://www.nuget.org/packages/Fuju.WebView.WPE) | 2.54.4 | Fuju contributors | WPE WebKit for Fuju.WebView on Linux, carried with the application: the engine… |
+| 2026-12-02 16:31:45 | [PactNet.Extensions.Grpc](https://www.nuget.org/packages/PactNet.Extensions.Grpc) | 0.1.0 | Pact Foundation,Max Lancaster | gRPC consumer contract testing with PactNet and the Pact protobuf plugin. |
+| 2026-12-02 16:34:56 | [ParlotJsoncParser](https://www.nuget.org/packages/ParlotJsoncParser) | 2026.1203.131.39 | JavaCommons,Gemini(Google Lar… | ParlotJsoncParser Library |
+| 2026-12-02 16:35:20 | [Metapsi.JsonSerializer](https://www.nuget.org/packages/Metapsi.JsonSerializer) | 0.69.0 | qwebsolutions.eu | Abstraction for the Metapsi JSON Serializer |
+| 2026-12-02 16:39:41 | [Zenze.Orm.Sqlite](https://www.nuget.org/packages/Zenze.Orm.Sqlite) | 0.5.0 | Luca Pasquini | The crudder extensions of Zenze for SQLite: update that skips the refused rows… |
+| 2026-12-02 16:39:44 | [Zenze.Orm.PostgreSql](https://www.nuget.org/packages/Zenze.Orm.PostgreSql) | 0.5.0 | Luca Pasquini | The crudder extensions of Zenze for PostgreSQL: BulkCopyAsync, which loads enti… |
+| 2026-12-02 16:39:59 | [Zenze.Orm.MySql](https://www.nuget.org/packages/Zenze.Orm.MySql) | 0.5.0 | Luca Pasquini | The crudder extensions of Zenze for MySQL and MariaDB: update and delete that s… |
+| 2026-12-02 16:44:56 | [Platform.Maui.Web.Templates](https://www.nuget.org/packages/Platform.Maui.Web.Templates) | 0.8.0-beta1 | aritchie,redth | dotnet new templates for Platform.Maui.Web: maui-browser (a .NET MAUI single pr… |
+| 2026-12-02 16:44:56 | [Platform.Maui.Web.Sdk](https://www.nuget.org/packages/Platform.Maui.Web.Sdk) | 0.8.0-beta1 | aritchie,redth | MSBuild SDK for .NET MAUI single projects that also target the browser (net11.0… |
+| 2026-12-02 16:57:24 | [SmartSolrSchema.SC105](https://www.nuget.org/packages/SmartSolrSchema.SC105) | 2.0.0 | Mark Gibbons | Smart Solr Schema Populate Module for Sitecore 10.5 (Solr 10). Extends the Site… |
+| 2026-12-02 17:02:45 | [BPS.Canvario](https://www.nuget.org/packages/BPS.Canvario) | 0.1.0 | BPS | Turns a small JSON recipe into one self-contained HTML report page (charts, til… |
+| 2026-12-02 17:03:43 | [BPS.Canvario.Tool](https://www.nuget.org/packages/BPS.Canvario.Tool) | 0.1.0 | BPS | canvasctl: check a Canvario report recipe, draw it to an HTML page, print the s… |
+| 2026-12-02 17:08:53 | [HorusStudio.DotMotion.Maui.Core](https://www.nuget.org/packages/HorusStudio.DotMotion.Maui.Core) | 1.0.0 | Horus Studio | Shared rendering contracts and registration for DotMotion effects on .NET MAUI.… |
+| 2026-12-02 17:08:54 | [HorusStudio.DotMotion.Maui.SkiaSharp](https://www.nuget.org/packages/HorusStudio.DotMotion.Maui.SkiaSharp) | 1.0.0 | Horus Studio | Direct SkiaSharp rendering connector for DotMotion effects on .NET MAUI iOS and… |
+| 2026-12-02 17:08:55 | [HorusStudio.DotMotion.Maui.DrawnUI](https://www.nuget.org/packages/HorusStudio.DotMotion.Maui.DrawnUI) | 1.0.0 | Horus Studio | DrawnUI rendering connector for DotMotion effects on .NET MAUI iOS and Android.… |
+| 2026-12-02 17:08:56 | [HorusStudio.DotMotion.BorderBeam.Maui](https://www.nuget.org/packages/HorusStudio.DotMotion.BorderBeam.Maui) | 1.0.0 | Horus Studio | Add an animated gradient border and optional inner and outer glow to existing .… |
+| 2026-12-02 17:08:57 | [HorusStudio.DotMotion.BorderBeam.Uno](https://www.nuget.org/packages/HorusStudio.DotMotion.BorderBeam.Uno) | 1.0.0 | Horus Studio | Add an animated gradient border and optional glow to Uno Platform controls on i… |
 
 ## Data source
 
