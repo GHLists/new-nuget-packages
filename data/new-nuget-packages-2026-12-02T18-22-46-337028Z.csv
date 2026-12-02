@@ -1,0 +1,17 @@
+created_at,package,version,authors,description
+2026-12-02T17:27:03.153Z,UILayout.Windowing,0.1.0,Mike Oliphant,"Native windows for .NET apps on Windows and Linux (X11): top-level and child windows, a message loop, input and DPI. Used by UILayout's backends."
+2026-12-02T17:27:18.39Z,UILayout.Skia,0.1.0,Mike Oliphant,"UILayout on SkiaSharp: a layout-based, cross-platform UI library for .NET, drawn on the CPU in a window of its own (LayoutWindow)."
+2026-12-02T17:28:08.797Z,UILayout.ImageSheetProcessor,0.1.0,Mike Oliphant,"Build-time image sheets for UILayout apps: renders an app's SVGs, PNGs and fonts, with its UILayout libraries' images, into image sheets at each density and embeds them."
+2026-12-02T17:28:24.88Z,UILayout.MonoGame,0.1.0,Mike Oliphant,"UILayout on MonoGame: a layout-based, cross-platform UI library for .NET, drawn on the GPU, in a window of its own (LayoutWindow) or inside another application's window."
+2026-12-02T17:32:32.573Z,EcoSQL.Request.Item.NET10,2.0.0,Sleddie,Package Description
+2026-12-02T17:36:43.38Z,Conch,0.5.1,Tom Laird-McConnell,"A TUI application shell: a windowing environment for terminal apps. Hosts multiple XTerm terminal windows in a single console session, with applications described by YAML registration files."
+2026-12-02T17:42:48.663Z,Faultline.AspNetCore,0.2.0,Brad Westness,ASP.NET Core / Kestrel virtual transport (IConnectionListenerFactory) for Faultline deterministic simulation testing.
+2026-12-02T17:42:50.3Z,Faultline.Tool,0.2.0,Brad Westness,"CLI tool for Faultline deterministic simulation testing — audit C# codebases for non-deterministic escapes, inspect IL rewrite targets, and rewrite assemblies."
+2026-12-02T17:51:21.81Z,TylerWarner.Inventor.Api.iLogic.Automation,2027.2.0,TylerWarner,Unofficial package. Autodesk Inventor iLogic automation reference assembly. For Inventor 2027. Compile time only.
+2026-12-02T17:51:30.513Z,TylerWarner.Inventor.Api.iLogic.Interfaces,2027.2.0,TylerWarner,Unofficial package. Autodesk Inventor iLogic interfaces reference assembly. For Inventor 2027. Compile time only.
+2026-12-02T17:51:38.553Z,TylerWarner.Inventor.Api.iLogic.Runtime,2027.2.0,TylerWarner,Unofficial package. Autodesk Inventor iLogic rule runtime reference assembly. For Inventor 2027. Compile time only.
+2026-12-02T17:51:44.923Z,Userlink.Umbraco,0.4.3,Userlink,"Puts the Userlink chat (and search and voice) on every page of an Umbraco site, connects the site to a chatbot from a page in the backoffice (Settings > Userlink), and tells Userlink when a page is published, unpublished, moved to the recycle bin or deleted, so the chatbot answers from the site as…"
+2026-12-02T17:51:46.46Z,TylerWarner.Inventor.Api.iLogic.Types,2027.2.0,TylerWarner,Unofficial package. Autodesk Inventor iLogic types reference assembly. For Inventor 2027. Compile time only.
+2026-12-02T17:51:54.713Z,TylerWarner.Inventor.Api.Interop,2027.2.0,TylerWarner,Unofficial package. Autodesk Inventor API interop reference assembly. For Inventor 2027. Compile time only.
+2026-12-02T17:56:03.277Z,EcoSQL.Request.Item,2.0.0,Sleddie,Package Description
+2026-12-02T18:07:32.787Z,CompuMaster.Excel.ClosedXml,2026.12.2,CompuMaster GmbH,"ClosedXML adapter for the CompuMaster ExcelOps API, including worksheet editing and HTML export."
