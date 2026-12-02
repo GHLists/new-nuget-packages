@@ -1,0 +1,4 @@
+created_at,package,version,authors,description
+2026-12-02T20:24:45.327Z,BitMagic.X16Remote.Build,0.1.0,Yazwh0,"Builds a BitMagic project in-process and keeps what a debugger needs: the files it makes, a source line to address map, the symbols and the typed variables."
+2026-12-02T20:24:46.373Z,BitMagic.X16Remote.Tool,0.1.0,Yazwh0,"Debug programs on a real Commander X16 over its WiFi card from the command line, and write the X16 side of the debugger to an SD card."
+2026-12-02T20:24:47.14Z,BitMagic.X16Remote,0.1.0,Yazwh0,"Talks to the BitMagic X16 Remote debugger's stub on a real Commander X16 over its WiFi card: the packet protocol, reading and writing memory and VRAM, breakpoints, stepping (with a 65c02 decoder), pause and reconnecting."

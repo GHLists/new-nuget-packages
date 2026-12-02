@@ -12,21 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 20:23 UTC
+## Latest list — 2026-12-02 21:21 UTC
 
-New packages created between 2026-12-02 19:20 UTC and 2026-12-02 20:23 UTC.
+New packages created between 2026-12-02 20:23 UTC and 2026-12-02 21:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-02T20-23-02-771221Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-02T21-21-37-780438Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-02 19:20:34 | [Coworkee.Developer](https://www.nuget.org/packages/Coworkee.Developer) | 0.1.20 | fgilde | SDK downloads of the developer portal: TypeScript, C#, Python and Go clients ge… |
-| 2026-12-02 19:24:01 | [RecursiveAI.OneContact.Models.Tier1](https://www.nuget.org/packages/RecursiveAI.OneContact.Models.Tier1) | 1.1.0 | Recursive AI, LLC | Trained models for RecursiveAI.OneContact that read what its rules leave open i… |
-| 2026-12-02 19:24:03 | [RecursiveAI.OneContact.Models](https://www.nuget.org/packages/RecursiveAI.OneContact.Models) | 1.1.0 | Recursive AI, LLC | Trained models for RecursiveAI.OneContact that read what its rules leave open i… |
-| 2026-12-02 19:26:54 | [EcoSQL.Connect.NET10](https://www.nuget.org/packages/EcoSQL.Connect.NET10) | 2.0.0 | Sleddie | Package Description |
-| 2026-12-02 19:32:02 | [Squiddy](https://www.nuget.org/packages/Squiddy) | 0.9.0 | Squiddy | Remote configuration and app gate from Squiddy for .NET on Windows, Linux, macO… |
-| 2026-12-02 19:38:57 | [Queuey.Client](https://www.nuget.org/packages/Queuey.Client) | 1.0.0 | Queuey | Official .NET SDK for Queuey — decorate, sync, publish. A tiny, dependency-ligh… |
-| 2026-12-02 19:38:59 | [Queuey.Server.Hosting](https://www.nuget.org/packages/Queuey.Server.Hosting) | 1.0.0 | Queuey | Runs a self-hosted Queuey on this machine for local development: QueueyServer.E… |
+| 2026-12-02 20:24:45 | [BitMagic.X16Remote.Build](https://www.nuget.org/packages/BitMagic.X16Remote.Build) | 0.1.0 | Yazwh0 | Builds a BitMagic project in-process and keeps what a debugger needs: the files… |
+| 2026-12-02 20:24:46 | [BitMagic.X16Remote.Tool](https://www.nuget.org/packages/BitMagic.X16Remote.Tool) | 0.1.0 | Yazwh0 | Debug programs on a real Commander X16 over its WiFi card from the command line… |
+| 2026-12-02 20:24:47 | [BitMagic.X16Remote](https://www.nuget.org/packages/BitMagic.X16Remote) | 0.1.0 | Yazwh0 | Talks to the BitMagic X16 Remote debugger's stub on a real Commander X16 over i… |
 
 ## Data source
 
