@@ -1,0 +1,37 @@
+created_at,package,version,authors,description
+2026-12-02T06:31:32.86Z,EnterpriseWorkflow.Abstractions,1.0.0,mukadi.sheba,Pure contracts shared by Enterprise Workflow components.
+2026-12-02T06:31:34.317Z,EnterpriseWorkflow.Security.Abstractions,1.0.0,mukadi.sheba,"Provider-neutral authentication, authorization and identity-directory contracts."
+2026-12-02T06:31:35.523Z,EnterpriseWorkflow.Core,1.0.0,mukadi.sheba,Canonical workflow model and validation for Enterprise Workflow.
+2026-12-02T06:31:38.04Z,EnterpriseWorkflow.Security,1.0.0,mukadi.sheba,"Internal profile authorization and local, LDAP, and HTTP API security providers."
+2026-12-02T06:31:39.73Z,EnterpriseWorkflow.Security.Persistence,1.0.0,mukadi.sheba,Package Description
+2026-12-02T06:31:41.25Z,EnterpriseWorkflow.Persistence.Abstractions,1.0.0,mukadi.sheba,Atomic persistence contracts for Enterprise Workflow.
+2026-12-02T06:31:42.48Z,EnterpriseWorkflow.Presentation.Abstractions,1.0.0,mukadi.sheba,"Versioned process, form, projection, and presentation contracts for Enterprise Workflow."
+2026-12-02T06:31:43.32Z,EnterpriseWorkflow.Security.Persistence.Oracle,1.0.0,mukadi.sheba,Package Description
+2026-12-02T06:31:44.503Z,EnterpriseWorkflow.Security.Persistence.Sqlite,1.0.0,mukadi.sheba,Package Description
+2026-12-02T06:31:45.15Z,EnterpriseWorkflow.Persistence.Oracle,1.0.0,mukadi.sheba,Package Description
+2026-12-02T06:31:46.91Z,EnterpriseWorkflow.Persistence.Sqlite,1.0.0,mukadi.sheba,Package Description
+2026-12-02T06:31:48.117Z,EnterpriseWorkflow.Runtime.Abstractions,1.0.0,mukadi.sheba,Pure execution contracts for Enterprise Workflow node handlers.
+2026-12-02T06:31:48.72Z,EnterpriseWorkflow.Runtime,1.0.0,mukadi.sheba,Versioned handler registry and scoped dependency-injection resolution for Enterprise Workflow.
+2026-12-02T06:31:50.187Z,EnterpriseWorkflow.Sdk,1.0.0,mukadi.sheba,C# authoring SDK for Enterprise Workflow.
+2026-12-02T06:31:52.133Z,EnterpriseWorkflow.Extensions.Abstractions,1.0.0,mukadi.sheba,Startup contracts implemented by trusted Enterprise Workflow modules.
+2026-12-02T06:31:52.783Z,EnterpriseWorkflow.Extensions,1.0.0,mukadi.sheba,"Versioned module loader, durable artifact reconciliation, state migrations, composition, and UI resources."
+2026-12-02T06:31:53.46Z,EnterpriseWorkflow.Presentation,1.0.0,mukadi.sheba,Server-side form validation and authorized workflow-data projections.
+2026-12-02T06:31:54.103Z,EnterpriseWorkflow.Web,1.0.0,mukadi.sheba,Reusable Blazor business and administration UI for Enterprise Workflow.
+2026-12-02T06:31:56.2Z,EnterpriseWorkflow.Cli.Core,1.0.0,mukadi.sheba,Enterprise Workflow authoring CLI.
+2026-12-02T06:31:59.08Z,EnterpriseWorkflow.Hosting,1.0.0,mukadi.sheba,Composition SDK for custom Enterprise Workflow hosts.
+2026-12-02T06:36:21.207Z,EnterpriseWorkflow.Cli,1.0.0,mukadi.sheba,Enterprise Workflow authoring CLI.
+2026-12-02T06:36:22.74Z,EnterpriseWorkflow.Templates,1.0.0,mukadi.sheba,Enterprise Workflow module and embedded project templates.
+2026-12-02T06:52:24.253Z,DomainDrivenDesign.Analyzers,0.1.1,David,"Roslyn analyzers that enforce Domain-Driven Design architecture in C#: files live in the right layer (domain, application, infrastructure, presentation), layers only depend inward, and services depend on ports, not adapters. Eight rules (DDD001-DDD008), reported in dotnet build and the IDE, configu…"
+2026-12-02T06:53:01.267Z,Tai.ReferralRewards.Domain,0.1.0,Tai,ABP tenant invitation codes and registration attribution
+2026-12-02T06:53:01.93Z,Tai.ReferralRewards.HttpApi,0.1.0,Tai,ABP tenant invitation codes and registration attribution
+2026-12-02T06:53:02.537Z,Tai.ReferralRewards.Application,0.1.0,Tai,ABP tenant invitation codes and registration attribution
+2026-12-02T06:53:03.203Z,Tai.ReferralRewards.AccountExtension,0.1.0,Tai,ABP tenant invitation codes and registration attribution
+2026-12-02T06:53:03.84Z,Tai.ReferralRewards.EntityFrameworkCore,0.1.0,Tai,ABP tenant invitation codes and registration attribution
+2026-12-02T06:53:04.443Z,Tai.ReferralRewards.Recharge,0.1.0,Tai,ABP tenant invitation codes and registration attribution
+2026-12-02T06:53:05.023Z,Tai.ReferralRewards.Wallet,0.1.0,Tai,ABP tenant invitation codes and registration attribution
+2026-12-02T06:53:05.623Z,Tai.ReferralRewards.Account,0.1.0,Tai,ABP tenant invitation codes and registration attribution
+2026-12-02T06:53:06.233Z,Tai.ReferralRewards.Domain.Shared,0.1.0,Tai,ABP tenant invitation codes and registration attribution
+2026-12-02T06:53:06.91Z,Tai.ReferralRewards.Application.Contracts,0.1.0,Tai,ABP tenant invitation codes and registration attribution
+2026-12-02T06:53:07.443Z,Tai.ReferralRewards.HttpApi.Client,0.1.0,Tai,ABP tenant invitation codes and registration attribution
+2026-12-02T07:07:21.377Z,LuLuBond.Crud.Abstractions,1.0.0,LuLuBond,Crud EfCore Framework Abstractions
+2026-12-02T07:07:52.067Z,LuLuBond.Crud.EntityFrameworkCore,1.0.0,LuLuBond,Crud EfCore Framework
