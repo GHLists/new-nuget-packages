@@ -12,25 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 10:19 UTC
+## Latest list — 2026-12-02 11:20 UTC
 
-New packages created between 2026-12-02 09:21 UTC and 2026-12-02 10:19 UTC.
+New packages created between 2026-12-02 10:19 UTC and 2026-12-02 11:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-02T10-19-23-413842Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-02T11-20-21-50477Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-02 09:26:39 | [Mogenius.Sandboxes](https://www.nuget.org/packages/Mogenius.Sandboxes) | 0.2.0 | mogenius | C# SDK for mogenius sandboxes: lifecycle, commands, code runs, sessions, files… |
-| 2026-12-02 09:43:28 | [Transitio.Office](https://www.nuget.org/packages/Transitio.Office) | 1.5.0 | Transitio | Dependency-free PDF, Word, and Excel document generation for .NET, built entire… |
-| 2026-12-02 09:48:08 | [Ghahook](https://www.nuget.org/packages/Ghahook) | 0.4.0 | Ghahook | Expose selected Grasshopper plugin methods as local MCP tools. |
-| 2026-12-02 10:00:01 | [TriasDev.Templify.Builder](https://www.nuget.org/packages/TriasDev.Templify.Builder) | 0.1.0 | TriasDev GmbH & Co. KG | Code-first template builder for TriasDev.Templify: describe Word (.docx) and Op… |
-| 2026-12-02 10:00:01 | [TriasDev.Templify.Builder.Testing](https://www.nuget.org/packages/TriasDev.Templify.Builder.Testing) | 0.1.0 | TriasDev GmbH & Co. KG | Test kit for TriasDev.Templify.Builder: verify template definitions in your CI… |
-| 2026-12-02 10:03:40 | [GN2.ActionBridge](https://www.nuget.org/packages/GN2.ActionBridge) | 0.1.0 | GN2Studio | .NET 의존성 주입을 사용해 요청을 핸들러에 전달하고 요청·응답 파이프라인을 구성하는 라이브러리입니다. |
-| 2026-12-02 10:05:04 | [Istarnova](https://www.nuget.org/packages/Istarnova) | 1.2.3 | The Istarnova Contributors | A .NET utility library: extensions and helpers, incremental source generators (… |
-| 2026-12-02 10:05:06 | [Istarnova.AspNetCore](https://www.nuget.org/packages/Istarnova.AspNetCore) | 1.2.3 | The Istarnova Contributors | ASP.NET Core hosting building blocks shared by the applications: service defaul… |
-| 2026-12-02 10:05:08 | [Istarnova.Blazor](https://www.nuget.org/packages/Istarnova.Blazor) | 1.2.3 | The Istarnova Contributors | Blazor Server building blocks without a component library: observable state, pe… |
-| 2026-12-02 10:05:10 | [Istarnova.Blazor.FluentUI](https://www.nuget.org/packages/Istarnova.Blazor.FluentUI) | 1.2.3 | The Istarnova Contributors | FluentUI Blazor 5 building blocks shared by the applications: localized grids,… |
-| 2026-12-02 10:05:15 | [Istarnova.Export](https://www.nuget.org/packages/Istarnova.Export) | 1.2.3 | The Istarnova Contributors | Excel and CSV export for Istarnova: FileExporter over ClosedXML and CsvHelper,… |
+| 2026-12-02 10:19:43 | [InSpace.Nova.Optimizely](https://www.nuget.org/packages/InSpace.Nova.Optimizely) | 0.1.0 | LUNA B.V. | NOVA publishing for Optimizely CMS 12 and 13: map NOVA content to your page and… |
+| 2026-12-02 10:24:08 | [GN2.ObjectLinker](https://www.nuget.org/packages/GN2.ObjectLinker) | 1.0.0 | gn2studio | .NET 객체의 속성을 이름과 타입에 따라 자동으로 복사하고, 속성별 매핑과 제외 규칙을 지정할 수 있는 라이브러리입니다. |
+| 2026-12-02 10:40:08 | [Elua.Sdk](https://www.nuget.org/packages/Elua.Sdk) | 0.1.0 | 691alpha | Sign in with elua, licences, feedback, achievements and cloud saves, for apps a… |
+| 2026-12-02 10:42:20 | [GN2.Authentication.Server](https://www.nuget.org/packages/GN2.Authentication.Server) | 0.1.0 | GN2Studio | OpenIddict server integration and endpoints for browser authorization, device a… |
+| 2026-12-02 10:42:34 | [GN2.Authentication.Storage](https://www.nuget.org/packages/GN2.Authentication.Storage) | 0.1.0 | GN2Studio | GN2Identity configuration and operational data contracts for Entity Framework C… |
+| 2026-12-02 10:42:39 | [GN2.Authentication.AspNetIdentity](https://www.nuget.org/packages/GN2.Authentication.AspNetIdentity) | 0.1.0 | GN2Studio | ASP.NET Core Identity user claims, roles, and sign-in policy integration for th… |
+| 2026-12-02 10:42:45 | [GN2.Authentication](https://www.nuget.org/packages/GN2.Authentication) | 0.1.0 | GN2Studio | Integrates the GN2 OpenIddict server with ASP.NET Core Identity, protocol stora… |
 
 ## Data source
 

@@ -1,0 +1,8 @@
+created_at,package,version,authors,description
+2026-12-02T10:19:43.243Z,InSpace.Nova.Optimizely,0.1.0,LUNA B.V.,NOVA publishing for Optimizely CMS 12 and 13: map NOVA content to your page and block types and receive posting-service deliveries.
+2026-12-02T10:24:08.23Z,GN2.ObjectLinker,1.0.0,gn2studio,".NET 객체의 속성을 이름과 타입에 따라 자동으로 복사하고, 속성별 매핑과 제외 규칙을 지정할 수 있는 라이브러리입니다."
+2026-12-02T10:40:08.88Z,Elua.Sdk,0.1.0,691alpha,"Sign in with elua, licences, feedback, achievements and cloud saves, for apps and games published on elua (.NET 6+ and Unity 2021+, Windows)."
+2026-12-02T10:42:20.01Z,GN2.Authentication.Server,0.1.0,GN2Studio,"OpenIddict server integration and endpoints for browser authorization, device approval, consent, and grant revocation."
+2026-12-02T10:42:34.347Z,GN2.Authentication.Storage,0.1.0,GN2Studio,GN2Identity configuration and operational data contracts for Entity Framework Core.
+2026-12-02T10:42:39.447Z,GN2.Authentication.AspNetIdentity,0.1.0,GN2Studio,"ASP.NET Core Identity user claims, roles, and sign-in policy integration for the GN2 authentication server."
+2026-12-02T10:42:45.527Z,GN2.Authentication,0.1.0,GN2Studio,"Integrates the GN2 OpenIddict server with ASP.NET Core Identity, protocol storage, and client registration."
