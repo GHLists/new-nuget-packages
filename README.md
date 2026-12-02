@@ -12,17 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 21:21 UTC
+## Latest list — 2026-12-02 22:19 UTC
 
-New packages created between 2026-12-02 20:23 UTC and 2026-12-02 21:21 UTC.
+New packages created between 2026-12-02 21:21 UTC and 2026-12-02 22:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-02T21-21-37-780438Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-02T22-19-38-440153Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-02 20:24:45 | [BitMagic.X16Remote.Build](https://www.nuget.org/packages/BitMagic.X16Remote.Build) | 0.1.0 | Yazwh0 | Builds a BitMagic project in-process and keeps what a debugger needs: the files… |
-| 2026-12-02 20:24:46 | [BitMagic.X16Remote.Tool](https://www.nuget.org/packages/BitMagic.X16Remote.Tool) | 0.1.0 | Yazwh0 | Debug programs on a real Commander X16 over its WiFi card from the command line… |
-| 2026-12-02 20:24:47 | [BitMagic.X16Remote](https://www.nuget.org/packages/BitMagic.X16Remote) | 0.1.0 | Yazwh0 | Talks to the BitMagic X16 Remote debugger's stub on a real Commander X16 over i… |
+| 2026-12-02 21:33:31 | [RecursiveAI.OneApp](https://www.nuget.org/packages/RecursiveAI.OneApp) | 1.0.0 | Recursive AI, LLC | Desktop app framework for .NET with an HTML and CSS UI: markup components or HT… |
+| 2026-12-02 21:33:32 | [RecursiveAI.OneApp.Browser](https://www.nuget.org/packages/RecursiveAI.OneApp.Browser) | 1.0.0 | Recursive AI, LLC | Runs OneUI components in the browser on browser-wasm: each top-level component… |
+| 2026-12-02 21:33:35 | [RecursiveAI.OneApp.Kit](https://www.nuget.org/packages/RecursiveAI.OneApp.Kit) | 1.0.0 | Recursive AI, LLC | The default component kit for OneApp: buttons, inputs, checkboxes, switches, ca… |
+| 2026-12-02 21:33:47 | [RecursiveAI.OneApp.Cli](https://www.nuget.org/packages/RecursiveAI.OneApp.Cli) | 1.0.0 | Recursive AI, LLC | The oneapp command line tool: runs a OneApp app with its development listener o… |
 
 ## Data source
 
