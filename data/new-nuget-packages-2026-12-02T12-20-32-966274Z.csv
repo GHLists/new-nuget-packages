@@ -1,0 +1,24 @@
+created_at,package,version,authors,description
+2026-12-02T11:21:31.93Z,KS.Fiks.IO.ProtokollKonfigurasjon.Client,8.0.0,Ks-Kommunesektorens Organisasjon,Package Description
+2026-12-02T11:28:06.73Z,IranBills,1.0.0,Hedayat Kamalian,"Generate, validate and interpret Iranian utility bill identifiers (شناسه قبض / شناسه پرداخت) according to the Iranian banks' informatics commission standard."
+2026-12-02T11:29:28.303Z,Clueway,0.1.0,The Clueway Authors,"Clueway's server SDK: events from where your product saves data, account properties, lines for AI agents and product switches."
+2026-12-02T11:31:11.043Z,Lakerfield.Clipboard,1.0.0,Michael Lakerveld,"A compact, always-on-top clipboard history for Windows with pinning, search and one-click paste."
+2026-12-02T11:33:55.74Z,P7mLinuxToolbox.Core,0.1.0-alpha,Cristian Antonioli (crisim),Core contracts and CAdES/PAdES/XAdES signing operations with PKCS#11 tokens and external plugin signers.
+2026-12-02T11:35:31.8Z,libQBAvalonia,1.1.0,Min Max,"A shared Avalonia desktop application library for the QB series, providing dialog services, progress reporting, localization, settings management, and undo/redo support."
+2026-12-02T11:41:21.817Z,Khalti.PaymentSdk.Legacy,1.0.0,Mahesh Kumar Yadav,Legacy Khalti v2 token-based payment verification client and compatibility adapters.
+2026-12-02T11:41:26.973Z,Khalti.PaymentSdk.AspNetCore,1.0.0,Mahesh Kumar Yadav,"ASP.NET Core integration, callback parser, and Minimal API extensions for Khalti Payment SDK."
+2026-12-02T11:41:32.947Z,Khalti.PaymentSdk,1.0.0,Mahesh Kumar Yadav,"Standalone, production-ready Khalti Payment Gateway (KPG-2) SDK for .NET."
+2026-12-02T11:44:20.403Z,OD.GitHubUpdater,1.0.1,Olivier Dahan,Updates Windows .NET single-file apps from public GitHub releases.
+2026-12-02T11:56:20.967Z,Esewa.PaymentSdk.Intent,1.0.0,Mahesh Kumar Yadav,eSewa mobile deep link intent routing and web fallback generator.
+2026-12-02T11:56:25.733Z,Esewa.PaymentSdk.AspNetCore,1.0.0,Mahesh Kumar Yadav,"ASP.NET Core dependency injection, middleware, endpoint routing, and webhook/callback handlers for Esewa Payment SDK."
+2026-12-02T11:56:30.37Z,Esewa.PaymentSdk.EPay,1.0.0,Mahesh Kumar Yadav,"eSewa ePay v2 payment integration, checkout form builder, response decoding, and status verification client."
+2026-12-02T11:56:36.783Z,Esewa.PaymentSdk.Token,1.0.0,Mahesh Kumar Yadav,eSewa partner token inquiry and payment execution integration.
+2026-12-02T11:56:41.22Z,Esewa.PaymentSdk.Core,1.0.0,Mahesh Kumar Yadav,"Core models, cryptographic signing, configuration, and interfaces for Esewa Payment SDK."
+2026-12-02T11:59:44.47Z,Sitewerk.Api.Middleware.SecurityHeaders,10.0.0,Sitewerk AG,Package Description
+2026-12-02T12:01:25.817Z,Sitewerk.Security.BasicAuthentication,10.0.0,Sitewerk AG,Package Description
+2026-12-02T12:02:24.193Z,Jiper.AspNetCore.Authentication.Fake,0.1.0,Jindřich Pergler,"A fake sign-in for ASP.NET Core: pick one of a few configured users instead of authenticating against an identity provider. For local development, automated tests and agents — never for production."
+2026-12-02T12:06:39.45Z,Metapsi.RelativePath,0.1.0,qwebsolutions.eu,Small helpers for searching the filesystem
+2026-12-02T12:07:24.743Z,Kuestenlogik.Bowire.Protocol.Akka.Cluster,1.4.0,Kuestenlogik,"Cluster views for the Bowire Akka.NET plugin: the members of an Akka.Cluster with their roles, status and reachability, the leader and the role leaders, and membership and reachability events as they happen. Adds the Cluster service to the akka protocol; a separate package so that hosts without a c…"
+2026-12-02T12:11:33.803Z,MsClean.Framework.Utilities,11.0.0,Mustafa Sözer,"Dependency-free helpers for .NET apps in Turkey: Turkey time and date ranges, business days, relative time, VAT and money rounding/allocation, Turkish number-to-words, Turkish text (upper/lower, slug, search), masking, and TCKN/VKN/IBAN/phone validation."
+2026-12-02T12:13:29.523Z,Kenan.Receipt,1.0.0,KenanExe,Create receipt PDFs from C# in a few lines. Returns the PDF as byte[].
+2026-12-02T12:14:18.983Z,MsClean.Framework.Sms,11.0.0,Mustafa Sözer,"SMS sending for MsClean APIs behind one ISmsService: Netgsm provider (REST v3 with token auth and sandbox, or legacy REST v2), a Log provider for development that writes messages to the log instead of sending, Turkish phone number normalization and a registry for adding other providers (Ileti Merke…"
