@@ -1,0 +1,4 @@
+created_at,package,version,authors,description
+2026-12-02T05:25:42.197Z,NepaliPanchanga,1.0.0,Mahesh Kumar Yadav,"Offline Bikram Sambat (BS) ↔ Gregorian (AD) date converter (1901–2199 BS) and astronomical Nepali Panchanga engine (Tithi, Nakshatra, Yoga, Karana, Choghadiya, 24 Horas, Lagna, Sun/Moon rise-set) supporting all 77 districts of Nepal with Surya Siddhanta and Modern Drik/Lahiri modes."
+2026-12-02T05:26:27.88Z,AspNet.Core.Dispatcher,1.1.0,Nahid,"In-process messaging for .NET: send a request to a single handler, publish a notification to many, stream results with IAsyncEnumerable, and wrap it all in a pipeline of behaviors, pre/post processors and exception handlers. A complete, MediatR-compatible API surface under the AspNetCore.Dispatcher…"
+2026-12-02T05:36:20.27Z,HyperPdfLibrary.Render.Managed,4.7.0,Glenn Watson and Contributors,Managed drawing services for HyperPdfLibrary: a CPU rasteriser with no native dependency.

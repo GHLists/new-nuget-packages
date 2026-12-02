@@ -12,17 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 05:19 UTC
+## Latest list — 2026-12-02 06:21 UTC
 
-New packages created between 2026-12-02 04:20 UTC and 2026-12-02 05:19 UTC.
+New packages created between 2026-12-02 05:19 UTC and 2026-12-02 06:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-02T05-19-44-59914Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-02T06-21-55-58218Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-02 04:54:04 | [Jarvis.PluginLibrary](https://www.nuget.org/packages/Jarvis.PluginLibrary) | 1.0.0 | PluginLibrary | SDK para criar plugins do J.A.R.V.I.S (IJarvisCommand). SdkVersion 1. |
-| 2026-12-02 05:05:10 | [Garden.Bluetooth](https://www.nuget.org/packages/Garden.Bluetooth) | 10.1.0 | John Doe | Package Description |
-| 2026-12-02 05:07:32 | [Hypapdf](https://www.nuget.org/packages/Hypapdf) | 0.1.0 | Hypapdf contributors | Fast, dependency-free PDF reader for .NET: document structure, metadata, stream… |
+| 2026-12-02 05:25:42 | [NepaliPanchanga](https://www.nuget.org/packages/NepaliPanchanga) | 1.0.0 | Mahesh Kumar Yadav | Offline Bikram Sambat (BS) ↔ Gregorian (AD) date converter (1901–2199 BS) and a… |
+| 2026-12-02 05:26:27 | [AspNet.Core.Dispatcher](https://www.nuget.org/packages/AspNet.Core.Dispatcher) | 1.1.0 | Nahid | In-process messaging for .NET: send a request to a single handler, publish a no… |
+| 2026-12-02 05:36:20 | [HyperPdfLibrary.Render.Managed](https://www.nuget.org/packages/HyperPdfLibrary.Render.Managed) | 4.7.0 | Glenn Watson and Contributors | Managed drawing services for HyperPdfLibrary: a CPU rasteriser with no native d… |
 
 ## Data source
 
