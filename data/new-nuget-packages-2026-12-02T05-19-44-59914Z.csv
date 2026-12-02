@@ -1,0 +1,4 @@
+created_at,package,version,authors,description
+2026-12-02T04:54:04.097Z,Jarvis.PluginLibrary,1.0.0,PluginLibrary,SDK para criar plugins do J.A.R.V.I.S (IJarvisCommand). SdkVersion 1.
+2026-12-02T05:05:10.84Z,Garden.Bluetooth,10.1.0,John Doe,Package Description
+2026-12-02T05:07:32.327Z,Hypapdf,0.1.0,Hypapdf contributors,"Fast, dependency-free PDF reader for .NET: document structure, metadata, streams and text extraction, with safe limits for untrusted input and thread-safe parallel page reading."
