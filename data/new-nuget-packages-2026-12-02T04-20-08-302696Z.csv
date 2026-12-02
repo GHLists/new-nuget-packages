@@ -1,0 +1,57 @@
+created_at,package,version,authors,description
+2026-12-02T03:31:52.843Z,NuvTools.Account.Client.Native,11.0.0,Nuv Tools,"Signing in through Nuv Tools Account from an application installed on a device (desktop or mobile): the authorization code flow with PKCE as a native client, through the system browser, keeping one grant for each organization and renewing the access token. It depends on no UI framework: the applica…"
+2026-12-02T03:42:22.203Z,IconifyBundle.WithiconsBauhaus,1.3.0,/graphs/contributors,with icons Bauhaus (1000 icons) for IconifyBundle.
+2026-12-02T03:42:24.983Z,IconifyBundle.WithiconsSticker,1.3.0,/graphs/contributors,with icons Sticker (1000 icons) for IconifyBundle.
+2026-12-02T03:42:26.507Z,IconifyBundle.DoodleIcons,1.3.0,/graphs/contributors,Oreo Doodle Icons (204 icons) for IconifyBundle.
+2026-12-02T03:42:27.393Z,IconifyBundle.Matita,1.3.0,/graphs/contributors,Matita (440 icons) for IconifyBundle.
+2026-12-02T03:42:29.127Z,IconifyBundle.LucideExtended,1.3.0,/graphs/contributors,Lucide Extended (3070 icons) for IconifyBundle.
+2026-12-02T03:42:31.417Z,IconifyBundle.XeroEmoji,1.3.0,/graphs/contributors,Xero Emoji (3958 icons) for IconifyBundle.
+2026-12-02T03:42:32.76Z,IconifyBundle.KubaiLine,1.3.0,/graphs/contributors,Kubai Line (1438 icons) for IconifyBundle.
+2026-12-02T03:42:34.31Z,IconifyBundle.TablerFlags,1.3.0,/graphs/contributors,Tabler Flags (297 icons) for IconifyBundle.
+2026-12-02T03:42:36.507Z,IconifyBundle.UixSolid,1.3.0,/graphs/contributors,UIX Icons Solid (23322 icons) for IconifyBundle.
+2026-12-02T03:42:39.107Z,IconifyBundle.WithiconsDock,1.3.0,/graphs/contributors,with icons Dock (1000 icons) for IconifyBundle.
+2026-12-02T03:42:39.793Z,IconifyBundle.WithiconsGlass,1.3.0,/graphs/contributors,with icons Glass (1000 icons) for IconifyBundle.
+2026-12-02T03:42:43.557Z,IconifyBundle.WithiconsLiquid,1.3.0,/graphs/contributors,with icons Liquid (1000 icons) for IconifyBundle.
+2026-12-02T03:42:45.193Z,IconifyBundle.UixSharp,1.3.0,/graphs/contributors,UIX Icons Sharp (23322 icons) for IconifyBundle.
+2026-12-02T03:42:46.79Z,IconifyBundle.WithiconsBento,1.3.0,/graphs/contributors,with icons Bento (1000 icons) for IconifyBundle.
+2026-12-02T03:42:49.37Z,IconifyBundle.WithiconsLunar,1.3.0,/graphs/contributors,with icons Cunar (1000 icons) for IconifyBundle.
+2026-12-02T03:42:51.72Z,IconifyBundle.WithiconsRangoli,1.3.0,/graphs/contributors,with icons Rangoli (1000 icons) for IconifyBundle.
+2026-12-02T03:42:53.397Z,IconifyBundle.WithiconsRetro,1.3.0,/graphs/contributors,with icons Retro (1000 icons) for IconifyBundle.
+2026-12-02T03:42:54.557Z,IconifyBundle.WithiconsUtsav,1.3.0,/graphs/contributors,with icons Utsav (1000 icons) for IconifyBundle.
+2026-12-02T03:42:59.367Z,IconifyBundle.Iconoven,1.3.0,/graphs/contributors,IconOven (18236 icons) for IconifyBundle.
+2026-12-02T03:43:00.993Z,IconifyBundle.WithiconsLuxe,1.3.0,/graphs/contributors,with icons Luxe (1000 icons) for IconifyBundle.
+2026-12-02T03:43:03.437Z,IconifyBundle.WithiconsSoft3d,1.3.0,/graphs/contributors,with icons Soft 3D (1000 icons) for IconifyBundle.
+2026-12-02T03:43:05.04Z,IconifyBundle.WithiconsPlush,1.3.0,/graphs/contributors,with icons Plush (1000 icons) for IconifyBundle.
+2026-12-02T03:43:08.627Z,IconifyBundle.Evicons,1.3.0,/graphs/contributors,EVicons (92 icons) for IconifyBundle.
+2026-12-02T03:43:09.643Z,IconifyBundle.WithiconsClay,1.3.0,/graphs/contributors,with icons Clay (1000 icons) for IconifyBundle.
+2026-12-02T03:43:11.087Z,IconifyBundle.WithiconsCoquette,1.3.0,/graphs/contributors,with icons Coquette (1000 icons) for IconifyBundle.
+2026-12-02T03:43:12.843Z,IconifyBundle.WithiconsGothic,1.3.0,/graphs/contributors,with icons Gothic (1000 icons) for IconifyBundle.
+2026-12-02T03:43:13.523Z,IconifyBundle.WithiconsSuite,1.3.0,/graphs/contributors,with icons Suite (1000 icons) for IconifyBundle.
+2026-12-02T03:43:16.493Z,IconifyBundle.WithiconsChrome,1.3.0,/graphs/contributors,with icons Chrome (1000 icons) for IconifyBundle.
+2026-12-02T03:43:19.437Z,IconifyBundle.WithiconsPastel,1.3.0,/graphs/contributors,with icons Pastel (1000 icons) for IconifyBundle.
+2026-12-02T03:43:22.593Z,IconifyBundle.Kineticons,1.3.0,/graphs/contributors,Kineticons (8550 icons) for IconifyBundle.
+2026-12-02T03:43:25.68Z,IconifyBundle.Coolicons,1.3.0,/graphs/contributors,coolicons (28770 icons) for IconifyBundle.
+2026-12-02T03:43:26.267Z,IconifyBundle.Andrsrxn,1.3.0,/graphs/contributors,andrsrxn/icons (3343 icons) for IconifyBundle.
+2026-12-02T03:43:27.4Z,IconifyBundle.Uix,1.3.0,/graphs/contributors,UIX Icons Regular (23322 icons) for IconifyBundle.
+2026-12-02T03:43:33.07Z,IconifyBundle.KubaiDuotone,1.3.0,/graphs/contributors,Kubai Two-tone (802 icons) for IconifyBundle.
+2026-12-02T03:43:36.203Z,IconifyBundle.WithiconsSkeuo,1.3.0,/graphs/contributors,with icons Skeuo (1000 icons) for IconifyBundle.
+2026-12-02T03:43:36.723Z,IconifyBundle.Pullo,1.3.0,/graphs/contributors,Pullo Icons (564 icons) for IconifyBundle.
+2026-12-02T03:43:41.457Z,IconifyBundle.StreamlineMemes,1.3.0,/graphs/contributors,Memes (84 icons) for IconifyBundle.
+2026-12-02T03:43:42.717Z,IconifyBundle.Iconito,1.3.0,/graphs/contributors,Iconito Food (120 icons) for IconifyBundle.
+2026-12-02T03:43:44.683Z,IconifyBundle.Struq,1.3.0,/graphs/contributors,Struq Icons (347 icons) for IconifyBundle.
+2026-12-02T03:43:45.403Z,IconifyBundle.WithiconsHalloween,1.3.0,/graphs/contributors,with icons Halloween (1000 icons) for IconifyBundle.
+2026-12-02T03:43:46.747Z,IconifyBundle.Withicons,1.3.0,/graphs/contributors,with icons (7000 icons) for IconifyBundle.
+2026-12-02T03:43:48.45Z,IconifyBundle.Esoteric,1.3.0,/graphs/contributors,Esoteric Icons (64 icons) for IconifyBundle.
+2026-12-02T03:43:49.93Z,IconifyBundle.NoviairLight,1.3.0,/graphs/contributors,NoviAir Light (2001 icons) for IconifyBundle.
+2026-12-02T03:43:52.093Z,IconifyBundle.WithiconsBrutal,1.3.0,/graphs/contributors,with icons Brutal (1000 icons) for IconifyBundle.
+2026-12-02T03:43:52.947Z,IconifyBundle.WithiconsAnime,1.3.0,/graphs/contributors,with icons Anime (1000 icons) for IconifyBundle.
+2026-12-02T03:43:53.95Z,IconifyBundle.Noviair,1.3.0,/graphs/contributors,NoviAir (2001 icons) for IconifyBundle.
+2026-12-02T03:43:56.407Z,IconifyBundle.WithiconsKawaii,1.3.0,/graphs/contributors,with icons Kawaii (1000 icons) for IconifyBundle.
+2026-12-02T03:44:01.007Z,Maplibre.NativeFfi.Runtime.MinGW,0.202612.0,MapLibre,"MinGW-built native runtime assets for MapLibre Native .NET on Windows, with every render backend."
+2026-12-02T03:44:03.337Z,IconifyBundle.EnergyIcons,1.3.0,/graphs/contributors,Energy Icons (8252 icons) for IconifyBundle.
+2026-12-02T03:44:06.267Z,Maplibre.NativeFfi.Runtime,0.202612.0,MapLibre,"Native runtime assets for MapLibre Native .NET, with every render backend of each platform."
+2026-12-02T03:44:07.3Z,IconifyBundle.WithiconsChristmas,1.3.0,/graphs/contributors,with icons Christmas (1000 icons) for IconifyBundle.
+2026-12-02T03:44:09.433Z,IconifyBundle.WithiconsValentine,1.3.0,/graphs/contributors,with icons Valentine (1000 icons) for IconifyBundle.
+2026-12-02T03:44:10.19Z,IconifyBundle.Iconaut,1.3.0,/graphs/contributors,Iconaut (6856 icons) for IconifyBundle.
+2026-12-02T03:59:09.603Z,Antiphon.Invoicing.Conversion,1.1.0,Antiphon,"Deterministic, offline UBL 2.1 to UN/CEFACT CII conversion and back through Antiphon's typed invoice model, with a machine-readable loss report of what its checks find dropped or approximated (ANT-SDK-08c). Conversion is limited in 1.1: not every business term is carried, and a converted document c…"
+2026-12-02T03:59:25.31Z,Antiphon.Invoicing.Sdk,1.1.0,Antiphon,"Start here: one package that brings in everything needed to generate and validate EN 16931 e-invoices in .NET, in both UBL and CII: the typed invoice model, the UBL and CII generators, the layered validation pipeline (XML, XSD, Schematron) and all six bundled rule sets (EN 16931, Peppol BIS Billing…"
