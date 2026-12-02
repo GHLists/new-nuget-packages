@@ -1,0 +1,5 @@
+created_at,package,version,authors,description
+2026-12-02T02:38:05.59Z,BuildingBlocks.Http,1.0.0,BuildingBlocks,"Building block para padronizar clients HTTP em microserviços: registro via DI/configuração, resiliência (retry, timeout, circuit breaker), correlation id, logging, autenticação e um request builder fluente com Result pattern."
+2026-12-02T02:41:45.88Z,Kdbndp.EntityFrameworkCore.MySql.Ydj,6.1.6.1202,KingbaseES,中电科金仓efcore6.0驱动，mysql模式专用
+2026-12-02T02:55:00Z,Starling,0.1.1,Cody Mullins,The starling command-line tool. Renders web pages to PNG with the Starling web engine and inspects engine output.
+2026-12-02T03:02:12.667Z,Conformo.Face.Client,0.2.0,Conformo,Cliente HTTP tipado oficial para a API REST Conformo Face (v1).
