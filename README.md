@@ -12,25 +12,29 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 23:21 UTC
+## Latest list — 2026-12-02 00:20 UTC
 
-New packages created between 2026-12-01 22:20 UTC and 2026-12-01 23:21 UTC.
+New packages created between 2026-12-01 23:21 UTC and 2026-12-02 00:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-01T23-21-00-826912Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-02T00-20-01-665641Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-01 22:36:50 | [Hexalith.Folders.Cli](https://www.nuget.org/packages/Hexalith.Folders.Cli) | 2.4.0 | Hexalith Contributors | Compatibility binary, not retired; see "Legacy compatibility surfaces" in the r… |
-| 2026-12-01 22:36:55 | [Hexalith.Folders.ServiceDefaults](https://www.nuget.org/packages/Hexalith.Folders.ServiceDefaults) | 2.4.0 | Hexalith Contributors | Tenant-scoped repository-backed folder management module for .NET built on Hexa… |
-| 2026-12-01 22:37:31 | [A2UI.Agent](https://www.nuget.org/packages/A2UI.Agent) | 1.0.0 | A2UI.Agent | Provider-neutral A2UI Agent SDK for .NET. |
-| 2026-12-01 22:38:00 | [A2UI.Core](https://www.nuget.org/packages/A2UI.Core) | 1.0.0 | A2UI.Core | Headless A2UI protocol and state engine for .NET. |
-| 2026-12-01 22:46:42 | [AnyCli](https://www.nuget.org/packages/AnyCli) | 1.0.0 | Adam Shirt | A source-generated, AOT-friendly command-line framework for .NET |
-| 2026-12-01 22:46:44 | [AnyCli.SpectreConsole](https://www.nuget.org/packages/AnyCli.SpectreConsole) | 1.0.0 | Adam Shirt | Spectre.Console adaptor for AnyCli command-line applications, including ANSI co… |
-| 2026-12-01 22:53:09 | [SharpCoder.Cli](https://www.nuget.org/packages/SharpCoder.Cli) | 0.25.0 | Rob | Interactive terminal coding agent built on SharpCoder, with streaming output, i… |
-| 2026-12-01 22:53:19 | [JRK.JevRunner.Imaging](https://www.nuget.org/packages/JRK.JevRunner.Imaging) | 0.9.1 | Jeppe Roi Kristensen | Optional image helpers for JRK.JevRunner. Validate image files, proportionally… |
-| 2026-12-01 22:58:07 | [Ambystech.Relate.AgentFramework](https://www.nuget.org/packages/Ambystech.Relate.AgentFramework) | 1.1.0 | Ambystech | Graph recall for Microsoft Agent Framework using embedded Relate. |
-| 2026-12-01 23:02:00 | [CODE.Framework.Services.Dsl](https://www.nuget.org/packages/CODE.Framework.Services.Dsl) | 2.4.0 | Markus Egger Inc. | Build-time tooling for the CODE Framework Services contract DSL |
-| 2026-12-01 23:08:27 | [Xyo.Client](https://www.nuget.org/packages/Xyo.Client) | 0.1.0 | Arie Trouw | Primary C#/.NET SDK for XYO Protocol 2.0 and the XL1 Chain Protocol |
+| 2026-12-01 23:21:34 | [TMS.Maps.Wpf.Trial](https://www.nuget.org/packages/TMS.Maps.Wpf.Trial) | 1.0.0 | TMS Software | TMS.NET Maps for WPF (trial edition). One package containing the TMS.NET Maps W… |
+| 2026-12-01 23:21:37 | [TMS.Maps.WinForms.Trial](https://www.nuget.org/packages/TMS.Maps.WinForms.Trial) | 1.0.0 | TMS Software | TMS.NET Maps for Windows Forms (trial edition). One package containing the TMS.… |
+| 2026-12-01 23:21:45 | [TMS.Maps.Blazor.Trial](https://www.nuget.org/packages/TMS.Maps.Blazor.Trial) | 1.0.0 | TMS Software | TMS.NET Maps for Blazor (trial edition). One package containing the TMS.NET Map… |
+| 2026-12-01 23:21:49 | [TMS.Maps.Maui.Trial](https://www.nuget.org/packages/TMS.Maps.Maui.Trial) | 1.0.0 | TMS Software | TMS.NET Maps for .NET MAUI (trial edition; Android, iOS, Mac Catalyst and Windo… |
+| 2026-12-01 23:30:59 | [SqlGuardLlm.SemanticKernel](https://www.nuget.org/packages/SqlGuardLlm.SemanticKernel) | 1.0.0 | jmmana | Semantic Kernel function invocation filter that checks the SQL a model sends to… |
+| 2026-12-01 23:31:04 | [SqlGuardLlm](https://www.nuget.org/packages/SqlGuardLlm) | 1.0.0 | jmmana | Official .NET client for sqlguardllm, a SQL firewall for LLM apps. Runs the emb… |
+| 2026-12-01 23:31:04 | [SqlGuardLlm.EntityFrameworkCore](https://www.nuget.org/packages/SqlGuardLlm.EntityFrameworkCore) | 1.0.0 | jmmana | EF Core DbCommandInterceptor that sends raw SQL (FromSql, SqlQuery, ExecuteSql)… |
+| 2026-12-01 23:31:05 | [SqlGuardLlm.Extensions](https://www.nuget.org/packages/SqlGuardLlm.Extensions) | 1.0.0 | jmmana | sqlguardllm for the .NET stack: AddSqlGuard for dependency injection, ADO.NET a… |
+| 2026-12-01 23:56:27 | [TervForge.HtmlRenderer.Avalonia](https://www.nuget.org/packages/TervForge.HtmlRenderer.Avalonia) | 0.11.2 | TervForge | Avalonia controls for rendering HTML and CSS with the Avalonia Skia compositor. |
+| 2026-12-02 00:01:02 | [KatziFramework](https://www.nuget.org/packages/KatziFramework) | 3.0.1 | AaronoLW | A fork of the SmashFramework with better integration into the *Katzi ecosystem* |
+| 2026-12-02 00:01:34 | [AspNetDebugDashboard.Aspire](https://www.nuget.org/packages/AspNetDebugDashboard.Aspire) | 1.0.0 | Elad Sertshuk | Adds a Debug dashboard link to a resource in the .NET Aspire dashboard. One cal… |
+| 2026-12-02 00:01:44 | [PangoLease.CrowCast](https://www.nuget.org/packages/PangoLease.CrowCast) | 1.0.3 | Elysium Coding | Advisory CrowCast lifecycle broadcasts for PangoLease providers. |
+| 2026-12-02 00:02:09 | [PangoLease.Postgres](https://www.nuget.org/packages/PangoLease.Postgres) | 1.0.3 | Elysium Coding | PostgreSQL-backed distributed leases for PangoLease. |
+| 2026-12-02 00:04:46 | [Maat.Core](https://www.nuget.org/packages/Maat.Core) | 0.1.0 | TOTVS | Núcleo da Maat: Result (Either), erros estruturados, API fluente Contract.For,… |
+| 2026-12-02 00:07:30 | [Castaway](https://www.nuget.org/packages/Castaway) | 0.1.0 | FreeReins Software | Writes object-mapping code at compile time. Put [MapsTo(typeof(Target))] on a c… |
 
 ## Data source
 
