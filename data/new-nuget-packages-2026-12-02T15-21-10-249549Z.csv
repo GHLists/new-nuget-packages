@@ -1,0 +1,5 @@
+created_at,package,version,authors,description
+2026-12-02T14:28:08.18Z,SoftwareFactory.Cli,0.1.0,KickDevelops,"The Software Factory command-line tool: guardrail hooks for Claude Code agents working a board, and (later) the runner that turns board tasks into agent sessions."
+2026-12-02T14:36:22.97Z,ImGui4NET.Template.MultiPlatforms,1.93.1,ImGui4NET contributors,".NET 10 app template for Dear ImGui with OpenGL, OpenGL ES, Vulkan, and optional Android support."
+2026-12-02T14:57:44.88Z,Ferrous.Analyzers,3.4.0,Brad Westness,"Zero-runtime-dependency Roslyn analyzer & code-fix bundle for Ferrous (FE0001, FE0200-FE0204, FE0300-FE0303, FE0400-FE0446, FE0500-FE0508). Marked DevelopmentDependency=true so downstream library consumers never take a Ferrous dependency. Supports optional <FerrousEmbedAttributes>true</FerrousEmbed…"
+2026-12-02T15:00:44.617Z,Themia.ETax.Typst,0.73.0,Sarawut Phaekuntod,"Prints Themia.ETax tax documents with the Typst modules tax/v2 (receipt / tax invoice) and taxnote/v2 (credit and debit note), next to the Chromium templates ""1"" to ""7"": a composite renderer keyed by the stored template version and the matching template catalog."
