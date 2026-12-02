@@ -12,16 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 01:21 UTC
+## Latest list — 2026-12-02 02:20 UTC
 
-New packages created between 2026-12-02 00:20 UTC and 2026-12-02 01:21 UTC.
+New packages created between 2026-12-02 01:21 UTC and 2026-12-02 02:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-02T01-21-38-010529Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-02T02-20-43-567856Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-02 00:52:10 | [Arc56.Generated.algorandfoundation.algokit-py](https://www.nuget.org/packages/Arc56.Generated.algorandfoundation.algokit-py) | 1.0.1.2026120200 | algorandfoundation | Generated ARC-56 Algorand smart-contract clients for algorandfoundation/algokit… |
-| 2026-12-02 01:13:53 | [RandsUI](https://www.nuget.org/packages/RandsUI) | 0.2.0 | Rands | Owner-drawn WinForms controls: UIButton, UITextBox, UIPanel, UITimeline, UITabS… |
+| 2026-12-02 01:31:10 | [TenonAdmin.Email.MailKit](https://www.nuget.org/packages/TenonAdmin.Email.MailKit) | 0.8.0 | huguodong | TenonAdmin 邮件可选包:基于 MailKit 的 IEmailSender,支持 465 隐式 TLS、STARTTLS 与匿名中继;在 AddTe… |
+| 2026-12-02 01:39:37 | [EyeKit](https://www.nuget.org/packages/EyeKit) | 1.1.0 | Peter van de Pas | EyeKit: the shared foundation of DataEye and InfoEye: an app's own settings fol… |
+| 2026-12-02 01:40:11 | [EyeKit.Agents](https://www.nuget.org/packages/EyeKit.Agents) | 1.0.0 | Peter van de Pas | EyeKit.Agents: what DataEye and InfoEye share for AI agents: serving an app's t… |
+| 2026-12-02 01:40:42 | [jcamp.MjmlNet](https://www.nuget.org/packages/jcamp.MjmlNet) | 5.0.0 | Liam Riddell, Sebastian Stehl… | A fork of Mjml.Net, the blazingly-fast unofficial port of MJML (by Mailjet) to… |
+| 2026-12-02 01:40:43 | [jcamp.MjmlNet.PostProcessors](https://www.nuget.org/packages/jcamp.MjmlNet.PostProcessors) | 5.0.0 | Liam Riddell, Sebastian Stehl… | Optional post processors for jcamp.MjmlNet, a fork of Mjml.Net: inline styles (… |
+| 2026-12-02 01:51:10 | [MjmlTailwind](https://www.nuget.org/packages/MjmlTailwind) | 0.2.0 | John Campion Jr | Run mjml-tailwind (Tailwind CSS v4 classes in MJML 6 templates, rewritten to MJ… |
+| 2026-12-02 01:51:14 | [MjmlTailwind.DependencyInjection](https://www.nuget.org/packages/MjmlTailwind.DependencyInjection) | 0.2.0 | John Campion Jr | Registers the MjmlTailwind client in an IServiceCollection as a singleton, with… |
 
 ## Data source
 
