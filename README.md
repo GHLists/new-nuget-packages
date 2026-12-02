@@ -12,18 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 22:19 UTC
+## Latest list — 2026-12-02 23:21 UTC
 
-New packages created between 2026-12-02 21:21 UTC and 2026-12-02 22:19 UTC.
+New packages created between 2026-12-02 22:19 UTC and 2026-12-02 23:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-02T22-19-38-440153Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-02T23-21-43-298641Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-02 21:33:31 | [RecursiveAI.OneApp](https://www.nuget.org/packages/RecursiveAI.OneApp) | 1.0.0 | Recursive AI, LLC | Desktop app framework for .NET with an HTML and CSS UI: markup components or HT… |
-| 2026-12-02 21:33:32 | [RecursiveAI.OneApp.Browser](https://www.nuget.org/packages/RecursiveAI.OneApp.Browser) | 1.0.0 | Recursive AI, LLC | Runs OneUI components in the browser on browser-wasm: each top-level component… |
-| 2026-12-02 21:33:35 | [RecursiveAI.OneApp.Kit](https://www.nuget.org/packages/RecursiveAI.OneApp.Kit) | 1.0.0 | Recursive AI, LLC | The default component kit for OneApp: buttons, inputs, checkboxes, switches, ca… |
-| 2026-12-02 21:33:47 | [RecursiveAI.OneApp.Cli](https://www.nuget.org/packages/RecursiveAI.OneApp.Cli) | 1.0.0 | Recursive AI, LLC | The oneapp command line tool: runs a OneApp app with its development listener o… |
+| 2026-12-02 22:32:21 | [DepRisk.Cli](https://www.nuget.org/packages/DepRisk.Cli) | 1.0.0 | Jahed Kabiri | Reachability-aware, uncertainty-driven dependency vulnerability triage and veri… |
+| 2026-12-02 22:40:28 | [NuGetFunctionalTest_771df0a0943c42efba6c3f47c47c92ed](https://www.nuget.org/packages/NuGetFunctionalTest_771df0a0943c42efba6c3f47c47c92ed) | 1.0.0-v639318480250… | cloudtest | This is a test package created by the NuGet team. |
+| 2026-12-02 22:41:29 | [ClientVersionTooLow9627b9f008754d40b90b19c25f75d989](https://www.nuget.org/packages/ClientVersionTooLow9627b9f008754d40b90b19c25f75d989) | 1.0.0 | cloudtest | This is a test package created by the NuGet team. |
+| 2026-12-02 22:41:31 | [ClientVersionTooLow6835ad4f3fcc4007b4b44e169760198e](https://www.nuget.org/packages/ClientVersionTooLow6835ad4f3fcc4007b4b44e169760198e) | 1.0.0 | cloudtest | This is a test package created by the NuGet team. |
+| 2026-12-02 22:41:36 | [GetUpdates1199RegressionTest.0e5e6d082a7e4e829d09d933ca8753a4](https://www.nuget.org/packages/GetUpdates1199RegressionTest.0e5e6d082a7e4e829d09d933ca8753a4) | 6393181.480927.4088… | cloudtest | This is a test package created by the NuGet team. |
+| 2026-12-02 22:42:59 | [NuGetFunctionalTest_419b15c6d963417b8c4e570d1d75558f](https://www.nuget.org/packages/NuGetFunctionalTest_419b15c6d963417b8c4e570d1d75558f) | 1.0.0-v639318481758… | cloudtest | This is a test package created by the NuGet team. |
 
 ## Data source
 
