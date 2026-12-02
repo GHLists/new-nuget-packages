@@ -1,0 +1,7 @@
+created_at,package,version,authors,description
+2026-12-02T18:23:59.717Z,Facepunch.Breen,1.0.1,Facepunch,"A general-purpose, embeddable scripting language for .NET with C# syntax, compiled execution, low-allocation runtime paths, and host-controlled access."
+2026-12-02T18:26:34.43Z,NetCoreBackend.NArchitecture.Core.Realtime,1.0.0,"Caner Demirkol, Contributors","Provide the real-time signal abstraction: tell a set of users that something changed, without carrying data."
+2026-12-02T18:26:38.25Z,NetCoreBackend.NArchitecture.Core.Realtime.SignalR,1.0.0,"Caner Demirkol, Contributors","Provide a SignalR hub, a sender and the hub-path access token reader for real-time signals to signed-in users."
+2026-12-02T18:37:24.07Z,OSDC.DotNetLibraries.Drilling.SimplifiedTransientModel,0.1.0,NORCE Drilling and Well Modeling Group,"Coupled transient drilling model for drill-string mechanics, hydraulics, heat transfer, and cuttings transport, with bit-rock interaction and model calibration."
+2026-12-02T18:43:13.02Z,NetworkInspector.Sources.Live,0.24.0,DevAM,"Cross-platform live network packet capture frame source for NetworkInspector over Npcap (Windows) and libpcap (Linux, macOS)."
+2026-12-02T18:49:49.77Z,Shirabe.Plugins.Packaging,0.1.0,zimavi,"The manifest and package format of Shirabe plugins (.shplugin): read, check, pack and safely unpack."
