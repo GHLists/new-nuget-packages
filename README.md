@@ -12,38 +12,41 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 13:20 UTC
+## Latest list — 2026-12-02 14:21 UTC
 
-New packages created between 2026-12-02 12:20 UTC and 2026-12-02 13:20 UTC.
+New packages created between 2026-12-02 13:20 UTC and 2026-12-02 14:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-02T13-20-10-26332Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-02T14-21-55-227614Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-02 12:22:08 | [MsClean.Framework.Observability](https://www.nuget.org/packages/MsClean.Framework.Observability) | 11.0.0 | Mustafa Sözer | One-line OpenTelemetry setup for MsClean APIs: traces (ASP.NET Core, HttpClient… |
-| 2026-12-02 12:22:37 | [MsClean.Framework.ElasticSearch](https://www.nuget.org/packages/MsClean.Framework.ElasticSearch) | 11.0.0 | Mustafa Sözer | Elasticsearch for MsClean APIs: typed search service (paged full-text search, f… |
-| 2026-12-02 12:22:51 | [MsClean.Framework.Reporting](https://www.nuget.org/packages/MsClean.Framework.Reporting) | 11.0.0 | Mustafa Sözer | Engine-independent reporting for MsClean APIs: report templates stored in the d… |
-| 2026-12-02 12:23:00 | [MsClean.Framework.Webhooks](https://www.nuget.org/packages/MsClean.Framework.Webhooks) | 11.0.0 | Mustafa Sözer | Outgoing webhooks for MsClean APIs: subscriptions stored in the database, event… |
-| 2026-12-02 12:23:15 | [MsClean.Framework.Storage.AmazonS3](https://www.nuget.org/packages/MsClean.Framework.Storage.AmazonS3) | 11.0.0 | Mustafa Sözer | AmazonS3 implementation of IFileStorage (MsClean.Framework.Storage). |
-| 2026-12-02 12:23:26 | [MsClean.Framework.Storage.AzureBlob](https://www.nuget.org/packages/MsClean.Framework.Storage.AzureBlob) | 11.0.0 | Mustafa Sözer | AzureBlob implementation of IFileStorage (MsClean.Framework.Storage). |
-| 2026-12-02 12:23:29 | [IyaSec.IyaPep](https://www.nuget.org/packages/IyaSec.IyaPep) | 0.1.0 | Iya CyberSecurity Solutions,… | The iya-sts remote Policy Enforcement Point, embedded in a .NET application. |
-| 2026-12-02 12:23:41 | [MsClean.Framework.Export.Pdf](https://www.nuget.org/packages/MsClean.Framework.Export.Pdf) | 11.0.0 | Mustafa Sözer | PDF renderer for MsClean.Framework.Export based on QuestPDF. QuestPDF requires… |
-| 2026-12-02 12:23:58 | [MsClean.Framework.Reporting.FastReport](https://www.nuget.org/packages/MsClean.Framework.Reporting.FastReport) | 11.0.0 | Mustafa Sözer | FastReport Open Source (MIT) engine for MsClean.Framework.Reporting: renders .f… |
-| 2026-12-02 12:24:09 | [MsClean.Framework.Test](https://www.nuget.org/packages/MsClean.Framework.Test) | 11.0.0 | Mustafa Sözer | Test kit for MsClean/ForgeCLI projects: in-memory and Moq repositories, a handl… |
-| 2026-12-02 12:25:23 | [duplicati-pst-builder](https://www.nuget.org/packages/duplicati-pst-builder) | 1.4.0 | PstBuilder contributors,Dupli… | Write-once exporter that builds a Unicode (64-bit) Outlook PST from mailbox bac… |
-| 2026-12-02 12:34:12 | [Vst3Sharp](https://www.nuget.org/packages/Vst3Sharp) | 0.1.1 | UnD3ath | Write VST3 audio plugins in C#. NativeAOT compiles them into native modules; no… |
-| 2026-12-02 12:36:18 | [Vst3Sharp.Templates](https://www.nuget.org/packages/Vst3Sharp.Templates) | 0.1.0 | UnD3ath | dotnet new template for Vst3Sharp VST3 effects and instruments. |
-| 2026-12-02 12:39:51 | [Fuaran.MethodCards](https://www.nuget.org/packages/Fuaran.MethodCards) | 0.1.0 | Andrew J. Willshire | Fuaran.MethodCards — the method card specification and its reference library. A… |
-| 2026-12-02 12:44:28 | [Codeer.LowCode.Blazor.Connectors.NetSuite](https://www.nuget.org/packages/Codeer.LowCode.Blazor.Connectors.NetSuite) | 0.1.0 | Codeer | Client-side fields for Codeer.LowCode.Blazor.Connectors.NetSuite. Includes the… |
-| 2026-12-02 12:44:39 | [Codeer.LowCode.Blazor.Connectors.NetSuite.Designer](https://www.nuget.org/packages/Codeer.LowCode.Blazor.Connectors.NetSuite.Designer) | 0.1.0 | Codeer | Designer support for Codeer.LowCode.Blazor.Connectors.NetSuite.Server.Registers… |
-| 2026-12-02 12:44:51 | [Codeer.LowCode.Blazor.Connectors.NetSuite.Server](https://www.nuget.org/packages/Codeer.LowCode.Blazor.Connectors.NetSuite.Server) | 0.1.0 | Codeer | Oracle NetSuite connector for Codeer.LowCode.Blazor. Binds modules to NetSuite… |
-| 2026-12-02 12:45:02 | [Codeer.LowCode.Blazor.Connectors.Pleasanter](https://www.nuget.org/packages/Codeer.LowCode.Blazor.Connectors.Pleasanter) | 0.1.0 | Codeer | Client-side fields for Codeer.LowCode.Blazor.Connectors.Pleasanter. Includes th… |
-| 2026-12-02 12:45:15 | [Codeer.LowCode.Blazor.Connectors.Pleasanter.Designer](https://www.nuget.org/packages/Codeer.LowCode.Blazor.Connectors.Pleasanter.Designer) | 0.1.0 | Codeer | Designer support for Codeer.LowCode.Blazor.Connectors.Pleasanter.Server. Regist… |
-| 2026-12-02 12:45:24 | [Codeer.LowCode.Blazor.Connectors.Pleasanter.Server](https://www.nuget.org/packages/Codeer.LowCode.Blazor.Connectors.Pleasanter.Server) | 0.1.0 | Codeer | Pleasanter connector for Codeer.LowCode.Blazor. Binds modules to Pleasanter sit… |
-| 2026-12-02 12:53:11 | [Codeworx.Authorization.AspNetCore.Rest](https://www.nuget.org/packages/Codeworx.Authorization.AspNetCore.Rest) | 1.0.0-rc1-00002 | Codeworx.Authorization.AspNet… | Package Description |
-| 2026-12-02 12:55:50 | [ALLBlue.Hid](https://www.nuget.org/packages/ALLBlue.Hid) | 0.1.0 | ALLBlue | ALLBlue.Hid native device access for .NET. |
-| 2026-12-02 12:56:15 | [ALLBlue](https://www.nuget.org/packages/ALLBlue) | 0.1.0 | ALLBlue | ALLBlue native device access for .NET. |
-| 2026-12-02 13:02:22 | [Leosac.Tests](https://www.nuget.org/packages/Leosac.Tests) | 0.1.0 | Leosac | Shared VSTest and Coverlet run settings for Leosac test projects. |
+| 2026-12-02 13:40:57 | [SharpStarlark](https://www.nuget.org/packages/SharpStarlark) | 0.9.0 | Begench Amanov | A deterministic, NativeAOT- and Browser WebAssembly-compatible, resource-budget… |
+| 2026-12-02 13:42:40 | [DotBlaze.Panel](https://www.nuget.org/packages/DotBlaze.Panel) | 1.4.2 | Moh Ali | Resource-based admin panels for DotBlaze. |
+| 2026-12-02 13:42:45 | [DotBlaze.Support](https://www.nuget.org/packages/DotBlaze.Support) | 1.4.2 | Moh Ali | Support for declarative DotBlaze applications. |
+| 2026-12-02 13:42:47 | [DotBlaze.Infolists](https://www.nuget.org/packages/DotBlaze.Infolists) | 1.4.2 | Moh Ali | Infolists for declarative DotBlaze applications. |
+| 2026-12-02 13:42:48 | [DotBlaze.Tables](https://www.nuget.org/packages/DotBlaze.Tables) | 1.4.2 | Moh Ali | Tables for declarative DotBlaze applications. |
+| 2026-12-02 13:42:51 | [DotBlaze.Mcp](https://www.nuget.org/packages/DotBlaze.Mcp) | 1.4.2 | Moh Ali | Model Context Protocol servers and clients for DotBlaze. |
+| 2026-12-02 13:42:52 | [DotBlaze.Notifications](https://www.nuget.org/packages/DotBlaze.Notifications) | 1.4.2 | Moh Ali | Notifications for declarative DotBlaze applications. |
+| 2026-12-02 13:42:53 | [DotBlaze.Actions](https://www.nuget.org/packages/DotBlaze.Actions) | 1.4.2 | Moh Ali | Actions for declarative DotBlaze applications. |
+| 2026-12-02 13:42:54 | [DotBlaze.Forms](https://www.nuget.org/packages/DotBlaze.Forms) | 1.4.2 | Moh Ali | Forms for declarative DotBlaze applications. |
+| 2026-12-02 13:42:58 | [DotBlaze.Schemas](https://www.nuget.org/packages/DotBlaze.Schemas) | 1.4.2 | Moh Ali | Schemas for declarative DotBlaze applications. |
+| 2026-12-02 13:42:59 | [DotBlaze.Widgets](https://www.nuget.org/packages/DotBlaze.Widgets) | 1.4.2 | Moh Ali | Widgets for declarative DotBlaze applications. |
+| 2026-12-02 13:45:44 | [LZ4.Managed](https://www.nuget.org/packages/LZ4.Managed) | 1.11.2.1 | Anatoly Zhmur | A fully managed C# port of LZ4 1.11: block and frame formats, fast and high com… |
+| 2026-12-02 13:59:12 | [SimdSkia.Avalonia.SkiaSharpInterop](https://www.nuget.org/packages/SimdSkia.Avalonia.SkiaSharpInterop) | 0.1.15 | hnlyf168 | Optional native SkiaSharp canvas leases for custom Avalonia draw operations run… |
+| 2026-12-02 14:00:59 | [Princz.Outbox.Transport.RabbitMqAmqp10](https://www.nuget.org/packages/Princz.Outbox.Transport.RabbitMqAmqp10) | 0.1.0 | Tamás Princz | Direct RabbitMQ publisher for Princz.Outbox over AMQP 1.0, with the broker's ou… |
+| 2026-12-02 14:01:05 | [Princz.Outbox.Serialization.MemoryPack](https://www.nuget.org/packages/Princz.Outbox.Serialization.MemoryPack) | 0.1.0 | Princz.Outbox.Serialization.M… | Package Description |
+| 2026-12-02 14:01:08 | [Princz.Outbox.Compression.Zstd](https://www.nuget.org/packages/Princz.Outbox.Compression.Zstd) | 0.1.0 | Princz.Outbox.Compression.Zstd | Package Description |
+| 2026-12-02 14:01:11 | [Princz.Outbox.Transport.Kafka](https://www.nuget.org/packages/Princz.Outbox.Transport.Kafka) | 0.1.0 | Tamás Princz | Direct Kafka publisher for Princz.Outbox over Confluent.Kafka: idempotent, acks… |
+| 2026-12-02 14:01:15 | [Princz.Outbox](https://www.nuget.org/packages/Princz.Outbox) | 0.1.0 | Tamás Princz | Transactional outbox/inbox pattern library for .NET: the dispatcher, the hosted… |
+| 2026-12-02 14:01:18 | [Princz.Outbox.Persistence.Npgsql](https://www.nuget.org/packages/Princz.Outbox.Persistence.Npgsql) | 0.1.0 | Tamás Princz | PostgreSQL storage for Princz.Outbox over Npgsql: the dispatch stores, the tran… |
+| 2026-12-02 14:01:21 | [Princz.Outbox.Transport.Nats](https://www.nuget.org/packages/Princz.Outbox.Transport.Nats) | 0.1.0 | Tamás Princz | Direct NATS JetStream publisher for Princz.Outbox over NATS.Net: an outcome per… |
+| 2026-12-02 14:01:23 | [Princz.Outbox.Transport.Wolverine](https://www.nuget.org/packages/Princz.Outbox.Transport.Wolverine) | 0.1.0 | Tamás Princz | Wolverine integration for Princz.Outbox: publishing stored JSON to configured R… |
+| 2026-12-02 14:01:26 | [Princz.Outbox.Transport.MassTransit](https://www.nuget.org/packages/Princz.Outbox.Transport.MassTransit) | 0.1.0 | Tamás Princz | MassTransit integration for Princz.Outbox: the outbox publisher over IBus and t… |
+| 2026-12-02 14:01:28 | [Princz.Outbox.Persistence.EFCore](https://www.nuget.org/packages/Princz.Outbox.Persistence.EFCore) | 0.1.0 | Tamás Princz | EF Core integration for Princz.Outbox on PostgreSQL: OutboxDbContext, the entit… |
+| 2026-12-02 14:01:31 | [Princz.Outbox.Abstractions](https://www.nuget.org/packages/Princz.Outbox.Abstractions) | 0.1.0 | Tamás Princz | Contracts of Princz.Outbox: the event interfaces and ids, and the interfaces a… |
+| 2026-12-02 14:01:34 | [Princz.Outbox.Transport.KafkaDekaf](https://www.nuget.org/packages/Princz.Outbox.Transport.KafkaDekaf) | 0.1.0 | Tamás Princz | Direct Kafka publisher for Princz.Outbox over Dekaf, a Kafka client written in… |
+| 2026-12-02 14:01:38 | [Princz.Outbox.Serialization.MessagePack](https://www.nuget.org/packages/Princz.Outbox.Serialization.MessagePack) | 0.1.0 | Princz.Outbox.Serialization.M… | Package Description |
+| 2026-12-02 14:06:18 | [SkiaSharp.Testing](https://www.nuget.org/packages/SkiaSharp.Testing) | 4.159.0 | Microsoft | Image comparison and pixel tolerance utilities for testing SkiaSharp rendering.… |
 
 ## Data source
 

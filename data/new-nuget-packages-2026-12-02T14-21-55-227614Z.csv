@@ -1,0 +1,28 @@
+created_at,package,version,authors,description
+2026-12-02T13:40:57.047Z,SharpStarlark,0.9.0,Begench Amanov,"A deterministic, NativeAOT- and Browser WebAssembly-compatible, resource-budgeted Starlark interpreter for .NET."
+2026-12-02T13:42:40.69Z,DotBlaze.Panel,1.4.2,Moh Ali,Resource-based admin panels for DotBlaze.
+2026-12-02T13:42:45.983Z,DotBlaze.Support,1.4.2,Moh Ali,Support for declarative DotBlaze applications.
+2026-12-02T13:42:47.77Z,DotBlaze.Infolists,1.4.2,Moh Ali,Infolists for declarative DotBlaze applications.
+2026-12-02T13:42:48.51Z,DotBlaze.Tables,1.4.2,Moh Ali,Tables for declarative DotBlaze applications.
+2026-12-02T13:42:51.577Z,DotBlaze.Mcp,1.4.2,Moh Ali,Model Context Protocol servers and clients for DotBlaze.
+2026-12-02T13:42:52.997Z,DotBlaze.Notifications,1.4.2,Moh Ali,Notifications for declarative DotBlaze applications.
+2026-12-02T13:42:53.66Z,DotBlaze.Actions,1.4.2,Moh Ali,Actions for declarative DotBlaze applications.
+2026-12-02T13:42:54.82Z,DotBlaze.Forms,1.4.2,Moh Ali,Forms for declarative DotBlaze applications.
+2026-12-02T13:42:58.44Z,DotBlaze.Schemas,1.4.2,Moh Ali,Schemas for declarative DotBlaze applications.
+2026-12-02T13:42:59.18Z,DotBlaze.Widgets,1.4.2,Moh Ali,Widgets for declarative DotBlaze applications.
+2026-12-02T13:45:44.537Z,LZ4.Managed,1.11.2.1,Anatoly Zhmur,"A fully managed C# port of LZ4 1.11: block and frame formats, fast and high compression (levels 1 to 12), dictionaries, streams and IBufferWriter APIs. No native code; compressed output is byte-identical to native lz4."
+2026-12-02T13:59:12.47Z,SimdSkia.Avalonia.SkiaSharpInterop,0.1.15,hnlyf168,Optional native SkiaSharp canvas leases for custom Avalonia draw operations running on SimdSkia.
+2026-12-02T14:00:59.1Z,Princz.Outbox.Transport.RabbitMqAmqp10,0.1.0,Tamás Princz,"Direct RabbitMQ publisher for Princz.Outbox over AMQP 1.0, with the broker's outcome and reason per message."
+2026-12-02T14:01:05.293Z,Princz.Outbox.Serialization.MemoryPack,0.1.0,Princz.Outbox.Serialization.MemoryPack,Package Description
+2026-12-02T14:01:08.827Z,Princz.Outbox.Compression.Zstd,0.1.0,Princz.Outbox.Compression.Zstd,Package Description
+2026-12-02T14:01:11.43Z,Princz.Outbox.Transport.Kafka,0.1.0,Tamás Princz,"Direct Kafka publisher for Princz.Outbox over Confluent.Kafka: idempotent, acks=all, an outcome per delivery report."
+2026-12-02T14:01:15.75Z,Princz.Outbox,0.1.0,Tamás Princz,"Transactional outbox/inbox pattern library for .NET: the dispatcher, the hosted services, the transport-neutral inbox processor and the storage, publisher and serializer contracts. Storage and brokers come from Princz.Outbox.Persistence.Npgsql, Princz.Outbox.Persistence.EFCore, Princz.Outbox.Transp…"
+2026-12-02T14:01:18.997Z,Princz.Outbox.Persistence.Npgsql,0.1.0,Tamás Princz,"PostgreSQL storage for Princz.Outbox over Npgsql: the dispatch stores, the transaction-bound writers, retention, partitioning, the notifiers and the inbox repository."
+2026-12-02T14:01:21.883Z,Princz.Outbox.Transport.Nats,0.1.0,Tamás Princz,"Direct NATS JetStream publisher for Princz.Outbox over NATS.Net: an outcome per PubAck, the row id as Nats-Msg-Id for server-side deduplication."
+2026-12-02T14:01:23.577Z,Princz.Outbox.Transport.Wolverine,0.1.0,Tamás Princz,Wolverine integration for Princz.Outbox: publishing stored JSON to configured RabbitMQ endpoints.
+2026-12-02T14:01:26.817Z,Princz.Outbox.Transport.MassTransit,0.1.0,Tamás Princz,MassTransit integration for Princz.Outbox: the outbox publisher over IBus and the deduplicating InboxConsumer base class over the core's InboxProcessor.
+2026-12-02T14:01:28.483Z,Princz.Outbox.Persistence.EFCore,0.1.0,Tamás Princz,"EF Core integration for Princz.Outbox on PostgreSQL: OutboxDbContext, the entity mappings and migrations, the SaveChanges interceptor, the EF unit of work and the EF inbox repository."
+2026-12-02T14:01:31.653Z,Princz.Outbox.Abstractions,0.1.0,Tamás Princz,"Contracts of Princz.Outbox: the event interfaces and ids, and the interfaces a storage, publisher, serializer or inbox repository implements. No hosting, database or broker dependency."
+2026-12-02T14:01:34.397Z,Princz.Outbox.Transport.KafkaDekaf,0.1.0,Tamás Princz,"Direct Kafka publisher for Princz.Outbox over Dekaf, a Kafka client written in C#: idempotent, acks=all, an outcome per record, no native library."
+2026-12-02T14:01:38.48Z,Princz.Outbox.Serialization.MessagePack,0.1.0,Princz.Outbox.Serialization.MessagePack,Package Description
+2026-12-02T14:06:18.91Z,SkiaSharp.Testing,4.159.0,Microsoft,Image comparison and pixel tolerance utilities for testing SkiaSharp rendering. The API is experimental and may change between releases.
