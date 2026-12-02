@@ -1,0 +1,12 @@
+created_at,package,version,authors,description
+2026-12-02T09:26:39.67Z,Mogenius.Sandboxes,0.2.0,mogenius,"C# SDK for mogenius sandboxes: lifecycle, commands, code runs, sessions, files and tunnels inside sandbox pods on your own cluster."
+2026-12-02T09:43:28.923Z,Transitio.Office,1.5.0,Transitio,"Dependency-free PDF, Word, and Excel document generation for .NET, built entirely on the base class library"
+2026-12-02T09:48:08.6Z,Ghahook,0.4.0,Ghahook,Expose selected Grasshopper plugin methods as local MCP tools.
+2026-12-02T10:00:01.153Z,TriasDev.Templify.Builder,0.1.0,TriasDev GmbH & Co. KG,"Code-first template builder for TriasDev.Templify: describe Word (.docx) and OpenDocument Text (.odt) templates in C# — styles, placeholders, conditionals and loops — and generate them at runtime. Templify fills the generated templates."
+2026-12-02T10:00:01.64Z,TriasDev.Templify.Builder.Testing,0.1.0,TriasDev GmbH & Co. KG,"Test kit for TriasDev.Templify.Builder: verify template definitions in your CI (build, validate, fill with sample data and the contract's witness, DOCX schema and ODT package checks, byte determinism, contract parity across languages and formats), snapshot dumps for golden tests and a LibreOffice c…"
+2026-12-02T10:03:40.133Z,GN2.ActionBridge,0.1.0,GN2Studio,.NET 의존성 주입을 사용해 요청을 핸들러에 전달하고 요청·응답 파이프라인을 구성하는 라이브러리입니다.
+2026-12-02T10:05:04.273Z,Istarnova,1.2.3,The Istarnova Contributors,"A .NET utility library: extensions and helpers, incremental source generators ([AutoEquatable], [EnumExtras], [FileExportable], [GenerateApiController]), Base45, natural sorting, byte units, Font Awesome constants, and resources in English, German and Japanese."
+2026-12-02T10:05:06.83Z,Istarnova.AspNetCore,1.2.3,The Istarnova Contributors,"ASP.NET Core hosting building blocks shared by the applications: service defaults, security headers, trusted proxies, request localization, NLog setup."
+2026-12-02T10:05:08.57Z,Istarnova.Blazor,1.2.3,The Istarnova Contributors,"Blazor Server building blocks without a component library: observable state, per-circuit user state, shared messages."
+2026-12-02T10:05:10.557Z,Istarnova.Blazor.FluentUI,1.2.3,The Istarnova Contributors,"FluentUI Blazor 5 building blocks shared by the applications: localized grids, page scaffold, dialogs, navigation."
+2026-12-02T10:05:15Z,Istarnova.Export,1.2.3,The Istarnova Contributors,"Excel and CSV export for Istarnova: FileExporter over ClosedXML and CsvHelper, formula-safe CSV, and the target of the [FileExportable] source generator."
