@@ -12,33 +12,27 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 01:20 UTC
+## Latest list — 2026-12-03 02:21 UTC
 
-New packages created between 2026-12-03 00:21 UTC and 2026-12-03 01:20 UTC.
+New packages created between 2026-12-03 01:20 UTC and 2026-12-03 02:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-03T01-20-42-70531Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-03T02-21-30-279188Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-03 00:22:29 | [Ternary.Logging.Core](https://www.nuget.org/packages/Ternary.Logging.Core) | 10.0.4 | Ternary Tech, LLC | Microsoft.Extensions.Logging providers for colorized Spectre.Console output and… |
-| 2026-12-03 00:23:06 | [FormCraft.ForFluentUI](https://www.nuget.org/packages/FormCraft.ForFluentUI) | 4.1.0 | phmatray | Fluent UI Blazor v5 implementation for FormCraft dynamic forms. Renders your dy… |
-| 2026-12-03 00:24:38 | [DuplicatePushesAreRejectedAndNotDeleted.e99286eece544c7a861145ea2be85050](https://www.nuget.org/packages/DuplicatePushesAreRejectedAndNotDeleted.e99286eece544c7a861145ea2be85050) | 1.0.1 | cloudtest | This is a test package created by the NuGet team. |
-| 2026-12-03 00:25:29 | [NuGetFunctionalTest_f8b89851029d4aa5b071f6e4e7a507d5](https://www.nuget.org/packages/NuGetFunctionalTest_f8b89851029d4aa5b071f6e4e7a507d5) | 2.0.0 | cloudtest | This is a test package created by the NuGet team. |
-| 2026-12-03 00:25:55 | [NuGetFunctionalTest_809bef501b6347a28500f5667e6f0937](https://www.nuget.org/packages/NuGetFunctionalTest_809bef501b6347a28500f5667e6f0937) | 2.0.0 | cloudtest | This is a test package created by the NuGet team. |
-| 2026-12-03 00:25:55 | [ValidProtocolVersionbdd1790d48da43b6b4ad5a8f355cbdad](https://www.nuget.org/packages/ValidProtocolVersionbdd1790d48da43b6b4ad5a8f355cbdad) | 1.0.0 | cloudtest | This is a test package created by the NuGet team. |
-| 2026-12-03 00:25:58 | [InvalidScopeForVerify64965273a1ea4ce98c00c2580c427095](https://www.nuget.org/packages/InvalidScopeForVerify64965273a1ea4ce98c00c2580c427095) | 1.0.0 | cloudtest | This is a test package created by the NuGet team. |
-| 2026-12-03 00:26:03 | [ValidScopeForVerify493beec08a5f49ed8b80093f3422e1f9](https://www.nuget.org/packages/ValidScopeForVerify493beec08a5f49ed8b80093f3422e1f9) | 1.0.0 | cloudtest | This is a test package created by the NuGet team. |
-| 2026-12-03 00:26:11 | [NuGetFunctionalTest_ea5db07744f840138ef7ee82c2eafcb3](https://www.nuget.org/packages/NuGetFunctionalTest_ea5db07744f840138ef7ee82c2eafcb3) | 1.0.0-v639318543647… | cloudtest | This is a test package created by the NuGet team. |
-| 2026-12-03 00:26:20 | [NuGetFunctionalTest_a5e87d723c6f444f9a710588b75d00dd](https://www.nuget.org/packages/NuGetFunctionalTest_a5e87d723c6f444f9a710588b75d00dd) | 1.0.0 | cloudtest | This is a test package created by the NuGet team. |
-| 2026-12-03 00:26:32 | [NuGetFunctionalTest_14b82730e0464e1a95e16e0f752073c6](https://www.nuget.org/packages/NuGetFunctionalTest_14b82730e0464e1a95e16e0f752073c6) | 1.0.0 | cloudtest | This is a test package created by the NuGet team. |
-| 2026-12-03 00:26:43 | [NuGetFunctionalTest_ca4c3cebb71c49b69242620bc96a033e](https://www.nuget.org/packages/NuGetFunctionalTest_ca4c3cebb71c49b69242620bc96a033e) | 1.0.0 | cloudtest | This is a test package created by the NuGet team. |
-| 2026-12-03 00:26:56 | [NuGetFunctionalTest_d831c68cab924b87b8961d3505d0fc35](https://www.nuget.org/packages/NuGetFunctionalTest_d831c68cab924b87b8961d3505d0fc35) | 2.0.0 | cloudtest | This is a test package created by the NuGet team. |
-| 2026-12-03 00:27:36 | [Scry.Describe](https://www.nuget.org/packages/Scry.Describe) | 0.5.0 | https://github.com/Papyrine/S… | A .NET tool that writes a Scry server's description from its model DLL, with no… |
-| 2026-12-03 00:40:01 | [MeshTopologyToolkit.Bsp](https://www.nuget.org/packages/MeshTopologyToolkit.Bsp) | 0.0.96 | MeshTopologyToolkit contribut… | MeshTopologyToolkit is a lightweight, extensible C# library designed for develo… |
-| 2026-12-03 00:41:06 | [FoxLogin](https://www.nuget.org/packages/FoxLogin) | 0.3.1 | METANETSOFT | Official .NET SDK for Fox Login: end-user sign-up/sign-in sessions and server-s… |
-| 2026-12-03 00:44:07 | [ClientVersionTooLow2eb0fa39763f4b0ab229ee12e5be25e5](https://www.nuget.org/packages/ClientVersionTooLow2eb0fa39763f4b0ab229ee12e5be25e5) | 1.0.0 | cloudtest | This is a test package created by the NuGet team. |
-| 2026-12-03 00:44:09 | [ClientVersionTooLow11f64a9a24834aeb92755d59cc654a3a](https://www.nuget.org/packages/ClientVersionTooLow11f64a9a24834aeb92755d59cc654a3a) | 1.0.0 | cloudtest | This is a test package created by the NuGet team. |
-| 2026-12-03 00:44:14 | [GetUpdates1199RegressionTest.d40cf1aec6d740819b9aa3a659b66f56](https://www.nuget.org/packages/GetUpdates1199RegressionTest.d40cf1aec6d740819b9aa3a659b66f56) | 6393181.554510.2958… | cloudtest | This is a test package created by the NuGet team. |
+| 2026-12-03 01:34:56 | [BC.Fluxify.Dto](https://www.nuget.org/packages/BC.Fluxify.Dto) | 0.3.1-bc | Beta-Core Productions | Beta-Core fork of Fluxify — .NET library for Fluxer bots, with channel-type and… |
+| 2026-12-03 01:34:57 | [BC.Fluxify.Voice](https://www.nuget.org/packages/BC.Fluxify.Voice) | 0.3.1-bc | Beta-Core Productions | Beta-Core fork of Fluxify — .NET library for Fluxer bots, with channel-type and… |
+| 2026-12-03 01:34:58 | [BC.Fluxify.Bot](https://www.nuget.org/packages/BC.Fluxify.Bot) | 0.3.1-bc | Beta-Core Productions | Beta-Core fork of Fluxify — .NET library for Fluxer bots, with channel-type and… |
+| 2026-12-03 01:34:58 | [BC.Fluxify.Gateway](https://www.nuget.org/packages/BC.Fluxify.Gateway) | 0.3.1-bc | Beta-Core Productions | Beta-Core fork of Fluxify — .NET library for Fluxer bots, with channel-type and… |
+| 2026-12-03 01:34:59 | [BC.Fluxify.Core](https://www.nuget.org/packages/BC.Fluxify.Core) | 0.3.1-bc | Beta-Core Productions | Beta-Core fork of Fluxify — .NET library for Fluxer bots, with channel-type and… |
+| 2026-12-03 01:35:00 | [BC.Fluxify.Rest](https://www.nuget.org/packages/BC.Fluxify.Rest) | 0.3.1-bc | Beta-Core Productions | Beta-Core fork of Fluxify — .NET library for Fluxer bots, with channel-type and… |
+| 2026-12-03 01:35:01 | [BC.Fluxify.AspNetCore.Authentication](https://www.nuget.org/packages/BC.Fluxify.AspNetCore.Authentication) | 0.3.1-bc | Beta-Core Productions | Beta-Core fork of Fluxify — .NET library for Fluxer bots, with channel-type and… |
+| 2026-12-03 01:35:02 | [BC.Fluxify.Application](https://www.nuget.org/packages/BC.Fluxify.Application) | 0.3.1-bc | Beta-Core Productions | Beta-Core fork of Fluxify — .NET library for Fluxer bots, with channel-type and… |
+| 2026-12-03 01:35:03 | [BC.Fluxify.Commands](https://www.nuget.org/packages/BC.Fluxify.Commands) | 0.3.1-bc | Beta-Core Productions | Beta-Core fork of Fluxify — .NET library for Fluxer bots, with channel-type and… |
+| 2026-12-03 01:36:51 | [Universal.ScrapingBee.Client](https://www.nuget.org/packages/Universal.ScrapingBee.Client) | 1.0.0 | Andrew Ong | Client for the ScrapingBee scraping, search, Amazon, Walmart, ChatGPT, Gemini,… |
+| 2026-12-03 01:36:56 | [SmallPython](https://www.nuget.org/packages/SmallPython) | 0.10.1 | Ju Lin | A small Python 3.15 engine written in C11, in your .NET process: each Interpret… |
+| 2026-12-03 01:36:57 | [SmallPython.Worker](https://www.nuget.org/packages/SmallPython.Worker) | 0.10.1 | Ju Lin | Small Python, a small Python 3.15 engine written in C11, in a sandboxed worker… |
+| 2026-12-03 01:58:22 | [QuickbaseDotNet.Mcp](https://www.nuget.org/packages/QuickbaseDotNet.Mcp) | 0.1.0 | Srinivas Bhogavalli | MCP server for Quickbase. Lets Claude, Copilot and Cursor read Quickbase data a… |
 
 ## Data source
 
