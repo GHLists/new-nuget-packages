@@ -12,29 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 10:21 UTC
+## Latest list — 2026-12-03 11:19 UTC
 
-New packages created between 2026-12-03 09:22 UTC and 2026-12-03 10:21 UTC.
+New packages created between 2026-12-03 10:21 UTC and 2026-12-03 11:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-03T10-21-04-592622Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-03T11-19-26-426161Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-03 09:22:58 | [QQBot.Official.Net](https://www.nuget.org/packages/QQBot.Official.Net) | 1.0.0 | QQBot.Official.Net contributo… | 面向腾讯 QQ 官方机器人平台的社区 .NET SDK。支持 HTTP API 与 WebSocket 网关，通过 .NET 事件或 IObservable… |
-| 2026-12-03 09:25:13 | [SimdSkia.Avalonia.ManagedCanvas](https://www.nuget.org/packages/SimdSkia.Avalonia.ManagedCanvas) | 0.1.16 | hnlyf168 | Managed canvas leases for Avalonia custom draw operations built with SimdSkia.C… |
-| 2026-12-03 09:25:19 | [SimdSkia.Avalonia.Svg](https://www.nuget.org/packages/SimdSkia.Avalonia.Svg) | 0.1.16 | hnlyf168 | Optional SVG document images for SimdSkia and Avalonia 12.2 or later. |
-| 2026-12-03 09:29:35 | [AmberIndex.Reflection](https://www.nuget.org/packages/AmberIndex.Reflection) | 0.2.0 | Jeremy Swartwood | Optional reflection-based object-to-token conversion and token-to-class mapping… |
-| 2026-12-03 09:29:36 | [AmberIndex.Cli](https://www.nuget.org/packages/AmberIndex.Cli) | 0.2.0 | Jeremy Swartwood | The amberindex command-line tool: checks, lists, queries, diffs and edits DTCG… |
-| 2026-12-03 09:29:36 | [AmberIndex.Generators](https://www.nuget.org/packages/AmberIndex.Generators) | 0.2.0 | Jeremy Swartwood | Source generators for AmberIndex: typed accessors (GameTokens.Enemy.Speed) over… |
-| 2026-12-03 09:29:37 | [AmberIndex](https://www.nuget.org/packages/AmberIndex) | 0.2.0 | Jeremy Swartwood | Reads, resolves, writes and hot-reloads DTCG design token files (Format Module… |
-| 2026-12-03 09:44:26 | [FusionModules.Tool](https://www.nuget.org/packages/FusionModules.Tool) | 0.4.2 | Stanislav Vyshchepan | dotnet modules inventory: services, deployment (Aspire, docker-compose), projec… |
-| 2026-12-03 10:10:32 | [Isoplane.AspNetCore](https://www.nuget.org/packages/Isoplane.AspNetCore) | 0.1.0 | Isoplane.AspNetCore | ASP.NET hosting over Isoplane request dispatch, without a guest listener. |
-| 2026-12-03 10:10:34 | [Isoplane.AspNetCore.DataProtection.EntityFrameworkCore](https://www.nuget.org/packages/Isoplane.AspNetCore.DataProtection.EntityFrameworkCore) | 0.1.0 | Isoplane.AspNetCore.DataProte… | Keeps ASP.NET Core Data Protection keys in an Entity Framework Core database fr… |
-| 2026-12-03 10:10:42 | [Isoplane.Native](https://www.nuget.org/packages/Isoplane.Native) | 0.1.0 | NativePackages | Isoplane local application development using the shared WASM runtime. |
-| 2026-12-03 10:10:45 | [Isoplane.OpenTelemetry](https://www.nuget.org/packages/Isoplane.OpenTelemetry) | 0.1.0 | Isoplane.OpenTelemetry | Sends an Isoplane application's OpenTelemetry traces to an OTLP endpoint after… |
-| 2026-12-03 10:11:00 | [Isoplane.Sdk](https://www.nuget.org/packages/Isoplane.Sdk) | 0.1.0 | Isoplane.Sdk | Isoplane guest ABI, request bindings and cooperative runtime. |
-| 2026-12-03 10:11:01 | [Isoplane.Templates](https://www.nuget.org/packages/Isoplane.Templates) | 0.1.0 | Isoplane.Templates | Isoplane .NET application templates. |
-| 2026-12-03 10:11:02 | [Isoplane.Testing](https://www.nuget.org/packages/Isoplane.Testing) | 0.1.0 | Isoplane.Testing | Integration-test ownership of real Isoplane CLI development sessions. |
+| 2026-12-03 10:21:13 | [Sunmeat.Portal](https://www.nuget.org/packages/Sunmeat.Portal) | 1.0.0 | Олександр Загоруйко | Any file. Any storage. One gateway. File management, streaming, synchronization… |
+| 2026-12-03 10:25:59 | [Pycom.Settings](https://www.nuget.org/packages/Pycom.Settings) | 0.1.1-alpha | Pycom | Domain-agnostic, multi-tenant dynamic system settings SDK for Pycom hosts: stro… |
+| 2026-12-03 10:26:02 | [Pycom.Settings.AspNetCore](https://www.nuget.org/packages/Pycom.Settings.AspNetCore) | 0.1.1-alpha | Pycom | Optional ASP.NET Core Minimal API endpoints (MapPycomSettingsEndpoints) and Dat… |
+| 2026-12-03 10:32:03 | [Plugin.Maui.AdvancedPullToRefresh](https://www.nuget.org/packages/Plugin.Maui.AdvancedPullToRefresh) | 1.0.0 | Michele Nucci | Pull-to-refresh for .NET MAUI CollectionView with an indicator of your own: a r… |
+| 2026-12-03 10:52:28 | [rna.Notifications](https://www.nuget.org/packages/rna.Notifications) | 0.10.11 | rna | rna notification services: configurable HTTP SMS gateway client and SMTP email… |
+| 2026-12-03 10:54:52 | [HtmlForgeX.Design](https://www.nuget.org/packages/HtmlForgeX.Design) | 3.0.0 | Przemyslaw Klys | The theme, design tokens, design packs, icon catalog and value types HtmlForgeX… |
+| 2026-12-03 10:55:52 | [HtmlForgeX.Hosting](https://www.nuget.org/packages/HtmlForgeX.Hosting) | 3.0.0 | Przemyslaw Klys | Serves HtmlForgeX apps from any web host: pages per request, action handlers, p… |
+| 2026-12-03 10:56:10 | [HtmlForgeX.HttpListener](https://www.nuget.org/packages/HtmlForgeX.HttpListener) | 3.0.0 | Przemyslaw Klys | Serves HtmlForgeX apps from System.Net.HttpListener. |
+| 2026-12-03 10:56:17 | [HtmlForgeX.Operations](https://www.nuget.org/packages/HtmlForgeX.Operations) | 3.0.0 | Przemyslaw Klys | Operations blocks shared by HtmlForgeX products: findings and overall health wi… |
+| 2026-12-03 11:01:36 | [Kuestenlogik.Bowire.Topology](https://www.nuget.org/packages/Kuestenlogik.Bowire.Topology) | 2.13.0 | Kuestenlogik | Bowire UI extension — a topology view: the nodes of a cluster, a broker or a se… |
 
 ## Data source
 
