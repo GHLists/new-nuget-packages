@@ -1,0 +1,27 @@
+created_at,package,version,authors,description
+2026-12-03T16:28:23.937Z,JsonSlim,0.1.0,IsraelLot,"JsonSlim is a C# source generator for selective JSON deserialization on .NET. Read fields from UTF-8 bytes, strings, or synchronous streams into typed models with Native AOT support."
+2026-12-03T16:44:16.823Z,Finos.CucumberTestingSteps,1.3.1,Fintech Open Source Foundation (FINOS),Reusable Cucumber step definitions for C# with Reqnroll
+2026-12-03T16:48:29.34Z,Eiva.Fletcher.Interop,0.6.0-alpha,The Fletcher Authors,P/Invoke surface and native shim for Fletcher. Referenced by Eiva.Fletcher; not intended to be used directly.
+2026-12-03T16:48:31.24Z,Eiva.Fletcher.Server,0.6.0-alpha,The Fletcher Authors,The server shim for Fletcher: the native build with batched Arrow subscriptions. Add it beside Eiva.Fletcher.
+2026-12-03T16:48:32.387Z,Eiva.Fletcher,0.6.0-alpha,The Fletcher Authors,"Fletcher for .NET: Arrow-typed publish/subscribe over one wire format, with the codec running natively."
+2026-12-03T16:48:33.58Z,Eiva.Fletcher.Model,0.6.0-alpha,The Fletcher Authors,"Shared model types for Fletcher-generated C#: lossless Timestamp and Duration, and the zero-copy ListView and MapView a generated view returns. Depends on Apache.Arrow only."
+2026-12-03T16:48:34.813Z,Eiva.Fletcher.GatewayClient,0.6.0-alpha,The Fletcher Authors,Managed WebSocket client for the Fletcher gateway. No native dependencies.
+2026-12-03T16:51:00.1Z,RapidLab.Connector.ADF.Library,1.0.0,Intutes Lab,Library for Azure ADF.
+2026-12-03T16:51:13.75Z,RapidLab.Data.Ado.Library,1.0.0,Intutes Lab,Library for ADO.NET operations.
+2026-12-03T16:51:14.263Z,RapidLab.Connector.KeyVault.Library,1.0.0,Intutes Lab,Library for Azure Key Vault.
+2026-12-03T16:51:14.777Z,RapidLab.Cryptography.Library,1.0.0,Intutes Lab,Library for Cryptography.
+2026-12-03T16:51:16.143Z,RapidLab.EmailSMTP.Library,1.0.0,Intutes Lab,Library for SMTP Email.
+2026-12-03T16:51:21.393Z,RapidLab.Conversion.Xml,1.0.0,Intutes Lab,Library for XML.
+2026-12-03T16:51:21.573Z,RapidLab.FileConverter.Library,1.0.0,Intutes Lab,File Converter..
+2026-12-03T16:51:21.62Z,RapidLab.Connector.ExcelReader,1.0.0,Intutes Lab,Library for Excel Reader.
+2026-12-03T16:51:21.777Z,RapidLab.Connector.SFTP.Library,1.0.0,Intutes Lab,Library for SFTP.
+2026-12-03T16:51:24.95Z,TyFi.Auth.Identity.Postgres,0.3.1,TyFi Consulting,PostgreSQL account and refresh-token stores for TyFi.Auth.Identity.
+2026-12-03T16:51:27.91Z,RapidLab.Extension.Library,1.0.0,Intutes Lab,Extension Library.
+2026-12-03T16:51:27.94Z,RapidLab.Conversion.Json.Library,1.0.0,Intutes Lab,Library for Json Conversion.
+2026-12-03T16:51:28.207Z,RapidLab.Conversion.Csv.Library,1.0.0,Intutes Lab,Library for CSV.
+2026-12-03T16:51:28.31Z,RapidLab.Kit.Library,1.0.0,Intutes Lab,Kit Library.
+2026-12-03T16:51:34.013Z,RapidLab.Connector.Blob.Library,1.0.0,Intutes Lab,Library for Azure Blob.
+2026-12-03T16:51:34.303Z,RapidLab.Connector.SharePoint.Library,1.0.0,Intutes Lab,Library for SharePoint.
+2026-12-03T16:51:34.507Z,RapidLab.Connector.EmailGraph.Library,1.0.0,Intutes Lab,Library for Email.
+2026-12-03T16:51:35.467Z,RapidLab.Logger.Library,1.0.0,Intutes Lab,Library for Logger.
+2026-12-03T17:09:14.063Z,Webority.Diagnostics.HeapDumps,0.19.0,Webority Technologies,"Takes a heap dump of this process, as a light gcdump or a full dump, and uploads it to the heap dumps container."
