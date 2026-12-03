@@ -1,0 +1,9 @@
+created_at,package,version,authors,description
+2026-12-03T17:30:02.483Z,Rhino.Sync.API,0.0.1-preview,MKS DTECH,"The public API of Rhino Sync, MKS DTECH's real-time collaboration plug-in for Rhino. Plug-ins use it to share their own data in a Rhino Sync session. Reference assemblies only: Rhino Sync ships the assembly at runtime."
+2026-12-03T17:34:31.577Z,Pinicola.LinqValiMapper,0.1.0,Vincent Rémond,Validate and map untrusted DTOs into valid domain models using C# LINQ query expressions with error accumulation and bottom-up property paths.
+2026-12-03T17:34:32.243Z,Pinicola.LinqValiMapper.AspNetCore,0.1.0,Vincent Rémond,ASP.NET Core integration for Pinicola.LinqValiMapper: Minimal API ValidationProblem / TypedResults helpers and MVC ModelStateDictionary extensions.
+2026-12-03T17:34:32.95Z,Pinicola.LinqValiMapper.DependencyInjection,0.1.0,Vincent Rémond,Microsoft.Extensions.DependencyInjection assembly-scanning registration extensions for Pinicola.LinqValiMapper.
+2026-12-03T17:51:24.233Z,KeePassXC.Kdbx,0.4.3,gamba69,"Unofficial independent .NET 10 library for reading, creating and writing KDBX password databases. Supports KDBX 3.1, 4.0 and 4.1 output subject to compatibility checks; Native AOT compatible."
+2026-12-03T17:57:54.85Z,StratumKit.ServiceDefaults.Caching,0.60.2,Stratum,"Stratum cache for services: HybridCache (in memory, plus Redis, Valkey or Garnet when ConnectionStrings:cache exists) and reads of entities cached with automatic invalidation when EF Core saves them."
+2026-12-03T18:00:20.437Z,Defuddle.Cli,0.1.0,hardkoded,The defuddle command-line tool: get the main content of any page as clean HTML or Markdown. A .NET port of the defuddle CLI.
+2026-12-03T18:00:21.163Z,Defuddle,0.1.0,hardkoded,Get the main content of any page as clean HTML or Markdown. A .NET port of defuddle.
