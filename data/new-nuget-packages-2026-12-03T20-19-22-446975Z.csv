@@ -1,0 +1,49 @@
+created_at,package,version,authors,description
+2026-12-03T19:20:25.71Z,CoreRemoting.Authentication.JPake,1.4.0,Alexey Yakovlev,J-PAKE authentication provider for CoreRemoting
+2026-12-03T19:22:44.343Z,CoreRemoting.Authentication.Oidc,1.4.0,Alexey Yakovlev,OpenID Connect (OIDC) authentication provider for CoreRemoting
+2026-12-03T19:23:02.04Z,CoreRemoting.Authentication.SecureRemotePassword,1.4.0,Alexey Yakovlev,Secure Remote Password authentication provider for CoreRemoting
+2026-12-03T19:23:04.853Z,DuplicatePushesAreRejectedAndNotDeleted.052fbb5b92dd495999edc14c93a9b2a3,1.0.4,cloudtest,This is a test package created by the NuGet team.
+2026-12-03T19:23:18.253Z,NuGetFunctionalTest_64864d4312f94d3f82f8a6fb8326902a,2.0.0,cloudtest,This is a test package created by the NuGet team.
+2026-12-03T19:23:47.037Z,NuGetFunctionalTest_6d8406bcb7624968a4faf660d517c9f9,2.0.0,cloudtest,This is a test package created by the NuGet team.
+2026-12-03T19:24:14.29Z,CoreRemoting.Channels.Quic,1.4.0,Alexey Yakovlev,Quic channels for CoreRemoting
+2026-12-03T19:24:16.103Z,NuGetFunctionalTest_3967ad6b7b3e4980922caedd0cff230c,1.0.0,cloudtest,This is a test package created by the NuGet team.
+2026-12-03T19:24:26.167Z,ValidProtocolVersionc4971e14931f44169b3ebbe481899572,1.0.0,cloudtest,This is a test package created by the NuGet team.
+2026-12-03T19:24:28.853Z,NuGetFunctionalTest_7bea78852fb247cebaf56e6c3c831d34,1.0.0,cloudtest,This is a test package created by the NuGet team.
+2026-12-03T19:24:31.037Z,InvalidScopeForVerify5ded81ef078e4dae97b9b497e0e0b5ef,1.0.0,cloudtest,This is a test package created by the NuGet team.
+2026-12-03T19:24:35.343Z,ValidScopeForVerifye77e79ddea0f4d45b3f7deca97d4e4c2,1.0.0,cloudtest,This is a test package created by the NuGet team.
+2026-12-03T19:24:42.93Z,NuGetFunctionalTest_0fa5b07f4ce24ab29beff45d5d499822,1.0.0,cloudtest,This is a test package created by the NuGet team.
+2026-12-03T19:24:45.107Z,NuGetFunctionalTest_b0d812e1aa6d4ac29df3c1e8227b3347,1.0.0-v639319247400…,cloudtest,This is a test package created by the NuGet team.
+2026-12-03T19:24:53.57Z,NuGetFunctionalTest_87a92678d41d406dabeb1735d70440cd,2.0.0,cloudtest,This is a test package created by the NuGet team.
+2026-12-03T19:27:04.403Z,CivilEngineering.Geometry,0.1.0,Gravicode Studios (Kang Fadhil),"Computational geometry for CivilEngineering.Net: polygons, curves (Bézier, B-spline, arcs), Delaunay triangulation, Voronoi diagrams, convex hulls, ear-clipping, triangle meshes with OBJ/STL export, and KD-tree / BVH spatial indices."
+2026-12-03T19:27:05.107Z,CivilEngineering.Templates,0.1.0,Gravicode Studios (Kang Fadhil),"dotnet new templates for CivilEngineering.Net: console, Blazor web and Avalonia desktop starters."
+2026-12-03T19:27:05.683Z,CivilEngineering.Core,0.1.0,Gravicode Studios (Kang Fadhil),"Core primitives for CivilEngineering.Net: double-precision vectors and matrices, tolerances, angles and a dimension-checked unit conversion system (SI, imperial, MKS/kgf)."
+2026-12-03T19:27:06.76Z,CivilEngineering.Cli,0.1.0,Gravicode Studios (Kang Fadhil),"cenet: the CivilEngineering.Net command-line tool. Unit conversion, IFC inspection, clash detection and quantity takeoff, structural analysis from JSON, GIS terrain processing, hydrology, solar analysis, engineering agents and an MCP server for AI assistants."
+2026-12-03T19:27:07.257Z,CivilEngineering.AI,0.1.0,Gravicode Studios (Kang Fadhil),"AI layer for CivilEngineering.Net: provider-agnostic LLM clients (OpenAI-compatible, Anthropic Claude, Azure OpenAI, Ollama, Gemini), tool calling, and retrieval-augmented generation over BIM and engineering documents."
+2026-12-03T19:27:07.977Z,CivilEngineering.Environment,0.1.0,Gravicode Studios (Kang Fadhil),"Environmental simulation for CivilEngineering.Net: solar position and sun path, solar radiation, shadows, daylight, building thermal performance (U-value, OTTV per SNI 6389) and green-building scoring (GREENSHIP, LEED)."
+2026-12-03T19:27:08.99Z,CivilEngineering.Rust.Native,0.1.0,Gravicode Studios (Kang Fadhil),"High-performance native kernels for CivilEngineering.Net written in Rust (sparse solvers, point-cloud and terrain processing) with automatic managed fallback."
+2026-12-03T19:27:09.787Z,CivilEngineering.DigitalTwin,0.1.0,Gravicode Studios (Kang Fadhil),"Infrastructure digital twins for CivilEngineering.Net: asset and sensor models, telemetry ingestion (in-memory, MQTT-style topics), time series, rules and alerts, and structural health monitoring."
+2026-12-03T19:27:10.617Z,CivilEngineering.Structural,0.1.0,Gravicode Studios (Kang Fadhil),"Structural analysis for CivilEngineering.Net: 2D/3D frame and truss finite-element solver, load combinations, modal and response-spectrum analysis (SNI 1726), and member design checks (SNI 2847 / ACI 318, AISC 360)."
+2026-12-03T19:27:11.363Z,CivilEngineering.BIM,0.1.0,Gravicode Studios (Kang Fadhil),"Open BIM for CivilEngineering.Net: IFC (STEP / ISO 10303-21) reading and writing for IFC2x3, IFC4 and IFC4x3, a BIM query engine, geometry extraction, clash detection, quantity takeoff and glTF export."
+2026-12-03T19:27:12.057Z,CivilEngineering.Agents,0.1.0,Gravicode Studios (Kang Fadhil),"Engineering agents for CivilEngineering.Net: Structural, BIM, Hydrology, Environment, Transport and Cost Estimation agents that call the framework's analysis tools through an LLM, plus an offline rule-based mode."
+2026-12-03T19:27:12.87Z,CivilEngineering.Visualization,0.1.0,Gravicode Studios (Kang Fadhil),"Renderer-agnostic visualization for CivilEngineering.Net: scene graph, glTF 2.0 / GLB export, Three.js scene export, colour maps and SVG drawing for plans, sections and charts."
+2026-12-03T19:27:13.62Z,CivilEngineering.Transport,0.1.0,Gravicode Studios (Kang Fadhil),"Transportation engineering for CivilEngineering.Net: horizontal and vertical road/rail alignment, superelevation, earthwork volumes, traffic flow models, signal timing and microscopic traffic simulation."
+2026-12-03T19:27:14.313Z,CivilEngineering.GIS,0.1.0,Gravicode Studios (Kang Fadhil),"Geospatial analysis for CivilEngineering.Net: coordinate reference systems (WGS84, UTM, Web Mercator), geodesic distances, GeoJSON, raster grids (DEM/DTM/DSM), terrain analysis, NDVI, contours and point clouds."
+2026-12-03T19:27:15.05Z,CivilEngineering.CAD,0.1.0,Gravicode Studios (Kang Fadhil),"CAD interchange for CivilEngineering.Net: DXF reading and writing (lines, polylines, arcs, circles, text, layers) and drawing utilities."
+2026-12-03T19:27:16.023Z,CivilEngineering.Hydrology,0.1.0,Gravicode Studios (Kang Fadhil),"Hydrology and hydraulics for CivilEngineering.Net: design rainfall (IDF, Mononobe), rational and SCS methods, watershed delineation (D8), open-channel and pipe hydraulics, drainage design, flood simulation and irrigation demand."
+2026-12-03T19:34:24.193Z,RobinCode.MessageBox.Client.Extensions.DependencyInjection,0.1.1,robincodex,把 RobinCode.MessageBox.Client 注册到 Microsoft.Extensions.DependencyInjection，使用 IHttpClientFactory 管理连接。
+2026-12-03T19:34:25.14Z,RobinCode.MessageBox.Client,0.1.1,robincodex,消息盒子（Message Box）消息站的发送客户端：发布、更新、删除消息，内置重试，并提供 Markdown 与卡片消息构建器。零依赖，兼容 Native AOT。
+2026-12-03T19:35:02.86Z,RaidRepairCooldown.OpenMod,1.0.0,Nasiva,"Unturned OpenMod plugin that prevents repairing (and optionally salvaging) recently damaged structures, barricades, and vehicles during a raid. Supports per-type timers, owner/group and non-player damage filters, /repaircd inspection, and spam-throttled alerts. Author: Nasiva | Discord: nasiva"
+2026-12-03T19:35:54.3Z,ClientVersionTooLowcd0e9fadd600410d941a934bca67dca9,1.0.0,cloudtest,This is a test package created by the NuGet team.
+2026-12-03T19:35:57.73Z,ClientVersionTooLowf682bc88956b4ccab95211e77bbb1d18,1.0.0,cloudtest,This is a test package created by the NuGet team.
+2026-12-03T19:36:02.667Z,GetUpdates1199RegressionTest.edf40e9a595d4179871d425958e0dc55,6393191.233590.6762…,cloudtest,This is a test package created by the NuGet team.
+2026-12-03T19:40:30.327Z,Kiota.GitHub,1.0.0,David Pine,"A GitHub REST API client for .NET, generated daily with Kiota from GitHub's official OpenAPI description."
+2026-12-03T19:42:59.49Z,GhaylStack.NET.StarterKit,1.0.0,GhaylStack,"A .NET 11 project template for enterprise applications in Arabic and English, with React, Aspire, PostgreSQL, organizational permissions, approvals and tickets."
+2026-12-03T19:48:28.567Z,Uconomy.OpenMod,1.0.0,Nasiva,"Async pooled MySQL economy plugin and native IEconomyProvider for Unturned OpenMod with in-memory caching, atomic transfers, batched role salaries, and optional XP sync. Author: Nasiva | Discord: nasiva"
+2026-12-03T19:53:37.683Z,NuGetFunctionalTest_84cdc088055140a4a0cd7277c7ba34a1,1.0.0-v639319250844…,cloudtest,This is a test package created by the NuGet team.
+2026-12-03T19:55:55.023Z,natorifan2007.AppLogger,1.0.0,temizuto2007,лабораторная 5
+2026-12-03T19:56:38.307Z,Relevox.Templates,1.9.0,Tunahan Ali Ozturk,"dotnet new templates for Relevox: relevox-webapi, a minimal API with Relevox registered and a test project, and relevox-feature, a request, its handler and a test."
+2026-12-03T19:57:00.87Z,NuGetFunctionalTest_ce083b253fbc471b8ccc5c75f08d6418,1.0.0-v639319251203…,cloudtest,This is a test package created by the NuGet team.
+2026-12-03T19:57:19.62Z,MaksIT.CertsUI.Client,3.7.0,Maksym Sadovnychyy,HTTP client for MaksIT CertsUI API with dual API key / JWT auth and MaksIT.Results.
+2026-12-03T20:01:37.83Z,EcoSQL.Connect.Item.NET10,2.0.0,Sleddie,Package Description
+2026-12-03T20:06:24.173Z,MaksIT.CR.Contracts,2.10.0,MaksIT.CR.Contracts,Package Description
+2026-12-03T20:11:13.867Z,NuGetFunctionalTest_0f67805504bb4a9785444ed02e07b9ca,1.0.0-v639319254703…,cloudtest,This is a test package created by the NuGet team.
