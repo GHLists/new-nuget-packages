@@ -12,26 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 12:22 UTC
+## Latest list — 2026-12-03 13:19 UTC
 
-New packages created between 2026-12-03 11:19 UTC and 2026-12-03 12:22 UTC.
+New packages created between 2026-12-03 12:22 UTC and 2026-12-03 13:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-03T12-22-42-238303Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-03T13-19-41-466768Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-03 11:19:54 | [Abstractions.AgentSkills.Targets](https://www.nuget.org/packages/Abstractions.AgentSkills.Targets) | 1.0.1 | Abstractions AS | The build targets that copy the agent skills of the packages a project uses (as… |
-| 2026-12-03 11:20:10 | [SnesCS.Templates](https://www.nuget.org/packages/SnesCS.Templates) | 0.2.4 | Animapix | Modèle de jeu Super NES en C# pour dotnet new snes. |
-| 2026-12-03 11:38:28 | [Nullean.Snapshots.Relevance](https://www.nuget.org/packages/Nullean.Snapshots.Relevance) | 0.21.0 | Nullean and contributors | Search-relevance snapshots for Nullean.Snapshots, on judy: run a judgement set… |
-| 2026-12-03 11:38:58 | [FairDice](https://www.nuget.org/packages/FairDice) | 1.1.0 | fairdice.ir | Provably fair, seed-based dice, cards and lottery draws for game servers and Un… |
-| 2026-12-03 11:52:36 | [Defra.Livestock.Sdk.Strategies](https://www.nuget.org/packages/Defra.Livestock.Sdk.Strategies) | 0.3.0 | Defra | Implementation of the Livestock Information Service (LIS) strategies package: f… |
-| 2026-12-03 11:55:37 | [Sabk.Css](https://www.nuget.org/packages/Sabk.Css) | 1.0.0 | Hedayat Kamalian | Build CSS from C# with a strongly-typed, fluent object model and render it to t… |
-| 2026-12-03 11:56:39 | [OpenApiGui.Utd](https://www.nuget.org/packages/OpenApiGui.Utd) | 0.1.0 | openApiGui | Thème UTD (gouvernement du Québec) pour OpenApiGui : palette, Open Sans et PIV… |
-| 2026-12-03 11:57:00 | [OpenApiGui](https://www.nuget.org/packages/OpenApiGui) | 0.1.0 | openApiGui | Client OpenAPI embarquable pour ASP.NET Core : formulaires guidés par le schéma… |
-| 2026-12-03 11:58:57 | [Axodox.Common.Static-vc143](https://www.nuget.org/packages/Axodox.Common.Static-vc143) | 1.0.134 | Peter Major | Axodox.Common is an open source framework of reusable C++ components, with an a… |
-| 2026-12-03 12:01:59 | [Axodox.Common.Static-vc143.Symbols](https://www.nuget.org/packages/Axodox.Common.Static-vc143.Symbols) | 1.0.134 | Peter Major | Debug symbols (PDBs) of the Axodox.Common.Static-vc143 static libraries. Add it… |
-| 2026-12-03 12:03:32 | [ContentInventory.Report.Umbraco](https://www.nuget.org/packages/ContentInventory.Report.Umbraco) | 1.0.0 | Alaeddin Alhamoud | Adds a read-only Content section dashboard for auditing Umbraco pages and publi… |
-| 2026-12-03 12:04:28 | [AuthIMO.Server](https://www.nuget.org/packages/AuthIMO.Server) | 0.1.0 | Evotec | Host-neutral sign-in and authorization for services: API keys, local accounts,… |
+| 2026-12-03 12:23:55 | [DeskMate.Contracts](https://www.nuget.org/packages/DeskMate.Contracts) | 0.1.0 | DeskMate Contributors | Lightweight, zero-dependency protocol adapter and manifest contracts for DeskMa… |
+| 2026-12-03 12:28:58 | [LibraryRentalService.dmvkybe](https://www.nuget.org/packages/LibraryRentalService.dmvkybe) | 1.0.0 | dmvkybe | Библиотека расчета стоимости проката книг с учетом льгот читателей |
+| 2026-12-03 12:38:52 | [Progmasoft.Tazel.Packaging](https://www.nuget.org/packages/Progmasoft.Tazel.Packaging) | 0.5.0 | Progmasoft | Tazel packages: their identity, reproducible .tazel.tar.xz archives and safe un… |
+| 2026-12-03 12:39:46 | [VirtoCommerce.Translate](https://www.nuget.org/packages/VirtoCommerce.Translate) | 0.1.0 | Virto Commerce | Export Virto Commerce catalog product names, descriptions and multilanguage pro… |
+| 2026-12-03 12:40:54 | [Teknosol.OperationProgress](https://www.nuget.org/packages/Teknosol.OperationProgress) | 1.0.0 | Teknosol | Non-blocking MassTransit.Mediator operation progress tracking with Memcached 50… |
+| 2026-12-03 12:42:51 | [MyLibrary.LR5](https://www.nuget.org/packages/MyLibrary.LR5) | 1.0.0 | ElfimovVlad | My first NuGet package for laboratory work 5 |
+| 2026-12-03 13:02:59 | [Alvecta.Utils.WebApiService.AspNetCore](https://www.nuget.org/packages/Alvecta.Utils.WebApiService.AspNetCore) | 11.0.101 | Alvecta | Legacy. The host side of the old WebApi service: MapWebApiService maps a POST e… |
+| 2026-12-03 13:03:00 | [Alvecta.Utils.WebApiService.Client](https://www.nuget.org/packages/Alvecta.Utils.WebApiService.Client) | 11.0.101 | Alvecta | Legacy. The client of the old WebApi service: AddWebApiServiceClient registers… |
+| 2026-12-03 13:03:01 | [Alvecta.Utils.WebApi](https://www.nuget.org/packages/Alvecta.Utils.WebApi) | 11.0.101 | Alvecta | The wire format a host and a client of use cases over HTTP share: the name a us… |
+| 2026-12-03 13:03:05 | [Alvecta.Utils.WebApiService](https://www.nuget.org/packages/Alvecta.Utils.WebApiService) | 11.0.101 | Alvecta | Legacy. What the old WebApi service's host (Alvecta.Utils.WebApiService.AspNetC… |
 
 ## Data source
 
