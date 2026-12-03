@@ -12,19 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 06:21 UTC
+## Latest list — 2026-12-03 07:20 UTC
 
-New packages created between 2026-12-03 05:22 UTC and 2026-12-03 06:21 UTC.
+New packages created between 2026-12-03 06:21 UTC and 2026-12-03 07:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-03T06-21-29-138254Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-03T07-20-55-942759Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-03 05:28:10 | [ICG.NetCore.Utilities.Email.AspNetCore](https://www.nuget.org/packages/ICG.NetCore.Utilities.Email.AspNetCore) | 10.1.1 | MitchelSellers,IowaComputerGu… | ASP.NET Core add-ons for ICG.NetCore.Utilities.Email, including a development-o… |
-| 2026-12-03 05:28:11 | [ICG.NetCore.Utilities.Email.OutboxMcp](https://www.nuget.org/packages/ICG.NetCore.Utilities.Email.OutboxMcp) | 10.1.1 | MitchelSellers,IowaComputerGu… | A Model Context Protocol (MCP) server, installed as the dotnet tool icg-email-o… |
-| 2026-12-03 05:28:11 | [ICG.NetCore.Utilities.Email.Testing](https://www.nuget.org/packages/ICG.NetCore.Utilities.Email.Testing) | 10.1.1 | MitchelSellers,IowaComputerGu… | Test helpers for ICG.NetCore.Utilities.Email: force Capture mode with an in-mem… |
-| 2026-12-03 05:53:45 | [cs2vb](https://www.nuget.org/packages/cs2vb) | 6.0.0 | Cory Smith | Converts C# to Visual Basic in the terminal: folders, zips, projects and soluti… |
-| 2026-12-03 06:11:33 | [UtilityVerse.Enum](https://www.nuget.org/packages/UtilityVerse.Enum) | 0.1.0 | Pritom Purkayasta | Enum to string conversion using source generation. |
+| 2026-12-03 06:26:42 | [Umbraco.Community.DynamicImages](https://www.nuget.org/packages/Umbraco.Community.DynamicImages) | 1.0.0-rc01 | Paul Seal | Generates Open Graph / social share images from your content on publish, design… |
+| 2026-12-03 06:26:43 | [Umbraco.Community.DynamicImages.uSync](https://www.nuget.org/packages/Umbraco.Community.DynamicImages.uSync) | 1.0.0-rc01 | Paul Seal | uSync handlers for Umbraco.Community.DynamicImages: moves its template and font… |
+| 2026-12-03 06:52:41 | [YuiForms](https://www.nuget.org/packages/YuiForms) | 0.1.0 | Yui | 适用于桌面软件和上位机的 WinForms 控件库，包含节点流程编辑器、主题、树表格、报警、趋势、轴位置和料槽视图。 |
+| 2026-12-03 07:06:50 | [Tubatools.MinecraftLauncher](https://www.nuget.org/packages/Tubatools.MinecraftLauncher) | 1.0.10 | 图吧工具箱 | 我的世界启动器：现代 Minecraft 界面、一键安装原版/Fabric/Quilt/Forge/NeoForge、Modrinth 模组光影资源包、微软正… |
 
 ## Data source
 
