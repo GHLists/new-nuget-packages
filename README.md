@@ -12,45 +12,29 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 09:22 UTC
+## Latest list — 2026-12-03 10:21 UTC
 
-New packages created between 2026-12-03 08:21 UTC and 2026-12-03 09:22 UTC.
+New packages created between 2026-12-03 09:22 UTC and 2026-12-03 10:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-03T09-22-10-860872Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-03T10-21-04-592622Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-03 08:26:36 | [LSolutions.Errors](https://www.nuget.org/packages/LSolutions.Errors) | 1.0.0 | Jaka Logar | Client-facing error exceptions with a stable code and interpolation args, and t… |
-| 2026-12-03 08:26:59 | [LSolutions.Api.Errors](https://www.nuget.org/packages/LSolutions.Api.Errors) | 1.0.0 | Jaka Logar | One error format for ASP.NET Core APIs: every failure (exceptions, 401/403, Flu… |
-| 2026-12-03 08:33:02 | [HzgToolkit.Avalonia.Localization](https://www.nuget.org/packages/HzgToolkit.Avalonia.Localization) | 1.0.0 | huangzhengguo | Reusable Avalonia localization helpers. |
-| 2026-12-03 08:34:30 | [Irisapr.Sdk](https://www.nuget.org/packages/Irisapr.Sdk) | 1.0.0 | Irisa | Client class libraries for interaction with Irisa |
-| 2026-12-03 08:34:42 | [Gogift.Irisa.Sdk](https://www.nuget.org/packages/Gogift.Irisa.Sdk) | 1.0.0 | Irisa | Client class libraries for interaction with Irisa |
-| 2026-12-03 08:35:06 | [HzgToolkit.Avalonia.Converters](https://www.nuget.org/packages/HzgToolkit.Avalonia.Converters) | 1.0.0 | huangzhengguo | Avalonia value converters for HzgToolkit. |
-| 2026-12-03 08:36:05 | [WebFunction](https://www.nuget.org/packages/WebFunction) | 0.3.1 | Akkaranet Co., Ltd. | A C# client library for the Web Function protocol (https://webfunction.org). Ze… |
-| 2026-12-03 08:36:10 | [HzgToolkit.Core](https://www.nuget.org/packages/HzgToolkit.Core) | 1.0.0 | huangzhengguo | 提供 HzgToolkit 的无 UI 基础工具与本地化数据加载能力，可供 Avalonia 应用、控制台程序和后端项目使用且不依赖 Avalonia。 |
-| 2026-12-03 08:39:48 | [Nobita.Extensions.Logging](https://www.nuget.org/packages/Nobita.Extensions.Logging) | 4.0.0 | Nobita | Package Description |
-| 2026-12-03 08:39:54 | [Nobita.Extensions.Logging.Abstractions](https://www.nuget.org/packages/Nobita.Extensions.Logging.Abstractions) | 4.0.0 | Nobita | Package Description |
-| 2026-12-03 08:40:07 | [Nobita.Extensions.Logging.Console](https://www.nuget.org/packages/Nobita.Extensions.Logging.Console) | 4.0.0 | Nobita | Package Description |
-| 2026-12-03 08:40:14 | [Nobita.Extensions.Logging.File](https://www.nuget.org/packages/Nobita.Extensions.Logging.File) | 4.0.0 | Nobita | Package Description |
-| 2026-12-03 08:42:13 | [Universal.Exa.Client](https://www.nuget.org/packages/Universal.Exa.Client) | 1.0.0 | Andrew Ong | Standalone client for the Exa web research APIs. |
-| 2026-12-03 08:46:58 | [ChartForgeX.Drawio](https://www.nuget.org/packages/ChartForgeX.Drawio) | 5.0.0 | Evotec | Native draw.io import, editable SVG and PNG carriers, stencil rendering, and lo… |
-| 2026-12-03 08:48:18 | [Universal.Browserbase.Client](https://www.nuget.org/packages/Universal.Browserbase.Client) | 1.0.0 | Andrew Ong | Standalone client for the Browserbase web research APIs. |
-| 2026-12-03 08:51:57 | [PlugBotSharp.Api](https://www.nuget.org/packages/PlugBotSharp.Api) | 0.0.2 | PlugBotSharp | 组件开发用的 API：接口、消息模型、注册器和句柄，组件只引用这个 |
-| 2026-12-03 08:51:58 | [PlugBotSharp.MetaGen](https://www.nuget.org/packages/PlugBotSharp.MetaGen) | 0.0.2 | PlugBotSharp | PlugBotSharp 组件构建工具：读取 Meta.cs 生成 Meta.json，并把清单和 Dlls 打包成 zip。 |
-| 2026-12-03 08:52:26 | [Universal.Firecrawl.Client](https://www.nuget.org/packages/Universal.Firecrawl.Client) | 1.0.0 | Andrew Ong | Standalone client for the Firecrawl web research APIs. |
-| 2026-12-03 08:54:13 | [Quint.Net](https://www.nuget.org/packages/Quint.Net) | 0.1.0 | Quint.Net contributors | Model-based testing for .NET: replay Quint traces against real C# code. |
-| 2026-12-03 09:00:25 | [Nullean.Judy](https://www.nuget.org/packages/Nullean.Judy) | 0.1.0 | Nullean and contributors | Search relevance judgements, ranking metrics and LLM relevance judging: graded… |
-| 2026-12-03 09:00:39 | [SolidPrinciples.Analyzers](https://www.nuget.org/packages/SolidPrinciples.Analyzers) | 0.1.0 | David | Roslyn analyzers that check the SOLID design principles in C#: class size, cohe… |
-| 2026-12-03 09:00:48 | [Nullean.Judy.Cli.any](https://www.nuget.org/packages/Nullean.Judy.Cli.any) | 0.1.0 | Nullean and contributors | Run judged queries against a search target, score them (nDCG, MRR, ERR, Success… |
-| 2026-12-03 09:00:55 | [Nullean.Judy.Cli.linux-arm64](https://www.nuget.org/packages/Nullean.Judy.Cli.linux-arm64) | 0.1.0 | Nullean and contributors | Run judged queries against a search target, score them (nDCG, MRR, ERR, Success… |
-| 2026-12-03 09:05:30 | [Nullean.Judy.Cli.linux-x64](https://www.nuget.org/packages/Nullean.Judy.Cli.linux-x64) | 0.1.0 | Nullean and contributors | Run judged queries against a search target, score them (nDCG, MRR, ERR, Success… |
-| 2026-12-03 09:06:55 | [NuStreamDocs.Components](https://www.nuget.org/packages/NuStreamDocs.Components) | 2.1.0 | Glenn Watson and Contributors | Markdown page components for NuStreamDocs: card grids, pills, stat rows and tim… |
-| 2026-12-03 09:08:51 | [Nullean.Judy.Cli.osx-arm64](https://www.nuget.org/packages/Nullean.Judy.Cli.osx-arm64) | 0.1.0 | Nullean and contributors | Run judged queries against a search target, score them (nDCG, MRR, ERR, Success… |
-| 2026-12-03 09:10:30 | [Nullean.Judy.Cli.win-arm64](https://www.nuget.org/packages/Nullean.Judy.Cli.win-arm64) | 0.1.0 | Nullean and contributors | Run judged queries against a search target, score them (nDCG, MRR, ERR, Success… |
-| 2026-12-03 09:14:53 | [Merc.Tool](https://www.nuget.org/packages/Merc.Tool) | 0.3.0 | st6104 | Merc 의 명령줄 도구. 솔루션을 분석해 Repository 계약·로컬·엔드포인트·원격 구현 파일을 계획하고(inspect · plan),… |
-| 2026-12-03 09:14:53 | [Merc.Abstractions](https://www.nuget.org/packages/Merc.Abstractions) | 0.3.0 | st6104 | Merc 의 계약 어휘. Repository 표식 인터페이스·특성·응답 래퍼·직렬화 설정을 담으며 ASP.NET 과 EF Core 에 의존하지… |
-| 2026-12-03 09:14:55 | [Merc.Client](https://www.nuget.org/packages/Merc.Client) | 0.3.0 | st6104 | Merc 의 원격 호출 런타임. 생성된 HTTP 원격 구현이 쓰는 호출 헬퍼·명명 HttpClient 등록·원격 예외를 담으며 ASP.NET… |
-| 2026-12-03 09:15:05 | [Nullean.Judy.Cli](https://www.nuget.org/packages/Nullean.Judy.Cli) | 0.1.0 | Nullean and contributors | Run judged queries against a search target, score them (nDCG, MRR, ERR, Success… |
+| 2026-12-03 09:22:58 | [QQBot.Official.Net](https://www.nuget.org/packages/QQBot.Official.Net) | 1.0.0 | QQBot.Official.Net contributo… | 面向腾讯 QQ 官方机器人平台的社区 .NET SDK。支持 HTTP API 与 WebSocket 网关，通过 .NET 事件或 IObservable… |
+| 2026-12-03 09:25:13 | [SimdSkia.Avalonia.ManagedCanvas](https://www.nuget.org/packages/SimdSkia.Avalonia.ManagedCanvas) | 0.1.16 | hnlyf168 | Managed canvas leases for Avalonia custom draw operations built with SimdSkia.C… |
+| 2026-12-03 09:25:19 | [SimdSkia.Avalonia.Svg](https://www.nuget.org/packages/SimdSkia.Avalonia.Svg) | 0.1.16 | hnlyf168 | Optional SVG document images for SimdSkia and Avalonia 12.2 or later. |
+| 2026-12-03 09:29:35 | [AmberIndex.Reflection](https://www.nuget.org/packages/AmberIndex.Reflection) | 0.2.0 | Jeremy Swartwood | Optional reflection-based object-to-token conversion and token-to-class mapping… |
+| 2026-12-03 09:29:36 | [AmberIndex.Cli](https://www.nuget.org/packages/AmberIndex.Cli) | 0.2.0 | Jeremy Swartwood | The amberindex command-line tool: checks, lists, queries, diffs and edits DTCG… |
+| 2026-12-03 09:29:36 | [AmberIndex.Generators](https://www.nuget.org/packages/AmberIndex.Generators) | 0.2.0 | Jeremy Swartwood | Source generators for AmberIndex: typed accessors (GameTokens.Enemy.Speed) over… |
+| 2026-12-03 09:29:37 | [AmberIndex](https://www.nuget.org/packages/AmberIndex) | 0.2.0 | Jeremy Swartwood | Reads, resolves, writes and hot-reloads DTCG design token files (Format Module… |
+| 2026-12-03 09:44:26 | [FusionModules.Tool](https://www.nuget.org/packages/FusionModules.Tool) | 0.4.2 | Stanislav Vyshchepan | dotnet modules inventory: services, deployment (Aspire, docker-compose), projec… |
+| 2026-12-03 10:10:32 | [Isoplane.AspNetCore](https://www.nuget.org/packages/Isoplane.AspNetCore) | 0.1.0 | Isoplane.AspNetCore | ASP.NET hosting over Isoplane request dispatch, without a guest listener. |
+| 2026-12-03 10:10:34 | [Isoplane.AspNetCore.DataProtection.EntityFrameworkCore](https://www.nuget.org/packages/Isoplane.AspNetCore.DataProtection.EntityFrameworkCore) | 0.1.0 | Isoplane.AspNetCore.DataProte… | Keeps ASP.NET Core Data Protection keys in an Entity Framework Core database fr… |
+| 2026-12-03 10:10:42 | [Isoplane.Native](https://www.nuget.org/packages/Isoplane.Native) | 0.1.0 | NativePackages | Isoplane local application development using the shared WASM runtime. |
+| 2026-12-03 10:10:45 | [Isoplane.OpenTelemetry](https://www.nuget.org/packages/Isoplane.OpenTelemetry) | 0.1.0 | Isoplane.OpenTelemetry | Sends an Isoplane application's OpenTelemetry traces to an OTLP endpoint after… |
+| 2026-12-03 10:11:00 | [Isoplane.Sdk](https://www.nuget.org/packages/Isoplane.Sdk) | 0.1.0 | Isoplane.Sdk | Isoplane guest ABI, request bindings and cooperative runtime. |
+| 2026-12-03 10:11:01 | [Isoplane.Templates](https://www.nuget.org/packages/Isoplane.Templates) | 0.1.0 | Isoplane.Templates | Isoplane .NET application templates. |
+| 2026-12-03 10:11:02 | [Isoplane.Testing](https://www.nuget.org/packages/Isoplane.Testing) | 0.1.0 | Isoplane.Testing | Integration-test ownership of real Isoplane CLI development sessions. |
 
 ## Data source
 

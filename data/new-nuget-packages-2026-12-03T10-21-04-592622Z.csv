@@ -1,0 +1,16 @@
+created_at,package,version,authors,description
+2026-12-03T09:22:58.64Z,QQBot.Official.Net,1.0.0,QQBot.Official.Net contributors,面向腾讯 QQ 官方机器人平台的社区 .NET SDK。支持 HTTP API 与 WebSocket 网关，通过 .NET 事件或 IObservable 接收通知。非腾讯官方出品。
+2026-12-03T09:25:13.263Z,SimdSkia.Avalonia.ManagedCanvas,0.1.16,hnlyf168,Managed canvas leases for Avalonia custom draw operations built with SimdSkia.Compatibility.
+2026-12-03T09:25:19.843Z,SimdSkia.Avalonia.Svg,0.1.16,hnlyf168,Optional SVG document images for SimdSkia and Avalonia 12.2 or later.
+2026-12-03T09:29:35.8Z,AmberIndex.Reflection,0.2.0,Jeremy Swartwood,"Optional reflection-based object-to-token conversion and token-to-class mapping for AmberIndex, for tooling that cannot run a source generator. Not for Native AOT, trimming or Unity IL2CPP; the AmberIndex.Generators source generators are the recommended path."
+2026-12-03T09:29:36.627Z,AmberIndex.Cli,0.2.0,Jeremy Swartwood,"The amberindex command-line tool: checks, lists, queries, diffs and edits DTCG design token files (Format Module 2025.10) through AmberIndex, from a terminal or a CI job, changing only the text an edit affects."
+2026-12-03T09:29:36.933Z,AmberIndex.Generators,0.2.0,Jeremy Swartwood,"Source generators for AmberIndex: typed accessors (GameTokens.Enemy.Speed) over handles from a DTCG token file, so a renamed or deleted token is a compile error, and reflection-free object-to-token ([TokenSerializable]) and token-to-class ([TokenMappable]) mapping."
+2026-12-03T09:29:37.237Z,AmberIndex,0.2.0,Jeremy Swartwood,"Reads, resolves, writes and hot-reloads DTCG design token files (Format Module 2025.10), keeping every file byte-identical except for the text an edit changes."
+2026-12-03T09:44:26.607Z,FusionModules.Tool,0.4.2,Stanislav Vyshchepan,"dotnet modules inventory: services, deployment (Aspire, docker-compose), projects, packages and each host's runtime composition (DI registrations, hosted services, DbContexts, endpoints), captured without running the application's infrastructure. The input to a FusionModules migration."
+2026-12-03T10:10:32.25Z,Isoplane.AspNetCore,0.1.0,Isoplane.AspNetCore,"ASP.NET hosting over Isoplane request dispatch, without a guest listener."
+2026-12-03T10:10:34.373Z,Isoplane.AspNetCore.DataProtection.EntityFrameworkCore,0.1.0,Isoplane.AspNetCore.DataProtection.EntityFrameworkCore,Keeps ASP.NET Core Data Protection keys in an Entity Framework Core database from an Isoplane application.
+2026-12-03T10:10:42.197Z,Isoplane.Native,0.1.0,NativePackages,Isoplane local application development using the shared WASM runtime.
+2026-12-03T10:10:45.483Z,Isoplane.OpenTelemetry,0.1.0,Isoplane.OpenTelemetry,Sends an Isoplane application's OpenTelemetry traces to an OTLP endpoint after each response.
+2026-12-03T10:11:00.14Z,Isoplane.Sdk,0.1.0,Isoplane.Sdk,"Isoplane guest ABI, request bindings and cooperative runtime."
+2026-12-03T10:11:01.09Z,Isoplane.Templates,0.1.0,Isoplane.Templates,Isoplane .NET application templates.
+2026-12-03T10:11:02.823Z,Isoplane.Testing,0.1.0,Isoplane.Testing,Integration-test ownership of real Isoplane CLI development sessions.
