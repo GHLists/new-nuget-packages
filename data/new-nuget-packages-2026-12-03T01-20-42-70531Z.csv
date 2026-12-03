@@ -1,0 +1,20 @@
+created_at,package,version,authors,description
+2026-12-03T00:22:29.14Z,Ternary.Logging.Core,10.0.4,"Ternary Tech, LLC",Microsoft.Extensions.Logging providers for colorized Spectre.Console output and rolling daily log files.
+2026-12-03T00:23:06.2Z,FormCraft.ForFluentUI,4.1.0,phmatray,Fluent UI Blazor v5 implementation for FormCraft dynamic forms. Renders your dynamic forms with Microsoft's Fluent design language.
+2026-12-03T00:24:38.393Z,DuplicatePushesAreRejectedAndNotDeleted.e99286eece544c7a861145ea2be85050,1.0.1,cloudtest,This is a test package created by the NuGet team.
+2026-12-03T00:25:29.897Z,NuGetFunctionalTest_f8b89851029d4aa5b071f6e4e7a507d5,2.0.0,cloudtest,This is a test package created by the NuGet team.
+2026-12-03T00:25:55.547Z,NuGetFunctionalTest_809bef501b6347a28500f5667e6f0937,2.0.0,cloudtest,This is a test package created by the NuGet team.
+2026-12-03T00:25:55.903Z,ValidProtocolVersionbdd1790d48da43b6b4ad5a8f355cbdad,1.0.0,cloudtest,This is a test package created by the NuGet team.
+2026-12-03T00:25:58.813Z,InvalidScopeForVerify64965273a1ea4ce98c00c2580c427095,1.0.0,cloudtest,This is a test package created by the NuGet team.
+2026-12-03T00:26:03.893Z,ValidScopeForVerify493beec08a5f49ed8b80093f3422e1f9,1.0.0,cloudtest,This is a test package created by the NuGet team.
+2026-12-03T00:26:11.39Z,NuGetFunctionalTest_ea5db07744f840138ef7ee82c2eafcb3,1.0.0-v639318543647…,cloudtest,This is a test package created by the NuGet team.
+2026-12-03T00:26:20.13Z,NuGetFunctionalTest_a5e87d723c6f444f9a710588b75d00dd,1.0.0,cloudtest,This is a test package created by the NuGet team.
+2026-12-03T00:26:32.99Z,NuGetFunctionalTest_14b82730e0464e1a95e16e0f752073c6,1.0.0,cloudtest,This is a test package created by the NuGet team.
+2026-12-03T00:26:43.733Z,NuGetFunctionalTest_ca4c3cebb71c49b69242620bc96a033e,1.0.0,cloudtest,This is a test package created by the NuGet team.
+2026-12-03T00:26:56.297Z,NuGetFunctionalTest_d831c68cab924b87b8961d3505d0fc35,2.0.0,cloudtest,This is a test package created by the NuGet team.
+2026-12-03T00:27:36.377Z,Scry.Describe,0.5.0,https://github.com/Papyrine/Scry/graphs/contributors,"A .NET tool that writes a Scry server's description from its model DLL, with no server running, for a client generated at build time."
+2026-12-03T00:40:01.003Z,MeshTopologyToolkit.Bsp,0.0.96,MeshTopologyToolkit contributors,"MeshTopologyToolkit is a lightweight, extensible C# library designed for developers working with 3D mesh data."
+2026-12-03T00:41:06.923Z,FoxLogin,0.3.1,METANETSOFT,Official .NET SDK for Fox Login: end-user sign-up/sign-in sessions and server-side EdDSA token verification + management API.
+2026-12-03T00:44:07.003Z,ClientVersionTooLow2eb0fa39763f4b0ab229ee12e5be25e5,1.0.0,cloudtest,This is a test package created by the NuGet team.
+2026-12-03T00:44:09.77Z,ClientVersionTooLow11f64a9a24834aeb92755d59cc654a3a,1.0.0,cloudtest,This is a test package created by the NuGet team.
+2026-12-03T00:44:14.763Z,GetUpdates1199RegressionTest.d40cf1aec6d740819b9aa3a659b66f56,6393181.554510.2958…,cloudtest,This is a test package created by the NuGet team.
