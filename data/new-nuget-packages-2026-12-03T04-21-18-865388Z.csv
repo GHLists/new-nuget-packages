@@ -1,0 +1,5 @@
+created_at,package,version,authors,description
+2026-12-03T03:57:35.387Z,Ish.Harness,0.1.0,ISH Contributors,Native .NET bindings for the ISH agent runtime.
+2026-12-03T04:05:29.82Z,CanKit.Pro.CANopen.Cia408,1.5.0,Dietmar Borgards,"Proportional valves and hydrostatic transmissions for CANopen (CiA 408 v2.2.0). Includes the object catalogue, device and typed peer."
+2026-12-03T04:05:30.623Z,CanKit.Pro.CANopen.Cia401,1.5.0,Dietmar Borgards,"Generic digital and analog I/O modules for CANopen (CiA 401-1 v3.1.0). Includes the object catalogue, device and typed peer."
+2026-12-03T04:12:25.43Z,M.Simple.Authorization.EntityFrameworkCore,1.0.0.1,Mr.Sunny,EF Core data scope filtering and optional authorization storage.

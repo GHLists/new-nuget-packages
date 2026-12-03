@@ -12,22 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 03:19 UTC
+## Latest list — 2026-12-03 04:21 UTC
 
-New packages created between 2026-12-03 02:21 UTC and 2026-12-03 03:19 UTC.
+New packages created between 2026-12-03 03:19 UTC and 2026-12-03 04:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-03T03-19-31-873854Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-03T04-21-18-865388Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-03 02:31:07 | [uTPro.Feature.UrlGuard](https://www.nuget.org/packages/uTPro.Feature.UrlGuard) | 18.0.0 | T4VN | URL Guard for Umbraco (17 and 18): manage URL redirects (exact or prefix/child… |
-| 2026-12-03 02:31:32 | [Bitzsoft.Integrations.AI.Redis](https://www.nuget.org/packages/Bitzsoft.Integrations.AI.Redis) | 1.2.6 | Bitzsoft | Bitzsoft AI 套件可选分布式 Redis 状态适配器 — 基于 StackExchange.Redis 的跨节点原子轨迹蒸馏触发状态存储（Lua 原… |
-| 2026-12-03 02:45:53 | [Lexicom.Cryptography.For.Maui](https://www.nuget.org/packages/Lexicom.Cryptography.For.Maui) | 11.0.4 | Alex Stroot | Adds MAUI support to the Lexicom.Cryptography package. |
-| 2026-12-03 02:45:57 | [Lexicom.DependencyInjection.Primitives.For.Maui](https://www.nuget.org/packages/Lexicom.DependencyInjection.Primitives.For.Maui) | 11.0.4 | Alex Stroot | Adds MAUI support to the Lexicom.DependencyInjection.Primitives package. |
-| 2026-12-03 02:46:05 | [Lexicom.Mvvm.For.Maui](https://www.nuget.org/packages/Lexicom.Mvvm.For.Maui) | 11.0.4 | Alex Stroot | Adds MAUI support to the Lexicom.Mvvm package. |
-| 2026-12-03 02:46:08 | [Lexicom.Supports.Maui](https://www.nuget.org/packages/Lexicom.Supports.Maui) | 11.0.4 | Alex Stroot | The base package for all Lexicom MAUI packages. |
-| 2026-12-03 02:46:11 | [Lexicom.Validation.For.Maui](https://www.nuget.org/packages/Lexicom.Validation.For.Maui) | 11.0.4 | Alex Stroot | Adds MAUI support to the Lexicom.Validation package. |
-| 2026-12-03 02:48:17 | [FileScan.CoreNet8](https://www.nuget.org/packages/FileScan.CoreNet8) | 0.5.0 | Vitor Fallavena | Fail-closed upload validation for .NET: real content-type checking, bounded str… |
+| 2026-12-03 03:57:35 | [Ish.Harness](https://www.nuget.org/packages/Ish.Harness) | 0.1.0 | ISH Contributors | Native .NET bindings for the ISH agent runtime. |
+| 2026-12-03 04:05:29 | [CanKit.Pro.CANopen.Cia408](https://www.nuget.org/packages/CanKit.Pro.CANopen.Cia408) | 1.5.0 | Dietmar Borgards | Proportional valves and hydrostatic transmissions for CANopen (CiA 408 v2.2.0).… |
+| 2026-12-03 04:05:30 | [CanKit.Pro.CANopen.Cia401](https://www.nuget.org/packages/CanKit.Pro.CANopen.Cia401) | 1.5.0 | Dietmar Borgards | Generic digital and analog I/O modules for CANopen (CiA 401-1 v3.1.0). Includes… |
+| 2026-12-03 04:12:25 | [M.Simple.Authorization.EntityFrameworkCore](https://www.nuget.org/packages/M.Simple.Authorization.EntityFrameworkCore) | 1.0.0.1 | Mr.Sunny | EF Core data scope filtering and optional authorization storage. |
 
 ## Data source
 
