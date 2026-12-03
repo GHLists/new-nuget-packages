@@ -1,0 +1,10 @@
+created_at,package,version,authors,description
+2026-12-03T04:25:30.033Z,BoingNetwork.Sdk,0.1.0,Boing Network,"Boing Network SDK for C# (Unity, Godot, .NET game servers): Ed25519 keys and wallet sign-in verification, transaction encoding and chain-bound signing, JSON-RPC client, ordered sends from a server key, reference template deploys and item / token helpers."
+2026-12-03T04:36:03.9Z,ApkDownloadGuide.SafeApks,1.0.0,Clicksoft,"A short guide to downloading APKs safely, with a tiny URL verifier helper that checks a download link is an official HTTPS source."
+2026-12-03T04:36:37.173Z,ApkDownloadGuide.SeraApks,1.0.0,Clicksoft,"A short guide to downloading APKs safely, with a tiny URL verifier helper that checks a download link is an official HTTPS source."
+2026-12-03T04:46:08.887Z,ApkDownloadGuide.BdApks,1.0.0,Clicksoft,"A short guide to downloading APKs safely, with a tiny URL verifier helper that checks a download link is an official HTTPS source."
+2026-12-03T04:50:46.717Z,Ish.Harness.AspNetCore,0.1.0,ISH Contributors,Optional ASP.NET Core HTTP server adapter for the ISH .NET SDK.
+2026-12-03T04:57:51.66Z,BFC.WaveForms.Design,0.1.0-dev0,Bruno F. Cruz,Visualizers and interactive panels for BFC.WaveForms (Dear ImGui / ImPlot). Not affiliated with or supported by Digilent.
+2026-12-03T04:57:52.393Z,BFC.WaveForms,0.1.0-dev0,Bruno F. Cruz,Unofficial Bonsai operators for Digilent WaveForms devices (Analog Discovery and others): analog acquisition and digital IO. Requires WaveForms to be installed. Not affiliated with or supported by Digilent.
+2026-12-03T04:57:53.057Z,WaveForms.Net,0.1.0-dev0,Bruno F. Cruz,Unofficial .NET wrapper for the Digilent WaveForms SDK (dwf). Requires WaveForms to be installed. Not affiliated with or supported by Digilent.
+2026-12-03T05:10:07.567Z,NuStreamDocs.Analytics,1.21.0,Glenn Watson and Contributors,"Add Cloudflare Web Analytics, Google Analytics, Plausible, Umami or Fathom to every page of your NuStreamDocs site."
