@@ -1,0 +1,6 @@
+created_at,package,version,authors,description
+2026-12-03T05:28:10.767Z,ICG.NetCore.Utilities.Email.AspNetCore,10.1.1,"MitchelSellers,IowaComputerGurus","ASP.NET Core add-ons for ICG.NetCore.Utilities.Email, including a development-only viewer (HTML + JSON API) for captured emails that humans and AI agents can use."
+2026-12-03T05:28:11.313Z,ICG.NetCore.Utilities.Email.OutboxMcp,10.1.1,"MitchelSellers,IowaComputerGurus","A Model Context Protocol (MCP) server, installed as the dotnet tool icg-email-outbox, that lets AI coding agents list, read, search and clear emails captured by ICG.NetCore.Utilities.Email - no provider secrets required."
+2026-12-03T05:28:11.707Z,ICG.NetCore.Utilities.Email.Testing,10.1.1,"MitchelSellers,IowaComputerGurus","Test helpers for ICG.NetCore.Utilities.Email: force Capture mode with an in-memory outbox and assert on the emails your application would send, with no provider secrets."
+2026-12-03T05:53:45.96Z,cs2vb,6.0.0,Cory Smith,"Converts C# to Visual Basic in the terminal: folders, zips, projects and solutions, with the look of the QuickBASIC editor."
+2026-12-03T06:11:33.757Z,UtilityVerse.Enum,0.1.0,Pritom Purkayasta,Enum to string conversion using source generation.
