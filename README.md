@@ -12,27 +12,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 02:21 UTC
+## Latest list — 2026-12-03 03:19 UTC
 
-New packages created between 2026-12-03 01:20 UTC and 2026-12-03 02:21 UTC.
+New packages created between 2026-12-03 02:21 UTC and 2026-12-03 03:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-03T02-21-30-279188Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-03T03-19-31-873854Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-03 01:34:56 | [BC.Fluxify.Dto](https://www.nuget.org/packages/BC.Fluxify.Dto) | 0.3.1-bc | Beta-Core Productions | Beta-Core fork of Fluxify — .NET library for Fluxer bots, with channel-type and… |
-| 2026-12-03 01:34:57 | [BC.Fluxify.Voice](https://www.nuget.org/packages/BC.Fluxify.Voice) | 0.3.1-bc | Beta-Core Productions | Beta-Core fork of Fluxify — .NET library for Fluxer bots, with channel-type and… |
-| 2026-12-03 01:34:58 | [BC.Fluxify.Bot](https://www.nuget.org/packages/BC.Fluxify.Bot) | 0.3.1-bc | Beta-Core Productions | Beta-Core fork of Fluxify — .NET library for Fluxer bots, with channel-type and… |
-| 2026-12-03 01:34:58 | [BC.Fluxify.Gateway](https://www.nuget.org/packages/BC.Fluxify.Gateway) | 0.3.1-bc | Beta-Core Productions | Beta-Core fork of Fluxify — .NET library for Fluxer bots, with channel-type and… |
-| 2026-12-03 01:34:59 | [BC.Fluxify.Core](https://www.nuget.org/packages/BC.Fluxify.Core) | 0.3.1-bc | Beta-Core Productions | Beta-Core fork of Fluxify — .NET library for Fluxer bots, with channel-type and… |
-| 2026-12-03 01:35:00 | [BC.Fluxify.Rest](https://www.nuget.org/packages/BC.Fluxify.Rest) | 0.3.1-bc | Beta-Core Productions | Beta-Core fork of Fluxify — .NET library for Fluxer bots, with channel-type and… |
-| 2026-12-03 01:35:01 | [BC.Fluxify.AspNetCore.Authentication](https://www.nuget.org/packages/BC.Fluxify.AspNetCore.Authentication) | 0.3.1-bc | Beta-Core Productions | Beta-Core fork of Fluxify — .NET library for Fluxer bots, with channel-type and… |
-| 2026-12-03 01:35:02 | [BC.Fluxify.Application](https://www.nuget.org/packages/BC.Fluxify.Application) | 0.3.1-bc | Beta-Core Productions | Beta-Core fork of Fluxify — .NET library for Fluxer bots, with channel-type and… |
-| 2026-12-03 01:35:03 | [BC.Fluxify.Commands](https://www.nuget.org/packages/BC.Fluxify.Commands) | 0.3.1-bc | Beta-Core Productions | Beta-Core fork of Fluxify — .NET library for Fluxer bots, with channel-type and… |
-| 2026-12-03 01:36:51 | [Universal.ScrapingBee.Client](https://www.nuget.org/packages/Universal.ScrapingBee.Client) | 1.0.0 | Andrew Ong | Client for the ScrapingBee scraping, search, Amazon, Walmart, ChatGPT, Gemini,… |
-| 2026-12-03 01:36:56 | [SmallPython](https://www.nuget.org/packages/SmallPython) | 0.10.1 | Ju Lin | A small Python 3.15 engine written in C11, in your .NET process: each Interpret… |
-| 2026-12-03 01:36:57 | [SmallPython.Worker](https://www.nuget.org/packages/SmallPython.Worker) | 0.10.1 | Ju Lin | Small Python, a small Python 3.15 engine written in C11, in a sandboxed worker… |
-| 2026-12-03 01:58:22 | [QuickbaseDotNet.Mcp](https://www.nuget.org/packages/QuickbaseDotNet.Mcp) | 0.1.0 | Srinivas Bhogavalli | MCP server for Quickbase. Lets Claude, Copilot and Cursor read Quickbase data a… |
+| 2026-12-03 02:31:07 | [uTPro.Feature.UrlGuard](https://www.nuget.org/packages/uTPro.Feature.UrlGuard) | 18.0.0 | T4VN | URL Guard for Umbraco (17 and 18): manage URL redirects (exact or prefix/child… |
+| 2026-12-03 02:31:32 | [Bitzsoft.Integrations.AI.Redis](https://www.nuget.org/packages/Bitzsoft.Integrations.AI.Redis) | 1.2.6 | Bitzsoft | Bitzsoft AI 套件可选分布式 Redis 状态适配器 — 基于 StackExchange.Redis 的跨节点原子轨迹蒸馏触发状态存储（Lua 原… |
+| 2026-12-03 02:45:53 | [Lexicom.Cryptography.For.Maui](https://www.nuget.org/packages/Lexicom.Cryptography.For.Maui) | 11.0.4 | Alex Stroot | Adds MAUI support to the Lexicom.Cryptography package. |
+| 2026-12-03 02:45:57 | [Lexicom.DependencyInjection.Primitives.For.Maui](https://www.nuget.org/packages/Lexicom.DependencyInjection.Primitives.For.Maui) | 11.0.4 | Alex Stroot | Adds MAUI support to the Lexicom.DependencyInjection.Primitives package. |
+| 2026-12-03 02:46:05 | [Lexicom.Mvvm.For.Maui](https://www.nuget.org/packages/Lexicom.Mvvm.For.Maui) | 11.0.4 | Alex Stroot | Adds MAUI support to the Lexicom.Mvvm package. |
+| 2026-12-03 02:46:08 | [Lexicom.Supports.Maui](https://www.nuget.org/packages/Lexicom.Supports.Maui) | 11.0.4 | Alex Stroot | The base package for all Lexicom MAUI packages. |
+| 2026-12-03 02:46:11 | [Lexicom.Validation.For.Maui](https://www.nuget.org/packages/Lexicom.Validation.For.Maui) | 11.0.4 | Alex Stroot | Adds MAUI support to the Lexicom.Validation package. |
+| 2026-12-03 02:48:17 | [FileScan.CoreNet8](https://www.nuget.org/packages/FileScan.CoreNet8) | 0.5.0 | Vitor Fallavena | Fail-closed upload validation for .NET: real content-type checking, bounded str… |
 
 ## Data source
 

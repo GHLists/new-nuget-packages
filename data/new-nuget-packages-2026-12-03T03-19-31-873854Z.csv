@@ -1,0 +1,9 @@
+created_at,package,version,authors,description
+2026-12-03T02:31:07.453Z,uTPro.Feature.UrlGuard,18.0.0,T4VN,"URL Guard for Umbraco (17 and 18): manage URL redirects (exact or prefix/child paths to Content, Media, or custom URLs), lock/block sensitive paths (.git, .env, management APIs) by scope (Website, Backoffice, or Both) and role, and track 404/500 error requests in the backoffice with one-click redir…"
+2026-12-03T02:31:32.867Z,Bitzsoft.Integrations.AI.Redis,1.2.6,Bitzsoft,Bitzsoft AI 套件可选分布式 Redis 状态适配器 — 基于 StackExchange.Redis 的跨节点原子轨迹蒸馏触发状态存储（Lua 原子抢占/令牌校验释放与有界内存降级）及跨节点缓存版本纪元协调器。
+2026-12-03T02:45:53.89Z,Lexicom.Cryptography.For.Maui,11.0.4,Alex Stroot,Adds MAUI support to the Lexicom.Cryptography package.
+2026-12-03T02:45:57.547Z,Lexicom.DependencyInjection.Primitives.For.Maui,11.0.4,Alex Stroot,Adds MAUI support to the Lexicom.DependencyInjection.Primitives package.
+2026-12-03T02:46:05.16Z,Lexicom.Mvvm.For.Maui,11.0.4,Alex Stroot,Adds MAUI support to the Lexicom.Mvvm package.
+2026-12-03T02:46:08.803Z,Lexicom.Supports.Maui,11.0.4,Alex Stroot,The base package for all Lexicom MAUI packages.
+2026-12-03T02:46:11.857Z,Lexicom.Validation.For.Maui,11.0.4,Alex Stroot,Adds MAUI support to the Lexicom.Validation package.
+2026-12-03T02:48:17.777Z,FileScan.CoreNet8,0.5.0,Vitor Fallavena,"Fail-closed upload validation for .NET: real content-type checking, bounded structural PDF parsing, recursive embedded-file inspection, and active-content detection for PDF/Office/CSV/images. PDF parsing runs in an isolated worker process by default (a PdfPig stack overflow cannot take down the hos…"
