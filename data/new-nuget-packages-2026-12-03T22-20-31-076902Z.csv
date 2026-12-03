@@ -1,0 +1,24 @@
+created_at,package,version,authors,description
+2026-12-03T21:39:08.98Z,MeshTopologyToolkit.Dds,0.0.98,MeshTopologyToolkit contributors,Reader and writer of Direct Draw Surface (.dds) images for MeshTopologyToolkit.
+2026-12-03T21:39:10.847Z,MeshTopologyToolkit.Doom,0.0.98,MeshTopologyToolkit contributors,"Reader for Doom, Doom II and Hexen WAD files and maps."
+2026-12-03T21:39:14.193Z,MeshTopologyToolkit.Doom3,0.0.98,MeshTopologyToolkit contributors,"Reader for Doom 3 and Doom 3 BFG Edition maps (areas and portals), static models (LWO, ASE, MD5 meshes), materials and textures."
+2026-12-03T21:39:20.387Z,MeshTopologyToolkit.Lwo,0.0.98,MeshTopologyToolkit contributors,Reader of LightWave 2 object (.lwo) files for MeshTopologyToolkit.
+2026-12-03T21:41:50.507Z,Automation.NET,0.1.1,BiologyTools,"Record and replay desktop mouse and keyboard input on Windows, macOS, and Linux."
+2026-12-03T21:42:30.993Z,Tralys.Ui.Compare,0.5.0,Tralys.Ui contributors,"A dotnet tool that compares two sets of Tralys.Ui captures, each a layout dump beside the frame it was read from: it pairs the nodes, scores layout, text and pixels against measured noise, and writes an HTML report of what changed."
+2026-12-03T21:42:34.757Z,Tralys.Ui.Mcp,0.5.0,Tralys.Ui contributors,"An MCP server inside a Tralys.Ui app, so an agent can read its views as labelled trees and click, type and press keys through real hit testing, on the thread the views run on."
+2026-12-03T21:42:36.097Z,Tralys.Ui.Mcp.Client,0.5.0,Tralys.Ui contributors,"A client for the Tralys.Ui.Mcp server: its tool names, a reader of its ui_snapshot text, and a typed client that calls its tools."
+2026-12-03T21:43:36.13Z,Ab4d.SharpEngine.AvaloniaUI.Browser,5.0.1075,AB4D,Ab4d.SharpEngine.AvaloniaUI.Browser defines Avalonia controls that can show 3D scene rendered by Ab4d.SharpEngine.WebGL rendering engine when the Avalonia app is running in a browser.
+2026-12-03T21:45:00.237Z,Gleanvolt.Plugins.Hosting,1.4.0,Martin Pospisil,"The host every Gleanvolt plugin shares: configuration, the page Gleanvolt frames, pairing's waiting view, the frame policy, saved settings and the viewer's language. Used through a kind's layer, such as Gleanvolt.Chargers.Hosting. MIT."
+2026-12-03T21:45:05.73Z,Gleanvolt.Cars.Hosting,1.4.0,Martin Pospisil,"Write a Gleanvolt car plugin in a few files: the host, the page Gleanvolt frames, the car's base with its clock and status, on the Gleanvolt provider SDK. The plugin reads its car from the maker. MIT."
+2026-12-03T21:45:08.447Z,Gleanvolt.Feeds.Hosting,1.4.0,Martin Pospisil,"Write a Gleanvolt weather, solar-forecast or tariff plugin in a few files: the host, the page Gleanvolt frames, the feed's base with its status, on the Gleanvolt provider SDK. The plugin reads its data from its service. MIT."
+2026-12-03T21:54:32.103Z,ParquetSharpRust,0.11.0,gopikrishnareddy93,Rust-backed Apache Parquet reading and writing for .NET on Windows x64 and Linux x64.
+2026-12-03T22:00:46.34Z,Entente.Scout.Integration.Contracts,1.0.0,Entente Products LLC,"Versioned, application-independent .NET data contracts for exchanging Scout transportation and logistics load information with external systems. Includes strongly typed DTOs, documented JSON serialization and examples."
+2026-12-03T22:05:37.313Z,Universal.Operative.Sdk.Browser,1.0.0,Andrew Ong,Interactive browser sessions and remote user takeover: Universal.Operative.Sdk.Browser.
+2026-12-03T22:05:57.223Z,Universal.Operative.Sdk.Browser.AspNetCore,1.0.0,Andrew Ong,Interactive browser sessions and remote user takeover: Universal.Operative.Sdk.Browser.AspNetCore.
+2026-12-03T22:06:08.357Z,Universal.Operative.Sdk.Browser.Chromium,1.1.0,Andrew Ong,Interactive browser sessions and remote user takeover: Universal.Operative.Sdk.Browser.Chromium.
+2026-12-03T22:06:27.2Z,Universal.Operative.Sdk.Browserbase,1.0.0,Andrew Ong,"Named Browserbase browser registration, remote CDP sessions and explicit provider lifecycle for operative web jobs."
+2026-12-03T22:06:41.507Z,Universal.Operative.Sdk.ScrapingBee,1.0.0,Andrew Ong,"ScrapingBee search, rendered page acquisition, and screenshots for Universal.Operative.Sdk.Web."
+2026-12-03T22:07:06.2Z,Universal.Operative.Sdk.Web,1.0.0,Andrew Ong,"Shared web research sessions, immutable page snapshots, and search, read, navigation, and crawl tools."
+2026-12-03T22:07:22.683Z,Universal.Operative.Sdk.Web.Hosting,1.1.0,Andrew Ong,"Job-scoped web research composition, tool sets and capability diagnostics."
+2026-12-03T22:07:35.35Z,Universal.Operative.Sdk.Web.Http,1.0.0,Andrew Ong,HTTP page acquisition and HTML extraction for Universal.Operative.Sdk.Web.
+2026-12-03T22:11:45.52Z,Faqieh,0.0.2,iEasyBooks,Client for the Faqieh public API
