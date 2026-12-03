@@ -1,0 +1,7 @@
+created_at,package,version,authors,description
+2026-12-03T15:23:51.64Z,Jitar.Lab5.ShopDiscounts,1.0.0,Dasha Jitar,A simple library for calculating shopping discounts.
+2026-12-03T15:39:17.98Z,PureDb,1.0.0,PureDb contributors,"A fully managed .NET 10 embedded database with SQL, key-value storage, JSON, transactions, authenticated file encryption, consistent backup and an ADO.NET provider."
+2026-12-03T15:40:32.95Z,PureDb.SqliteCompatibility,1.0.0,PureDb contributors,"Read and write supported SQLite format 3 files with PureDb using managed code, exclusive access and rollback journaling."
+2026-12-03T15:41:16.89Z,Omu.AwesomeMvc.Utils,1.0.5,Valentin Plămădeală,"Utils for Omu.AwesomeMvc, grid buttons and preset columns, icons, preset combined popup form declarations"
+2026-12-03T15:52:46.19Z,LegateAI,0.1.0,iyulab,"Reference implementation of the LegateAI records: validates a record against the specification's schemas, checks the rules across a set of records, judges the floor, places a decision on a weight and draws decisions for blind recheck. No package dependencies."
+2026-12-03T15:56:34.857Z,IdealPostcodes,0.1.1,Ideal Postcodes,".NET client for the Ideal Postcodes API: UK and international address search, postcode lookup, address cleanse and key management"
