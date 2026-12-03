@@ -1,0 +1,32 @@
+created_at,package,version,authors,description
+2026-12-03T08:26:36.587Z,LSolutions.Errors,1.0.0,Jaka Logar,"Client-facing error exceptions with a stable code and interpolation args, and the common error codes. No dependencies, so domain and service layers can throw them; LSolutions.Api.Errors turns them into problem+json responses."
+2026-12-03T08:26:59.97Z,LSolutions.Api.Errors,1.0.0,Jaka Logar,"One error format for ASP.NET Core APIs: every failure (exceptions, 401/403, FluentValidation, model binding, unknown routes, 405/415) becomes the same RFC 9457 application/problem+json body with a stable code, args and traceId. Two lines to set up: AddApiErrors() and UseApiErrors()."
+2026-12-03T08:33:02.59Z,HzgToolkit.Avalonia.Localization,1.0.0,huangzhengguo,Reusable Avalonia localization helpers.
+2026-12-03T08:34:30.427Z,Irisapr.Sdk,1.0.0,Irisa,Client class libraries for interaction with Irisa
+2026-12-03T08:34:42.703Z,Gogift.Irisa.Sdk,1.0.0,Irisa,Client class libraries for interaction with Irisa
+2026-12-03T08:35:06.267Z,HzgToolkit.Avalonia.Converters,1.0.0,huangzhengguo,Avalonia value converters for HzgToolkit.
+2026-12-03T08:36:05.247Z,WebFunction,0.3.1,"Akkaranet Co., Ltd.","A C# client library for the Web Function protocol (https://webfunction.org). Zero external dependencies, async-first, with dynamic endpoint dispatch."
+2026-12-03T08:36:10.33Z,HzgToolkit.Core,1.0.0,huangzhengguo,提供 HzgToolkit 的无 UI 基础工具与本地化数据加载能力，可供 Avalonia 应用、控制台程序和后端项目使用且不依赖 Avalonia。
+2026-12-03T08:39:48.127Z,Nobita.Extensions.Logging,4.0.0,Nobita,Package Description
+2026-12-03T08:39:54.8Z,Nobita.Extensions.Logging.Abstractions,4.0.0,Nobita,Package Description
+2026-12-03T08:40:07.95Z,Nobita.Extensions.Logging.Console,4.0.0,Nobita,Package Description
+2026-12-03T08:40:14.8Z,Nobita.Extensions.Logging.File,4.0.0,Nobita,Package Description
+2026-12-03T08:42:13.52Z,Universal.Exa.Client,1.0.0,Andrew Ong,Standalone client for the Exa web research APIs.
+2026-12-03T08:46:58.093Z,ChartForgeX.Drawio,5.0.0,Evotec,"Native draw.io import, editable SVG and PNG carriers, stencil rendering, and lossless source recovery through ChartForgeX."
+2026-12-03T08:48:18.647Z,Universal.Browserbase.Client,1.0.0,Andrew Ong,Standalone client for the Browserbase web research APIs.
+2026-12-03T08:51:57.67Z,PlugBotSharp.Api,0.0.2,PlugBotSharp,组件开发用的 API：接口、消息模型、注册器和句柄，组件只引用这个
+2026-12-03T08:51:58.83Z,PlugBotSharp.MetaGen,0.0.2,PlugBotSharp,PlugBotSharp 组件构建工具：读取 Meta.cs 生成 Meta.json，并把清单和 Dlls 打包成 zip。
+2026-12-03T08:52:26.843Z,Universal.Firecrawl.Client,1.0.0,Andrew Ong,Standalone client for the Firecrawl web research APIs.
+2026-12-03T08:54:13.697Z,Quint.Net,0.1.0,Quint.Net contributors,Model-based testing for .NET: replay Quint traces against real C# code.
+2026-12-03T09:00:25.53Z,Nullean.Judy,0.1.0,Nullean and contributors,"Search relevance judgements, ranking metrics and LLM relevance judging: graded judgement sets, nDCG, MRR, ERR, scorecards and paired comparisons."
+2026-12-03T09:00:39.18Z,SolidPrinciples.Analyzers,0.1.0,David,"Roslyn analyzers that check the SOLID design principles in C#: class size, cohesion and constructor dependencies (SRP), type switches (OCP), unsupported overrides and member hiding (LSP), fat interfaces and empty implementations (ISP), and domain/application code depending on infrastructure (DIP).…"
+2026-12-03T09:00:48.2Z,Nullean.Judy.Cli.any,0.1.0,Nullean and contributors,"Run judged queries against a search target, score them (nDCG, MRR, ERR, Success@k), compare a baseline with a candidate, and label unjudged results with an LLM."
+2026-12-03T09:00:55.147Z,Nullean.Judy.Cli.linux-arm64,0.1.0,Nullean and contributors,"Run judged queries against a search target, score them (nDCG, MRR, ERR, Success@k), compare a baseline with a candidate, and label unjudged results with an LLM."
+2026-12-03T09:05:30.843Z,Nullean.Judy.Cli.linux-x64,0.1.0,Nullean and contributors,"Run judged queries against a search target, score them (nDCG, MRR, ERR, Success@k), compare a baseline with a candidate, and label unjudged results with an LLM."
+2026-12-03T09:06:55.44Z,NuStreamDocs.Components,2.1.0,Glenn Watson and Contributors,"Markdown page components for NuStreamDocs: card grids, pills, stat rows and timelines written as /// blocks instead of hand-written HTML."
+2026-12-03T09:08:51.34Z,Nullean.Judy.Cli.osx-arm64,0.1.0,Nullean and contributors,"Run judged queries against a search target, score them (nDCG, MRR, ERR, Success@k), compare a baseline with a candidate, and label unjudged results with an LLM."
+2026-12-03T09:10:30.453Z,Nullean.Judy.Cli.win-arm64,0.1.0,Nullean and contributors,"Run judged queries against a search target, score them (nDCG, MRR, ERR, Success@k), compare a baseline with a candidate, and label unjudged results with an LLM."
+2026-12-03T09:14:53.75Z,Merc.Tool,0.3.0,st6104,"Merc 의 명령줄 도구. 솔루션을 분석해 Repository 계약·로컬·엔드포인트·원격 구현 파일을 계획하고(inspect · plan), 디스크와 csproj 에 쓰고(apply), 생성물이 최신인지 검사한다(check)."
+2026-12-03T09:14:53.96Z,Merc.Abstractions,0.3.0,st6104,Merc 의 계약 어휘. Repository 표식 인터페이스·특성·응답 래퍼·직렬화 설정을 담으며 ASP.NET 과 EF Core 에 의존하지 않는다.
+2026-12-03T09:14:55.187Z,Merc.Client,0.3.0,st6104,Merc 의 원격 호출 런타임. 생성된 HTTP 원격 구현이 쓰는 호출 헬퍼·명명 HttpClient 등록·원격 예외를 담으며 ASP.NET 과 EF Core 에 의존하지 않는다.
+2026-12-03T09:15:05.57Z,Nullean.Judy.Cli,0.1.0,Nullean and contributors,"Run judged queries against a search target, score them (nDCG, MRR, ERR, Success@k), compare a baseline with a candidate, and label unjudged results with an LLM."

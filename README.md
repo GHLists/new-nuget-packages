@@ -12,41 +12,45 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 08:21 UTC
+## Latest list — 2026-12-03 09:22 UTC
 
-New packages created between 2026-12-03 07:20 UTC and 2026-12-03 08:21 UTC.
+New packages created between 2026-12-03 08:21 UTC and 2026-12-03 09:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-03T08-21-23-356225Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-03T09-22-10-860872Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-03 07:23:21 | [renree.test-package](https://www.nuget.org/packages/renree.test-package) | 0.0.2 | RenRee | Test package for debugging nuget.org publishing |
-| 2026-12-03 07:28:22 | [Eternet.HumanResources.Contracts](https://www.nuget.org/packages/Eternet.HumanResources.Contracts) | 1.0.0 | Eternet | Public contracts, read models and endpoint manifest of Eternet.HumanResources. |
-| 2026-12-03 07:29:02 | [Nullean.Silk](https://www.nuget.org/packages/Nullean.Silk) | 0.0.1 | Nullean and contributors | Evaluate MCP servers and agent skills by driving real agent CLIs against scenar… |
-| 2026-12-03 07:29:04 | [Nullean.Silk.Agents](https://www.nuget.org/packages/Nullean.Silk.Agents) | 0.0.1 | Nullean and contributors | Runners that drive real agent CLIs for Nullean.Silk: Claude Code today, each re… |
-| 2026-12-03 07:29:05 | [Nullean.Silk.Cli.any](https://www.nuget.org/packages/Nullean.Silk.Cli.any) | 0.0.1 | Nullean and contributors | Drive real agent CLIs against scenarios, grade the transcripts with determinist… |
-| 2026-12-03 07:29:07 | [Nullean.Silk.Cli.linux-arm64](https://www.nuget.org/packages/Nullean.Silk.Cli.linux-arm64) | 0.0.1 | Nullean and contributors | Drive real agent CLIs against scenarios, grade the transcripts with determinist… |
-| 2026-12-03 07:29:08 | [Nullean.Silk.Cli.linux-x64](https://www.nuget.org/packages/Nullean.Silk.Cli.linux-x64) | 0.0.1 | Nullean and contributors | Drive real agent CLIs against scenarios, grade the transcripts with determinist… |
-| 2026-12-03 07:29:10 | [Nullean.Silk.Cli.osx-arm64](https://www.nuget.org/packages/Nullean.Silk.Cli.osx-arm64) | 0.0.1 | Nullean and contributors | Drive real agent CLIs against scenarios, grade the transcripts with determinist… |
-| 2026-12-03 07:29:12 | [Nullean.Silk.Cli.win-arm64](https://www.nuget.org/packages/Nullean.Silk.Cli.win-arm64) | 0.0.1 | Nullean and contributors | Drive real agent CLIs against scenarios, grade the transcripts with determinist… |
-| 2026-12-03 07:29:14 | [Nullean.Silk.Cli.win-x64](https://www.nuget.org/packages/Nullean.Silk.Cli.win-x64) | 0.0.1 | Nullean and contributors | Drive real agent CLIs against scenarios, grade the transcripts with determinist… |
-| 2026-12-03 07:29:15 | [Nullean.Silk.Cli](https://www.nuget.org/packages/Nullean.Silk.Cli) | 0.0.1 | Nullean and contributors | Drive real agent CLIs against scenarios, grade the transcripts with determinist… |
-| 2026-12-03 07:34:01 | [MonadicSharp.Azure.Core](https://www.nuget.org/packages/MonadicSharp.Azure.Core) | 1.1.0 | Danny4897 | Azure Core integration for MonadicSharp — HTTP status mapping, ProblemDetails,… |
-| 2026-12-03 07:36:31 | [MonadicSharp.Azure.Functions](https://www.nuget.org/packages/MonadicSharp.Azure.Functions) | 1.1.0 | Danny4897 | Azure Functions (Isolated Worker v4) integration for MonadicSharp — read HTTP r… |
-| 2026-12-03 07:37:09 | [MonadicSharp.Azure.CosmosDb](https://www.nuget.org/packages/MonadicSharp.Azure.CosmosDb) | 1.1.0 | Danny4897 | Azure Cosmos DB integration for MonadicSharp — wraps Container operations into… |
-| 2026-12-03 07:37:16 | [NKisselev.Code](https://www.nuget.org/packages/NKisselev.Code) | 1.0.0 | NKisselev | HttpClient helpers |
-| 2026-12-03 07:37:35 | [MonadicSharp.Azure.KeyVault](https://www.nuget.org/packages/MonadicSharp.Azure.KeyVault) | 1.1.0 | Danny4897 | Azure Key Vault integration for MonadicSharp — retrieve, set and delete secrets… |
-| 2026-12-03 07:38:16 | [MonadicSharp.Azure.Messaging](https://www.nuget.org/packages/MonadicSharp.Azure.Messaging) | 1.1.0 | Danny4897 | Azure Service Bus integration for MonadicSharp — process messages and batches a… |
-| 2026-12-03 07:38:23 | [Tasselli.Tenancy.EntityFrameworkCore](https://www.nuget.org/packages/Tasselli.Tenancy.EntityFrameworkCore) | 0.32.0 | fabricators | Shared per-tenant database contract: router, database index, access roles and p… |
-| 2026-12-03 07:38:30 | [MonadicSharp.Azure.OpenAI](https://www.nuget.org/packages/MonadicSharp.Azure.OpenAI) | 1.1.0 | Danny4897 | Azure OpenAI integration for MonadicSharp — chat completions and embeddings wra… |
-| 2026-12-03 07:38:36 | [Tasselli.Notifications.AspNetCore](https://www.nuget.org/packages/Tasselli.Notifications.AspNetCore) | 0.32.0 | fabricators | Optional ASP.NET Core routes and realtime hub for the Tasselli notification inb… |
-| 2026-12-03 07:38:50 | [MonadicSharp.Azure.Storage](https://www.nuget.org/packages/MonadicSharp.Azure.Storage) | 1.1.0 | Danny4897 | Azure Blob Storage integration for MonadicSharp — upload, download, delete and… |
-| 2026-12-03 07:40:32 | [renree.test-package-other](https://www.nuget.org/packages/renree.test-package-other) | 0.0.2 | RenRee | Test package for debugging nuget.org publishing |
-| 2026-12-03 07:51:14 | [nextorm.libsql](https://www.nuget.org/packages/nextorm.libsql) | 1.1.3 | Alexey Shirshov | Nextorm provider for direct libSQL and explicitly synchronized Turso replicas. |
-| 2026-12-03 07:51:18 | [nextorm.mongodb](https://www.nuget.org/packages/nextorm.mongodb) | 1.1.3 | Alexey Shirshov | Native MongoDB execution for Nextorm. |
-| 2026-12-03 07:54:56 | [TwitterViewer](https://www.nuget.org/packages/TwitterViewer) | 0.1.0 | TwitterViewer | .NET SDK for the TwitterViewer API: read public X (Twitter) posts, threads, pro… |
-| 2026-12-03 07:58:34 | [AkerMcp.Server](https://www.nuget.org/packages/AkerMcp.Server) | 1.8.0 | Lorenzo Cambiaghi | MCP server for Unity, Godot 4, and Stride Game Studio — live scene inspection,… |
-| 2026-12-03 08:03:00 | [GPSR.Demo](https://www.nuget.org/packages/GPSR.Demo) | 1.0.12-alpha | GPSR.Demo | Package Description |
+| 2026-12-03 08:26:36 | [LSolutions.Errors](https://www.nuget.org/packages/LSolutions.Errors) | 1.0.0 | Jaka Logar | Client-facing error exceptions with a stable code and interpolation args, and t… |
+| 2026-12-03 08:26:59 | [LSolutions.Api.Errors](https://www.nuget.org/packages/LSolutions.Api.Errors) | 1.0.0 | Jaka Logar | One error format for ASP.NET Core APIs: every failure (exceptions, 401/403, Flu… |
+| 2026-12-03 08:33:02 | [HzgToolkit.Avalonia.Localization](https://www.nuget.org/packages/HzgToolkit.Avalonia.Localization) | 1.0.0 | huangzhengguo | Reusable Avalonia localization helpers. |
+| 2026-12-03 08:34:30 | [Irisapr.Sdk](https://www.nuget.org/packages/Irisapr.Sdk) | 1.0.0 | Irisa | Client class libraries for interaction with Irisa |
+| 2026-12-03 08:34:42 | [Gogift.Irisa.Sdk](https://www.nuget.org/packages/Gogift.Irisa.Sdk) | 1.0.0 | Irisa | Client class libraries for interaction with Irisa |
+| 2026-12-03 08:35:06 | [HzgToolkit.Avalonia.Converters](https://www.nuget.org/packages/HzgToolkit.Avalonia.Converters) | 1.0.0 | huangzhengguo | Avalonia value converters for HzgToolkit. |
+| 2026-12-03 08:36:05 | [WebFunction](https://www.nuget.org/packages/WebFunction) | 0.3.1 | Akkaranet Co., Ltd. | A C# client library for the Web Function protocol (https://webfunction.org). Ze… |
+| 2026-12-03 08:36:10 | [HzgToolkit.Core](https://www.nuget.org/packages/HzgToolkit.Core) | 1.0.0 | huangzhengguo | 提供 HzgToolkit 的无 UI 基础工具与本地化数据加载能力，可供 Avalonia 应用、控制台程序和后端项目使用且不依赖 Avalonia。 |
+| 2026-12-03 08:39:48 | [Nobita.Extensions.Logging](https://www.nuget.org/packages/Nobita.Extensions.Logging) | 4.0.0 | Nobita | Package Description |
+| 2026-12-03 08:39:54 | [Nobita.Extensions.Logging.Abstractions](https://www.nuget.org/packages/Nobita.Extensions.Logging.Abstractions) | 4.0.0 | Nobita | Package Description |
+| 2026-12-03 08:40:07 | [Nobita.Extensions.Logging.Console](https://www.nuget.org/packages/Nobita.Extensions.Logging.Console) | 4.0.0 | Nobita | Package Description |
+| 2026-12-03 08:40:14 | [Nobita.Extensions.Logging.File](https://www.nuget.org/packages/Nobita.Extensions.Logging.File) | 4.0.0 | Nobita | Package Description |
+| 2026-12-03 08:42:13 | [Universal.Exa.Client](https://www.nuget.org/packages/Universal.Exa.Client) | 1.0.0 | Andrew Ong | Standalone client for the Exa web research APIs. |
+| 2026-12-03 08:46:58 | [ChartForgeX.Drawio](https://www.nuget.org/packages/ChartForgeX.Drawio) | 5.0.0 | Evotec | Native draw.io import, editable SVG and PNG carriers, stencil rendering, and lo… |
+| 2026-12-03 08:48:18 | [Universal.Browserbase.Client](https://www.nuget.org/packages/Universal.Browserbase.Client) | 1.0.0 | Andrew Ong | Standalone client for the Browserbase web research APIs. |
+| 2026-12-03 08:51:57 | [PlugBotSharp.Api](https://www.nuget.org/packages/PlugBotSharp.Api) | 0.0.2 | PlugBotSharp | 组件开发用的 API：接口、消息模型、注册器和句柄，组件只引用这个 |
+| 2026-12-03 08:51:58 | [PlugBotSharp.MetaGen](https://www.nuget.org/packages/PlugBotSharp.MetaGen) | 0.0.2 | PlugBotSharp | PlugBotSharp 组件构建工具：读取 Meta.cs 生成 Meta.json，并把清单和 Dlls 打包成 zip。 |
+| 2026-12-03 08:52:26 | [Universal.Firecrawl.Client](https://www.nuget.org/packages/Universal.Firecrawl.Client) | 1.0.0 | Andrew Ong | Standalone client for the Firecrawl web research APIs. |
+| 2026-12-03 08:54:13 | [Quint.Net](https://www.nuget.org/packages/Quint.Net) | 0.1.0 | Quint.Net contributors | Model-based testing for .NET: replay Quint traces against real C# code. |
+| 2026-12-03 09:00:25 | [Nullean.Judy](https://www.nuget.org/packages/Nullean.Judy) | 0.1.0 | Nullean and contributors | Search relevance judgements, ranking metrics and LLM relevance judging: graded… |
+| 2026-12-03 09:00:39 | [SolidPrinciples.Analyzers](https://www.nuget.org/packages/SolidPrinciples.Analyzers) | 0.1.0 | David | Roslyn analyzers that check the SOLID design principles in C#: class size, cohe… |
+| 2026-12-03 09:00:48 | [Nullean.Judy.Cli.any](https://www.nuget.org/packages/Nullean.Judy.Cli.any) | 0.1.0 | Nullean and contributors | Run judged queries against a search target, score them (nDCG, MRR, ERR, Success… |
+| 2026-12-03 09:00:55 | [Nullean.Judy.Cli.linux-arm64](https://www.nuget.org/packages/Nullean.Judy.Cli.linux-arm64) | 0.1.0 | Nullean and contributors | Run judged queries against a search target, score them (nDCG, MRR, ERR, Success… |
+| 2026-12-03 09:05:30 | [Nullean.Judy.Cli.linux-x64](https://www.nuget.org/packages/Nullean.Judy.Cli.linux-x64) | 0.1.0 | Nullean and contributors | Run judged queries against a search target, score them (nDCG, MRR, ERR, Success… |
+| 2026-12-03 09:06:55 | [NuStreamDocs.Components](https://www.nuget.org/packages/NuStreamDocs.Components) | 2.1.0 | Glenn Watson and Contributors | Markdown page components for NuStreamDocs: card grids, pills, stat rows and tim… |
+| 2026-12-03 09:08:51 | [Nullean.Judy.Cli.osx-arm64](https://www.nuget.org/packages/Nullean.Judy.Cli.osx-arm64) | 0.1.0 | Nullean and contributors | Run judged queries against a search target, score them (nDCG, MRR, ERR, Success… |
+| 2026-12-03 09:10:30 | [Nullean.Judy.Cli.win-arm64](https://www.nuget.org/packages/Nullean.Judy.Cli.win-arm64) | 0.1.0 | Nullean and contributors | Run judged queries against a search target, score them (nDCG, MRR, ERR, Success… |
+| 2026-12-03 09:14:53 | [Merc.Tool](https://www.nuget.org/packages/Merc.Tool) | 0.3.0 | st6104 | Merc 의 명령줄 도구. 솔루션을 분석해 Repository 계약·로컬·엔드포인트·원격 구현 파일을 계획하고(inspect · plan),… |
+| 2026-12-03 09:14:53 | [Merc.Abstractions](https://www.nuget.org/packages/Merc.Abstractions) | 0.3.0 | st6104 | Merc 의 계약 어휘. Repository 표식 인터페이스·특성·응답 래퍼·직렬화 설정을 담으며 ASP.NET 과 EF Core 에 의존하지… |
+| 2026-12-03 09:14:55 | [Merc.Client](https://www.nuget.org/packages/Merc.Client) | 0.3.0 | st6104 | Merc 의 원격 호출 런타임. 생성된 HTTP 원격 구현이 쓰는 호출 헬퍼·명명 HttpClient 등록·원격 예외를 담으며 ASP.NET… |
+| 2026-12-03 09:15:05 | [Nullean.Judy.Cli](https://www.nuget.org/packages/Nullean.Judy.Cli) | 0.1.0 | Nullean and contributors | Run judged queries against a search target, score them (nDCG, MRR, ERR, Success… |
 
 ## Data source
 
