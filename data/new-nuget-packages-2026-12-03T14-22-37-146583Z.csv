@@ -1,0 +1,32 @@
+created_at,package,version,authors,description
+2026-12-03T13:19:41.687Z,NuStreamDocs.Announcement,2.2.0,Glenn Watson and Contributors,Site-wide announcement bar with per-page banner overrides for your NuStreamDocs documentation.
+2026-12-03T13:19:45.467Z,NuStreamDocs.ExternalLinks,2.2.0,Glenn Watson and Contributors,"Open links to other sites in a new tab with safe rel values, a screen reader hint and an optional icon in your NuStreamDocs documentation."
+2026-12-03T13:19:51.31Z,NuStreamDocs.Comments,2.2.0,Glenn Watson and Contributors,"Adds giscus (GitHub Discussions) comments to the end of NuStreamDocs pages, with light and dark theme following."
+2026-12-03T13:19:52.14Z,NuStreamDocs.Feedback,2.2.0,Glenn Watson and Contributors,"A ""Was this page helpful?"" widget for NuStreamDocs pages that reports the answer to Google Analytics, Plausible, Umami or Fathom."
+2026-12-03T13:26:18.913Z,Mauve.Governance.Logging.Analyzers,0.15.0,mauve,Package Description
+2026-12-03T13:26:21.893Z,Mauve.Governance.Requirements,0.15.0,mauve,Package Description
+2026-12-03T13:26:25.79Z,Mauve.Governance.TestResults,0.15.0,mauve,Package Description
+2026-12-03T13:26:29.847Z,Mauve.Governance.Testing,0.15.0,mauve,Package Description
+2026-12-03T13:26:36.583Z,Mauve.Governance.Testing.Analyzers,0.15.0,mauve,Package Description
+2026-12-03T13:26:40.55Z,Mauve.Governance.Testing.MSTest,0.15.0,mauve,Package Description
+2026-12-03T13:26:44.417Z,Mauve.Governance.Testing.NUnit,0.15.0,mauve,Package Description
+2026-12-03T13:26:49.22Z,Mauve.Governance.Testing.TrxLogger,0.15.0,mauve,Package Description
+2026-12-03T13:26:54.327Z,Mauve.Governance.Testing.XunitV2,0.15.0,mauve,Package Description
+2026-12-03T13:26:58.593Z,Mauve.Governance.Testing.XunitV3,0.15.0,mauve,Package Description
+2026-12-03T13:28:39.65Z,Mauve.Governance.Tool,0.15.0,mauve,Package Description
+2026-12-03T13:28:43.427Z,Mauve.Governance.Traceability,0.15.0,mauve,Package Description
+2026-12-03T13:33:57.743Z,Findx.Extensions.Storage.Minio,11.1.2026.1203,Findx.Extensions.Storage.Minio,Findx MinIO 对象存储驱动器（IFileStoreDriver 实现，配合 IFileStore 门面使用）
+2026-12-03T13:35:42.853Z,Elua.Icons,0.1.0,691alpha,"elua's own filled icon set for .NET: the names as an enum, the SVG as drawn, and the SVG ready to place with a size, a colour and a title. The same set and API as elua-icons for JavaScript, Java, Rust and Python."
+2026-12-03T13:36:06.077Z,Elua.Ui,0.1.0,691alpha,"One look for every elua app, in WPF: the palette and themes (identical to elua-ui's), liquid glass, spring motion, type, the controls (pills, switch, slider, segmented, text field, menus), and the frameless window on Windows 11's Mica or Acrylic."
+2026-12-03T13:36:19.57Z,Elua.Design,0.1.0,691alpha,"The components of an elua app in WPF, in the Elua style, built on Elua.Ui: text kinds, cards and sheets, lists and sidebars, a title bar with window buttons, tabs, settings sections, tables, tags, badges, avatars, progress, toasts, banners, checkboxes, selects, swatches, links and more."
+2026-12-03T13:42:41.85Z,Universal.Browser,1.0.0,Andrew Ong,"Remote browser sessions, read-only viewing, fenced control ownership and ordered input."
+2026-12-03T13:43:00.763Z,Universal.Browser.Chromium,1.0.0,Andrew Ong,Chromium browser adapter and explicit runtime provisioning using Chrome DevTools Protocol.
+2026-12-03T13:43:11.217Z,Universal.Browser.AspNetCore,1.0.0,Andrew Ong,Authenticated ASP.NET Core remote browser endpoints and a standalone browser viewer.
+2026-12-03T13:43:36.067Z,Hlibz.Results.Mcp,3.0.0,Hlib Zinchenko,"Turns Hlibz.Results errors into MCP tool errors a model can act on: a tool unwraps its result with ValueOrThrow(), and a failed call comes back as isError with guidance (what to do next, in terms of your tools, its {placeholders} filled from the error's data) as text, and { code, details } as struc…"
+2026-12-03T13:43:38.13Z,Hlibz.XmlDocs.AI,1.0.0,Hlib Zinchenko,"XML documentation comments in Microsoft.Extensions.AI JSON schemas, so MCP tool and AI function schemas are described like the OpenAPI document: AIJsonSchemaCreateOptions.WithXmlDocumentation() describes every property and type without a [Description] by its <summary> (Hlibz.XmlDocs), read at runti…"
+2026-12-03T13:43:38.47Z,Hlibz.XmlDocs,1.0.0,Hlib Zinchenko,"XML documentation comments at runtime: the <summary> of a type, property (a positional record's <param> too) or enum value, read from the XML file next to its assembly and flattened to one line, with inline code as markdown and crefs as the names they refer to; single-file and AOT safe. Plus StyleC…"
+2026-12-03T13:44:23.773Z,Universal.Browser.Chromium.Tool,1.0.0,Andrew Ong,Explicit Chromium runtime provisioning and verification.
+2026-12-03T13:51:20.547Z,SolTechnology.Core.Auth,2.0.0,Adrian Strugala,"Secure your ASP.NET Core APIs in minutes: API-key authentication with constant-time key comparison and a global require-authenticated policy, registered with one AddSolAuth call — without the ceremony of full OAuth/OIDC. Fail-fast configuration validation at startup. Formerly SolTechnology.Core.Aut…"
+2026-12-03T13:51:54.47Z,ND.FW.ClientManagement.Core,2.0.1,Novacis Digital,"Azure credential and typed client factory for Novacis Digital services. Registers ManagedIdentityCredential and AzureCliCredential as keyed singletons behind IClientManagement, so consuming services get the right credential for their environment (cloud vs local dev) via a single DI call — no if/els…"
+2026-12-03T14:00:20.683Z,DynamicTouch.OwnerRecordCountAnalyser,2.1.1,DynamicTouch,"Count Dataverse records by owner and solution, browse the records, preview owner-change impact, and export to Excel."
+2026-12-03T14:05:54.677Z,OpenSilver.Flux.Jpeg.Core,3.4.0,Userware,Forked from: https://code.google.com/archive/p/fjcore/
