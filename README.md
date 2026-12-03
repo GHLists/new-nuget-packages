@@ -12,22 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 18:19 UTC
+## Latest list — 2026-12-03 19:19 UTC
 
-New packages created between 2026-12-03 17:21 UTC and 2026-12-03 18:19 UTC.
+New packages created between 2026-12-03 18:19 UTC and 2026-12-03 19:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-03T18-19-53-040552Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-03T19-19-17-581652Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-03 17:30:02 | [Rhino.Sync.API](https://www.nuget.org/packages/Rhino.Sync.API) | 0.0.1-preview | MKS DTECH | The public API of Rhino Sync, MKS DTECH's real-time collaboration plug-in for R… |
-| 2026-12-03 17:34:31 | [Pinicola.LinqValiMapper](https://www.nuget.org/packages/Pinicola.LinqValiMapper) | 0.1.0 | Vincent Rémond | Validate and map untrusted DTOs into valid domain models using C# LINQ query ex… |
-| 2026-12-03 17:34:32 | [Pinicola.LinqValiMapper.AspNetCore](https://www.nuget.org/packages/Pinicola.LinqValiMapper.AspNetCore) | 0.1.0 | Vincent Rémond | ASP.NET Core integration for Pinicola.LinqValiMapper: Minimal API ValidationPro… |
-| 2026-12-03 17:34:32 | [Pinicola.LinqValiMapper.DependencyInjection](https://www.nuget.org/packages/Pinicola.LinqValiMapper.DependencyInjection) | 0.1.0 | Vincent Rémond | Microsoft.Extensions.DependencyInjection assembly-scanning registration extensi… |
-| 2026-12-03 17:51:24 | [KeePassXC.Kdbx](https://www.nuget.org/packages/KeePassXC.Kdbx) | 0.4.3 | gamba69 | Unofficial independent .NET 10 library for reading, creating and writing KDBX p… |
-| 2026-12-03 17:57:54 | [StratumKit.ServiceDefaults.Caching](https://www.nuget.org/packages/StratumKit.ServiceDefaults.Caching) | 0.60.2 | Stratum | Stratum cache for services: HybridCache (in memory, plus Redis, Valkey or Garne… |
-| 2026-12-03 18:00:20 | [Defuddle.Cli](https://www.nuget.org/packages/Defuddle.Cli) | 0.1.0 | hardkoded | The defuddle command-line tool: get the main content of any page as clean HTML… |
-| 2026-12-03 18:00:21 | [Defuddle](https://www.nuget.org/packages/Defuddle) | 0.1.0 | hardkoded | Get the main content of any page as clean HTML or Markdown. A .NET port of defu… |
+| 2026-12-03 18:20:11 | [RapidLab.Messaging.Library](https://www.nuget.org/packages/RapidLab.Messaging.Library) | 1.0.0 | Intutes Lab | Library for Email. |
+| 2026-12-03 18:21:16 | [Mocha.Mediator.OpenTelemetry](https://www.nuget.org/packages/Mocha.Mediator.OpenTelemetry) | 16.8.0 | ChilliCream authors and contr… | Package Description |
+| 2026-12-03 18:21:18 | [Mocha.OpenTelemetry](https://www.nuget.org/packages/Mocha.OpenTelemetry) | 16.8.0 | ChilliCream authors and contr… | Package Description |
+| 2026-12-03 18:33:44 | [Arcanic.Endpoints.Security](https://www.nuget.org/packages/Arcanic.Endpoints.Security) | 0.4.0 | Intello Solutions | Security for Arcanic.Endpoints: call AddRateLimiting() on the endpoints builder… |
+| 2026-12-03 18:33:45 | [Arcanic.Endpoints.Health](https://www.nuget.org/packages/Arcanic.Endpoints.Health) | 0.4.0 | Intello Solutions | Health endpoints for Arcanic.Endpoints: call AddHealthEndpoints() on the endpoi… |
+| 2026-12-03 18:35:17 | [Keryx](https://www.nuget.org/packages/Keryx) | 0.1.1 | David Driscoll,Rocket Surgeon… | A source-generated mediator: handlers are plain private static methods, and a R… |
+| 2026-12-03 18:40:31 | [Akaule.NimBus.Adapter.Mcp](https://www.nuget.org/packages/Akaule.NimBus.Adapter.Mcp) | 5.8.0 | NimBus | A read-only MCP server an adapter host adds next to its handlers (Spec 051 §7):… |
+| 2026-12-03 18:44:38 | [TurkiyeCitiesPackage.Geolocation](https://www.nuget.org/packages/TurkiyeCitiesPackage.Geolocation) | 1.0.0 | Ahmet | Koordinatlardan Türkiye il/ilçe/mahalle çözümleyen ASP.NET Core kütüphanesi. Tu… |
+| 2026-12-03 18:44:41 | [BlitzSliceForge.Cli](https://www.nuget.org/packages/BlitzSliceForge.Cli) | 0.1.0 | Alex Blasco | Fast .NET scaffolder for Blazor + CQRS + Vertical Slice Architecture solutions |
+| 2026-12-03 18:50:02 | [PaymentProviders.Api.Stripe](https://www.nuget.org/packages/PaymentProviders.Api.Stripe) | 1.0.0 | Roman Lytvyn | Typed .NET client for the Stripe API, both /v1 and /v2: payments, checkout, cus… |
 
 ## Data source
 

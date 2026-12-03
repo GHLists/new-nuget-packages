@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2026-12-03T18:20:11.907Z,RapidLab.Messaging.Library,1.0.0,Intutes Lab,Library for Email.
+2026-12-03T18:21:16.79Z,Mocha.Mediator.OpenTelemetry,16.8.0,ChilliCream authors and contributors,Package Description
+2026-12-03T18:21:18.01Z,Mocha.OpenTelemetry,16.8.0,ChilliCream authors and contributors,Package Description
+2026-12-03T18:33:44.247Z,Arcanic.Endpoints.Security,0.4.0,Intello Solutions,"Security for Arcanic.Endpoints: call AddRateLimiting() on the endpoints builder to limit requests and writes per caller, with a 429 written in the API's response format."
+2026-12-03T18:33:45.04Z,Arcanic.Endpoints.Health,0.4.0,Intello Solutions,"Health endpoints for Arcanic.Endpoints: call AddHealthEndpoints() on the endpoints builder to answer /health and /alive ahead of the whole pipeline, for a hosting platform's readiness and liveness probes."
+2026-12-03T18:35:17.83Z,Keryx,0.1.1,"David Driscoll,Rocket Surgeons Guild contributors","A source-generated mediator: handlers are plain private static methods, and a Roslyn generator emits all dispatch and pipeline code at compile time. No reflection, Native AOT and trimming safe."
+2026-12-03T18:40:31.28Z,Akaule.NimBus.Adapter.Mcp,5.8.0,NimBus,"A read-only MCP server an adapter host adds next to its handlers (Spec 051 §7): the record a message is about, the adapter's mapping, its last call to the system and its health, behind an Entra resource and role. Runs in ASP.NET Core and in an Azure Functions HttpTrigger."
+2026-12-03T18:44:38.223Z,TurkiyeCitiesPackage.Geolocation,1.0.0,Ahmet,Koordinatlardan Türkiye il/ilçe/mahalle çözümleyen ASP.NET Core kütüphanesi. TurkiyeCitiesPackage ile çalışır.
+2026-12-03T18:44:41.73Z,BlitzSliceForge.Cli,0.1.0,Alex Blasco,Fast .NET scaffolder for Blazor + CQRS + Vertical Slice Architecture solutions
+2026-12-03T18:50:02.933Z,PaymentProviders.Api.Stripe,1.0.0,Roman Lytvyn,"Typed .NET client for the Stripe API, both /v1 and /v2: payments, checkout, customers, subscriptions, invoices, Connect, event destinations, money management and webhooks."
