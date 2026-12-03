@@ -1,0 +1,28 @@
+created_at,package,version,authors,description
+2026-12-03T07:23:21.523Z,renree.test-package,0.0.2,RenRee,Test package for debugging nuget.org publishing
+2026-12-03T07:28:22.783Z,Eternet.HumanResources.Contracts,1.0.0,Eternet,"Public contracts, read models and endpoint manifest of Eternet.HumanResources."
+2026-12-03T07:29:02.81Z,Nullean.Silk,0.0.1,Nullean and contributors,"Evaluate MCP servers and agent skills by driving real agent CLIs against scenarios: normalized transcripts, deterministic checks, LLM rubric judging, trials and paired comparisons."
+2026-12-03T07:29:04.017Z,Nullean.Silk.Agents,0.0.1,Nullean and contributors,"Runners that drive real agent CLIs for Nullean.Silk: Claude Code today, each reading the agent's own headless output into a normalized transcript."
+2026-12-03T07:29:05.32Z,Nullean.Silk.Cli.any,0.0.1,Nullean and contributors,"Drive real agent CLIs against scenarios, grade the transcripts with deterministic checks and an LLM judge, and compare runs with and without a skill."
+2026-12-03T07:29:07.227Z,Nullean.Silk.Cli.linux-arm64,0.0.1,Nullean and contributors,"Drive real agent CLIs against scenarios, grade the transcripts with deterministic checks and an LLM judge, and compare runs with and without a skill."
+2026-12-03T07:29:08.88Z,Nullean.Silk.Cli.linux-x64,0.0.1,Nullean and contributors,"Drive real agent CLIs against scenarios, grade the transcripts with deterministic checks and an LLM judge, and compare runs with and without a skill."
+2026-12-03T07:29:10.89Z,Nullean.Silk.Cli.osx-arm64,0.0.1,Nullean and contributors,"Drive real agent CLIs against scenarios, grade the transcripts with deterministic checks and an LLM judge, and compare runs with and without a skill."
+2026-12-03T07:29:12.937Z,Nullean.Silk.Cli.win-arm64,0.0.1,Nullean and contributors,"Drive real agent CLIs against scenarios, grade the transcripts with deterministic checks and an LLM judge, and compare runs with and without a skill."
+2026-12-03T07:29:14.797Z,Nullean.Silk.Cli.win-x64,0.0.1,Nullean and contributors,"Drive real agent CLIs against scenarios, grade the transcripts with deterministic checks and an LLM judge, and compare runs with and without a skill."
+2026-12-03T07:29:15.817Z,Nullean.Silk.Cli,0.0.1,Nullean and contributors,"Drive real agent CLIs against scenarios, grade the transcripts with deterministic checks and an LLM judge, and compare runs with and without a skill."
+2026-12-03T07:34:01.36Z,MonadicSharp.Azure.Core,1.1.0,Danny4897,"Azure Core integration for MonadicSharp — HTTP status mapping, ProblemDetails, and shared abstractions for the MonadicSharp.Azure.* family."
+2026-12-03T07:36:31.767Z,MonadicSharp.Azure.Functions,1.1.0,Danny4897,Azure Functions (Isolated Worker v4) integration for MonadicSharp — read HTTP requests and return Result<T> responses with automatic error-to-status-code mapping.
+2026-12-03T07:37:09.363Z,MonadicSharp.Azure.CosmosDb,1.1.0,Danny4897,Azure Cosmos DB integration for MonadicSharp — wraps Container operations into Result<T> and Option<T> with automatic CosmosException-to-Error mapping.
+2026-12-03T07:37:16.327Z,NKisselev.Code,1.0.0,NKisselev,HttpClient helpers
+2026-12-03T07:37:35.07Z,MonadicSharp.Azure.KeyVault,1.1.0,Danny4897,"Azure Key Vault integration for MonadicSharp — retrieve, set and delete secrets as Result<T> and Option<T> for Railway-Oriented Programming pipelines."
+2026-12-03T07:38:16.187Z,MonadicSharp.Azure.Messaging,1.1.0,Danny4897,"Azure Service Bus integration for MonadicSharp — process messages and batches as Result<T>, with automatic dead-letter, Partition support, and ROP-friendly pipelines."
+2026-12-03T07:38:23.863Z,Tasselli.Tenancy.EntityFrameworkCore,0.32.0,fabricators,"Shared per-tenant database contract: router, database index, access roles and per-database passes."
+2026-12-03T07:38:30.957Z,MonadicSharp.Azure.OpenAI,1.1.0,Danny4897,Azure OpenAI integration for MonadicSharp — chat completions and embeddings wrapped in Result<T> for Railway-Oriented Programming pipelines.
+2026-12-03T07:38:36.41Z,Tasselli.Notifications.AspNetCore,0.32.0,fabricators,Optional ASP.NET Core routes and realtime hub for the Tasselli notification inbox.
+2026-12-03T07:38:50.977Z,MonadicSharp.Azure.Storage,1.1.0,Danny4897,"Azure Blob Storage integration for MonadicSharp — upload, download, delete and existence checks wrapped in Result<T> and Option<T> for Railway-Oriented Programming pipelines."
+2026-12-03T07:40:32.893Z,renree.test-package-other,0.0.2,RenRee,Test package for debugging nuget.org publishing
+2026-12-03T07:51:14.37Z,nextorm.libsql,1.1.3,Alexey Shirshov,Nextorm provider for direct libSQL and explicitly synchronized Turso replicas.
+2026-12-03T07:51:18.89Z,nextorm.mongodb,1.1.3,Alexey Shirshov,Native MongoDB execution for Nextorm.
+2026-12-03T07:54:56.507Z,TwitterViewer,0.1.0,TwitterViewer,".NET SDK for the TwitterViewer API: read public X (Twitter) posts, threads, profiles and replies as JSON, Markdown, text or PDF."
+2026-12-03T07:58:34.777Z,AkerMcp.Server,1.8.0,Lorenzo Cambiaghi,"MCP server for Unity, Godot 4, and Stride Game Studio — live scene inspection, Roslyn C# execution, viewport screenshots, automated playtesting, and placeholder asset generation."
+2026-12-03T08:03:00.44Z,GPSR.Demo,1.0.12-alpha,GPSR.Demo,Package Description
