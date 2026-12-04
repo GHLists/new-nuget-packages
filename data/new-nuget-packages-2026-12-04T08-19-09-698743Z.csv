@@ -1,0 +1,18 @@
+created_at,package,version,authors,description
+2026-12-04T07:26:12.857Z,ND.FW.QueueManagement.Core,2.0.1,Novacis Digital,"Provider-agnostic message publish/consume abstraction for Novacis Digital services, backed by ActiveMQ (primary) and Azure Service Bus (supported). Business code depends only on IQueuePublisher / IQueueConsumer / IQueueProviderFactory — the active provider is selected via configuration, with no pro…"
+2026-12-04T07:33:30.873Z,Strictly.CQRS.FluentValidation,0.1.0-preview,tinhn90,FluentValidation pipeline behavior for Strictly.CQRS: validates every command and query with its IValidator<T> implementations before the handler runs.
+2026-12-04T07:33:33.95Z,Strictly.CQRS.Abstractions,0.1.0-preview,tinhn90,"Contracts for Strictly.CQRS: commands, queries, handlers, notifications and pipeline behaviors. Reference this package from Domain/Application projects. Ships a source generator that makes ""Go to Definition"" on Send(...) lead to the request's handler."
+2026-12-04T07:33:37.82Z,Strictly.CQRS,0.1.0-preview,tinhn90,"A small, fast CQRS mediator for .NET with a MediatR-like API: commands, queries, notifications, pipeline behaviors and assembly scanning for Microsoft.Extensions.DependencyInjection."
+2026-12-04T07:35:20.7Z,StoreBilling.GooglePlay,0.1.0,StoreBilling contributors,"Google Play support: subscriptionsv2, one-time purchases and Real-time Developer Notifications. Not AOT-compatible: Google.Apis.Auth brings Newtonsoft.Json."
+2026-12-04T07:35:21.437Z,StoreBilling,0.1.0,StoreBilling contributors,Store-neutral subscription model and abstractions.
+2026-12-04T07:35:22.16Z,StoreBilling.AppStore,0.1.0,StoreBilling contributors,"App Store support: signed data verification, App Store Server API, Server Notifications v2."
+2026-12-04T07:41:33.3Z,MonixOne.FFlag,0.1.0,MonixOne,"Deliver validated remote configuration to ASP.NET Core and .NET Worker services with FeatBit JSON flags. Hot-reload Microsoft.Extensions.Options, apply deployment overrides, and retain the last valid settings when updates fail."
+2026-12-04T07:42:11.15Z,AnimeJaNaiSharp.HDV3Compact,2.0.1,sdcb,Embedded 2x_AnimeJaNai_HD_V3_Compact.onnx (2.4 MB) for AnimeJaNaiSharp.Core: HD V3 Compact: balanced quality and speed (recommended default).
+2026-12-04T07:42:22.893Z,AnimeJaNaiSharp.HDV3Sharp1Compact,2.0.1,sdcb,Embedded 2x_AnimeJaNai_HD_V3Sharp1_Compact.onnx (2.4 MB) for AnimeJaNaiSharp.Core: HD V3 Sharp1 Compact: sharpened variant of the Compact model.
+2026-12-04T07:42:30.103Z,AnimeJaNaiSharp.Core,2.0.1,sdcb,Package Description
+2026-12-04T07:42:39.83Z,AnimeJaNaiSharp.HDV3Sharp1UltraCompact,2.0.1,sdcb,"Embedded 2x_AnimeJaNai_HD_V3Sharp1_UltraCompact.onnx (1.2 MB) for AnimeJaNaiSharp.Core: HD V3 Sharp1 UltraCompact: sharpened, lighter variant."
+2026-12-04T07:42:47.76Z,AnimeJaNaiSharp.HDV3UltraCompact,2.0.1,sdcb,Embedded 2x_AnimeJaNai_HD_V3_UltraCompact.onnx (1.2 MB) for AnimeJaNaiSharp.Core: HD V3 UltraCompact: lighter and faster than Compact.
+2026-12-04T07:42:51.923Z,AnimeJaNaiSharp.SDV1Beta34Compact,2.0.1,sdcb,Embedded 2x_AnimeJaNai_SD_V1beta34_Compact.onnx (2.4 MB) for AnimeJaNaiSharp.Core: SD V1 beta34 Compact: tuned for low-resolution SD sources.
+2026-12-04T07:42:52.943Z,AnimeJaNaiSharp.HDV3Sharp1SuperUltraCompact,2.0.1,sdcb,"Embedded 2x_AnimeJaNai_HD_V3Sharp1_SuperUltraCompact.onnx (185 KB) for AnimeJaNaiSharp.Core: HD V3 Sharp1 SuperUltraCompact: sharpened, fastest variant."
+2026-12-04T07:42:53.56Z,AnimeJaNaiSharp.HDV3SuperUltraCompact,2.0.1,sdcb,"Embedded 2x_AnimeJaNai_HD_V3_SuperUltraCompact.onnx (185 KB) for AnimeJaNaiSharp.Core: HD V3 SuperUltraCompact: fastest, with softer detail."
+2026-12-04T07:57:04.673Z,FastCs,1.0.0,TurtleBoiLoni,Shorter types and helper functions to help u speedrun like a C#-Demon
