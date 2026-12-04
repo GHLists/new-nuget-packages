@@ -1,0 +1,26 @@
+created_at,package,version,authors,description
+2026-12-04T17:24:57.37Z,NHC.AspNetCore.Security,1.0.0,NHC Engineering,"Reusable ASP.NET Core security middlewares and filters (endpoint allow-listing, Basic Auth, Origin Guard, request sanitization, constant-time credential validation) configurable via the .NET Options pattern."
+2026-12-04T17:25:03.263Z,NHC.Caching,1.0.0,NHC Engineering,Unified caching abstraction (ICacheService) with configurable Redis and In-Memory implementations using the .NET Options pattern.
+2026-12-04T17:25:08.32Z,NHC.Configuration.Consul,1.0.0,NHC Engineering,Consul key-value configuration client and DI registration configurable via the .NET Options pattern.
+2026-12-04T17:25:12.427Z,NHC.Documents.Excel,1.0.0,NHC Engineering,Generic NPOI-based Excel (.xlsx) export helper for strongly typed collections.
+2026-12-04T17:25:14.213Z,NHC.Documents.RazorViews,1.0.0,NHC Engineering,ASP.NET Core Razor view-to-HTML string rendering service (ITemplateService) consolidated for cross-application reuse.
+2026-12-04T17:25:16.27Z,NHC.Events.InProcess,1.0.0,NHC Engineering,Lightweight DI-backed in-process event publisher and handler abstractions.
+2026-12-04T17:25:20.3Z,NHC.Http.RestClient,1.0.0,NHC Engineering,"Configurable RestSharp HTTP client wrapper, safe proxy content-type sanitization, zip download helper, and standard exception/response primitives."
+2026-12-04T17:25:24.42Z,NHC.Integrations.Core,1.0.0,NHC Engineering,Resilient Polly v8 HTTP proxy and IBM API Connect gateway infrastructure configurable via the .NET Options pattern.
+2026-12-04T17:25:29.11Z,NHC.Integrations.Notifications,1.0.0,NHC Engineering,"Reusable IBM API Connect notification proxy clients (SMS, Email, OTP) built on NHC.Integrations.Core and configurable via the .NET Options pattern."
+2026-12-04T17:25:33.157Z,NHC.Localization,1.0.0,NHC Engineering,JSON-backed IStringLocalizer and IStringLocalizerFactory configurable via the .NET Options pattern.
+2026-12-04T17:25:36.88Z,NHC.RateLimiting,1.0.0,NHC Engineering,"Distributed rate limiting abstractions, Redis/cache store, ASP.NET Core action filter, and configurable identity extractor."
+2026-12-04T17:25:42.39Z,NHC.Security.Cryptography,1.0.0,NHC Engineering,Symmetric string and binary/image AES encryption helpers configurable via the .NET Options pattern.
+2026-12-04T17:25:48.09Z,NHC.Security.Jwe,1.0.0,NHC Engineering,JWE token validation service and ASP.NET Core authentication middleware configurable via the .NET Options pattern.
+2026-12-04T17:25:53.66Z,NHC.Storage.S3,1.0.0,NHC Engineering,S3-compatible object storage client and cached PKCS#12 certificate loader configurable via the .NET Options pattern.
+2026-12-04T17:26:40.05Z,Bitwarden.Server.Sdk.Resources.Caching.Abstractions,0.1.0,Bitwarden Inc.,"How a Bitwarden service-owned cache entry is stored and keyed, shared by its owner and its readers."
+2026-12-04T17:27:32.433Z,Musictopia2.Scoresheets.ChinazoLibrary,11.0.1,Scoresheets.ChinazoLibrary,Package Description
+2026-12-04T17:28:08.92Z,Musictopia2.Scoresheets.CoreLibrary,11.0.3,Scoresheets.CoreLibrary,Package Description
+2026-12-04T17:28:39.813Z,Musictopia2.Scoresheets.CousinsLibrary,11.0.1,Scoresheets.CousinsLibrary,Package Description
+2026-12-04T17:29:25.177Z,OPCFoundation.NetStandard.Opc.Ua.PackML.Client,2.0.3,OPC Foundation,Typed client APIs for OPC 30050 PackML.
+2026-12-04T17:29:28.23Z,OPCFoundation.NetStandard.Opc.Ua.PackML.Server,2.0.3,OPC Foundation,Provider-backed standalone and composable OPC 30050 PackML units.
+2026-12-04T17:38:25.117Z,OPCFoundation.NetStandard.Opc.Ua.Wot.Exporter,2.0.3,OPC Foundation,Convert OPC UA NodeSet2 files to W3C WoT Thing Models.
+2026-12-04T17:40:57.533Z,Basic.Tiger,0.1.2,jaredpar,Live Azure DevOps and Helix queries and actions for CI investigations.
+2026-12-04T17:43:09.78Z,Enrolamiento,0.1.0,Enrolamiento,"SDK oficial de la API de Enrolamiento para .NET: certificaciones ante el SII, CAF, certificados, empresas, portabilidad y respaldos, con errores tipados, reintentos según el contrato y verificación de webhooks."
+2026-12-04T18:06:01.033Z,KrapkaNet.EntityFramework.Migrations,0.0.40-PR006-15,Artem Dolya,Apply migrations and check schema readiness for a configured EF Core context.
+2026-12-04T18:06:02.057Z,KrapkaNet.Workers.Hosting,0.0.40-PR006-15,Artem Dolya,Host background workers with a readiness check and a dependency injection scope per delivery.
