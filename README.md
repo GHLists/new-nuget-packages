@@ -12,24 +12,25 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 04:20 UTC
+## Latest list — 2026-12-04 05:21 UTC
 
-New packages created between 2026-12-04 03:22 UTC and 2026-12-04 04:20 UTC.
+New packages created between 2026-12-04 04:20 UTC and 2026-12-04 05:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-04T04-20-25-945836Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-04T05-21-13-079436Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-04 03:24:03 | [Tetra3Sharp](https://www.nuget.org/packages/Tetra3Sharp) | 1.0.0 | Kyle Downs | An unofficial .NET port of tetra3rs 0.14.0, the tetra3 star-pattern plate solve… |
-| 2026-12-04 03:24:59 | [mcusign](https://www.nuget.org/packages/mcusign) | 1.0.2 | josesimoes | mcusign is a .NET version of the image signing part of MCUboot's Python imgtool… |
-| 2026-12-04 03:40:05 | [ppfd](https://www.nuget.org/packages/ppfd) | 0.1.6 | ppfd | Power Platform, but for developers who hate click-ops. Compiles ppfd projects i… |
-| 2026-12-04 03:43:31 | [bottlenoselabs.GameEngine](https://www.nuget.org/packages/bottlenoselabs.GameEngine) | 26.12.0 | bottlenoselabs | What games are made of, on top of bottlenoselabs.SDL: 3D models from .glb files… |
-| 2026-12-04 03:49:24 | [TikUltra](https://www.nuget.org/packages/TikUltra) | 1.0.0 | TikUltra | Official C# / .NET SDK for the TikUltra TikTok mobile API gateway. |
-| 2026-12-04 03:52:50 | [Net10Audit](https://www.nuget.org/packages/Net10Audit) | 0.1.0 | Trần Quang Minh | Scans a .NET solution and writes a Markdown report of what needs to change to m… |
-| 2026-12-04 03:55:32 | [Sc2Depot](https://www.nuget.org/packages/Sc2Depot) | 1.0.0 | ipax77 | Offline .NET 10 readers for StarCraft II Battle.net depot files. Supports S2GS… |
-| 2026-12-04 03:56:04 | [Sc2Depot.Cli](https://www.nuget.org/packages/Sc2Depot.Cli) | 1.0.0 | ipax77 | Offline command-line JSON export for StarCraft II S2GS game summaries and plain… |
-| 2026-12-04 04:00:41 | [BfTexSharp](https://www.nuget.org/packages/BfTexSharp) | 1.0.0 | Bladesaw Studios | DDS reading and writing, and BCn and ASTC decoding, for the textures in Nintend… |
-| 2026-12-04 04:01:09 | [TabGen.StringUtils](https://www.nuget.org/packages/TabGen.StringUtils) | 1.0.0 | shjuka | Small, dependency-free string extension methods (Truncate, IsBlank, ...). |
+| 2026-12-04 04:20:50 | [PureDb.SqlSugar](https://www.nuget.org/packages/PureDb.SqlSugar) | 1.1.0 | PureDb contributors | SqlSugar integration using native PureDb files with a per-client managed ADO.NE… |
+| 2026-12-04 04:22:04 | [Werecodent.CreateAndFake.Design](https://www.nuget.org/packages/Werecodent.CreateAndFake.Design) | 2.0.1 | Werecodent,CreateAndFake Cont… | Create & Fake is a test support library, developed by humans, that makes robust… |
+| 2026-12-04 04:22:04 | [Werecodent.CreateAndFake.MSTest.v3](https://www.nuget.org/packages/Werecodent.CreateAndFake.MSTest.v3) | 2.0.1 | Werecodent,CreateAndFake Cont… | Create & Fake is a test support library, developed by humans, that makes robust… |
+| 2026-12-04 04:22:04 | [Werecodent.CreateAndFake.MSTest.v4](https://www.nuget.org/packages/Werecodent.CreateAndFake.MSTest.v4) | 2.0.1 | Werecodent,CreateAndFake Cont… | Create & Fake is a test support library, developed by humans, that makes robust… |
+| 2026-12-04 04:22:05 | [Werecodent.CreateAndFake.NUnit.v3](https://www.nuget.org/packages/Werecodent.CreateAndFake.NUnit.v3) | 2.0.1 | Werecodent,CreateAndFake Cont… | Create & Fake is a test support library, developed by humans, that makes robust… |
+| 2026-12-04 04:22:05 | [Werecodent.CreateAndFake.Toolbox](https://www.nuget.org/packages/Werecodent.CreateAndFake.Toolbox) | 2.0.1 | Werecodent,CreateAndFake Cont… | Create & Fake is a test support library, developed by humans, that makes robust… |
+| 2026-12-04 04:22:05 | [Werecodent.CreateAndFake.xUnit.v2](https://www.nuget.org/packages/Werecodent.CreateAndFake.xUnit.v2) | 2.0.1 | Werecodent,CreateAndFake Cont… | Create & Fake is a test support library, developed by humans, that makes robust… |
+| 2026-12-04 04:22:07 | [Werecodent.CreateAndFake.xUnit.v3](https://www.nuget.org/packages/Werecodent.CreateAndFake.xUnit.v3) | 2.0.1 | Werecodent,CreateAndFake Cont… | Create & Fake is a test support library, developed by humans, that makes robust… |
+| 2026-12-04 04:46:07 | [Vane.Pack](https://www.nuget.org/packages/Vane.Pack) | 1.0.0 | qingsongwang | Vane.Pack：面向 .NET 10 的高性能二进制序列化库（反射 + 源生成双路径，微内核；基元标量读侧零分配，集合读侧按元素数一次性扩容）。 |
+| 2026-12-04 04:47:18 | [Vane.Pack.SourceGenerator](https://www.nuget.org/packages/Vane.Pack.SourceGenerator) | 1.0.0 | qingsongwang | Vane.Pack 的 Roslyn 源生成器：为 [Ordered] 契约类型在编译期直出读写代码（netstandard2.0 分析器）。 |
+| 2026-12-04 05:13:39 | [Findx.SkiaSharp](https://www.nuget.org/packages/Findx.SkiaSharp) | 11.1.2026.1204 | Findx | 图片处理（验证码、缩放、裁剪、压缩、二值化、旋转、翻转、添加图片、添加文字、水印、元数据读取），基于SkiaSharp实现 |
 
 ## Data source
 
