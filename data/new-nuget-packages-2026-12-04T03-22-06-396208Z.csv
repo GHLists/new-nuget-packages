@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2026-12-04T02:18:56.067Z,ZhileTime.Hope.AIAgentManagement.Installer,13.1.0,ZhileTime,HOPE modular application framework package: ZhileTime.Hope.AIAgentManagement.Installer.
+2026-12-04T02:21:26.413Z,ZhileTime.ClientSimulation.Installer,13.1.0,ZhileTime,HOPE modular application framework package: ZhileTime.ClientSimulation.Installer.
+2026-12-04T02:36:59.727Z,Universal.Operative.Sdk.Twilio,1.0.0,Andrew Ong,"General Twilio REST API tool for Universal.Operative.Sdk, using host-managed credentials and the standalone Twilio client."
+2026-12-04T02:40:54.097Z,Sanv.NET.Core,1.0.0,SanvTech,Sanv.NET 框架核心库，包含系统管理、认证授权、缓存、日志、文件、作业调度等基础能力。
+2026-12-04T02:41:10.33Z,DZen.MLDsa,1.0.0,Joe Dluzen,Managed implementation of FIPS 204 ML-DSA signatures with scalar and optional x86 SIMD polynomial arithmetic.
+2026-12-04T02:53:14.61Z,Neodraft.Sdk,0.1.0,Neodraft-Dev,Public API for building Neodraft Doodles (libraries) and Buckrams (plugins).
+2026-12-04T02:58:42.907Z,DotNetDesk.Core,1.0.0,DotNetDesk contributors,"Managed RDP and VNC client stack for .NET 10. Bouncy Castle TLS, SimdSkia pixel processing, clipboard, file transfer, and audio playback data."
+2026-12-04T02:59:13.647Z,Core.CAT240,6.12.4,XXXSS,Core.CAT240 Asterix-Cat240 协议解析类库
+2026-12-04T03:15:08.7Z,bottlenoselabs.Assetyard.Models3D.Blender,26.12.0,bottlenoselabs,"Describe 3D models in C#: meshes, materials, skeletons, animations and Blender's modifiers. Assetyard (bottlenoselabs.Assetyard) runs the script and cooks the model to a .glb file with Blender."
+2026-12-04T03:15:13.85Z,bottlenoselabs.Sdk.Library,26.12.0,bottlenoselabs,"The MSBuild SDK for C# libraries at Bottlenose Labs, checked to work in apps compiled with NativeAOT. Wraps Microsoft.NET.Sdk."

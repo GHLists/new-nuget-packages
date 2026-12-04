@@ -12,31 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 02:18 UTC
+## Latest list — 2026-12-04 03:22 UTC
 
-New packages created between 2026-12-04 01:29 UTC and 2026-12-04 02:18 UTC.
+New packages created between 2026-12-04 02:18 UTC and 2026-12-04 03:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-04T02-18-52-453118Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-04T03-22-06-396208Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-04 01:29:20 | [NuGetFunctionalTest_9764d0f4ee72437fb17d447ba493c599](https://www.nuget.org/packages/NuGetFunctionalTest_9764d0f4ee72437fb17d447ba493c599) | 1.0.0 | cloudtest | This is a test package created by the NuGet team. |
-| 2026-12-04 01:29:31 | [NuGetFunctionalTest_16e5207be6724394bd960c99a691193d](https://www.nuget.org/packages/NuGetFunctionalTest_16e5207be6724394bd960c99a691193d) | 1.0.0 | cloudtest | This is a test package created by the NuGet team. |
-| 2026-12-04 01:29:46 | [NuGetFunctionalTest_a88e7272fa3e4f73ba4137f4f3701b1e](https://www.nuget.org/packages/NuGetFunctionalTest_a88e7272fa3e4f73ba4137f4f3701b1e) | 1.0.0 | cloudtest | This is a test package created by the NuGet team. |
-| 2026-12-04 01:29:57 | [NuGetFunctionalTest_8a88a44720ac4a1c9ea674816da5b0c1](https://www.nuget.org/packages/NuGetFunctionalTest_8a88a44720ac4a1c9ea674816da5b0c1) | 2.0.0 | cloudtest | This is a test package created by the NuGet team. |
-| 2026-12-04 01:33:28 | [ClientVersionTooLowf037ba12191c487c98ffdf095a0b42d2](https://www.nuget.org/packages/ClientVersionTooLowf037ba12191c487c98ffdf095a0b42d2) | 1.0.0 | cloudtest | This is a test package created by the NuGet team. |
-| 2026-12-04 01:33:30 | [ClientVersionTooLow4e56eb882a62471493aeef857a0ee5d3](https://www.nuget.org/packages/ClientVersionTooLow4e56eb882a62471493aeef857a0ee5d3) | 1.0.0 | cloudtest | This is a test package created by the NuGet team. |
-| 2026-12-04 01:33:35 | [GetUpdates1199RegressionTest.fce344b044ff4c91be5c9b3199139d4b](https://www.nuget.org/packages/GetUpdates1199RegressionTest.fce344b044ff4c91be5c9b3199139d4b) | 6393191.448113.92408 | cloudtest | This is a test package created by the NuGet team. |
-| 2026-12-04 01:35:54 | [NuGetFunctionalTest_61de4d32adfc4fc781d42681553a3ed9](https://www.nuget.org/packages/NuGetFunctionalTest_61de4d32adfc4fc781d42681553a3ed9) | 1.0.0-v639319451865… | cloudtest | This is a test package created by the NuGet team. |
-| 2026-12-04 01:38:29 | [NuGetFunctionalTest_36b779136e4a444fbdface66a2ec4c88](https://www.nuget.org/packages/NuGetFunctionalTest_36b779136e4a444fbdface66a2ec4c88) | 1.0.0-v639319453955… | cloudtest | This is a test package created by the NuGet team. |
-| 2026-12-04 01:42:40 | [Lexicom.Logging.For.Maui](https://www.nuget.org/packages/Lexicom.Logging.For.Maui) | 11.0.6 | Alex Stroot | Adds MAUI support to the Lexicom.Logging package. |
-| 2026-12-04 01:42:42 | [Lexicom.Maui.Amenities](https://www.nuget.org/packages/Lexicom.Maui.Amenities) | 11.0.6 | Alex Stroot | Adds convenient but optional features for any MAUI application project. |
-| 2026-12-04 01:42:42 | [Lexicom.Maui.Amenities.Abstractions](https://www.nuget.org/packages/Lexicom.Maui.Amenities.Abstractions) | 11.0.6 | Alex Stroot | Provides the abstractions for the Lexicom.Maui.Amenities package. |
-| 2026-12-04 01:47:17 | [Pulsant.Api](https://www.nuget.org/packages/Pulsant.Api) | 2.0.8 | Panoramic Data Limited | A typed, modern .NET client for the Pulsant Customer API (portal.pulsant.com/ap… |
-| 2026-12-04 01:49:19 | [AnimeJaNaiSharp](https://www.nuget.org/packages/AnimeJaNaiSharp) | 1.0.0 | sdcb | Pure C# 2x anime image super-resolution (AnimeJaNai HD V3 Compact / Real-ESRGAN… |
-| 2026-12-04 01:52:40 | [WarlockCode.WarToolsAI](https://www.nuget.org/packages/WarlockCode.WarToolsAI) | 0.1.2 | WarlockCode | Modular, Default-Off tool runtime and MCP server for AI agents. |
-| 2026-12-04 01:53:05 | [abf983a28fde4a7db9d03f79672298f6PackageWithDotCsNames.Cs](https://www.nuget.org/packages/abf983a28fde4a7db9d03f79672298f6PackageWithDotCsNames.Cs) | 1.0.0 | cloudtest | This is a test package created by the NuGet team. |
-| 2026-12-04 01:53:49 | [BFC.Bonsai.UVC](https://www.nuget.org/packages/BFC.Bonsai.UVC) | 0.1.0 | Bruno F. Cruz | Bonsai library for USB (UVC) cameras selected by USB serial number, with an ImG… |
+| 2026-12-04 02:18:56 | [ZhileTime.Hope.AIAgentManagement.Installer](https://www.nuget.org/packages/ZhileTime.Hope.AIAgentManagement.Installer) | 13.1.0 | ZhileTime | HOPE modular application framework package: ZhileTime.Hope.AIAgentManagement.In… |
+| 2026-12-04 02:21:26 | [ZhileTime.ClientSimulation.Installer](https://www.nuget.org/packages/ZhileTime.ClientSimulation.Installer) | 13.1.0 | ZhileTime | HOPE modular application framework package: ZhileTime.ClientSimulation.Installe… |
+| 2026-12-04 02:36:59 | [Universal.Operative.Sdk.Twilio](https://www.nuget.org/packages/Universal.Operative.Sdk.Twilio) | 1.0.0 | Andrew Ong | General Twilio REST API tool for Universal.Operative.Sdk, using host-managed cr… |
+| 2026-12-04 02:40:54 | [Sanv.NET.Core](https://www.nuget.org/packages/Sanv.NET.Core) | 1.0.0 | SanvTech | Sanv.NET 框架核心库，包含系统管理、认证授权、缓存、日志、文件、作业调度等基础能力。 |
+| 2026-12-04 02:41:10 | [DZen.MLDsa](https://www.nuget.org/packages/DZen.MLDsa) | 1.0.0 | Joe Dluzen | Managed implementation of FIPS 204 ML-DSA signatures with scalar and optional x… |
+| 2026-12-04 02:53:14 | [Neodraft.Sdk](https://www.nuget.org/packages/Neodraft.Sdk) | 0.1.0 | Neodraft-Dev | Public API for building Neodraft Doodles (libraries) and Buckrams (plugins). |
+| 2026-12-04 02:58:42 | [DotNetDesk.Core](https://www.nuget.org/packages/DotNetDesk.Core) | 1.0.0 | DotNetDesk contributors | Managed RDP and VNC client stack for .NET 10. Bouncy Castle TLS, SimdSkia pixel… |
+| 2026-12-04 02:59:13 | [Core.CAT240](https://www.nuget.org/packages/Core.CAT240) | 6.12.4 | XXXSS | Core.CAT240 Asterix-Cat240 协议解析类库 |
+| 2026-12-04 03:15:08 | [bottlenoselabs.Assetyard.Models3D.Blender](https://www.nuget.org/packages/bottlenoselabs.Assetyard.Models3D.Blender) | 26.12.0 | bottlenoselabs | Describe 3D models in C#: meshes, materials, skeletons, animations and Blender'… |
+| 2026-12-04 03:15:13 | [bottlenoselabs.Sdk.Library](https://www.nuget.org/packages/bottlenoselabs.Sdk.Library) | 26.12.0 | bottlenoselabs | The MSBuild SDK for C# libraries at Bottlenose Labs, checked to work in apps co… |
 
 ## Data source
 
