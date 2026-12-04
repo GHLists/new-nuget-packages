@@ -1,0 +1,17 @@
+created_at,package,version,authors,description
+2026-12-04T20:24:52.57Z,Benday.Presentation.Core,3.0.0,benday,"The UI-framework-neutral core of the Benday.Presentation MVVM toolkit: ViewModelField for form binding, SelectableCollectionViewModel for lists with selection tracking, MessagingViewModelBase and IMessageManager for ViewModel-driven dialogs, and exception-handling relay commands. Use it directly fr…"
+2026-12-04T20:24:53.94Z,Benday.Presentation.Wpf,3.0.0,benday,"MVVM toolkit for WPF: TextboxField, TextEditorField, ComboboxField, ListboxField and LabelField controls that bind to a whole ViewModelField or list view model with one binding, plus value converters, styles and a MessageBox-based IMessageManager. Built on Benday.Presentation.Core, the same view mo…"
+2026-12-04T20:27:15.207Z,ConsoleMonster.Commands,3.2.0,Przemyslaw Klys,"Command-line parsing for ConsoleMonster tools: commands, typed options and arguments, help drawn with ConsoleMonster, consistent errors and exit codes. No dependencies beyond ConsoleMonster; works with trimming and native AOT."
+2026-12-04T20:29:51.233Z,DeviceDescriptor.CanOpen,4.6.0,DeviceDescriptor.CanOpen,"CANopen Electronic Data Sheet (EDS / DCF, CiA 306) descriptor for OneDevice."
+2026-12-04T20:39:58.537Z,MWTech.Dotnet.DataImportExport,0.1.0,MWTech,"Bounded typed CSV and XLSX import/export, row validation and safe literal spreadsheet text using CsvHelper and the official Open XML SDK."
+2026-12-04T20:40:05.163Z,OneDevice.Master.CanOpen,3.2.0,OneDevice.Master.CanOpen,"CANopen master for OneDevice: SDO, NMT, heartbeat, EMCY and TPDOs over an Ixxat CAN adapter. The selected channel is the node-ID."
+2026-12-04T20:40:19.747Z,Labelwright,1.0.0,Labelwright,Zero-dependency ZPL to PNG renderer.
+2026-12-04T20:40:20.553Z,Labelwright.Cli,1.0.0,Labelwright.Cli,Command line ZPL to PNG renderer built on Labelwright.
+2026-12-04T20:41:50.11Z,MWTech.Dotnet.FileStorage,0.1.0,MWTech,Provider-neutral streaming file contract with an operator-owned local filesystem implementation.
+2026-12-04T20:42:25.41Z,MWTech.Dotnet.Idempotency,0.1.0,MWTech,Bounded atomic process-local request claims and response snapshots; not distributed or durable idempotency.
+2026-12-04T20:43:33.14Z,MWTech.Dotnet.FileStorage.AzureBlob,0.1.0,MWTech,Optional streaming Azure Blob FileStorage provider with explicit client ownership and conditional writes.
+2026-12-04T20:44:02.377Z,MWTech.Dotnet.Idempotency.EntityFrameworkCore,0.1.0,MWTech,"Optional SQL Server EF Core idempotency claims with caller-owned transactions, bounded response replay and explicit retention."
+2026-12-04T20:50:06.873Z,ServerSMTP,0.1.0,THINK AI SRL,"Official .NET 8+ SDK for ServerSMTP.ro (Transactional Email, Batch, Scheduled & SMS)"
+2026-12-04T21:04:38Z,nNIS,0.1.0,Sebastiano Pallaro,".NET 6/8/10 and .NET Framework 4.6.2/4.7.2 library that reads the NIS (Numero Identificativo Servizi, EF.ID_Servizi) of the Italian electronic identity card (CIE 3.0) with PC/SC readers, contactless or contact, without the PIN. Native AOT compatible on .NET 8 and 10."
+2026-12-04T21:05:39.04Z,Devolutions.Pinget.Publisher,0.15.0,Devolutions,Native WinGet v2 preindexed source publisher for Pinget.
+2026-12-04T21:08:05.693Z,Relate.Net,1.5.0,Peter Villadsen,".NET client for Relate, the embedded property-graph database, over its typed C ABI. Adapted from Peter Villadsen’s Relate.Net client."

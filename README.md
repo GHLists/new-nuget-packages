@@ -12,29 +12,30 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 20:19 UTC
+## Latest list — 2026-12-04 21:19 UTC
 
-New packages created between 2026-12-04 19:21 UTC and 2026-12-04 20:19 UTC.
+New packages created between 2026-12-04 20:19 UTC and 2026-12-04 21:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-04T20-19-48-218157Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-04T21-19-01-325203Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-04 19:25:51 | [StarlingBalancer](https://www.nuget.org/packages/StarlingBalancer) | 1.0.0 | Elysium Coding | Infrastructure-agnostic selection engine for .NET workloads. |
-| 2026-12-04 19:26:06 | [StarlingBalancer.CrowCast](https://www.nuget.org/packages/StarlingBalancer.CrowCast) | 1.0.0 | Elysium Coding | CrowCast invalidation adapters for dynamic Starling candidate sets. |
-| 2026-12-04 19:26:21 | [StarlingBalancer.DependencyInjection](https://www.nuget.org/packages/StarlingBalancer.DependencyInjection) | 1.0.0 | Elysium Coding | Microsoft.Extensions.DependencyInjection integration for Starling profiles and… |
-| 2026-12-04 19:26:35 | [StarlingBalancer.PangoLease](https://www.nuget.org/packages/StarlingBalancer.PangoLease) | 1.0.0 | Elysium Coding | Distributed candidate-capacity reservations for Starling through PangoLease. |
-| 2026-12-04 19:26:48 | [StarlingBalancer.Redis](https://www.nuget.org/packages/StarlingBalancer.Redis) | 1.0.0 | Elysium Coding | Redis-backed distributed selection state for Starling. |
-| 2026-12-04 19:27:01 | [StarlingBalancer.Retries](https://www.nuget.org/packages/StarlingBalancer.Retries) | 1.0.0 | Elysium Coding | Durable, profile-scoped retry orchestration for Starling workloads. |
-| 2026-12-04 19:27:13 | [StarlingBalancer.Retries.CrowCast](https://www.nuget.org/packages/StarlingBalancer.Retries.CrowCast) | 1.0.0 | Elysium Coding | CrowCast wake notifications for distributed Starling retry workers. |
-| 2026-12-04 19:27:28 | [StarlingBalancer.Retries.PangoLease](https://www.nuget.org/packages/StarlingBalancer.Retries.PangoLease) | 1.0.0 | Elysium Coding | PangoLease-backed capacity reservations for Starling retry execution. |
-| 2026-12-04 19:27:41 | [StarlingBalancer.Retries.Redis](https://www.nuget.org/packages/StarlingBalancer.Retries.Redis) | 1.0.0 | Elysium Coding | Redis-backed durable retry storage for Starling. |
-| 2026-12-04 19:56:05 | [Mansio.Providers.S3](https://www.nuget.org/packages/Mansio.Providers.S3) | 0.2.0-preview | Mansio contributors | Amazon S3, Cloudflare R2, and MinIO storage provider for Mansio. |
-| 2026-12-04 19:56:09 | [Mansio.Providers.Local](https://www.nuget.org/packages/Mansio.Providers.Local) | 0.2.0-preview | Mansio contributors | Local filesystem storage provider for Mansio. |
-| 2026-12-04 19:56:12 | [Mansio.Endpoints](https://www.nuget.org/packages/Mansio.Endpoints) | 0.2.0-preview | Mansio contributors | ASP.NET Core Minimal API streaming endpoints for Mansio. |
-| 2026-12-04 19:56:16 | [Mansio.Core](https://www.nuget.org/packages/Mansio.Core) | 0.2.0-preview | Mansio contributors | Mansio core: storage pipeline, abstractions, services and in-memory provider. |
-| 2026-12-04 19:56:20 | [Mansio.Metadata.EntityFrameworkCore](https://www.nuget.org/packages/Mansio.Metadata.EntityFrameworkCore) | 0.2.0-preview | Mansio contributors | Entity Framework Core metadata persistence and audit store for Mansio. |
-| 2026-12-04 19:59:26 | [AWSSDK.PartnerCentralAnalytics](https://www.nuget.org/packages/AWSSDK.PartnerCentralAnalytics) | 4.1.0 | Amazon Web Services | The Amazon Web Services SDK for .NET - Partner Central Analytics API |
+| 2026-12-04 20:24:52 | [Benday.Presentation.Core](https://www.nuget.org/packages/Benday.Presentation.Core) | 3.0.0 | benday | The UI-framework-neutral core of the Benday.Presentation MVVM toolkit: ViewMode… |
+| 2026-12-04 20:24:53 | [Benday.Presentation.Wpf](https://www.nuget.org/packages/Benday.Presentation.Wpf) | 3.0.0 | benday | MVVM toolkit for WPF: TextboxField, TextEditorField, ComboboxField, ListboxFiel… |
+| 2026-12-04 20:27:15 | [ConsoleMonster.Commands](https://www.nuget.org/packages/ConsoleMonster.Commands) | 3.2.0 | Przemyslaw Klys | Command-line parsing for ConsoleMonster tools: commands, typed options and argu… |
+| 2026-12-04 20:29:51 | [DeviceDescriptor.CanOpen](https://www.nuget.org/packages/DeviceDescriptor.CanOpen) | 4.6.0 | DeviceDescriptor.CanOpen | CANopen Electronic Data Sheet (EDS / DCF, CiA 306) descriptor for OneDevice. |
+| 2026-12-04 20:39:58 | [MWTech.Dotnet.DataImportExport](https://www.nuget.org/packages/MWTech.Dotnet.DataImportExport) | 0.1.0 | MWTech | Bounded typed CSV and XLSX import/export, row validation and safe literal sprea… |
+| 2026-12-04 20:40:05 | [OneDevice.Master.CanOpen](https://www.nuget.org/packages/OneDevice.Master.CanOpen) | 3.2.0 | OneDevice.Master.CanOpen | CANopen master for OneDevice: SDO, NMT, heartbeat, EMCY and TPDOs over an Ixxat… |
+| 2026-12-04 20:40:19 | [Labelwright](https://www.nuget.org/packages/Labelwright) | 1.0.0 | Labelwright | Zero-dependency ZPL to PNG renderer. |
+| 2026-12-04 20:40:20 | [Labelwright.Cli](https://www.nuget.org/packages/Labelwright.Cli) | 1.0.0 | Labelwright.Cli | Command line ZPL to PNG renderer built on Labelwright. |
+| 2026-12-04 20:41:50 | [MWTech.Dotnet.FileStorage](https://www.nuget.org/packages/MWTech.Dotnet.FileStorage) | 0.1.0 | MWTech | Provider-neutral streaming file contract with an operator-owned local filesyste… |
+| 2026-12-04 20:42:25 | [MWTech.Dotnet.Idempotency](https://www.nuget.org/packages/MWTech.Dotnet.Idempotency) | 0.1.0 | MWTech | Bounded atomic process-local request claims and response snapshots; not distrib… |
+| 2026-12-04 20:43:33 | [MWTech.Dotnet.FileStorage.AzureBlob](https://www.nuget.org/packages/MWTech.Dotnet.FileStorage.AzureBlob) | 0.1.0 | MWTech | Optional streaming Azure Blob FileStorage provider with explicit client ownersh… |
+| 2026-12-04 20:44:02 | [MWTech.Dotnet.Idempotency.EntityFrameworkCore](https://www.nuget.org/packages/MWTech.Dotnet.Idempotency.EntityFrameworkCore) | 0.1.0 | MWTech | Optional SQL Server EF Core idempotency claims with caller-owned transactions,… |
+| 2026-12-04 20:50:06 | [ServerSMTP](https://www.nuget.org/packages/ServerSMTP) | 0.1.0 | THINK AI SRL | Official .NET 8+ SDK for ServerSMTP.ro (Transactional Email, Batch, Scheduled &… |
+| 2026-12-04 21:04:38 | [nNIS](https://www.nuget.org/packages/nNIS) | 0.1.0 | Sebastiano Pallaro | .NET 6/8/10 and .NET Framework 4.6.2/4.7.2 library that reads the NIS (Numero I… |
+| 2026-12-04 21:05:39 | [Devolutions.Pinget.Publisher](https://www.nuget.org/packages/Devolutions.Pinget.Publisher) | 0.15.0 | Devolutions | Native WinGet v2 preindexed source publisher for Pinget. |
+| 2026-12-04 21:08:05 | [Relate.Net](https://www.nuget.org/packages/Relate.Net) | 1.5.0 | Peter Villadsen | .NET client for Relate, the embedded property-graph database, over its typed C… |
 
 ## Data source
 
