@@ -1,0 +1,17 @@
+created_at,package,version,authors,description
+2026-12-04T08:33:01.803Z,Nobita.Extensions.Logging.MySql,4.1.0,Nobita,Package Description
+2026-12-04T08:43:19.403Z,MicroUnit,0.1.0,hsnmtw,"A small, fast unit testing framework for .NET: tests listed by name (no reflection), a 15 s limit per test, runs in several processes."
+2026-12-04T08:47:41.21Z,Ansight.Tools.Avalonia,1.11.1,Ansight AI,"Avalonia logical and visual tree, interaction, property, layout and rendering inspection tools for Ansight."
+2026-12-04T08:47:44.39Z,Ansight.Avalonia,1.11.1,Ansight AI,"Ansight runtime, remote tools, logical and visual tree capture, and rendering inspection for Avalonia applications."
+2026-12-04T08:48:46.997Z,ActualLab.Fusion.Mesh,16.1.30,"Actual Chat, Inc.","Mesh membership, sharding and RPC routing abstractions for ActualLab.Fusion: node- and shard-based routing with rerouting on membership and ownership changes."
+2026-12-04T09:05:08.853Z,DotFoundry.Sdk,0.1.0,DotFoundry contributors,"Lo único que referencia una extensión: atributos, clases base y contratos del framework."
+2026-12-04T09:05:13.853Z,DotFoundry.Metadata,0.1.0,DotFoundry contributors,Compila los atributos de los ensamblados en un MetadataModel inmutable y valida ids y objetos.
+2026-12-04T09:05:16.653Z,DotFoundry.Data,0.1.0,DotFoundry contributors,"EF Core sobre PostgreSQL: modelo dinámico desde los metadatos, sincronización de esquema y ganchos de entidad."
+2026-12-04T09:05:17.97Z,DotFoundry.ControlPlane,0.1.0,DotFoundry contributors,"Las tablas del plano de control de la plataforma: clientes y sus entornos (Production o Sandbox). Viven en la base de datos de control, no en la de cada entorno."
+2026-12-04T09:05:26.813Z,DotFoundry.Runtime,0.1.0,DotFoundry contributors,"El runtime de la plataforma: registro de la plataforma, sesión, herramientas de sistema sobre entidades y Hangfire."
+2026-12-04T09:05:33.2Z,DotFoundry.Security,0.1.0,DotFoundry contributors,"Autenticación propia (Identity sobre PostgreSQL), servidor de tokens OpenIddict (clientes M2M y código con PKCE) y permisos RBAC por conjuntos de permisos."
+2026-12-04T09:05:36.507Z,DotFoundry.Testing,0.1.0,DotFoundry contributors,"Kit de pruebas para extensiones de DotFoundry: entorno con PostgreSQL desechable, sesiones con usuario y permisos, TestPage para fichas y listas, y comprobaciones de modelo y paquete."
+2026-12-04T09:05:43.53Z,DotFoundry.Templates,0.1.0,DotFoundry contributors,"Plantilla de proyecto de extensión de DotFoundry: una tabla, su lista y su ficha, listo para dotnet pack."
+2026-12-04T09:05:52.67Z,DotFoundry.Tool,0.1.0,DotFoundry contributors,Herramienta del SDK: asistente que crea una extensión de DotFoundry preguntando sus datos (dotnet dotfoundry new).
+2026-12-04T09:06:01.873Z,DotFoundry.Translations,0.1.0,DotFoundry contributors,Herramienta del SDK: genera y comprueba los ficheros de traducción (Translations/{nombre}.{idioma}.json) de una extensión.
+2026-12-04T09:12:58.16Z,JamsrPay,0.1.0,JamsrPay,Official zero-dependency .NET SDK for the JamsrPay cryptocurrency payment gateway.

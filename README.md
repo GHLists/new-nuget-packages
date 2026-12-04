@@ -12,31 +12,30 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 08:19 UTC
+## Latest list — 2026-12-04 09:21 UTC
 
-New packages created between 2026-12-04 07:19 UTC and 2026-12-04 08:19 UTC.
+New packages created between 2026-12-04 08:19 UTC and 2026-12-04 09:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-04T08-19-09-698743Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-04T09-21-35-865895Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-04 07:26:12 | [ND.FW.QueueManagement.Core](https://www.nuget.org/packages/ND.FW.QueueManagement.Core) | 2.0.1 | Novacis Digital | Provider-agnostic message publish/consume abstraction for Novacis Digital servi… |
-| 2026-12-04 07:33:30 | [Strictly.CQRS.FluentValidation](https://www.nuget.org/packages/Strictly.CQRS.FluentValidation) | 0.1.0-preview | tinhn90 | FluentValidation pipeline behavior for Strictly.CQRS: validates every command a… |
-| 2026-12-04 07:33:33 | [Strictly.CQRS.Abstractions](https://www.nuget.org/packages/Strictly.CQRS.Abstractions) | 0.1.0-preview | tinhn90 | Contracts for Strictly.CQRS: commands, queries, handlers, notifications and pip… |
-| 2026-12-04 07:33:37 | [Strictly.CQRS](https://www.nuget.org/packages/Strictly.CQRS) | 0.1.0-preview | tinhn90 | A small, fast CQRS mediator for .NET with a MediatR-like API: commands, queries… |
-| 2026-12-04 07:35:20 | [StoreBilling.GooglePlay](https://www.nuget.org/packages/StoreBilling.GooglePlay) | 0.1.0 | StoreBilling contributors | Google Play support: subscriptionsv2, one-time purchases and Real-time Develope… |
-| 2026-12-04 07:35:21 | [StoreBilling](https://www.nuget.org/packages/StoreBilling) | 0.1.0 | StoreBilling contributors | Store-neutral subscription model and abstractions. |
-| 2026-12-04 07:35:22 | [StoreBilling.AppStore](https://www.nuget.org/packages/StoreBilling.AppStore) | 0.1.0 | StoreBilling contributors | App Store support: signed data verification, App Store Server API, Server Notif… |
-| 2026-12-04 07:41:33 | [MonixOne.FFlag](https://www.nuget.org/packages/MonixOne.FFlag) | 0.1.0 | MonixOne | Deliver validated remote configuration to ASP.NET Core and .NET Worker services… |
-| 2026-12-04 07:42:11 | [AnimeJaNaiSharp.HDV3Compact](https://www.nuget.org/packages/AnimeJaNaiSharp.HDV3Compact) | 2.0.1 | sdcb | Embedded 2x_AnimeJaNai_HD_V3_Compact.onnx (2.4 MB) for AnimeJaNaiSharp.Core: HD… |
-| 2026-12-04 07:42:22 | [AnimeJaNaiSharp.HDV3Sharp1Compact](https://www.nuget.org/packages/AnimeJaNaiSharp.HDV3Sharp1Compact) | 2.0.1 | sdcb | Embedded 2x_AnimeJaNai_HD_V3Sharp1_Compact.onnx (2.4 MB) for AnimeJaNaiSharp.Co… |
-| 2026-12-04 07:42:30 | [AnimeJaNaiSharp.Core](https://www.nuget.org/packages/AnimeJaNaiSharp.Core) | 2.0.1 | sdcb | Package Description |
-| 2026-12-04 07:42:39 | [AnimeJaNaiSharp.HDV3Sharp1UltraCompact](https://www.nuget.org/packages/AnimeJaNaiSharp.HDV3Sharp1UltraCompact) | 2.0.1 | sdcb | Embedded 2x_AnimeJaNai_HD_V3Sharp1_UltraCompact.onnx (1.2 MB) for AnimeJaNaiSha… |
-| 2026-12-04 07:42:47 | [AnimeJaNaiSharp.HDV3UltraCompact](https://www.nuget.org/packages/AnimeJaNaiSharp.HDV3UltraCompact) | 2.0.1 | sdcb | Embedded 2x_AnimeJaNai_HD_V3_UltraCompact.onnx (1.2 MB) for AnimeJaNaiSharp.Cor… |
-| 2026-12-04 07:42:51 | [AnimeJaNaiSharp.SDV1Beta34Compact](https://www.nuget.org/packages/AnimeJaNaiSharp.SDV1Beta34Compact) | 2.0.1 | sdcb | Embedded 2x_AnimeJaNai_SD_V1beta34_Compact.onnx (2.4 MB) for AnimeJaNaiSharp.Co… |
-| 2026-12-04 07:42:52 | [AnimeJaNaiSharp.HDV3Sharp1SuperUltraCompact](https://www.nuget.org/packages/AnimeJaNaiSharp.HDV3Sharp1SuperUltraCompact) | 2.0.1 | sdcb | Embedded 2x_AnimeJaNai_HD_V3Sharp1_SuperUltraCompact.onnx (185 KB) for AnimeJaN… |
-| 2026-12-04 07:42:53 | [AnimeJaNaiSharp.HDV3SuperUltraCompact](https://www.nuget.org/packages/AnimeJaNaiSharp.HDV3SuperUltraCompact) | 2.0.1 | sdcb | Embedded 2x_AnimeJaNai_HD_V3_SuperUltraCompact.onnx (185 KB) for AnimeJaNaiShar… |
-| 2026-12-04 07:57:04 | [FastCs](https://www.nuget.org/packages/FastCs) | 1.0.0 | TurtleBoiLoni | Shorter types and helper functions to help u speedrun like a C#-Demon |
+| 2026-12-04 08:33:01 | [Nobita.Extensions.Logging.MySql](https://www.nuget.org/packages/Nobita.Extensions.Logging.MySql) | 4.1.0 | Nobita | Package Description |
+| 2026-12-04 08:43:19 | [MicroUnit](https://www.nuget.org/packages/MicroUnit) | 0.1.0 | hsnmtw | A small, fast unit testing framework for .NET: tests listed by name (no reflect… |
+| 2026-12-04 08:47:41 | [Ansight.Tools.Avalonia](https://www.nuget.org/packages/Ansight.Tools.Avalonia) | 1.11.1 | Ansight AI | Avalonia logical and visual tree, interaction, property, layout and rendering i… |
+| 2026-12-04 08:47:44 | [Ansight.Avalonia](https://www.nuget.org/packages/Ansight.Avalonia) | 1.11.1 | Ansight AI | Ansight runtime, remote tools, logical and visual tree capture, and rendering i… |
+| 2026-12-04 08:48:46 | [ActualLab.Fusion.Mesh](https://www.nuget.org/packages/ActualLab.Fusion.Mesh) | 16.1.30 | Actual Chat, Inc. | Mesh membership, sharding and RPC routing abstractions for ActualLab.Fusion: no… |
+| 2026-12-04 09:05:08 | [DotFoundry.Sdk](https://www.nuget.org/packages/DotFoundry.Sdk) | 0.1.0 | DotFoundry contributors | Lo único que referencia una extensión: atributos, clases base y contratos del f… |
+| 2026-12-04 09:05:13 | [DotFoundry.Metadata](https://www.nuget.org/packages/DotFoundry.Metadata) | 0.1.0 | DotFoundry contributors | Compila los atributos de los ensamblados en un MetadataModel inmutable y valida… |
+| 2026-12-04 09:05:16 | [DotFoundry.Data](https://www.nuget.org/packages/DotFoundry.Data) | 0.1.0 | DotFoundry contributors | EF Core sobre PostgreSQL: modelo dinámico desde los metadatos, sincronización d… |
+| 2026-12-04 09:05:17 | [DotFoundry.ControlPlane](https://www.nuget.org/packages/DotFoundry.ControlPlane) | 0.1.0 | DotFoundry contributors | Las tablas del plano de control de la plataforma: clientes y sus entornos (Prod… |
+| 2026-12-04 09:05:26 | [DotFoundry.Runtime](https://www.nuget.org/packages/DotFoundry.Runtime) | 0.1.0 | DotFoundry contributors | El runtime de la plataforma: registro de la plataforma, sesión, herramientas de… |
+| 2026-12-04 09:05:33 | [DotFoundry.Security](https://www.nuget.org/packages/DotFoundry.Security) | 0.1.0 | DotFoundry contributors | Autenticación propia (Identity sobre PostgreSQL), servidor de tokens OpenIddict… |
+| 2026-12-04 09:05:36 | [DotFoundry.Testing](https://www.nuget.org/packages/DotFoundry.Testing) | 0.1.0 | DotFoundry contributors | Kit de pruebas para extensiones de DotFoundry: entorno con PostgreSQL desechabl… |
+| 2026-12-04 09:05:43 | [DotFoundry.Templates](https://www.nuget.org/packages/DotFoundry.Templates) | 0.1.0 | DotFoundry contributors | Plantilla de proyecto de extensión de DotFoundry: una tabla, su lista y su fich… |
+| 2026-12-04 09:05:52 | [DotFoundry.Tool](https://www.nuget.org/packages/DotFoundry.Tool) | 0.1.0 | DotFoundry contributors | Herramienta del SDK: asistente que crea una extensión de DotFoundry preguntando… |
+| 2026-12-04 09:06:01 | [DotFoundry.Translations](https://www.nuget.org/packages/DotFoundry.Translations) | 0.1.0 | DotFoundry contributors | Herramienta del SDK: genera y comprueba los ficheros de traducción (Translation… |
+| 2026-12-04 09:12:58 | [JamsrPay](https://www.nuget.org/packages/JamsrPay) | 0.1.0 | JamsrPay | Official zero-dependency .NET SDK for the JamsrPay cryptocurrency payment gatew… |
 
 ## Data source
 
