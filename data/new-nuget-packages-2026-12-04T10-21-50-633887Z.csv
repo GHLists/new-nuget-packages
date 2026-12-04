@@ -1,0 +1,9 @@
+created_at,package,version,authors,description
+2026-12-04T09:29:08.237Z,RudderStack.AI.OpenAI,0.17.0,RudderStack,RudderStack AI events for the OpenAI .NET client: a pipeline policy that tracks Chat Completions and Responses calls.
+2026-12-04T09:29:09.103Z,RudderStack.AI,0.17.0,RudderStack,"RudderStack AI events for .NET: interactions, tasks, tracking helpers and privacy controls."
+2026-12-04T09:29:09.687Z,RudderStack.AI.Extensions.AI,0.17.0,RudderStack,RudderStack AI events for Microsoft.Extensions.AI: IChatClient middleware that reports every model call.
+2026-12-04T09:32:18.947Z,Hcoona.Extensions.Logging.Xunit.V3,1.0.0,Shuai Zhang,xUnit v3 integration for Microsoft.Extensions.Logging. Provides a logger provider and AddXunit registration that forward log messages to Xunit.ITestOutputHelper.
+2026-12-04T09:34:47.917Z,AppInstaller,0.1.7.3,FIRST Tech Challenge,Provides a means of quickly and reliably putting various Android apps on Android devices
+2026-12-04T09:45:27.327Z,Mohramzi.Bootstrap.WinForms,1.0.0,mohramzi,"Modern Bootstrap-styled UI control library for .NET Windows Forms applications, featuring Light/Dark theme management, custom forms, dialogs, tables, pagination, and responsive controls."
+2026-12-04T10:05:30.483Z,Radzen.Factory.Analyzers,0.3.11,Radzen,"The FACTORY rules of the apps Radzen Factory builds, as Roslyn analyzers that dotnet build runs."
+2026-12-04T10:08:02.103Z,Hydris.Dev,1.0.1,neuralfog,Development-only hot reload for Hydris: view hot-swap and browser live reload. Reference it in Debug builds only.
