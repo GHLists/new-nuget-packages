@@ -1,0 +1,16 @@
+created_at,package,version,authors,description
+2026-12-04T19:25:51.81Z,StarlingBalancer,1.0.0,Elysium Coding,Infrastructure-agnostic selection engine for .NET workloads.
+2026-12-04T19:26:06.407Z,StarlingBalancer.CrowCast,1.0.0,Elysium Coding,CrowCast invalidation adapters for dynamic Starling candidate sets.
+2026-12-04T19:26:21.41Z,StarlingBalancer.DependencyInjection,1.0.0,Elysium Coding,Microsoft.Extensions.DependencyInjection integration for Starling profiles and resolvers.
+2026-12-04T19:26:35.777Z,StarlingBalancer.PangoLease,1.0.0,Elysium Coding,Distributed candidate-capacity reservations for Starling through PangoLease.
+2026-12-04T19:26:48.233Z,StarlingBalancer.Redis,1.0.0,Elysium Coding,Redis-backed distributed selection state for Starling.
+2026-12-04T19:27:01.663Z,StarlingBalancer.Retries,1.0.0,Elysium Coding,"Durable, profile-scoped retry orchestration for Starling workloads."
+2026-12-04T19:27:13.627Z,StarlingBalancer.Retries.CrowCast,1.0.0,Elysium Coding,CrowCast wake notifications for distributed Starling retry workers.
+2026-12-04T19:27:28Z,StarlingBalancer.Retries.PangoLease,1.0.0,Elysium Coding,PangoLease-backed capacity reservations for Starling retry execution.
+2026-12-04T19:27:41.283Z,StarlingBalancer.Retries.Redis,1.0.0,Elysium Coding,Redis-backed durable retry storage for Starling.
+2026-12-04T19:56:05.73Z,Mansio.Providers.S3,0.2.0-preview,Mansio contributors,"Amazon S3, Cloudflare R2, and MinIO storage provider for Mansio."
+2026-12-04T19:56:09.61Z,Mansio.Providers.Local,0.2.0-preview,Mansio contributors,Local filesystem storage provider for Mansio.
+2026-12-04T19:56:12.613Z,Mansio.Endpoints,0.2.0-preview,Mansio contributors,ASP.NET Core Minimal API streaming endpoints for Mansio.
+2026-12-04T19:56:16.907Z,Mansio.Core,0.2.0-preview,Mansio contributors,"Mansio core: storage pipeline, abstractions, services and in-memory provider."
+2026-12-04T19:56:20.357Z,Mansio.Metadata.EntityFrameworkCore,0.2.0-preview,Mansio contributors,Entity Framework Core metadata persistence and audit store for Mansio.
+2026-12-04T19:59:26.933Z,AWSSDK.PartnerCentralAnalytics,4.1.0,Amazon Web Services,The Amazon Web Services SDK for .NET - Partner Central Analytics API
