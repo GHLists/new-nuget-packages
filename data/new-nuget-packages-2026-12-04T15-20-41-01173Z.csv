@@ -1,0 +1,23 @@
+created_at,package,version,authors,description
+2026-12-04T14:32:26.12Z,Multiverse.EntityFrameworkCore,2.1.50,Muhammad Waseem,"Entity Framework Core integration for Multiverse: store Country, Currency, Language, Iban and VatNumber properties as compact ISO-code columns with one line of configuration."
+2026-12-04T14:32:28.837Z,Multiverse.AspNetCore,2.1.50,Muhammad Waseem,"ASP.NET Core integration for Multiverse: DataAnnotations validation attributes for country, currency and language codes, postal codes, phone numbers, IBANs and VAT numbers, plus one-line JSON setup so Country, Currency and Language bind and serialise as ISO codes."
+2026-12-04T14:32:50.553Z,Multiverse.FluentValidation,2.1.50,Muhammad Waseem,"FluentValidation rules for Multiverse: validate country, currency and language codes, postal codes and phone numbers against the selected country, IBANs and VAT numbers."
+2026-12-04T14:40:07.187Z,kajarlabs.Framework.NativeLibraries.Audio,0.1.0,KAJAR LABS,"Prebuilt native kl_audio shared libraries (miniaudio + stb_vorbis + opaque C99 ABI shim) for win-x64, linux-x64, and osx-arm64 consumed by kajarlabs.Framework."
+2026-12-04T14:49:47.393Z,Suf2.Core,0.1.1,Ji Dong,"Prototype authenticated SUF2 firmware packaging with address-preserving image input, mandatory signing and optional transit encryption."
+2026-12-04T14:55:42.817Z,Novolis.Work.Abstractions,2027.0.0.53,Novolis,"Provider-free work projects, issues, labels, templates, and store contracts."
+2026-12-04T14:55:44.177Z,Novolis.Work.Ledger,2027.0.0.53,Novolis,File ledger adapter for Novolis.Work stores over Novolis.Workspaces.Ledger.
+2026-12-04T14:55:54.48Z,Novolis.Workspaces.Ledger,2027.0.0.53,Novolis,"Generic work-item ledger over a whole multi-repo checkout: documents, active pointer, footprint, and impact."
+2026-12-04T14:55:56.127Z,Novolis.Workspaces.Ledger.DotNet,2027.0.0.53,Novolis,Package-map dependency graph for work-item impact over a .NET multi-repo checkout.
+2026-12-04T14:55:57.637Z,Novolis.Workspaces.Ledger.Git,2027.0.0.53,Novolis,"Git forest adapter for the work ledger: status matrix, base SHAs, and dirty footprint."
+2026-12-04T15:00:48.15Z,AzDLQAnalyser,1.0.0,DocktorDicking,Non-destructive CLI tool to inspect Azure Service Bus Topic Subscription Dead Letter Queues (DLQ) using PeekMessagesAsync.
+2026-12-04T15:01:28.113Z,Mma.Blazor,10.0.0,MMA,"Blazor/MVC localization components, FluentValidation integration, and NavigationManager extensions for MMA solutions."
+2026-12-04T15:01:31.183Z,Mma.Caching,10.0.0,MMA,Unified ICacheService abstraction with MemoryCache and Redis implementations for MMA solutions.
+2026-12-04T15:01:37.58Z,Mma.Core,10.0.0,MMA,"Shared domain entities, constants, enums, DTOs, and FluentValidation validators for MMA solutions."
+2026-12-04T15:01:40.983Z,Mma.Email,10.0.0,MMA,IEmailService abstraction with SMTP (FluentEmail) and Resend implementations for MMA solutions.
+2026-12-04T15:01:44.447Z,Mma.EntityFramework,10.0.0,MMA,"Extensible EF Core DbContexts, entity configurations, audit/soft-delete interceptors, value converters, value generators, and query extensions for MMA solutions."
+2026-12-04T15:01:48.593Z,Mma.Mapping.AutoMapper,10.0.0,MMA,AutoMapper implementation of IObjectMapper and pre-configured mapping profiles for Mma.Core entities and models.
+2026-12-04T15:01:53.337Z,Mma.Mapping.Mapster,10.0.0,MMA,Mapster implementation of IObjectMapper and pre-configured IRegister mappings for Mma.Core entities and models.
+2026-12-04T15:02:00.383Z,Mma.Payments.Stripe,10.0.0,MMA,Stripe payment service and models for MMA solutions.
+2026-12-04T15:02:07.983Z,Mma.Services,10.0.0,MMA,"Core application services (Identity, RBAC, Permissions, JWE Tokens, Notifications, Localization) for MMA solutions."
+2026-12-04T15:02:11.627Z,Mma.Sms,10.0.0,MMA,ISmsService abstraction with SMS and WhatsApp sender implementations for MMA solutions.
+2026-12-04T15:02:17.64Z,Mma.Storage.Minio,10.0.0,MMA,MinIO object storage and attachment management services for MMA solutions.

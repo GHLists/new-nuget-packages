@@ -12,27 +12,36 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 14:20 UTC
+## Latest list — 2026-12-04 15:20 UTC
 
-New packages created between 2026-12-04 13:19 UTC and 2026-12-04 14:20 UTC.
+New packages created between 2026-12-04 14:20 UTC and 2026-12-04 15:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-04T14-20-43-395936Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-04T15-20-41-01173Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-04 13:20:00 | [StoreBilling.Entitlements](https://www.nuget.org/packages/StoreBilling.Entitlements) | 0.2.0 | StoreBilling contributors | Optional entitlements layer: a catalog of products, entitlements and features,… |
-| 2026-12-04 13:20:02 | [StoreBilling.Entitlements.EntityFrameworkCore](https://www.nuget.org/packages/StoreBilling.Entitlements.EntityFrameworkCore) | 0.2.0 | StoreBilling contributors | PostgreSQL storage for StoreBilling.Entitlements through Entity Framework Core:… |
-| 2026-12-04 13:20:03 | [StoreBilling.Stripe](https://www.nuget.org/packages/StoreBilling.Stripe) | 0.2.0 | StoreBilling contributors | Stripe support: subscriptions and one-time payments (web), webhook signature ve… |
-| 2026-12-04 13:34:21 | [Nextended.Aspire.Hosting.Midway](https://www.nuget.org/packages/Nextended.Aspire.Hosting.Midway) | 10.1.73 | fgilde | Run Midway — a developer debugging proxy that records every request between you… |
-| 2026-12-04 13:35:01 | [Payzum](https://www.nuget.org/packages/Payzum) | 0.1.0 | Payzum | Official .NET SDK for the Payzum payment API. Non-custodial crypto and stableco… |
-| 2026-12-04 13:40:19 | [Polyglot.Maui](https://www.nuget.org/packages/Polyglot.Maui) | 0.1.0 | PieEatingNinjas | Runtime localization for .NET MAUI apps, with automatically updating XAML bindi… |
-| 2026-12-04 13:41:33 | [Animal.Casino.Blackjack](https://www.nuget.org/packages/Animal.Casino.Blackjack) | 1.0.0 | Gary E. Kellstrom, III | Blackjack for MonoGame games, on top of Animal.Casino and Animal.Cards: hand to… |
-| 2026-12-04 13:52:27 | [Gas2D.ImGui](https://www.nuget.org/packages/Gas2D.ImGui) | 0.1.0 | Alexander Paterson | Dear ImGui (Hexa.NET.ImGui) for Gas2D: a Yak2D custom Veldrid stage that render… |
-| 2026-12-04 14:01:03 | [AlliedBits.LockFob](https://www.nuget.org/packages/AlliedBits.LockFob) | 1.0.0 | Allied Bits Ltd. | Asynchronous locks for .NET: AsyncLock, AsyncKeyedLock, AsyncReaderWriterLock a… |
-| 2026-12-04 14:02:17 | [PaddleBilling.NET](https://www.nuget.org/packages/PaddleBilling.NET) | 0.1.0 | Mubbashir Ahmed | Unofficial .NET SDK for the Paddle Billing API. |
-| 2026-12-04 14:02:23 | [PaddleBilling.NET.Resilience](https://www.nuget.org/packages/PaddleBilling.NET.Resilience) | 0.1.0 | Mubbashir Ahmed | Polly retry, circuit breaker, and timeout pipeline for the PaddleBilling.NET SD… |
-| 2026-12-04 14:04:51 | [TimmieTech.CoreForge.Modular](https://www.nuget.org/packages/TimmieTech.CoreForge.Modular) | 1.0.0 | Timmie Tech | Modular monolith templates for ASP.NET Core: a full solution (Api + Worker host… |
-| 2026-12-04 14:05:46 | [Webority.Ui.GeneratedScreens](https://www.nuget.org/packages/Webority.Ui.GeneratedScreens) | 0.200.0 | Webority Technologies | Webority A2UI generated screens: the protocol types, the stored screen catalog… |
+| 2026-12-04 14:32:26 | [Multiverse.EntityFrameworkCore](https://www.nuget.org/packages/Multiverse.EntityFrameworkCore) | 2.1.50 | Muhammad Waseem | Entity Framework Core integration for Multiverse: store Country, Currency, Lang… |
+| 2026-12-04 14:32:28 | [Multiverse.AspNetCore](https://www.nuget.org/packages/Multiverse.AspNetCore) | 2.1.50 | Muhammad Waseem | ASP.NET Core integration for Multiverse: DataAnnotations validation attributes… |
+| 2026-12-04 14:32:50 | [Multiverse.FluentValidation](https://www.nuget.org/packages/Multiverse.FluentValidation) | 2.1.50 | Muhammad Waseem | FluentValidation rules for Multiverse: validate country, currency and language… |
+| 2026-12-04 14:40:07 | [kajarlabs.Framework.NativeLibraries.Audio](https://www.nuget.org/packages/kajarlabs.Framework.NativeLibraries.Audio) | 0.1.0 | KAJAR LABS | Prebuilt native kl_audio shared libraries (miniaudio + stb_vorbis + opaque C99… |
+| 2026-12-04 14:49:47 | [Suf2.Core](https://www.nuget.org/packages/Suf2.Core) | 0.1.1 | Ji Dong | Prototype authenticated SUF2 firmware packaging with address-preserving image i… |
+| 2026-12-04 14:55:42 | [Novolis.Work.Abstractions](https://www.nuget.org/packages/Novolis.Work.Abstractions) | 2027.0.0.53 | Novolis | Provider-free work projects, issues, labels, templates, and store contracts. |
+| 2026-12-04 14:55:44 | [Novolis.Work.Ledger](https://www.nuget.org/packages/Novolis.Work.Ledger) | 2027.0.0.53 | Novolis | File ledger adapter for Novolis.Work stores over Novolis.Workspaces.Ledger. |
+| 2026-12-04 14:55:54 | [Novolis.Workspaces.Ledger](https://www.nuget.org/packages/Novolis.Workspaces.Ledger) | 2027.0.0.53 | Novolis | Generic work-item ledger over a whole multi-repo checkout: documents, active po… |
+| 2026-12-04 14:55:56 | [Novolis.Workspaces.Ledger.DotNet](https://www.nuget.org/packages/Novolis.Workspaces.Ledger.DotNet) | 2027.0.0.53 | Novolis | Package-map dependency graph for work-item impact over a .NET multi-repo checko… |
+| 2026-12-04 14:55:57 | [Novolis.Workspaces.Ledger.Git](https://www.nuget.org/packages/Novolis.Workspaces.Ledger.Git) | 2027.0.0.53 | Novolis | Git forest adapter for the work ledger: status matrix, base SHAs, and dirty foo… |
+| 2026-12-04 15:00:48 | [AzDLQAnalyser](https://www.nuget.org/packages/AzDLQAnalyser) | 1.0.0 | DocktorDicking | Non-destructive CLI tool to inspect Azure Service Bus Topic Subscription Dead L… |
+| 2026-12-04 15:01:28 | [Mma.Blazor](https://www.nuget.org/packages/Mma.Blazor) | 10.0.0 | MMA | Blazor/MVC localization components, FluentValidation integration, and Navigatio… |
+| 2026-12-04 15:01:31 | [Mma.Caching](https://www.nuget.org/packages/Mma.Caching) | 10.0.0 | MMA | Unified ICacheService abstraction with MemoryCache and Redis implementations fo… |
+| 2026-12-04 15:01:37 | [Mma.Core](https://www.nuget.org/packages/Mma.Core) | 10.0.0 | MMA | Shared domain entities, constants, enums, DTOs, and FluentValidation validators… |
+| 2026-12-04 15:01:40 | [Mma.Email](https://www.nuget.org/packages/Mma.Email) | 10.0.0 | MMA | IEmailService abstraction with SMTP (FluentEmail) and Resend implementations fo… |
+| 2026-12-04 15:01:44 | [Mma.EntityFramework](https://www.nuget.org/packages/Mma.EntityFramework) | 10.0.0 | MMA | Extensible EF Core DbContexts, entity configurations, audit/soft-delete interce… |
+| 2026-12-04 15:01:48 | [Mma.Mapping.AutoMapper](https://www.nuget.org/packages/Mma.Mapping.AutoMapper) | 10.0.0 | MMA | AutoMapper implementation of IObjectMapper and pre-configured mapping profiles… |
+| 2026-12-04 15:01:53 | [Mma.Mapping.Mapster](https://www.nuget.org/packages/Mma.Mapping.Mapster) | 10.0.0 | MMA | Mapster implementation of IObjectMapper and pre-configured IRegister mappings f… |
+| 2026-12-04 15:02:00 | [Mma.Payments.Stripe](https://www.nuget.org/packages/Mma.Payments.Stripe) | 10.0.0 | MMA | Stripe payment service and models for MMA solutions. |
+| 2026-12-04 15:02:07 | [Mma.Services](https://www.nuget.org/packages/Mma.Services) | 10.0.0 | MMA | Core application services (Identity, RBAC, Permissions, JWE Tokens, Notificatio… |
+| 2026-12-04 15:02:11 | [Mma.Sms](https://www.nuget.org/packages/Mma.Sms) | 10.0.0 | MMA | ISmsService abstraction with SMS and WhatsApp sender implementations for MMA so… |
+| 2026-12-04 15:02:17 | [Mma.Storage.Minio](https://www.nuget.org/packages/Mma.Storage.Minio) | 10.0.0 | MMA | MinIO object storage and attachment management services for MMA solutions. |
 
 ## Data source
 
