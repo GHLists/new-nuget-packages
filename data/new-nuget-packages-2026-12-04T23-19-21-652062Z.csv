@@ -1,0 +1,15 @@
+created_at,package,version,authors,description
+2026-12-04T22:46:17.813Z,Besitos,1.0.0-pre,hallojoe,Contracts for durable background commands and queue providers.
+2026-12-04T22:46:21.807Z,Besitos.Console,1.0.0-pre,hallojoe,Browser console assets for Besitos queue administration.
+2026-12-04T22:46:26.853Z,Besitos.Delivery,1.0.0-pre,hallojoe,Polling and lease management for Besitos delivery sessions.
+2026-12-04T22:46:30.6Z,Besitos.AzureStorage,1.0.0-pre,hallojoe,Azure Storage Queues provider for Besitos.
+2026-12-04T22:46:35.607Z,Besitos.Storage,1.0.0-pre,hallojoe,Shared relational queue storage for Besitos.
+2026-12-04T22:46:40.78Z,Besitos.Worker,1.0.0-pre,hallojoe,Background command execution and worker registration for Besitos.
+2026-12-04T22:46:46.25Z,Besitos.Postgres,1.0.0-pre,hallojoe,PostgreSQL provider for Besitos.
+2026-12-04T22:46:50.887Z,Besitos.Sqlite,1.0.0-pre,hallojoe,SQLite provider for Besitos.
+2026-12-04T22:46:55.71Z,Besitos.SqlServer,1.0.0-pre,hallojoe,SQL Server provider for Besitos.
+2026-12-04T22:47:00.373Z,Besitos.Administration,1.0.0-pre,hallojoe,Administration services and HTTP endpoints for Besitos queues.
+2026-12-04T22:47:06.457Z,Besitos.Email,1.0.0-pre,hallojoe,Email command handlers for Besitos.
+2026-12-04T22:51:42.17Z,Novolis.Xsd.Peppol,2027.0.1.31,Novolis,"Peppol envelope (SBDH) types, wrap/unwrap helpers, and process identifier constants."
+2026-12-04T22:55:49.407Z,Vitreous.Agents,1.0.0,DomDuva,"Agent tools for Vitreous, the source-generated mediator for .NET: commands and queries marked [AgentTool] become Microsoft.Extensions.AI functions for Agent Framework or any IChatClient, with typed errors as tool output and approval by risk level."
+2026-12-04T22:55:50.193Z,Vitreous.Agents.Mcp,1.0.0,DomDuva,"Serves Vitreous agent tools over the Model Context Protocol: commands and queries marked [AgentTool] become MCP server tools, with risk levels as tool annotations and approval through MCP elicitation."
