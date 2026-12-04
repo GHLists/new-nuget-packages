@@ -1,0 +1,8 @@
+created_at,package,version,authors,description
+2026-12-04T00:23:02.45Z,BeaconAttraction,0.1.0,Leandro Casuso Montero,"Beacon attraction in geometric graphs: attracted sets, kernels and covers, with exact integer predicates."
+2026-12-04T00:24:57.75Z,JSdotNet.AppDefaults.C4,1.0.16,Job Schepers,"Generates the container, component and code levels of a devbook C4 model from a .NET repository: the Aspire AppHost, the .csproj graph and the domain types. The c4-containers, c4-components and c4-code skills of the jsdotnet-app-defaults MCP server run it."
+2026-12-04T00:56:44.933Z,AlvorKit.FFmpeg.Native,7.1.6.1,AlvorKit.FFmpeg.Native,"Stripped LGPL FFmpeg 7.1.6. 1 and AlvorKit C video facade binaries for win, linux, and osx."
+2026-12-04T00:56:47.363Z,AlvorKit.FFmpeg,7.1.6.1,AlvorKit.FFmpeg,Package Description
+2026-12-04T00:56:49.56Z,AlvorKit.FFmpeg.Backend,7.1.6.1,AlvorKit.FFmpeg.Backend,Package Description
+2026-12-04T00:57:53.89Z,Debtrak.Api,0.0.1,Debtrak,".NET client for the Debtrak external integration API (/api/debtrak/v1). A Kiota-generated core plus a hand-written layer: API-key and audit headers, envelope unwrapping into results and typed exceptions, idempotency keys, retries on 429/5xx/transport, paging, and tolerance of unknown fields and enu…"
+2026-12-04T01:08:06.89Z,BfresSharp,0.1.0,Bladesaw Studios,Reader and writer for the Nintendo BFRES graphics archive format on Wii U and Switch.
