@@ -1,0 +1,16 @@
+created_at,package,version,authors,description
+2026-12-03T23:33:33.827Z,CivilEngineering.Integrations.Data,0.2.0,Gravicode Studios (Kang Fadhil),"Storage adapters for CivilEngineering.Net: SQLite, PostgreSQL/PostGIS and DuckDB stores for features, time series and twin graphs."
+2026-12-03T23:33:42.217Z,CivilEngineering.Integrations.SemanticKernel,0.2.0,Gravicode Studios (Kang Fadhil),Semantic Kernel and Microsoft.Extensions.AI adapters for CivilEngineering.Net: expose engineering agent tools as kernel functions and use any IChatClient as an LLM client.
+2026-12-03T23:34:18.123Z,CivilEngineering.Integrations.Mqtt,0.2.0,Gravicode Studios (Kang Fadhil),MQTTnet transport for CivilEngineering.Net digital twins: MQTT 3.1.1/5 with TLS and persistent sessions behind ITelemetryTransport.
+2026-12-03T23:34:19.59Z,CivilEngineering.Integrations.GeoPandas,0.2.0,Gravicode Studios (Kang Fadhil),GeoPandas.Net bridge for CivilEngineering.Net: convert feature collections to and from GeoDataFrame.
+2026-12-03T23:34:21.183Z,CivilEngineering.Cluster,0.2.0,Gravicode Studios (Kang Fadhil),"Distributed simulation for CivilEngineering.Net: job model, scenario partitioning (load cases, Monte Carlo floods, parameter sweeps), coordinator and worker protocol, multi-tenant quotas."
+2026-12-03T23:34:23.087Z,CivilEngineering.Integrations.Azure,0.2.0,Gravicode Studios (Kang Fadhil),"Azure adapters for CivilEngineering.Net: Azure Digital Twins model and twin sync, Event Hubs telemetry transport."
+2026-12-03T23:34:24.837Z,CivilEngineering.Integrations.NetTopologySuite,0.2.0,Gravicode Studios (Kang Fadhil),"NetTopologySuite adapter for CivilEngineering.Net: convert GIS geometries to and from NTS for overlay, union, buffer and validity operations."
+2026-12-03T23:46:18.803Z,Kirora,0.1.0,Kirora,"The official .NET SDK for the Kirora API: manage contacts and lists, track events, and send campaigns and transactional email, push and SMS."
+2026-12-03T23:53:37.093Z,Faultline.Testing.Core,1.3.0,Brad Westness,"Test-framework-agnostic multi-seed simulation runner, chaos profiles, fault sweeping, and seed shrinking for Faultline deterministic simulation testing (compatible with xUnit v2, xUnit v3, NUnit, MSTest, and TUnit)."
+2026-12-03T23:54:47.797Z,Jbeast291.GoatLib.Generators,0.0.1,Jbeast291,Rosyln Generators for use with Jbeast291.GoatLib
+2026-12-04T00:03:18.353Z,LANCommander.Community.Server.RecompCatalog,0.4.6,Aaron Powell,Independent Quiver-compatible recompilation catalog browser and game importer for LANCommander Server.
+2026-12-04T00:03:27.037Z,LANCommander.Community.Server.DiscordWebhook,0.1.1,LANCommander Community contributors,Administrator-managed Discord event notifications for LANCommander servers.
+2026-12-04T00:03:32.15Z,LANCommander.Community.Server.Mcp,0.3.0,aaronpowell,Administrator-only MCP catalog management for LANCommander servers.
+2026-12-04T00:03:47.363Z,SwiftFin.NET,1.0.0,Prasenjeet P. Bansode,"C# library for parsing, modeling, building, and serializing SWIFT FIN (ISO 15022) MT messages. Includes FIN blocks 1-5, typed MT103/MT202/MT940/MT950 models, RJE/PPC readers and writers, BIC/IBAN utilities, and JSON conversion. Targets .NET Standard 2.0 and .NET 8."
+2026-12-04T00:03:49.953Z,LANCommander.Community.Server.Quake3,0.1.0,LANCommander Community contributors,Quake 3 Server Manager for LANCommander.
