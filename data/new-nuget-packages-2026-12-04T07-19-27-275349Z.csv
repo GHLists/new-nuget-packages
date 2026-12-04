@@ -1,0 +1,48 @@
+created_at,package,version,authors,description
+2026-12-04T06:29:12.35Z,ND.FW.RulesEngine.Core,2.0.1,Novacis Digital,"JSON-configurable rules engine framework for Novacis Digital services. Provides a lightweight abstraction over Microsoft RulesEngine with support for plugin-based per-rule context enrichment and pluggable custom operators, enabling flexible and extensible business rule evaluation without tightly co…"
+2026-12-04T06:29:53.72Z,Arcodiant.Empyrean.Editor,0.139.0,Arcodiant/Andrew Armstrong,"An in-process content editor for an Empyrean game: AddEmpyreanEditor() adds an editor shell drawn with the engine's own UI over the running game, toggled with F9, with Edit / Play / Stop over the dev run's edit mode. Its API may change before 1.0. Brings Dev, Ui, Graphics and Input."
+2026-12-04T06:32:05.013Z,Temml,0.1.0,hardkoded,Convert TeX math to MathML. A .NET port of Temml.
+2026-12-04T06:32:05.62Z,Temml.AngleSharp,0.1.0,hardkoded,"Render TeX math into an AngleSharp document, with auto-render. A .NET port of Temml."
+2026-12-04T06:35:53.18Z,Esolang.Funge.Fingerprints,3.0.0,Esolang.Funge.Fingerprints,Meta-package bundling all built-in Funge-98 fingerprint packages and convenience factory helpers.
+2026-12-04T06:35:57.8Z,Esolang.Funge.Fingerprints.Arry,3.0.0,Esolang.Funge.Fingerprints.Arry,ARRY fingerprint (0x41525259) for Funge-98: funge-space backed array functions via IFingerprint.
+2026-12-04T06:36:03.467Z,Esolang.Funge.Fingerprints.Base,3.0.0,Esolang.Funge.Fingerprints.Base,BASE fingerprint (0x42415345) for Funge-98: Base conversion functions via IFingerprint.
+2026-12-04T06:36:07.96Z,Esolang.Funge.Fingerprints.Bool,3.0.0,Esolang.Funge.Fingerprints.Bool,BOOL fingerprint (0x424F4F4C) for Funge-98: Boolean logic functions via IFingerprint.
+2026-12-04T06:36:13.42Z,Esolang.Funge.Fingerprints.Cpli,3.0.0,Esolang.Funge.Fingerprints.Cpli,CPLI fingerprint (0x43504C49) for Funge-98: complex integer arithmetic A D M O S V.
+2026-12-04T06:36:18.507Z,Esolang.Funge.Fingerprints.Date,3.0.0,Esolang.Funge.Fingerprints.Date,DATE fingerprint (0x44415445) for Funge-98: Gregorian calendar functions via IFingerprint.
+2026-12-04T06:36:23.347Z,Esolang.Funge.Fingerprints.Dirf,3.0.0,Esolang.Funge.Fingerprints.Dirf,DIRF fingerprint (0x44495246) for Funge-98: directory functions C M R.
+2026-12-04T06:36:26.163Z,Esolang.Funge.Fingerprints.Evar,3.0.0,Esolang.Funge.Fingerprints.Evar,EVAR fingerprint (0x45564152) for Funge-98: environment variable instructions G N P V.
+2026-12-04T06:36:32.893Z,Esolang.Funge.Fingerprints.Fing,3.0.0,Esolang.Funge.Fingerprints.Fing,FING fingerprint (0x46494E47) for Funge-98: operate on single fingerprint semantics X Y Z.
+2026-12-04T06:36:35.56Z,Esolang.Funge.Fingerprints.Fixp,3.0.0,Esolang.Funge.Fingerprints.Fixp,FIXP fingerprint (0x46495850) for Funge-98: fixed-point math helpers via IFingerprint.
+2026-12-04T06:36:38.737Z,Esolang.Funge.Fingerprints.Fpdp,3.0.0,Esolang.Funge.Fingerprints.Fpdp,FPDP fingerprint (0x46504450) for Funge-98: double precision floating point A B C D E F G H I K L M N P Q S T V X Y.
+2026-12-04T06:36:42.183Z,Esolang.Funge.Fingerprints.Fprt,3.0.0,Esolang.Funge.Fingerprints.Fprt,FPRT fingerprint (0x46505254) for Funge-98: formatted print instructions D F I L S.
+2026-12-04T06:36:47.113Z,Esolang.Funge.Fingerprints.Fpsp,3.0.0,Esolang.Funge.Fingerprints.Fpsp,FPSP fingerprint (0x46505350) for Funge-98: single precision floating point A B C D E F G H I K L M N P Q S T V X Y.
+2026-12-04T06:36:53.44Z,Esolang.Funge.Fingerprints.Frth,3.0.0,Esolang.Funge.Fingerprints.Frth,FRTH fingerprint (0x46525448) for Funge-98: common Forth-style stack helpers via IFingerprint.
+2026-12-04T06:36:59.51Z,Esolang.Funge.Fingerprints.Hrti,3.0.0,Esolang.Funge.Fingerprints.Hrti,HRTI fingerprint (0x48525449) for Funge-98: high-resolution timer instructions E G M S T.
+2026-12-04T06:37:02.55Z,Esolang.Funge.Fingerprints.Ical,3.0.0,Esolang.Funge.Fingerprints.Ical,ICAL fingerprint (0x4943414C) for Funge-98: INTERCAL-like functions A F I N O R S X.
+2026-12-04T06:37:05.677Z,Esolang.Funge.Fingerprints.Imth,3.0.0,Esolang.Funge.Fingerprints.Imth,IMTH fingerprint (0x494D5448) for Funge-98: integer math helpers via IFingerprint.
+2026-12-04T06:37:11.107Z,Esolang.Funge.Fingerprints.Indv,3.0.0,Esolang.Funge.Fingerprints.Indv,INDV fingerprint (0x494E4456) for Funge-98: indirect vector and cell access via IFingerprint.
+2026-12-04T06:37:16.1Z,Esolang.Funge.Fingerprints.Jstr,3.0.0,Esolang.Funge.Fingerprints.Jstr,JSTR fingerprint (0x4A535452) for Funge-98: Jesse van Herk's string extensions G P.
+2026-12-04T06:37:19.227Z,Esolang.Funge.Fingerprints.Long,3.0.0,Esolang.Funge.Fingerprints.Long,LONG fingerprint (0x4C4F4E47) for Funge-98: 2-cell signed integer helpers via IFingerprint.
+2026-12-04T06:37:23.35Z,Esolang.Funge.Fingerprints.Modu,3.0.0,Esolang.Funge.Fingerprints.Modu,Modu fingerprint (0x4D4F4455) for Funge-98: specialized modulo arithmetic via IFingerprint.
+2026-12-04T06:37:26.483Z,Esolang.Funge.Fingerprints.Orth,3.0.0,Esolang.Funge.Fingerprints.Orth,ORTH fingerprint (0x4F525448) for Funge-98: orthogonal easement library instructions A E G O P S V W X Y Z.
+2026-12-04T06:37:31.587Z,Esolang.Funge.Fingerprints.Rand,3.0.0,Esolang.Funge.Fingerprints.Rand,RAND fingerprint (0x52414E44) for Funge-98: shared random-number helpers via IFingerprint.
+2026-12-04T06:37:37.193Z,Esolang.Funge.Fingerprints.Refc,3.0.0,Esolang.Funge.Fingerprints.Refc,REFC fingerprint (0x52454643) for Funge-98: referenced cells R D.
+2026-12-04T06:37:41.007Z,Esolang.Funge.Fingerprints.Roma,3.0.0,Esolang.Funge.Fingerprints.Roma,Roma fingerprint (0x524F4D41) for Funge-98: Roman numeral values via IFingerprint.
+2026-12-04T06:37:44.687Z,Esolang.Funge.Fingerprints.Sets,3.0.0,Esolang.Funge.Fingerprints.Sets,SETS fingerprint (0x53455453) for Funge-98: set operations A C D G I M P R S U W X Z.
+2026-12-04T06:37:49.023Z,Esolang.Funge.Fingerprints.Sock,3.0.0,Esolang.Funge.Fingerprints.Sock,SOCK fingerprint (0x534F434B) for Funge-98: TCP/IP socket instructions A B C I K L O R S W.
+2026-12-04T06:37:53.747Z,Esolang.Funge.Fingerprints.Stck,3.0.0,Esolang.Funge.Fingerprints.Stck,STCK fingerprint (0x5354434B) for Funge-98: stack manipulation helpers via IFingerprint.
+2026-12-04T06:37:57.927Z,Esolang.Funge.Fingerprints.Strn,3.0.0,Esolang.Funge.Fingerprints.Strn,Strn fingerprint (0x5354524E) for Funge-98: string manipulation via IFingerprint.
+2026-12-04T06:38:02.29Z,Esolang.Funge.Fingerprints.Subr,3.0.0,Esolang.Funge.Fingerprints.Subr,SUBR fingerprint (0x53554252) for Funge-98: subroutine call/return/jump instructions A C J O R.
+2026-12-04T06:38:08.993Z,Esolang.Funge.Fingerprints.Term,3.0.0,Esolang.Funge.Fingerprints.Term,TERM fingerprint (0x5445524D) for Funge-98: terminal ANSI escape instructions C D G H L S U.
+2026-12-04T06:38:15.247Z,Esolang.Funge.Fingerprints.ThreeDsp,3.0.0,Esolang.Funge.Fingerprints.ThreeDsp,3DSP fingerprint (0x33445350) for Funge-98: 3D space manipulation A B C D L M N P R S T U V X Y Z.
+2026-12-04T06:38:25.32Z,Esolang.Funge.Fingerprints.Time,3.0.0,Esolang.Funge.Fingerprints.Time,Time fingerprint (0x54494D45) for Funge-98: system time and date via IFingerprint.
+2026-12-04T06:38:29.947Z,Esolang.Funge.Fingerprints.Toys,3.0.0,Esolang.Funge.Fingerprints.Toys,TOYS fingerprint (0x544F5953) for Funge-98: Funge-98 standard toys A B C D E F G H I J K L M N O P Q R S T U V W X Y Z.
+2026-12-04T06:38:32.797Z,Esolang.Funge.Fingerprints.Turt,3.0.0,Esolang.Funge.Fingerprints.Turt,TURT fingerprint (0x54555254) for Funge-98: simple turtle graphics library A B C D E F H I L N P Q R T U with SVG output.
+2026-12-04T06:43:38.187Z,Qwips.ClientSdk.QwipsRouteMatrix,1.0.0,Qwips.ClientSdk.QwipsRouteMatrix,Package Description
+2026-12-04T06:43:47.76Z,ND.FW.PipelineOrchestrator.Core,2.0.1,Novacis Digital,Package Description
+2026-12-04T06:46:30.65Z,ND.FW.DataValidation.Core,2.0.1,ND Platform Team,"Configurable data-validation and metadata-derivation nuget: multi-provider rule resolution (database + local JSON, additive or fallback), a reusable operator set, and a JSON-driven metadata-derivation pipeline (multi-page consolidation, attribute mapping, candidate grouping, canonical value selecti…"
+2026-12-04T06:58:15.953Z,DevExpress.Scheduler.Core.Reporting,25.2.12,Developer Express Inc.,"Target Platform/Framework: Desktop, Web DevExpress Product Libraries Used: .NET Reporting (https://www.devexpress.com/subscriptions/reporting) Available in the following DevExpress Subscription(s): Universal, DXperience, WinForms, ASP.NET & Blazor (includes DevExtreme)"
+2026-12-04T07:06:04.037Z,ErikEJ.EfCore.SchemaCompare,11.0.0,ErikEJ,"Compare a database schema with an EF Core model, including schemas changed outside EF Core migrations."
+2026-12-04T07:07:15.477Z,DevExpress.Scheduler.Core.Reporting.de,25.2.12,Developer Express Inc.,"Target Platform/Framework: Desktop, Web DevExpress Product Libraries Used: .NET Reporting (https://www.devexpress.com/subscriptions/reporting) Available in the following DevExpress Subscription(s): Universal, DXperience, WinForms, ASP.NET & Blazor (includes DevExtreme)"
+2026-12-04T07:08:19.64Z,DevExpress.Scheduler.Core.Reporting.es,25.2.12,Developer Express Inc.,"Target Platform/Framework: Desktop, Web DevExpress Product Libraries Used: .NET Reporting (https://www.devexpress.com/subscriptions/reporting) Available in the following DevExpress Subscription(s): Universal, DXperience, WinForms, ASP.NET & Blazor (includes DevExtreme)"
+2026-12-04T07:08:54.597Z,Sunmeat.Flux,1.0.0,Oleksandr Zahoruiko,"Typed mediator, CQRS and local event bus with Microsoft DI, diagnostics, testing, and Roslyn tooling."
