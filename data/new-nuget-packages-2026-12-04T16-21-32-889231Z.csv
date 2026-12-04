@@ -1,0 +1,28 @@
+created_at,package,version,authors,description
+2026-12-04T15:21:51.897Z,PosKit.EventBus,1.0.10,Blogic.EventBus,Package Description
+2026-12-04T15:21:52.43Z,Arbiter.Server,7.0.0,LoreSoft,"ASP.NET Core server infrastructure for Arbiter: request and claim logging middleware, endpoint route registration, diagnostics endpoints, localhost authorization and problem details"
+2026-12-04T15:21:54.07Z,PosKit.Messaging.Abstractions,1.0.10,Messaging.Abstractions,Package Description
+2026-12-04T15:21:55.67Z,PosKit.Infrastructure.EFCore,1.0.10,Infrastructure.EFCore,Package Description
+2026-12-04T15:21:57.92Z,PosKit.Application,1.0.10,Application,Package Description
+2026-12-04T15:22:00.85Z,PosKit.SharedKernel,1.0.10,SharedKernel,Package Description
+2026-12-04T15:22:00.917Z,Doo.Config.Server,0.5.0-beta,Doo工作室,"Doo.Config 配置中心服务端，提供配置分发、ETag 条件读取、SignalR 热更新推送、消息中心、命令广播、进度收集与双语管理台。 Configuration center server for Doo.Config with config distribution, conditional ETag reads, SignalR hot reload, message center, command broadcast, progress collection, and a bilingual admin UI."
+2026-12-04T15:22:02.94Z,PosKit.Domain,1.0.10,Domain,Package Description
+2026-12-04T15:22:05.12Z,PosKit.Messaging.Server,1.0.10,Messaging.Server,Package Description
+2026-12-04T15:22:07.043Z,PosKit.Infrastructure,1.0.10,Infrastructure,Package Description
+2026-12-04T15:22:09.3Z,PosKit.EventBus.Helper,1.0.10,EventBus.Helper,Package Description
+2026-12-04T15:22:49.523Z,Mma.Cli.Solutions.AutoMapper,10.0.0,MMA,"Clean Architecture .NET solution template using AutoMapper, packaged for dotnet new and mma-cli."
+2026-12-04T15:22:50.08Z,Mma.Cli.Solutions.Mapster,10.0.0,MMA,"Clean Architecture .NET solution template using Mapster, packaged for dotnet new and mma-cli."
+2026-12-04T15:24:21.247Z,Novolis.Work.GitHub,2027.0.0.78,Novolis,"GitHub Issues adapter for Novolis.Work: label-membership projects, labels, and ISSUE_TEMPLATE catalog."
+2026-12-04T15:24:42.66Z,Novolis.Security.Authentication.Enrollment,2027.0.0.65,Novolis,"Opaque enrollment / invite tokens and product invite links. Hosts decide delivery (UI link, mail, or both). Not an Identity Provider."
+2026-12-04T15:24:46.44Z,Novolis.Security.Authentication.Entra,2027.0.0.65,Novolis,Microsoft Entra ID (OpenID Connect) interactive sign-in helpers for ASP.NET Core hosts. Hosts decide which Entra principals map to product users.
+2026-12-04T15:24:52.597Z,Novolis.Security.Authentication.Subjects,2027.0.0.65,Novolis,Product login subjects: email (default) and OpenID Connect issuer+subject keys. Hosts map subjects onto identities; this is not an Identity Provider.
+2026-12-04T15:28:35.46Z,BlackSharp.Driver,1.0.0,BlackSharp.Driver,Cross-platform managed access layer for native hardware backends.
+2026-12-04T15:38:15.21Z,Linbik.Server.Mcp,1.2.12,tepecam18,Expose ASP.NET Core endpoints as MCP tools with Linbik Agent authentication.
+2026-12-04T15:51:34.293Z,GCrypt.Extensions.DependencyInjection,2.0.0,Gaurav Gohel,Dependency Injection extensions for GCrypt.
+2026-12-04T15:56:28.973Z,MartletUI.Core,0.1.0,Yohann Breuil,"The API of Martlet, a declarative UI framework for .NET in the style of SwiftUI: components, [State], views, modifiers and themes, with their source generators and analyzers. Applications reference the MartletUI package, which brings this one."
+2026-12-04T15:56:29.897Z,MartletUI,0.1.0,Yohann Breuil,"Martlet, a declarative UI framework for .NET: write your user interface in C#, in the style of SwiftUI and Jetpack Compose, rendered by the controls of Avalonia on Windows, macOS and Linux."
+2026-12-04T16:01:03.333Z,Hevolus.XRCopilotLab.Client.Public.Voice,2.10.0,Hevolus Innovation,"Voice NPC client for Hevolus XRCopilotLab: H-Verse scenes from .NET and Unity (netstandard2.1, no engine dependency)."
+2026-12-04T16:02:07.097Z,Emplaca.Tracking,0.1.0-alpha,Davi Luis,"Multi-frame voting, plate tracking and whitelist matching for Emplaca."
+2026-12-04T16:02:10.177Z,Emplaca.Core,0.1.0-alpha,Davi Luis,Contracts and syntactic decoder for Brazilian license plate recognition (Mercosul and legacy formats).
+2026-12-04T16:02:13.097Z,Emplaca.Onnx,0.1.0-alpha,Davi Luis,ONNX Runtime plate recognizer for Emplaca.Core (CPU by default; DirectML/CUDA via SessionOptions).
+2026-12-04T16:02:44.437Z,Raksha.SampleMcpServer,0.1.0-beta,MyMCPServer,An MCP server using the MCP C# SDK.

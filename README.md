@@ -12,36 +12,41 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 15:20 UTC
+## Latest list — 2026-12-04 16:21 UTC
 
-New packages created between 2026-12-04 14:20 UTC and 2026-12-04 15:20 UTC.
+New packages created between 2026-12-04 15:20 UTC and 2026-12-04 16:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-04T15-20-41-01173Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-04T16-21-32-889231Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-04 14:32:26 | [Multiverse.EntityFrameworkCore](https://www.nuget.org/packages/Multiverse.EntityFrameworkCore) | 2.1.50 | Muhammad Waseem | Entity Framework Core integration for Multiverse: store Country, Currency, Lang… |
-| 2026-12-04 14:32:28 | [Multiverse.AspNetCore](https://www.nuget.org/packages/Multiverse.AspNetCore) | 2.1.50 | Muhammad Waseem | ASP.NET Core integration for Multiverse: DataAnnotations validation attributes… |
-| 2026-12-04 14:32:50 | [Multiverse.FluentValidation](https://www.nuget.org/packages/Multiverse.FluentValidation) | 2.1.50 | Muhammad Waseem | FluentValidation rules for Multiverse: validate country, currency and language… |
-| 2026-12-04 14:40:07 | [kajarlabs.Framework.NativeLibraries.Audio](https://www.nuget.org/packages/kajarlabs.Framework.NativeLibraries.Audio) | 0.1.0 | KAJAR LABS | Prebuilt native kl_audio shared libraries (miniaudio + stb_vorbis + opaque C99… |
-| 2026-12-04 14:49:47 | [Suf2.Core](https://www.nuget.org/packages/Suf2.Core) | 0.1.1 | Ji Dong | Prototype authenticated SUF2 firmware packaging with address-preserving image i… |
-| 2026-12-04 14:55:42 | [Novolis.Work.Abstractions](https://www.nuget.org/packages/Novolis.Work.Abstractions) | 2027.0.0.53 | Novolis | Provider-free work projects, issues, labels, templates, and store contracts. |
-| 2026-12-04 14:55:44 | [Novolis.Work.Ledger](https://www.nuget.org/packages/Novolis.Work.Ledger) | 2027.0.0.53 | Novolis | File ledger adapter for Novolis.Work stores over Novolis.Workspaces.Ledger. |
-| 2026-12-04 14:55:54 | [Novolis.Workspaces.Ledger](https://www.nuget.org/packages/Novolis.Workspaces.Ledger) | 2027.0.0.53 | Novolis | Generic work-item ledger over a whole multi-repo checkout: documents, active po… |
-| 2026-12-04 14:55:56 | [Novolis.Workspaces.Ledger.DotNet](https://www.nuget.org/packages/Novolis.Workspaces.Ledger.DotNet) | 2027.0.0.53 | Novolis | Package-map dependency graph for work-item impact over a .NET multi-repo checko… |
-| 2026-12-04 14:55:57 | [Novolis.Workspaces.Ledger.Git](https://www.nuget.org/packages/Novolis.Workspaces.Ledger.Git) | 2027.0.0.53 | Novolis | Git forest adapter for the work ledger: status matrix, base SHAs, and dirty foo… |
-| 2026-12-04 15:00:48 | [AzDLQAnalyser](https://www.nuget.org/packages/AzDLQAnalyser) | 1.0.0 | DocktorDicking | Non-destructive CLI tool to inspect Azure Service Bus Topic Subscription Dead L… |
-| 2026-12-04 15:01:28 | [Mma.Blazor](https://www.nuget.org/packages/Mma.Blazor) | 10.0.0 | MMA | Blazor/MVC localization components, FluentValidation integration, and Navigatio… |
-| 2026-12-04 15:01:31 | [Mma.Caching](https://www.nuget.org/packages/Mma.Caching) | 10.0.0 | MMA | Unified ICacheService abstraction with MemoryCache and Redis implementations fo… |
-| 2026-12-04 15:01:37 | [Mma.Core](https://www.nuget.org/packages/Mma.Core) | 10.0.0 | MMA | Shared domain entities, constants, enums, DTOs, and FluentValidation validators… |
-| 2026-12-04 15:01:40 | [Mma.Email](https://www.nuget.org/packages/Mma.Email) | 10.0.0 | MMA | IEmailService abstraction with SMTP (FluentEmail) and Resend implementations fo… |
-| 2026-12-04 15:01:44 | [Mma.EntityFramework](https://www.nuget.org/packages/Mma.EntityFramework) | 10.0.0 | MMA | Extensible EF Core DbContexts, entity configurations, audit/soft-delete interce… |
-| 2026-12-04 15:01:48 | [Mma.Mapping.AutoMapper](https://www.nuget.org/packages/Mma.Mapping.AutoMapper) | 10.0.0 | MMA | AutoMapper implementation of IObjectMapper and pre-configured mapping profiles… |
-| 2026-12-04 15:01:53 | [Mma.Mapping.Mapster](https://www.nuget.org/packages/Mma.Mapping.Mapster) | 10.0.0 | MMA | Mapster implementation of IObjectMapper and pre-configured IRegister mappings f… |
-| 2026-12-04 15:02:00 | [Mma.Payments.Stripe](https://www.nuget.org/packages/Mma.Payments.Stripe) | 10.0.0 | MMA | Stripe payment service and models for MMA solutions. |
-| 2026-12-04 15:02:07 | [Mma.Services](https://www.nuget.org/packages/Mma.Services) | 10.0.0 | MMA | Core application services (Identity, RBAC, Permissions, JWE Tokens, Notificatio… |
-| 2026-12-04 15:02:11 | [Mma.Sms](https://www.nuget.org/packages/Mma.Sms) | 10.0.0 | MMA | ISmsService abstraction with SMS and WhatsApp sender implementations for MMA so… |
-| 2026-12-04 15:02:17 | [Mma.Storage.Minio](https://www.nuget.org/packages/Mma.Storage.Minio) | 10.0.0 | MMA | MinIO object storage and attachment management services for MMA solutions. |
+| 2026-12-04 15:21:51 | [PosKit.EventBus](https://www.nuget.org/packages/PosKit.EventBus) | 1.0.10 | Blogic.EventBus | Package Description |
+| 2026-12-04 15:21:52 | [Arbiter.Server](https://www.nuget.org/packages/Arbiter.Server) | 7.0.0 | LoreSoft | ASP.NET Core server infrastructure for Arbiter: request and claim logging middl… |
+| 2026-12-04 15:21:54 | [PosKit.Messaging.Abstractions](https://www.nuget.org/packages/PosKit.Messaging.Abstractions) | 1.0.10 | Messaging.Abstractions | Package Description |
+| 2026-12-04 15:21:55 | [PosKit.Infrastructure.EFCore](https://www.nuget.org/packages/PosKit.Infrastructure.EFCore) | 1.0.10 | Infrastructure.EFCore | Package Description |
+| 2026-12-04 15:21:57 | [PosKit.Application](https://www.nuget.org/packages/PosKit.Application) | 1.0.10 | Application | Package Description |
+| 2026-12-04 15:22:00 | [PosKit.SharedKernel](https://www.nuget.org/packages/PosKit.SharedKernel) | 1.0.10 | SharedKernel | Package Description |
+| 2026-12-04 15:22:00 | [Doo.Config.Server](https://www.nuget.org/packages/Doo.Config.Server) | 0.5.0-beta | Doo工作室 | Doo.Config 配置中心服务端，提供配置分发、ETag 条件读取、SignalR 热更新推送、消息中心、命令广播、进度收集与双语管理台。 Configu… |
+| 2026-12-04 15:22:02 | [PosKit.Domain](https://www.nuget.org/packages/PosKit.Domain) | 1.0.10 | Domain | Package Description |
+| 2026-12-04 15:22:05 | [PosKit.Messaging.Server](https://www.nuget.org/packages/PosKit.Messaging.Server) | 1.0.10 | Messaging.Server | Package Description |
+| 2026-12-04 15:22:07 | [PosKit.Infrastructure](https://www.nuget.org/packages/PosKit.Infrastructure) | 1.0.10 | Infrastructure | Package Description |
+| 2026-12-04 15:22:09 | [PosKit.EventBus.Helper](https://www.nuget.org/packages/PosKit.EventBus.Helper) | 1.0.10 | EventBus.Helper | Package Description |
+| 2026-12-04 15:22:49 | [Mma.Cli.Solutions.AutoMapper](https://www.nuget.org/packages/Mma.Cli.Solutions.AutoMapper) | 10.0.0 | MMA | Clean Architecture .NET solution template using AutoMapper, packaged for dotnet… |
+| 2026-12-04 15:22:50 | [Mma.Cli.Solutions.Mapster](https://www.nuget.org/packages/Mma.Cli.Solutions.Mapster) | 10.0.0 | MMA | Clean Architecture .NET solution template using Mapster, packaged for dotnet ne… |
+| 2026-12-04 15:24:21 | [Novolis.Work.GitHub](https://www.nuget.org/packages/Novolis.Work.GitHub) | 2027.0.0.78 | Novolis | GitHub Issues adapter for Novolis.Work: label-membership projects, labels, and… |
+| 2026-12-04 15:24:42 | [Novolis.Security.Authentication.Enrollment](https://www.nuget.org/packages/Novolis.Security.Authentication.Enrollment) | 2027.0.0.65 | Novolis | Opaque enrollment / invite tokens and product invite links. Hosts decide delive… |
+| 2026-12-04 15:24:46 | [Novolis.Security.Authentication.Entra](https://www.nuget.org/packages/Novolis.Security.Authentication.Entra) | 2027.0.0.65 | Novolis | Microsoft Entra ID (OpenID Connect) interactive sign-in helpers for ASP.NET Cor… |
+| 2026-12-04 15:24:52 | [Novolis.Security.Authentication.Subjects](https://www.nuget.org/packages/Novolis.Security.Authentication.Subjects) | 2027.0.0.65 | Novolis | Product login subjects: email (default) and OpenID Connect issuer+subject keys.… |
+| 2026-12-04 15:28:35 | [BlackSharp.Driver](https://www.nuget.org/packages/BlackSharp.Driver) | 1.0.0 | BlackSharp.Driver | Cross-platform managed access layer for native hardware backends. |
+| 2026-12-04 15:38:15 | [Linbik.Server.Mcp](https://www.nuget.org/packages/Linbik.Server.Mcp) | 1.2.12 | tepecam18 | Expose ASP.NET Core endpoints as MCP tools with Linbik Agent authentication. |
+| 2026-12-04 15:51:34 | [GCrypt.Extensions.DependencyInjection](https://www.nuget.org/packages/GCrypt.Extensions.DependencyInjection) | 2.0.0 | Gaurav Gohel | Dependency Injection extensions for GCrypt. |
+| 2026-12-04 15:56:28 | [MartletUI.Core](https://www.nuget.org/packages/MartletUI.Core) | 0.1.0 | Yohann Breuil | The API of Martlet, a declarative UI framework for .NET in the style of SwiftUI… |
+| 2026-12-04 15:56:29 | [MartletUI](https://www.nuget.org/packages/MartletUI) | 0.1.0 | Yohann Breuil | Martlet, a declarative UI framework for .NET: write your user interface in C#,… |
+| 2026-12-04 16:01:03 | [Hevolus.XRCopilotLab.Client.Public.Voice](https://www.nuget.org/packages/Hevolus.XRCopilotLab.Client.Public.Voice) | 2.10.0 | Hevolus Innovation | Voice NPC client for Hevolus XRCopilotLab: H-Verse scenes from .NET and Unity (… |
+| 2026-12-04 16:02:07 | [Emplaca.Tracking](https://www.nuget.org/packages/Emplaca.Tracking) | 0.1.0-alpha | Davi Luis | Multi-frame voting, plate tracking and whitelist matching for Emplaca. |
+| 2026-12-04 16:02:10 | [Emplaca.Core](https://www.nuget.org/packages/Emplaca.Core) | 0.1.0-alpha | Davi Luis | Contracts and syntactic decoder for Brazilian license plate recognition (Mercos… |
+| 2026-12-04 16:02:13 | [Emplaca.Onnx](https://www.nuget.org/packages/Emplaca.Onnx) | 0.1.0-alpha | Davi Luis | ONNX Runtime plate recognizer for Emplaca.Core (CPU by default; DirectML/CUDA v… |
+| 2026-12-04 16:02:44 | [Raksha.SampleMcpServer](https://www.nuget.org/packages/Raksha.SampleMcpServer) | 0.1.0-beta | MyMCPServer | An MCP server using the MCP C# SDK. |
 
 ## Data source
 
