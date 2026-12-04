@@ -12,24 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 03:22 UTC
+## Latest list — 2026-12-04 04:20 UTC
 
-New packages created between 2026-12-04 02:18 UTC and 2026-12-04 03:22 UTC.
+New packages created between 2026-12-04 03:22 UTC and 2026-12-04 04:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-04T03-22-06-396208Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-04T04-20-25-945836Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-04 02:18:56 | [ZhileTime.Hope.AIAgentManagement.Installer](https://www.nuget.org/packages/ZhileTime.Hope.AIAgentManagement.Installer) | 13.1.0 | ZhileTime | HOPE modular application framework package: ZhileTime.Hope.AIAgentManagement.In… |
-| 2026-12-04 02:21:26 | [ZhileTime.ClientSimulation.Installer](https://www.nuget.org/packages/ZhileTime.ClientSimulation.Installer) | 13.1.0 | ZhileTime | HOPE modular application framework package: ZhileTime.ClientSimulation.Installe… |
-| 2026-12-04 02:36:59 | [Universal.Operative.Sdk.Twilio](https://www.nuget.org/packages/Universal.Operative.Sdk.Twilio) | 1.0.0 | Andrew Ong | General Twilio REST API tool for Universal.Operative.Sdk, using host-managed cr… |
-| 2026-12-04 02:40:54 | [Sanv.NET.Core](https://www.nuget.org/packages/Sanv.NET.Core) | 1.0.0 | SanvTech | Sanv.NET 框架核心库，包含系统管理、认证授权、缓存、日志、文件、作业调度等基础能力。 |
-| 2026-12-04 02:41:10 | [DZen.MLDsa](https://www.nuget.org/packages/DZen.MLDsa) | 1.0.0 | Joe Dluzen | Managed implementation of FIPS 204 ML-DSA signatures with scalar and optional x… |
-| 2026-12-04 02:53:14 | [Neodraft.Sdk](https://www.nuget.org/packages/Neodraft.Sdk) | 0.1.0 | Neodraft-Dev | Public API for building Neodraft Doodles (libraries) and Buckrams (plugins). |
-| 2026-12-04 02:58:42 | [DotNetDesk.Core](https://www.nuget.org/packages/DotNetDesk.Core) | 1.0.0 | DotNetDesk contributors | Managed RDP and VNC client stack for .NET 10. Bouncy Castle TLS, SimdSkia pixel… |
-| 2026-12-04 02:59:13 | [Core.CAT240](https://www.nuget.org/packages/Core.CAT240) | 6.12.4 | XXXSS | Core.CAT240 Asterix-Cat240 协议解析类库 |
-| 2026-12-04 03:15:08 | [bottlenoselabs.Assetyard.Models3D.Blender](https://www.nuget.org/packages/bottlenoselabs.Assetyard.Models3D.Blender) | 26.12.0 | bottlenoselabs | Describe 3D models in C#: meshes, materials, skeletons, animations and Blender'… |
-| 2026-12-04 03:15:13 | [bottlenoselabs.Sdk.Library](https://www.nuget.org/packages/bottlenoselabs.Sdk.Library) | 26.12.0 | bottlenoselabs | The MSBuild SDK for C# libraries at Bottlenose Labs, checked to work in apps co… |
+| 2026-12-04 03:24:03 | [Tetra3Sharp](https://www.nuget.org/packages/Tetra3Sharp) | 1.0.0 | Kyle Downs | An unofficial .NET port of tetra3rs 0.14.0, the tetra3 star-pattern plate solve… |
+| 2026-12-04 03:24:59 | [mcusign](https://www.nuget.org/packages/mcusign) | 1.0.2 | josesimoes | mcusign is a .NET version of the image signing part of MCUboot's Python imgtool… |
+| 2026-12-04 03:40:05 | [ppfd](https://www.nuget.org/packages/ppfd) | 0.1.6 | ppfd | Power Platform, but for developers who hate click-ops. Compiles ppfd projects i… |
+| 2026-12-04 03:43:31 | [bottlenoselabs.GameEngine](https://www.nuget.org/packages/bottlenoselabs.GameEngine) | 26.12.0 | bottlenoselabs | What games are made of, on top of bottlenoselabs.SDL: 3D models from .glb files… |
+| 2026-12-04 03:49:24 | [TikUltra](https://www.nuget.org/packages/TikUltra) | 1.0.0 | TikUltra | Official C# / .NET SDK for the TikUltra TikTok mobile API gateway. |
+| 2026-12-04 03:52:50 | [Net10Audit](https://www.nuget.org/packages/Net10Audit) | 0.1.0 | Trần Quang Minh | Scans a .NET solution and writes a Markdown report of what needs to change to m… |
+| 2026-12-04 03:55:32 | [Sc2Depot](https://www.nuget.org/packages/Sc2Depot) | 1.0.0 | ipax77 | Offline .NET 10 readers for StarCraft II Battle.net depot files. Supports S2GS… |
+| 2026-12-04 03:56:04 | [Sc2Depot.Cli](https://www.nuget.org/packages/Sc2Depot.Cli) | 1.0.0 | ipax77 | Offline command-line JSON export for StarCraft II S2GS game summaries and plain… |
+| 2026-12-04 04:00:41 | [BfTexSharp](https://www.nuget.org/packages/BfTexSharp) | 1.0.0 | Bladesaw Studios | DDS reading and writing, and BCn and ASTC decoding, for the textures in Nintend… |
+| 2026-12-04 04:01:09 | [TabGen.StringUtils](https://www.nuget.org/packages/TabGen.StringUtils) | 1.0.0 | shjuka | Small, dependency-free string extension methods (Truncate, IsBlank, ...). |
 
 ## Data source
 
