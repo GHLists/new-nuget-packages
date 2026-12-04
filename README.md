@@ -12,25 +12,42 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 05:21 UTC
+## Latest list — 2026-12-04 06:19 UTC
 
-New packages created between 2026-12-04 04:20 UTC and 2026-12-04 05:21 UTC.
+New packages created between 2026-12-04 05:22 UTC and 2026-12-04 06:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-04T05-21-13-079436Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-04T06-19-19-22785Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-04 04:20:50 | [PureDb.SqlSugar](https://www.nuget.org/packages/PureDb.SqlSugar) | 1.1.0 | PureDb contributors | SqlSugar integration using native PureDb files with a per-client managed ADO.NE… |
-| 2026-12-04 04:22:04 | [Werecodent.CreateAndFake.Design](https://www.nuget.org/packages/Werecodent.CreateAndFake.Design) | 2.0.1 | Werecodent,CreateAndFake Cont… | Create & Fake is a test support library, developed by humans, that makes robust… |
-| 2026-12-04 04:22:04 | [Werecodent.CreateAndFake.MSTest.v3](https://www.nuget.org/packages/Werecodent.CreateAndFake.MSTest.v3) | 2.0.1 | Werecodent,CreateAndFake Cont… | Create & Fake is a test support library, developed by humans, that makes robust… |
-| 2026-12-04 04:22:04 | [Werecodent.CreateAndFake.MSTest.v4](https://www.nuget.org/packages/Werecodent.CreateAndFake.MSTest.v4) | 2.0.1 | Werecodent,CreateAndFake Cont… | Create & Fake is a test support library, developed by humans, that makes robust… |
-| 2026-12-04 04:22:05 | [Werecodent.CreateAndFake.NUnit.v3](https://www.nuget.org/packages/Werecodent.CreateAndFake.NUnit.v3) | 2.0.1 | Werecodent,CreateAndFake Cont… | Create & Fake is a test support library, developed by humans, that makes robust… |
-| 2026-12-04 04:22:05 | [Werecodent.CreateAndFake.Toolbox](https://www.nuget.org/packages/Werecodent.CreateAndFake.Toolbox) | 2.0.1 | Werecodent,CreateAndFake Cont… | Create & Fake is a test support library, developed by humans, that makes robust… |
-| 2026-12-04 04:22:05 | [Werecodent.CreateAndFake.xUnit.v2](https://www.nuget.org/packages/Werecodent.CreateAndFake.xUnit.v2) | 2.0.1 | Werecodent,CreateAndFake Cont… | Create & Fake is a test support library, developed by humans, that makes robust… |
-| 2026-12-04 04:22:07 | [Werecodent.CreateAndFake.xUnit.v3](https://www.nuget.org/packages/Werecodent.CreateAndFake.xUnit.v3) | 2.0.1 | Werecodent,CreateAndFake Cont… | Create & Fake is a test support library, developed by humans, that makes robust… |
-| 2026-12-04 04:46:07 | [Vane.Pack](https://www.nuget.org/packages/Vane.Pack) | 1.0.0 | qingsongwang | Vane.Pack：面向 .NET 10 的高性能二进制序列化库（反射 + 源生成双路径，微内核；基元标量读侧零分配，集合读侧按元素数一次性扩容）。 |
-| 2026-12-04 04:47:18 | [Vane.Pack.SourceGenerator](https://www.nuget.org/packages/Vane.Pack.SourceGenerator) | 1.0.0 | qingsongwang | Vane.Pack 的 Roslyn 源生成器：为 [Ordered] 契约类型在编译期直出读写代码（netstandard2.0 分析器）。 |
-| 2026-12-04 05:13:39 | [Findx.SkiaSharp](https://www.nuget.org/packages/Findx.SkiaSharp) | 11.1.2026.1204 | Findx | 图片处理（验证码、缩放、裁剪、压缩、二值化、旋转、翻转、添加图片、添加文字、水印、元数据读取），基于SkiaSharp实现 |
+| 2026-12-04 05:25:46 | [AkazaRenn.Windows.LocalSettings](https://www.nuget.org/packages/AkazaRenn.Windows.LocalSettings) | 1.0.1 | AkazaRenn | A C# source generator for strongly typed Windows local settings. |
+| 2026-12-04 05:30:44 | [ImmutableLedger](https://www.nuget.org/packages/ImmutableLedger) | 0.6.0 | Sentivium Team | Independent, stream-partitioned, SHA-256 hash-chained immutable ledger for .NET… |
+| 2026-12-04 05:30:47 | [ImmutableLedger.AzureConfidentialLedger](https://www.nuget.org/packages/ImmutableLedger.AzureConfidentialLedger) | 0.6.0 | Sentivium Team | Azure Confidential Ledger (hardware TEE-backed) storage tier for ImmutableLedge… |
+| 2026-12-04 05:30:49 | [ImmutableLedger.SqlServer](https://www.nuget.org/packages/ImmutableLedger.SqlServer) | 0.6.0 | Sentivium Team | SQL Server and Azure SQL Ledger storage tier for ImmutableLedger supporting nat… |
+| 2026-12-04 05:30:52 | [ImmutableLedger.ImmuDb](https://www.nuget.org/packages/ImmutableLedger.ImmuDb) | 0.6.0 | Sentivium Team | immudb cryptographic ledger database storage tier for ImmutableLedger using Imm… |
+| 2026-12-04 05:30:55 | [ImmutableLedger.PostgreSql](https://www.nuget.org/packages/ImmutableLedger.PostgreSql) | 0.6.0 | Sentivium Team | PostgreSQL storage tier for ImmutableLedger using Npgsql with database-level im… |
+| 2026-12-04 05:30:59 | [ImmutableLedger.Sqlite](https://www.nuget.org/packages/ImmutableLedger.Sqlite) | 0.6.0 | Sentivium Team | SQLite storage tier for ImmutableLedger using Microsoft.Data.Sqlite with WAL du… |
+| 2026-12-04 05:46:00 | [MinecraftSkinRender.Direct3D](https://www.nuget.org/packages/MinecraftSkinRender.Direct3D) | 1.3.0 | Coloryr | Minecraft皮肤渲染，Direct3D渲染器 |
+| 2026-12-04 05:46:02 | [MinecraftSkinRender.Vulkan.KHR](https://www.nuget.org/packages/MinecraftSkinRender.Vulkan.KHR) | 1.3.0 | Coloryr | Package Description |
+| 2026-12-04 05:46:03 | [MinecraftSkinRender.Draw3D.Skia](https://www.nuget.org/packages/MinecraftSkinRender.Draw3D.Skia) | 1.3.0 | Coloryr | Package Description |
+| 2026-12-04 05:46:09 | [MinecraftSkinRender.Vulkan.Avalonia](https://www.nuget.org/packages/MinecraftSkinRender.Vulkan.Avalonia) | 1.3.0 | Coloryr | Package Description |
+| 2026-12-04 05:46:12 | [MinecraftSkinRender.Direct3D.Wpf](https://www.nuget.org/packages/MinecraftSkinRender.Direct3D.Wpf) | 1.3.0 | Coloryr | Package Description |
+| 2026-12-04 05:46:14 | [MinecraftSkinRender.Draw3D.Wgpu](https://www.nuget.org/packages/MinecraftSkinRender.Draw3D.Wgpu) | 1.3.0 | Coloryr | Package Description |
+| 2026-12-04 05:46:15 | [MinecraftSkinRender.Draw2D](https://www.nuget.org/packages/MinecraftSkinRender.Draw2D) | 1.3.0 | Coloryr | Minecraft皮肤渲染，皮肤图片渲染器 |
+| 2026-12-04 05:46:20 | [MinecraftSkinRender.OpenGL.Avalonia](https://www.nuget.org/packages/MinecraftSkinRender.OpenGL.Avalonia) | 1.3.0 | Coloryr | Package Description |
+| 2026-12-04 05:46:23 | [MinecraftSkinRender.Vulkan](https://www.nuget.org/packages/MinecraftSkinRender.Vulkan) | 1.3.0 | Coloryr | Package Description |
+| 2026-12-04 05:46:25 | [MinecraftSkinRender.Wgpu.Avalonia](https://www.nuget.org/packages/MinecraftSkinRender.Wgpu.Avalonia) | 1.3.0 | Coloryr | Package Description |
+| 2026-12-04 05:46:26 | [MinecraftSkinRender.Vulkan.Wpf](https://www.nuget.org/packages/MinecraftSkinRender.Vulkan.Wpf) | 1.3.0 | Coloryr | Package Description |
+| 2026-12-04 05:46:29 | [MinecraftSkinRender.Wgpu](https://www.nuget.org/packages/MinecraftSkinRender.Wgpu) | 1.3.0 | Coloryr | Package Description |
+| 2026-12-04 05:46:30 | [MinecraftSkinRender.Wpf](https://www.nuget.org/packages/MinecraftSkinRender.Wpf) | 1.3.0 | Coloryr | Package Description |
+| 2026-12-04 05:46:32 | [MinecraftSkinRender.Wgpu.Wpf](https://www.nuget.org/packages/MinecraftSkinRender.Wgpu.Wpf) | 1.3.0 | Coloryr | Package Description |
+| 2026-12-04 05:46:34 | [MinecraftSkinRender.Direct3D.DX12](https://www.nuget.org/packages/MinecraftSkinRender.Direct3D.DX12) | 1.3.0 | Coloryr | Minecraft皮肤渲染，Direct3D 12渲染器 |
+| 2026-12-04 05:46:35 | [MinecraftSkinRender.Direct3D.Avalonia](https://www.nuget.org/packages/MinecraftSkinRender.Direct3D.Avalonia) | 1.3.0 | Coloryr | Package Description |
+| 2026-12-04 05:46:37 | [MinecraftSkinRender.OpenGL.Wpf](https://www.nuget.org/packages/MinecraftSkinRender.OpenGL.Wpf) | 1.3.0 | Coloryr | Package Description |
+| 2026-12-04 05:46:40 | [MinecraftSkinRender.Avalonia](https://www.nuget.org/packages/MinecraftSkinRender.Avalonia) | 1.3.0 | Coloryr | Package Description |
+| 2026-12-04 05:59:45 | [Impetus.AspNetCore](https://www.nuget.org/packages/Impetus.AspNetCore) | 0.0.1-placeholder | JohnCampionJr | Reserved for Impetus.AspNetCore: the Impetus adapter for ASP.NET Core. https://… |
+| 2026-12-04 06:00:06 | [Impetus.Zod](https://www.nuget.org/packages/Impetus.Zod) | 0.0.1-placeholder | JohnCampionJr | Reserved for Impetus.Zod: Zod-identical validation for Impetus apps. https://im… |
+| 2026-12-04 06:07:08 | [dotnet-sqlsugar-to-sql](https://www.nuget.org/packages/dotnet-sqlsugar-to-sql) | 1.1.0 | dotnet-sqlsugar-to-sql | 读取 SqlSugar 实体定义，生成多种数据库的安全（只新增）建表 / 增量更新 SQL 脚本。 |
 
 ## Data source
 

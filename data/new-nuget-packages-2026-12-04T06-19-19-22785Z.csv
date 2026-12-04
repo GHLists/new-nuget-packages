@@ -1,0 +1,29 @@
+created_at,package,version,authors,description
+2026-12-04T05:25:46.157Z,AkazaRenn.Windows.LocalSettings,1.0.1,AkazaRenn,A C# source generator for strongly typed Windows local settings.
+2026-12-04T05:30:44.297Z,ImmutableLedger,0.6.0,Sentivium Team,"Independent, stream-partitioned, SHA-256 hash-chained immutable ledger for .NET with pluggable storage backends (SQLite, SQL Server Ledger, PostgreSQL, immudb, Azure Confidential Ledger)."
+2026-12-04T05:30:47.38Z,ImmutableLedger.AzureConfidentialLedger,0.6.0,Sentivium Team,Azure Confidential Ledger (hardware TEE-backed) storage tier for ImmutableLedger using Azure.Security.ConfidentialLedger.
+2026-12-04T05:30:49.71Z,ImmutableLedger.SqlServer,0.6.0,Sentivium Team,SQL Server and Azure SQL Ledger storage tier for ImmutableLedger supporting native APPEND_ONLY ledger tables and fallback immutability triggers.
+2026-12-04T05:30:52.72Z,ImmutableLedger.ImmuDb,0.6.0,Sentivium Team,immudb cryptographic ledger database storage tier for ImmutableLedger using ImmuDB4Net with client-side Merkle proof verification.
+2026-12-04T05:30:55.577Z,ImmutableLedger.PostgreSql,0.6.0,Sentivium Team,PostgreSQL storage tier for ImmutableLedger using Npgsql with database-level immutability triggers and stream-partitioned sequence enforcement.
+2026-12-04T05:30:59.003Z,ImmutableLedger.Sqlite,0.6.0,Sentivium Team,SQLite storage tier for ImmutableLedger using Microsoft.Data.Sqlite with WAL durability and database-level immutability triggers.
+2026-12-04T05:46:00.69Z,MinecraftSkinRender.Direct3D,1.3.0,Coloryr,Minecraft皮肤渲染，Direct3D渲染器
+2026-12-04T05:46:02.337Z,MinecraftSkinRender.Vulkan.KHR,1.3.0,Coloryr,Package Description
+2026-12-04T05:46:03.84Z,MinecraftSkinRender.Draw3D.Skia,1.3.0,Coloryr,Package Description
+2026-12-04T05:46:09.893Z,MinecraftSkinRender.Vulkan.Avalonia,1.3.0,Coloryr,Package Description
+2026-12-04T05:46:12.273Z,MinecraftSkinRender.Direct3D.Wpf,1.3.0,Coloryr,Package Description
+2026-12-04T05:46:14.737Z,MinecraftSkinRender.Draw3D.Wgpu,1.3.0,Coloryr,Package Description
+2026-12-04T05:46:15.657Z,MinecraftSkinRender.Draw2D,1.3.0,Coloryr,Minecraft皮肤渲染，皮肤图片渲染器
+2026-12-04T05:46:20.983Z,MinecraftSkinRender.OpenGL.Avalonia,1.3.0,Coloryr,Package Description
+2026-12-04T05:46:23.137Z,MinecraftSkinRender.Vulkan,1.3.0,Coloryr,Package Description
+2026-12-04T05:46:25.077Z,MinecraftSkinRender.Wgpu.Avalonia,1.3.0,Coloryr,Package Description
+2026-12-04T05:46:26.47Z,MinecraftSkinRender.Vulkan.Wpf,1.3.0,Coloryr,Package Description
+2026-12-04T05:46:29.127Z,MinecraftSkinRender.Wgpu,1.3.0,Coloryr,Package Description
+2026-12-04T05:46:30.927Z,MinecraftSkinRender.Wpf,1.3.0,Coloryr,Package Description
+2026-12-04T05:46:32.34Z,MinecraftSkinRender.Wgpu.Wpf,1.3.0,Coloryr,Package Description
+2026-12-04T05:46:34.553Z,MinecraftSkinRender.Direct3D.DX12,1.3.0,Coloryr,Minecraft皮肤渲染，Direct3D 12渲染器
+2026-12-04T05:46:35.833Z,MinecraftSkinRender.Direct3D.Avalonia,1.3.0,Coloryr,Package Description
+2026-12-04T05:46:37.893Z,MinecraftSkinRender.OpenGL.Wpf,1.3.0,Coloryr,Package Description
+2026-12-04T05:46:40.607Z,MinecraftSkinRender.Avalonia,1.3.0,Coloryr,Package Description
+2026-12-04T05:59:45.793Z,Impetus.AspNetCore,0.0.1-placeholder,JohnCampionJr,Reserved for Impetus.AspNetCore: the Impetus adapter for ASP.NET Core. https://impetus.build
+2026-12-04T06:00:06.91Z,Impetus.Zod,0.0.1-placeholder,JohnCampionJr,Reserved for Impetus.Zod: Zod-identical validation for Impetus apps. https://impetus.build
+2026-12-04T06:07:08.143Z,dotnet-sqlsugar-to-sql,1.1.0,dotnet-sqlsugar-to-sql,读取 SqlSugar 实体定义，生成多种数据库的安全（只新增）建表 / 增量更新 SQL 脚本。
