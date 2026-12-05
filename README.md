@@ -12,26 +12,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 08:18 UTC
+## Latest list — 2026-12-05 09:21 UTC
 
-New packages created between 2026-12-05 07:19 UTC and 2026-12-05 08:18 UTC.
+New packages created between 2026-12-05 08:18 UTC and 2026-12-05 09:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-05T08-18-55-941304Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-05T09-21-31-634826Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-05 07:29:39 | [Gua.Execution](https://www.nuget.org/packages/Gua.Execution) | 0.1.1 | Gua contributors | Gua QA foundation: Gua.Execution. |
-| 2026-12-05 07:34:03 | [Gua.Cloud.Client](https://www.nuget.org/packages/Gua.Cloud.Client) | 0.1.1 | Gua contributors | Gua QA foundation: Gua.Cloud.Client. |
-| 2026-12-05 07:39:18 | [Gua.Execution.Godot](https://www.nuget.org/packages/Gua.Execution.Godot) | 0.1.1 | Gua contributors | Gua QA foundation: Gua.Execution.Godot. |
-| 2026-12-05 07:45:02 | [Gua.Execution.Unity](https://www.nuget.org/packages/Gua.Execution.Unity) | 0.1.1 | Gua contributors | Gua QA foundation: Gua.Execution.Unity. |
-| 2026-12-05 07:49:07 | [Gua.Execution.Custom](https://www.nuget.org/packages/Gua.Execution.Custom) | 0.1.1 | Gua contributors | Gua QA foundation: Gua.Execution.Custom. |
-| 2026-12-05 07:52:46 | [Conch.any](https://www.nuget.org/packages/Conch.any) | 0.6.0 | Tom Laird-McConnell | A TUI application shell: a windowing environment for terminal apps. Hosts multi… |
-| 2026-12-05 07:54:20 | [Gua.Execution.Cloud](https://www.nuget.org/packages/Gua.Execution.Cloud) | 0.1.1 | Gua contributors | Gua QA foundation: Gua.Execution.Cloud. |
-| 2026-12-05 07:55:29 | [Conch.linux-arm64](https://www.nuget.org/packages/Conch.linux-arm64) | 0.6.0 | Tom Laird-McConnell | A TUI application shell: a windowing environment for terminal apps. Hosts multi… |
-| 2026-12-05 07:58:12 | [Conch.linux-x64](https://www.nuget.org/packages/Conch.linux-x64) | 0.6.0 | Tom Laird-McConnell | A TUI application shell: a windowing environment for terminal apps. Hosts multi… |
-| 2026-12-05 07:59:05 | [Gua.QA.Runner](https://www.nuget.org/packages/Gua.QA.Runner) | 0.1.1 | Gua contributors | Gua QA foundation: Gua.QA.Runner. |
-| 2026-12-05 08:00:44 | [Conch.osx-arm64](https://www.nuget.org/packages/Conch.osx-arm64) | 0.6.0 | Tom Laird-McConnell | A TUI application shell: a windowing environment for terminal apps. Hosts multi… |
-| 2026-12-05 08:02:56 | [Conch.win-arm64](https://www.nuget.org/packages/Conch.win-arm64) | 0.6.0 | Tom Laird-McConnell | A TUI application shell: a windowing environment for terminal apps. Hosts multi… |
+| 2026-12-05 08:24:58 | [ChsBuffer.Avalonia.AppHost.Skia4](https://www.nuget.org/packages/ChsBuffer.Avalonia.AppHost.Skia4) | 12.0.8 | ChsBuffer | Prelinked Avalonia apphost/singlefilehost template package for .NET 10 and .NET… |
+| 2026-12-05 08:25:00 | [ChsBuffer.Avalonia.AppHost.Skia4.linux-musl-arm64](https://www.nuget.org/packages/ChsBuffer.Avalonia.AppHost.Skia4.linux-musl-arm64) | 12.0.8 | ChsBuffer | Prelinked Avalonia apphost/singlefilehost templates for linux-musl-arm64 (net10… |
+| 2026-12-05 08:25:04 | [ChsBuffer.Avalonia.AppHost.Skia4.linux-musl-x64](https://www.nuget.org/packages/ChsBuffer.Avalonia.AppHost.Skia4.linux-musl-x64) | 12.0.8 | ChsBuffer | Prelinked Avalonia apphost/singlefilehost templates for linux-musl-x64 (net10.0… |
+| 2026-12-05 08:25:13 | [ChsBuffer.Avalonia.AppHost.Skia4.linux-x64](https://www.nuget.org/packages/ChsBuffer.Avalonia.AppHost.Skia4.linux-x64) | 12.0.8 | ChsBuffer | Prelinked Avalonia apphost/singlefilehost templates for linux-x64 (net10.0, net… |
+| 2026-12-05 08:25:16 | [ChsBuffer.Avalonia.AppHost.Skia4.win-x64](https://www.nuget.org/packages/ChsBuffer.Avalonia.AppHost.Skia4.win-x64) | 12.0.8 | ChsBuffer | Prelinked Avalonia apphost/singlefilehost templates for win-x64 (net10.0, net11… |
+| 2026-12-05 08:25:28 | [ChsBuffer.Avalonia.AppHost.Skia4.win-arm64](https://www.nuget.org/packages/ChsBuffer.Avalonia.AppHost.Skia4.win-arm64) | 12.0.8 | ChsBuffer | Prelinked Avalonia apphost/singlefilehost templates for win-arm64 (net10.0, net… |
+| 2026-12-05 08:54:31 | [HeroASTM01.DX](https://www.nuget.org/packages/HeroASTM01.DX) | 1.1.8 | X2031 | Package Description |
+| 2026-12-05 08:54:49 | [HeroASTM02.DX](https://www.nuget.org/packages/HeroASTM02.DX) | 1.1.8 | X2031 | Package Description |
+| 2026-12-05 08:58:17 | [Iwxxm.Net.Export.GeoPackage](https://www.nuget.org/packages/Iwxxm.Net.Export.GeoPackage) | 1.1.0 | 0neTX | Optional Iwxxm.Net add-on that exports parsed IWXXM 2025-2 documents (METAR, SP… |
 
 ## Data source
 

@@ -1,0 +1,10 @@
+created_at,package,version,authors,description
+2026-12-05T08:24:58.323Z,ChsBuffer.Avalonia.AppHost.Skia4,12.0.8,ChsBuffer,"Prelinked Avalonia apphost/singlefilehost template package for .NET 10 and .NET 11 on Windows, Linux and Alpine Linux, with static ANGLE, SkiaSharp 4.159.0 and HarfBuzzSharp 15.0.0.100 native libraries."
+2026-12-05T08:25:00.84Z,ChsBuffer.Avalonia.AppHost.Skia4.linux-musl-arm64,12.0.8,ChsBuffer,"Prelinked Avalonia apphost/singlefilehost templates for linux-musl-arm64 (net10.0, net11.0), with static native libraries (SkiaSharp 4.159.0)."
+2026-12-05T08:25:04.613Z,ChsBuffer.Avalonia.AppHost.Skia4.linux-musl-x64,12.0.8,ChsBuffer,"Prelinked Avalonia apphost/singlefilehost templates for linux-musl-x64 (net10.0, net11.0), with static native libraries (SkiaSharp 4.159.0)."
+2026-12-05T08:25:13.963Z,ChsBuffer.Avalonia.AppHost.Skia4.linux-x64,12.0.8,ChsBuffer,"Prelinked Avalonia apphost/singlefilehost templates for linux-x64 (net10.0, net11.0), with static native libraries (SkiaSharp 4.159.0)."
+2026-12-05T08:25:16.573Z,ChsBuffer.Avalonia.AppHost.Skia4.win-x64,12.0.8,ChsBuffer,"Prelinked Avalonia apphost/singlefilehost templates for win-x64 (net10.0, net11.0), with static native libraries (SkiaSharp 4.159.0)."
+2026-12-05T08:25:28.417Z,ChsBuffer.Avalonia.AppHost.Skia4.win-arm64,12.0.8,ChsBuffer,"Prelinked Avalonia apphost/singlefilehost templates for win-arm64 (net10.0, net11.0), with static native libraries (SkiaSharp 4.159.0)."
+2026-12-05T08:54:31.973Z,HeroASTM01.DX,1.1.8,X2031,Package Description
+2026-12-05T08:54:49.493Z,HeroASTM02.DX,1.1.8,X2031,Package Description
+2026-12-05T08:58:17.673Z,Iwxxm.Net.Export.GeoPackage,1.1.0,0neTX,"Optional Iwxxm.Net add-on that exports parsed IWXXM 2025-2 documents (METAR, SPECI, TAF, SIGMET, AIRMET, advisories, SIGWX and bulletins) to OGC GeoPackage (.gpkg) files: one feature table per geometry kind, the reports and the document metadata, with deterministic output. The SQLite file is writte…"
