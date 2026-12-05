@@ -1,0 +1,7 @@
+created_at,package,version,authors,description
+2026-12-05T16:35:50.533Z,Zardakus.Amber,0.1.0,Zardakus,"Generates characterization tests (xUnit) for legacy C# code with an LLM. Only tests that compile, pass deterministically and assert something real are delivered, and the code under test is never modified."
+2026-12-05T16:57:16.293Z,OpenERPBuilderKit.Templates,1.0.0,OpenERPBuilderKit Contributors,"A production-oriented .NET 10 Modular Monolith ERP and CRM starter kit template with Identity, JWT/Refresh Token auth, RBAC, Inventory Management, EF Core 10 (SQLite & PostgreSQL), and React + TypeScript frontend foundation."
+2026-12-05T17:03:05.523Z,StellarWorks,1.0.0,StriderDev,"The StellarWorks API and runtime for StellarDrive gameplay, content, multiplayer, assets and persistence."
+2026-12-05T17:03:28.647Z,XamlHostingKit.Static,0.2.0,"COMplicated,Ahmed605,Dongle,Guerra24","System XAML hosting library for Desktop apps with smooth resizing, backwards compatibility down to Windows 8.1, and more!"
+2026-12-05T17:05:59.853Z,XamlHostingKit.Static.DynCRT,0.2.0,"COMplicated,Ahmed605,Dongle,Guerra24","System XAML hosting library for Desktop apps with smooth resizing, backwards compatibility down to Windows 8.1, and more!"
+2026-12-05T17:10:59.113Z,G4.CORE.Database,26.1.0,glauber.maximiano@gmail.com,Repositório PostgreSQL para banco único e multi-tenant. Outros SGBDs entram como provedores novos.
