@@ -1,0 +1,30 @@
+created_at,package,version,authors,description
+2026-12-05T03:31:42.393Z,Novolis.Avalonia.Work,2027.0.1.278,Novolis,"Avalonia work board and commit choice bound to Novolis.Work. The host supplies the store, sign-in, and push."
+2026-12-05T03:32:49.797Z,Novolis.AssetStudio,2027.0.1.7,Novolis,"dotnet tool novolis-assetstudio — headless visual recipe validation, inspection, graph export, generation, baking, and builds."
+2026-12-05T03:32:52.32Z,Novolis.AssetStudio.Export,2027.0.1.7,Novolis,"Deterministic, host-neutral Asset Studio definition, code, packed, bake, documentation, and build exports."
+2026-12-05T03:32:55.113Z,Novolis.AssetStudio.Import,2027.0.1.7,Novolis,"Bounded, host-neutral Asset Studio recipe import contracts."
+2026-12-05T03:36:45.013Z,Novolis.Tools.AgentDev,2027.0.1.7,Novolis,"Capability-gated development, debug, and test agent profile."
+2026-12-05T03:36:50.97Z,Novolis.Tools.AgentDev.Cli,2027.0.1.7,Novolis,dotnet tool novolis-agent-dev — MCP and stdio host for the development agent profile.
+2026-12-05T03:37:03.823Z,Novolis.Tools.CanvasHtml,2027.0.1.7,Novolis,Render Cursor .canvas.tsx files to self-contained HTML.
+2026-12-05T03:37:15.73Z,Novolis.Tools.CanvasHtml.Cli,2027.0.1.7,Novolis,dotnet tool novolis-canvas-html — render Cursor .canvas.tsx files to self-contained HTML.
+2026-12-05T03:37:20.213Z,Novolis.Tools.Clockify,2027.0.1.7,Novolis,Clockify REST API client for Novolis developer tools and scripts.
+2026-12-05T03:37:27.473Z,Novolis.Tools.Clockify.Cli,2027.0.1.7,Novolis,dotnet tool novolis-clockify — agent-friendly Clockify time tracking CLI.
+2026-12-05T03:38:12.693Z,Novolis.Tools.CodeQuality,2027.0.1.7,Novolis,Solution-wide readability-complexity reporting using Novolis.Analyzers.ReadabilityComplexity.
+2026-12-05T03:39:25.897Z,Novolis.Tools.CodeQuality.Cli,2027.0.1.7,Novolis,dotnet tool novolis-code-quality — readability-complexity report across an SLNX solution.
+2026-12-05T03:43:53.927Z,Animal.Casino.Bingo,1.0.0,"Gary E. Kellstrom, III","75-ball video bingo for MonoGame games, on top of Animal.Casino: cards, the ball draw, patterns (lines, stamps, corners, X, frame, blackout...), a paytable, and extra balls priced from their real value. Platform-neutral."
+2026-12-05T03:43:55.06Z,Animal.Casino.Baccarat,1.0.0,"Gary E. Kellstrom, III","Baccarat (punto banco) for MonoGame games, on top of Animal.Casino and Animal.Cards: the third-card rules, player/banker/tie and pair bets, commission, payouts and a shoe history for scoreboards. Platform-neutral."
+2026-12-05T03:43:55.573Z,Animal.Cards.Poker,1.0.0,"Gary E. Kellstrom, III","Poker hand evaluation for Animal.Cards: score and compare 1 to 5 card hands, pick the best 5 of 7, hand names (""FULL HOUSE, KINGS OVER SEVENS""), and the joker as Pai Gow's bug. Fast and allocation-free for simulations. Platform-neutral."
+2026-12-05T03:43:55.607Z,Animal.Backgammon,1.0.0,"Gary E. Kellstrom, III","Backgammon for MonoGame games: the board, every legal move for a roll (bar, hits, bearing off, use-both-dice rules), the doubling cube, gammons and backgammons, and a computer opponent. Platform-neutral."
+2026-12-05T03:44:02.017Z,Animal.Dice,1.0.0,"Gary E. Kellstrom, III","Dice for MonoGame games, on top of Animal: rolling, drawing dice with shapes (any value, any angle) and a tumbling throw animation. For any dice game. Platform-neutral."
+2026-12-05T03:44:02.8Z,Animal.Casino.Poker,1.0.0,"Gary E. Kellstrom, III","Poker tables for MonoGame games, playing no-limit Texas Hold'em, pot-limit Omaha and fixed-limit Seven-Card Stud: a table engine (blinds, antes and bring-ins, button, min-raise rules, all-ins, side pots, uncalled bets, showdown and split pots) and computer players with personalities that judge thei…"
+2026-12-05T03:44:03.11Z,Animal.Casino.TileFlip,1.0.0,"Gary E. Kellstrom, III","A tile-flipping logic game for MonoGame casino games, on top of Animal.Casino: a grid of hidden 1s, 2s, 3s and hazards with row and column hints, a score that multiplies with every flip, endless levels with entry fees, and a pot you cash out between levels. Platform-neutral."
+2026-12-05T03:44:07.663Z,Animal.Casino.PaiGow,1.0.0,"Gary E. Kellstrom, III","Pai Gow Poker for MonoGame games, on top of Animal.Casino and Animal.Cards.Poker: 53-card deck with the joker, setting a 5-card high and 2-card low hand, a rule-based house way, copies to the dealer, 5% commission and the Fortune bonus side bet. Platform-neutral."
+2026-12-05T03:44:09.15Z,Animal.Casino.Craps,1.0.0,"Gary E. Kellstrom, III","Craps for MonoGame games, on top of Animal.Casino: pass/don't pass, come/don't come, true odds (3-4-5x), place bets, field, hardways and one-roll proposition bets, with the point, come-out rules and payouts. Platform-neutral."
+2026-12-05T03:44:11.1Z,Animal.Casino.Slots,1.0.0,"Gary E. Kellstrom, III","Slot machines for MonoGame games, on top of Animal.Casino: reels, paylines or ways to win, wilds (multipliers, expanding, sticky), scatters, free spins, feature triggers (scatters, line-ups, symbols on set reels, collection meters, mystery events) and reusable bonus games (pick, match-3 jackpots, w…"
+2026-12-05T03:48:53.347Z,Facet.Branding,1.0.0,Facet.Branding,Package Description
+2026-12-05T03:48:54.72Z,Facet.Connect.Office365,1.0.0,Facet.Connect.Office365,Package Description
+2026-12-05T03:49:48.403Z,Dignite.Site.BlobManagement.Migration,3.0.0,Dignite,Package Description
+2026-12-05T04:07:13.447Z,ARMunro.Facet,1.0.0,ARmunro,Core library for the Facet .NET suite.
+2026-12-05T04:07:15.033Z,ARMunro.Facet.Branding,1.0.0,ARmunro,Icon and branding generation tools for the Facet .NET suite.
+2026-12-05T04:07:16.633Z,ARMunro.Facet.Connect.Office365,1.0.0,ARmunro,Office 365 and Microsoft Graph integration services for the Facet .NET suite.
+2026-12-05T04:07:18.267Z,ARMunro.Facet.Ui.Wpf,1.0.0,ARmunro,High-density dark slate WPF UI framework and controls library.
