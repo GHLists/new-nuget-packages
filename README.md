@@ -12,26 +12,27 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 19:20 UTC
+## Latest list — 2026-12-05 20:20 UTC
 
-New packages created between 2026-12-05 18:22 UTC and 2026-12-05 19:20 UTC.
+New packages created between 2026-12-05 19:20 UTC and 2026-12-05 20:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-05T19-20-53-89662Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-05T20-20-47-765506Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-05 18:28:18 | [WebTools.StcAjaxInformation](https://www.nuget.org/packages/WebTools.StcAjaxInformation) | 10.0.0 | WebTools.StcAjaxInformation | Package Description |
-| 2026-12-05 18:28:44 | [WebTools.StcCodeViewStd](https://www.nuget.org/packages/WebTools.StcCodeViewStd) | 10.0.0 | WebTools.StcCodeViewStd | Package Description |
-| 2026-12-05 18:29:20 | [WebTools.StcTools](https://www.nuget.org/packages/WebTools.StcTools) | 10.0.0 | WebTools.StcTools | Package Description |
-| 2026-12-05 18:29:46 | [WebTools.StcTree](https://www.nuget.org/packages/WebTools.StcTree) | 10.0.0 | WebTools.StcTree | Package Description |
-| 2026-12-05 18:32:05 | [JDogo](https://www.nuget.org/packages/JDogo) | 3.0.0 | JDogo contributors | JDogo, a compact, lossless text format for JSON-like data, made for LLM prompts… |
-| 2026-12-05 18:33:48 | [Gridora](https://www.nuget.org/packages/Gridora) | 1.0.0 | Afshin Moradi | A lightweight server-side data grid and card component library for ASP.NET Core. |
-| 2026-12-05 19:01:01 | [Xui.Middleware.DevTools](https://www.nuget.org/packages/Xui.Middleware.DevTools) | 0.0.343-alpha | Xui Apps | Package Description |
-| 2026-12-05 19:01:03 | [Xui.Runtime.Android.Host](https://www.nuget.org/packages/Xui.Runtime.Android.Host) | 0.0.343-alpha | Xui Apps | Package Description |
-| 2026-12-05 19:02:27 | [Xui.Runtime.Android](https://www.nuget.org/packages/Xui.Runtime.Android) | 0.0.343-alpha | Xui Apps | Package Description |
-| 2026-12-05 19:02:31 | [Xui.ToolKit.UI](https://www.nuget.org/packages/Xui.ToolKit.UI) | 0.0.343-alpha | Xui Apps | Package Description |
-| 2026-12-05 19:08:13 | [PublicAiInstall](https://www.nuget.org/packages/PublicAiInstall) | 0.0.86 | CodyTVWeber | Download the public AI pack |
-| 2026-12-05 19:15:18 | [SignGuard.OpenMod](https://www.nuget.org/packages/SignGuard.OpenMod) | 1.0.1 | Nasiva | Unturned OpenMod plugin for sign edit auditing, Discord webhook alerts, session… |
+| 2026-12-05 19:22:03 | [Pinga](https://www.nuget.org/packages/Pinga) | 0.0.0 | Pinga | SDK oficial do Pinga — API de email transacional (pinga.api.br). Em desenvolvim… |
+| 2026-12-05 19:24:54 | [VeloxDev.Extensions.Agent](https://www.nuget.org/packages/VeloxDev.Extensions.Agent) | 14.0.0 | Axvser | MAF-based Workflow Agent extensions for VeloxDev: 60+ function-calling tools, M… |
+| 2026-12-05 19:24:55 | [VeloxDev.Extensions.DependencyInjection](https://www.nuget.org/packages/VeloxDev.Extensions.DependencyInjection) | 14.0.0 | Axvser | Microsoft.Extensions.DependencyInjection integration for VeloxDev workflow grap… |
+| 2026-12-05 19:24:58 | [VeloxDev.Extensions.Execution](https://www.nuget.org/packages/VeloxDev.Extensions.Execution) | 14.0.0 | Axvser | Execution and persistence extensions for VeloxDev.Core: file checkpoints, idemp… |
+| 2026-12-05 19:25:00 | [VeloxDev.Extensions.Telemetry](https://www.nuget.org/packages/VeloxDev.Extensions.Telemetry) | 14.0.0 | Axvser | OpenTelemetry export, tracing and health snapshots for VeloxDev compiled workfl… |
+| 2026-12-05 19:28:36 | [Brainfucknow.DotnetMetrics](https://www.nuget.org/packages/Brainfucknow.DotnetMetrics) | 0.1.0 | DotnetMetrics | Code metrics for C#, F# and Visual Basic: complexity, Halstead, maintainability… |
+| 2026-12-05 19:30:02 | [WizardControls.WinForms](https://www.nuget.org/packages/WizardControls.WinForms) | 1.1.0 | Dwain Snickles | Dark-themed Windows Forms control pack: the L-shaped ImageBox surface with lett… |
+| 2026-12-05 19:53:09 | [Okisioli.Teacups.Connect.GitHub](https://www.nuget.org/packages/Okisioli.Teacups.Connect.GitHub) | 0.1.0 | Okisioli.Teacups.Connect.GitH… | GitHub account connections via OAuth and the GitHub CLI for .NET applications. |
+| 2026-12-05 19:53:12 | [Okisioli.Teacups.Connect.Spotify](https://www.nuget.org/packages/Okisioli.Teacups.Connect.Spotify) | 0.1.0 | Okisioli.Teacups.Connect.Spot… | Spotify account connections via server-side OAuth for .NET applications. |
+| 2026-12-05 19:56:10 | [Elarion.EntityFrameworkCore.Design](https://www.nuget.org/packages/Elarion.EntityFrameworkCore.Design) | 0.5.2 | Simon Wimmesberger | Design-time services for EF Core migrations in an Elarion application (ADR-0134… |
+| 2026-12-05 20:04:23 | [TfsSync](https://www.nuget.org/packages/TfsSync) | 0.7.1 | TfsSync contributors | Stateless CLI to declare, validate, plan, and sync TFS / Azure DevOps work item… |
+| 2026-12-05 20:08:34 | [DexKit](https://www.nuget.org/packages/DexKit) | 1.0.0 | DEX AI Studios | A modern, thoughtfully engineered collection of powerful utilities and develope… |
+| 2026-12-05 20:14:16 | [AutoValidator.Extensions.DependencyInjection](https://www.nuget.org/packages/AutoValidator.Extensions.DependencyInjection) | 1.0.0 | Jon Hawkins | Microsoft.Extensions.DependencyInjection integration for AutoValidator: registe… |
 
 ## Data source
 
