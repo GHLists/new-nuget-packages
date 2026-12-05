@@ -1,0 +1,32 @@
+created_at,package,version,authors,description
+2026-12-05T09:28:07.64Z,XamlMcp.Protocol,1.0.0,Rahul TR,"Shared UI-framework-neutral contract for XamlMcp. Inspect and drive Avalonia, WPF, WinUI, and .NET MAUI apps through MCP, with no UI-framework dependency."
+2026-12-05T09:28:09.99Z,XamlMcp.Agent.Hosting,1.0.0,Rahul TR,"Framework-neutral named-pipe hosting, authentication, and discovery for in-process XamlMcp desktop agents."
+2026-12-05T09:28:12.597Z,XamlMcp.Windows.Input,1.0.0,Rahul TR,Shared guarded Win32 raw-input planning and injection for XamlMcp Windows agents.
+2026-12-05T09:28:15.597Z,XamlMcp.Avalonia,1.0.0,Rahul TR,In-process XamlMcp inspection agent for Avalonia desktop apps. Add the package and call AttachXamlMcp().
+2026-12-05T09:28:18.367Z,XamlMcp.Wpf,1.0.0,Rahul TR,In-process XamlMcp inspection agent for modern .NET WPF desktop apps. Add the package and call AttachXamlMcp().
+2026-12-05T09:28:21.4Z,XamlMcp.WinUI,1.0.0,Rahul TR,In-process XamlMcp inspection agent for unpackaged WinUI 3 applications.
+2026-12-05T09:28:24.87Z,XamlMcp.Maui,1.0.0,Rahul TR,Multiplatform .NET MAUI logical inspection agent for XamlMcp on Windows and Android.
+2026-12-05T09:28:39.577Z,XamlMcp.Server,1.0.0,Rahul TR,"Stdio MCP server (dotnet tool 'xamlmcp') for the framework-neutral XamlMcp protocol. Inspect and drive Avalonia, WPF, WinUI, and .NET MAUI apps through MCP."
+2026-12-05T09:35:03.79Z,VisionIncident,0.1.0,VisionIncident contributors,Aggregate per-frame vision results into explainable incidents — nuisance-alarm reduction and alarm-flood control for computer-vision pipelines.
+2026-12-05T10:01:58.317Z,FxEvents.Enhanced.Client,0.0.5.1-alpha,FxEvents.Client,FxEvents an advanced event subsystem for FiveM Enhanced C# Resources.
+2026-12-05T10:01:59.917Z,FxEvents.Enhanced.Server,0.0.5.1-alpha,FxEvents.Server,FxEvents an advanced event subsystem for FiveM Enhanced C# Resources.
+2026-12-05T10:02:53.647Z,Rubblework,0.1.0,Andrei Timar,"Strongly typed, compile-time OpenAPI client generator for .NET."
+2026-12-05T10:03:21.333Z,Eternet.AspNetCore.Components.Server.QueryGate,1.0.0,Eternet.AspNetCore.Components.Server.QueryGate,Takes turns on the scoped DbContext of a Blazor Server circuit: grid reads and in-process mediator requests never run at the same time. Includes a rule for architecture tests.
+2026-12-05T10:03:26.49Z,Sunmeat.Tamagochi,1.0.0,Олександр Загоруйко,чим корисна ця бібліотека 1-2 реченнями.
+2026-12-05T10:03:56.957Z,CacheOrchestrator.AspNetCore,3.0.0,Ales Marinsek,"ASP.NET Core integration for CacheOrchestrator: Output Cache, client Cache-Control, Admin API, and HTTP domain data-cache helpers."
+2026-12-05T10:03:57.25Z,CacheOrchestrator.AspNetCore.Redis,3.0.0,Ales Marinsek,Redis Output Cache store for CacheOrchestrator.AspNetCore.
+2026-12-05T10:03:57.57Z,CacheOrchestrator.Core,3.0.0,Ales Marinsek,"Http-free core of CacheOrchestrator: domain options, orchestration contracts, invalidation, and cluster command model."
+2026-12-05T10:03:58.18Z,CacheOrchestrator.Edge,3.0.0,Ales Marinsek,Tag-native edge response metadata and queued invalidation for CacheOrchestrator.
+2026-12-05T10:03:58.537Z,CacheOrchestrator.Edge.Cloudflare,3.0.0,Ales Marinsek,Cloudflare tag headers and queued cache purge provider for CacheOrchestrator.Edge.
+2026-12-05T10:03:58.85Z,CacheOrchestrator.Edge.Varnish,3.0.0,Ales Marinsek,Varnish xkey response tags and queued invalidation provider for CacheOrchestrator.Edge.
+2026-12-05T10:03:59.54Z,CacheOrchestrator.FusionCache,3.0.0,Ales Marinsek,FusionCache data-cache provider for CacheOrchestrator.Core.
+2026-12-05T10:04:00.13Z,CacheOrchestrator.FusionCache.Redis,3.0.0,Ales Marinsek,Redis L2 and backplane for CacheOrchestrator.FusionCache.
+2026-12-05T10:04:00.633Z,CacheOrchestrator.HttpBus,3.0.0,Ales Marinsek,"HTTP cluster command bus transport for CacheOrchestrator: invalidate, Version, and TTL commands across instances (Static or ServiceDiscovery membership)."
+2026-12-05T10:04:00.93Z,CacheOrchestrator.HybridCache,3.0.0,Ales Marinsek,Microsoft HybridCache data-cache provider for CacheOrchestrator.Core (subset of Fusion capabilities).
+2026-12-05T10:04:01.593Z,CacheOrchestrator.Redis.Shared,3.0.0,Ales Marinsek,"Support library for CacheOrchestrator Redis backends (connection options and configuration resolution). Not intended to be referenced directly by applications — install CacheOrchestrator.Redis, CacheOrchestrator.AspNetCore.Redis, or CacheOrchestrator.FusionCache.Redis instead."
+2026-12-05T10:08:19.583Z,Inertia.Net.Ssr.QuickJs,1.12.0,Inertia.Net contributors,Server-side rendering for Inertia.Net inside the app's process with QuickJS: no Node.js sidecar.
+2026-12-05T10:09:33.2Z,SplitFireAI.Agent,1.4.0,SplitFire AI,SplitFire AI Agent: a music assistant that speaks the Agent Client Protocol.
+2026-12-05T10:11:07.593Z,AdminKit.Identity,0.1.0,AdminKit contributors,"ASP.NET Core Identity adapter for AdminKit: app user types over UserManager, with a required filter per type."
+2026-12-05T10:11:15.603Z,AdminKit,0.1.0,AdminKit contributors,Embeddable Blazor admin panel for ASP.NET Core backends.
+2026-12-05T10:11:20.657Z,AdminKit.Abstractions,0.1.0,AdminKit contributors,"Contracts of AdminKit for host libraries and modules: admin context, actor, unit of work and permissions."
+2026-12-05T10:12:55.067Z,Warden.Analyzers,0.1.0,Muhammad Waseem,"Roslyn analyzers that catch slow Entity Framework Core queries and security holes while you type and in every build: queries that load whole tables into memory, N+1 queries in loops, SQL injection in Dapper and ADO.NET, CORS that lets any website act as your users, disabled JWT checks, and disabled…"
