@@ -1,0 +1,7 @@
+created_at,package,version,authors,description
+2026-12-05T02:31:57.943Z,AESCryptoManager,1.0.0,Jose Luis Guerra Infante,"AES-256-GCM encryption for bytes, text, typed values, streams and files, for modern .NET and Unity."
+2026-12-05T02:47:00.52Z,Ltdev.Fluent,1.0.0,Ltdev,A source code generator for fluent APIs
+2026-12-05T02:49:38.263Z,DevEnv.CommandLib.Core,0.1.0,Dineshbabu Sengottian | dineshinet,"Platform-independent .NET Standard library for defining, executing, and composing application thread safe commands with Asynchronous Programming Model (APM). It provides command contracts and lifecycle primitives without tying command implementations to a particular console, REPL, UI, or service."
+2026-12-05T02:55:18.613Z,Xinghe.Ops.Sdk,0.1.0,Xinghe,.NET 运维 SDK（面向 Xinghe.Utility 宿主），提供公网零机密 OPS2 双向全加密运维通道（/api/Ops/*）。
+2026-12-05T03:02:01.773Z,Novolis.Audio.Voice.EdgeTts.Manuscript,2027.0.1.111,Novolis,Edge TTS adapter for the manuscript audiobook synthesizer.
+2026-12-05T03:02:33.417Z,Ppid.Sdk,0.1.0,Ppid.Sdk,"SDK da API da PPID para back-ends: troca a chave de API por token, repete com segurança e põe Idempotency-Key."
