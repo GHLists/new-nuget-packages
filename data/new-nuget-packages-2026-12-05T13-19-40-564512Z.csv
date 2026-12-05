@@ -1,0 +1,13 @@
+created_at,package,version,authors,description
+2026-12-05T12:21:51.333Z,LingFan.Media.Apple.Shared,0.2.0-alpha,MoFeng-02,Package Description
+2026-12-05T12:21:58.037Z,LingFan.Media.GPUShare.Apple,0.2.0-alpha,MoFeng-02,Package Description
+2026-12-05T12:22:00.59Z,LingFan.Media.Outputs.AppleAudioUnit,0.2.0-alpha,MoFeng-02,Package Description
+2026-12-05T12:22:03.2Z,LingFan.Media.Outputs.AvAudioEngine,0.2.0-alpha,MoFeng-02,Package Description
+2026-12-05T12:22:06.233Z,LingFan.Media.Outputs.CoreAudio,0.2.0-alpha,MoFeng-02,Package Description
+2026-12-05T12:22:09Z,LingFan.Media.Presenters.Metal,0.2.0-alpha,MoFeng-02,Package Description
+2026-12-05T13:00:26.853Z,Davixlabs.H2I,1.2.1,Davix Labs,"Official .NET SDK for the Davix H2I API: images, PDFs, documents, data and AI tools."
+2026-12-05T13:00:44.017Z,CodeFundi.Dispersl.Sdk,0.1.0,CodeFundi,Dispersl agent SDK for .NET and Unity.
+2026-12-05T13:05:40.507Z,NetWasm.Browser,0.16.1,Zion Sati,"Browser APIs for NetWasm apps, in idiomatic C#: no HttpClient, pay only for what you call."
+2026-12-05T13:05:45.063Z,NetWasm.Browser.Testing,0.16.1,Zion Sati,"Fakes for NetWasm.Browser (fetch, clipboard, storage, IndexedDB, environment, file picker and saver) for unit tests."
+2026-12-05T13:11:00.683Z,PriceBell,0.1.0,PriceBell,Official .NET SDK for the PriceBell Google Shopping price tracking API.
+2026-12-05T13:11:08.323Z,OhSpotted,0.1.0,OhSpotted,Official .NET SDK for the OhSpotted LinkedIn change tracking API.
