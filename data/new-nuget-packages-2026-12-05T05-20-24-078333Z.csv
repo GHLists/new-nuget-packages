@@ -1,0 +1,9 @@
+created_at,package,version,authors,description
+2026-12-05T04:29:42.35Z,HandSupportLib.ImageProcessing,2.0.3,Mohammed Alsailamy,"Image card builder on SkiaSharp: high quality Arabic text, rotation, SVG masks, JPG/PNG/WebP/PDF export."
+2026-12-05T04:48:59.943Z,Meadowlark.Foundation.Build,0.3.0,Meadowlark Software,"Shared build settings, analyzer severities and banned APIs for Meadowlark .NET repositories."
+2026-12-05T04:59:27.413Z,Meadowlark.Foundation.Platform,0.1.0,Meadowlark Software,"Injectable file system and environment seams, so code never reads files or environment facts from statics."
+2026-12-05T04:59:40.79Z,Meadowlark.Foundation.Hosting,0.1.0,Meadowlark Software,"Background work for a generic host: scheduled jobs with a status board, work that runs once and stops the host, and step timings logged as one line."
+2026-12-05T05:00:03.82Z,Meadowlark.Foundation.Web,0.1.0,Meadowlark Software,"What every web API that serves its own client shares: forwarded headers from listed proxies only, HSTS, a guard against cross-site requests, browser security headers, problem details for every error, sign-in by a session cookie, rate limits, and the client's files and pages."
+2026-12-05T05:00:07.067Z,Meadowlark.Foundation.ServiceDefaults,0.1.0,Meadowlark Software,"What every service shares: OpenTelemetry logs, metrics and traces, service discovery, and health probes answered on a port of their own."
+2026-12-05T05:00:20.833Z,Meadowlark.Foundation.Persistence.Postgres.Testing,0.1.0,Meadowlark Software,"A real Postgres for tests, in a container started once per run, with an empty database for each test that asks."
+2026-12-05T05:00:25.43Z,Meadowlark.Foundation.Web.Testing,0.1.0,Meadowlark Software,"A web site on a loopback port of its own, for tests of a service's pipeline over real HTTP, with every log kept for assertions."
