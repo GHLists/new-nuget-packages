@@ -12,21 +12,26 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 07:19 UTC
+## Latest list — 2026-12-05 08:18 UTC
 
-New packages created between 2026-12-05 06:21 UTC and 2026-12-05 07:19 UTC.
+New packages created between 2026-12-05 07:19 UTC and 2026-12-05 08:18 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-05T07-19-34-688878Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-05T08-18-55-941304Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-05 06:33:12 | [ghul.testing](https://www.nuget.org/packages/ghul.testing) | 0.7.0 | degory | The test runner for ghūl programs: finds the tests marked @test(), runs them, a… |
-| 2026-12-05 06:54:36 | [Compze.Sql.MicrosoftSql.Testing](https://www.nuget.org/packages/Compze.Sql.MicrosoftSql.Testing) | 0.1.0-alpha | Lidbom Solutions AB | Test databases from a DbPool for Compze's named SQL Server domain databases: Ms… |
-| 2026-12-05 06:54:50 | [Compze.Sql.MySql.Testing](https://www.nuget.org/packages/Compze.Sql.MySql.Testing) | 0.1.0-alpha | Lidbom Solutions AB | Test databases from a DbPool for Compze's named MySQL domain databases: MySqlTe… |
-| 2026-12-05 06:55:04 | [Compze.Sql.PostgreSql.Testing](https://www.nuget.org/packages/Compze.Sql.PostgreSql.Testing) | 0.1.0-alpha | Lidbom Solutions AB | Test databases from a DbPool for Compze's named PostgreSQL domain databases: Pg… |
-| 2026-12-05 06:55:17 | [Compze.Sql.Sqlite.Testing](https://www.nuget.org/packages/Compze.Sql.Sqlite.Testing) | 0.1.0-alpha | Lidbom Solutions AB | Test databases from a DbPool for Compze's named SQLite domain databases: Sqlite… |
-| 2026-12-05 06:55:24 | [Compze.Sql.Testing](https://www.nuget.org/packages/Compze.Sql.Testing) | 0.1.0-alpha | Lidbom Solutions AB | What Compze's SQL testing packages share: TestDatabaseSchemas, which says who s… |
-| 2026-12-05 07:06:40 | [WpfToAvalonia.Xaml](https://www.nuget.org/packages/WpfToAvalonia.Xaml) | 0.1.0 | jzx | 将 WPF XAML 自动转换为 Avalonia XAML 的源生成器 + MSBuild 集成包 |
+| 2026-12-05 07:29:39 | [Gua.Execution](https://www.nuget.org/packages/Gua.Execution) | 0.1.1 | Gua contributors | Gua QA foundation: Gua.Execution. |
+| 2026-12-05 07:34:03 | [Gua.Cloud.Client](https://www.nuget.org/packages/Gua.Cloud.Client) | 0.1.1 | Gua contributors | Gua QA foundation: Gua.Cloud.Client. |
+| 2026-12-05 07:39:18 | [Gua.Execution.Godot](https://www.nuget.org/packages/Gua.Execution.Godot) | 0.1.1 | Gua contributors | Gua QA foundation: Gua.Execution.Godot. |
+| 2026-12-05 07:45:02 | [Gua.Execution.Unity](https://www.nuget.org/packages/Gua.Execution.Unity) | 0.1.1 | Gua contributors | Gua QA foundation: Gua.Execution.Unity. |
+| 2026-12-05 07:49:07 | [Gua.Execution.Custom](https://www.nuget.org/packages/Gua.Execution.Custom) | 0.1.1 | Gua contributors | Gua QA foundation: Gua.Execution.Custom. |
+| 2026-12-05 07:52:46 | [Conch.any](https://www.nuget.org/packages/Conch.any) | 0.6.0 | Tom Laird-McConnell | A TUI application shell: a windowing environment for terminal apps. Hosts multi… |
+| 2026-12-05 07:54:20 | [Gua.Execution.Cloud](https://www.nuget.org/packages/Gua.Execution.Cloud) | 0.1.1 | Gua contributors | Gua QA foundation: Gua.Execution.Cloud. |
+| 2026-12-05 07:55:29 | [Conch.linux-arm64](https://www.nuget.org/packages/Conch.linux-arm64) | 0.6.0 | Tom Laird-McConnell | A TUI application shell: a windowing environment for terminal apps. Hosts multi… |
+| 2026-12-05 07:58:12 | [Conch.linux-x64](https://www.nuget.org/packages/Conch.linux-x64) | 0.6.0 | Tom Laird-McConnell | A TUI application shell: a windowing environment for terminal apps. Hosts multi… |
+| 2026-12-05 07:59:05 | [Gua.QA.Runner](https://www.nuget.org/packages/Gua.QA.Runner) | 0.1.1 | Gua contributors | Gua QA foundation: Gua.QA.Runner. |
+| 2026-12-05 08:00:44 | [Conch.osx-arm64](https://www.nuget.org/packages/Conch.osx-arm64) | 0.6.0 | Tom Laird-McConnell | A TUI application shell: a windowing environment for terminal apps. Hosts multi… |
+| 2026-12-05 08:02:56 | [Conch.win-arm64](https://www.nuget.org/packages/Conch.win-arm64) | 0.6.0 | Tom Laird-McConnell | A TUI application shell: a windowing environment for terminal apps. Hosts multi… |
 
 ## Data source
 

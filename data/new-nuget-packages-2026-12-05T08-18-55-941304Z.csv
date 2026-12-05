@@ -1,0 +1,13 @@
+created_at,package,version,authors,description
+2026-12-05T07:29:39.2Z,Gua.Execution,0.1.1,Gua contributors,Gua QA foundation: Gua.Execution.
+2026-12-05T07:34:03.807Z,Gua.Cloud.Client,0.1.1,Gua contributors,Gua QA foundation: Gua.Cloud.Client.
+2026-12-05T07:39:18.23Z,Gua.Execution.Godot,0.1.1,Gua contributors,Gua QA foundation: Gua.Execution.Godot.
+2026-12-05T07:45:02.377Z,Gua.Execution.Unity,0.1.1,Gua contributors,Gua QA foundation: Gua.Execution.Unity.
+2026-12-05T07:49:07.267Z,Gua.Execution.Custom,0.1.1,Gua contributors,Gua QA foundation: Gua.Execution.Custom.
+2026-12-05T07:52:46.083Z,Conch.any,0.6.0,Tom Laird-McConnell,"A TUI application shell: a windowing environment for terminal apps. Hosts multiple XTerm terminal windows in a single console session, with applications described by YAML registration files."
+2026-12-05T07:54:20.937Z,Gua.Execution.Cloud,0.1.1,Gua contributors,Gua QA foundation: Gua.Execution.Cloud.
+2026-12-05T07:55:29.857Z,Conch.linux-arm64,0.6.0,Tom Laird-McConnell,"A TUI application shell: a windowing environment for terminal apps. Hosts multiple XTerm terminal windows in a single console session, with applications described by YAML registration files."
+2026-12-05T07:58:12.03Z,Conch.linux-x64,0.6.0,Tom Laird-McConnell,"A TUI application shell: a windowing environment for terminal apps. Hosts multiple XTerm terminal windows in a single console session, with applications described by YAML registration files."
+2026-12-05T07:59:05.723Z,Gua.QA.Runner,0.1.1,Gua contributors,Gua QA foundation: Gua.QA.Runner.
+2026-12-05T08:00:44.313Z,Conch.osx-arm64,0.6.0,Tom Laird-McConnell,"A TUI application shell: a windowing environment for terminal apps. Hosts multiple XTerm terminal windows in a single console session, with applications described by YAML registration files."
+2026-12-05T08:02:56.777Z,Conch.win-arm64,0.6.0,Tom Laird-McConnell,"A TUI application shell: a windowing environment for terminal apps. Hosts multiple XTerm terminal windows in a single console session, with applications described by YAML registration files."
