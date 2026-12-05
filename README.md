@@ -12,22 +12,28 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 05:20 UTC
+## Latest list — 2026-12-05 06:21 UTC
 
-New packages created between 2026-12-05 04:20 UTC and 2026-12-05 05:20 UTC.
+New packages created between 2026-12-05 05:20 UTC and 2026-12-05 06:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-05T05-20-24-078333Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-05T06-21-41-321244Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-05 04:29:42 | [HandSupportLib.ImageProcessing](https://www.nuget.org/packages/HandSupportLib.ImageProcessing) | 2.0.3 | Mohammed Alsailamy | Image card builder on SkiaSharp: high quality Arabic text, rotation, SVG masks,… |
-| 2026-12-05 04:48:59 | [Meadowlark.Foundation.Build](https://www.nuget.org/packages/Meadowlark.Foundation.Build) | 0.3.0 | Meadowlark Software | Shared build settings, analyzer severities and banned APIs for Meadowlark .NET… |
-| 2026-12-05 04:59:27 | [Meadowlark.Foundation.Platform](https://www.nuget.org/packages/Meadowlark.Foundation.Platform) | 0.1.0 | Meadowlark Software | Injectable file system and environment seams, so code never reads files or envi… |
-| 2026-12-05 04:59:40 | [Meadowlark.Foundation.Hosting](https://www.nuget.org/packages/Meadowlark.Foundation.Hosting) | 0.1.0 | Meadowlark Software | Background work for a generic host: scheduled jobs with a status board, work th… |
-| 2026-12-05 05:00:03 | [Meadowlark.Foundation.Web](https://www.nuget.org/packages/Meadowlark.Foundation.Web) | 0.1.0 | Meadowlark Software | What every web API that serves its own client shares: forwarded headers from li… |
-| 2026-12-05 05:00:07 | [Meadowlark.Foundation.ServiceDefaults](https://www.nuget.org/packages/Meadowlark.Foundation.ServiceDefaults) | 0.1.0 | Meadowlark Software | What every service shares: OpenTelemetry logs, metrics and traces, service disc… |
-| 2026-12-05 05:00:20 | [Meadowlark.Foundation.Persistence.Postgres.Testing](https://www.nuget.org/packages/Meadowlark.Foundation.Persistence.Postgres.Testing) | 0.1.0 | Meadowlark Software | A real Postgres for tests, in a container started once per run, with an empty d… |
-| 2026-12-05 05:00:25 | [Meadowlark.Foundation.Web.Testing](https://www.nuget.org/packages/Meadowlark.Foundation.Web.Testing) | 0.1.0 | Meadowlark Software | A web site on a loopback port of its own, for tests of a service's pipeline ove… |
+| 2026-12-05 05:23:17 | [Trackberry](https://www.nuget.org/packages/Trackberry) | 0.1.0 | Trackberry | Official .NET client for the Trackberry API: shipments, tracking, documents, pa… |
+| 2026-12-05 05:26:16 | [ReflexMap](https://www.nuget.org/packages/ReflexMap) | 0.1.0 | ReflexMap Contributors | Advanced dynamic object-to-struct, map-to-object, and model-to-DTO mapper for .… |
+| 2026-12-05 05:27:50 | [Meadowlark.Foundation.Architecture.Xunit](https://www.nuget.org/packages/Meadowlark.Foundation.Architecture.Xunit) | 0.1.0 | Meadowlark Software | xUnit v3 assertions for Meadowlark.Foundation.Architecture checks. |
+| 2026-12-05 05:31:16 | [Attritect.Abstractions](https://www.nuget.org/packages/Attritect.Abstractions) | 0.2.0 | Attritect contributors | Attributes, page schema and extension points for Attritect. Has no dependencies… |
+| 2026-12-05 05:34:07 | [FclEx.Configuration.Json](https://www.nuget.org/packages/FclEx.Configuration.Json) | 2.5.1 | huoshan12345 | JSON configuration builder extensions for Microsoft.Extensions.Configuration.Js… |
+| 2026-12-05 05:35:06 | [FclEx.Configuration](https://www.nuget.org/packages/FclEx.Configuration) | 2.5.1 | huoshan12345 | Configuration builder extensions for Microsoft.Extensions.Configuration, includ… |
+| 2026-12-05 05:36:16 | [Attritect.Contracts](https://www.nuget.org/packages/Attritect.Contracts) | 0.2.0 | Attritect contributors | Entity contracts for Attritect: soft delete and audit fields. No dependencies,… |
+| 2026-12-05 05:37:20 | [Meadowlark.Foundation.Templates](https://www.nuget.org/packages/Meadowlark.Foundation.Templates) | 0.1.0 | Meadowlark Software | dotnet new templates for Meadowlark services: a whole repository, an API on Pos… |
+| 2026-12-05 05:38:50 | [Attritect.Core](https://www.nuget.org/packages/Attritect.Core) | 0.2.0 | Attritect contributors | Core engine for Attritect: metadata, a query engine that translates to SQL, map… |
+| 2026-12-05 05:39:38 | [Attritect.EntityFrameworkCore](https://www.nuget.org/packages/Attritect.EntityFrameworkCore) | 0.2.0 | Attritect contributors | Entity Framework Core 10 store for Attritect: queries, persistence, unique chec… |
+| 2026-12-05 05:40:46 | [Attritect.AspNetCore](https://www.nuget.org/packages/Attritect.AspNetCore) | 0.2.0 | Attritect contributors | ASP.NET Core integration for Attritect: generic CRUD controllers, routing, auth… |
+| 2026-12-05 05:41:32 | [Attritect.Permissions](https://www.nuget.org/packages/Attritect.Permissions) | 0.2.0 | Attritect contributors | Database roles and permissions for Attritect: role, role-permission and user-ro… |
+| 2026-12-05 05:42:19 | [Attritect.Templates](https://www.nuget.org/packages/Attritect.Templates) | 0.2.0 | Attritect contributors | dotnet new templates for Attritect, the architecture engine for attribute-drive… |
+| 2026-12-05 05:52:03 | [Polhem.AI.Apple](https://www.nuget.org/packages/Polhem.AI.Apple) | 0.1.0 | Polhem contributors | A Microsoft.Extensions.AI IChatClient for Apple's on-device Foundation Models (… |
 
 ## Data source
 

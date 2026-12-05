@@ -1,0 +1,15 @@
+created_at,package,version,authors,description
+2026-12-05T05:23:17.957Z,Trackberry,0.1.0,Trackberry,"Official .NET client for the Trackberry API: shipments, tracking, documents, packing lists and ERP exports, with retries, idempotency keys, typed errors, pagination and webhook verification."
+2026-12-05T05:26:16.7Z,ReflexMap,0.1.0,ReflexMap Contributors,"Advanced dynamic object-to-struct, map-to-object, and model-to-DTO mapper for .NET."
+2026-12-05T05:27:50.82Z,Meadowlark.Foundation.Architecture.Xunit,0.1.0,Meadowlark Software,xUnit v3 assertions for Meadowlark.Foundation.Architecture checks.
+2026-12-05T05:31:16.507Z,Attritect.Abstractions,0.2.0,Attritect contributors,"Attributes, page schema and extension points for Attritect. Has no dependencies beyond the .NET base library."
+2026-12-05T05:34:07.91Z,FclEx.Configuration.Json,2.5.1,huoshan12345,"JSON configuration builder extensions for Microsoft.Extensions.Configuration.Json, including in-place replacement of default appsettings sources."
+2026-12-05T05:35:06.497Z,FclEx.Configuration,2.5.1,huoshan12345,"Configuration builder extensions for Microsoft.Extensions.Configuration, including in-place replacement of matching configuration sources."
+2026-12-05T05:36:16.237Z,Attritect.Contracts,0.2.0,Attritect contributors,"Entity contracts for Attritect: soft delete and audit fields. No dependencies, no logic."
+2026-12-05T05:37:20.64Z,Meadowlark.Foundation.Templates,0.1.0,Meadowlark Software,"dotnet new templates for Meadowlark services: a whole repository, an API on Postgres serving its own Angular client with an Aspire app host, a migration job, tests and the shared agent rules, and a vertical slice to add to one."
+2026-12-05T05:38:50.57Z,Attritect.Core,0.2.0,Attritect contributors,"Core engine for Attritect: metadata, a query engine that translates to SQL, mapping, the CRUD service pipeline and tenant isolation."
+2026-12-05T05:39:38.07Z,Attritect.EntityFrameworkCore,0.2.0,Attritect contributors,"Entity Framework Core 10 store for Attritect: queries, persistence, unique checks, the soft-delete filter, audit fields, transactions and retries."
+2026-12-05T05:40:46.547Z,Attritect.AspNetCore,0.2.0,Attritect contributors,"ASP.NET Core integration for Attritect: generic CRUD controllers, routing, authorization and the page schema endpoint."
+2026-12-05T05:41:32.45Z,Attritect.Permissions,0.2.0,Attritect contributors,"Database roles and permissions for Attritect: role, role-permission and user-role tables with pages to manage them, and a permission check that combines them with claims."
+2026-12-05T05:42:19.937Z,Attritect.Templates,0.2.0,Attritect contributors,"dotnet new templates for Attritect, the architecture engine for attribute-driven .NET apps: minimal, Clean Architecture, N-tier and DDD solutions, plus an item template for a new page. Each one is AI-ready."
+2026-12-05T05:52:03.357Z,Polhem.AI.Apple,0.1.0,Polhem contributors,"A Microsoft.Extensions.AI IChatClient for Apple's on-device Foundation Models (Apple Intelligence), called through a small native bridge. macOS 26 or later on Apple Silicon; reports the model as unavailable elsewhere."
