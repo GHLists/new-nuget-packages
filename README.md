@@ -12,32 +12,65 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 11:21 UTC
+## Latest list — 2026-12-05 12:21 UTC
 
-New packages created between 2026-12-05 10:19 UTC and 2026-12-05 11:21 UTC.
+New packages created between 2026-12-05 11:21 UTC and 2026-12-05 12:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-05T11-21-13-712506Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-05T12-21-05-197347Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-05 10:20:20 | [C-Sharp-V.StrykerTools](https://www.nuget.org/packages/C-Sharp-V.StrykerTools) | 1.3.1 | David Le Bansais | Source-only extensions that prevent undue mutations by Stryker. |
-| 2026-12-05 10:28:36 | [Vane.Mapper](https://www.nuget.org/packages/Vane.Mapper) | 1.0.0 | wqs_486 | 轻量高性能对象映射运行时（object mapper）。基于表达式树编译与按类型对缓存委托，零外部依赖，支持 net8.0/net10.0；编译期源生成器位于… |
-| 2026-12-05 10:30:11 | [Vane.Mapper.Generator](https://www.nuget.org/packages/Vane.Mapper.Generator) | 1.0.0 | wqs_486 | Source generator + analyzer for Vane.Mapper (zero-attribute partial Map methods… |
-| 2026-12-05 10:30:41 | [DalamudMCP.Cli](https://www.nuget.org/packages/DalamudMCP.Cli) | 1.2.0 | Garume | Windows-local MCP server and CLI bridge for a running FFXIV session through Dal… |
-| 2026-12-05 10:31:52 | [Vane.Mapper.DependencyInjection](https://www.nuget.org/packages/Vane.Mapper.DependencyInjection) | 1.0.0 | wqs_486 | Vane.Mapper 的 Microsoft.Extensions.DependencyInjection 薄适配；核心库保持零外部依赖。 |
-| 2026-12-05 10:33:07 | [Vane.Mapper.Container](https://www.nuget.org/packages/Vane.Mapper.Container) | 1.0.0 | wqs_486 | Vane.Mapper 的 Vane.Container 原生注册表适配；核心库保持零外部依赖。 |
-| 2026-12-05 10:42:01 | [AlbertoPiccioli.Archivio.Xaf](https://www.nuget.org/packages/AlbertoPiccioli.Archivio.Xaf) | 26.1.1 | Alberto Piccioli | Modulo DevExpress XAF (EF Core) per salvare i file caricati fuori dal database:… |
-| 2026-12-05 10:42:02 | [AlbertoPiccioli.Archivio](https://www.nuget.org/packages/AlbertoPiccioli.Archivio) | 26.1.1 | Alberto Piccioli | Archivio dei file per applicazioni .NET: l'interfaccia IArchivioFile e l'archiv… |
-| 2026-12-05 10:42:02 | [AlbertoPiccioli.Archivio.Blob](https://www.nuget.org/packages/AlbertoPiccioli.Archivio.Blob) | 26.1.1 | Alberto Piccioli | Archivio dei file su Azure Blob Storage per il modulo XAF AlbertoPiccioli.Archi… |
-| 2026-12-05 11:04:00 | [CharacterRuntime.Acs](https://www.nuget.org/packages/CharacterRuntime.Acs) | 1.0.0 | Lubomir Klimes | Portable reader and codecs for Microsoft Agent ACS 2.1 and ACS 1.5 character fi… |
-| 2026-12-05 11:04:01 | [CharacterRuntime.Core](https://www.nuget.org/packages/CharacterRuntime.Core) | 1.0.0 | Lubomir Klimes | Portable runtime for animated ACS characters: request scheduling, states, branc… |
-| 2026-12-05 11:04:03 | [CharacterRuntime.Wpf](https://www.nuget.org/packages/CharacterRuntime.Wpf) | 1.0.0 | Lubomir Klimes | WPF host for CharacterRuntime: rendering, Windows audio output, SAPI 5 speech a… |
-| 2026-12-05 11:04:06 | [CharacterRuntime.Blazor](https://www.nuget.org/packages/CharacterRuntime.Blazor) | 1.0.0 | Lubomir Klimes | Blazor WebAssembly host for CharacterRuntime: canvas rendering, Web Audio, brow… |
-| 2026-12-05 11:04:08 | [CharacterRuntime.Script](https://www.nuget.org/packages/CharacterRuntime.Script) | 1.0.0 | Lubomir Klimes | CharacterScript for CharacterRuntime: a structured, statically typed BASIC that… |
-| 2026-12-05 11:04:08 | [LitmusTest.Evals.Cli](https://www.nuget.org/packages/LitmusTest.Evals.Cli) | 0.1.1-alpha | Mehul Bambarde | Command-line runner for LitmusTest.Evals checks, for CI pipelines that don't wa… |
-| 2026-12-05 11:04:08 | [LitmusTest.Evals](https://www.nuget.org/packages/LitmusTest.Evals) | 0.1.1-alpha | Mehul Bambarde | Deterministic-first evals for LLM output: cheap code-based checks run first, wi… |
-| 2026-12-05 11:04:09 | [CharacterRuntime.Pack](https://www.nuget.org/packages/CharacterRuntime.Pack) | 1.0.0 | Lubomir Klimes | CharacterPack for CharacterRuntime: open, verify and load .charpack packages of… |
-| 2026-12-05 11:04:10 | [CharacterRuntime.ScriptPack](https://www.nuget.org/packages/CharacterRuntime.ScriptPack) | 1.0.0 | Lubomir Klimes | Bridge between CharacterRuntime.Script and CharacterRuntime.Pack: runs and vali… |
+| 2026-12-05 11:21:30 | [Bitwarden.Server.Sdk.Errors](https://www.nuget.org/packages/Bitwarden.Server.Sdk.Errors) | 0.1.0 | Bitwarden Inc. | The error document and the standard failures shared by Bitwarden services and t… |
+| 2026-12-05 11:21:39 | [Bitwarden.Server.Sdk.Idempotency.Abstractions](https://www.nuget.org/packages/Bitwarden.Server.Sdk.Idempotency.Abstractions) | 0.1.0 | Bitwarden Inc. | Idempotency keys, and the operations whose writes repeat the same keys, shared… |
+| 2026-12-05 11:21:45 | [Bitwarden.Server.Sdk.HealthChecks](https://www.nuget.org/packages/Bitwarden.Server.Sdk.HealthChecks) | 0.1.0 | Bitwarden Inc. | Package Description |
+| 2026-12-05 11:22:27 | [FastPdfWriterStream](https://www.nuget.org/packages/FastPdfWriterStream) | 1.1.0 | GholamReza Khalaji | Extremely fast, memory efficient, streaming PDF writer and report engine for .N… |
+| 2026-12-05 11:23:23 | [FastPdfWriterStream.Designer](https://www.nuget.org/packages/FastPdfWriterStream.Designer) | 1.1.0 | GholamReza Khalaji | Visual (WYSIWYG, RTL/Persian) report template designer for FastPdfWriterStream,… |
+| 2026-12-05 11:26:30 | [net-anything](https://www.nuget.org/packages/net-anything) | 0.1.0 | Furkan Tasci | Record how an app behaves, let your coding agent upgrade it, and gate on identi… |
+| 2026-12-05 11:46:17 | [C-Sharp-V.DataModelExtensions-Debug](https://www.nuget.org/packages/C-Sharp-V.DataModelExtensions-Debug) | 5.0.1 | David Le Bansais | Extensions for the data model used in C#V components. |
+| 2026-12-05 11:46:21 | [C-Sharp-V.DataModelExtensions](https://www.nuget.org/packages/C-Sharp-V.DataModelExtensions) | 5.0.1 | David Le Bansais | Extensions for the data model used in C#V components. |
+| 2026-12-05 11:48:43 | [Cronlyn.Api](https://www.nuget.org/packages/Cronlyn.Api) | 0.2.0 | Atypical Consulting | Cronlyn HTTP API: the scheduler's operations over plain HTTP and JSON, with per… |
+| 2026-12-05 11:51:00 | [Aguacongas.TheIdServer.Identity.BcryptPasswordHasher](https://www.nuget.org/packages/Aguacongas.TheIdServer.Identity.BcryptPasswordHasher) | 12.0.0-preview41-41 | Olivier Lefebvre | bcrypt Password Hasher for ASP.NET Core Identity. |
+| 2026-12-05 11:51:04 | [Aguacongas.TheIdServer.Identity.UpgradePasswordHasher](https://www.nuget.org/packages/Aguacongas.TheIdServer.Identity.UpgradePasswordHasher) | 12.0.0-preview41-41 | Olivier Lefebvre | Password Hasher to rehash password to a new algorithm for ASP.NET Core Identity. |
+| 2026-12-05 11:54:02 | [Rdpg.SourceGenerator](https://www.nuget.org/packages/Rdpg.SourceGenerator) | 1.0.0 | Robert O'Donnell | A recursive-descent parser generator for .NET, run as a Roslyn source generator… |
+| 2026-12-05 11:54:02 | [Rdpg.Runtime](https://www.nuget.org/packages/Rdpg.Runtime) | 1.0.0 | Robert O'Donnell | The runtime that parsers and lexers generated by rdpg run on: token buffers, re… |
+| 2026-12-05 11:57:56 | [package.com.team-pawouch.framework.core](https://www.nuget.org/packages/package.com.team-pawouch.framework.core) | 0.3.2 | Team Pawouch | Package Description |
+| 2026-12-05 11:57:57 | [MeshTopologyToolkit.Csg](https://www.nuget.org/packages/MeshTopologyToolkit.Csg) | 0.0.100 | MeshTopologyToolkit contribut… | Constructive solid geometry (union, subtract, intersect) on MeshTopologyToolkit… |
+| 2026-12-05 11:58:04 | [orihosts](https://www.nuget.org/packages/orihosts) | 0.1.0 | Ori Bits LLC | Manage local .NET app hosts: list, start, stop, inspect and watch console and w… |
+| 2026-12-05 11:58:07 | [MeshTopologyToolkit.Destruction](https://www.nuget.org/packages/MeshTopologyToolkit.Destruction) | 0.0.100 | MeshTopologyToolkit contribut… | Breaks a closed mesh into destruction pieces along a 3D Voronoi diagram, with g… |
+| 2026-12-05 11:58:58 | [ErrorVisibility.Analyzers](https://www.nuget.org/packages/ErrorVisibility.Analyzers) | 0.1.0 | David | Roslyn analyzers that keep exceptions visible in C#: no empty or swallowing cat… |
+| 2026-12-05 12:01:11 | [Stosan.Smartcard](https://www.nuget.org/packages/Stosan.Smartcard) | 2.0.0 | Jannick Storme | Read the Belgian eID card from .NET without the eID middleware, straight throug… |
+| 2026-12-05 12:01:21 | [MeshTopologyToolkit.Viewer](https://www.nuget.org/packages/MeshTopologyToolkit.Viewer) | 0.0.100 | MeshTopologyToolkit contribut… | Cross-platform viewer for 3D models, animations, game maps and archives, read w… |
+| 2026-12-05 12:02:15 | [Blitz.Net.Importers](https://www.nuget.org/packages/Blitz.Net.Importers) | 1.0.0 | Gravicode Studios, Kang Fadhil | Blitz.Net content importers: Tiled maps (.tmj/.tmx with external tilesets, obje… |
+| 2026-12-05 12:02:17 | [Blitz.Net.Mobile](https://www.nuget.org/packages/Blitz.Net.Mobile) | 1.0.0 | Gravicode Studios, Kang Fadhil | Touch-first controls for Blitz.Net: a virtual joystick (fixed or floating, with… |
+| 2026-12-05 12:02:20 | [Blitz.Net.ShaderGraph](https://www.nuget.org/packages/Blitz.Net.ShaderGraph) | 1.0.0 | Gravicode Studios, Kang Fadhil | Blitz.Net shader graph: a typed node graph (inputs, math, noise, color, UV, eff… |
+| 2026-12-05 12:02:21 | [Blitz.Net.VisualScripting](https://www.nuget.org/packages/Blitz.Net.VisualScripting) | 1.0.0 | Gravicode Studios, Kang Fadhil | Blueprint-style visual scripting for Blitz.Net: a .bvs.json graph format with t… |
+| 2026-12-05 12:02:22 | [Blitz.Net.AI.Content](https://www.nuget.org/packages/Blitz.Net.AI.Content) | 1.0.0 | Gravicode Studios, Kang Fadhil | Blitz.Net AI asset generation: image generators (OpenAI images, Azure OpenAI im… |
+| 2026-12-05 12:02:24 | [Blitz.Net.Audio.Codecs](https://www.nuget.org/packages/Blitz.Net.Audio.Codecs) | 1.0.0 | Gravicode Studios, Kang Fadhil | Blitz.Net audio codecs: OGG Vorbis (NVorbis) and MP3 (NLayer) decoding into Aud… |
+| 2026-12-05 12:02:29 | [Blitz.Net.Content](https://www.nuget.org/packages/Blitz.Net.Content) | 1.0.0 | Gravicode Studios, Kang Fadhil | Blitz.Net content pipeline: a content.json manifest (atlases from globs, textur… |
+| 2026-12-05 12:02:31 | [Blitz.Net.Gpu](https://www.nuget.org/packages/Blitz.Net.Gpu) | 1.0.0 | Gravicode Studios, Kang Fadhil | Blitz.Net GPU backend (Rust + wgpu: Vulkan, DX12, Metal, GL): a drop-in IRender… |
+| 2026-12-05 12:02:32 | [Blitz.Net.Modding](https://www.nuget.org/packages/Blitz.Net.Modding) | 1.0.0 | Gravicode Studios, Kang Fadhil | Blitz.Net modding: the mod.json manifest with semver dependency ranges, validat… |
+| 2026-12-05 12:02:33 | [Blitz.Net.ModIo](https://www.nuget.org/packages/Blitz.Net.ModIo) | 1.0.0 | Gravicode Studios, Kang Fadhil | Blitz.Net mod.io client: REST v1 over HttpClient with System.Text.Json source g… |
+| 2026-12-05 12:02:36 | [Blitz.Net.Online](https://www.nuget.org/packages/Blitz.Net.Online) | 1.0.0 | Gravicode Studios, Kang Fadhil | Blitz.Net online services: lobbies, filtered lobby search, chat, ready state an… |
+| 2026-12-05 12:02:38 | [Blitz.Net.RL](https://www.nuget.org/packages/Blitz.Net.RL) | 1.0.0 | Gravicode Studios, Kang Fadhil | Blitz.Net reinforcement learning on RLNet: wrap a game or scene as a headless,… |
+| 2026-12-05 12:02:39 | [Blitz.Net.Steam](https://www.nuget.org/packages/Blitz.Net.Steam) | 1.0.0 | Gravicode Studios, Kang Fadhil | Blitz.Net Steamworks integration: AOT-safe LibraryImport bindings over the Stea… |
+| 2026-12-05 12:02:40 | [Blitz.Net.VisualScripting.Physics](https://www.nuget.org/packages/Blitz.Net.VisualScripting.Physics) | 1.0.0 | Gravicode Studios, Kang Fadhil | Physics adapter for Blitz.Net visual scripting: On Body Entered / On Body Exite… |
+| 2026-12-05 12:02:41 | [Blitz.Net.Android](https://www.nuget.org/packages/Blitz.Net.Android) | 1.0.0 | Gravicode Studios, Kang Fadhil | Android host for Blitz.Net on Avalonia.Android: a BlitzActivity base (immersive… |
+| 2026-12-05 12:02:43 | [Blitz.Net.iOS](https://www.nuget.org/packages/Blitz.Net.iOS) | 1.0.0 | Gravicode Studios, Kang Fadhil | iOS host for Blitz.Net on Avalonia.iOS: MobileGameView (safe area, density, ori… |
+| 2026-12-05 12:02:44 | [Blitz.Net.Modding.Plugins](https://www.nuget.org/packages/Blitz.Net.Modding.Plugins) | 1.0.0 | Gravicode Studios, Kang Fadhil | Assembly plugins for Blitz.Net mods: loads IGamePlugin assemblies from mods int… |
+| 2026-12-05 12:02:46 | [Blitz.Net.Editor.AiAssets](https://www.nuget.org/packages/Blitz.Net.Editor.AiAssets) | 1.0.0 | Gravicode Studios, Kang Fadhil | AI Assets panel for the Blitz.Net editor: prompt, style presets, size and post-… |
+| 2026-12-05 12:02:48 | [Blitz.Net.Editor.Sdk](https://www.nuget.org/packages/Blitz.Net.Editor.Sdk) | 1.0.0 | Gravicode Studios, Kang Fadhil | Extension points for the Blitz.Net editor: dockable panels, viewport tools, ins… |
+| 2026-12-05 12:02:49 | [Blitz.Net.Editor.ShaderGraph](https://www.nuget.org/packages/Blitz.Net.Editor.ShaderGraph) | 1.0.0 | Gravicode Studios, Kang Fadhil | Shader Graph panel for the Blitz.Net editor: node palette, node canvas (GraphCa… |
+| 2026-12-05 12:02:50 | [Blitz.Net.Editor.Tools](https://www.nuget.org/packages/Blitz.Net.Editor.Tools) | 1.0.0 | Gravicode Studios, Kang Fadhil | Content editors for the Blitz.Net editor, built as SDK plugins: tilemap paintin… |
+| 2026-12-05 12:02:51 | [Blitz.Net.Editor.VisualScripting](https://www.nuget.org/packages/Blitz.Net.Editor.VisualScripting) | 1.0.0 | Gravicode Studios, Kang Fadhil | Visual Script panel for the Blitz.Net editor: a blueprint node canvas (search m… |
+| 2026-12-05 12:07:39 | [LingFan.Media.Composition](https://www.nuget.org/packages/LingFan.Media.Composition) | 0.2.0 | MoFeng-02 | Package Description |
+| 2026-12-05 12:07:55 | [LingFan.Media.Formats.MP4](https://www.nuget.org/packages/LingFan.Media.Formats.MP4) | 0.2.0 | MoFeng-02 | Package Description |
+| 2026-12-05 12:08:11 | [LingFan.Media.Outputs.AAudio](https://www.nuget.org/packages/LingFan.Media.Outputs.AAudio) | 0.2.0 | MoFeng-02 | Package Description |
+| 2026-12-05 12:08:12 | [LingFan.Media.Outputs.Alsa](https://www.nuget.org/packages/LingFan.Media.Outputs.Alsa) | 0.2.0 | MoFeng-02 | Package Description |
+| 2026-12-05 12:08:13 | [LingFan.Media.Outputs.OpenAL](https://www.nuget.org/packages/LingFan.Media.Outputs.OpenAL) | 0.2.0 | MoFeng-02 | Package Description |
+| 2026-12-05 12:08:15 | [LingFan.Media.Outputs.OpenSles](https://www.nuget.org/packages/LingFan.Media.Outputs.OpenSles) | 0.2.0 | MoFeng-02 | Package Description |
+| 2026-12-05 12:08:21 | [LingFan.Media.Outputs.Wasapi](https://www.nuget.org/packages/LingFan.Media.Outputs.Wasapi) | 0.2.0 | MoFeng-02 | Package Description |
+| 2026-12-05 12:08:28 | [LingFan.Media.Presenters](https://www.nuget.org/packages/LingFan.Media.Presenters) | 0.2.0 | MoFeng-02 | Package Description |
+| 2026-12-05 12:11:11 | [ArchitectureKit](https://www.nuget.org/packages/ArchitectureKit) | 0.18.0 | the native web GmbH | Building blocks for DDD-based applications with CQRS and event sourcing in .NET… |
 
 ## Data source
 
