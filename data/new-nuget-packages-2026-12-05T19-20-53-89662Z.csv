@@ -1,0 +1,13 @@
+created_at,package,version,authors,description
+2026-12-05T18:28:18.807Z,WebTools.StcAjaxInformation,10.0.0,WebTools.StcAjaxInformation,Package Description
+2026-12-05T18:28:44.773Z,WebTools.StcCodeViewStd,10.0.0,WebTools.StcCodeViewStd,Package Description
+2026-12-05T18:29:20.65Z,WebTools.StcTools,10.0.0,WebTools.StcTools,Package Description
+2026-12-05T18:29:46.603Z,WebTools.StcTree,10.0.0,WebTools.StcTree,Package Description
+2026-12-05T18:32:05.41Z,JDogo,3.0.0,JDogo contributors,"JDogo, a compact, lossless text format for JSON-like data, made for LLM prompts and APIs. The codec for JDogo spec 2.3.1: compact, readable and typed encoders and the default reader."
+2026-12-05T18:33:48.303Z,Gridora,1.0.0,Afshin Moradi,A lightweight server-side data grid and card component library for ASP.NET Core.
+2026-12-05T19:01:01.527Z,Xui.Middleware.DevTools,0.0.343-alpha,Xui Apps,Package Description
+2026-12-05T19:01:03.437Z,Xui.Runtime.Android.Host,0.0.343-alpha,Xui Apps,Package Description
+2026-12-05T19:02:27.797Z,Xui.Runtime.Android,0.0.343-alpha,Xui Apps,Package Description
+2026-12-05T19:02:31.563Z,Xui.ToolKit.UI,0.0.343-alpha,Xui Apps,Package Description
+2026-12-05T19:08:13.52Z,PublicAiInstall,0.0.86,CodyTVWeber,Download the public AI pack
+2026-12-05T19:15:18.493Z,SignGuard.OpenMod,1.0.1,Nasiva,"Unturned OpenMod plugin for sign edit auditing, Discord webhook alerts, session /signtp teleportation, and character-trick resistant profanity filtering. Author: Nasiva | Discord: nasiva"
