@@ -12,32 +12,25 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 22:19 UTC
+## Latest list — 2026-12-05 23:19 UTC
 
-New packages created between 2026-12-05 21:20 UTC and 2026-12-05 22:19 UTC.
+New packages created between 2026-12-05 22:19 UTC and 2026-12-05 23:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-05T22-19-54-316655Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-05T23-19-42-591619Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-05 21:22:18 | [YuuSaku.Text.Utf8String](https://www.nuget.org/packages/YuuSaku.Text.Utf8String) | 1.0.0 | Utf8String | Utf8String is a high-performance .NET library (targeting .NET 10.0) that provid… |
-| 2026-12-05 21:22:25 | [OpenDelcom.Cli](https://www.nuget.org/packages/OpenDelcom.Cli) | 0.1.0 | Kjell Arne Brudvik | Command-line tool for Delcom USB HID visual signal indicators, built on OpenDel… |
-| 2026-12-05 21:22:27 | [OpenDelcom](https://www.nuget.org/packages/OpenDelcom) | 0.1.0 | Kjell Arne Brudvik | Dependency-free .NET library for Delcom USB HID visual signal indicators (USB s… |
-| 2026-12-05 21:25:58 | [Wrak.Nacha](https://www.nuget.org/packages/Wrak.Nacha) | 1.0.0 | William Rakocy | A zero-dependency class library that parses NACHA (ACH) flat files into an immu… |
-| 2026-12-05 21:27:35 | [PDFSharper-GDI](https://www.nuget.org/packages/PDFSharper-GDI) | 6.1.2 | Tateeda | PDFSharper is the Open Source library for creating and modifying PDF documents… |
-| 2026-12-05 21:27:37 | [PDFSharper-MigraDoc-GDI](https://www.nuget.org/packages/PDFSharper-MigraDoc-GDI) | 6.1.2 | Tateeda | MigraDoc is a .NET library that allows developers to create documents such as P… |
-| 2026-12-05 21:27:39 | [PDFSharper-MigraDoc-WPF](https://www.nuget.org/packages/PDFSharper-MigraDoc-WPF) | 6.1.2 | Tateeda | MigraDoc is a .NET library that allows developers to create documents such as P… |
-| 2026-12-05 21:27:40 | [PDFSharper-MigraDoc](https://www.nuget.org/packages/PDFSharper-MigraDoc) | 6.1.2 | Tateeda | MigraDoc is a .NET library that allows developers to create documents such as P… |
-| 2026-12-05 21:27:55 | [TelegramBotForge.Generators](https://www.nuget.org/packages/TelegramBotForge.Generators) | 0.6.0 | VAXA99 | Incremental generator for typed TelegramBotForge callback Routes classes. |
-| 2026-12-05 21:28:10 | [PDFSharper-WPF](https://www.nuget.org/packages/PDFSharper-WPF) | 6.1.2 | Tateeda | PDFSharper is the Open Source library for creating and modifying PDF documents… |
-| 2026-12-05 21:28:11 | [PDFSharper](https://www.nuget.org/packages/PDFSharper) | 6.1.2 | Tateeda | PDFSharper is the Open Source library for creating and modifying PDF documents… |
-| 2026-12-05 21:53:02 | [Berthy.Aspire.Hosting](https://www.nuget.org/packages/Berthy.Aspire.Hosting) | 0.1.0 | Fredi Machado | Publishes an Aspire app model as a Berthy manifest, and deploys it with the ber… |
-| 2026-12-05 21:54:50 | [OpenPlexApi](https://www.nuget.org/packages/OpenPlexApi) | 0.2.0-preview | OpenPlexApi.CSharp | Client for the Plex Media Server and Plex.tv pilot endpoints. |
-| 2026-12-05 21:54:51 | [YamlLib](https://www.nuget.org/packages/YamlLib) | 1.0.0 | kthe | A high-performance .NET YAML library for parsing, document editing, and runtime… |
-| 2026-12-05 22:11:29 | [Animal.Casino.HousePoker](https://www.nuget.org/packages/Animal.Casino.HousePoker) | 1.0.0 | Gary E. Kellstrom, III | House-banked poker games for MonoGame casino games, on top of Animal.Cards.Poke… |
-| 2026-12-05 22:11:36 | [Animal.Casino.VideoPoker](https://www.nuget.org/packages/Animal.Casino.VideoPoker) | 1.0.0 | Gary E. Kellstrom, III | Video poker for MonoGame casino games, on top of Animal.Cards.Poker: deal, hold… |
-| 2026-12-05 22:11:44 | [Animal.Cards](https://www.nuget.org/packages/Animal.Cards) | 1.1.0 | Gary E. Kellstrom, III | Playing cards for MonoGame games, on top of Animal: cards, decks, a shuffled mu… |
-| 2026-12-05 22:13:31 | [Clueway.ModelContextProtocol](https://www.nuget.org/packages/Clueway.ModelContextProtocol) | 0.2.1 | The Clueway Authors | Clueway for MCP servers built with the MCP C# SDK: one call (.WithClueway) adds… |
+| 2026-12-05 22:23:11 | [SqlArtisan](https://www.nuget.org/packages/SqlArtisan) | 1.0.0 | h.tacayama | Write SQL, in C#. A type-safe SQL query builder for MySQL, Oracle, PostgreSQL,… |
+| 2026-12-05 22:23:13 | [SqlArtisan.TableClassGen](https://www.nuget.org/packages/SqlArtisan.TableClassGen) | 1.0.0 | h.tacayama | Generates C# table classes for SqlArtisan from a live MySQL, Oracle, PostgreSQL… |
+| 2026-12-05 22:23:13 | [SqlArtisan.Dapper](https://www.nuget.org/packages/SqlArtisan.Dapper) | 1.0.0 | h.tacayama | Dapper integration for SqlArtisan: IDbConnection extensions that build a SqlArt… |
+| 2026-12-05 22:23:17 | [SqlArtisan.ArrayBind](https://www.nuget.org/packages/SqlArtisan.ArrayBind) | 1.0.0 | h.tacayama | Oracle array-bind execution for SqlArtisan: run SqlArtisan-built INSERT/UPDATE/… |
+| 2026-12-05 22:27:11 | [AvroSourceGenerator.Cli](https://www.nuget.org/packages/AvroSourceGenerator.Cli) | 0.8.0 | sadicangel | Generate C# models from Avro schemas, protocols, and IDL on demand. |
+| 2026-12-05 22:27:14 | [AvroSourceGenerator.Core](https://www.nuget.org/packages/AvroSourceGenerator.Core) | 0.8.0 | sadicangel | Avro parsing and compilation APIs for advanced integrations. These implementati… |
+| 2026-12-05 22:30:05 | [PqcPoly](https://www.nuget.org/packages/PqcPoly) | 0.1.0 | Andy Gocke | ML-DSA, ML-KEM, and Composite ML-DSA for .NET on every platform: System.Securit… |
+| 2026-12-05 22:58:51 | [LabOrchestra.Sdk](https://www.nuget.org/packages/LabOrchestra.Sdk) | 0.1.0 | LabOrchestra contributors | The SDK of LabOrchestra: write devices (drivers) in C# that run inside the LabO… |
+| 2026-12-05 23:00:31 | [Nementis.Maui.NFC.Contracts](https://www.nuget.org/packages/Nementis.Maui.NFC.Contracts) | 2.0.0 | Nementis | Headless portable contracts of the Nementis MAUI NFC library. |
+| 2026-12-05 23:00:36 | [Nementis.Maui.NFC](https://www.nuget.org/packages/Nementis.Maui.NFC) | 2.0.0 | Nementis | Headless MAUI NFC sessions, NDEF reader/writer operations and platform-specific… |
+| 2026-12-05 23:03:00 | [ActualLab.Crossgen2.Patched](https://www.nuget.org/packages/ActualLab.Crossgen2.Patched) | 11.0.0.1 | ActualLab | The .NET crossgen2 (ReadyToRun compiler), patched so ReadyToRun code for Linux… |
 
 ## Data source
 
