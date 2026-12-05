@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2026-12-05T14:30:12.18Z,Alm4Dataverse.PowerPlatformToolBox.SetupWorker,1.0.0,ALM4Dataverse,Launches the ALM4Dataverse setup script for the Power Platform ToolBox ALM4Dataverse Setup tool.
+2026-12-05T14:31:04.953Z,TestForge.Retry,1.0.0,taja01,Lightweight retry and polling utilities for synchronous and asynchronous operations.
+2026-12-05T14:34:59.23Z,Abstractions.Build.Npm,1.0.0,Abstractions AS,"Builds a project's JavaScript bundle with npm once per build, and packs what it wrote: the targets that a library or an application that bundles with npm needs, and an analyzer of its npm setup."
+2026-12-05T14:51:53.967Z,Superslice,0.1.0,Superslice,"Official .NET library for the Superslice API: slice 3D models on the real Bambu Studio, Creality Print, ElegooSlicer and PrusaSlicer engines."
+2026-12-05T14:54:00.587Z,StreamNest.Core,0.1.0,Armen Kirakosyan,Shared download models and file processing for StreamNest.
+2026-12-05T14:54:18.037Z,StreamNest.Audio,0.1.0,Armen Kirakosyan,Inspect audio qualities and download audio from YouTube in .NET.
+2026-12-05T14:54:37.45Z,StreamNest.Video,0.1.0,Armen Kirakosyan,Inspect video qualities and download video with sound from YouTube in .NET.
+2026-12-05T14:57:02.383Z,AdminKit.StoreBilling,0.2.0,AdminKit contributors,"Subscriptions module for AdminKit: the admin UI over StoreBilling.Entitlements (catalog of products, entitlements and features; subscriptions and manual access per user)."
+2026-12-05T15:01:56.01Z,Arc56.Generated.AlgoNode.nodely-updater,1.0.1.2026120514,AlgoNode,Generated ARC-56 Algorand smart-contract clients for AlgoNode/nodely-updater.
+2026-12-05T15:04:46Z,Quiddity,0.2.0,Quiddity contributors,"A port of the Inform 7 toolchain to C#, for running it within a program: compile a story's source text to Inform 6, with its problems as records, or build it to a Glulx or Z-machine story file and Blorb. Inform's built-in resources, with their kits compiled, come with the package."

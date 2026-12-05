@@ -12,23 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 14:22 UTC
+## Latest list — 2026-12-05 15:22 UTC
 
-New packages created between 2026-12-05 13:19 UTC and 2026-12-05 14:22 UTC.
+New packages created between 2026-12-05 14:22 UTC and 2026-12-05 15:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-05T14-22-20-679334Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-05T15-22-42-88867Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-05 13:21:03 | [LTRData.DiscUtils.DeduplicationRole](https://www.nuget.org/packages/LTRData.DiscUtils.DeduplicationRole) | 1.0.92 | Kenneth Bell,LordMike,Olof La… | Reads files optimized by the Windows Server Data Deduplication role from their… |
-| 2026-12-05 13:23:15 | [LTRData.DiscUtils.ReFs](https://www.nuget.org/packages/LTRData.DiscUtils.ReFs) | 1.0.92 | Kenneth Bell,LordMike,Olof La… | Managed .NET support for reading ReFS 3.x filesystems (experimental, read-only). |
-| 2026-12-05 13:41:59 | [Abstractions.Documentation.Packaging](https://www.nuget.org/packages/Abstractions.Documentation.Packaging) | 1.0.0 | Abstractions AS | What a documentation library of Abstractions.Documentation declares (its sectio… |
-| 2026-12-05 13:51:08 | [Depz.Camera.Sdk](https://www.nuget.org/packages/Depz.Camera.Sdk) | 0.3.0 | DEPZ | The DEPZ stereo camera SDK for .NET and Unity: cameras, recordings, the depth p… |
-| 2026-12-05 14:02:15 | [AgentKit.Fal](https://www.nuget.org/packages/AgentKit.Fal) | 0.1.15 | Lenka Scherfel | fal.ai's queue API (submit, status, result, cancel) as outcomes, never exceptio… |
-| 2026-12-05 14:02:25 | [AgentKit.Storage](https://www.nuget.org/packages/AgentKit.Storage) | 0.1.15 | Lenka Scherfel | Presigned URLs for an S3-compatible bucket (AWS S3, Cloudflare R2, Tigris / Rai… |
-| 2026-12-05 14:06:09 | [lightjunction](https://www.nuget.org/packages/lightjunction) | 0.5.2 | LIghtJUNction | Public-key export and local age and OpenPGP file encryption. |
-| 2026-12-05 14:09:27 | [Abstractions.Conventions](https://www.nuget.org/packages/Abstractions.Conventions) | 1.0.0 | Abstractions AS | The conventions of the Abstractions repositories, as agent skills for Claude Co… |
-| 2026-12-05 14:10:29 | [AgentKit.Postgres](https://www.nuget.org/packages/AgentKit.Postgres) | 0.1.15 | Lenka Scherfel | PostgreSQL building blocks for a service: an append-only guard (a trigger refus… |
+| 2026-12-05 14:30:12 | [Alm4Dataverse.PowerPlatformToolBox.SetupWorker](https://www.nuget.org/packages/Alm4Dataverse.PowerPlatformToolBox.SetupWorker) | 1.0.0 | ALM4Dataverse | Launches the ALM4Dataverse setup script for the Power Platform ToolBox ALM4Data… |
+| 2026-12-05 14:31:04 | [TestForge.Retry](https://www.nuget.org/packages/TestForge.Retry) | 1.0.0 | taja01 | Lightweight retry and polling utilities for synchronous and asynchronous operat… |
+| 2026-12-05 14:34:59 | [Abstractions.Build.Npm](https://www.nuget.org/packages/Abstractions.Build.Npm) | 1.0.0 | Abstractions AS | Builds a project's JavaScript bundle with npm once per build, and packs what it… |
+| 2026-12-05 14:51:53 | [Superslice](https://www.nuget.org/packages/Superslice) | 0.1.0 | Superslice | Official .NET library for the Superslice API: slice 3D models on the real Bambu… |
+| 2026-12-05 14:54:00 | [StreamNest.Core](https://www.nuget.org/packages/StreamNest.Core) | 0.1.0 | Armen Kirakosyan | Shared download models and file processing for StreamNest. |
+| 2026-12-05 14:54:18 | [StreamNest.Audio](https://www.nuget.org/packages/StreamNest.Audio) | 0.1.0 | Armen Kirakosyan | Inspect audio qualities and download audio from YouTube in .NET. |
+| 2026-12-05 14:54:37 | [StreamNest.Video](https://www.nuget.org/packages/StreamNest.Video) | 0.1.0 | Armen Kirakosyan | Inspect video qualities and download video with sound from YouTube in .NET. |
+| 2026-12-05 14:57:02 | [AdminKit.StoreBilling](https://www.nuget.org/packages/AdminKit.StoreBilling) | 0.2.0 | AdminKit contributors | Subscriptions module for AdminKit: the admin UI over StoreBilling.Entitlements… |
+| 2026-12-05 15:01:56 | [Arc56.Generated.AlgoNode.nodely-updater](https://www.nuget.org/packages/Arc56.Generated.AlgoNode.nodely-updater) | 1.0.1.2026120514 | AlgoNode | Generated ARC-56 Algorand smart-contract clients for AlgoNode/nodely-updater. |
+| 2026-12-05 15:04:46 | [Quiddity](https://www.nuget.org/packages/Quiddity) | 0.2.0 | Quiddity contributors | A port of the Inform 7 toolchain to C#, for running it within a program: compil… |
 
 ## Data source
 
