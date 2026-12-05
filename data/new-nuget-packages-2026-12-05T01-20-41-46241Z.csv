@@ -1,0 +1,3 @@
+created_at,package,version,authors,description
+2026-12-05T00:44:17.73Z,HBA.NeuroEvolution,1.1.0,HbaTech,"Neuroevolución para .NET: evoluciona los pesos y sesgos de redes Hba.NeuralNet (GA con restricciones, NSGA-II multiobjetivo con hipervolumen e IGD, modo híbrido con ajuste fino) y busca la arquitectura y los hiperparámetros de entrenamiento de perceptrones multicapa (TrainingEvolver), con los algor…"
+2026-12-05T00:54:51.643Z,Novolis.Security.WordLists,2027.0.1.70,Novolis,Word lists used to build passphrases and secrets.
