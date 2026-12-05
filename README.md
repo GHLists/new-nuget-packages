@@ -12,26 +12,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 13:19 UTC
+## Latest list — 2026-12-05 14:22 UTC
 
-New packages created between 2026-12-05 12:21 UTC and 2026-12-05 13:19 UTC.
+New packages created between 2026-12-05 13:19 UTC and 2026-12-05 14:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-05T13-19-40-564512Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-05T14-22-20-679334Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-05 12:21:51 | [LingFan.Media.Apple.Shared](https://www.nuget.org/packages/LingFan.Media.Apple.Shared) | 0.2.0-alpha | MoFeng-02 | Package Description |
-| 2026-12-05 12:21:58 | [LingFan.Media.GPUShare.Apple](https://www.nuget.org/packages/LingFan.Media.GPUShare.Apple) | 0.2.0-alpha | MoFeng-02 | Package Description |
-| 2026-12-05 12:22:00 | [LingFan.Media.Outputs.AppleAudioUnit](https://www.nuget.org/packages/LingFan.Media.Outputs.AppleAudioUnit) | 0.2.0-alpha | MoFeng-02 | Package Description |
-| 2026-12-05 12:22:03 | [LingFan.Media.Outputs.AvAudioEngine](https://www.nuget.org/packages/LingFan.Media.Outputs.AvAudioEngine) | 0.2.0-alpha | MoFeng-02 | Package Description |
-| 2026-12-05 12:22:06 | [LingFan.Media.Outputs.CoreAudio](https://www.nuget.org/packages/LingFan.Media.Outputs.CoreAudio) | 0.2.0-alpha | MoFeng-02 | Package Description |
-| 2026-12-05 12:22:09 | [LingFan.Media.Presenters.Metal](https://www.nuget.org/packages/LingFan.Media.Presenters.Metal) | 0.2.0-alpha | MoFeng-02 | Package Description |
-| 2026-12-05 13:00:26 | [Davixlabs.H2I](https://www.nuget.org/packages/Davixlabs.H2I) | 1.2.1 | Davix Labs | Official .NET SDK for the Davix H2I API: images, PDFs, documents, data and AI t… |
-| 2026-12-05 13:00:44 | [CodeFundi.Dispersl.Sdk](https://www.nuget.org/packages/CodeFundi.Dispersl.Sdk) | 0.1.0 | CodeFundi | Dispersl agent SDK for .NET and Unity. |
-| 2026-12-05 13:05:40 | [NetWasm.Browser](https://www.nuget.org/packages/NetWasm.Browser) | 0.16.1 | Zion Sati | Browser APIs for NetWasm apps, in idiomatic C#: no HttpClient, pay only for wha… |
-| 2026-12-05 13:05:45 | [NetWasm.Browser.Testing](https://www.nuget.org/packages/NetWasm.Browser.Testing) | 0.16.1 | Zion Sati | Fakes for NetWasm.Browser (fetch, clipboard, storage, IndexedDB, environment, f… |
-| 2026-12-05 13:11:00 | [PriceBell](https://www.nuget.org/packages/PriceBell) | 0.1.0 | PriceBell | Official .NET SDK for the PriceBell Google Shopping price tracking API. |
-| 2026-12-05 13:11:08 | [OhSpotted](https://www.nuget.org/packages/OhSpotted) | 0.1.0 | OhSpotted | Official .NET SDK for the OhSpotted LinkedIn change tracking API. |
+| 2026-12-05 13:21:03 | [LTRData.DiscUtils.DeduplicationRole](https://www.nuget.org/packages/LTRData.DiscUtils.DeduplicationRole) | 1.0.92 | Kenneth Bell,LordMike,Olof La… | Reads files optimized by the Windows Server Data Deduplication role from their… |
+| 2026-12-05 13:23:15 | [LTRData.DiscUtils.ReFs](https://www.nuget.org/packages/LTRData.DiscUtils.ReFs) | 1.0.92 | Kenneth Bell,LordMike,Olof La… | Managed .NET support for reading ReFS 3.x filesystems (experimental, read-only). |
+| 2026-12-05 13:41:59 | [Abstractions.Documentation.Packaging](https://www.nuget.org/packages/Abstractions.Documentation.Packaging) | 1.0.0 | Abstractions AS | What a documentation library of Abstractions.Documentation declares (its sectio… |
+| 2026-12-05 13:51:08 | [Depz.Camera.Sdk](https://www.nuget.org/packages/Depz.Camera.Sdk) | 0.3.0 | DEPZ | The DEPZ stereo camera SDK for .NET and Unity: cameras, recordings, the depth p… |
+| 2026-12-05 14:02:15 | [AgentKit.Fal](https://www.nuget.org/packages/AgentKit.Fal) | 0.1.15 | Lenka Scherfel | fal.ai's queue API (submit, status, result, cancel) as outcomes, never exceptio… |
+| 2026-12-05 14:02:25 | [AgentKit.Storage](https://www.nuget.org/packages/AgentKit.Storage) | 0.1.15 | Lenka Scherfel | Presigned URLs for an S3-compatible bucket (AWS S3, Cloudflare R2, Tigris / Rai… |
+| 2026-12-05 14:06:09 | [lightjunction](https://www.nuget.org/packages/lightjunction) | 0.5.2 | LIghtJUNction | Public-key export and local age and OpenPGP file encryption. |
+| 2026-12-05 14:09:27 | [Abstractions.Conventions](https://www.nuget.org/packages/Abstractions.Conventions) | 1.0.0 | Abstractions AS | The conventions of the Abstractions repositories, as agent skills for Claude Co… |
+| 2026-12-05 14:10:29 | [AgentKit.Postgres](https://www.nuget.org/packages/AgentKit.Postgres) | 0.1.15 | Lenka Scherfel | PostgreSQL building blocks for a service: an append-only guard (a trigger refus… |
 
 ## Data source
 
