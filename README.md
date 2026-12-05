@@ -12,24 +12,31 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 15:22 UTC
+## Latest list — 2026-12-05 16:22 UTC
 
-New packages created between 2026-12-05 14:22 UTC and 2026-12-05 15:22 UTC.
+New packages created between 2026-12-05 15:22 UTC and 2026-12-05 16:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-05T15-22-42-88867Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-05T16-22-51-01356Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-05 14:30:12 | [Alm4Dataverse.PowerPlatformToolBox.SetupWorker](https://www.nuget.org/packages/Alm4Dataverse.PowerPlatformToolBox.SetupWorker) | 1.0.0 | ALM4Dataverse | Launches the ALM4Dataverse setup script for the Power Platform ToolBox ALM4Data… |
-| 2026-12-05 14:31:04 | [TestForge.Retry](https://www.nuget.org/packages/TestForge.Retry) | 1.0.0 | taja01 | Lightweight retry and polling utilities for synchronous and asynchronous operat… |
-| 2026-12-05 14:34:59 | [Abstractions.Build.Npm](https://www.nuget.org/packages/Abstractions.Build.Npm) | 1.0.0 | Abstractions AS | Builds a project's JavaScript bundle with npm once per build, and packs what it… |
-| 2026-12-05 14:51:53 | [Superslice](https://www.nuget.org/packages/Superslice) | 0.1.0 | Superslice | Official .NET library for the Superslice API: slice 3D models on the real Bambu… |
-| 2026-12-05 14:54:00 | [StreamNest.Core](https://www.nuget.org/packages/StreamNest.Core) | 0.1.0 | Armen Kirakosyan | Shared download models and file processing for StreamNest. |
-| 2026-12-05 14:54:18 | [StreamNest.Audio](https://www.nuget.org/packages/StreamNest.Audio) | 0.1.0 | Armen Kirakosyan | Inspect audio qualities and download audio from YouTube in .NET. |
-| 2026-12-05 14:54:37 | [StreamNest.Video](https://www.nuget.org/packages/StreamNest.Video) | 0.1.0 | Armen Kirakosyan | Inspect video qualities and download video with sound from YouTube in .NET. |
-| 2026-12-05 14:57:02 | [AdminKit.StoreBilling](https://www.nuget.org/packages/AdminKit.StoreBilling) | 0.2.0 | AdminKit contributors | Subscriptions module for AdminKit: the admin UI over StoreBilling.Entitlements… |
-| 2026-12-05 15:01:56 | [Arc56.Generated.AlgoNode.nodely-updater](https://www.nuget.org/packages/Arc56.Generated.AlgoNode.nodely-updater) | 1.0.1.2026120514 | AlgoNode | Generated ARC-56 Algorand smart-contract clients for AlgoNode/nodely-updater. |
-| 2026-12-05 15:04:46 | [Quiddity](https://www.nuget.org/packages/Quiddity) | 0.2.0 | Quiddity contributors | A port of the Inform 7 toolchain to C#, for running it within a program: compil… |
+| 2026-12-05 15:22:47 | [FlowRate.Client.WebSockets](https://www.nuget.org/packages/FlowRate.Client.WebSockets) | 0.1.0-preview | puffer-bit | The WebSocket connection of the FlowRate client. |
+| 2026-12-05 15:23:50 | [MetaPonder.SharpKit](https://www.nuget.org/packages/MetaPonder.SharpKit) | 1.0.0 | MetaPonder | A reusable .NET library providing database helpers, security middleware, respon… |
+| 2026-12-05 15:25:07 | [FlowRate.Client.GStreamer.Runtime.win-x64](https://www.nuget.org/packages/FlowRate.Client.GStreamer.Runtime.win-x64) | 1.28.7 | puffer-bit | The GStreamer runtime of the FlowRate client for win-x64, put next to the execu… |
+| 2026-12-05 15:25:10 | [FlowRate.Client.Core](https://www.nuget.org/packages/FlowRate.Client.Core) | 0.1.0-preview | puffer-bit | Domain models, media settings and media primitives of the FlowRate client. |
+| 2026-12-05 15:25:21 | [FlowRate.Client.LibWebRTC](https://www.nuget.org/packages/FlowRate.Client.LibWebRTC) | 0.1.0-preview | puffer-bit | The libwebrtc voice and video transport of the FlowRate client, with the native… |
+| 2026-12-05 15:25:22 | [FlowRate.Shared.Core](https://www.nuget.org/packages/FlowRate.Shared.Core) | 0.1.0-preview | puffer-bit | The FlowRate protocol shared by the server and the client: messages, models, pe… |
+| 2026-12-05 15:25:23 | [FlowRate.Client.Images](https://www.nuget.org/packages/FlowRate.Client.Images) | 0.1.0-preview | puffer-bit | Images of FlowRate through SkiaSharp, as the desktop client makes them: compres… |
+| 2026-12-05 15:25:24 | [FlowRate.Client.Api](https://www.nuget.org/packages/FlowRate.Client.Api) | 0.1.0-preview | puffer-bit | The FlowRate server API over the protocol: requests, responses, heartbeat and s… |
+| 2026-12-05 15:25:24 | [FlowRate.Client](https://www.nuget.org/packages/FlowRate.Client) | 0.1.0-preview | puffer-bit | Everything to build a FlowRate client without the interface, such as a bot: the… |
+| 2026-12-05 15:25:25 | [FlowRate.Client.Platform](https://www.nuget.org/packages/FlowRate.Client.Platform) | 0.1.0-preview | puffer-bit | Operating-system helpers of the FlowRate client libraries: native environment v… |
+| 2026-12-05 15:25:26 | [FlowRate.Client.Hosting](https://www.nuget.org/packages/FlowRate.Client.Hosting) | 0.1.0-preview | puffer-bit | The entry point of a FlowRate host such as a bot: AddFlowRateClient, its state… |
+| 2026-12-05 15:25:28 | [FlowRate.Client.GStreamer.Runtime.linux-x64](https://www.nuget.org/packages/FlowRate.Client.GStreamer.Runtime.linux-x64) | 1.28.7 | puffer-bit | The GStreamer runtime of the FlowRate client for linux-x64, put next to the exe… |
+| 2026-12-05 15:25:28 | [FlowRate.Client.WebRTC](https://www.nuget.org/packages/FlowRate.Client.WebRTC) | 0.1.0-preview | puffer-bit | WebRTC negotiation shared by the FlowRate client transports. |
+| 2026-12-05 15:25:30 | [FlowRate.Client.GStreamer.Runtime.osx-arm64](https://www.nuget.org/packages/FlowRate.Client.GStreamer.Runtime.osx-arm64) | 1.28.7 | puffer-bit | The GStreamer runtime of the FlowRate client for osx-arm64, put next to the exe… |
+| 2026-12-05 15:25:31 | [FlowRate.Client.Application](https://www.nuget.org/packages/FlowRate.Client.Application) | 0.1.0-preview | puffer-bit | Coordinator and session workflows of the FlowRate client, and the ports a host… |
+| 2026-12-05 15:25:32 | [FlowRate.Client.GStreamer](https://www.nuget.org/packages/FlowRate.Client.GStreamer) | 0.1.0-preview | puffer-bit | Audio and video of the FlowRate client through GStreamer: the runtime of the cl… |
+| 2026-12-05 15:50:23 | [Forkbase](https://www.nuget.org/packages/Forkbase) | 0.8.1 | 2090 Labs | Forkbase for .NET: agents' runs (a world per run, propose, review), jobs, chat… |
 
 ## Data source
 

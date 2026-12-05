@@ -1,0 +1,18 @@
+created_at,package,version,authors,description
+2026-12-05T15:22:47.547Z,FlowRate.Client.WebSockets,0.1.0-preview,puffer-bit,The WebSocket connection of the FlowRate client.
+2026-12-05T15:23:50.867Z,MetaPonder.SharpKit,1.0.0,MetaPonder,"A reusable .NET library providing database helpers, security middleware, response wrappers, validation, and developer productivity tools for building secure and maintainable ASP.NET Core applications."
+2026-12-05T15:25:07.18Z,FlowRate.Client.GStreamer.Runtime.win-x64,1.28.7,puffer-bit,"The GStreamer runtime of the FlowRate client for win-x64, put next to the executable for FlowRate.Client.GStreamer. No GPL components. The version is that of GStreamer."
+2026-12-05T15:25:10.65Z,FlowRate.Client.Core,0.1.0-preview,puffer-bit,"Domain models, media settings and media primitives of the FlowRate client."
+2026-12-05T15:25:21.523Z,FlowRate.Client.LibWebRTC,0.1.0-preview,puffer-bit,"The libwebrtc voice and video transport of the FlowRate client, with the native library for linux-x64, win-x64 and osx-arm64."
+2026-12-05T15:25:22.463Z,FlowRate.Shared.Core,0.1.0-preview,puffer-bit,"The FlowRate protocol shared by the server and the client: messages, models, permissions and validation."
+2026-12-05T15:25:23.423Z,FlowRate.Client.Images,0.1.0-preview,puffer-bit,"Images of FlowRate through SkiaSharp, as the desktop client makes them: compressing an image and taking its metadata out before it is sent, its reduced copy, avatars. AddFlowRateImages, SkiaAvatars."
+2026-12-05T15:25:24.183Z,FlowRate.Client.Api,0.1.0-preview,puffer-bit,"The FlowRate server API over the protocol: requests, responses, heartbeat and server events."
+2026-12-05T15:25:24.853Z,FlowRate.Client,0.1.0-preview,puffer-bit,"Everything to build a FlowRate client without the interface, such as a bot: the protocol, the coordinator and session workflows, voice and screens over libwebrtc, and GStreamer media."
+2026-12-05T15:25:25.39Z,FlowRate.Client.Platform,0.1.0-preview,puffer-bit,"Operating-system helpers of the FlowRate client libraries: native environment variables, the platform name, native log categories."
+2026-12-05T15:25:26.17Z,FlowRate.Client.Hosting,0.1.0-preview,puffer-bit,"The entry point of a FlowRate host such as a bot: AddFlowRateClient, its state in memory or a folder, login with a saved device, certificate policy, staying online."
+2026-12-05T15:25:28.42Z,FlowRate.Client.GStreamer.Runtime.linux-x64,1.28.7,puffer-bit,"The GStreamer runtime of the FlowRate client for linux-x64, put next to the executable for FlowRate.Client.GStreamer. No GPL components. The version is that of GStreamer."
+2026-12-05T15:25:28.98Z,FlowRate.Client.WebRTC,0.1.0-preview,puffer-bit,WebRTC negotiation shared by the FlowRate client transports.
+2026-12-05T15:25:30.907Z,FlowRate.Client.GStreamer.Runtime.osx-arm64,1.28.7,puffer-bit,"The GStreamer runtime of the FlowRate client for osx-arm64, put next to the executable for FlowRate.Client.GStreamer. No GPL components. The version is that of GStreamer."
+2026-12-05T15:25:31.477Z,FlowRate.Client.Application,0.1.0-preview,puffer-bit,"Coordinator and session workflows of the FlowRate client, and the ports a host implements."
+2026-12-05T15:25:32.273Z,FlowRate.Client.GStreamer,0.1.0-preview,puffer-bit,"Audio and video of the FlowRate client through GStreamer: the runtime of the client from FlowRate.Client.GStreamer.Runtime.<rid>, or GStreamer installed on the system."
+2026-12-05T15:50:23.063Z,Forkbase,0.8.1,2090 Labs,"Forkbase for .NET: agents' runs (a world per run, propose, review), jobs, chat with declared agents, evals, vectors and the gateway. Use supabase-csharp beside it for tables, auth, storage and realtime."
