@@ -1,0 +1,8 @@
+created_at,package,version,authors,description
+2026-12-05T06:33:12.637Z,ghul.testing,0.7.0,degory,"The test runner for ghūl programs: finds the tests marked @test(), runs them, and reports in TAP or text, with helpers for writing them"
+2026-12-05T06:54:36.167Z,Compze.Sql.MicrosoftSql.Testing,0.1.0-alpha,Lidbom Solutions AB,Test databases from a DbPool for Compze's named SQL Server domain databases: MsSqlTestDatabases() has a root container and its clones use them.
+2026-12-05T06:54:50.24Z,Compze.Sql.MySql.Testing,0.1.0-alpha,Lidbom Solutions AB,Test databases from a DbPool for Compze's named MySQL domain databases: MySqlTestDatabases() has a root container and its clones use them.
+2026-12-05T06:55:04.233Z,Compze.Sql.PostgreSql.Testing,0.1.0-alpha,Lidbom Solutions AB,Test databases from a DbPool for Compze's named PostgreSQL domain databases: PgSqlTestDatabases() has a root container and its clones use them.
+2026-12-05T06:55:17.487Z,Compze.Sql.Sqlite.Testing,0.1.0-alpha,Lidbom Solutions AB,Test databases from a DbPool for Compze's named SQLite domain databases: SqliteTestDatabases() and SqliteMemoryTestDatabases() have a root container and its clones use them.
+2026-12-05T06:55:24.177Z,Compze.Sql.Testing,0.1.0-alpha,Lidbom Solutions AB,"What Compze's SQL testing packages share: TestDatabaseSchemas, which says who sets up the schemas of the test databases a root container's named domain databases reserve from a DbPool. Use the package of your database, such as Compze.Sql.PostgreSql.Testing."
+2026-12-05T07:06:40.827Z,WpfToAvalonia.Xaml,0.1.0,jzx,将 WPF XAML 自动转换为 Avalonia XAML 的源生成器 + MSBuild 集成包
