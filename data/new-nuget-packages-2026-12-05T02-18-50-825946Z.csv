@@ -1,0 +1,18 @@
+created_at,package,version,authors,description
+2026-12-05T01:37:18.44Z,Bevel.StructuredData,0.8.0,Khalid Abuhakmeh,Opt-in schema.org JSON-LD structured data for Bevel: XSS-safe script output and a merged site and page graph (preview).
+2026-12-05T01:37:19.717Z,Bevel.Images,0.8.0,Khalid Abuhakmeh,Opt-in build-time image optimization for Bevel: responsive WebP variants for BevelImage and Markdown images with a content-hash cache (preview).
+2026-12-05T01:37:20.833Z,Bevel.Pagefind,0.8.0,Khalid Abuhakmeh,"Opt-in Pagefind search index for Bevel: runs a pinned, checksum-verified Pagefind binary over the exported site (preview)."
+2026-12-05T01:52:10.693Z,Avonic,0.0.1-alpha,William Cossey,"Faithful recreation of Ionic Framework components for AvaloniaUI. Not affiliated with or endorsed by Ionic, Inc."
+2026-12-05T01:53:13.09Z,Avonic.Components,0.0.1-alpha,William Cossey,"Avonic controls: behaviour, properties, events and structure only — no visual opinion. Pair with Avonic.Themes or your own templates. Recreates Ionic Framework's components; not affiliated with or endorsed by Ionic, Inc."
+2026-12-05T01:53:46.823Z,Avonic.Themes,0.0.1-alpha,William Cossey,"Default theme for Avonic.Components: a recreation of Ionic's Material Design mode, with every Ionic CSS variable exposed as a resource key. Not affiliated with or endorsed by Ionic, Inc."
+2026-12-05T01:54:23.43Z,Avonic.Fonts.Roboto,0.0.1-alpha,William Cossey,"Roboto 3.015 (googlefonts/roboto-3-classic, static, unhinted) at 400, 500 and 700, the weights Avonic's md theme uses, embedded, and WithRoboto() to map the theme's font family to it. Roboto is under the SIL Open Font License 1.1 (its notice at licenses/roboto/OFL.txt). Not affiliated with or endor…"
+2026-12-05T01:54:34.75Z,Novolis.Transports.Tcp.Cryptography,2027.0.1.89,Novolis,Legacy AES-CBC payload helper for the Novolis TCP client and server. Not for new traffic.
+2026-12-05T01:55:38.037Z,Cronlyn,0.1.0,Atypical Consulting,"Cronlyn: an AI-first job scheduler for .NET. Core scheduler, source generator, analyzers, in-memory storage, observability and health checks."
+2026-12-05T01:55:41.253Z,Cronlyn.Workflows,0.1.0,Atypical Consulting,"Cronlyn durable workflows: persisted steps that resume after a crash without redoing finished steps, and can wait days for a human."
+2026-12-05T01:55:43.953Z,Cronlyn.Templates,0.1.0,Atypical Consulting,"Templates for Cronlyn: dotnet new cronlyn-worker (a worker with a sample job, your choice of storage, the dashboard, the MCP server and optional LLM jobs), cronlyn-job and cronlyn-llm-job."
+2026-12-05T01:55:46.037Z,Cronlyn.AI,0.1.0,Atypical Consulting,"Cronlyn LLM jobs through Microsoft.Extensions.AI: structured output, token budgets, rate limits, cost limits, model fallback. LLM fallback for natural-language schedules and failure diagnosis."
+2026-12-05T01:55:50.643Z,Cronlyn.Dashboard,0.1.0,Atypical Consulting,"Cronlyn real-time Blazor dashboard, open source: operators see every job, retry or cancel it, and follow executions live."
+2026-12-05T01:55:54.987Z,Cronlyn.Mcp,0.1.0,Atypical Consulting,"Cronlyn MCP server: AI agents list, schedule, retry and diagnose jobs, with permissions, dry runs and an audit log."
+2026-12-05T01:55:58.183Z,Cronlyn.EntityFrameworkCore,0.1.0,Atypical Consulting,"Cronlyn storage in your EF Core DbContext: PostgreSQL, SQL Server, SQLite, MySQL. Jobs join your DbContext's transaction."
+2026-12-05T01:56:01.23Z,Cronlyn.Redis,0.1.0,Atypical Consulting,"Cronlyn job storage in Redis, through StackExchange.Redis."
+2026-12-05T01:56:04.217Z,Cronlyn.Aspire.Hosting,0.1.0,Atypical Consulting,Aspire hosting integration for Cronlyn: links the Cronlyn dashboard of a project from the Aspire dashboard. Referenced by the AppHost only.
