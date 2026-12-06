@@ -1,0 +1,144 @@
+created_at,package,version,authors,description
+2026-12-06T18:21:55.727Z,SnapIt,0.1.0-preview,Andy Elesser,"Snapshot testing for C# with TUnit, MSTest, NUnit and xUnit v3. A source generator names the snapshot files at compile time; no reflection, compatible with NativeAOT."
+2026-12-06T18:22:00.87Z,SnapIt.Tool,0.1.0-preview,Andy Elesser,"Shows and accepts the received snapshot files of SnapIt tests: snapit diff, snapit accept."
+2026-12-06T18:25:37.483Z,Graspea.Fakturoid.Client.OpenTelemetry,3.4.0,GRASPEA,"OpenTelemetry traces and metrics for Graspea.Fakturoid.Client, an unofficial .NET client for the Fakturoid.cz API v3, through System.Diagnostics. Opt-in, with no OpenTelemetry package reference. Not affiliated with or endorsed by Fakturoid."
+2026-12-06T18:29:41.093Z,CodeBrix.Audio.Sofa.MitLicenseForever,1.0.340.1106,Jeremy Ellis,"Adds measured head-related transfer functions to CodeBrix.Audio's 3D sound: load a SOFA (AES69) SimpleFreeFieldHRIR file and set it on a SpatialScene in place of the built-in analytic head model. Resamples to any output rate, interpolates between measured directions, crossfades filter changes so mo…"
+2026-12-06T18:30:33.91Z,LeadSoft.Adapter.IpGeolocation,10.0.0,Lucas R. Tavares,"LeadSoft® IP location (geolocation) integration methods and classes, with main and backup providers."
+2026-12-06T18:34:01.813Z,CodeBrix.WebPlatform.Audio.ApacheLicenseForever,1.0.340.1113,Jeremy Ellis,"Brings sound to the browser frontend of a CodeBrix.WebPlatform application: the Rust crate codebrix-audio (Ogg/Vorbis push decoding, seeking over ranged reads, resampling, exact scheduling, the shared timeline, analysis and mixing for pre-recorded sound files, in step with the application's graphic…"
+2026-12-06T18:36:42.33Z,codalus.tfvc,0.1.0,Codalus IDE contributors,"TFVC (Team Foundation Version Control) for Codalus IDE: pending changes, check in, check out, undo, get latest and compare, through your own tf command-line client."
+2026-12-06T18:37:16.233Z,FSharp.Interop.Extensions,1.0.0,Angel D. Munoz,"Extension methods for non-F# .NET languages (C#, G#, VB) that consume an F# package: option, voption, Result, Choice, list, Map, Set, Async, events, and function values from FSharp.Core."
+2026-12-06T18:38:21.75Z,HungsPackage,1.0.0,ProsperoAscenco,Package Description
+2026-12-06T18:44:34.79Z,ParallelModel.Sdk,1.0.0,Gayan Kuruppu,Official .NET SDK for the ParallelModel machine learning platform.
+2026-12-06T18:45:40.727Z,Witforge.Tools,0.12.2,ZeroPier,Build-time MSBuild integration and prebuilt native witforge CLI binaries for C# / .NET 8+ contracts (zero runtime dependencies).
+2026-12-06T18:49:12.357Z,NetJs.Microsoft.AspNetCore.Metadata,1.0.11,Samson A.,ASP.NET Core metadata.
+2026-12-06T18:49:12.433Z,NetJs.System.Collections,1.0.11,Samson A.,Package Description
+2026-12-06T18:49:12.66Z,NetJs.System.Reflection.Primitives,1.0.11,Samson A.,Package Description
+2026-12-06T18:49:12.69Z,NetJs.System.Text.Encoding.Extensions,1.0.11,Samson A.,Package Description
+2026-12-06T18:49:12.69Z,NetJs.System.Threading.Thread,1.0.11,Samson A.,Package Description
+2026-12-06T18:49:12.783Z,NetJs.Microsoft.Bcl.AsyncInterfaces,1.0.11,Samson A.,Provides the IAsyncEnumerable<T> and IAsyncDisposable interfaces and helper types for .NET Standard 2.0. This package is not required starting with .NET Standard 2.1 and .NET Core 3.0.
+2026-12-06T18:49:12.787Z,NetJs.System.Threading,1.0.11,Samson A.,Package Description
+2026-12-06T18:49:12.787Z,NetJs.System.Threading.ThreadPool,1.0.11,Samson A.,Package Description
+2026-12-06T18:49:12.85Z,NetJs.System.Numerics.Vectors,1.0.11,Samson A.,Package Description
+2026-12-06T18:49:13.06Z,NetJs.System.Memory,1.0.11,Samson A.,Package Description
+2026-12-06T18:49:13.23Z,NetJs.System.Threading.Overlapped,1.0.11,Samson A.,Package Description
+2026-12-06T18:49:13.273Z,NetJs.System.Diagnostics.Tracing,1.0.11,Samson A.,Package Description
+2026-12-06T18:49:13.34Z,NetJs.System.Reflection.Emit.ILGeneration,1.0.11,Samson A.,Package Description
+2026-12-06T18:49:13.663Z,NetJs.System.Reflection.Emit.Lightweight,1.0.11,Samson A.,Package Description
+2026-12-06T18:49:13.667Z,NetJs.System.Runtime.Intrinsics,1.0.11,Samson A.,Package Description
+2026-12-06T18:49:13.69Z,NetJs.System.Private.Uri,1.0.11,Samson A.,Package Description
+2026-12-06T18:49:13.793Z,NetJs.System.Runtime.Loader,1.0.11,Samson A.,Package Description
+2026-12-06T18:49:13.797Z,NetJs.Microsoft.Extensions.Localization.Abstractions,1.0.11,Samson A.,Abstractions of application localization services. Commonly used types: Microsoft.Extensions.Localization.IStringLocalizer Microsoft.Extensions.Localization.IStringLocalizer<T>
+2026-12-06T18:49:15.54Z,NetJs.Microsoft.Win32.Primitives,1.0.11,Samson A.,Package Description
+2026-12-06T18:49:18.08Z,NetJs.System.IO.Hashing,1.0.11,Samson A.,"Provides non-cryptographic hash algorithms, such as CRC-32. Commonly Used Types: System.IO.Hashing.Crc32 System.IO.Hashing.XxHash32"
+2026-12-06T18:49:19.703Z,NetJs.System.Runtime,1.0.11,Samson A.,Package Description
+2026-12-06T18:49:20.19Z,NetJs.System.Collections.Concurrent,1.0.11,Samson A.,Package Description
+2026-12-06T18:49:44.54Z,NetJs.System.Resources.Writer,1.0.11,Samson A.,Package Description
+2026-12-06T18:49:59.317Z,NetJs.System.ComponentModel,1.0.11,Samson A.,Package Description
+2026-12-06T18:50:01.147Z,NetJs.System.Collections.NonGeneric,1.0.11,Samson A.,Package Description
+2026-12-06T18:50:01.473Z,NetJs.System.Security.Claims,1.0.11,Samson A.,Package Description
+2026-12-06T18:50:02.343Z,NetJs.System.Runtime.Numerics,1.0.11,Samson A.,Package Description
+2026-12-06T18:50:02.383Z,NetJs.System.Runtime.InteropServices,1.0.11,Samson A.,Package Description
+2026-12-06T18:50:04.02Z,NetJs.System.Runtime.Serialization.Primitives,1.0.11,Samson A.,Package Description
+2026-12-06T18:50:04.167Z,NetJs.System.ObjectModel,1.0.11,Samson A.,Package Description
+2026-12-06T18:50:04.417Z,NetJs.System.Threading.Channels,1.0.11,Samson A.,Provides types for passing data between producers and consumers. Commonly Used Types: System.Threading.Channel System.Threading.Channel<T>
+2026-12-06T18:50:04.463Z,NetJs.System.IO.Pipelines,1.0.11,Samson A.,Single producer single consumer byte buffer management. Commonly Used Types: System.IO.Pipelines.Pipe System.IO.Pipelines.PipeWriter System.IO.Pipelines.PipeReader
+2026-12-06T18:51:26.77Z,NetJs.System.ComponentModel.Primitives,1.0.11,Samson A.,Package Description
+2026-12-06T18:51:28.633Z,NetJs.System.IO.MemoryMappedFiles,1.0.11,Samson A.,Package Description
+2026-12-06T18:51:30.763Z,NetJs.System.IO.FileSystem.DriveInfo,1.0.11,Samson A.,Package Description
+2026-12-06T18:51:31.137Z,NetJs.System.Diagnostics.FileVersionInfo,1.0.11,Samson A.,Package Description
+2026-12-06T18:51:31.237Z,NetJs.System.IO.Compression,1.0.11,Samson A.,Package Description
+2026-12-06T18:51:31.253Z,NetJs.System.Runtime.InteropServices.JavaScript,1.0.11,Samson A.,Package Description
+2026-12-06T18:51:31.617Z,NetJs.Microsoft.Extensions.Primitives,1.0.11,Samson A.,Primitives shared by framework extensions. Commonly used types include: Commonly Used Types: Microsoft.Extensions.Primitives.IChangeToken Microsoft.Extensions.Primitives.StringValues Microsoft.Extensions.Primitives.StringSegment
+2026-12-06T18:51:31.943Z,NetJs.System.Runtime.Serialization.Formatters,1.0.11,Samson A.,Package Description
+2026-12-06T18:51:31.967Z,NetJs.System.Net.Primitives,1.0.11,Samson A.,Package Description
+2026-12-06T18:51:32.523Z,NetJs.System.Linq,1.0.11,Samson A.,Package Description
+2026-12-06T18:51:32.693Z,NetJs.System.Console,1.0.11,Samson A.,Package Description
+2026-12-06T18:51:32.857Z,NetJs.System.Formats.Asn1,1.0.11,Samson A.,"Provides classes that can read and write the ASN.1 BER, CER, and DER data formats."
+2026-12-06T18:51:32.973Z,NetJs.System.Text.Encoding.CodePages,1.0.11,Samson A.,"Provides support for code-page based encodings, including Windows-1252, Shift-JIS, and GB2312. Commonly Used Types: System.Text.CodePagesEncodingProvider"
+2026-12-06T18:51:37.43Z,NetJs.System.Security.Principal.Windows,1.0.11,Samson A.,Package Description
+2026-12-06T18:52:03.257Z,MCPiggsMCPServer,1.0.8,MyMcpServer,An MCP server using the MCP C# SDK.
+2026-12-06T18:52:10.36Z,NetJs.System.Collections.Specialized,1.0.11,Samson A.,Package Description
+2026-12-06T18:52:14.823Z,NetJs.System.IO.Compression.Brotli,1.0.11,Samson A.,Package Description
+2026-12-06T18:52:22.78Z,NetJs.Microsoft.Extensions.FileSystemGlobbing,1.0.11,Samson A.,File system globbing to find files matching a specified pattern.
+2026-12-06T18:52:23.303Z,NetJs.System.Collections.Immutable,1.0.11,Samson A.,"This package provides collections that are thread safe and guaranteed to never change their contents, also known as immutable collections. Like strings, any methods that perform modifications will not change the existing instance but instead return a new instance. For efficiency reasons, the implem…"
+2026-12-06T18:52:23.783Z,NetJs.Microsoft.Extensions.FileProviders.Abstractions,1.0.11,Samson A.,Abstractions of files and directories. Commonly Used Types: Microsoft.Extensions.FileProviders.IDirectoryContents Microsoft.Extensions.FileProviders.IFileInfo Microsoft.Extensions.FileProviders.IFileProvider
+2026-12-06T18:52:23.783Z,NetJs.System.IO.FileSystem.Watcher,1.0.11,Samson A.,Package Description
+2026-12-06T18:52:23.853Z,NetJs.System.Security.AccessControl,1.0.11,Samson A.,Package Description
+2026-12-06T18:52:23.95Z,NetJs.Microsoft.Extensions.Caching.Abstractions,1.0.11,Samson A.,Caching abstractions for in-memory cache and distributed cache. Commonly Used Types: Microsoft.Extensions.Caching.Distributed.IDistributedCache Microsoft.Extensions.Caching.Memory.IMemoryCache
+2026-12-06T18:52:24.217Z,NetJs.System.Diagnostics.DiagnosticSource,1.0.11,Samson A.,Provides Classes that allow you to decouple code logging rich (unserializable) diagnostics/telemetry (e.g. framework) from code that consumes it (e.g. tools) Commonly Used Types: System.Diagnostics.DiagnosticListener System.Diagnostics.DiagnosticSource
+2026-12-06T18:52:24.527Z,NetJs.System.Drawing.Primitives,1.0.11,Samson A.,Package Description
+2026-12-06T18:52:31.313Z,NetJs.System.Security.Cryptography,1.0.11,Samson A.,Package Description
+2026-12-06T18:52:31.697Z,NetJs.System.Diagnostics.TraceSource,1.0.11,Samson A.,Package Description
+2026-12-06T18:52:33.967Z,NetJs.System.Text.Encodings.Web,1.0.11,Samson A.,"Provides types for encoding and escaping strings for use in JavaScript, HyperText Markup Language (HTML), and uniform resource locators (URL). Commonly Used Types: System.Text.Encodings.Web.HtmlEncoder System.Text.Encodings.Web.UrlEncoder System.Text.Encodings.Web.JavaScriptEncoder"
+2026-12-06T18:52:34.97Z,NetJs.System.Net.WebHeaderCollection,1.0.11,Samson A.,Package Description
+2026-12-06T18:52:41.76Z,NetJs.System.Web.HttpUtility,1.0.11,Samson A.,Package Description
+2026-12-06T18:52:47.56Z,NetJs.System.Reflection.Metadata,1.0.11,Samson A.,"This package provides a low-level .NET (ECMA-335) metadata reader and writer. It's geared for performance and is the ideal choice for building higher-level libraries that intend to provide their own object model, such as compilers. The metadata format is defined by the ECMA-335 - Common Language In…"
+2026-12-06T18:52:48.25Z,NetJs.System.IO.Pipes,1.0.11,Samson A.,Package Description
+2026-12-06T18:52:52.913Z,NetJs.Microsoft.Bcl.Cryptography,1.0.11,Samson A.,Provides support for some cryptographic primitives for .NET Framework and .NET Standard.
+2026-12-06T18:52:55.03Z,NetJs.Microsoft.Win32.Registry,1.0.11,Samson A.,Package Description
+2026-12-06T18:52:56.37Z,NetJs.System.Net.WebSockets,1.0.11,Samson A.,Package Description
+2026-12-06T18:52:59.243Z,NetJs.Microsoft.Extensions.FileProviders.Physical,1.0.11,Samson A.,File provider for physical files for Microsoft.Extensions.FileProviders.
+2026-12-06T18:53:02.393Z,NetJs.System.Diagnostics.StackTrace,1.0.11,Samson A.,Package Description
+2026-12-06T18:53:02.847Z,NetJs.System.Reflection.Emit,1.0.11,Samson A.,Package Description
+2026-12-06T18:53:07.25Z,NetJs.System.Diagnostics.Process,1.0.11,Samson A.,Package Description
+2026-12-06T18:53:15.38Z,NetJs.System.Text.RegularExpressions,1.0.11,Samson A.,Package Description
+2026-12-06T18:53:16.07Z,NetJs.System.Linq.Expressions,1.0.11,Samson A.,Package Description
+2026-12-06T18:53:19.443Z,NetJs.System.Net.NameResolution,1.0.11,Samson A.,Package Description
+2026-12-06T18:53:35.567Z,NetJs.Microsoft.Extensions.DependencyInjection.Abstractions,1.0.11,Samson A.,Abstractions for dependency injection. Commonly Used Types: Microsoft.Extensions.DependencyInjection.IServiceCollection
+2026-12-06T18:53:36.5Z,NetJs.Microsoft.CSharp,1.0.11,Samson A.,Package Description
+2026-12-06T18:53:37.213Z,NetJs.System.Linq.Queryable,1.0.11,Samson A.,Package Description
+2026-12-06T18:53:37.217Z,NetJs.Microsoft.Extensions.Configuration.Abstractions,1.0.11,Samson A.,Provides abstractions of key-value pair based configuration. Interfaces defined in this package are implemented by classes in Microsoft.Extensions.Configuration and other configuration packages.
+2026-12-06T18:53:38.647Z,NetJs.System.Net.Sockets,1.0.11,Samson A.,Package Description
+2026-12-06T18:53:57.31Z,NetJs.System.Net.NetworkInformation,1.0.11,Samson A.,Package Description
+2026-12-06T18:53:57.533Z,NetJs.Microsoft.Extensions.Logging.Abstractions,1.0.11,Samson A.,Logging abstractions for Microsoft.Extensions.Logging. Commonly Used Types: Microsoft.Extensions.Logging.ILogger Microsoft.Extensions.Logging.ILoggerFactory Microsoft.Extensions.Logging.ILogger<TCategoryName> Microsoft.Extensions.Logging.LogLevel Microsoft.Extensions.Logging.Logger<T> Microsoft.Ext…
+2026-12-06T18:53:57.603Z,NetJs.Microsoft.Extensions.Configuration,1.0.11,Samson A.,Implementation of key-value pair based configuration for Microsoft.Extensions.Configuration. Includes the memory configuration provider.
+2026-12-06T18:53:57.61Z,NetJs.Microsoft.Extensions.DependencyInjection,1.0.11,Samson A.,Default implementation of dependency injection for Microsoft.Extensions.DependencyInjection.
+2026-12-06T18:53:58.813Z,NetJs.System.Net.Security,1.0.11,Samson A.,Package Description
+2026-12-06T18:54:14.17Z,NetJs.Microsoft.Extensions.Configuration.EnvironmentVariables,1.0.11,Samson A.,Environment variables configuration provider implementation for Microsoft.Extensions.Configuration. This package enables you to read configuration parameters from environment variables. You can use EnvironmentVariablesExtensions.AddEnvironmentVariables extension method on IConfigurationBuilder to a…
+2026-12-06T18:54:15.547Z,NetJs.System.Net.Quic,1.0.11,Samson A.,Package Description
+2026-12-06T18:54:17.16Z,NetJs.System.Net.WebProxy,1.0.11,Samson A.,Package Description
+2026-12-06T18:54:17.333Z,NetJs.Microsoft.Extensions.Configuration.FileExtensions,1.0.11,Samson A.,Provides a base class for file-based configuration providers used with Microsoft.Extensions.Configuration and extension methods for configuring them.
+2026-12-06T18:54:20.04Z,NetJs.System.Text.Json,1.0.11,Samson A.,"Provides high-performance and low-allocating types that serialize objects to JavaScript Object Notation (JSON) text and deserialize JSON text to objects, with UTF-8 support built-in. Also provides types to read and write JSON text encoded as UTF-8, and to create an in-memory document object model (…"
+2026-12-06T18:54:29.757Z,NetJs.System.Net.Http,1.0.11,Samson A.,Package Description
+2026-12-06T18:54:29.797Z,NetJs.Microsoft.Extensions.Configuration.Json,1.0.11,Samson A.,JSON configuration provider implementation for Microsoft.Extensions.Configuration. This package enables you to read your application's settings from a JSON file. You can use JsonConfigurationExtensions.AddJsonFile extension method on IConfigurationBuilder to add the JSON configuration provider to t…
+2026-12-06T18:55:06.277Z,NetJs.System.Net.Requests,1.0.11,Samson A.,Package Description
+2026-12-06T18:55:10.367Z,NetJs.Microsoft.Net.Http.Headers,1.0.11,Samson A.,HTTP header parser implementations.
+2026-12-06T18:55:17.193Z,NetJs.Microsoft.JSInterop,1.0.11,Samson A.,Abstractions and features for interop between .NET and JavaScript code.
+2026-12-06T18:55:17.75Z,NetJs.System.Net.Http.Json,1.0.11,Samson A.,Provides extension methods for System.Net.Http.HttpClient and System.Net.Http.HttpContent that perform automatic serialization and deserialization using System.Text.Json. Commonly Used Types: System.Net.Http.Json.HttpClientJsonExtensions System.Net.Http.Json.HttpContentJsonExtensions System.Net.Htt…
+2026-12-06T18:55:22.65Z,NetJs.System.Private.Xml,1.0.11,Samson A.,Package Description
+2026-12-06T18:55:24.217Z,NetJs.Microsoft.AspNetCore.WebUtilities,1.0.11,Samson A.,"ASP.NET Core utilities, such as for working with forms, multipart messages, and query strings."
+2026-12-06T18:55:24.22Z,NetJs.System.Net.WebSockets.Client,1.0.11,Samson A.,Package Description
+2026-12-06T18:55:35.873Z,NetJs.Microsoft.JSInterop.WebAssembly,1.0.11,Samson A.,Abstractions and features for interop between .NET WebAssembly and JavaScript code.
+2026-12-06T18:55:37.703Z,NetJs.System.Xml.XmlSerializer,1.0.11,Samson A.,Package Description
+2026-12-06T18:55:47.84Z,NetJs.System.Xml.ReaderWriter,1.0.11,Samson A.,Package Description
+2026-12-06T18:55:48.477Z,NetJs.System.Private.Xml.Linq,1.0.11,Samson A.,Package Description
+2026-12-06T18:55:51.293Z,NetJs.System.Xml.XPath,1.0.11,Samson A.,Package Description
+2026-12-06T18:56:01.437Z,NetJs.System.Xml.XDocument,1.0.11,Samson A.,Package Description
+2026-12-06T18:56:01.823Z,NetJs.System.Xml.XPath.XDocument,1.0.11,Samson A.,Package Description
+2026-12-06T18:56:05.88Z,NetJs.System.Transactions.Local,1.0.11,Samson A.,Package Description
+2026-12-06T18:56:11.433Z,NetJs.System.ComponentModel.TypeConverter,1.0.11,Samson A.,Package Description
+2026-12-06T18:56:24.447Z,NetJs.System.ComponentModel.Annotations,1.0.11,Samson A.,Package Description
+2026-12-06T18:56:27.303Z,NetJs.System.Data.Common,1.0.11,Samson A.,Package Description
+2026-12-06T18:56:33.317Z,NetJs.Microsoft.Extensions.Options,1.0.11,Samson A.,Provides a strongly typed way of specifying and accessing settings using dependency injection.
+2026-12-06T18:57:23.607Z,NetJs.Microsoft.Extensions.Options.ConfigurationExtensions,1.0.11,Samson A.,Provides additional configuration specific functionality related to Options.
+2026-12-06T18:57:23.67Z,NetJs.Microsoft.Extensions.Localization,1.0.11,Samson A.,Application localization services and default implementation based on ResourceManager to load localized assembly resources.
+2026-12-06T18:57:23.927Z,NetJs.Microsoft.Extensions.Diagnostics.Abstractions,1.0.11,Samson A.,Diagnostic abstractions for Microsoft.Extensions.Diagnostics. Commonly Used Types: Microsoft.Extensions.Diagnostics.Metrics.IMetricsBuilder Microsoft.Extensions.Diagnostics.Metrics.IMetricsListener Microsoft.Extensions.Diagnostics.Metrics.InstrumentRule Microsoft.Extensions.Diagnostics.Metrics.Mete…
+2026-12-06T18:57:28.383Z,NetJs.Microsoft.Extensions.Caching.Memory,1.0.11,Samson A.,In-memory cache implementation of Microsoft.Extensions.Caching.Memory.IMemoryCache.
+2026-12-06T18:57:34.353Z,NetJs.Microsoft.Extensions.Logging,1.0.11,Samson A.,Logging infrastructure default implementation for Microsoft.Extensions.Logging.
+2026-12-06T18:57:35.447Z,NetJs.Microsoft.Extensions.Hosting.Abstractions,1.0.11,Samson A.,Hosting and startup abstractions for applications.
+2026-12-06T18:57:44.31Z,NetJs.Microsoft.Extensions.Diagnostics,1.0.11,Samson A.,This package includes the default implementation of IMeterFactory and additional extension methods to easily register it with the Dependency Injection framework.
+2026-12-06T18:58:02.007Z,NetJs.Microsoft.AspNetCore.Authorization,1.0.11,Samson A.,ASP.NET Core authorization classes. Commonly used types: Microsoft.AspNetCore.Authorization.AllowAnonymousAttribute Microsoft.AspNetCore.Authorization.AuthorizeAttribute
+2026-12-06T18:58:15.807Z,Anton.Utilities.RichText.Html.Moodle,0.3.0,Anton C.,Moodle HTML renderer for Anton.Utilities.RichText AST nodes.
+2026-12-06T18:58:30.32Z,NetJs.Microsoft.AspNetCore.Components.Authorization,1.0.11,Samson A.,Authentication and authorization support for Blazor applications.
+2026-12-06T18:58:46.183Z,NetJs.Microsoft.AspNetCore.Components.WebAssembly,1.0.11,Samson A.,Build client-side single-page applications (SPAs) with Blazor running under WebAssembly.
+2026-12-06T18:58:49.247Z,NetJs.Microsoft.AspNetCore.Components.QuickGrid,1.0.11,Samson A.,"Provides a simple and convenient data grid component for common grid rendering scenarios and serves as a reference architecture and performance baseline for building data grid components. If you're using Entity Framework Core for your grid IQueryables, consider using the <a href=""https://www.nuget.…"
+2026-12-06T18:59:01.853Z,NetJs.All,1.0.11,Samson A.,Package Description
+2026-12-06T19:01:45.82Z,SinkSharp.Sinks.Kafka,1.0.0,SinkSharp,"Apache Kafka sink for SinkSharp. Publishes log events as JSON to a Kafka topic via the official Confluent.Kafka client — the only SinkSharp package with an external dependency, since the Kafka wire protocol is too large a surface to hand-roll safely."
+2026-12-06T19:04:28.763Z,Whisparr5.Net,0.1.0,alextomas955,"C# SDK for Whisparr 5, generated from Whisparr's own OpenAPI specification. Covers every operation in the v5 API, with XML documentation and IServiceCollection registration."
+2026-12-06T19:11:26.203Z,MCPiggsMCPServer.linux-arm64,1.0.8,MyMcpServer,An MCP server using the MCP C# SDK.
+2026-12-06T19:11:28.043Z,MCPiggsMCPServer.linux-musl-x64,1.0.8,MyMcpServer,An MCP server using the MCP C# SDK.
+2026-12-06T19:11:30.51Z,MCPiggsMCPServer.linux-x64,1.0.8,MyMcpServer,An MCP server using the MCP C# SDK.
+2026-12-06T19:11:33.5Z,MCPiggsMCPServer.win-arm64,1.0.8,MyMcpServer,An MCP server using the MCP C# SDK.
+2026-12-06T19:13:14.57Z,TwoSharpFourQt.Runtime.win-x64,0.1.0,KRWCLASSIC,Prebuilt Windows x64 native bridge and minimal Qt6 runtime for TwoSharpFourQt.
+2026-12-06T19:13:16.307Z,TwoSharpFourQt,0.1.0,KRWCLASSIC,NativeAOT-compatible Qt6 Widgets bridge for .NET 10 on Windows and Linux. Hybrid classic OO + fluent C# API over a versioned C-ABI shim.
+2026-12-06T19:14:59.48Z,WordTemplateManager.XrmToolBox,1.0.25,Jack Y,"Edit Dynamics 365 / Dataverse Word templates in Word and keep them in sync with your data model. Refresh a template's embedded fields and relationships after schema changes, create new ones from blank or a .docx, and upload, copy or delete with an automatic backup."
