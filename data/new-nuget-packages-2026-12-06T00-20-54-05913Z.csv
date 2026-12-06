@@ -1,0 +1,6 @@
+created_at,package,version,authors,description
+2026-12-05T23:24:02.493Z,YamlLib.Configuration,1.0.1,kthe,YAML file configuration provider for Microsoft.Extensions.Configuration.
+2026-12-05T23:32:17.723Z,Mafesoft.Logging.Ostrakon,1.0.0,Federico Mazzanti,"Simple, near-zero-config logging for .NET. A Microsoft.Extensions.Logging provider with an asynchronous, batched pipeline and pluggable targets. Includes the File and Console targets."
+2026-12-05T23:32:20.733Z,Mafesoft.Logging.Ostrakon.OpenTelemetry,1.0.0,Federico Mazzanti,"OpenTelemetry target for Ostrakon: exports the logs over OTLP (gRPC or HTTP/protobuf) to an OpenTelemetry Collector or any OTLP endpoint, with TraceId/SpanId correlation."
+2026-12-05T23:46:22.583Z,BlueShell.Core,1.0.7,Notoregie,Core components and analyzers for BlueShell.
+2026-12-06T00:10:42.607Z,Zlink.NetworkSync.Server,0.35.0,zlink,Authoritative network sync for ZLink Framework Spot servers.
