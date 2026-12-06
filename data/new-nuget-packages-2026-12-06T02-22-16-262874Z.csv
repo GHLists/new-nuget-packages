@@ -1,0 +1,9 @@
+created_at,package,version,authors,description
+2026-12-06T01:31:56.793Z,Soenneker.Cryptography.MLDsa,11.0.1,Jake Soenneker,ML-DSA digital signatures using the native .NET cryptography provider.
+2026-12-06T01:38:16.853Z,KeyBump,0.2.0,rkingon,"Changelog fragments for repos whose packages ship in lockstep: each change adds a .keybump/*.md, and a release merges them into CHANGELOG.md."
+2026-12-06T01:52:56.25Z,Aprillz.MewUI.Templates,0.22.1,Aprillz,dotnet new templates for Aprillz.MewUI desktop and browser apps
+2026-12-06T01:56:20.05Z,ArchitectureKit.Testing,0.21.0,the native web GmbH,"Given-when-then for the deciders of ArchitectureKit, stored events for tests, and an EventSourcingDB in a container for the tests that need a real database."
+2026-12-06T02:02:50.14Z,Mediana.Images.Xcf,0.1.78,Vadim Belov,Managed multimedia building blocks for .NET.
+2026-12-06T02:03:22.603Z,Mediana.Images.Insta360,0.1.78,Vadim Belov,Managed multimedia building blocks for .NET.
+2026-12-06T02:04:19.5Z,Mediana.Images.Dicom,0.1.78,Vadim Belov,Managed multimedia building blocks for .NET.
+2026-12-06T02:10:06.01Z,Adv76.AspNetCoreSvelteKit.Templates,0.1.0,Adv76,"ASP.NET Core server with a SvelteKit single-page client, wired for development and publish."
