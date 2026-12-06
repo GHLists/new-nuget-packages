@@ -1,0 +1,16 @@
+created_at,package,version,authors,description
+2026-12-06T17:38:23.5Z,Copaster.Folders.UserApps,2026.112.106.3-fold…,Copaster.Folders.UserApps,Package Description
+2026-12-06T17:43:15.917Z,AndreiShenets.CodeAnalysis.CSharp,11.0.0,AndreiShenets,Opinionated C# analyzers and code-fix formatters following structural honesty principles.
+2026-12-06T17:53:00.863Z,C-Sharp-V.AdptCommand-Debug,7.0.1,David Le Bansais,The C#V Assembly Documentation Parser Tool.
+2026-12-06T17:53:02.54Z,C-Sharp-V.AdptCommand-Debug.linux-musl-x64,7.0.1,David Le Bansais,The C#V Assembly Documentation Parser Tool.
+2026-12-06T17:53:03.923Z,C-Sharp-V.AdptCommand-Debug.linux-x64,7.0.1,David Le Bansais,The C#V Assembly Documentation Parser Tool.
+2026-12-06T17:53:05.383Z,C-Sharp-V.AdptCommand-Debug.osx-x64,7.0.1,David Le Bansais,The C#V Assembly Documentation Parser Tool.
+2026-12-06T17:53:06.797Z,C-Sharp-V.AdptCommand-Debug.win-x64,7.0.1,David Le Bansais,The C#V Assembly Documentation Parser Tool.
+2026-12-06T17:53:08.183Z,C-Sharp-V.AdptCommand,7.0.1,David Le Bansais,The C#V Assembly Documentation Parser Tool.
+2026-12-06T17:53:09.59Z,C-Sharp-V.AdptCommand.linux-musl-x64,7.0.1,David Le Bansais,The C#V Assembly Documentation Parser Tool.
+2026-12-06T17:53:11.03Z,C-Sharp-V.AdptCommand.linux-x64,7.0.1,David Le Bansais,The C#V Assembly Documentation Parser Tool.
+2026-12-06T17:53:12.38Z,C-Sharp-V.AdptCommand.osx-x64,7.0.1,David Le Bansais,The C#V Assembly Documentation Parser Tool.
+2026-12-06T17:53:13.73Z,C-Sharp-V.AdptCommand.win-x64,7.0.1,David Le Bansais,The C#V Assembly Documentation Parser Tool.
+2026-12-06T17:58:42.147Z,Stampeded.NET,0.2.0,Mourad Azouga,"C# bindings to Stampeded, a PostgreSQL-backed job processor with state machines and behavior trees."
+2026-12-06T17:58:42.74Z,Stampeded.NET.Hosting,0.2.0,Mourad Azouga,Dependency injection and hosted workers for Stampeded.NET.
+2026-12-06T18:03:32.313Z,FlowRate.Client.Hybrid,0.2.0-preview,puffer-bit,"Hybrid sessions of FlowRate, ""Voice and video"" in the client, for a host such as a bot: AddFlowRateHybrid, JoinHybridSessionAsync, a voice from PCM the host writes or a file it plays, the voice of each participant as it arrives, screens shown and watched, all kept over reconnects."

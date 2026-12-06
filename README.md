@@ -12,29 +12,29 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 17:21 UTC
+## Latest list — 2026-12-06 18:20 UTC
 
-New packages created between 2026-12-06 16:20 UTC and 2026-12-06 17:21 UTC.
+New packages created between 2026-12-06 17:21 UTC and 2026-12-06 18:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-06T17-21-50-939954Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-06T18-20-57-429099Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-06 16:20:04 | [ImgCs](https://www.nuget.org/packages/ImgCs) | 0.1.0 | SuperLee | 纯托管 C# 图像编解码库：13 种格式、NativeAOT 优先、零分配 span 入口。 |
-| 2026-12-06 16:20:04 | [ImgCs.Abstractions](https://www.nuget.org/packages/ImgCs.Abstractions) | 0.1.0 | SuperLee | ImgCs 的公开契约：格式枚举、请求/结果结构、错误码与能力表。 |
-| 2026-12-06 16:36:39 | [Base32Key.Tool](https://www.nuget.org/packages/Base32Key.Tool) | 3.3.0 | ducminhquan | Command line tool for Base32Key: encode, decode, validate and generate human-fr… |
-| 2026-12-06 16:36:39 | [Base32Key](https://www.nuget.org/packages/Base32Key) | 3.3.0 | ducminhquan | Human-friendly Base32 keys with a check digit per group, such as 222ET-3ZZGN: p… |
-| 2026-12-06 16:46:44 | [Jimm98y.Concentus](https://www.nuget.org/packages/Jimm98y.Concentus) | 2.2.3 | Logan Stromberg, jimm98y | This package is a portable C# implementation of the Opus audio compression code… |
-| 2026-12-06 16:53:16 | [OSKHtmlToPdf](https://www.nuget.org/packages/OSKHtmlToPdf) | 0.9.0 | Samuele Gaggioli | Converts HTML pages to PDF documents and images with headless Chromium: multipl… |
-| 2026-12-06 16:53:39 | [OSKHtmlToPdf.Cli](https://www.nuget.org/packages/OSKHtmlToPdf.Cli) | 0.9.0 | Samuele Gaggioli | Command line program that converts HTML pages to PDF documents and images with… |
-| 2026-12-06 17:01:54 | [WidgetBoard.Blazor](https://www.nuget.org/packages/WidgetBoard.Blazor) | 0.0.1 | Michael Gerber | Blazor dashboard component with view and edit modes, extensible widgets, widget… |
-| 2026-12-06 17:06:40 | [Tubatools.Whiteboard](https://www.nuget.org/packages/Tubatools.Whiteboard) | 1.3.2 | 图吧工具箱 | 白板：近乎无限的全屏教学画布，五种常用笔刷、压感触控、多页、缩放平移、可选择缩放笔迹、函数与几何图形直接笔迹、便签、直尺、预设/纯色/图片/黑板背景、双指手势… |
-| 2026-12-06 17:11:45 | [MoodleTestGen](https://www.nuget.org/packages/MoodleTestGen) | 0.1.0 | Anton C. | Quiz authoring and Moodle XML export. |
-| 2026-12-06 17:11:46 | [MoodleTestGen.Abstractions](https://www.nuget.org/packages/MoodleTestGen.Abstractions) | 0.1.0 | Anton C. | Shared MoodleTestGen value types and interfaces. |
-| 2026-12-06 17:11:47 | [MoodleTestGen.Cli](https://www.nuget.org/packages/MoodleTestGen.Cli) | 0.1.0 | Anton C. | Command line runner for MoodleTestGen drivers. |
-| 2026-12-06 17:11:49 | [MoodleTestGen.Moodle](https://www.nuget.org/packages/MoodleTestGen.Moodle) | 0.1.0 | Anton C. | Playwright automation that applies a MoodleTestGen Quiz to a live Moodle course. |
-| 2026-12-06 17:11:50 | [MoodleTestGen.Print](https://www.nuget.org/packages/MoodleTestGen.Print) | 0.1.0 | Anton C. | Print exam and DOCX template conversion support for MoodleTestGen. |
-| 2026-12-06 17:13:30 | [XZC.StudyAbroad.Audit](https://www.nuget.org/packages/XZC.StudyAbroad.Audit) | 1.0.0 | XZC Academic Research Group | Empirical 2026-2027 China study-abroad agency contract transparency dataset, 12… |
+| 2026-12-06 17:38:23 | [Copaster.Folders.UserApps](https://www.nuget.org/packages/Copaster.Folders.UserApps) | 2026.112.106.3-fold… | Copaster.Folders.UserApps | Package Description |
+| 2026-12-06 17:43:15 | [AndreiShenets.CodeAnalysis.CSharp](https://www.nuget.org/packages/AndreiShenets.CodeAnalysis.CSharp) | 11.0.0 | AndreiShenets | Opinionated C# analyzers and code-fix formatters following structural honesty p… |
+| 2026-12-06 17:53:00 | [C-Sharp-V.AdptCommand-Debug](https://www.nuget.org/packages/C-Sharp-V.AdptCommand-Debug) | 7.0.1 | David Le Bansais | The C#V Assembly Documentation Parser Tool. |
+| 2026-12-06 17:53:02 | [C-Sharp-V.AdptCommand-Debug.linux-musl-x64](https://www.nuget.org/packages/C-Sharp-V.AdptCommand-Debug.linux-musl-x64) | 7.0.1 | David Le Bansais | The C#V Assembly Documentation Parser Tool. |
+| 2026-12-06 17:53:03 | [C-Sharp-V.AdptCommand-Debug.linux-x64](https://www.nuget.org/packages/C-Sharp-V.AdptCommand-Debug.linux-x64) | 7.0.1 | David Le Bansais | The C#V Assembly Documentation Parser Tool. |
+| 2026-12-06 17:53:05 | [C-Sharp-V.AdptCommand-Debug.osx-x64](https://www.nuget.org/packages/C-Sharp-V.AdptCommand-Debug.osx-x64) | 7.0.1 | David Le Bansais | The C#V Assembly Documentation Parser Tool. |
+| 2026-12-06 17:53:06 | [C-Sharp-V.AdptCommand-Debug.win-x64](https://www.nuget.org/packages/C-Sharp-V.AdptCommand-Debug.win-x64) | 7.0.1 | David Le Bansais | The C#V Assembly Documentation Parser Tool. |
+| 2026-12-06 17:53:08 | [C-Sharp-V.AdptCommand](https://www.nuget.org/packages/C-Sharp-V.AdptCommand) | 7.0.1 | David Le Bansais | The C#V Assembly Documentation Parser Tool. |
+| 2026-12-06 17:53:09 | [C-Sharp-V.AdptCommand.linux-musl-x64](https://www.nuget.org/packages/C-Sharp-V.AdptCommand.linux-musl-x64) | 7.0.1 | David Le Bansais | The C#V Assembly Documentation Parser Tool. |
+| 2026-12-06 17:53:11 | [C-Sharp-V.AdptCommand.linux-x64](https://www.nuget.org/packages/C-Sharp-V.AdptCommand.linux-x64) | 7.0.1 | David Le Bansais | The C#V Assembly Documentation Parser Tool. |
+| 2026-12-06 17:53:12 | [C-Sharp-V.AdptCommand.osx-x64](https://www.nuget.org/packages/C-Sharp-V.AdptCommand.osx-x64) | 7.0.1 | David Le Bansais | The C#V Assembly Documentation Parser Tool. |
+| 2026-12-06 17:53:13 | [C-Sharp-V.AdptCommand.win-x64](https://www.nuget.org/packages/C-Sharp-V.AdptCommand.win-x64) | 7.0.1 | David Le Bansais | The C#V Assembly Documentation Parser Tool. |
+| 2026-12-06 17:58:42 | [Stampeded.NET](https://www.nuget.org/packages/Stampeded.NET) | 0.2.0 | Mourad Azouga | C# bindings to Stampeded, a PostgreSQL-backed job processor with state machines… |
+| 2026-12-06 17:58:42 | [Stampeded.NET.Hosting](https://www.nuget.org/packages/Stampeded.NET.Hosting) | 0.2.0 | Mourad Azouga | Dependency injection and hosted workers for Stampeded.NET. |
+| 2026-12-06 18:03:32 | [FlowRate.Client.Hybrid](https://www.nuget.org/packages/FlowRate.Client.Hybrid) | 0.2.0-preview | puffer-bit | Hybrid sessions of FlowRate, "Voice and video" in the client, for a host such a… |
 
 ## Data source
 
