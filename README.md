@@ -12,33 +12,31 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 07:21 UTC
+## Latest list — 2026-12-06 08:21 UTC
 
-New packages created between 2026-12-06 06:20 UTC and 2026-12-06 07:21 UTC.
+New packages created between 2026-12-06 07:21 UTC and 2026-12-06 08:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-06T07-21-42-343552Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-06T08-21-14-290381Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-06 06:20:21 | [Starling.linux-x64](https://www.nuget.org/packages/Starling.linux-x64) | 0.5.0 | Cody Mullins | The starling command-line tool. Renders web pages to PNG with the Starling web… |
-| 2026-12-06 06:24:08 | [Starling.osx-arm64](https://www.nuget.org/packages/Starling.osx-arm64) | 0.5.0 | Cody Mullins | The starling command-line tool. Renders web pages to PNG with the Starling web… |
-| 2026-12-06 06:24:13 | [Starling.win-x64](https://www.nuget.org/packages/Starling.win-x64) | 0.5.0 | Cody Mullins | The starling command-line tool. Renders web pages to PNG with the Starling web… |
-| 2026-12-06 06:55:06 | [MetaEngine.Dart.GraphQL.Dio](https://www.nuget.org/packages/MetaEngine.Dart.GraphQL.Dio) | 1.0.0 | Jose A. Saldana Perez | Generate Dart/Dio clients from GraphQL SDL with typed request variables, JSON m… |
-| 2026-12-06 06:56:19 | [MetaEngine.Dart.Protobuf.Dio](https://www.nuget.org/packages/MetaEngine.Dart.Protobuf.Dio) | 1.0.0 | José A. Saldaña Perez | Generate null-safe Dart models and Dio Connect JSON clients from Protobuf servi… |
-| 2026-12-06 07:00:21 | [Univedo.Locations](https://www.nuget.org/packages/Univedo.Locations) | 2.0.1 | Stefan Becker | Client of the location service of the univedo server (reference perspective "Lo… |
-| 2026-12-06 07:09:50 | [Awazira.Barcodes](https://www.nuget.org/packages/Awazira.Barcodes) | 1.0.0 | torck | Awazira.Barcodes: barcode encoders for .NET with SVG, PNG and module output. QR… |
-| 2026-12-06 07:11:46 | [Awazira.Pdf.Analyzers](https://www.nuget.org/packages/Awazira.Pdf.Analyzers) | 1.0.0 | torck | Roslyn analyzers for code that uses Awazira.PDF: images and canvases without al… |
-| 2026-12-06 07:11:47 | [Awazira.Pdf.Aviation](https://www.nuget.org/packages/Awazira.Pdf.Aviation) | 1.0.0 | torck | Industrial add-on for Awazira.PDF: part labels of aircraft components, built fr… |
-| 2026-12-06 07:11:49 | [Awazira.Pdf.Barcodes.Industrial](https://www.nuget.org/packages/Awazira.Pdf.Barcodes.Industrial) | 1.0.0 | torck | Industrial add-on for Awazira.PDF: places the premium barcodes (GS1 DataBar, Mi… |
-| 2026-12-06 07:11:51 | [Awazira.Pdf.Chemicals](https://www.nuget.org/packages/Awazira.Pdf.Chemicals) | 1.0.0 | torck | Industrial add-on for Awazira.PDF: CLP labels with the GHS pictograms and size… |
-| 2026-12-06 07:11:53 | [Awazira.Pdf.Cli](https://www.nuget.org/packages/Awazira.Pdf.Cli) | 1.0.0 | torck | The awazira-pdf command-line tool: inspect, merge, split, rotate, stamp, extrac… |
-| 2026-12-06 07:11:55 | [Awazira.Pdf.Conformity](https://www.nuget.org/packages/Awazira.Pdf.Conformity) | 1.0.0 | torck | Industrial add-on for Awazira.PDF: EU declarations of conformity and performanc… |
-| 2026-12-06 07:11:58 | [Awazira.Pdf.Hosting](https://www.nuget.org/packages/Awazira.Pdf.Hosting) | 1.0.0 | torck | Dependency injection for Awazira.PDF: AddAwaziraPdf registers a font registry (… |
-| 2026-12-06 07:12:02 | [Awazira.Pdf.Medical](https://www.nuget.org/packages/Awazira.Pdf.Medical) | 1.0.0 | torck | Industrial add-on for Awazira.PDF: UDI labels of medical devices with a GS1 Dat… |
-| 2026-12-06 07:12:04 | [Awazira.Pdf.Previewer](https://www.nuget.org/packages/Awazira.Pdf.Previewer) | 1.0.0 | torck | A local web previewer for Awazira.PDF documents: serves the document to the bro… |
-| 2026-12-06 07:12:06 | [Awazira.Pdf.Shaping.HarfBuzz](https://www.nuget.org/packages/Awazira.Pdf.Shaping.HarfBuzz) | 1.0.0 | torck | A text shaper for Awazira.PDF built on the HarfBuzz library: Devanagari and the… |
-| 2026-12-06 07:12:09 | [Awazira.Pdf.Shaping.HarfBuzz.Hosting](https://www.nuget.org/packages/Awazira.Pdf.Shaping.HarfBuzz.Hosting) | 1.0.0 | torck | Turns on the HarfBuzz text shaper of Awazira.Pdf.Shaping.HarfBuzz for a hosted… |
-| 2026-12-06 07:12:18 | [Awazira.Pdf.Testing](https://www.nuget.org/packages/Awazira.Pdf.Testing) | 1.0.0 | torck | Snapshot testing for Awazira.PDF with Verify: PDFs and composed documents becom… |
+| 2026-12-06 07:41:08 | [ImmutableLedger.Cli](https://www.nuget.org/packages/ImmutableLedger.Cli) | 0.7.0 | Sentivium Team | Standalone offline auditor CLI for verifying ImmutableLedger v1 SHA-256 hash ch… |
+| 2026-12-06 07:41:18 | [TatsuyaMukai.ClosedSwitch](https://www.nuget.org/packages/TatsuyaMukai.ClosedSwitch) | 0.1.0 | Tatsuya Mukai | Exhaustiveness checking for switch expressions over closed class hierarchies an… |
+| 2026-12-06 07:41:44 | [HyperPresentation.App](https://www.nuget.org/packages/HyperPresentation.App) | 1.0.0 | Glenn Watson and Contributors | Runs a HyperPresentation element tree or JSON layout as a native app window on… |
+| 2026-12-06 07:41:46 | [HyperPresentation.Controls](https://www.nuget.org/packages/HyperPresentation.Controls) | 1.0.0 | Glenn Watson and Contributors | Toolkit-free controls for HyperPresentation in the KDE Breeze style: colour sch… |
+| 2026-12-06 07:41:48 | [HyperPresentation.Core](https://www.nuget.org/packages/HyperPresentation.Core) | 1.0.0 | Glenn Watson and Contributors | HyperPresentation primitives shared by every layer: the accessibility tree, BGR… |
+| 2026-12-06 07:41:50 | [HyperPresentation.Platform.Linux](https://www.nuget.org/packages/HyperPresentation.Platform.Linux) | 1.0.0 | Glenn Watson and Contributors | HyperPresentation platform layer for Linux: native Wayland and X11 windows draw… |
+| 2026-12-06 07:41:52 | [HyperPresentation.Platform.MacOS](https://www.nuget.org/packages/HyperPresentation.Platform.MacOS) | 1.0.0 | Glenn Watson and Contributors | HyperPresentation platform layer for macOS: a native Cocoa window drawn through… |
+| 2026-12-06 07:41:54 | [HyperPresentation.Platform.Windows](https://www.nuget.org/packages/HyperPresentation.Platform.Windows) | 1.0.0 | Glenn Watson and Contributors | HyperPresentation platform layer for Windows: a native Win32 window drawn throu… |
+| 2026-12-06 07:41:56 | [HyperPresentation.Rendering.Cpu](https://www.nuget.org/packages/HyperPresentation.Rendering.Cpu) | 1.0.0 | Glenn Watson and Contributors | Managed CPU render backend for the HyperPresentation platform layers: BGRA tile… |
+| 2026-12-06 07:41:58 | [HyperPresentation.Rendering.Direct3D](https://www.nuget.org/packages/HyperPresentation.Rendering.Direct3D) | 1.0.0 | Glenn Watson and Contributors | Direct3D 11 render backend for the HyperPresentation Windows platform layer: ti… |
+| 2026-12-06 07:42:00 | [HyperPresentation.Rendering.Direct3D12](https://www.nuget.org/packages/HyperPresentation.Rendering.Direct3D12) | 1.0.0 | Glenn Watson and Contributors | Direct3D 12 render backend for the HyperPresentation Windows platform layer: ti… |
+| 2026-12-06 07:42:02 | [HyperPresentation.Rendering.Metal](https://www.nuget.org/packages/HyperPresentation.Rendering.Metal) | 1.0.0 | Glenn Watson and Contributors | Metal render backend for the HyperPresentation macOS platform layer: tiles are… |
+| 2026-12-06 07:42:04 | [HyperPresentation.Rendering.Vulkan](https://www.nuget.org/packages/HyperPresentation.Rendering.Vulkan) | 1.0.0 | Glenn Watson and Contributors | Vulkan render backend for the HyperPresentation platform layers: tiles are uplo… |
+| 2026-12-06 07:42:06 | [HyperPresentation.Text](https://www.nuget.org/packages/HyperPresentation.Text) | 1.0.0 | Glenn Watson and Contributors | Text for HyperPresentation with no native font library: reads TrueType and Open… |
+| 2026-12-06 07:42:08 | [HyperPresentation.Windowing](https://www.nuget.org/packages/HyperPresentation.Windowing) | 1.0.0 | Glenn Watson and Contributors | Toolkit-free windowing, render backend and accessibility contracts shared by th… |
+| 2026-12-06 07:42:28 | [ReverseMarkdown.Readability](https://www.nuget.org/packages/ReverseMarkdown.Readability) | 0.1.0 | Babu Annamalai | Reader-mode main-content extraction for .NET: get the article from any web page… |
+| 2026-12-06 07:45:34 | [SsoSession.AspNet](https://www.nuget.org/packages/SsoSession.AspNet) | 1.0.0 | Ahmed Sayed Hussein Moustafa | Single sign-on session for ASP.NET (.NET Framework 4.6.2+, MVC 5 or Web Forms)… |
 
 ## Data source
 
