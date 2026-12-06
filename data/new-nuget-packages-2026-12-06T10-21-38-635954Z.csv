@@ -1,0 +1,67 @@
+created_at,package,version,authors,description
+2026-12-06T09:28:11.253Z,Auxilia.Workflows,0.8.0,Felix Klakow,"The Auxilia workflow SDK — author signed, stateful workflow programs that run in isolated containers: the WorkflowBuilder (declared inputs, outputs, views, companions, pod control, repositories, network endpoints), the typed run-input accessor, the runner handshake, and the bus-side messaging contr…"
+2026-12-06T09:28:11.88Z,Auxilia.Workflows.TestRunner,0.8.0,Felix Klakow,"The test-runner contracts of the Auxilia workflow SDK: RequiresTestRunner, the ITestRunner capability, its policy guard and MCP tools. Reference it from a workflow that runs a project's tests."
+2026-12-06T09:28:12.487Z,Auxilia.Workflows.PullRequestAccess,0.8.0,Felix Klakow,"The pull-request contracts of the Auxilia workflow SDK: RequiresPullRequestAccess, the IPullRequestAccess capability, its policy guard and MCP tools. Reference it from a workflow that reads or reviews pull requests."
+2026-12-06T09:28:13.78Z,Auxilia.Workflows.AiAgent,0.8.0,Felix Klakow,"The AI-agent contracts of the Auxilia workflow SDK: RequiresAiAgent, the coding-agent session engine (AgentSessionApplication, ICodingAgent) with its conversation and plan views, operator questions and idle ending. Reference it from a workflow that hosts an agent; the agent itself comes from a slot…"
+2026-12-06T09:28:14.287Z,Auxilia.Messaging,0.8.0,Felix Klakow,The Auxilia message-bus abstraction (IMessageBusClient) with its RabbitMQ implementation and an injectable fake for tests — the single path every Auxilia component uses to talk to the broker. Referenced by the workflow SDK; not needed by pure Core clients.
+2026-12-06T09:28:14.83Z,Auxilia.Workflows.TaskSource,0.8.0,Felix Klakow,"The work-item contracts of the Auxilia workflow SDK: RequiresTaskSource / RequiresWorkItems, the IWorkItemAccess and ITaskSourceAccess capabilities, their policy guards and MCP tools. Reference it from a workflow that reads or updates work items."
+2026-12-06T09:28:15.683Z,Auxilia.Workflows.SourceControl,0.8.0,Felix Klakow,"The source-control contracts of the Auxilia workflow SDK: RequiresSourceControl, the ISourceControlAccess / ISourceControlWriteAccess capabilities, their policy guards and MCP tools, and the sandboxed git runner. Reference it from a workflow that works on a repository."
+2026-12-06T09:30:50.523Z,Tyto.Outbox,0.2.0-alpha,Wiaoj,"Core capturing middleware, deterministic message ID derivation, and relay hosted service for the Tyto Transactional Outbox pattern."
+2026-12-06T09:30:50.97Z,Tyto.Caching.Redis,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:30:51.393Z,Tyto.Locking,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:30:51.877Z,Tyto.Transports.InMemory,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:30:52.313Z,Tyto.Batching,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:30:52.747Z,Tyto.Gateway.Sse.Backplane,0.2.0-alpha,Wiaoj,Optional multi-node distribution for Tyto.Gateway.Sse over the Tyto backplane: live events and connection revocations reach the connections of every gateway node.
+2026-12-06T09:30:53.173Z,Tyto.Gateway,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:30:53.633Z,Tyto.Rpc.Abstractions,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:30:54.12Z,Tyto.Transports.Kafka,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:30:54.553Z,Tyto.DeadLettering.Abstractions,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:30:54.977Z,Tyto.Rpc.Http,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:30:55.41Z,Tyto.DependencyInjection,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:30:55.82Z,Tyto.Inbox,0.2.0-alpha,Wiaoj,Core coordinator and transaction participant for the Tyto Inbox pattern.
+2026-12-06T09:30:56.267Z,Tyto.Testing,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:30:56.753Z,Tyto.Versioning,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:30:57.21Z,Tyto.Inbox.EntityFrameworkCore,0.2.0-alpha,Wiaoj,"A transactional inbox for Tyto consumers: a message has its effect once, recorded in the consumer's own Entity Framework Core transaction."
+2026-12-06T09:30:57.66Z,Tyto.Transactions.EntityFrameworkCore,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:30:58.12Z,Tyto.Locking.Redis,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:30:58.61Z,Tyto.Gateway.Sse,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:30:59.05Z,Tyto.Rpc.Server,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:30:59.517Z,Tyto.Saga.EntityFrameworkCore,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:30:59.987Z,Tyto.Caching,0.2.0-alpha,Wiaoj,"Modern, high-performance distributed hybrid caching (L1+L2) library for .NET with stampede protection, SWR, and event-driven invalidation."
+2026-12-06T09:31:00.443Z,Tyto.Saga.Abstractions,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:31:00.87Z,Tyto.Transports.RabbitMq,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:31:01.373Z,Tyto,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:31:01.81Z,Tyto.Transports.Postgres,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:31:02.237Z,Tyto.Rpc.Caching,0.2.0-alpha,Wiaoj,"Transparent, high-performance client-side caching decorator for Tyto RPC."
+2026-12-06T09:31:02.68Z,Tyto.Backplane.InMemory,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:31:03.103Z,Tyto.Materializer.InMemory,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:31:03.567Z,Tyto.Materializer.Redis,0.2.0-alpha,Wiaoj,Redis storage provider for Tyto.Materializer using Lua scripts and binary serialization.
+2026-12-06T09:31:04.03Z,Tyto.Rpc.Hosting.AspNetCore,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:31:04.53Z,Tyto.DeadLettering.EntityFrameworkCore,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:31:05.467Z,Tyto.Materializer,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:31:05.917Z,Tyto.Caching.Memory,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:31:05Z,Tyto.Versioning.Abstractions,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:31:06.337Z,Tyto.DeadLettering,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:31:06.777Z,Tyto.Backplane.Redis,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:31:07.277Z,Tyto.Saga,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:31:07.76Z,Tyto.Caching.Backplane,0.2.0-alpha,Wiaoj,Multi-node distributed L1 cache invalidation and synchronization support for Tyto.Caching.
+2026-12-06T09:31:08.247Z,Tyto.Transports.Abstractions,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:31:08.75Z,Tyto.Outbox.EntityFrameworkCore,0.2.0-alpha,Wiaoj,"Entity Framework Core persistence, transaction participant, and db.Outbox() extension for the Tyto Transactional Outbox pattern."
+2026-12-06T09:31:09.163Z,Tyto.Saga.Testing,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:31:09.587Z,Tyto.Caching.Abstractions,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:31:10.05Z,Tyto.Rpc,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:31:10.467Z,Tyto.Backplane.Abstractions,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:31:10.89Z,Tyto.Outbox.Abstractions,0.2.0-alpha,Wiaoj,Abstractions and contracts for the Tyto Transactional Outbox pattern.
+2026-12-06T09:31:11.34Z,Tyto.Locking.Abstractions,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:31:11.78Z,Tyto.Backplane.Postgres,0.2.0-alpha,Wiaoj,PostgreSQL LISTEN/NOTIFY provider for the Tyto backplane: best-effort broadcast between application instances that already run PostgreSQL.
+2026-12-06T09:31:12.29Z,Tyto.Materializer.EntityFrameworkCore,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:31:12.707Z,Tyto.Inbox.Abstractions,0.2.0-alpha,Wiaoj,Abstractions and contracts for the Tyto Inbox pattern.
+2026-12-06T09:31:13.21Z,Tyto.Abstractions,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:31:13.61Z,Tyto.Caching.Locking,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:31:13.993Z,Tyto.Backplane,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:31:14.447Z,Tyto.Gateway.Abstractions,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:31:14.9Z,Tyto.Rpc.Client,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:31:15.34Z,Tyto.Rpc.InProcess,0.2.0-alpha,Wiaoj,Package Description
+2026-12-06T09:39:17.9Z,VeloxDev.Cli.Protocol,14.1.0,Axvser,"Host-service contract for assemblies loaded into the VeloxDev CLI. A node library implements ICliPlugin to register helper locators, runtime services and compile services before the workflow tree is deserialized."
+2026-12-06T09:43:44.52Z,C-Sharp-V.ContractCatalog-Debug,4.0.1,David Le Bansais,A catalog of all contracts available to C#V components.
+2026-12-06T09:43:46.013Z,C-Sharp-V.ContractCatalog,4.0.1,David Le Bansais,A catalog of all contracts available to C#V components.
