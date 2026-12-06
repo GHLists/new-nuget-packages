@@ -1,0 +1,2 @@
+created_at,package,version,authors,description
+2026-12-06T02:59:42.64Z,Ppid.Captura.Maui,0.1.0,PPID Tecnologia,"Captura embutida da PPID para .NET MAUI: abre a página de captura (Liveness, KYC) em tela própria com WebView controlada e devolve o resultado ao app."
