@@ -12,29 +12,46 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 04:21 UTC
+## Latest list — 2026-12-06 05:19 UTC
 
-New packages created between 2026-12-06 03:21 UTC and 2026-12-06 04:21 UTC.
+New packages created between 2026-12-06 04:21 UTC and 2026-12-06 05:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-06T04-21-33-4763Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-06T05-19-50-9097Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-06 03:25:53 | [ZhileTime.Hope.AI.SemanticKernel](https://www.nuget.org/packages/ZhileTime.Hope.AI.SemanticKernel) | 13.2.0 | ZhileTime | HOPE modular application framework package: ZhileTime.Hope.AI.SemanticKernel. |
-| 2026-12-06 03:27:02 | [ManagedILInterpreter](https://www.nuget.org/packages/ManagedILInterpreter) | 0.1.0 | YingFengTingYu | Pure managed IL interpreter for .NET and NativeAOT hosts. |
-| 2026-12-06 03:28:39 | [Cronlyn.Scripts](https://www.nuget.org/packages/Cronlyn.Scripts) | 0.3.0 | Atypical Consulting | Cronlyn script jobs: run a Python script as a job, one supervised process per e… |
-| 2026-12-06 03:30:02 | [BFC.Sprig](https://www.nuget.org/packages/BFC.Sprig) | 0.1.0-dev1 | Bruno Cruz | Runtime for sprig protocols: request/reply and pub/sub over ZeroMQ, with server… |
-| 2026-12-06 03:30:05 | [BFC.Bonsai.Sprig](https://www.nuget.org/packages/BFC.Bonsai.Sprig) | 0.1.0-dev1 | Bruno Cruz | Bonsai operators for sprig protocols: Parse, Reply, Request, Publish, Raise. Pe… |
-| 2026-12-06 04:00:13 | [ZhileTime.Hope.Http.FluentValidation](https://www.nuget.org/packages/ZhileTime.Hope.Http.FluentValidation) | 13.2.0 | ZhileTime | HOPE modular application framework package: ZhileTime.Hope.Http.FluentValidatio… |
-| 2026-12-06 04:00:26 | [ZhileTime.Hope.LuckyPenny.AutoMapper](https://www.nuget.org/packages/ZhileTime.Hope.LuckyPenny.AutoMapper) | 13.2.0 | ZhileTime | HOPE modular application framework package: ZhileTime.Hope.LuckyPenny.AutoMappe… |
-| 2026-12-06 04:02:29 | [Oxbow.Abstractions](https://www.nuget.org/packages/Oxbow.Abstractions) | 1.0.0 | rkingon | Oxbow's contracts without Npgsql or the runtime: job args, workers, IOxbowClien… |
-| 2026-12-06 04:02:37 | [Oxbow.Cli](https://www.nuget.org/packages/Oxbow.Cli) | 1.0.0 | rkingon | The oxbow command: print Oxbow's schema SQL and grants, or apply the schema to… |
-| 2026-12-06 04:02:41 | [Oxbow.Testing](https://www.nuget.org/packages/Oxbow.Testing) | 1.0.0 | rkingon | Test helpers for Oxbow: assert jobs were inserted, and run workers inline witho… |
-| 2026-12-06 04:02:44 | [Oxbow.EntityFrameworkCore](https://www.nuget.org/packages/Oxbow.EntityFrameworkCore) | 1.0.0 | rkingon | Entity Framework Core integration for Oxbow: insert jobs in a DbContext's trans… |
-| 2026-12-06 04:02:47 | [Oxbow.DataProtection](https://www.nuget.org/packages/Oxbow.DataProtection) | 1.0.0 | rkingon | Encrypts Oxbow job args at rest with ASP.NET Core Data Protection, with keyed u… |
-| 2026-12-06 04:02:51 | [Oxbow](https://www.nuget.org/packages/Oxbow) | 1.0.0 | rkingon | A durable, Postgres-backed job queue for .NET, modeled on River. Transactional… |
-| 2026-12-06 04:06:13 | [WeblitzPdf](https://www.nuget.org/packages/WeblitzPdf) | 2.0.0 | SSRS2 | Weblitz, by SSRS2: HTML, CSS and JavaScript to PDF from a .NET library, printed… |
-| 2026-12-06 04:06:15 | [WeblitzPdf.AspNetCore](https://www.nuget.org/packages/WeblitzPdf.AspNetCore) | 2.0.0 | SSRS2 | Return a page rendered by WeblitzPdf (PDF, picture, Word, Excel, PowerPoint) fr… |
+| 2026-12-06 04:31:29 | [NCode.Jose.Time](https://www.nuget.org/packages/NCode.Jose.Time) | 0.1.1 | NCode Group | The whole-second precision of the JWT and CWT NumericDate: DateTime, DateTimeOf… |
+| 2026-12-06 04:37:13 | [FeCore](https://www.nuget.org/packages/FeCore) | 1.0.1 | FeFilings LLC | Package Description |
+| 2026-12-06 04:37:17 | [Levee.Cli](https://www.nuget.org/packages/Levee.Cli) | 0.7.1 | rkingon | The .NET framework that keeps your AI in check: wrong code fails the build with… |
+| 2026-12-06 04:37:17 | [Levee.Web](https://www.nuget.org/packages/Levee.Web) | 0.7.1 | rkingon | The .NET framework that keeps your AI in check: wrong code fails the build with… |
+| 2026-12-06 04:37:18 | [Levee.Client](https://www.nuget.org/packages/Levee.Client) | 0.7.1 | rkingon | The .NET framework that keeps your AI in check: wrong code fails the build with… |
+| 2026-12-06 04:37:18 | [Levee.Testing](https://www.nuget.org/packages/Levee.Testing) | 0.7.1 | rkingon | The .NET framework that keeps your AI in check: wrong code fails the build with… |
+| 2026-12-06 04:37:18 | [Levee.AspNetCore](https://www.nuget.org/packages/Levee.AspNetCore) | 0.7.1 | rkingon | The .NET framework that keeps your AI in check: wrong code fails the build with… |
+| 2026-12-06 04:37:19 | [Levee.EntityFrameworkCore](https://www.nuget.org/packages/Levee.EntityFrameworkCore) | 0.7.1 | rkingon | The .NET framework that keeps your AI in check: wrong code fails the build with… |
+| 2026-12-06 04:37:19 | [Levee.Oxbow](https://www.nuget.org/packages/Levee.Oxbow) | 0.7.1 | rkingon | The .NET framework that keeps your AI in check: wrong code fails the build with… |
+| 2026-12-06 04:37:19 | [Levee](https://www.nuget.org/packages/Levee) | 0.7.1 | rkingon | The .NET framework that keeps your AI in check: wrong code fails the build with… |
+| 2026-12-06 04:37:20 | [Levee.Http](https://www.nuget.org/packages/Levee.Http) | 0.7.1 | rkingon | The .NET framework that keeps your AI in check: wrong code fails the build with… |
+| 2026-12-06 04:37:20 | [Levee.Mcp](https://www.nuget.org/packages/Levee.Mcp) | 0.7.1 | rkingon | The .NET framework that keeps your AI in check: wrong code fails the build with… |
+| 2026-12-06 04:45:10 | [NCode.Cwt](https://www.nuget.org/packages/NCode.Cwt) | 0.1.1 | NCode Group | Opt-in CBOR Web Tokens (CWT, RFC 8392) for NCode.Jose over its COSE library: is… |
+| 2026-12-06 04:45:10 | [NCode.Jose.Json](https://www.nuget.org/packages/NCode.Jose.Json) | 0.1.1 | NCode Group | The JSON value model of JOSE, JWT, COSE and CWT: NumericDate coercion, claim se… |
+| 2026-12-06 04:45:10 | [NCode.Cose.Abstractions](https://www.nuget.org/packages/NCode.Cose.Abstractions) | 0.1.1 | NCode Group | Contracts of CBOR Object Signing and Encryption (COSE, RFC 9052 / 9053) for NCo… |
+| 2026-12-06 04:45:11 | [NCode.Jwk](https://www.nuget.org/packages/NCode.Jwk) | 0.1.1 | NCode Group | First-class JSON Web Key (JWK) and JSON Web Key Set (JWKS) types for NCode.Jose… |
+| 2026-12-06 04:45:11 | [NCode.Jose.Secrets.AwsKms](https://www.nuget.org/packages/NCode.Jose.Secrets.AwsKms) | 0.1.1 | NCode Group | AWS KMS remote key provider for the NCode.Jose key model. |
+| 2026-12-06 04:45:11 | [NCode.Jwt.Abstractions](https://www.nuget.org/packages/NCode.Jwt.Abstractions) | 0.1.1 | NCode Group | Package Description |
+| 2026-12-06 04:45:12 | [NCode.Jose.Abstractions](https://www.nuget.org/packages/NCode.Jose.Abstractions) | 0.1.1 | NCode Group | Package Description |
+| 2026-12-06 04:45:12 | [NCode.Jwt.SdJwt](https://www.nuget.org/packages/NCode.Jwt.SdJwt) | 0.1.1 | NCode Group | Opt-in Selective Disclosure for JWTs (SD-JWT, RFC 9901) for NCode.Jose — issuan… |
+| 2026-12-06 04:45:13 | [NCode.Cwt.Abstractions](https://www.nuget.org/packages/NCode.Cwt.Abstractions) | 0.1.1 | NCode Group | Contracts of CBOR Web Tokens (CWT, RFC 8392) for NCode.Jose: the claims set, th… |
+| 2026-12-06 04:45:13 | [NCode.Jose.Secp256k1](https://www.nuget.org/packages/NCode.Jose.Secp256k1) | 0.1.1 | NCode Group | Opt-in secp256k1 support for NCode.Jose — the secp256k1 elliptic curve (JWK crv… |
+| 2026-12-06 04:45:13 | [NCode.Cose](https://www.nuget.org/packages/NCode.Cose) | 0.1.1 | NCode Group | Opt-in CBOR Object Signing and Encryption (COSE, RFC 9052 / 9053) for NCode.Jos… |
+| 2026-12-06 04:45:14 | [NCode.Jose.Secrets](https://www.nuget.org/packages/NCode.Jose.Secrets) | 0.1.1 | NCode Group | Package Description |
+| 2026-12-06 04:45:14 | [NCode.Jose](https://www.nuget.org/packages/NCode.Jose) | 0.1.1 | NCode Group | Package Description |
+| 2026-12-06 04:45:15 | [NCode.Jose.Secrets.AzureKeyVault](https://www.nuget.org/packages/NCode.Jose.Secrets.AzureKeyVault) | 0.1.1 | NCode Group | Azure Key Vault remote key provider for the NCode.Jose key model. |
+| 2026-12-06 04:45:15 | [NCode.Jose.Secrets.Abstractions](https://www.nuget.org/packages/NCode.Jose.Secrets.Abstractions) | 0.1.1 | NCode Group | Package Description |
+| 2026-12-06 04:45:15 | [NCode.Jose.Secrets.GoogleCloudKms](https://www.nuget.org/packages/NCode.Jose.Secrets.GoogleCloudKms) | 0.1.1 | NCode Group | Google Cloud KMS remote key provider for the NCode.Jose key model. |
+| 2026-12-06 04:45:16 | [NCode.Jwt](https://www.nuget.org/packages/NCode.Jwt) | 0.1.1 | NCode Group | Package Description |
+| 2026-12-06 04:45:16 | [NCode.Jose.EdDsa](https://www.nuget.org/packages/NCode.Jose.EdDsa) | 0.1.1 | NCode Group | Clean-room OKP (RFC 8037) support for NCode.Jose — an OKP secret-key type, EdDS… |
+| 2026-12-06 04:58:43 | [Webority.Notices](https://www.nuget.org/packages/Webority.Notices) | 0.1.1 | Webority Technologies | Staff notices: a notice is raised once per open case, acknowledged by a person,… |
+| 2026-12-06 04:58:45 | [Webority.Notices.Admin](https://www.nuget.org/packages/Webority.Notices.Admin) | 0.1.1 | Webority Technologies | Admin endpoints for staff notices: the list with its acknowledge actions, one n… |
 
 ## Data source
 
