@@ -1,0 +1,60 @@
+created_at,package,version,authors,description
+2026-12-06T00:24:33.177Z,FahdCloud.Realtime,10.0.1,Fahd Cloud,Contracts and ASP.NET Core SignalR server for FahdCloud realtime messaging.
+2026-12-06T00:24:35.693Z,FahdCloud.Realtime.Redis,10.0.1,Fahd Cloud,Redis-backed client and pending-message stores for FahdCloud.Realtime.
+2026-12-06T00:29:15.36Z,Devlead.Rex.Client,2026.12.6.5,devlead,".NET client for Rex: open panes, tabs and layouts, copy files, forward ports and report program status, through the Rex API or the rex CLI."
+2026-12-06T00:29:18.08Z,Devlead.Rex.Client.Testing,2026.12.6.5,devlead,"In-memory Rex server and client fakes, for testing apps built on Devlead.Rex.Client."
+2026-12-06T00:54:09.457Z,Dloizides.InternalRoutes.AspNetCore,1.0.1,DLoizides,"ASP.NET Core middleware that answers 404 to /internal paths reached through a configured public host (Host or X-Forwarded-Host), so in-cluster callers keep the route while the internet does not. Resists case, percent-encoding, dot-segment, backslash and trailing-dot spellings; one UseInternalRoutes…"
+2026-12-06T01:11:57.6Z,Wiaoj.Abstractions,0.5.1-alpha,wiaoj,"A foundational library providing standardized, type-safe interfaces for common architectural patterns in .NET. Includes generic support for Deep/Shallow Cloning, State Copying (CopyFrom/CopyTo), and Asynchronous Object Factories to promote loose coupling and clear contracts."
+2026-12-06T01:12:00.33Z,Wiaoj.Serialization.MemoryPack,0.5.1-alpha,wiaoj,MemoryPack implementation for Wiaoj Serialization: compact binary for data exchanged between .NET applications. Types must be [MemoryPackable]; mark them [MemoryPackable(GenerateType.VersionTolerant)] when the data outlives a deployment.
+2026-12-06T01:12:02.64Z,Wiaoj.DistributedCounter,0.5.1-alpha,wiaoj,Configurable counter services with in-memory support.
+2026-12-06T01:12:05.793Z,Wiaoj.Idempotency,0.5.1-alpha,wiaoj,Idempotent execution and in-memory storage for repeatable requests.
+2026-12-06T01:12:08.47Z,Wiaoj.Identifiers,0.5.1-alpha,wiaoj,Typed identifiers and codecs for application and domain models.
+2026-12-06T01:12:12.6Z,Wiaoj.Primitives,0.5.1-alpha,wiaoj,"A set of high-performance, zero-allocation, and secure primitive types (Secret, Base64String, SemVer, Percentage) to combat primitive obsession in .NET."
+2026-12-06T01:12:15.563Z,Wiaoj.DistributedCounter.Redis,0.5.1-alpha,wiaoj,Redis-backed distributed counters for Wiaoj.DistributedCounter.
+2026-12-06T01:12:19.27Z,Wiaoj.Results.AspNetCore,0.5.1-alpha,wiaoj,"A high-performance, zero-dependency implementation of the Result Pattern for .NET. Replaces exceptions with a type-safe, functional approach (Railway Oriented Programming) using lightweight structs. Perfect for Domain-Driven Design (DDD) and Clean Architecture."
+2026-12-06T01:12:25.14Z,Wiaoj.Pagination.EntityFrameworkCore,0.5.1-alpha,wiaoj,Entity Framework Core integration for Wiaoj pagination.
+2026-12-06T01:12:28.253Z,Wiaoj.Ddd.EntityFrameworkCore,0.5.1-alpha,wiaoj,"EF Core integration for Wiaoj DDD, providing Transactional Outbox, Audit Logging, and Domain Event Dispatching interceptors."
+2026-12-06T01:12:31.663Z,Wiaoj.Pagination.Client,0.5.1-alpha,wiaoj,Streaming JSON pagination for HttpClient using RFC 8288 Link headers.
+2026-12-06T01:12:35.16Z,Wiaoj.Idempotency.Abstractions,0.5.1-alpha,wiaoj,Contracts for idempotent execution and result storage.
+2026-12-06T01:12:38.85Z,Wiaoj.Results,0.5.1-alpha,wiaoj,"A high-performance, zero-dependency implementation of the Result Pattern for .NET. Replaces exceptions with a type-safe, functional approach (Railway Oriented Programming) using lightweight structs. Perfect for Domain-Driven Design (DDD) and Clean Architecture."
+2026-12-06T01:12:41.503Z,Wiaoj.DistributedCounter.Abstractions,0.5.1-alpha,wiaoj,Contracts for atomic distributed counters and counter factories.
+2026-12-06T01:12:50.587Z,Wiaoj.Serialization.Abstractions,0.5.1-alpha,wiaoj,Core interfaces and abstractions for the Wiaoj Serialization library.
+2026-12-06T01:12:53.667Z,Wiaoj.Pagination.OpenApi,0.5.1-alpha,wiaoj,OpenAPI integration for Wiaoj pagination contracts.
+2026-12-06T01:12:57.1Z,Wiaoj.Serialization.Security,0.5.1-alpha,wiaoj,Encrypts what a Wiaoj serializer writes with a Wiaoj.Security key ring: authenticated AES-GCM that follows key rotation.
+2026-12-06T01:13:00.35Z,Wiaoj.Identifiers.EntityFrameworkCore,0.5.1-alpha,wiaoj,Entity Framework Core integration for typed identifiers.
+2026-12-06T01:13:03.473Z,Wiaoj.Extensions.DependencyInjection,0.5.1-alpha,wiaoj,"Advanced Dependency Injection extensions for .NET, featuring a robust Decorator pattern implementation using modern C# syntax. Supports all service lifetimes and registration types."
+2026-12-06T01:13:07.933Z,Wiaoj.Querying.OpenApi,0.5.1-alpha,wiaoj,OpenAPI integration for Wiaoj queries.
+2026-12-06T01:13:10.997Z,Wiaoj.Querying.Abstractions,0.5.1-alpha,wiaoj,Contracts for query definitions and their application.
+2026-12-06T01:13:13.99Z,Wiaoj.Serialization.MessagePack,0.5.1-alpha,wiaoj,Efficient binary MessagePack implementation for Wiaoj Serialization with compression support and telemetry integration.
+2026-12-06T01:13:16.7Z,Wiaoj.Ddd.Abstractions,0.5.1-alpha,wiaoj,"Core abstractions for Domain-Driven Design (Entity, Aggregate Root, Domain Events) in the Wiaoj ecosystem."
+2026-12-06T01:13:19.347Z,Wiaoj.Serialization.DependencyInjection,0.5.1-alpha,wiaoj,ASP.NET Core dependency injection integration for Wiaoj Serialization.
+2026-12-06T01:13:22.613Z,Wiaoj.RateLimiting,0.5.1-alpha,wiaoj,Application rate limiting strategies and registration.
+2026-12-06T01:13:25.773Z,Wiaoj.Resilience,0.5.1-alpha,wiaoj,"Retry strategies, composite pipelines, timeouts, and distributed circuit breakers."
+2026-12-06T01:13:28.1Z,Wiaoj.Security.DependencyInjection,0.5.1-alpha,wiaoj,Dependency injection and configuration for Wiaoj.Security services.
+2026-12-06T01:13:30.89Z,Wiaoj.Idempotency.Redis,0.5.1-alpha,wiaoj,Redis-backed idempotency storage.
+2026-12-06T01:13:33.317Z,Wiaoj.RateLimiting.Abstractions,0.5.1-alpha,wiaoj,Contracts for application rate limiting strategies.
+2026-12-06T01:13:35.86Z,Wiaoj.Security.EntityFrameworkCore,0.5.1-alpha,wiaoj,Entity Framework Core encryption key storage for Wiaoj.Security.
+2026-12-06T01:13:38.51Z,Wiaoj.Security.Testing,0.5.1-alpha,wiaoj,Test doubles and in-memory infrastructure for Wiaoj.Security integration tests.
+2026-12-06T01:13:41.16Z,Wiaoj.Serialization.Compression,0.5.1-alpha,wiaoj,"Compression decorators (Gzip, Brotli) for Wiaoj Serializers."
+2026-12-06T01:13:48.983Z,Wiaoj.Concurrency,0.5.1-alpha,wiaoj,"Asynchronous synchronization primitives, keyed locking, and atomic helpers for .NET."
+2026-12-06T01:13:51.837Z,Wiaoj.Pagination.Signing,0.5.1-alpha,wiaoj,Optional policy-scoped cursor signing for Wiaoj Pagination.
+2026-12-06T01:13:55.323Z,Wiaoj.Serialization.Bson,0.5.1-alpha,wiaoj,MongoDB.Bson implementation for Wiaoj Serialization.
+2026-12-06T01:14:00.607Z,Wiaoj.Querying,0.5.1-alpha,wiaoj,Query composition for filtering and sorting application data.
+2026-12-06T01:14:03.917Z,Wiaoj.RateLimiting.AspNetCore,0.5.1-alpha,wiaoj,ASP.NET Core integration for Wiaoj rate limiting.
+2026-12-06T01:14:06.363Z,Wiaoj.Serialization.YamlDotNet,0.5.1-alpha,wiaoj,YAML serialization implementation for Wiaoj Serialization using YamlDotNet.
+2026-12-06T01:14:12.227Z,Wiaoj.Pagination,0.5.1-alpha,wiaoj,Pagination contracts and helpers for application data.
+2026-12-06T01:14:14.513Z,Wiaoj.Preconditions,0.5.1-alpha,wiaoj,"Zero-dependency, high-performance guard clauses for defensive programming in .NET. AOT-Compatible and highly optimized."
+2026-12-06T01:14:19.413Z,Wiaoj.Identifiers.Abstractions,0.5.1-alpha,wiaoj,Shared contracts for typed identifier and codec implementations.
+2026-12-06T01:14:24.31Z,Wiaoj.Pagination.AspNetCore,0.5.1-alpha,wiaoj,ASP.NET Core integration for Wiaoj pagination.
+2026-12-06T01:14:26.48Z,Wiaoj.Security.Abstractions,0.5.1-alpha,wiaoj,"Contracts for secret protection, master keys, and encryption key storage."
+2026-12-06T01:14:28.593Z,Wiaoj.Querying.Pagination.EntityFrameworkCore,0.5.1-alpha,wiaoj,Applies Wiaoj queries and pagination to Entity Framework Core data.
+2026-12-06T01:14:32.25Z,Wiaoj.BloomFilter,0.5.1-alpha,wiaoj,Bloom filter implementations for approximate membership tests.
+2026-12-06T01:14:35.753Z,Wiaoj.Identifiers.Security,0.5.1-alpha,wiaoj,Security-focused codecs for Wiaoj identifiers.
+2026-12-06T01:14:38.093Z,Wiaoj.BloomFilter.Abstractions,0.5.1-alpha,wiaoj,Contracts for Bloom filters and their registration.
+2026-12-06T01:14:40.65Z,Wiaoj.Ddd,0.5.1-alpha,wiaoj,"Core implementation for Wiaoj DDD, including in-memory Domain Event Dispatcher and DI extensions."
+2026-12-06T01:14:42.773Z,Wiaoj.Serialization.SystemTextJson,0.5.1-alpha,wiaoj,High-performance System.Text.Json implementation for Wiaoj Serialization with configurable options and telemetry support.
+2026-12-06T01:14:45.413Z,Wiaoj.Extensions,0.5.1-alpha,wiaoj,"High-performance, general-purpose extension methods for the Wiaoj ecosystem. Built on top of Wiaoj.Primitives and Preconditions."
+2026-12-06T01:14:48.51Z,Wiaoj.Security,0.5.1-alpha,wiaoj,Context-scoped secret protection and encryption key management.
+2026-12-06T01:14:50.953Z,Wiaoj.Serialization.Transcoding,0.5.1-alpha,wiaoj,"Transcoding capabilities for Wiaoj Serialization, allowing conversion between different formats (e.g., JSON to MessagePack)."
+2026-12-06T01:14:54.063Z,Wiaoj.Net,0.5.1-alpha,wiaoj,"Network helpers, DNS resolution, and outbound connection policies for .NET."
+2026-12-06T01:14:56.133Z,Wiaoj.Querying.AspNetCore,0.5.1-alpha,wiaoj,ASP.NET Core integration for Wiaoj query contracts.
