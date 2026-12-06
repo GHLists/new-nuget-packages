@@ -12,36 +12,41 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 11:19 UTC
+## Latest list — 2026-12-06 12:19 UTC
 
-New packages created between 2026-12-06 10:21 UTC and 2026-12-06 11:19 UTC.
+New packages created between 2026-12-06 11:19 UTC and 2026-12-06 12:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-06T11-19-11-842864Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-06T12-19-43-929033Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-06 10:23:24 | [AventusSharp.Data.Sqlite](https://www.nuget.org/packages/AventusSharp.Data.Sqlite) | 0.0.30 | Cobwebsite | SQLite provider for the portable AventusSharp data engine. |
-| 2026-12-06 10:33:17 | [JMI.DotNet11.AF.Isolated.SchemaValidator.IoT.StructuredOutputs.ServiceBus.Template.CSharp](https://www.nuget.org/packages/JMI.DotNet11.AF.Isolated.SchemaValidator.IoT.StructuredOutputs.ServiceBus.Template.CSharp) | 11.0.2831 | Jon Mikel Inza | Accelerate the creation of an Azure Function validating the schema (JSON) of th… |
-| 2026-12-06 10:38:09 | [AIKernel.Contracts.PackageManagement](https://www.nuget.org/packages/AIKernel.Contracts.PackageManagement) | 0.4.0 | Takuya Sogawa | Defines product catalogs, dependency resolution, shared package storage and VFS… |
-| 2026-12-06 10:38:14 | [AIKernel.Contracts.SceneControl](https://www.nuget.org/packages/AIKernel.Contracts.SceneControl) | 0.4.0 | Takuya Sogawa | Defines reusable asset discovery, renderer observations and scene capability op… |
-| 2026-12-06 10:38:35 | [AIKernel.Providers.PackageSources](https://www.nuget.org/packages/AIKernel.Providers.PackageSources) | 0.4.0 | Takuya Sogawa | HTTPS product catalogs and manifest-pinned NuGet packages and Python wheels. |
-| 2026-12-06 10:38:45 | [FastDataGrid](https://www.nuget.org/packages/FastDataGrid) | 0.2.0 | FastDataGrid contributors | Viewport-rendered WPF data grid. |
-| 2026-12-06 10:38:51 | [AIKernel.Contracts.CapabilityLifecycle](https://www.nuget.org/packages/AIKernel.Contracts.CapabilityLifecycle) | 0.4.0 | Takuya Sogawa | Registers, verifies and activates mounted capability artifacts. |
-| 2026-12-06 10:39:33 | [AIKernel.Core.CapabilityLifecycle](https://www.nuget.org/packages/AIKernel.Core.CapabilityLifecycle) | 0.4.0 | Takuya Sogawa | Host-controlled lifecycle and invocation for verified mounted managed capabilit… |
-| 2026-12-06 10:40:36 | [AIKernel.Core.PackageManagement](https://www.nuget.org/packages/AIKernel.Core.PackageManagement) | 0.4.0 | Takuya Sogawa | Verified package installation, shared content cache and read-only package mount… |
-| 2026-12-06 10:43:00 | [JMI.DotNet11.AzureStorage.REST.API.Template.CSharp](https://www.nuget.org/packages/JMI.DotNet11.AzureStorage.REST.API.Template.CSharp) | 11.0.2834 | Jon Mikel Inza | Accelerate the creation of business .NET 11 Azure Storage REST API projects wit… |
-| 2026-12-06 10:44:35 | [ChipSharp.Hardware](https://www.nuget.org/packages/ChipSharp.Hardware) | 0.1.0 | Ahmed Seada | What a ChipSharp program references to use the chip: pins, delays, timers and i… |
-| 2026-12-06 10:44:38 | [ChipSharp.Components](https://www.nuget.org/packages/ChipSharp.Components) | 0.1.0 | Ahmed Seada | Drivers in plain C# for the parts a ChipSharp program connects to a chip: LCDs… |
-| 2026-12-06 10:44:43 | [ChipSharp](https://www.nuget.org/packages/ChipSharp) | 0.1.0 | Ahmed Seada | The chipsharp command: compiles a C# program ahead of time into native code for… |
-| 2026-12-06 10:46:16 | [JMI.DotNet11.GRPC.API.Template.CSharp](https://www.nuget.org/packages/JMI.DotNet11.GRPC.API.Template.CSharp) | 11.0.2829 | Jon Mikel Inza | Accelerate the creation of .NET 11 gRPC API projects with minimal dependencies. |
-| 2026-12-06 10:54:26 | [NTon.FEC.RaptorQ](https://www.nuget.org/packages/NTon.FEC.RaptorQ) | 1.0.0 | DotNetTon | A .NET implementation of RaptorQ forward error correction (FEC) as specified by… |
-| 2026-12-06 11:06:12 | [Kendez.NikSms.Connector](https://www.nuget.org/packages/Kendez.NikSms.Connector) | 1.0.0 | Kendez Team | Zero-code Transactional Outbox SMS Gateway for NikSms WebService (SQL Server, P… |
-| 2026-12-06 11:09:58 | [JMI.DotNet11.REST.API.DB.Template.CSharp](https://www.nuget.org/packages/JMI.DotNet11.REST.API.DB.Template.CSharp) | 11.0.2835 | Jon Mikel Inza | Accelerate the creation of .NET 11 REST API projects (business oriented) with m… |
-| 2026-12-06 11:10:46 | [Stilo.Calc.Engine](https://www.nuget.org/packages/Stilo.Calc.Engine) | 1.1.0 | Francesco Paolo Passaro | Stilo Calc Engine - Pure C# spreadsheet calculation engine with 500+ Excel-comp… |
-| 2026-12-06 11:10:48 | [Stilo.Presentation.Engine](https://www.nuget.org/packages/Stilo.Presentation.Engine) | 1.1.0 | Francesco Paolo Passaro | Stilo Presentation Engine - Pure C# presentation model with PPTX import/export,… |
-| 2026-12-06 11:10:55 | [Stilo.Calc](https://www.nuget.org/packages/Stilo.Calc) | 1.1.0 | Francesco Paolo Passaro | Stilo Calc - Blazor spreadsheet component with formula engine, virtualized grid… |
-| 2026-12-06 11:10:58 | [Stilo.Presentation](https://www.nuget.org/packages/Stilo.Presentation) | 1.1.0 | Francesco Paolo Passaro | Stilo Presentation - Blazor slide editor with PPTX import/export, slide canvas,… |
-| 2026-12-06 11:11:00 | [Stilo.Pdf](https://www.nuget.org/packages/Stilo.Pdf) | 1.0.0 | Francesco Paolo Passaro | Stilo Pdf - Blazor PDF workbench: read, search, organize pages, merge, split, a… |
+| 2026-12-06 11:20:05 | [Fixalis](https://www.nuget.org/packages/Fixalis) | 0.9.0 | Rekkonnect | Roslyn-powered analyzers and code fixes for obsolete, risky and unrecommended a… |
+| 2026-12-06 11:22:55 | [JMI.Net11.Gateway.Template.CSharp](https://www.nuget.org/packages/JMI.Net11.Gateway.Template.CSharp) | 11.0.2843 | Jon Mikel Inza | Accelerate the creation of .NET 11 Gateways (based on YARP) with ready to be us… |
+| 2026-12-06 11:46:12 | [JMI.DotNet11.IoTHub.REST.API.Template.CSharp](https://www.nuget.org/packages/JMI.DotNet11.IoTHub.REST.API.Template.CSharp) | 11.0.2841 | Jon Mikel Inza | Accelerate the creation of .NET 11 API projects exposing IoT Hub features (Azur… |
+| 2026-12-06 11:47:29 | [EvDb.Net.Adapters.Store.Abstractions](https://www.nuget.org/packages/EvDb.Net.Adapters.Store.Abstractions) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
+| 2026-12-06 11:47:31 | [EvDb.Net.Adapters.Store.EvDbRelational](https://www.nuget.org/packages/EvDb.Net.Adapters.Store.EvDbRelational) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
+| 2026-12-06 11:47:33 | [EvDb.Net.Adapters.Store.EvDbRelationalAdmin](https://www.nuget.org/packages/EvDb.Net.Adapters.Store.EvDbRelationalAdmin) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
+| 2026-12-06 11:47:35 | [EvDb.Net.Adapters.Store.EvDbRelationalCommon](https://www.nuget.org/packages/EvDb.Net.Adapters.Store.EvDbRelationalCommon) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
+| 2026-12-06 11:47:36 | [EvDb.Net.Adapters.Store.EvDbMongoDB](https://www.nuget.org/packages/EvDb.Net.Adapters.Store.EvDbMongoDB) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
+| 2026-12-06 11:47:38 | [EvDb.Net.Adapters.Store.EvDbMongoDBAdmin](https://www.nuget.org/packages/EvDb.Net.Adapters.Store.EvDbMongoDBAdmin) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
+| 2026-12-06 11:47:40 | [EvDb.Net.Adapters.Store.EvDbPostgres](https://www.nuget.org/packages/EvDb.Net.Adapters.Store.EvDbPostgres) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
+| 2026-12-06 11:47:42 | [EvDb.Net.Adapters.Store.EvDbPostgresAdmin](https://www.nuget.org/packages/EvDb.Net.Adapters.Store.EvDbPostgresAdmin) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
+| 2026-12-06 11:47:44 | [EvDb.Net.Adapters.Store.EvDbSqlServer](https://www.nuget.org/packages/EvDb.Net.Adapters.Store.EvDbSqlServer) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
+| 2026-12-06 11:47:46 | [EvDb.Net.Adapters.Store.EvDbSqlServerAdmin](https://www.nuget.org/packages/EvDb.Net.Adapters.Store.EvDbSqlServerAdmin) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
+| 2026-12-06 11:47:48 | [EvDb.Net.Adapters.Store.EvDbTesting](https://www.nuget.org/packages/EvDb.Net.Adapters.Store.EvDbTesting) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
+| 2026-12-06 11:47:50 | [EvDb.Net.Abstractions](https://www.nuget.org/packages/EvDb.Net.Abstractions) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
+| 2026-12-06 11:47:54 | [EvDb.Net.Cli](https://www.nuget.org/packages/EvDb.Net.Cli) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
+| 2026-12-06 11:47:55 | [EvDb.Net.Core](https://www.nuget.org/packages/EvDb.Net.Core) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
+| 2026-12-06 11:47:57 | [EvDb.Net.SourceGenerator](https://www.nuget.org/packages/EvDb.Net.SourceGenerator) | 5.0.0 | Bnaya Eshet, Roma Bronstein | EventualizeDb Source Generators |
+| 2026-12-06 11:47:59 | [EvDb.Net.Core.Analyzer](https://www.nuget.org/packages/EvDb.Net.Core.Analyzer) | 5.0.0 | Bnaya Eshet, Roma Bronstein | EvDb.Core |
+| 2026-12-06 11:48:01 | [EvDb.Net.Sinks.AwsAdmin](https://www.nuget.org/packages/EvDb.Net.Sinks.AwsAdmin) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
+| 2026-12-06 11:48:03 | [EvDb.Net.Sinks.EvDbSinkSNS](https://www.nuget.org/packages/EvDb.Net.Sinks.EvDbSinkSNS) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
+| 2026-12-06 11:48:05 | [EvDb.Net.Sinks.EvDbSinkSQS](https://www.nuget.org/packages/EvDb.Net.Sinks.EvDbSinkSQS) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
+| 2026-12-06 11:48:06 | [EvDb.Net.Sinks.Abstractions](https://www.nuget.org/packages/EvDb.Net.Sinks.Abstractions) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
+| 2026-12-06 11:48:08 | [EvDb.Net.Sinks.Processing](https://www.nuget.org/packages/EvDb.Net.Sinks.Processing) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
+| 2026-12-06 11:48:10 | [EvDb.Net.Sinks.EvDbSinkKafka](https://www.nuget.org/packages/EvDb.Net.Sinks.EvDbSinkKafka) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
+| 2026-12-06 12:06:34 | [CreativeCoders.ShadeKitCore.Cli](https://www.nuget.org/packages/CreativeCoders.ShadeKitCore.Cli) | 0.1.0 | CreativeCodersTeam | SHADE Kit Core CLI that leads an AI coding agent through the workflow New → Spe… |
+| 2026-12-06 12:14:25 | [Graspea.Fakturoid.Client](https://www.nuget.org/packages/Graspea.Fakturoid.Client) | 3.2.0 | GRASPEA | Unofficial .NET client for the Fakturoid.cz API v3. An independent fork of Alta… |
 
 ## Data source
 

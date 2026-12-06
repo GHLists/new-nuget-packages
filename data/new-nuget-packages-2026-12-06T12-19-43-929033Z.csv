@@ -1,0 +1,28 @@
+created_at,package,version,authors,description
+2026-12-06T11:20:05.843Z,Fixalis,0.9.0,Rekkonnect,"Roslyn-powered analyzers and code fixes for obsolete, risky and unrecommended async patterns in C#."
+2026-12-06T11:22:55.917Z,JMI.Net11.Gateway.Template.CSharp,11.0.2843,Jon Mikel Inza,Accelerate the creation of .NET 11 Gateways (based on YARP) with ready to be used code and settings.
+2026-12-06T11:46:12.41Z,JMI.DotNet11.IoTHub.REST.API.Template.CSharp,11.0.2841,Jon Mikel Inza,"Accelerate the creation of .NET 11 API projects exposing IoT Hub features (Azure IoTHub C# SDK) with minimal dependencies and a solution containing settings for DI/IoC, API versioning, automatic OpenAPI/Swagger documentation, separated layers, preconfigured mapping settings, preconfigured log setti…"
+2026-12-06T11:47:29.287Z,EvDb.Net.Adapters.Store.Abstractions,5.0.0,"Bnaya Eshet, Roma Bronstein",Package Description
+2026-12-06T11:47:31.277Z,EvDb.Net.Adapters.Store.EvDbRelational,5.0.0,"Bnaya Eshet, Roma Bronstein",Package Description
+2026-12-06T11:47:33.29Z,EvDb.Net.Adapters.Store.EvDbRelationalAdmin,5.0.0,"Bnaya Eshet, Roma Bronstein",Package Description
+2026-12-06T11:47:35.09Z,EvDb.Net.Adapters.Store.EvDbRelationalCommon,5.0.0,"Bnaya Eshet, Roma Bronstein",Package Description
+2026-12-06T11:47:36.997Z,EvDb.Net.Adapters.Store.EvDbMongoDB,5.0.0,"Bnaya Eshet, Roma Bronstein",Package Description
+2026-12-06T11:47:38.907Z,EvDb.Net.Adapters.Store.EvDbMongoDBAdmin,5.0.0,"Bnaya Eshet, Roma Bronstein",Package Description
+2026-12-06T11:47:40.843Z,EvDb.Net.Adapters.Store.EvDbPostgres,5.0.0,"Bnaya Eshet, Roma Bronstein",Package Description
+2026-12-06T11:47:42.88Z,EvDb.Net.Adapters.Store.EvDbPostgresAdmin,5.0.0,"Bnaya Eshet, Roma Bronstein",Package Description
+2026-12-06T11:47:44.79Z,EvDb.Net.Adapters.Store.EvDbSqlServer,5.0.0,"Bnaya Eshet, Roma Bronstein",Package Description
+2026-12-06T11:47:46.8Z,EvDb.Net.Adapters.Store.EvDbSqlServerAdmin,5.0.0,"Bnaya Eshet, Roma Bronstein",Package Description
+2026-12-06T11:47:48.697Z,EvDb.Net.Adapters.Store.EvDbTesting,5.0.0,"Bnaya Eshet, Roma Bronstein",Package Description
+2026-12-06T11:47:50.71Z,EvDb.Net.Abstractions,5.0.0,"Bnaya Eshet, Roma Bronstein",Package Description
+2026-12-06T11:47:54.097Z,EvDb.Net.Cli,5.0.0,"Bnaya Eshet, Roma Bronstein",Package Description
+2026-12-06T11:47:55.827Z,EvDb.Net.Core,5.0.0,"Bnaya Eshet, Roma Bronstein",Package Description
+2026-12-06T11:47:57.73Z,EvDb.Net.SourceGenerator,5.0.0,"Bnaya Eshet, Roma Bronstein",EventualizeDb Source Generators
+2026-12-06T11:47:59.347Z,EvDb.Net.Core.Analyzer,5.0.0,"Bnaya Eshet, Roma Bronstein",EvDb.Core
+2026-12-06T11:48:01.28Z,EvDb.Net.Sinks.AwsAdmin,5.0.0,"Bnaya Eshet, Roma Bronstein",Package Description
+2026-12-06T11:48:03.24Z,EvDb.Net.Sinks.EvDbSinkSNS,5.0.0,"Bnaya Eshet, Roma Bronstein",Package Description
+2026-12-06T11:48:05.043Z,EvDb.Net.Sinks.EvDbSinkSQS,5.0.0,"Bnaya Eshet, Roma Bronstein",Package Description
+2026-12-06T11:48:06.813Z,EvDb.Net.Sinks.Abstractions,5.0.0,"Bnaya Eshet, Roma Bronstein",Package Description
+2026-12-06T11:48:08.62Z,EvDb.Net.Sinks.Processing,5.0.0,"Bnaya Eshet, Roma Bronstein",Package Description
+2026-12-06T11:48:10.36Z,EvDb.Net.Sinks.EvDbSinkKafka,5.0.0,"Bnaya Eshet, Roma Bronstein",Package Description
+2026-12-06T12:06:34.963Z,CreativeCoders.ShadeKitCore.Cli,0.1.0,CreativeCodersTeam,SHADE Kit Core CLI that leads an AI coding agent through the workflow New → Spec → Implement → Done.
+2026-12-06T12:14:25.49Z,Graspea.Fakturoid.Client,3.2.0,GRASPEA,"Unofficial .NET client for the Fakturoid.cz API v3. An independent fork of Altairis.Fakturoid.Client (originally by Michal A. Valášek, Altairis), maintained by GRASPEA. Not affiliated with or endorsed by Fakturoid or the original author."
