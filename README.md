@@ -12,41 +12,38 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 12:19 UTC
+## Latest list — 2026-12-06 13:21 UTC
 
-New packages created between 2026-12-06 11:19 UTC and 2026-12-06 12:19 UTC.
+New packages created between 2026-12-06 12:19 UTC and 2026-12-06 13:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-06T12-19-43-929033Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-06T13-21-53-677319Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-06 11:20:05 | [Fixalis](https://www.nuget.org/packages/Fixalis) | 0.9.0 | Rekkonnect | Roslyn-powered analyzers and code fixes for obsolete, risky and unrecommended a… |
-| 2026-12-06 11:22:55 | [JMI.Net11.Gateway.Template.CSharp](https://www.nuget.org/packages/JMI.Net11.Gateway.Template.CSharp) | 11.0.2843 | Jon Mikel Inza | Accelerate the creation of .NET 11 Gateways (based on YARP) with ready to be us… |
-| 2026-12-06 11:46:12 | [JMI.DotNet11.IoTHub.REST.API.Template.CSharp](https://www.nuget.org/packages/JMI.DotNet11.IoTHub.REST.API.Template.CSharp) | 11.0.2841 | Jon Mikel Inza | Accelerate the creation of .NET 11 API projects exposing IoT Hub features (Azur… |
-| 2026-12-06 11:47:29 | [EvDb.Net.Adapters.Store.Abstractions](https://www.nuget.org/packages/EvDb.Net.Adapters.Store.Abstractions) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
-| 2026-12-06 11:47:31 | [EvDb.Net.Adapters.Store.EvDbRelational](https://www.nuget.org/packages/EvDb.Net.Adapters.Store.EvDbRelational) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
-| 2026-12-06 11:47:33 | [EvDb.Net.Adapters.Store.EvDbRelationalAdmin](https://www.nuget.org/packages/EvDb.Net.Adapters.Store.EvDbRelationalAdmin) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
-| 2026-12-06 11:47:35 | [EvDb.Net.Adapters.Store.EvDbRelationalCommon](https://www.nuget.org/packages/EvDb.Net.Adapters.Store.EvDbRelationalCommon) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
-| 2026-12-06 11:47:36 | [EvDb.Net.Adapters.Store.EvDbMongoDB](https://www.nuget.org/packages/EvDb.Net.Adapters.Store.EvDbMongoDB) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
-| 2026-12-06 11:47:38 | [EvDb.Net.Adapters.Store.EvDbMongoDBAdmin](https://www.nuget.org/packages/EvDb.Net.Adapters.Store.EvDbMongoDBAdmin) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
-| 2026-12-06 11:47:40 | [EvDb.Net.Adapters.Store.EvDbPostgres](https://www.nuget.org/packages/EvDb.Net.Adapters.Store.EvDbPostgres) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
-| 2026-12-06 11:47:42 | [EvDb.Net.Adapters.Store.EvDbPostgresAdmin](https://www.nuget.org/packages/EvDb.Net.Adapters.Store.EvDbPostgresAdmin) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
-| 2026-12-06 11:47:44 | [EvDb.Net.Adapters.Store.EvDbSqlServer](https://www.nuget.org/packages/EvDb.Net.Adapters.Store.EvDbSqlServer) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
-| 2026-12-06 11:47:46 | [EvDb.Net.Adapters.Store.EvDbSqlServerAdmin](https://www.nuget.org/packages/EvDb.Net.Adapters.Store.EvDbSqlServerAdmin) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
-| 2026-12-06 11:47:48 | [EvDb.Net.Adapters.Store.EvDbTesting](https://www.nuget.org/packages/EvDb.Net.Adapters.Store.EvDbTesting) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
-| 2026-12-06 11:47:50 | [EvDb.Net.Abstractions](https://www.nuget.org/packages/EvDb.Net.Abstractions) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
-| 2026-12-06 11:47:54 | [EvDb.Net.Cli](https://www.nuget.org/packages/EvDb.Net.Cli) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
-| 2026-12-06 11:47:55 | [EvDb.Net.Core](https://www.nuget.org/packages/EvDb.Net.Core) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
-| 2026-12-06 11:47:57 | [EvDb.Net.SourceGenerator](https://www.nuget.org/packages/EvDb.Net.SourceGenerator) | 5.0.0 | Bnaya Eshet, Roma Bronstein | EventualizeDb Source Generators |
-| 2026-12-06 11:47:59 | [EvDb.Net.Core.Analyzer](https://www.nuget.org/packages/EvDb.Net.Core.Analyzer) | 5.0.0 | Bnaya Eshet, Roma Bronstein | EvDb.Core |
-| 2026-12-06 11:48:01 | [EvDb.Net.Sinks.AwsAdmin](https://www.nuget.org/packages/EvDb.Net.Sinks.AwsAdmin) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
-| 2026-12-06 11:48:03 | [EvDb.Net.Sinks.EvDbSinkSNS](https://www.nuget.org/packages/EvDb.Net.Sinks.EvDbSinkSNS) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
-| 2026-12-06 11:48:05 | [EvDb.Net.Sinks.EvDbSinkSQS](https://www.nuget.org/packages/EvDb.Net.Sinks.EvDbSinkSQS) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
-| 2026-12-06 11:48:06 | [EvDb.Net.Sinks.Abstractions](https://www.nuget.org/packages/EvDb.Net.Sinks.Abstractions) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
-| 2026-12-06 11:48:08 | [EvDb.Net.Sinks.Processing](https://www.nuget.org/packages/EvDb.Net.Sinks.Processing) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
-| 2026-12-06 11:48:10 | [EvDb.Net.Sinks.EvDbSinkKafka](https://www.nuget.org/packages/EvDb.Net.Sinks.EvDbSinkKafka) | 5.0.0 | Bnaya Eshet, Roma Bronstein | Package Description |
-| 2026-12-06 12:06:34 | [CreativeCoders.ShadeKitCore.Cli](https://www.nuget.org/packages/CreativeCoders.ShadeKitCore.Cli) | 0.1.0 | CreativeCodersTeam | SHADE Kit Core CLI that leads an AI coding agent through the workflow New → Spe… |
-| 2026-12-06 12:14:25 | [Graspea.Fakturoid.Client](https://www.nuget.org/packages/Graspea.Fakturoid.Client) | 3.2.0 | GRASPEA | Unofficial .NET client for the Fakturoid.cz API v3. An independent fork of Alta… |
+| 2026-12-06 12:24:34 | [AIKernel.Core.SceneControl](https://www.nuget.org/packages/AIKernel.Core.SceneControl) | 0.4.0 | Takuya Sogawa | Versioned scene control, declarative playback and channel leases. |
+| 2026-12-06 12:24:53 | [AIKernel.Providers.SceneControl](https://www.nuget.org/packages/AIKernel.Providers.SceneControl) | 0.4.0 | Takuya Sogawa | Read versioned scene assets and observe authenticated renderer sessions. |
+| 2026-12-06 12:32:16 | [TylerWarner.Vault.Api.Connectivity.Explorer.Extensibility](https://www.nuget.org/packages/TylerWarner.Vault.Api.Connectivity.Explorer.Extensibility) | 2027.2.0 | TylerWarner | Autodesk Vault Explorer extensibility reference assembly. For Vault 2027. Compi… |
+| 2026-12-06 12:32:38 | [TylerWarner.Vault.Api.Connectivity.Explorer.ExtensibilityTools](https://www.nuget.org/packages/TylerWarner.Vault.Api.Connectivity.Explorer.ExtensibilityTools) | 2027.2.0 | TylerWarner | Autodesk Vault Explorer extensibility tools reference assembly. For Vault 2027.… |
+| 2026-12-06 12:33:00 | [TylerWarner.Vault.Api.Connectivity.Extensibility.Framework](https://www.nuget.org/packages/TylerWarner.Vault.Api.Connectivity.Extensibility.Framework) | 2027.2.0 | TylerWarner | Autodesk Vault extensibility framework reference assembly. For Vault 2027. Comp… |
+| 2026-12-06 12:33:22 | [TylerWarner.Vault.Api.Connectivity.JobProcessor.Extensibility](https://www.nuget.org/packages/TylerWarner.Vault.Api.Connectivity.JobProcessor.Extensibility) | 2027.2.0 | TylerWarner | Autodesk Vault Job Processor extensibility reference assembly. For Vault 2027.… |
+| 2026-12-06 12:33:46 | [TylerWarner.Vault.Api.Connectivity.WebServices](https://www.nuget.org/packages/TylerWarner.Vault.Api.Connectivity.WebServices) | 2027.2.0 | TylerWarner | Autodesk Vault web services reference assembly. For Vault 2027. Compile time on… |
+| 2026-12-06 12:34:10 | [TylerWarner.Vault.Api.Connectivity.WebServices.WCF](https://www.nuget.org/packages/TylerWarner.Vault.Api.Connectivity.WebServices.WCF) | 2027.2.0 | TylerWarner | Autodesk Vault web services WCF reference assembly. For Vault 2027. Compile tim… |
+| 2026-12-06 12:34:32 | [TylerWarner.Vault.Api.DataManagement.Client.Framework](https://www.nuget.org/packages/TylerWarner.Vault.Api.DataManagement.Client.Framework) | 2027.2.0 | TylerWarner | Autodesk Vault Development Framework (VDF) base reference assembly. For Vault 2… |
+| 2026-12-06 12:34:54 | [TylerWarner.Vault.Api.DataManagement.Client.Framework.Forms](https://www.nuget.org/packages/TylerWarner.Vault.Api.DataManagement.Client.Framework.Forms) | 2027.2.0 | TylerWarner | Autodesk Vault Development Framework (VDF) forms reference assembly. For Vault… |
+| 2026-12-06 12:35:21 | [TylerWarner.Vault.Api.DataManagement.Client.Framework.Vault](https://www.nuget.org/packages/TylerWarner.Vault.Api.DataManagement.Client.Framework.Vault) | 2027.2.0 | TylerWarner | Autodesk Vault Development Framework (VDF) Vault reference assembly. For Vault… |
+| 2026-12-06 12:35:46 | [TylerWarner.Vault.Api.DataManagement.Client.Framework.Vault.Forms](https://www.nuget.org/packages/TylerWarner.Vault.Api.DataManagement.Client.Framework.Vault.Forms) | 2027.2.0 | TylerWarner | Autodesk Vault Development Framework (VDF) Vault forms reference assembly. For… |
+| 2026-12-06 12:36:10 | [mbse.Auriga](https://www.nuget.org/packages/mbse.Auriga) | 0.0.1 | Sam Gerene | Auriga is a dotnet library for reading, manipulating and writing Eclipse Capell… |
+| 2026-12-06 12:40:01 | [Soenneker.Pdfs.Rasterizer](https://www.nuget.org/packages/Soenneker.Pdfs.Rasterizer) | 11.0.1 | Jake Soenneker | A pure C# rasterizer for PDF pages. |
+| 2026-12-06 12:51:20 | [FahdCloud.Thirdparty.Realtime](https://www.nuget.org/packages/FahdCloud.Thirdparty.Realtime) | 10.0.2 | Fahd Cloud | Contracts and ASP.NET Core SignalR server for FahdCloud realtime messaging. |
+| 2026-12-06 12:51:22 | [FahdCloud.Thirdparty.Realtime.Redis](https://www.nuget.org/packages/FahdCloud.Thirdparty.Realtime.Redis) | 10.0.2 | Fahd Cloud | Redis-backed client and pending-message stores for FahdCloud.Thirdparty.Realtim… |
+| 2026-12-06 12:51:35 | [Juice.Observability.Signals](https://www.nuget.org/packages/Juice.Observability.Signals) | 2.0.0 | Creatorflow.io | Juice Observability: discovery, health, rules and alerts over OpenTelemetry for… |
+| 2026-12-06 12:51:35 | [Juice.Observability.Notifications](https://www.nuget.org/packages/Juice.Observability.Notifications) | 2.0.0 | Creatorflow.io | Juice Observability on the Juice Notifications pipeline: the embedded registrat… |
+| 2026-12-06 12:51:36 | [Juice.Observability.Extensibility](https://www.nuget.org/packages/Juice.Observability.Extensibility) | 2.0.0 | Creatorflow.io | Module contract for Juice Observability: module info, services and endpoints bu… |
+| 2026-12-06 13:00:02 | [SimpleW.Helper.FileLogSink](https://www.nuget.org/packages/SimpleW.Helper.FileLogSink) | 26.2.0 | Christophe CHATEAU | Buffered file logging with size and UTC calendar rotation for SimpleW. |
+| 2026-12-06 13:00:53 | [SimpleW.Helper.NpmTooling](https://www.nuget.org/packages/SimpleW.Helper.NpmTooling) | 26.2.0 | Christophe CHATEAU | Supervises npm development servers and publishes static SPA assets with SimpleW. |
+| 2026-12-06 13:04:51 | [KavachAI.Sdk](https://www.nuget.org/packages/KavachAI.Sdk) | 0.4.0 | KavachAI.Sdk | Official .NET SDK for the Kavach governed agent platform (preview). |
+| 2026-12-06 13:10:20 | [oneAPI.LevelZero.NET](https://www.nuget.org/packages/oneAPI.LevelZero.NET) | 1.21.0 | Chiretallyn | Idiomatic, zero-overhead .NET bindings for Intel oneAPI Level Zero (API 1.21) l… |
+| 2026-12-06 13:17:06 | [OAuth.Endpoints](https://www.nuget.org/packages/OAuth.Endpoints) | 1.0.0 | Aleksey N | OAuth 2.0 authorization server building blocks for ASP.NET Core minimal APIs. |
 
 ## Data source
 

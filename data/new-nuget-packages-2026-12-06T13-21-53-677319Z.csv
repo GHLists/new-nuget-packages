@@ -1,0 +1,25 @@
+created_at,package,version,authors,description
+2026-12-06T12:24:34.05Z,AIKernel.Core.SceneControl,0.4.0,Takuya Sogawa,"Versioned scene control, declarative playback and channel leases."
+2026-12-06T12:24:53.577Z,AIKernel.Providers.SceneControl,0.4.0,Takuya Sogawa,Read versioned scene assets and observe authenticated renderer sessions.
+2026-12-06T12:32:16.69Z,TylerWarner.Vault.Api.Connectivity.Explorer.Extensibility,2027.2.0,TylerWarner,Autodesk Vault Explorer extensibility reference assembly. For Vault 2027. Compile time only.
+2026-12-06T12:32:38.637Z,TylerWarner.Vault.Api.Connectivity.Explorer.ExtensibilityTools,2027.2.0,TylerWarner,Autodesk Vault Explorer extensibility tools reference assembly. For Vault 2027. Compile time only.
+2026-12-06T12:33:00.707Z,TylerWarner.Vault.Api.Connectivity.Extensibility.Framework,2027.2.0,TylerWarner,Autodesk Vault extensibility framework reference assembly. For Vault 2027. Compile time only.
+2026-12-06T12:33:22.913Z,TylerWarner.Vault.Api.Connectivity.JobProcessor.Extensibility,2027.2.0,TylerWarner,Autodesk Vault Job Processor extensibility reference assembly. For Vault 2027. Compile time only.
+2026-12-06T12:33:46.077Z,TylerWarner.Vault.Api.Connectivity.WebServices,2027.2.0,TylerWarner,Autodesk Vault web services reference assembly. For Vault 2027. Compile time only.
+2026-12-06T12:34:10.243Z,TylerWarner.Vault.Api.Connectivity.WebServices.WCF,2027.2.0,TylerWarner,Autodesk Vault web services WCF reference assembly. For Vault 2027. Compile time only.
+2026-12-06T12:34:32.617Z,TylerWarner.Vault.Api.DataManagement.Client.Framework,2027.2.0,TylerWarner,Autodesk Vault Development Framework (VDF) base reference assembly. For Vault 2027. Compile time only.
+2026-12-06T12:34:54.97Z,TylerWarner.Vault.Api.DataManagement.Client.Framework.Forms,2027.2.0,TylerWarner,Autodesk Vault Development Framework (VDF) forms reference assembly. For Vault 2027. Compile time only.
+2026-12-06T12:35:21.84Z,TylerWarner.Vault.Api.DataManagement.Client.Framework.Vault,2027.2.0,TylerWarner,Autodesk Vault Development Framework (VDF) Vault reference assembly. For Vault 2027. Compile time only.
+2026-12-06T12:35:46.887Z,TylerWarner.Vault.Api.DataManagement.Client.Framework.Vault.Forms,2027.2.0,TylerWarner,Autodesk Vault Development Framework (VDF) Vault forms reference assembly. For Vault 2027. Compile time only.
+2026-12-06T12:36:10.31Z,mbse.Auriga,0.0.1,Sam Gerene,"Auriga is a dotnet library for reading, manipulating and writing Eclipse Capella models. This library contains the shared base types (Auriga.Core), the Capella object model (Auriga.Model.*, generated from the Capella Ecore metamodel) and the Sirius/GMF diagram object model (Auriga.Diagram.*, genera…"
+2026-12-06T12:40:01.137Z,Soenneker.Pdfs.Rasterizer,11.0.1,Jake Soenneker,A pure C# rasterizer for PDF pages.
+2026-12-06T12:51:20.753Z,FahdCloud.Thirdparty.Realtime,10.0.2,Fahd Cloud,Contracts and ASP.NET Core SignalR server for FahdCloud realtime messaging.
+2026-12-06T12:51:22.33Z,FahdCloud.Thirdparty.Realtime.Redis,10.0.2,Fahd Cloud,Redis-backed client and pending-message stores for FahdCloud.Thirdparty.Realtime.
+2026-12-06T12:51:35.24Z,Juice.Observability.Signals,2.0.0,Creatorflow.io,"Juice Observability: discovery, health, rules and alerts over OpenTelemetry for Juice services."
+2026-12-06T12:51:35.93Z,Juice.Observability.Notifications,2.0.0,Creatorflow.io,Juice Observability on the Juice Notifications pipeline: the embedded registration and the platform's transaction for it.
+2026-12-06T12:51:36.247Z,Juice.Observability.Extensibility,2.0.0,Creatorflow.io,"Module contract for Juice Observability: module info, services and endpoints builders, mutation audit, paging and the Console manifest."
+2026-12-06T13:00:02.577Z,SimpleW.Helper.FileLogSink,26.2.0,Christophe CHATEAU,Buffered file logging with size and UTC calendar rotation for SimpleW.
+2026-12-06T13:00:53.403Z,SimpleW.Helper.NpmTooling,26.2.0,Christophe CHATEAU,Supervises npm development servers and publishes static SPA assets with SimpleW.
+2026-12-06T13:04:51.9Z,KavachAI.Sdk,0.4.0,KavachAI.Sdk,Official .NET SDK for the Kavach governed agent platform (preview).
+2026-12-06T13:10:20.39Z,oneAPI.LevelZero.NET,1.21.0,Chiretallyn,"Idiomatic, zero-overhead .NET bindings for Intel oneAPI Level Zero (API 1.21) low-level GPU/NPU compute interface. Resolves the system-installed Level Zero loader (ze_loader.dll / libze_loader.so.1) automatically with no bundled native binaries, and provides a Vortice-style managed API (IDisposable…"
+2026-12-06T13:17:06.117Z,OAuth.Endpoints,1.0.0,Aleksey N,OAuth 2.0 authorization server building blocks for ASP.NET Core minimal APIs.
