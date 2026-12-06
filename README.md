@@ -12,25 +12,28 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 15:20 UTC
+## Latest list — 2026-12-06 16:20 UTC
 
-New packages created between 2026-12-06 14:22 UTC and 2026-12-06 15:20 UTC.
+New packages created between 2026-12-06 15:20 UTC and 2026-12-06 16:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-06T15-20-00-219078Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-06T16-20-01-711035Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-06 14:42:37 | [Ryuji.CsvHandler](https://www.nuget.org/packages/Ryuji.CsvHandler) | 0.1.0 | Ryuji.CsvHandler | Package Description |
-| 2026-12-06 15:12:32 | [AdaskoTheBeAsT.YaraX.Native](https://www.nuget.org/packages/AdaskoTheBeAsT.YaraX.Native) | 1.25.0 | AdaskoTheBeAsT | Meta-package referencing all available per-RID AdaskoTheBeAsT.YaraX.Native.<rid… |
-| 2026-12-06 15:12:34 | [AdaskoTheBeAsT.YaraX.Native.linux-arm64](https://www.nuget.org/packages/AdaskoTheBeAsT.YaraX.Native.linux-arm64) | 1.25.0 | AdaskoTheBeAsT | Precompiled VirusTotal YARA-X C API native library (libyara_x_capi.so, BSD 3-Cl… |
-| 2026-12-06 15:12:36 | [AdaskoTheBeAsT.YaraX.Native.linux-musl-arm64](https://www.nuget.org/packages/AdaskoTheBeAsT.YaraX.Native.linux-musl-arm64) | 1.25.0 | AdaskoTheBeAsT | Precompiled VirusTotal YARA-X C API native library (libyara_x_capi.so, BSD 3-Cl… |
-| 2026-12-06 15:12:38 | [AdaskoTheBeAsT.YaraX.Native.linux-musl-x64](https://www.nuget.org/packages/AdaskoTheBeAsT.YaraX.Native.linux-musl-x64) | 1.25.0 | AdaskoTheBeAsT | Precompiled VirusTotal YARA-X C API native library (libyara_x_capi.so, BSD 3-Cl… |
-| 2026-12-06 15:12:40 | [AdaskoTheBeAsT.YaraX.Native.linux-x64](https://www.nuget.org/packages/AdaskoTheBeAsT.YaraX.Native.linux-x64) | 1.25.0 | AdaskoTheBeAsT | Precompiled VirusTotal YARA-X C API native library (libyara_x_capi.so, BSD 3-Cl… |
-| 2026-12-06 15:12:42 | [AdaskoTheBeAsT.YaraX.Native.osx-arm64](https://www.nuget.org/packages/AdaskoTheBeAsT.YaraX.Native.osx-arm64) | 1.25.0 | AdaskoTheBeAsT | Precompiled VirusTotal YARA-X C API native library (libyara_x_capi.dylib, BSD 3… |
-| 2026-12-06 15:12:44 | [AdaskoTheBeAsT.YaraX.Native.osx-x64](https://www.nuget.org/packages/AdaskoTheBeAsT.YaraX.Native.osx-x64) | 1.25.0 | AdaskoTheBeAsT | Precompiled VirusTotal YARA-X C API native library (libyara_x_capi.dylib, BSD 3… |
-| 2026-12-06 15:12:46 | [AdaskoTheBeAsT.YaraX.Native.win-arm64](https://www.nuget.org/packages/AdaskoTheBeAsT.YaraX.Native.win-arm64) | 1.25.0 | AdaskoTheBeAsT | Precompiled VirusTotal YARA-X C API native library (yara_x_capi.dll, BSD 3-Clau… |
-| 2026-12-06 15:12:48 | [AdaskoTheBeAsT.YaraX.Native.win-x64](https://www.nuget.org/packages/AdaskoTheBeAsT.YaraX.Native.win-x64) | 1.25.0 | AdaskoTheBeAsT | Precompiled VirusTotal YARA-X C API native library (yara_x_capi.dll, BSD 3-Clau… |
-| 2026-12-06 15:15:59 | [Karqen.Core.Security](https://www.nuget.org/packages/Karqen.Core.Security) | 1.0.0 | Karqen | Karqen.Core security: password hashing (PBKDF2-SHA512), opaque-token hashing, J… |
+| 2026-12-06 15:28:28 | [MeshTopologyToolkit.Blend](https://www.nuget.org/packages/MeshTopologyToolkit.Blend) | 0.0.101 | MeshTopologyToolkit contribut… | Reader of Blender (.blend) files for MeshTopologyToolkit. |
+| 2026-12-06 15:30:25 | [SQLite3.NativeAssets](https://www.nuget.org/packages/SQLite3.NativeAssets) | 3.54.1 | DexterWoo | Cross-platform native SQLite 3.54.1 binaries (e_sqlite3) for .NET, compatible w… |
+| 2026-12-06 15:39:46 | [Redu.Sandbox.Sdk](https://www.nuget.org/packages/Redu.Sandbox.Sdk) | 0.1.1 | REDU CLOUD LTD | A .NET client for the redu.cloud sandbox API: isolated machines started from a… |
+| 2026-12-06 15:40:40 | [AdaskoTheBeAsT.YaraX.Client.Grpc](https://www.nuget.org/packages/AdaskoTheBeAsT.YaraX.Client.Grpc) | 1.1.0 | AdaskoTheBeAsT | Typed gRPC client for AdaskoTheBeAsT.YaraX.WebApi with client-streaming scans,… |
+| 2026-12-06 15:40:45 | [AdaskoTheBeAsT.YaraX.Interop.Core](https://www.nuget.org/packages/AdaskoTheBeAsT.YaraX.Interop.Core) | 1.1.0 | AdaskoTheBeAsT | Managed .NET native interop wrapper (MIT, without bundled native binaries) for… |
+| 2026-12-06 15:40:48 | [AdaskoTheBeAsT.YaraX.Storage.Abstractions](https://www.nuget.org/packages/AdaskoTheBeAsT.YaraX.Storage.Abstractions) | 1.1.0 | AdaskoTheBeAsT | Cloud-agnostic payload store abstractions, server-allowlisted store resolution,… |
+| 2026-12-06 15:40:50 | [AdaskoTheBeAsT.YaraX.Storage.Aws](https://www.nuget.org/packages/AdaskoTheBeAsT.YaraX.Storage.Aws) | 1.1.0 | AdaskoTheBeAsT | Amazon S3 payload store, Amazon SQS scan job source, S3 Event Notification adap… |
+| 2026-12-06 15:40:51 | [AdaskoTheBeAsT.YaraX.Storage.Azure](https://www.nuget.org/packages/AdaskoTheBeAsT.YaraX.Storage.Azure) | 1.1.0 | AdaskoTheBeAsT | Azure Blob Storage payload store, Service Bus and Storage Queue scan job source… |
+| 2026-12-06 15:40:53 | [AdaskoTheBeAsT.YaraX.Storage.FileSystem](https://www.nuget.org/packages/AdaskoTheBeAsT.YaraX.Storage.FileSystem) | 1.1.0 | AdaskoTheBeAsT | Mounted local and network filesystem payload store for AdaskoTheBeAsT.YaraX wit… |
+| 2026-12-06 15:40:54 | [AdaskoTheBeAsT.YaraX.Storage.GoogleCloud](https://www.nuget.org/packages/AdaskoTheBeAsT.YaraX.Storage.GoogleCloud) | 1.1.0 | AdaskoTheBeAsT | Google Cloud Storage payload store, Cloud Pub/Sub scan job source, GCS OBJECT_F… |
+| 2026-12-06 15:40:56 | [AdaskoTheBeAsT.YaraX.Verdict.Webhook](https://www.nuget.org/packages/AdaskoTheBeAsT.YaraX.Verdict.Webhook) | 1.1.0 | AdaskoTheBeAsT | Optional server-allowlisted HTTPS webhook verdict sink with SSRF IP validation,… |
+| 2026-12-06 15:46:34 | [Ruth.JYC.WebShell.Razor](https://www.nuget.org/packages/Ruth.JYC.WebShell.Razor) | 2026.12.6 | ruthlessafei | Ruth 管理端 Web 模板壳：布局、认证、深浅主题、通用页，可被任意 Blazor Server 宿主引用。 |
+| 2026-12-06 15:57:14 | [ImgCs.Imaging](https://www.nuget.org/packages/ImgCs.Imaging) | 0.1.0 | SuperLee | ImgCs 的图像处理层：像素布局、重采样、滤镜、几何变换与量化。 |
+| 2026-12-06 16:02:42 | [CsvToParquet](https://www.nuget.org/packages/CsvToParquet) | 0.1.0 | MaxRecursion | Converts CSV and JSON to ZSTD-compressed Parquet with native C and Rust engines… |
 
 ## Data source
 
