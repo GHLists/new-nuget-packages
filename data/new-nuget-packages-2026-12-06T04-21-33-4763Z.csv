@@ -1,0 +1,16 @@
+created_at,package,version,authors,description
+2026-12-06T03:25:53.777Z,ZhileTime.Hope.AI.SemanticKernel,13.2.0,ZhileTime,HOPE modular application framework package: ZhileTime.Hope.AI.SemanticKernel.
+2026-12-06T03:27:02.35Z,ManagedILInterpreter,0.1.0,YingFengTingYu,Pure managed IL interpreter for .NET and NativeAOT hosts.
+2026-12-06T03:28:39.11Z,Cronlyn.Scripts,0.3.0,Atypical Consulting,"Cronlyn script jobs: run a Python script as a job, one supervised process per execution, with the payload on standard input, output in the execution logs, the exit code as the outcome and a run report."
+2026-12-06T03:30:02.337Z,BFC.Sprig,0.1.0-dev1,Bruno Cruz,"Runtime for sprig protocols: request/reply and pub/sub over ZeroMQ, with servers and clients generated from YAML specs. Usable without Bonsai; operators are in Bonsai.Sprig."
+2026-12-06T03:30:05.563Z,BFC.Bonsai.Sprig,0.1.0-dev1,Bruno Cruz,"Bonsai operators for sprig protocols: Parse, Reply, Request, Publish, Raise. Per-protocol operators are generated from the protocol's YAML spec."
+2026-12-06T04:00:13.683Z,ZhileTime.Hope.Http.FluentValidation,13.2.0,ZhileTime,HOPE modular application framework package: ZhileTime.Hope.Http.FluentValidation.
+2026-12-06T04:00:26.05Z,ZhileTime.Hope.LuckyPenny.AutoMapper,13.2.0,ZhileTime,HOPE modular application framework package: ZhileTime.Hope.LuckyPenny.AutoMapper.
+2026-12-06T04:02:29.813Z,Oxbow.Abstractions,1.0.0,rkingon,"Oxbow's contracts without Npgsql or the runtime: job args, workers, IOxbowClient and the read models, for domain and application projects."
+2026-12-06T04:02:37.803Z,Oxbow.Cli,1.0.0,rkingon,"The oxbow command: print Oxbow's schema SQL and grants, or apply the schema to a database."
+2026-12-06T04:02:41.293Z,Oxbow.Testing,1.0.0,rkingon,"Test helpers for Oxbow: assert jobs were inserted, and run workers inline without a database."
+2026-12-06T04:02:44.17Z,Oxbow.EntityFrameworkCore,1.0.0,rkingon,"Entity Framework Core integration for Oxbow: insert jobs in a DbContext's transaction, and add Oxbow's schema to your EF migrations."
+2026-12-06T04:02:47.24Z,Oxbow.DataProtection,1.0.0,rkingon,"Encrypts Oxbow job args at rest with ASP.NET Core Data Protection, with keyed unique-key hashes."
+2026-12-06T04:02:51.033Z,Oxbow,1.0.0,rkingon,"A durable, Postgres-backed job queue for .NET, modeled on River. Transactional enqueue, retries with backoff, unique jobs, scheduled jobs, cancellation, leader-elected maintenance."
+2026-12-06T04:06:13.523Z,WeblitzPdf,2.0.0,SSRS2,"Weblitz, by SSRS2: HTML, CSS and JavaScript to PDF from a .NET library, printed as Chrome prints them: no browser to install or drive. Flexbox, grid, paged media (@page, margin boxes, page breaks), web fonts, SVG, and the page's scripts (React, Chart.js...) run once before printing. The same page a…"
+2026-12-06T04:06:15.32Z,WeblitzPdf.AspNetCore,2.0.0,SSRS2,"Return a page rendered by WeblitzPdf (PDF, picture, Word, Excel, PowerPoint) from an ASP.NET Core minimal API endpoint or an MVC action."
