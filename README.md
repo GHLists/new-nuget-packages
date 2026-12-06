@@ -12,31 +12,29 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 21:20 UTC
+## Latest list — 2026-12-06 22:21 UTC
 
-New packages created between 2026-12-06 20:19 UTC and 2026-12-06 21:20 UTC.
+New packages created between 2026-12-06 21:20 UTC and 2026-12-06 22:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-06T21-20-18-772522Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-06T22-21-17-553754Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-06 20:20:28 | [Umbraco.Community.Dictionary.ImportExport](https://www.nuget.org/packages/Umbraco.Community.Dictionary.ImportExport) | 18.0.0 | Justin Neville | Adds a dashboard to the Umbraco Translation section to export every dictionary… |
-| 2026-12-06 20:22:10 | [SptDataDiff.Cli](https://www.nuget.org/packages/SptDataDiff.Cli) | 0.2.1 | TerribleTurtle | Global .NET 10 CLI tool for Single Player Tarkov (SPT / Escape from Tarkov) to… |
-| 2026-12-06 20:50:59 | [DemaConsulting.PartOfSpeech](https://www.nuget.org/packages/DemaConsulting.PartOfSpeech) | 0.1.0 | DEMA Consulting | Pure .NET part-of-speech (Universal POS) tagger from DEMA Consulting: tokenizer… |
-| 2026-12-06 20:54:03 | [idunno.AtProto.AspNet.Spaces](https://www.nuget.org/packages/idunno.AtProto.AspNet.Spaces) | 9.0.0 | Barry Dorrans | ASP.NET Core hosting helpers for AT Protocol Spaces. |
-| 2026-12-06 20:54:08 | [idunno.Bluesky.AspNet.Labeler](https://www.nuget.org/packages/idunno.Bluesky.AspNet.Labeler) | 9.0.0 | Barry Dorrans | ASP.NET Core hosting for AT Protocol label distribution, subscriptions and opti… |
-| 2026-12-06 20:54:09 | [idunno.Bluesky.AspNet.Labeler.UI](https://www.nuget.org/packages/idunno.Bluesky.AspNet.Labeler.UI) | 9.0.0 | Barry Dorrans | Optional Xenon Razor Pages administration UI for standalone AT Protocol labeler… |
-| 2026-12-06 20:54:11 | [idunno.Bluesky.Labeler](https://www.nuget.org/packages/idunno.Bluesky.Labeler) | 9.0.0 | Barry Dorrans | Core issuance, signing, administration and storage contracts for standalone AT… |
-| 2026-12-06 20:54:12 | [idunno.Bluesky.Labeler.Agent](https://www.nuget.org/packages/idunno.Bluesky.Labeler.Agent) | 9.0.0 | Barry Dorrans | Remote labeler client for AT Protocol bots. |
-| 2026-12-06 20:54:13 | [idunno.Bluesky.Labeler.MySQL](https://www.nuget.org/packages/idunno.Bluesky.Labeler.MySQL) | 9.0.0 | Barry Dorrans | MySQL persistence for standalone AT Protocol labelers. |
-| 2026-12-06 20:54:13 | [idunno.Bluesky.Labeler.PostgreSQL](https://www.nuget.org/packages/idunno.Bluesky.Labeler.PostgreSQL) | 9.0.0 | Barry Dorrans | PostgreSQL persistence for standalone AT Protocol labelers. |
-| 2026-12-06 20:54:14 | [idunno.Bluesky.Labeler.SQLite](https://www.nuget.org/packages/idunno.Bluesky.Labeler.SQLite) | 9.0.0 | Barry Dorrans | SQLite persistence for standalone AT Protocol labelers. |
-| 2026-12-06 20:55:45 | [Eyeron.Dotnet](https://www.nuget.org/packages/Eyeron.Dotnet) | 0.0.2 | Julius de Blaaij | Package Description |
-| 2026-12-06 20:56:27 | [FS.AspNetCore.ResponseWrapper.FluentValidation](https://www.nuget.org/packages/FS.AspNetCore.ResponseWrapper.FluentValidation) | 11.0.0 | Furkan SARIKAYA | FluentValidation integration for FS.AspNetCore.ResponseWrapper. options.MapFlue… |
-| 2026-12-06 20:56:29 | [FS.AspNetCore.ResponseWrapper.OpenApi](https://www.nuget.org/packages/FS.AspNetCore.ResponseWrapper.OpenApi) | 11.0.0 | Furkan SARIKAYA | Microsoft.AspNetCore.OpenApi integration for FS.AspNetCore.ResponseWrapper. Ope… |
-| 2026-12-06 21:01:58 | [Skywithin.Guppi](https://www.nuget.org/packages/Skywithin.Guppi) | 0.1.0 | Max Vagner | Claude Code skills that help you understand code, installed into a repository l… |
-| 2026-12-06 21:06:15 | [NetJs.AngleSharp](https://www.nuget.org/packages/NetJs.AngleSharp) | 1.10.5 | AngleSharp | AngleSharp is the ultimate angle brackets parser library. It parses HTML5, CSS3… |
-| 2026-12-06 21:12:44 | [SpotDowntime.Mcp](https://www.nuget.org/packages/SpotDowntime.Mcp) | 0.1.0 | Spot Downtime | See how your MCP server's tools behave for real users: calls, error rate and la… |
+| 2026-12-06 21:25:03 | [Umbraco.Community.Merchello.AI](https://www.nuget.org/packages/Umbraco.Community.Merchello.AI) | 3.0.0 | Lee Messenger | Native Umbraco.AI integration for Merchello ecommerce on Umbraco v17+. Provides… |
+| 2026-12-06 21:25:11 | [ProjectKiid.Mcp.Core](https://www.nuget.org/packages/ProjectKiid.Mcp.Core) | 1.1.2 | ProjectKiid | ProjectKiid MCP runtime core: domain primitives, deterministic intent/risk poli… |
+| 2026-12-06 21:25:13 | [ProjectKiid.Mcp.Hosting](https://www.nuget.org/packages/ProjectKiid.Mcp.Hosting) | 1.1.2 | ProjectKiid | ProjectKiid MCP hosting: the MCP tool base, built-in tools (time, intent, catal… |
+| 2026-12-06 21:25:15 | [ProjectKiid.Mcp.Infrastructure](https://www.nuget.org/packages/ProjectKiid.Mcp.Infrastructure) | 1.1.2 | ProjectKiid | ProjectKiid MCP infrastructure: PostgreSQL audit store (EF Core + Npgsql) and t… |
+| 2026-12-06 21:25:17 | [ProjectKiid.Mcp.Runtime](https://www.nuget.org/packages/ProjectKiid.Mcp.Runtime) | 1.1.2 | ProjectKiid | ProjectKiid MCP runtime: the audited tool dispatcher, deterministic intent clas… |
+| 2026-12-06 21:34:06 | [ProjectKiid.McpForge](https://www.nuget.org/packages/ProjectKiid.McpForge) | 1.0.0 | ProjectKiid | Turns any OpenAPI document into a production-ready ASP.NET Core MCP server (Cle… |
+| 2026-12-06 21:41:40 | [NetJs.DynamicExpresso.Core](https://www.nuget.org/packages/NetJs.DynamicExpresso.Core) | 0.0.1 | Davide Icardi | C# expression interpreter/evaluator |
+| 2026-12-06 21:41:47 | [NetJs.ReverseMarkdown](https://www.nuget.org/packages/NetJs.ReverseMarkdown) | 6.2.1 | Babu Annamalai | ReverseMarkdown is a Html to Markdown converter library in c# |
+| 2026-12-06 21:42:31 | [ParakeetRuntime.Net.Testing](https://www.nuget.org/packages/ParakeetRuntime.Net.Testing) | 0.6.0 | Krzysztof Kołodziejczak | Fakes of ParakeetRuntime.Net's speech model, speech engine and microphone, for… |
+| 2026-12-06 21:42:37 | [Kebechet.Maui.CredentialManager](https://www.nuget.org/packages/Kebechet.Maui.CredentialManager) | 1.0.0 | Kebechet | Cross-platform .NET MAUI library for unified credential management on Android a… |
+| 2026-12-06 21:49:59 | [Cyberzone.Mirea.Schedule.Contracts](https://www.nuget.org/packages/Cyberzone.Mirea.Schedule.Contracts) | 1.0.0 | saph1s | gRPC contracts and clients for Cyberzone MIREA Schedule. |
+| 2026-12-06 21:56:00 | [CorrectHooks](https://www.nuget.org/packages/CorrectHooks) | 0.3.0 | Phillip Diffley | Asymmetric signing, verification, and key management for webhooks |
+| 2026-12-06 22:00:06 | [NetJs.HtmlAgilityPack](https://www.nuget.org/packages/NetJs.HtmlAgilityPack) | 1.13.1 | ZZZ Projects Inc. | Package Description |
+| 2026-12-06 22:04:38 | [Abstractions.Integrations.Domeneshop.Cli](https://www.nuget.org/packages/Abstractions.Integrations.Domeneshop.Cli) | 2.0.0 | Abstractions AS | A .NET tool for the DNS of domene.shop: lists the domains and records of an acc… |
+| 2026-12-06 22:09:35 | [TypeAccessorLib](https://www.nuget.org/packages/TypeAccessorLib) | 1.0.0 | kthe | Cached runtime access to public properties and fields. |
 
 ## Data source
 

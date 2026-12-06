@@ -1,0 +1,16 @@
+created_at,package,version,authors,description
+2026-12-06T21:25:03.277Z,Umbraco.Community.Merchello.AI,3.0.0,Lee Messenger,"Native Umbraco.AI integration for Merchello ecommerce on Umbraco v17+. Provides backend entity adapters, permission-gated read-only commerce tools, tool scopes, and a Merchello commerce knowledge set for Prompts and Copilot."
+2026-12-06T21:25:11.183Z,ProjectKiid.Mcp.Core,1.1.2,ProjectKiid,"ProjectKiid MCP runtime core: domain primitives, deterministic intent/risk policy, audit model and tool definitions. API-agnostic; no dependencies."
+2026-12-06T21:25:13.497Z,ProjectKiid.Mcp.Hosting,1.1.2,ProjectKiid,"ProjectKiid MCP hosting: the MCP tool base, built-in tools (time, intent, catalog), REST + SSE endpoints and the AddKiidMcp composition root."
+2026-12-06T21:25:15.587Z,ProjectKiid.Mcp.Infrastructure,1.1.2,ProjectKiid,ProjectKiid MCP infrastructure: PostgreSQL audit store (EF Core + Npgsql) and the upstream HTTP client with a pluggable IUpstreamAuthenticator for per-API auth.
+2026-12-06T21:25:17.973Z,ProjectKiid.Mcp.Runtime,1.1.2,ProjectKiid,"ProjectKiid MCP runtime: the audited tool dispatcher, deterministic intent classifier, response narrator, current-time resolver and dispatch contracts."
+2026-12-06T21:34:06.587Z,ProjectKiid.McpForge,1.0.0,ProjectKiid,"Turns any OpenAPI document into a production-ready ASP.NET Core MCP server (Clean Architecture, DDD, PostgreSQL, REST + SSE, intent classification, narration, auditing)."
+2026-12-06T21:41:40.117Z,NetJs.DynamicExpresso.Core,0.0.1,Davide Icardi,C# expression interpreter/evaluator
+2026-12-06T21:41:47.037Z,NetJs.ReverseMarkdown,6.2.1,Babu Annamalai,ReverseMarkdown is a Html to Markdown converter library in c#
+2026-12-06T21:42:31.74Z,ParakeetRuntime.Net.Testing,0.6.0,Krzysztof Kołodziejczak,"Fakes of ParakeetRuntime.Net's speech model, speech engine and microphone, for testing apps that transcribe speech without loading the model or recording sound."
+2026-12-06T21:42:37.693Z,Kebechet.Maui.CredentialManager,1.0.0,Kebechet,Cross-platform .NET MAUI library for unified credential management on Android and iOS
+2026-12-06T21:49:59.933Z,Cyberzone.Mirea.Schedule.Contracts,1.0.0,saph1s,gRPC contracts and clients for Cyberzone MIREA Schedule.
+2026-12-06T21:56:00.557Z,CorrectHooks,0.3.0,Phillip Diffley,"Asymmetric signing, verification, and key management for webhooks"
+2026-12-06T22:00:06.84Z,NetJs.HtmlAgilityPack,1.13.1,ZZZ Projects Inc.,Package Description
+2026-12-06T22:04:38.133Z,Abstractions.Integrations.Domeneshop.Cli,2.0.0,Abstractions AS,"A .NET tool for the DNS of domene.shop: lists the domains and records of an account, sets and deletes records, and points host names at an IP address with dynamic DNS"
+2026-12-06T22:09:35.727Z,TypeAccessorLib,1.0.0,kthe,Cached runtime access to public properties and fields.
