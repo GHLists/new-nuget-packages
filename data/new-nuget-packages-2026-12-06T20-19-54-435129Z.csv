@@ -1,0 +1,10 @@
+created_at,package,version,authors,description
+2026-12-06T19:31:23.127Z,JMI.DotNet11.REST.API.DB.Aspire.Template.CSharp,11.0.2862,Jon Mikel Inza,"Accelerate the creation of .NET 11 REST API projects (business oriented, including Aspire) with minimal dependencies and a solution containing settings for DI/IoC, API versioning, automatic OpenAPI/Swagger documentation, separated layers, preconfigured mapping settings, preconfigured log settings,…"
+2026-12-06T19:34:59.837Z,Arch.Extended.Inspector,3.0.0,genaray,"World analysis, memory diagnostics, tracing and metrics for Arch ECS."
+2026-12-06T19:38:27.08Z,Arch.Extended.Inspector.Systems,3.0.0,genaray,"System profiling, performance budgets and inspector sessions for Arch ECS."
+2026-12-06T19:41:13.393Z,Arch.Extended.Inspector.Web,3.0.0,genaray,An embedded web dashboard for the Arch ECS inspector.
+2026-12-06T19:44:07.96Z,Gathlan.Sdk,0.1.0,Gathlan,Server-side .NET client for Gathlan's execution API.
+2026-12-06T19:52:09.15Z,Phydelta.Ph4Blazor.Integrations.Diagrams,1.1.0,Phydelta LTD,"Optional Ph4Blazor integration with Mermaid: MermaidDiagram component that renders flowcharts, sequence, class, state, ER, Gantt and other diagrams from text, styled by the theme (light/dark), with node clicks, syntax errors, SVG/PNG export and a strict CSP without nonces."
+2026-12-06T19:52:42.117Z,FetMel.ComplexMathLib,1.0.0,Timur Fetullaev,Library for complex number operations
+2026-12-06T19:58:03.07Z,RA.Utilities.Yarp.Entities,10.0.0,Redon Alla,"Provides a strongly typed Entity Framework Core model for storing YARP (Yet Another Reverse Proxy) configuration in a database. Includes route, match, transform, and metadata entities; cluster, destination, session affinity, health check, HTTP client, web proxy, and forwarder request entities; matc…"
+2026-12-06T20:04:54.757Z,Soenneker.Html.Sanitizer,11.0.1,Jake Soenneker,Allowlist-based HTML sanitization for authored content.
