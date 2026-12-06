@@ -12,31 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 08:21 UTC
+## Latest list — 2026-12-06 09:20 UTC
 
-New packages created between 2026-12-06 07:21 UTC and 2026-12-06 08:21 UTC.
+New packages created between 2026-12-06 08:21 UTC and 2026-12-06 09:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-06T08-21-14-290381Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-06T09-20-49-443469Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-06 07:41:08 | [ImmutableLedger.Cli](https://www.nuget.org/packages/ImmutableLedger.Cli) | 0.7.0 | Sentivium Team | Standalone offline auditor CLI for verifying ImmutableLedger v1 SHA-256 hash ch… |
-| 2026-12-06 07:41:18 | [TatsuyaMukai.ClosedSwitch](https://www.nuget.org/packages/TatsuyaMukai.ClosedSwitch) | 0.1.0 | Tatsuya Mukai | Exhaustiveness checking for switch expressions over closed class hierarchies an… |
-| 2026-12-06 07:41:44 | [HyperPresentation.App](https://www.nuget.org/packages/HyperPresentation.App) | 1.0.0 | Glenn Watson and Contributors | Runs a HyperPresentation element tree or JSON layout as a native app window on… |
-| 2026-12-06 07:41:46 | [HyperPresentation.Controls](https://www.nuget.org/packages/HyperPresentation.Controls) | 1.0.0 | Glenn Watson and Contributors | Toolkit-free controls for HyperPresentation in the KDE Breeze style: colour sch… |
-| 2026-12-06 07:41:48 | [HyperPresentation.Core](https://www.nuget.org/packages/HyperPresentation.Core) | 1.0.0 | Glenn Watson and Contributors | HyperPresentation primitives shared by every layer: the accessibility tree, BGR… |
-| 2026-12-06 07:41:50 | [HyperPresentation.Platform.Linux](https://www.nuget.org/packages/HyperPresentation.Platform.Linux) | 1.0.0 | Glenn Watson and Contributors | HyperPresentation platform layer for Linux: native Wayland and X11 windows draw… |
-| 2026-12-06 07:41:52 | [HyperPresentation.Platform.MacOS](https://www.nuget.org/packages/HyperPresentation.Platform.MacOS) | 1.0.0 | Glenn Watson and Contributors | HyperPresentation platform layer for macOS: a native Cocoa window drawn through… |
-| 2026-12-06 07:41:54 | [HyperPresentation.Platform.Windows](https://www.nuget.org/packages/HyperPresentation.Platform.Windows) | 1.0.0 | Glenn Watson and Contributors | HyperPresentation platform layer for Windows: a native Win32 window drawn throu… |
-| 2026-12-06 07:41:56 | [HyperPresentation.Rendering.Cpu](https://www.nuget.org/packages/HyperPresentation.Rendering.Cpu) | 1.0.0 | Glenn Watson and Contributors | Managed CPU render backend for the HyperPresentation platform layers: BGRA tile… |
-| 2026-12-06 07:41:58 | [HyperPresentation.Rendering.Direct3D](https://www.nuget.org/packages/HyperPresentation.Rendering.Direct3D) | 1.0.0 | Glenn Watson and Contributors | Direct3D 11 render backend for the HyperPresentation Windows platform layer: ti… |
-| 2026-12-06 07:42:00 | [HyperPresentation.Rendering.Direct3D12](https://www.nuget.org/packages/HyperPresentation.Rendering.Direct3D12) | 1.0.0 | Glenn Watson and Contributors | Direct3D 12 render backend for the HyperPresentation Windows platform layer: ti… |
-| 2026-12-06 07:42:02 | [HyperPresentation.Rendering.Metal](https://www.nuget.org/packages/HyperPresentation.Rendering.Metal) | 1.0.0 | Glenn Watson and Contributors | Metal render backend for the HyperPresentation macOS platform layer: tiles are… |
-| 2026-12-06 07:42:04 | [HyperPresentation.Rendering.Vulkan](https://www.nuget.org/packages/HyperPresentation.Rendering.Vulkan) | 1.0.0 | Glenn Watson and Contributors | Vulkan render backend for the HyperPresentation platform layers: tiles are uplo… |
-| 2026-12-06 07:42:06 | [HyperPresentation.Text](https://www.nuget.org/packages/HyperPresentation.Text) | 1.0.0 | Glenn Watson and Contributors | Text for HyperPresentation with no native font library: reads TrueType and Open… |
-| 2026-12-06 07:42:08 | [HyperPresentation.Windowing](https://www.nuget.org/packages/HyperPresentation.Windowing) | 1.0.0 | Glenn Watson and Contributors | Toolkit-free windowing, render backend and accessibility contracts shared by th… |
-| 2026-12-06 07:42:28 | [ReverseMarkdown.Readability](https://www.nuget.org/packages/ReverseMarkdown.Readability) | 0.1.0 | Babu Annamalai | Reader-mode main-content extraction for .NET: get the article from any web page… |
-| 2026-12-06 07:45:34 | [SsoSession.AspNet](https://www.nuget.org/packages/SsoSession.AspNet) | 1.0.0 | Ahmed Sayed Hussein Moustafa | Single sign-on session for ASP.NET (.NET Framework 4.6.2+, MVC 5 or Web Forms)… |
+| 2026-12-06 08:39:13 | [MazeFile.MF2](https://www.nuget.org/packages/MazeFile.MF2) | 2.0.1 | MobtaSF | Authenticated MF2 V2 file and text encryption for Unity game data and lightweig… |
+| 2026-12-06 08:44:27 | [Mailcatchr.Sdk](https://www.nuget.org/packages/Mailcatchr.Sdk) | 1.0.0 | mailcatchr | Official .NET client for the mailcatchr v1 API. |
+| 2026-12-06 09:05:10 | [LingFan.Media.Maui](https://www.nuget.org/packages/LingFan.Media.Maui) | 0.2.1 | MoFeng-02 | Package Description |
+| 2026-12-06 09:07:54 | [AutoSerial](https://www.nuget.org/packages/AutoSerial) | 0.2.2 | ramasuke | C++20 serialization. Mark a type with AUTO_SERIAL and auto_serial_gen lists its… |
+| 2026-12-06 09:10:56 | [Cratis.Showrunner.Stagedoor](https://www.nuget.org/packages/Cratis.Showrunner.Stagedoor) | 3.1.0 | Cratis | Stagedoor, the trust authority of everything Cratis Direct operates: enrollment… |
 
 ## Data source
 

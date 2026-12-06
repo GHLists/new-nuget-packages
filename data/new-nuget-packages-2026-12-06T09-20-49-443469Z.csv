@@ -1,0 +1,6 @@
+created_at,package,version,authors,description
+2026-12-06T08:39:13.253Z,MazeFile.MF2,2.0.1,MobtaSF,"Authenticated MF2 V2 file and text encryption for Unity game data and lightweight application content. Managed C# implementation of XChaCha20, HKDF-SHA-256, HMAC-SHA-256 Encrypt-then-MAC, and the reversible MazeWeave layer. Supports net8.0 and netstandard2.1 with no native or third-party package de…"
+2026-12-06T08:44:27.983Z,Mailcatchr.Sdk,1.0.0,mailcatchr,Official .NET client for the mailcatchr v1 API.
+2026-12-06T09:05:10.513Z,LingFan.Media.Maui,0.2.1,MoFeng-02,Package Description
+2026-12-06T09:07:54.69Z,AutoSerial,0.2.2,ramasuke,C++20 serialization. Mark a type with AUTO_SERIAL and auto_serial_gen lists its members before each build.
+2026-12-06T09:10:56.677Z,Cratis.Showrunner.Stagedoor,3.1.0,Cratis,"Stagedoor, the trust authority of everything Cratis Direct operates: enrollment codes, short-lived environment identities, renewal, revocation and the verification of a presented certificate. It knows nothing about Chronicle."
