@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2026-12-06T05:36:37.127Z,Loyaltte,0.1.1,Loyaltte,"The Loyaltte server SDK for .NET: record bills and returns, look customers up, send events, sign customers in for your mobile app and verify webhooks."
+2026-12-06T05:37:59.85Z,BlueRaiz.Integrati.Client.EntityFrameworkCore,0.5.2,BlueRaiz,Transactional outbox for Integrati: messages saved with your EF Core changes are published reliably afterwards.
+2026-12-06T05:38:01.537Z,BlueRaiz.Integrati.Client,0.5.2,BlueRaiz,"Client for the Integrati hub: publish events, send and answer commands, read inboxes, verify webhooks and gateway assertions."
+2026-12-06T05:38:04.257Z,BlueRaiz.Integrati.Client.AspNetCore,0.5.2,BlueRaiz,"Describe an ASP.NET Core app to Integrati from its code: the manifest is built from attributes and endpoints, sent at start-up, and the app's secrets are fetched for webhook and gateway checks."
+2026-12-06T05:39:22.413Z,Webority.Social.Notices,0.40.0,Webority Technologies,Sends Webority.Social alerts and draft review requests as Webority.Notices staff notices: one registration call replaces a product's own alert and review notifiers. A host without staff notices does not install it.
+2026-12-06T05:54:02.02Z,Serilog.Sinks.Lookout,0.1.0,fantakim,A Serilog sink that writes events to Lookout over HTTP/HTTPS.
+2026-12-06T05:59:11.837Z,Gtk4.WinUI,1.0.0.26340,"Microsoft, Piero Viano","Meta-package: add one PackageReference to run an existing WinUI 3 app on GTK 4 without editing controls, XAML, usings or namespaces. The package rewrites the consumer .csproj and pulls in the Gtk4.WinUI compatibility layer."
+2026-12-06T05:59:41.8Z,Gtk4.WinUI.Foundation,1.0.0.26340,"Microsoft, Piero Viano",Package Description
+2026-12-06T06:00:57.93Z,Gtk4.WinUI.Xaml,1.0.0.26340,"Microsoft, Piero Viano",Package Description
+2026-12-06T06:06:05.93Z,Webority.Outbox.Admin,0.20.0,Webority Technologies,"Admin endpoints for stuck outbox messages: the stuck count by queue, the stuck messages of a queue, one message, requeue and cancel with a reason, for a product's React admin."
