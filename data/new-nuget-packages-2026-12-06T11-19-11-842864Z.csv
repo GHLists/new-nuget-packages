@@ -1,0 +1,23 @@
+created_at,package,version,authors,description
+2026-12-06T10:23:24.3Z,AventusSharp.Data.Sqlite,0.0.30,Cobwebsite,SQLite provider for the portable AventusSharp data engine.
+2026-12-06T10:33:17.31Z,JMI.DotNet11.AF.Isolated.SchemaValidator.IoT.StructuredOutputs.ServiceBus.Template.CSharp,11.0.2831,Jon Mikel Inza,Accelerate the creation of an Azure Function validating the schema (JSON) of the received messages and structure the output at storage level.
+2026-12-06T10:38:09.753Z,AIKernel.Contracts.PackageManagement,0.4.0,Takuya Sogawa,"Defines product catalogs, dependency resolution, shared package storage and VFS mount operations."
+2026-12-06T10:38:14.963Z,AIKernel.Contracts.SceneControl,0.4.0,Takuya Sogawa,"Defines reusable asset discovery, renderer observations and scene capability operations."
+2026-12-06T10:38:35.243Z,AIKernel.Providers.PackageSources,0.4.0,Takuya Sogawa,HTTPS product catalogs and manifest-pinned NuGet packages and Python wheels.
+2026-12-06T10:38:45.423Z,FastDataGrid,0.2.0,FastDataGrid contributors,Viewport-rendered WPF data grid.
+2026-12-06T10:38:51.89Z,AIKernel.Contracts.CapabilityLifecycle,0.4.0,Takuya Sogawa,"Registers, verifies and activates mounted capability artifacts."
+2026-12-06T10:39:33.47Z,AIKernel.Core.CapabilityLifecycle,0.4.0,Takuya Sogawa,Host-controlled lifecycle and invocation for verified mounted managed capabilities.
+2026-12-06T10:40:36.76Z,AIKernel.Core.PackageManagement,0.4.0,Takuya Sogawa,"Verified package installation, shared content cache and read-only package mounts."
+2026-12-06T10:43:00.72Z,JMI.DotNet11.AzureStorage.REST.API.Template.CSharp,11.0.2834,Jon Mikel Inza,"Accelerate the creation of business .NET 11 Azure Storage REST API projects with minimal dependencies and a solution containing settings for DI/IoC, API versioning, automatic OpenAPI/Swagger documentation, separated layers, preconfigured mapping settings, preconfigured log settings, etc."
+2026-12-06T10:44:35.463Z,ChipSharp.Hardware,0.1.0,Ahmed Seada,"What a ChipSharp program references to use the chip: pins, delays, timers and interrupts, serial ports, I2C, SPI, analog inputs, PWM and bit streams."
+2026-12-06T10:44:38.113Z,ChipSharp.Components,0.1.0,Ahmed Seada,"Drivers in plain C# for the parts a ChipSharp program connects to a chip: LCDs and other displays, sensors, clocks, flash memory and SD cards, motors, WS2812 LEDs and more."
+2026-12-06T10:44:43.25Z,ChipSharp,0.1.0,Ahmed Seada,"The chipsharp command: compiles a C# program ahead of time into native code for a microcontroller (Arduino, Raspberry Pi Pico, ESP32, STM32 and more) and flashes it onto the board."
+2026-12-06T10:46:16.183Z,JMI.DotNet11.GRPC.API.Template.CSharp,11.0.2829,Jon Mikel Inza,Accelerate the creation of .NET 11 gRPC API projects with minimal dependencies.
+2026-12-06T10:54:26.19Z,NTon.FEC.RaptorQ,1.0.0,DotNetTon,A .NET implementation of RaptorQ forward error correction (FEC) as specified by RFC 6330.
+2026-12-06T11:06:12.607Z,Kendez.NikSms.Connector,1.0.0,Kendez Team,"Zero-code Transactional Outbox SMS Gateway for NikSms WebService (SQL Server, PostgreSQL, MySQL, Oracle, SQLite) with embedded offline web admin panel."
+2026-12-06T11:09:58.307Z,JMI.DotNet11.REST.API.DB.Template.CSharp,11.0.2835,Jon Mikel Inza,"Accelerate the creation of .NET 11 REST API projects (business oriented) with minimal dependencies and a solution containing settings for DI/IoC, API versioning, automatic OpenAPI/Swagger documentation, separated layers, preconfigured mapping settings, preconfigured log settings, etc. This specific…"
+2026-12-06T11:10:46.437Z,Stilo.Calc.Engine,1.1.0,Francesco Paolo Passaro,"Stilo Calc Engine - Pure C# spreadsheet calculation engine with 500+ Excel-compatible functions, dependency graph recalc, and dynamic array support."
+2026-12-06T11:10:48.713Z,Stilo.Presentation.Engine,1.1.0,Francesco Paolo Passaro,"Stilo Presentation Engine - Pure C# presentation model with PPTX import/export, themes, shapes, tables, charts, animations and slide show support."
+2026-12-06T11:10:55.757Z,Stilo.Calc,1.1.0,Francesco Paolo Passaro,"Stilo Calc - Blazor spreadsheet component with formula engine, virtualized grid, formula bar, and XLSX import/export."
+2026-12-06T11:10:58.17Z,Stilo.Presentation,1.1.0,Francesco Paolo Passaro,"Stilo Presentation - Blazor slide editor with PPTX import/export, slide canvas, thumbnails, properties panel, undo/redo and slideshow."
+2026-12-06T11:11:00.51Z,Stilo.Pdf,1.0.0,Francesco Paolo Passaro,"Stilo Pdf - Blazor PDF workbench: read, search, organize pages, merge, split, annotate and edit document properties."
