@@ -1,0 +1,10 @@
+created_at,package,version,authors,description
+2026-12-07T12:28:52.7Z,iMDsoft.API.SDK,1.0.1,iMDsoft,".NET client SDK for the iMDsoft MetaVision Customization and Clinical APIs. Provides Hawk, Bearer, Basic and Windows authentication, static action classes per API area (patients, signals, orders, doses, tasks/processes, customization, mappings, diagnostics) and FHIR R4 resources (Patient, Medicatio…"
+2026-12-07T12:34:17.053Z,DnLocator,1.0.0,Soheil Jashnsaz,A specification-based API for locating and editing .NET assembly metadata and CIL instructions using dnlib. The dnlib flavour of AsmLocator.
+2026-12-07T12:34:39.147Z,JGUZDV.WebDAVServer,1.0.0-beta1,"Copilot, Thomas Ottenhus","This is a WebDAV server library for ASP.NET Core. It's mostly generated with the help of Copilot, so handle with care."
+2026-12-07T12:39:16.29Z,MarkdownViewer.Win,1.0.0,GreatBear,WinForms Markdown 查看器控件：拖入窗体、设置 MarkdownFilePath 属性即可显示 .md 文件。内置系统 WebBrowser(IE/MSHTML) 内核渲染，零安装、可离线；highlight.js 资源已内嵌。支持 net48 / net8.0-windows。
+2026-12-07T12:47:17.843Z,Duende.Storage.Oracle,2.0.0,Duende Software,Package Description
+2026-12-07T12:51:54.453Z,CCF.Clean.EventHub.Kafka,1.0.1,Jitesh Sonkusare,"Kafka producer/consumer library for .NET with OAuth 2.0 (Azure Key Vault signed JWT), Avro/JSON serialization, retries, dead-letter topic and idempotent processing."
+2026-12-07T13:07:24.47Z,Irnoti.Sdk,1.0.0,irnoti,"Official .NET SDK for the irnoti platform API (all services): SMS, OTP, email, push, voice/VoIP, AI, phonebook and more."
+2026-12-07T13:07:56.197Z,Irnoti.Sms,1.0.0,irnoti,"Official .NET SDK for the irnoti platform API (SMS panel services): SMS, OTP, email, push, voice/VoIP, AI, phonebook and more."
+2026-12-07T13:16:28.723Z,PowerTraces.Abp,3.7.5,PowerTraces contributors,"Service tracing for ABP Framework apps: AddServiceTracing<T>() and AddAssemblyTracing<T>() through ABP's own interceptors, so application services called as auto API controllers, services injected by class, and calls between them all get spans."
