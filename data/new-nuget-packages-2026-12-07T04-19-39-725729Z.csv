@@ -1,0 +1,18 @@
+created_at,package,version,authors,description
+2026-12-07T03:33:45.87Z,Honua.Mobile.Sdk,0.1.0,Honua,"Core mobile client for Honua feature queries, edits, scenes, and gRPC transport."
+2026-12-07T03:33:47.353Z,Honua.Mobile.Offline,0.1.0,Honua,"Offline GeoPackage storage, sync queue, map area downloads, and conflict handling for Honua mobile apps."
+2026-12-07T03:33:48.663Z,Honua.Mobile.Maui,0.1.0,Honua,MAUI dependency-injection extensions and mobile integration helpers for Honua mobile apps.
+2026-12-07T03:33:50.2Z,Honua.Mobile.Maui.Maps,0.1.0,Honua,"Cross-platform .NET MAUI map control, reactive map controller, NativeAOT bridge protocol, and virtual offline/proxy resource router for Honua mobile apps."
+2026-12-07T03:33:51.567Z,Honua.Mobile.Offline.Tasks,0.1.0,Honua,Offline assigned work and durable asset request replay for Honua field applications.
+2026-12-07T03:50:04.68Z,DemaConsulting.Plexus,0.1.0,DEMA Consulting,"A UI-free .NET library for building and editing node-based block diagrams with typed ports, routed wires, annotations, nestable collapsible groups, multiple pages and full undo/redo."
+2026-12-07T03:50:05.127Z,DemaConsulting.Plexus.Avalonia,0.1.0,DEMA Consulting,Avalonia editor control for Plexus node-based diagrams.
+2026-12-07T03:50:05.63Z,DemaConsulting.Plexus.Avalonia.PropertyGrid,0.1.0,DEMA Consulting,"Generic, annotation-driven property grid for Avalonia: shows and edits any annotated .NET object using System.ComponentModel attributes."
+2026-12-07T03:50:06.003Z,DemaConsulting.Plexus.Rendering,0.1.0,DEMA Consulting,"Headless PNG renderer for Plexus node-based diagrams, built on CanvasNet."
+2026-12-07T03:54:22.1Z,Krackend.Sagas.Orchestrations.Runtime.Gossip.CrowCast,6.6.0,Elysium Coding,CrowCast replica membership and coalesced gossip adapter for Krackend saga orchestration runtime.
+2026-12-07T03:54:33.02Z,Krackend.Sagas.Orchestrations.WebUI.Roadmaps,6.6.0,Elysium Coding,Shared orchestration roadmap visualization and authoring components for Krackend runtime and control-plane Web UIs.
+2026-12-07T03:54:44.767Z,CheeseSolutions.Sdk,0.1.0,CheeseSolutions contributors,"CheeseSolutions suite build settings, package baseline and IconGen."
+2026-12-07T04:00:10.15Z,Duxel.Fluent2,0.4.349,dimohy,"Optional Fluent 2 controls, themes and icon fonts for Duxel on Windows and Linux. Use the Fluent factory in C# or import Fluent in .duxel views."
+2026-12-07T04:00:14.49Z,Duxel.Material3,0.4.349,dimohy,Optional Material 3 widgets and themes for Duxel on Windows and Linux. Use the Material factory in C# or import Material in .duxel views.
+2026-12-07T04:00:28.377Z,Duxel.FluentDsl,0.4.349,dimohy,Compile .duxel views for Duxel on Windows and Linux. Add a compatible widget package to use its controls.
+2026-12-07T04:03:54.843Z,DemaConsulting.AgentVision.Core,0.1.0,DEMA Consulting,AgentVision library: low-latency webcam capture for AI agents
+2026-12-07T04:03:55.83Z,DemaConsulting.AgentVision.Tool,0.1.0,DEMA Consulting,AgentVision command-line tool: low-latency webcam capture for AI agents
