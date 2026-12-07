@@ -1,0 +1,27 @@
+created_at,package,version,authors,description
+2026-12-07T15:30:55.223Z,RecursiveAI.OneWebRuntime.Layout,1.0.0,"Recursive AI, LLC","Layout for RecursiveAI.OneWebRuntime documents on OneRender: getBoundingClientRect, offset, client and scroll metrics, hit testing, scrolling, and the geometry the resize and intersection observers read."
+2026-12-07T15:30:55.523Z,RecursiveAI.OneWebRuntime.Headless,1.0.0,"Recursive AI, LLC","A deterministic headless host for OneWebRuntime: loads a document through a resolver onto a live OneRender page, runs its event loop on a clock the caller drives, and reports why it stopped."
+2026-12-07T15:30:55.84Z,RecursiveAI.OneWebRuntime.Generators,1.0.0,"Recursive AI, LLC",A Roslyn source generator that turns a JavaScript package's .d.ts declarations and custom-elements.json manifest into typed C# proxies over OneWebRuntime's objects.
+2026-12-07T15:30:56.103Z,RecursiveAI.OneWebRuntime.OneApp,1.0.0,"Recursive AI, LLC","Puts the OneWebRuntime web platform into OneApp windows: JavaScript custom elements and npm packages in OneUI markup through typed proxies, OneUI components as custom elements for script, and the event loop on the window's thread."
+2026-12-07T15:30:56.887Z,RecursiveAI.OneWebRuntime.Build,1.0.0,"Recursive AI, LLC","MSBuild integration that resolves JsPackage items from the npm registry at build time, converts CommonJS to ES modules, generates import maps and embeds the assets, with no Node.js at build or run time."
+2026-12-07T15:30:57.16Z,RecursiveAI.OneWebRuntime.Browser.OneApp,1.0.0,"Recursive AI, LLC","Puts the OneWebRuntime web API into OneApp's browser host: the typed proxies of JavaScript custom elements in OneUI markup, over the page's own elements."
+2026-12-07T15:30:57.423Z,RecursiveAI.OneWebRuntime.Browser,1.0.0,"Recursive AI, LLC","The OneWebRuntime web API over the browser's real DOM: the same C# types and member names as RecursiveAI.OneWebRuntime, implemented with JSImport in browser-wasm."
+2026-12-07T15:30:57.88Z,RecursiveAI.OneWebRuntime,1.0.0,"Recursive AI, LLC","The web platform for .NET: the DOM, HTML, events, event loop, scripts and modules, CSSOM, Fetch and storage APIs implemented once in C#, with a typed C# surface and the same objects exposed to JavaScript through OneEcma bindings."
+2026-12-07T15:52:03.087Z,Trailblazer.Gravitas,2.0.0,mrdav30,Engine-agnostic Gravitas-backed 2D and 3D kinematic navigation for Trailblazer. Commits collision-accepted motion through an explicit deterministic prepare/resolve/commit host loop.
+2026-12-07T15:52:05.213Z,Trailblazer.Gravitas.Lean,2.0.0,mrdav30,Engine-agnostic Gravitas-backed 2D and 3D kinematic navigation for Trailblazer. Commits collision-accepted motion through an explicit deterministic prepare/resolve/commit host loop.
+2026-12-07T15:52:53.153Z,rp.Cake,2026.12.7.9,devlead,"Lets rp's Info pane follow a Cake build: Setup, each task as it starts, and Teardown. Add #:package rp.Cake to a Cake.Sdk script; outside rp it does nothing."
+2026-12-07T15:52:54.29Z,rp.Client,2026.12.7.9,devlead,"Move rp's Info pane from the code rp runs: RpPreview.Focus(""Task(\""Build\"")"") shows the line that's running. Does nothing outside rp."
+2026-12-07T15:55:21.487Z,ActionsToolkit.Scripting,11.0.0,David Pine,"Simple, typed scripting helpers for GitHub Actions."
+2026-12-07T15:55:22.08Z,ActionsToolkit.Sdk,11.0.0,David Pine,Write GitHub Actions automation as file-based C# apps with one SDK directive.
+2026-12-07T15:56:34.847Z,InvestDeposit.Core.Logger,1.0.0,Dorozhkin_M,Package Description
+2026-12-07T15:57:27.017Z,DataverseAI.TextToSolution,1.2026.12.1,Youness BARKA,"Build and modify Microsoft Dataverse / Dynamics 365 solutions from natural language inside XrmToolBox. Create tables, columns, and relationships, or load existing unmanaged solutions to apply validated, previewed changes to Main Forms, Views, JavaScript web resources, and native Business Rules (WF4…"
+2026-12-07T15:59:56.11Z,VL.AnnaTest,0.0.1-alpha,Anna,Erstes eigenes NuGet-Paket mit Skia-Nodes für vvvv gamma.
+2026-12-07T16:09:12.513Z,Motte.Core,1.0.0,YANGLI,Core module system and application lifecycle for Motte.
+2026-12-07T16:15:07.74Z,Motte.Authentication.Jwt,1.0.0,YANGLI,"JWT access token issuance, bearer validation, and refresh flow for Motte."
+2026-12-07T16:15:10.367Z,Motte.Authorization.Abstractions,1.0.0,YANGLI,"Permission definitions, checkers, and resource authorization contracts for Motte."
+2026-12-07T16:15:11.657Z,Motte.Caching,1.0.0,YANGLI,Provider-neutral caching contracts for Motte; the host chooses the provider.
+2026-12-07T16:15:21.197Z,Motte.Data,1.0.0,YANGLI,"Provider-neutral data filter, soft-delete, and auditing entity contracts for Motte."
+2026-12-07T16:15:24.64Z,Motte.EventBus.Abstractions,1.0.0,YANGLI,Domain event contracts for Motte.
+2026-12-07T16:15:51.877Z,Motte.ObjectMapping.Mapperly,1.0.0,YANGLI,Compile-time Mapperly integration for Motte object mapping.
+2026-12-07T16:15:54.183Z,Motte.QuickSql,1.0.0,YANGLI,"QuickSql integration for Motte: tenant routing, query filters, and audited writes."
+2026-12-07T16:15:57.107Z,Motte.Settings,1.0.0,YANGLI,"Declared settings with per-scope overrides, typed resolution and sensitive masking."
