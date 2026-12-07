@@ -1,0 +1,15 @@
+created_at,package,version,authors,description
+2026-12-07T21:22:12.2Z,Shazmodan.DepCheck,0.1.0,William Bergqvist,Lists the NuGet packages and target frameworks of .NET solutions and flags the ones on hold in your tech radar.
+2026-12-07T21:30:06.833Z,Taiverns.Worker,0.1.0,the tAIverns contributors,"The worker (peon) of tAIverns: it takes AI jobs from the tAIverns it serves and runs them on its machine's GPU, through its plugins. The command is taiverns."
+2026-12-07T21:30:07.543Z,Taiverns.Client,0.1.0,the tAIverns contributors,"Post AI jobs to a tAIvern, follow them and collect their results: the .NET client of tAIverns, one queue for every AI job of every project."
+2026-12-07T21:31:00.863Z,DVO.UI.Core,1.0.0,Develoo Solutions,Package Description
+2026-12-07T21:37:56.113Z,DVO.UI.Bootstrap5,1.0.0,Develoo Solutions,Package Description
+2026-12-07T21:38:16.063Z,FormuLang.NET.Extensions.Units,1.4.0,Adrian Piznal,"Units standard (units-1.0) of FormuLang.NET: numbers with units of measure, unit literals (250cm, 100km/h), conversions, temperatures, custom units, QTY, CONVERT and EQUIV."
+2026-12-07T21:38:24.103Z,FormuLang.NET.Extensions.Algebra,1.4.0,Adrian Piznal,"Algebra standard (algebra-1.0) of FormuLang.NET: vectors and matrices as plain arrays, element-wise arithmetic, DOT, CROSS, NORM, MATMUL, TRANSPOSE, DET, INVERSE and SOLVE."
+2026-12-07T21:38:47.24Z,RA.Utilities.Yarp.EfSqlite,10.0.0,Redon Alla,Provides Entity Framework Core configuration for persisting YARP (Yet Another Reverse Proxy) configuration in SQLite.
+2026-12-07T21:39:02.29Z,DVO.UI.Alpine,1.0.0,Develoo Solutions,Package Description
+2026-12-07T21:39:44.067Z,DVO.UI.HTMX,1.0.0,Develoo Solutions,Package Description
+2026-12-07T21:41:09.12Z,DVO.UI.Mvc5,1.0.0,Develoo Solutions,Package Description
+2026-12-07T21:56:26.05Z,Kuestenlogik.Bowire.Protocol.Akka.Streams,1.5.0,Kuestenlogik,"Akka.Streams views for the Bowire Akka.NET plugin: the running materialized streams by materializer and async island with their backlog, the stages of each island and which of their connections wait on demand or on input, and opt-in meters with rates, waits, completions and failures. Adds the Strea…"
+2026-12-07T21:56:26.823Z,Kuestenlogik.Bowire.Protocol.Akka.Persistence,1.5.0,Kuestenlogik,"Persistence inspector for the Bowire Akka.NET plugin: the persistence ids of a journal, the events of one id paged by sequence number and followed live, the latest snapshot, events by tag, and the recovery of persistent actors as it happens. Read-only. Adds the Persistence service to the akka proto…"
+2026-12-07T21:57:09.383Z,OpenAutoMapper.Sql.Postgres,1.2.0,D. Ivahno,"PostgreSQL provider for OpenAutoMapper.Sql: build-time SQL mapping for Npgsql without an ORM, checked against what PostgreSQL itself describes, typed parameters, no runtime reflection (Native AOT)."
