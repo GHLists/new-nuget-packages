@@ -12,40 +12,42 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 23:20 UTC
+## Latest list — 2026-12-07 00:19 UTC
 
-New packages created between 2026-12-06 22:21 UTC and 2026-12-06 23:20 UTC.
+New packages created between 2026-12-06 23:20 UTC and 2026-12-07 00:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-06T23-20-22-620264Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-07T00-19-18-386408Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-06 22:28:50 | [NewBitLabs.Sdk](https://www.nuget.org/packages/NewBitLabs.Sdk) | 1.0.0 | New Bit Labs | MSBuild SDK with the build, package and symbol defaults for New Bit Labs .NET r… |
-| 2026-12-06 22:30:20 | [BYO.Plugin.Factory](https://www.nuget.org/packages/BYO.Plugin.Factory) | 1.0.0-g8f54af57ad | softwareworkercom | Agentic Software Factory agents for SoftwareWorker BYO (Build Your Own) CLI. |
-| 2026-12-06 22:31:30 | [GroupDocs.Annotation.Net48](https://www.nuget.org/packages/GroupDocs.Annotation.Net48) | 26.12.0 | Aspose | GroupDocs.Annotation for .NET is a lightweight but powerful API that offers a w… |
-| 2026-12-06 22:32:09 | [ShellyRpc](https://www.nuget.org/packages/ShellyRpc) | 0.1.0 | benedikt-sh | Unofficial .NET client for the local RPC API of Shelly Gen2 and newer devices.… |
-| 2026-12-06 22:33:06 | [AaTurpin.Wpf.MaterialIcons](https://www.nuget.org/packages/AaTurpin.Wpf.MaterialIcons) | 1.0.0 | AaTurpin | Complete Google Material Icons (2,234 icons) and Material Symbols (4,304 symbol… |
-| 2026-12-06 22:38:33 | [Polyfills](https://www.nuget.org/packages/Polyfills) | 1.0.0 | Simon Jefferies | Use newer C# language features (init, records, required members, nullable attri… |
-| 2026-12-06 22:40:48 | [TestForge.Reqnroll.TableAssist](https://www.nuget.org/packages/TestForge.Reqnroll.TableAssist) | 1.0.0 | taja01 | Reqnroll DataTable mapping helpers for factories, read-only properties, init pr… |
-| 2026-12-06 22:45:07 | [DemaConsulting.HelpCards](https://www.nuget.org/packages/DemaConsulting.HelpCards) | 0.1.0 | DEMA Consulting | Markdown help and knowledge cards for .NET |
-| 2026-12-06 22:49:09 | [CodeBrix.WebPlatform.Plotter.ApacheLicenseForever](https://www.nuget.org/packages/CodeBrix.WebPlatform.Plotter.ApacheLicenseForever) | 1.0.340.1368 | Jeremy Ellis | Charts, graphs and plots for the Rust-to-WebAssembly browser frontend of a Code… |
-| 2026-12-06 22:53:14 | [AnyCli.SpectreConsole.Testing](https://www.nuget.org/packages/AnyCli.SpectreConsole.Testing) | 2.0.0 | Adam Shirt | Test utilities for AnyCLI applications that use the Spectre.Console adapter. |
-| 2026-12-06 22:53:15 | [AnyCli.Testing](https://www.nuget.org/packages/AnyCli.Testing) | 2.0.0 | Adam Shirt | Test utilities for AnyCLI applications. |
-| 2026-12-06 22:53:27 | [DemaConsulting.Speech.Onnx.Kokoro](https://www.nuget.org/packages/DemaConsulting.Speech.Onnx.Kokoro) | 0.3.0 | DEMA Consulting | Kokoro-82M v1.0 ONNX text-to-speech model for DemaConsulting.Speech, run direct… |
-| 2026-12-06 22:53:37 | [Mert1s.MyQueue.EntityFrameworkCore](https://www.nuget.org/packages/Mert1s.MyQueue.EntityFrameworkCore) | 3.0.0 | Anderson Costa | Transactional outbox, dispatcher and inbox for Mert1s.MyQueue on Entity Framewo… |
-| 2026-12-06 22:54:14 | [OpenUrzednik.Transport.Http](https://www.nuget.org/packages/OpenUrzednik.Transport.Http) | 1.1.0 | Andrzej Ochodek | Unofficial OpenUrzednik.NET HTTP transport types: the errors caused by HTTP res… |
-| 2026-12-06 22:54:15 | [OpenUrzednik.MF.WhiteList](https://www.nuget.org/packages/OpenUrzednik.MF.WhiteList) | 1.1.0 | Andrzej Ochodek | Unofficial .NET client for the Polish Ministry of Finance VAT White List API (W… |
-| 2026-12-06 22:54:16 | [OpenUrzednik.MF.WhiteList.DependencyInjection](https://www.nuget.org/packages/OpenUrzednik.MF.WhiteList.DependencyInjection) | 1.1.0 | Andrzej Ochodek | Unofficial Microsoft.Extensions.DependencyInjection registration for the OpenUr… |
-| 2026-12-06 23:01:01 | [racmem.linux-x64](https://www.nuget.org/packages/racmem.linux-x64) | 4.0.0 | Rafał Araszkiewicz | An MCP server that gives AI agents persistent, project-scoped memory: a memory… |
-| 2026-12-06 23:01:05 | [racmem.win-arm64](https://www.nuget.org/packages/racmem.win-arm64) | 4.0.0 | Rafał Araszkiewicz | An MCP server that gives AI agents persistent, project-scoped memory: a memory… |
-| 2026-12-06 23:01:10 | [racmem.win-x64](https://www.nuget.org/packages/racmem.win-x64) | 4.0.0 | Rafał Araszkiewicz | An MCP server that gives AI agents persistent, project-scoped memory: a memory… |
-| 2026-12-06 23:01:27 | [racmem.linux-musl-x64](https://www.nuget.org/packages/racmem.linux-musl-x64) | 4.0.0 | Rafał Araszkiewicz | An MCP server that gives AI agents persistent, project-scoped memory: a memory… |
-| 2026-12-06 23:01:32 | [racmem.osx-arm64](https://www.nuget.org/packages/racmem.osx-arm64) | 4.0.0 | Rafał Araszkiewicz | An MCP server that gives AI agents persistent, project-scoped memory: a memory… |
-| 2026-12-06 23:01:37 | [racmem.linux-arm64](https://www.nuget.org/packages/racmem.linux-arm64) | 4.0.0 | Rafał Araszkiewicz | An MCP server that gives AI agents persistent, project-scoped memory: a memory… |
-| 2026-12-06 23:02:10 | [racmem](https://www.nuget.org/packages/racmem) | 4.0.0 | Rafał Araszkiewicz | An MCP server that gives AI agents persistent, project-scoped memory: a memory… |
-| 2026-12-06 23:02:45 | [DemaConsulting.Speech.Onnx.Piper](https://www.nuget.org/packages/DemaConsulting.Speech.Onnx.Piper) | 0.3.0 | DEMA Consulting | Piper (VITS) LibriTTS-R English text-to-speech model for DemaConsulting.Speech,… |
-| 2026-12-06 23:03:06 | [DemaConsulting.Speech.Phonemes.En](https://www.nuget.org/packages/DemaConsulting.Speech.Phonemes.En) | 0.3.0 | DEMA Consulting | English pronunciation for DemaConsulting.Speech: an EnglishPhonemizer that turn… |
-| 2026-12-06 23:03:25 | [DemaConsulting.Speech.Text.En](https://www.nuget.org/packages/DemaConsulting.Speech.Text.En) | 0.3.0 | DEMA Consulting | English text analysis for DemaConsulting.Speech: an ITextAnalyzer that tags the… |
+| 2026-12-06 23:22:56 | [Sachssoft.Sasogine.Scripting](https://www.nuget.org/packages/Sachssoft.Sasogine.Scripting) | 0.15.0-alpha | Tobias Sachs | Language-independent scripting infrastructure for the Sasogine game engine. |
+| 2026-12-06 23:23:18 | [Sachssoft.Sasogine.Templates](https://www.nuget.org/packages/Sachssoft.Sasogine.Templates) | 0.15.0-alpha | Tobias Sachs | Project templates for the Sasogine game engine. |
+| 2026-12-06 23:30:04 | [GaWeCodes.Thessera.Analyzers](https://www.nuget.org/packages/GaWeCodes.Thessera.Analyzers) | 1.0.0 | GaWeCodes | Compile-time twin of Thessera's startup and runtime checks: an aggregate withou… |
+| 2026-12-06 23:30:04 | [GaWeCodes.Thessera.Application](https://www.nuget.org/packages/GaWeCodes.Thessera.Application) | 1.0.0 | GaWeCodes | The contracts a Thessera application layer talks to: commands, queries and thei… |
+| 2026-12-06 23:30:04 | [GaWeCodes.Thessera.Core](https://www.nuget.org/packages/GaWeCodes.Thessera.Core) | 1.0.0 | GaWeCodes | The Thessera composition root and runtime: AddThessera, the CQRS dispatcher, do… |
+| 2026-12-06 23:30:04 | [GaWeCodes.Thessera.Domain](https://www.nuget.org/packages/GaWeCodes.Thessera.Domain) | 1.0.0 | GaWeCodes | Tactical DDD building blocks - aggregates, entities, domain events, typed ident… |
+| 2026-12-06 23:30:05 | [GaWeCodes.Thessera.Gdpr](https://www.nuget.org/packages/GaWeCodes.Thessera.Gdpr) | 1.0.0 | GaWeCodes | Crypto-shredding for Thessera: fields marked [PersonalData] are encrypted with… |
+| 2026-12-06 23:30:05 | [GaWeCodes.Thessera.Messaging.RabbitMq](https://www.nuget.org/packages/GaWeCodes.Thessera.Messaging.RabbitMq) | 1.0.0 | GaWeCodes | Publishes Thessera integration events to RabbitMQ and subscribes to other bound… |
+| 2026-12-06 23:30:05 | [GaWeCodes.Thessera.Npgsql](https://www.nuget.org/packages/GaWeCodes.Thessera.Npgsql) | 1.0.0 | GaWeCodes | The PostgreSQL error knowledge both Thessera stores share: transient-fault dete… |
+| 2026-12-06 23:30:06 | [GaWeCodes.Thessera.Persistence.EfCore](https://www.nuget.org/packages/GaWeCodes.Thessera.Persistence.EfCore) | 1.0.0 | GaWeCodes | The database-agnostic half of Thessera state-stored persistence: state reconcil… |
+| 2026-12-06 23:30:06 | [GaWeCodes.Thessera.Persistence.EfCore.Postgres](https://www.nuget.org/packages/GaWeCodes.Thessera.Persistence.EfCore.Postgres) | 1.0.0 | GaWeCodes | Stores Thessera aggregates as state in PostgreSQL through EF Core, with the dom… |
+| 2026-12-06 23:30:07 | [GaWeCodes.Thessera.Persistence.Marten](https://www.nuget.org/packages/GaWeCodes.Thessera.Persistence.Marten) | 1.0.0 | GaWeCodes | Stores Thessera aggregates as an event stream in PostgreSQL through Marten, wit… |
+| 2026-12-06 23:30:07 | [GaWeCodes.Thessera.Testing](https://www.nuget.org/packages/GaWeCodes.Thessera.Testing) | 1.0.0 | GaWeCodes | Test helpers for a Thessera domain: aggregate convention checks that move the r… |
+| 2026-12-06 23:30:07 | [GaWeCodes.Thessera.Wolverine](https://www.nuget.org/packages/GaWeCodes.Thessera.Wolverine) | 1.0.0 | GaWeCodes | The Wolverine runtime leg of Thessera: durable local queues for domain events a… |
+| 2026-12-06 23:35:33 | [Animal.Casino.Tables](https://www.nuget.org/packages/Animal.Casino.Tables) | 1.0.0 | Gary E. Kellstrom, III | Ready-to-play casino tables for MonoGame games, on top of Animal.Casino and its… |
+| 2026-12-06 23:35:41 | [Animal.Battles](https://www.nuget.org/packages/Animal.Battles) | 1.0.0 | Gary E. Kellstrom, III | Turn-based creature battles for games: teams of up to three with one out at a t… |
+| 2026-12-06 23:53:11 | [CodeBrix.WebPlatform.GameEngine.ApacheLicenseForever](https://www.nuget.org/packages/CodeBrix.WebPlatform.GameEngine.ApacheLicenseForever) | 1.0.340.1432 | Jeremy Ellis | A 2D and 2.5D game engine for the Rust-to-WebAssembly browser frontend of a Cod… |
+| 2026-12-06 23:53:47 | [CodeBrix.WebPlatform.GameEngine.CardsAndDice.ApacheLicenseForever](https://www.nuget.org/packages/CodeBrix.WebPlatform.GameEngine.CardsAndDice.ApacheLicenseForever) | 1.0.340.1432 | Jeremy Ellis | Cards, decks, piles, dice and an animated tabletop for the Rust-to-WebAssembly… |
+| 2026-12-06 23:56:02 | [AIGuiders.Platform.LanguageIntelligence.Bundled](https://www.nuget.org/packages/AIGuiders.Platform.LanguageIntelligence.Bundled) | 0.31.1 | AI Guiders | Bundled editor slash commands and catalog projections (GUIDERS-ADR-0025 P1, ADR… |
+| 2026-12-06 23:56:03 | [AIGuiders.Platform.LanguageIntelligence.Edit](https://www.nuget.org/packages/AIGuiders.Platform.LanguageIntelligence.Edit) | 0.31.1 | AI Guiders | Editor buffer context and command registry (GUIDERS-ADR-0025 P1, ADR-0043). |
+| 2026-12-06 23:56:04 | [AIGuiders.Platform.LanguageIntelligence.Line](https://www.nuget.org/packages/AIGuiders.Platform.LanguageIntelligence.Line) | 0.31.1 | AI Guiders | Line-range parse and text ops (GUIDERS-ADR-0025 P1, ADR-0043). |
+| 2026-12-06 23:56:05 | [AIGuiders.Platform.LanguageIntelligence.Markup](https://www.nuget.org/packages/AIGuiders.Platform.LanguageIntelligence.Markup) | 0.31.1 | AI Guiders | Text dialects and insert transforms (GUIDERS-ADR-0025 P1, ADR-0043). |
+| 2026-12-07 00:02:02 | [DemaConsulting.LintMark](https://www.nuget.org/packages/DemaConsulting.LintMark) | 0.1.0 | DEMA Consulting | Markdown linting and formatting tool for DEMA Consulting |
+| 2026-12-07 00:02:42 | [DemaConsulting.TextLint](https://www.nuget.org/packages/DemaConsulting.TextLint) | 0.1.0 | DEMA Consulting | DEMA Consulting TextLint library for fast linting of code and documentation |
+| 2026-12-07 00:02:43 | [DemaConsulting.TextLint.Tool](https://www.nuget.org/packages/DemaConsulting.TextLint.Tool) | 0.1.0 | DEMA Consulting | DEMA Consulting TextLint command-line tool |
+| 2026-12-07 00:04:58 | [MyAgents.Aspire](https://www.nuget.org/packages/MyAgents.Aspire) | 1.6.0 | Michspirit99 | .NET Aspire integration for MyAgents Community — wires PostgreSQL durable runs,… |
+| 2026-12-07 00:07:28 | [CodeBrix.WebPlatform.PlayTest.ApacheLicenseForever](https://www.nuget.org/packages/CodeBrix.WebPlatform.PlayTest.ApacheLicenseForever) | 1.0.341.6 | Jeremy Ellis | User-level tests, written in C#, for CodeBrix.WebPlatform web applications: a t… |
+| 2026-12-07 00:07:35 | [Wayfinder.Calculations](https://www.nuget.org/packages/Wayfinder.Calculations) | 0.30.0 | Jonny Muir | The Wayfinder calculation language on its own: a total, side-effect-free expres… |
 
 ## Data source
 
