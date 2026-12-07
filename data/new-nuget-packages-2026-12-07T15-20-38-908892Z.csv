@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2026-12-07T14:28:32.177Z,C-Sharp-V.CawdTranslation-Debug,1.5.0,David Le Bansais,The translation library used in C#V to create Dafny code from C#.
+2026-12-07T14:28:33.577Z,C-Sharp-V.CawdTranslation,1.5.0,David Le Bansais,The translation library used in C#V to create Dafny code from C#.
+2026-12-07T14:35:05.8Z,SharpDeps.Cli.win-x64,0.7.0,SharpDeps.Cli,"Index a .NET solution locally. Search C# symbols, find callers and callees, and inspect the matching source lines from the command line."
+2026-12-07T14:35:09.503Z,SharpDeps.Cli.any,0.7.0,SharpDeps.Cli,"Index a .NET solution locally. Search C# symbols, find callers and callees, and inspect the matching source lines from the command line."
+2026-12-07T14:35:12.69Z,SharpDeps.Mcp.win-x64,0.7.0,SharpDeps.Mcp,"A Model Context Protocol (MCP) server for AI coding assistants. Search C# symbols, trace calls across .NET projects, and cite files and lines from a local index."
+2026-12-07T14:35:16.18Z,SharpDeps.Mcp.any,0.7.0,SharpDeps.Mcp,"A Model Context Protocol (MCP) server for AI coding assistants. Search C# symbols, trace calls across .NET projects, and cite files and lines from a local index."
+2026-12-07T14:48:03.857Z,Knowit.Umbraco.BlockPreview,4.0.0,KasparBoelKjeldsen,Live block grid and block list previews in the Umbraco backoffice without saving your documents. For Umbraco 17 and 18.
+2026-12-07T14:51:05.503Z,BagIt.NET.Core,1.0.0,Wim Dedulle,"Create, open, validate and save BagIt packages. A .NET port of bagit-python (BagIt 1.0 and the earlier 0.93-0.97 specification versions)."
+2026-12-07T14:52:46.083Z,PowerTraces.ClickHouse,3.8.0,PowerTraces contributors,"ClickHouse provider for PowerTraces — exports traces/logs straight to ClickHouse via connection string, no EF Core, tables created automatically, retention enforced by ClickHouse's own TTL."
+2026-12-07T15:04:07.457Z,RudderStack.AI.Check,0.19.0,RudderStack,Validate AI event captures and print redacted migration diffs.
