@@ -1,0 +1,8 @@
+created_at,package,version,authors,description
+2026-12-07T16:24:35.757Z,McpOnce,0.1.0,Amir Kellou-Sidhoum,"Idempotent tool calls for the official MCP C# SDK: one effect per logical call across crashes, retries and stateless instances, with an honest guarantee per effect class."
+2026-12-07T16:43:49.72Z,Open.Database.Extensions.Unions,11.0.1,electricessence,"A call that returns a DbResult: the value, None (no row), or the exception that was thrown, as a C# union you switch on. Add .Try() to a query, scalar or write, and the terminal gives the result instead of throwing. Includes Open.Database.Extensions.Core."
+2026-12-07T16:46:07.023Z,Sidub.Platform.Messaging.IsolatedFunction,2.0.0,Sidub Inc.,Package Description
+2026-12-07T16:46:11.46Z,Sidub.Platform.Messaging.StorageQueue,2.0.0,Sidub Inc.,Package Description
+2026-12-07T16:57:57.61Z,McuImageSigner,1.0.9,josesimoes,"A .NET library version of the image signing part of MCUboot's Python imgtool. It supports creating images signed with ECDSA P-256, RSA-2048 or RSA-3072 (or hash only), with a local key or an externally made signature, verifying them, checking slot size limits, loading and generating PEM keys, and e…"
+2026-12-07T16:59:34.76Z,TKCode.Arc.Monarch,1.3.3,TKCode.Arc contributors,Pure .NET Monarch syntax tokenizer and built-in language definitions extracted from TKCode.Arc.Editor so syntax highlighting packages can tokenize code without pulling in the full code editor engine.
+2026-12-07T17:00:13.887Z,TKCode.Arc.Blocks.Screens,1.3.3,TKCode.Arc contributors,"Full-page screen compositions for TKCode.Arc: calendars, kanban/project boards, dashboards, inbox/support, directory and commerce screens."
