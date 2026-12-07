@@ -1,0 +1,34 @@
+created_at,package,version,authors,description
+2026-12-07T13:30:52.653Z,Cails,0.3.0,Cails Contributors,"All-in-one Cails metapackage bundling Cails.Core, Cails.Assets, native WebView platform backends, Cails.Generators Roslyn source generator, and Cails.Sdk MSBuild targets."
+2026-12-07T13:35:55.897Z,OnlineProxy.Api,1.0.0,on-org,"Typed async client for the OnlineProxy API (mobile proxies: buy, manage, rotate; catalog, orders, account) with a built-in offline MockOnlineProxy for tests. netstandard2.0 and net8.0: .NET Framework 4.6.2+, .NET 6/8/9+, Unity/Mono."
+2026-12-07T13:41:56.483Z,Animal.Casino.Chips,1.0.0,"Gary E. Kellstrom, III","Chips for MonoGame casino games, on top of Animal (the base every Animal.Casino.* rules package builds on): a fake-chip wallet that saves itself, chip denominations, formatting and drawing, and an ATM-style credit line (cash advances with fees, interest and a credit score). Platform-neutral."
+2026-12-07T13:48:47.23Z,RecursiveAI.OneCrypto.Keys,1.0.0,"Recursive AI, LLC","Key backends for OneCrypto: PKCS #11 tokens, gpg-agent (Assuan) and ssh-agent, behind the OneCrypto key interfaces with two-phase signing. Cryptography (not cryptocurrency); unaffiliated with other products named OneCrypto."
+2026-12-07T13:48:47.53Z,RecursiveAI.OneCrypto.Pdf,1.0.0,"Recursive AI, LLC","PAdES signing (B-B to B-LTA), validation data and document time-stamps, and PDF signature validation with the OneCrypto path validator, on OnePDF. Cryptography (not cryptocurrency); unaffiliated with other products named OneCrypto."
+2026-12-07T13:48:47.997Z,RecursiveAI.OneCrypto,1.0.0,"Recursive AI, LLC","Cryptography (not cryptocurrency) for .NET on the base class library alone: ASN.1, CMS, RFC 3161 time-stamps, X.509 and the cryptographic primitives the platform lacks. A clean-room alternative to BouncyCastle for formats and protocols. Unaffiliated with other products named OneCrypto."
+2026-12-07T13:48:48.707Z,RecursiveAI.OneCrypto.Cli,1.0.0,"Recursive AI, LLC","The onecrypto command-line tool: the Stateless OpenPGP interface (sop), a cryptographic inventory scanner that writes a CycloneDX CBOM and a fix list (scan), inspection and convenience verbs. Cryptography (not cryptocurrency); unaffiliated with other products named OneCrypto."
+2026-12-07T13:48:49.02Z,RecursiveAI.OneCrypto.Files,1.0.0,"Recursive AI, LLC","age, minisign, signify, SSHSIG and Sigstore bundle verification for OneCrypto. Cryptography (not cryptocurrency); unaffiliated with other products named OneCrypto."
+2026-12-07T13:48:49.39Z,RecursiveAI.OneCrypto.AdES,1.0.0,"Recursive AI, LLC","CAdES, XAdES, XML-DSig, ASiC and ETSI validation for OneCrypto. Cryptography (not cryptocurrency); unaffiliated with other products named OneCrypto."
+2026-12-07T13:48:49.703Z,RecursiveAI.OneCrypto.Online,1.0.0,"Recursive AI, LLC","Network clients for OneCrypto behind a pluggable, guarded transport: timestamp, OCSP, CRL and issuer-certificate fetching, remote signing (Cloud Signature Consortium API), certificate enrolment (ACME, EST, SCEP, CMP), OpenPGP certificate discovery (Web Key Directory, HKP, VKS), with a record/replay…"
+2026-12-07T13:48:50.033Z,RecursiveAI.OneCrypto.OpenPgp,1.0.0,"Recursive AI, LLC","OpenPGP for OneCrypto: the packet layer of RFC 9580, RFC 9980 and LibrePGP (packets, signature subpackets, ASCII armor, transferable keys), lossless and with resource limits, plus certificate discovery filtering and Autocrypt Level 1. Cryptography (not cryptocurrency); unaffiliated with other produ…"
+2026-12-07T13:48:50.337Z,RecursiveAI.OneCrypto.AzureKeyVault,1.0.0,"Recursive AI, LLC","Azure Key Vault signing and decryption keys for OneCrypto: RSA and EC keys that never leave the vault, behind the OneCrypto key interfaces with two-phase signing. Cryptography (not cryptocurrency); unaffiliated with other products named OneCrypto."
+2026-12-07T13:48:53.27Z,GardeshPay.Sdk,0.1.0,GardeshPay / PayGate365,"Official .NET SDK for the GardeshPay Merchant API — create/verify payments, HMAC auth, webhook signature helpers."
+2026-12-07T13:48:58.607Z,NixSharp,0.1.0,NixSharp contributors,Typed C# SDK for generating native NixOS and Home Manager modules and flakes.
+2026-12-07T13:48:59.4Z,NixSharp.Cli,0.1.0,NixSharp contributors,".NET global tool for generating, checking, and building NixOS and Home Manager configurations written in C#."
+2026-12-07T13:55:48.567Z,AppAutomation.Windows.Media,2.0.0,AppAutomation,Window-scoped PNG and MP4 capture for AppAutomation on Windows.
+2026-12-07T13:57:56.16Z,CuPhoenix.WPF.AiTextBox,1.0.0-alpha,CuPhoenix,支持大模型续写(星桥中转)、光标候选预览及 Tab 接受的 WPF 文本框。
+2026-12-07T14:04:41.48Z,Soenneker.Dtos.WebPush.SubscriptionKeys,11.0.1,Jake Soenneker,Browser Web Push subscription encryption keys.
+2026-12-07T14:12:08.967Z,Soenneker.Dtos.WebPush.Subscriptions,11.0.2,Jake Soenneker,A browser Web Push subscription DTO.
+2026-12-07T14:12:12.027Z,NtvLibs.cuda13.nppc64_133_0.runtime.json,13.5.1,nietras,native library meta package
+2026-12-07T14:12:13.447Z,NtvLibs.cuda13.nppc64_133_0.runtime.win-x64,13.5.1,nietras,native library runtime specific package
+2026-12-07T14:12:14.68Z,NtvLibs.cuda13.nppial64_133_0.runtime.json,13.5.1,nietras,native library meta package
+2026-12-07T14:12:18.327Z,NtvLibs.cuda13.nppial64_133_0.runtime.win-x64,13.5.1,nietras,native library runtime specific package
+2026-12-07T14:12:19.533Z,NtvLibs.cuda13.nppicc64_133_0.runtime.json,13.5.1,nietras,native library meta package
+2026-12-07T14:12:28.133Z,NtvLibs.cuda13.nppidei64_133_0.runtime.win-x64,13.5.1,nietras,native library runtime specific package
+2026-12-07T14:12:29.353Z,NtvLibs.cuda13.nppif64_133_0.runtime.json,13.5.1,nietras,native library meta package
+2026-12-07T14:12:41.36Z,NtvLibs.cuda13.nppig64_133_0.runtime.json,13.5.1,nietras,native library meta package
+2026-12-07T14:12:49.47Z,NtvLibs.cuda13.nppig64_133_0.runtime.win-x64,13.5.1,nietras,native library runtime specific package
+2026-12-07T14:12:50.807Z,NtvLibs.cuda13.nppim64_133_0.runtime.json,13.5.1,nietras,native library meta package
+2026-12-07T14:13:02.86Z,NtvLibs.cuda13.nppisu64_133_0.runtime.json,13.5.1,nietras,native library meta package
+2026-12-07T14:13:04.447Z,NtvLibs.cuda13.nppisu64_133_0.runtime.win-x64,13.5.1,nietras,native library runtime specific package
+2026-12-07T14:13:05.743Z,NtvLibs.cuda13.nppitc64_133_0.runtime.json,13.5.1,nietras,native library meta package
+2026-12-07T14:13:35.15Z,Soenneker.Blazor.WebPush,11.0.1,Jake Soenneker,A Blazor library for managing browser Web Push subscriptions.
