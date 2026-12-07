@@ -12,32 +12,33 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 02:22 UTC
+## Latest list — 2026-12-07 03:20 UTC
 
-New packages created between 2026-12-07 01:20 UTC and 2026-12-07 02:22 UTC.
+New packages created between 2026-12-07 02:22 UTC and 2026-12-07 03:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-07T02-22-37-954691Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-07T03-20-24-077381Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-07 01:30:49 | [leightonb.CallFlow](https://www.nuget.org/packages/leightonb.CallFlow) | 1.0.0 | leightonblyth | A local web app that draws the call graph from any function across your C# solu… |
-| 2026-12-07 01:36:52 | [SbModbus.PipeStream](https://www.nuget.org/packages/SbModbus.PipeStream) | 0.7.0 | MonoLogueChi | Named pipe and anonymous pipe transports for SbModbus. |
-| 2026-12-07 01:43:53 | [OpenAutoMapper.Sql.SqlServer](https://www.nuget.org/packages/OpenAutoMapper.Sql.SqlServer) | 1.1.1 | D. Ivahno | SQL Server provider for OpenAutoMapper.Sql: build-time SQL mapping for Microsof… |
-| 2026-12-07 01:43:54 | [OpenAutoMapper.Sql](https://www.nuget.org/packages/OpenAutoMapper.Sql) | 1.1.1 | D. Ivahno | Build-time SQL mapping without an ORM, provider-neutral core: [Sql] partial met… |
-| 2026-12-07 01:43:54 | [OpenAutoMapper.Sql.Testing](https://www.nuget.org/packages/OpenAutoMapper.Sql.Testing) | 1.1.1 | D. Ivahno | Schema checks for OpenAutoMapper.Sql: verifies every generated query against a… |
-| 2026-12-07 01:43:58 | [OpenAutoMapper.Cli](https://www.nuget.org/packages/OpenAutoMapper.Cli) | 1.1.1 | D. Ivahno | The oam tool for OpenAutoMapper.Sql: scaffold C# table metadata and row types f… |
-| 2026-12-07 01:45:26 | [Cails.Sdk](https://www.nuget.org/packages/Cails.Sdk) | 0.2.0 | Cails Contributors | Package Description |
-| 2026-12-07 01:45:27 | [Cails.Platform.Linux](https://www.nuget.org/packages/Cails.Platform.Linux) | 0.2.0 | Cails Contributors | Package Description |
-| 2026-12-07 01:45:27 | [Cails.Platform.Mock](https://www.nuget.org/packages/Cails.Platform.Mock) | 0.2.0 | Cails Contributors | Package Description |
-| 2026-12-07 01:45:28 | [Cails.Platform.Abstractions](https://www.nuget.org/packages/Cails.Platform.Abstractions) | 0.2.0 | Cails Contributors | Package Description |
-| 2026-12-07 01:45:30 | [Cails.Cli](https://www.nuget.org/packages/Cails.Cli) | 0.2.0 | Cails Contributors | Package Description |
-| 2026-12-07 01:45:31 | [Cails.Assets](https://www.nuget.org/packages/Cails.Assets) | 0.2.0 | Cails Contributors | Package Description |
-| 2026-12-07 01:45:31 | [Cails.Core](https://www.nuget.org/packages/Cails.Core) | 0.2.0 | Cails Contributors | Package Description |
-| 2026-12-07 01:45:32 | [Cails.Generators](https://www.nuget.org/packages/Cails.Generators) | 0.2.0 | Cails Contributors | Package Description |
-| 2026-12-07 01:45:33 | [Cails.Platform.Windows](https://www.nuget.org/packages/Cails.Platform.Windows) | 0.2.0 | Cails Contributors | Package Description |
-| 2026-12-07 01:45:33 | [Cails.Platform.MacOS](https://www.nuget.org/packages/Cails.Platform.MacOS) | 0.2.0 | Cails Contributors | Package Description |
-| 2026-12-07 02:00:24 | [AlibabaCloud.SDK.AgentHITLData20260810](https://www.nuget.org/packages/AlibabaCloud.SDK.AgentHITLData20260810) | 1.0.0 | Alibaba Cloud | Alibaba Cloud AgentHITLData (20260810) SDK Library for .NET |
-| 2026-12-07 02:12:44 | [SplashTheMusical.Layout.Sugiyama](https://www.nuget.org/packages/SplashTheMusical.Layout.Sugiyama) | 0.2.0-alpha | Ian Johnson | The layout sugiyama for SplashTheMusical: flowchart, state, class, ER and requi… |
+| 2026-12-07 02:37:40 | [Sdcb.SimdPaddleOCR.Models.DocLayoutV4](https://www.nuget.org/packages/Sdcb.SimdPaddleOCR.Models.DocLayoutV4) | 1.0.0 | sdcb | Embedded PP-DocLayoutV4 document layout analysis (25 region classes, quadrilate… |
+| 2026-12-07 02:50:00 | [Awenen.AspNetCore](https://www.nuget.org/packages/Awenen.AspNetCore) | 0.8.0 | 233 Solutions Inc | Reports an ASP.NET Core app's traffic to Awenen, the bot and fraud detection se… |
+| 2026-12-07 02:58:17 | [DemaConsulting.CanvasNet.Layout](https://www.nuget.org/packages/DemaConsulting.CanvasNet.Layout) | 0.2.0 | DEMA Consulting | DemaConsulting.CanvasNet.Layout is the shared graph layout of the CanvasNet dia… |
+| 2026-12-07 02:58:18 | [DemaConsulting.CanvasNet.MathMl](https://www.nuget.org/packages/DemaConsulting.CanvasNet.MathMl) | 0.2.0 | DEMA Consulting | DemaConsulting.CanvasNet.MathMl renders equations written in MathML Core onto a… |
+| 2026-12-07 02:58:18 | [DemaConsulting.CanvasNet.Mermaid](https://www.nuget.org/packages/DemaConsulting.CanvasNet.Mermaid) | 0.2.0 | DEMA Consulting | DemaConsulting.CanvasNet.Mermaid renders diagrams written in the Mermaid v11 te… |
+| 2026-12-07 02:58:19 | [DemaConsulting.CanvasNet.PlantUml](https://www.nuget.org/packages/DemaConsulting.CanvasNet.PlantUml) | 0.2.0 | DEMA Consulting | DemaConsulting.CanvasNet.PlantUml renders diagrams written in the PlantUML text… |
+| 2026-12-07 02:58:20 | [DemaConsulting.CanvasNet.Render3D](https://www.nuget.org/packages/DemaConsulting.CanvasNet.Render3D) | 0.2.0 | DEMA Consulting | DemaConsulting.CanvasNet.Render3D provides a pure-managed software 3D mesh and… |
+| 2026-12-07 02:58:20 | [DemaConsulting.CanvasNet.Scad](https://www.nuget.org/packages/DemaConsulting.CanvasNet.Scad) | 0.2.0 | DEMA Consulting | DemaConsulting.CanvasNet.Scad renders models written in the OpenSCAD language:… |
+| 2026-12-07 02:58:22 | [DemaConsulting.CanvasNet.Tool](https://www.nuget.org/packages/DemaConsulting.CanvasNet.Tool) | 0.2.0 | DEMA Consulting | DemaConsulting.CanvasNet.Tool is the canvasnet command-line tool: it inspects,… |
+| 2026-12-07 02:58:23 | [DemaConsulting.CanvasNet.VegaLite](https://www.nuget.org/packages/DemaConsulting.CanvasNet.VegaLite) | 0.2.0 | DEMA Consulting | DemaConsulting.CanvasNet.VegaLite renders charts described in the Vega-Lite spe… |
+| 2026-12-07 02:58:23 | [DemaConsulting.CanvasNet.Viewer](https://www.nuget.org/packages/DemaConsulting.CanvasNet.Viewer) | 0.2.0 | DEMA Consulting | DemaConsulting.CanvasNet.Viewer is the library equivalent of the canvasnet comm… |
+| 2026-12-07 03:00:24 | [IronProw.TokenMeter](https://www.nuget.org/packages/IronProw.TokenMeter) | 0.25.0 | iyulab | iron-prow adapter: tier requests (tier:balanced) resolved per candidate from th… |
+| 2026-12-07 03:00:47 | [Blast](https://www.nuget.org/packages/Blast) | 1.0.0 | James Telfer | C# decompressor for the PKWare DCL implode compression format, ported from Mark… |
+| 2026-12-07 03:01:48 | [Raggar.Clients.MinerU](https://www.nuget.org/packages/Raggar.Clients.MinerU) | 0.1.0 | raggar | HTTP client for the MinerU parsing API: upload, parse, poll, and take the resul… |
+| 2026-12-07 03:01:51 | [Raggar.Evaluation](https://www.nuget.org/packages/Raggar.Evaluation) | 0.1.0 | raggar | Retrieval evaluation for RAG: recall@k, MRR and nDCG@k over a JSON case file, p… |
+| 2026-12-07 03:01:52 | [Raggar.Rerank](https://www.nuget.org/packages/Raggar.Rerank) | 0.1.0 | raggar | HTTP rerank client for .NET: Cohere-compatible and Hugging Face TEI wire protoc… |
+| 2026-12-07 03:01:52 | [Raggar.Rerank.Abstractions](https://www.nuget.org/packages/Raggar.Rerank.Abstractions) | 0.1.0 | raggar | Rerank abstractions for .NET: IReranker, candidates and results with retrieval… |
+| 2026-12-07 03:01:53 | [Raggar.Retrieval](https://www.nuget.org/packages/Raggar.Retrieval) | 0.1.0 | raggar | Retrieval building blocks for .NET: reciprocal rank fusion that combines vector… |
+| 2026-12-07 03:06:37 | [Tubatools.CompositionChecker](https://www.nuget.org/packages/Tubatools.CompositionChecker) | 1.2.8 | 图吧工具箱用户 | 输入成分要求，导入坯料与钢水 Excel 文档，自动核对并筛选不合格炉号 |
 
 ## Data source
 
