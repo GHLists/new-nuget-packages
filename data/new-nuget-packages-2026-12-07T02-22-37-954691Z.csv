@@ -1,0 +1,19 @@
+created_at,package,version,authors,description
+2026-12-07T01:30:49.453Z,leightonb.CallFlow,1.0.0,leightonblyth,"A local web app that draws the call graph from any function across your C# solutions and Vue front ends, following the hops an IDE can't: Vue component to store to service to controller over HTTP, interface to implementation, one solution to another over HTTP, NServiceBus messages and MediatR reque…"
+2026-12-07T01:36:52.187Z,SbModbus.PipeStream,0.7.0,MonoLogueChi,Named pipe and anonymous pipe transports for SbModbus.
+2026-12-07T01:43:53.243Z,OpenAutoMapper.Sql.SqlServer,1.1.1,D. Ivahno,"SQL Server provider for OpenAutoMapper.Sql: build-time SQL mapping for Microsoft.Data.SqlClient without an ORM, typed parameters, no runtime reflection (Native AOT)."
+2026-12-07T01:43:54.033Z,OpenAutoMapper.Sql,1.1.1,D. Ivahno,"Build-time SQL mapping without an ORM, provider-neutral core: [Sql] partial methods, table metadata attributes, session and execution helpers over ADO.NET. Use with a provider package such as OpenAutoMapper.Sql.SqlServer."
+2026-12-07T01:43:54.68Z,OpenAutoMapper.Sql.Testing,1.1.1,D. Ivahno,"Schema checks for OpenAutoMapper.Sql: verifies every generated query against a database (result columns, types, nullability, parameter types), one test per query in any test framework."
+2026-12-07T01:43:58.943Z,OpenAutoMapper.Cli,1.1.1,D. Ivahno,"The oam tool for OpenAutoMapper.Sql: scaffold C# table metadata and row types from SQL Server, verify the metadata against a database, write procedure result types, check a project's wiring."
+2026-12-07T01:45:26.333Z,Cails.Sdk,0.2.0,Cails Contributors,Package Description
+2026-12-07T01:45:27.143Z,Cails.Platform.Linux,0.2.0,Cails Contributors,Package Description
+2026-12-07T01:45:27.927Z,Cails.Platform.Mock,0.2.0,Cails Contributors,Package Description
+2026-12-07T01:45:28.73Z,Cails.Platform.Abstractions,0.2.0,Cails Contributors,Package Description
+2026-12-07T01:45:30.283Z,Cails.Cli,0.2.0,Cails Contributors,Package Description
+2026-12-07T01:45:31.033Z,Cails.Assets,0.2.0,Cails Contributors,Package Description
+2026-12-07T01:45:31.777Z,Cails.Core,0.2.0,Cails Contributors,Package Description
+2026-12-07T01:45:32.517Z,Cails.Generators,0.2.0,Cails Contributors,Package Description
+2026-12-07T01:45:33.07Z,Cails.Platform.Windows,0.2.0,Cails Contributors,Package Description
+2026-12-07T01:45:33.803Z,Cails.Platform.MacOS,0.2.0,Cails Contributors,Package Description
+2026-12-07T02:00:24.743Z,AlibabaCloud.SDK.AgentHITLData20260810,1.0.0,Alibaba Cloud,Alibaba Cloud AgentHITLData (20260810) SDK Library for .NET
+2026-12-07T02:12:44.95Z,SplashTheMusical.Layout.Sugiyama,0.2.0-alpha,Ian Johnson,"The layout sugiyama for SplashTheMusical: flowchart, state, class, ER and requirement diagrams laid out by Mermaider's Sugiyama engine."
