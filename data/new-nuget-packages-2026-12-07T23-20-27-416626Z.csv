@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2026-12-07T22:23:53.31Z,Ekom.Payments.Teya,1.1.3,Vettvangur,Ekom Payments Teya - Vettvangur E-Commerce solution
+2026-12-07T22:23:57.227Z,Ekom.Payments.Rapyd,1.1.3,Vettvangur,Ekom Payments Rapyd - Vettvangur E-Commerce solution
+2026-12-07T22:37:40.987Z,SharpColorgram,1.0.0,Colorgram contributors,"Extract dominant color palettes from RGB pixels, PNG, and JPEG images."
+2026-12-07T22:48:12.16Z,AF.Umbraco.Cloudflare.R2.Media.Storage,1.0.0,Adriano Fabri,Cloudflare R2 media storage provider for Umbraco 15/16/17/18 (.NET 9/10; Umbraco 17 and 18 require .NET 10). Uses the AWS SDK for .NET against the R2 S3-compatible endpoint (https://<accountid>.r2.cloudflarestorage.com). Includes R2-backed IFileSystem integration with streaming and multipart upload…
+2026-12-07T22:54:34.937Z,CerbiStream.SqlServer,3.0.0,"Thomas Nelson,Cerbi",SQL Server / Azure SQL database log destination for CerbiStream.
+2026-12-07T22:54:35.54Z,CerbiStream.All,3.0.0,"Thomas Nelson,Cerbi","Metapackage that references CerbiStream core plus every official destination add-on (AWS, Azure, GCP, RabbitMQ, Datadog, Application Insights, OpenTelemetry, SqlServer). Use this when upgrading from CerbiStream 2.0.x and you need the previous full dependency surface."
+2026-12-07T22:59:20.683Z,Appsectarium.linux-x64,1.0.0,dotnetarium,Scan source code and keep the evidence behind application security reviews.
+2026-12-07T23:01:22.083Z,PocketCsvReader.Extractors,2.107.0,Cédric L. Charlier,Composable binary payload extractors for PocketCsvReader and standalone streams.
+2026-12-07T23:06:15.043Z,Appsectarium.win-x64,1.0.0,dotnetarium,Scan source code and keep the evidence behind application security reviews.
+2026-12-07T23:06:29.197Z,SignetSentry.Client,1.4.0,Signet,"The .NET server SDK for the Signet fraud and identity API: device assessments, Shield, email, phone, link and promo checks, ID verification, customers, transactions, workflows, webhooks and reports."
