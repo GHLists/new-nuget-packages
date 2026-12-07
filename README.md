@@ -12,19 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 06:18 UTC
+## Latest list — 2026-12-07 07:22 UTC
 
-New packages created between 2026-12-07 05:20 UTC and 2026-12-07 06:18 UTC.
+New packages created between 2026-12-07 06:18 UTC and 2026-12-07 07:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-07T06-18-52-694424Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-07T07-22-11-255588Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-07 05:21:59 | [ElegantObjects.Analyzers](https://www.nuget.org/packages/ElegantObjects.Analyzers) | 0.2.0 | ElegantObjects.Analyzers | Extensible Elegant Objects C# Roslyn analyzers with actionable diagnostics. |
-| 2026-12-07 05:22:01 | [ElegantObjects.Cli](https://www.nuget.org/packages/ElegantObjects.Cli) | 0.2.0 | ElegantObjects.Cli | Agent-friendly Elegant Objects C# linter. |
-| 2026-12-07 05:25:48 | [BlazorVirtualTagBox](https://www.nuget.org/packages/BlazorVirtualTagBox) | 1.0.0 | jluthi | A Virtual Tag Box built for .NET Blazor |
-| 2026-12-07 05:53:13 | [Meadowlark.Foundation.DataProtection](https://www.nuget.org/packages/Meadowlark.Foundation.DataProtection) | 0.1.0 | Meadowlark Software | ASP.NET data protection keys shared by every process of a service, or by severa… |
-| 2026-12-07 05:53:16 | [Meadowlark.Foundation.AppHost](https://www.nuget.org/packages/Meadowlark.Foundation.AppHost) | 0.1.0 | Meadowlark Software | What every Meadowlark service's Aspire app host shares: a Postgres database who… |
+| 2026-12-07 06:22:36 | [Enigma-Framework](https://www.nuget.org/packages/Enigma-Framework) | 1.0.0 | Enigma | A fast, fully async, Express-style web microframework for .NET on Linux (epoll). |
+| 2026-12-07 06:45:36 | [Codeer.LowCode.Blazor.Connectors.DeskNets](https://www.nuget.org/packages/Codeer.LowCode.Blazor.Connectors.DeskNets) | 0.1.0 | Codeer | Client-side fields for Codeer.LowCode.Blazor.Connectors.DeskNets. Includes the… |
+| 2026-12-07 06:45:46 | [Codeer.LowCode.Blazor.Connectors.DeskNets.Designer](https://www.nuget.org/packages/Codeer.LowCode.Blazor.Connectors.DeskNets.Designer) | 0.1.0 | Codeer | Designer support for Codeer.LowCode.Blazor.Connectors.DeskNets.Server. Register… |
+| 2026-12-07 06:45:57 | [Codeer.LowCode.Blazor.Connectors.DeskNets.Server](https://www.nuget.org/packages/Codeer.LowCode.Blazor.Connectors.DeskNets.Server) | 0.1.0 | Codeer | desknet's NEO (AppSuite) connector for Codeer.LowCode.Blazor. Binds modules to… |
+| 2026-12-07 07:10:53 | [Azure.AI.AgentServer.Core](https://www.nuget.org/packages/Azure.AI.AgentServer.Core) | 1.0.0 | Microsoft | Shared foundation for Azure AI Agent Server packages — provides port binding, h… |
+| 2026-12-07 07:13:15 | [WeValidation](https://www.nuget.org/packages/WeValidation) | 0.1.2 | Emre CIRIK | Free, open-source, strongly-typed fluent validation for .NET: expression-based… |
+| 2026-12-07 07:13:21 | [WeMediator](https://www.nuget.org/packages/WeMediator) | 0.1.2 | Emre CIRIK | Free, open-source mediator for .NET — MIT. Requests, notifications, streams and… |
 
 ## Data source
 
