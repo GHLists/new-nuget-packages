@@ -1,0 +1,13 @@
+created_at,package,version,authors,description
+2026-12-07T20:30:11.47Z,NetEvolve.Ids,0.41.0,"NetEvolve, samtrion",Source generator for strongly typed IDs with zero overhead compared to the raw value.
+2026-12-07T20:35:48.59Z,Copaster.Folders.LocalTools,2026.112.107.2-loca…,Copaster.Folders.LocalTools,Package Description
+2026-12-07T20:41:30.107Z,En16931Sharp,0.1.0,Kyle Hinton,"Native, zero-Java, offline .NET 8+ library for parsing and validating EN 16931 and Peppol BIS Billing 3.0 (UBL 2.1) e-invoices."
+2026-12-07T20:41:44.92Z,Jpcl,2.2.0,Clove Twilight,Read and write JPCL configuration files.
+2026-12-07T20:41:46.323Z,Jpcl.Cli,2.2.0,Clove Twilight,"Command-line tools for checking, formatting, and converting JPCL configuration files."
+2026-12-07T20:47:26.007Z,IKVM17,8.16.0,"Erik Repo,Jerome Haltom,Shad Storhaug",Java SE 17 Virtual Machine for .NET
+2026-12-07T20:48:09.173Z,Vulthil.Extensions.Retention,2.0.0,Vulthil,"Retention sweep for Vulthil — one hosted service that periodically deletes a store's old entries in bounded batches. Vulthil.SharedKernel.Outbox and Vulthil.Messaging.Inbox run their retention through it, and any store that can delete entries older than a cutoff can register its own sweep."
+2026-12-07T20:52:59.987Z,Microsoft.Agents.AI.A2A,1.29.0-rc1,Microsoft,Provides Microsoft Agent Framework support for Agent2Agent (A2A) protocol.
+2026-12-07T21:00:35.09Z,Elsa.ReactStudio.Dashboard,3.11.0,Elsa Workflows Community,Elsa React Studio Preview. Opt-in; the Blazor Studio remains the default.
+2026-12-07T21:00:36.627Z,Elsa.ReactStudio.Host,3.11.0,Elsa Workflows Community,Elsa React Studio Preview. Opt-in; the Blazor Studio remains the default.
+2026-12-07T21:00:36.73Z,Elsa.ReactStudio.Secrets,3.11.0,Elsa Workflows Community,Elsa React Studio Preview. Opt-in; the Blazor Studio remains the default.
+2026-12-07T21:00:38.057Z,Elsa.ReactStudio.UserTasks,3.11.0,Elsa Workflows Community,Elsa React Studio Preview. Opt-in; the Blazor Studio remains the default.
