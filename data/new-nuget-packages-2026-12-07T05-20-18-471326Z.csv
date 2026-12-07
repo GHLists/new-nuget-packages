@@ -1,0 +1,16 @@
+created_at,package,version,authors,description
+2026-12-07T04:21:26.363Z,DemaConsulting.AgentKit.Agents.ChatClient,0.1.0,DEMA Consulting,"Builds a Microsoft Agent Framework agent from any Microsoft.Extensions.AI IChatClient, installing AgentKit's image-promoting decorator so a tool-returned image reaches the model on providers that would otherwise drop it, and gives a host-built agent AgentKit tools per conversation through a context…"
+2026-12-07T04:21:27.51Z,DemaConsulting.AgentKit.Agents.Copilot,0.1.0,DEMA Consulting,"A Microsoft Agent Framework AIAgent on a GitHub Copilot runtime AgentKit starts and owns (the installed Copilot CLI by default, version-checked, or the SDK's bundled runtime on request; Empty mode, the host's COPILOT_ and GITHUB_COPILOT_ variables withheld apart from an allow-listed credential, net…"
+2026-12-07T04:21:28.59Z,DemaConsulting.AgentKit.Agents.Ollama,0.1.0,DEMA Consulting,"Reports the context window an Ollama server will enforce for a model, and which figure that came from, so an AgentKit compacting session over an Ollama chat client is told a window it can trust rather than a guess"
+2026-12-07T04:21:29.77Z,DemaConsulting.AgentKit.Core,0.1.0,DEMA Consulting,Policy primitives and guarded tool construction for building safe AI agent tools in .NET
+2026-12-07T04:21:30.81Z,DemaConsulting.AgentKit.Tools,0.1.0,DEMA Consulting,"A general-purpose pack of guarded tool families for AI agents, composed through the AgentKit Core contract"
+2026-12-07T04:21:31.567Z,DemaConsulting.AgentKit.Tools.Visual,0.1.0,DEMA Consulting,"Guarded image, document and diagram tools for AI agents - read, view, crop and trim pictures and documents, and draw the diagrams an agent writes, within the application's path grants - composed through the AgentKit Core contract"
+2026-12-07T04:36:27.907Z,DemaConsulting.Rendering.CanvasNet,0.3.0,DEMA Consulting,"CanvasNet raster renderers (PNG and JPEG) for the DEMA Consulting rendering library, with an embedded Noto Sans font for pixel-identical output"
+2026-12-07T04:49:26.08Z,Mochi.CLI,0.1.0,Javier Sarmiento,Cross-platform declarative UI framework for .NET
+2026-12-07T04:49:27.17Z,Mochi.UI.Controls,0.1.0,Javier Sarmiento,Package Description
+2026-12-07T04:49:28.273Z,Mochi.UI.Core,0.1.0,Javier Sarmiento,Package Description
+2026-12-07T04:49:29.397Z,Mochi.UI.Hosting.Avalonia,0.1.0,Javier Sarmiento,Package Description
+2026-12-07T04:49:30.567Z,Mochi.UI.Layout,0.1.0,Javier Sarmiento,Package Description
+2026-12-07T04:49:31.723Z,Mochi.UI.MVVM,0.1.0,Javier Sarmiento,Package Description
+2026-12-07T04:49:32.78Z,Mochi.UI.Navigation,0.1.0,Javier Sarmiento,Package Description
+2026-12-07T04:49:33.843Z,Mochi.UI.Runtime,0.1.0,Javier Sarmiento,Package Description
