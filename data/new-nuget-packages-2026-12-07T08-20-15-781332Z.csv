@@ -1,0 +1,12 @@
+created_at,package,version,authors,description
+2026-12-07T07:36:42.557Z,SuperCli.PluginSdk,0.2.0,SuperCli,Build and publish Native AOT command plugins for SuperCli hosts.
+2026-12-07T07:36:49.14Z,SimpleCAD,1.0.0,SimpleCAD,Package Description
+2026-12-07T07:53:25.06Z,ProgrammerCpp.Windows.Cpp20,1.0.0,ProgrammerCpp,"A modern C++20 header-only library for Windows API development by ProgrammerCpp (@ProgrammerCpp), providing lightweight RAII wrappers and utilities."
+2026-12-07T08:08:31.4Z,AgentHub.Shared.TenantGuard.EntityFrameworkCore,1.0.0,AgentHub.Shared.TenantGuard.EntityFrameworkCore,Package Description
+2026-12-07T08:09:07.563Z,Chetah.Sqlite,0.1.0,th3akii,"SQLite provider for Chetah, a schema-first .NET ORM: typed query builders, generated models and transactions over Microsoft.Data.Sqlite. Brings in Chetah.Core."
+2026-12-07T08:09:08.883Z,Chetah.Cli,0.1.0,th3akii,"The chetah .NET tool: schema migrations (diff, apply, repair), typed C# model generation and an interactive TUI for Chetah projects on PostgreSQL or SQLite. Both providers are bundled."
+2026-12-07T08:09:09.547Z,Chetah.Postgres,0.1.0,th3akii,"PostgreSQL provider for Chetah, a schema-first .NET ORM: typed query builders, generated models and transactions over Npgsql. Brings in Chetah.Core."
+2026-12-07T08:09:10.12Z,Chetah.Core,0.1.0,th3akii,"Chetah core: the provider-independent query builders, SQL compiler, schema model and parser, and runtime shared by the Chetah.Postgres and Chetah.Sqlite providers. Install a provider package instead; it brings this one in."
+2026-12-07T08:10:30.407Z,Elastic.Transport.Extensions.Http,2.0.0,Elastic and contributors,"Sends Elastic.Transport requests through IHttpClientFactory: the named client's handler pipeline, with resilience and logging handlers, on a primary handler that is built from the transport's own connection settings."
+2026-12-07T08:10:31.903Z,Elastic.Transport.Extensions.DependencyInjection,2.0.0,Elastic and contributors,"Registers Elastic.Transport with Microsoft.Extensions.DependencyInjection: a singleton transport built from IConfiguration or code, keyed transports for several clusters, and logging through ILogger."
+2026-12-07T08:11:31.323Z,AgentHub.Shared.TenantGuard.Ots,0.0.1,AgentHub.Shared.TenantGuard.Ots,Package Description
