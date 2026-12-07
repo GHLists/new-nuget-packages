@@ -12,42 +12,41 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 00:19 UTC
+## Latest list — 2026-12-07 01:20 UTC
 
-New packages created between 2026-12-06 23:20 UTC and 2026-12-07 00:19 UTC.
+New packages created between 2026-12-07 00:19 UTC and 2026-12-07 01:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-07T00-19-18-386408Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-07T01-20-23-395635Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-06 23:22:56 | [Sachssoft.Sasogine.Scripting](https://www.nuget.org/packages/Sachssoft.Sasogine.Scripting) | 0.15.0-alpha | Tobias Sachs | Language-independent scripting infrastructure for the Sasogine game engine. |
-| 2026-12-06 23:23:18 | [Sachssoft.Sasogine.Templates](https://www.nuget.org/packages/Sachssoft.Sasogine.Templates) | 0.15.0-alpha | Tobias Sachs | Project templates for the Sasogine game engine. |
-| 2026-12-06 23:30:04 | [GaWeCodes.Thessera.Analyzers](https://www.nuget.org/packages/GaWeCodes.Thessera.Analyzers) | 1.0.0 | GaWeCodes | Compile-time twin of Thessera's startup and runtime checks: an aggregate withou… |
-| 2026-12-06 23:30:04 | [GaWeCodes.Thessera.Application](https://www.nuget.org/packages/GaWeCodes.Thessera.Application) | 1.0.0 | GaWeCodes | The contracts a Thessera application layer talks to: commands, queries and thei… |
-| 2026-12-06 23:30:04 | [GaWeCodes.Thessera.Core](https://www.nuget.org/packages/GaWeCodes.Thessera.Core) | 1.0.0 | GaWeCodes | The Thessera composition root and runtime: AddThessera, the CQRS dispatcher, do… |
-| 2026-12-06 23:30:04 | [GaWeCodes.Thessera.Domain](https://www.nuget.org/packages/GaWeCodes.Thessera.Domain) | 1.0.0 | GaWeCodes | Tactical DDD building blocks - aggregates, entities, domain events, typed ident… |
-| 2026-12-06 23:30:05 | [GaWeCodes.Thessera.Gdpr](https://www.nuget.org/packages/GaWeCodes.Thessera.Gdpr) | 1.0.0 | GaWeCodes | Crypto-shredding for Thessera: fields marked [PersonalData] are encrypted with… |
-| 2026-12-06 23:30:05 | [GaWeCodes.Thessera.Messaging.RabbitMq](https://www.nuget.org/packages/GaWeCodes.Thessera.Messaging.RabbitMq) | 1.0.0 | GaWeCodes | Publishes Thessera integration events to RabbitMQ and subscribes to other bound… |
-| 2026-12-06 23:30:05 | [GaWeCodes.Thessera.Npgsql](https://www.nuget.org/packages/GaWeCodes.Thessera.Npgsql) | 1.0.0 | GaWeCodes | The PostgreSQL error knowledge both Thessera stores share: transient-fault dete… |
-| 2026-12-06 23:30:06 | [GaWeCodes.Thessera.Persistence.EfCore](https://www.nuget.org/packages/GaWeCodes.Thessera.Persistence.EfCore) | 1.0.0 | GaWeCodes | The database-agnostic half of Thessera state-stored persistence: state reconcil… |
-| 2026-12-06 23:30:06 | [GaWeCodes.Thessera.Persistence.EfCore.Postgres](https://www.nuget.org/packages/GaWeCodes.Thessera.Persistence.EfCore.Postgres) | 1.0.0 | GaWeCodes | Stores Thessera aggregates as state in PostgreSQL through EF Core, with the dom… |
-| 2026-12-06 23:30:07 | [GaWeCodes.Thessera.Persistence.Marten](https://www.nuget.org/packages/GaWeCodes.Thessera.Persistence.Marten) | 1.0.0 | GaWeCodes | Stores Thessera aggregates as an event stream in PostgreSQL through Marten, wit… |
-| 2026-12-06 23:30:07 | [GaWeCodes.Thessera.Testing](https://www.nuget.org/packages/GaWeCodes.Thessera.Testing) | 1.0.0 | GaWeCodes | Test helpers for a Thessera domain: aggregate convention checks that move the r… |
-| 2026-12-06 23:30:07 | [GaWeCodes.Thessera.Wolverine](https://www.nuget.org/packages/GaWeCodes.Thessera.Wolverine) | 1.0.0 | GaWeCodes | The Wolverine runtime leg of Thessera: durable local queues for domain events a… |
-| 2026-12-06 23:35:33 | [Animal.Casino.Tables](https://www.nuget.org/packages/Animal.Casino.Tables) | 1.0.0 | Gary E. Kellstrom, III | Ready-to-play casino tables for MonoGame games, on top of Animal.Casino and its… |
-| 2026-12-06 23:35:41 | [Animal.Battles](https://www.nuget.org/packages/Animal.Battles) | 1.0.0 | Gary E. Kellstrom, III | Turn-based creature battles for games: teams of up to three with one out at a t… |
-| 2026-12-06 23:53:11 | [CodeBrix.WebPlatform.GameEngine.ApacheLicenseForever](https://www.nuget.org/packages/CodeBrix.WebPlatform.GameEngine.ApacheLicenseForever) | 1.0.340.1432 | Jeremy Ellis | A 2D and 2.5D game engine for the Rust-to-WebAssembly browser frontend of a Cod… |
-| 2026-12-06 23:53:47 | [CodeBrix.WebPlatform.GameEngine.CardsAndDice.ApacheLicenseForever](https://www.nuget.org/packages/CodeBrix.WebPlatform.GameEngine.CardsAndDice.ApacheLicenseForever) | 1.0.340.1432 | Jeremy Ellis | Cards, decks, piles, dice and an animated tabletop for the Rust-to-WebAssembly… |
-| 2026-12-06 23:56:02 | [AIGuiders.Platform.LanguageIntelligence.Bundled](https://www.nuget.org/packages/AIGuiders.Platform.LanguageIntelligence.Bundled) | 0.31.1 | AI Guiders | Bundled editor slash commands and catalog projections (GUIDERS-ADR-0025 P1, ADR… |
-| 2026-12-06 23:56:03 | [AIGuiders.Platform.LanguageIntelligence.Edit](https://www.nuget.org/packages/AIGuiders.Platform.LanguageIntelligence.Edit) | 0.31.1 | AI Guiders | Editor buffer context and command registry (GUIDERS-ADR-0025 P1, ADR-0043). |
-| 2026-12-06 23:56:04 | [AIGuiders.Platform.LanguageIntelligence.Line](https://www.nuget.org/packages/AIGuiders.Platform.LanguageIntelligence.Line) | 0.31.1 | AI Guiders | Line-range parse and text ops (GUIDERS-ADR-0025 P1, ADR-0043). |
-| 2026-12-06 23:56:05 | [AIGuiders.Platform.LanguageIntelligence.Markup](https://www.nuget.org/packages/AIGuiders.Platform.LanguageIntelligence.Markup) | 0.31.1 | AI Guiders | Text dialects and insert transforms (GUIDERS-ADR-0025 P1, ADR-0043). |
-| 2026-12-07 00:02:02 | [DemaConsulting.LintMark](https://www.nuget.org/packages/DemaConsulting.LintMark) | 0.1.0 | DEMA Consulting | Markdown linting and formatting tool for DEMA Consulting |
-| 2026-12-07 00:02:42 | [DemaConsulting.TextLint](https://www.nuget.org/packages/DemaConsulting.TextLint) | 0.1.0 | DEMA Consulting | DEMA Consulting TextLint library for fast linting of code and documentation |
-| 2026-12-07 00:02:43 | [DemaConsulting.TextLint.Tool](https://www.nuget.org/packages/DemaConsulting.TextLint.Tool) | 0.1.0 | DEMA Consulting | DEMA Consulting TextLint command-line tool |
-| 2026-12-07 00:04:58 | [MyAgents.Aspire](https://www.nuget.org/packages/MyAgents.Aspire) | 1.6.0 | Michspirit99 | .NET Aspire integration for MyAgents Community — wires PostgreSQL durable runs,… |
-| 2026-12-07 00:07:28 | [CodeBrix.WebPlatform.PlayTest.ApacheLicenseForever](https://www.nuget.org/packages/CodeBrix.WebPlatform.PlayTest.ApacheLicenseForever) | 1.0.341.6 | Jeremy Ellis | User-level tests, written in C#, for CodeBrix.WebPlatform web applications: a t… |
-| 2026-12-07 00:07:35 | [Wayfinder.Calculations](https://www.nuget.org/packages/Wayfinder.Calculations) | 0.30.0 | Jonny Muir | The Wayfinder calculation language on its own: a total, side-effect-free expres… |
+| 2026-12-07 00:21:23 | [DiffUtils.Core](https://www.nuget.org/packages/DiffUtils.Core) | 0.3.12 | diffutils.net contributors | A managed port of GNU diffutils 3.12: diff, cmp, diff3 and sdiff with the outpu… |
+| 2026-12-07 00:21:24 | [DiffUtils.Hosting](https://www.nuget.org/packages/DiffUtils.Hosting) | 0.3.12 | diffutils.net contributors | Host settings and the System.IO file system for DiffUtils.Core, taken from the… |
+| 2026-12-07 00:24:17 | [ContractGate.Adapters.AspNetCore](https://www.nuget.org/packages/ContractGate.Adapters.AspNetCore) | 0.1.0 | Contract Gate contributors | Contract Gate adapter for ASP.NET Core minimal APIs and controllers: builds the… |
+| 2026-12-07 00:24:17 | [ContractGate.Infrastructure](https://www.nuget.org/packages/ContractGate.Infrastructure) | 0.1.0 | Contract Gate contributors | Contract Gate infrastructure: OpenAPI (JSON/YAML), GraphQL SDL and protobuf par… |
+| 2026-12-07 00:24:18 | [ContractGate.Adapters.Swashbuckle](https://www.nuget.org/packages/ContractGate.Adapters.Swashbuckle) | 0.1.0 | Contract Gate contributors | Contract Gate adapter for ASP.NET Core + Swashbuckle: produces the normalized c… |
+| 2026-12-07 00:24:18 | [ContractGate.Domain](https://www.nuget.org/packages/ContractGate.Domain) | 0.1.0 | Contract Gate contributors | Contract Gate domain: normalized contract model, change classification, gate po… |
+| 2026-12-07 00:24:19 | [ContractGate.Tool](https://www.nuget.org/packages/ContractGate.Tool) | 0.1.0 | Contract Gate contributors | contract-gate .NET tool: API breaking-change and event schema gates. |
+| 2026-12-07 00:24:20 | [ContractGate.Adapters.NSwag](https://www.nuget.org/packages/ContractGate.Adapters.NSwag) | 0.1.0 | Contract Gate contributors | Contract Gate adapter for ASP.NET Core + NSwag: produces the normalized contrac… |
+| 2026-12-07 00:24:20 | [ContractGate.Application](https://www.nuget.org/packages/ContractGate.Application) | 0.1.0 | Contract Gate contributors | Contract Gate application layer: use cases and the ports that schema-source ada… |
+| 2026-12-07 00:28:16 | [Cloudfort.Tez](https://www.nuget.org/packages/Cloudfort.Tez) | 0.1.0 | Cloudfort.Tez | .NET client SDK for the Tez realtime engine (UDP or WebSocket tunnel) |
+| 2026-12-07 00:30:27 | [SharpSCTP](https://www.nuget.org/packages/SharpSCTP) | 0.0.1 | Lukas Volf | SCTP (RFC 9260) over any datagram transport, of partial reliability (RFC 3758)… |
+| 2026-12-07 00:37:55 | [DemaConsulting.YamlLint](https://www.nuget.org/packages/DemaConsulting.YamlLint) | 0.1.0 | DEMA Consulting | DEMA Consulting YamlLint library for linting and fixing YAML files |
+| 2026-12-07 00:37:55 | [DemaConsulting.YamlLint.Tool](https://www.nuget.org/packages/DemaConsulting.YamlLint.Tool) | 0.1.0 | DEMA Consulting | DEMA Consulting YamlLint command-line tool |
+| 2026-12-07 00:39:30 | [Viga](https://www.nuget.org/packages/Viga) | 1.0.0 | novama | Core building blocks for .NET applications: results, extensions and common prim… |
+| 2026-12-07 00:39:33 | [Viga.Logging](https://www.nuget.org/packages/Viga.Logging) | 1.0.0 | novama | Logging settings that bind from configuration (console, file, Loki) and redacti… |
+| 2026-12-07 00:41:01 | [Corely.DeviceLink](https://www.nuget.org/packages/Corely.DeviceLink) | 1.0.0 | Corely.DeviceLink | The API side of the Corely device link: Ed25519 device signatures as a Corely.S… |
+| 2026-12-07 00:41:53 | [Viga.Logging.Serilog](https://www.nuget.org/packages/Viga.Logging.Serilog) | 1.0.0 | novama | Configures Serilog from Viga.Logging settings: console, rolling file and Grafan… |
+| 2026-12-07 00:41:54 | [Viga.Hosting](https://www.nuget.org/packages/Viga.Hosting) | 1.0.0 | novama | Helpers for the .NET generic host: the kind of environment (development, testin… |
+| 2026-12-07 00:43:24 | [Cloudfort.Top](https://www.nuget.org/packages/Cloudfort.Top) | 0.1.0 | Cloudfort.Top | .NET client SDK for the Top leaderboard, ranking and matchmaking service |
+| 2026-12-07 00:48:39 | [Viga.IO](https://www.nuget.org/packages/Viga.IO) | 1.0.0 | novama | File and stream utilities for .NET: checksums, portable file names and paths, f… |
+| 2026-12-07 00:49:09 | [Viga.Configuration](https://www.nuget.org/packages/Viga.Configuration) | 1.0.0 | novama | Configuration helpers for Microsoft.Extensions.Configuration: ${VAR} substituti… |
+| 2026-12-07 00:49:22 | [Viga.Camera](https://www.nuget.org/packages/Viga.Camera) | 1.0.0 | novama | Camera capture without UI on Windows, Linux and macOS, built on OpenCvSharp: li… |
+| 2026-12-07 00:51:49 | [Viga.Windows](https://www.nuget.org/packages/Viga.Windows) | 1.0.0 | novama | Windows information without UI: a hardware fingerprint and hardware details fro… |
+| 2026-12-07 00:58:29 | [Qwen3TTS](https://www.nuget.org/packages/Qwen3TTS) | 0.1.1 | dongfangzhizhu | Qwen3-TTS 的纯 C/CUDA 原生推理引擎与 .NET 封装（不依赖 Python）。支持预置音色、指令式音色设计与参考音频音色复制，Windows… |
+| 2026-12-07 00:58:55 | [Levee.Identity](https://www.nuget.org/packages/Levee.Identity) | 0.8.0 | rkingon | The .NET framework that keeps your AI in check: wrong code fails the build with… |
+| 2026-12-07 01:09:25 | [AwAUI](https://www.nuget.org/packages/AwAUI) | 0.1.1 | AwAUI | AwAUI metapackage: core runtime, default software renderer, text stack, standar… |
+| 2026-12-07 01:11:45 | [yallroad](https://www.nuget.org/packages/yallroad) | 0.0.1 | Fixin Labs LLC | Y'all Road: fast diff and merge by Fixin Labs. Coming soon. |
 
 ## Data source
 

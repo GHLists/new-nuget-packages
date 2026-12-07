@@ -1,0 +1,28 @@
+created_at,package,version,authors,description
+2026-12-07T00:21:23.96Z,DiffUtils.Core,0.3.12,diffutils.net contributors,"A managed port of GNU diffutils 3.12: diff, cmp, diff3 and sdiff with the output, messages and exit codes of GNU. It reads files through a file system the caller provides."
+2026-12-07T00:21:24.507Z,DiffUtils.Hosting,0.3.12,diffutils.net contributors,"Host settings and the System.IO file system for DiffUtils.Core, taken from the process and machine as the GNU tools take them."
+2026-12-07T00:24:17.343Z,ContractGate.Adapters.AspNetCore,0.1.0,Contract Gate contributors,"Contract Gate adapter for ASP.NET Core minimal APIs and controllers: builds the normalized contract straight from ApiExplorer and System.Text.Json metadata, with no OpenAPI generator in between."
+2026-12-07T00:24:17.843Z,ContractGate.Infrastructure,0.1.0,Contract Gate contributors,"Contract Gate infrastructure: OpenAPI (JSON/YAML), GraphQL SDL and protobuf parsing, git and file sources, event registry and consumer manifest adapters, reports."
+2026-12-07T00:24:18.497Z,ContractGate.Adapters.Swashbuckle,0.1.0,Contract Gate contributors,Contract Gate adapter for ASP.NET Core + Swashbuckle: produces the normalized contract from the in-process OpenAPI (Swagger) document.
+2026-12-07T00:24:18.997Z,ContractGate.Domain,0.1.0,Contract Gate contributors,"Contract Gate domain: normalized contract model, change classification, gate policy and event registry rules. No I/O."
+2026-12-07T00:24:19.553Z,ContractGate.Tool,0.1.0,Contract Gate contributors,contract-gate .NET tool: API breaking-change and event schema gates.
+2026-12-07T00:24:20.143Z,ContractGate.Adapters.NSwag,0.1.0,Contract Gate contributors,Contract Gate adapter for ASP.NET Core + NSwag: produces the normalized contract from the in-process NSwag OpenAPI document.
+2026-12-07T00:24:20.603Z,ContractGate.Application,0.1.0,Contract Gate contributors,Contract Gate application layer: use cases and the ports that schema-source adapters implement.
+2026-12-07T00:28:16.507Z,Cloudfort.Tez,0.1.0,Cloudfort.Tez,.NET client SDK for the Tez realtime engine (UDP or WebSocket tunnel)
+2026-12-07T00:30:27.2Z,SharpSCTP,0.0.1,Lukas Volf,"SCTP (RFC 9260) over any datagram transport, of partial reliability (RFC 3758) and stream reset (RFC 6525), and WebRTC data channels on top of it (RFC 8831, DCEP RFC 8832). No native dependencies."
+2026-12-07T00:37:55.26Z,DemaConsulting.YamlLint,0.1.0,DEMA Consulting,DEMA Consulting YamlLint library for linting and fixing YAML files
+2026-12-07T00:37:55.653Z,DemaConsulting.YamlLint.Tool,0.1.0,DEMA Consulting,DEMA Consulting YamlLint command-line tool
+2026-12-07T00:39:30.853Z,Viga,1.0.0,novama,"Core building blocks for .NET applications: results, extensions and common primitives."
+2026-12-07T00:39:33.727Z,Viga.Logging,1.0.0,novama,"Logging settings that bind from configuration (console, file, Loki) and redaction of sensitive data, independent of the logging library."
+2026-12-07T00:41:01.363Z,Corely.DeviceLink,1.0.0,Corely.DeviceLink,"The API side of the Corely device link: Ed25519 device signatures as a Corely.Security provider, the signed request message and headers, firmware version numbers and minimums, and which firmware to announce to a device."
+2026-12-07T00:41:53.567Z,Viga.Logging.Serilog,1.0.0,novama,"Configures Serilog from Viga.Logging settings: console, rolling file and Grafana Loki sinks, with redaction of sensitive data."
+2026-12-07T00:41:54.98Z,Viga.Hosting,1.0.0,novama,"Helpers for the .NET generic host: the kind of environment (development, testing, staging, acceptance, production) from its name, and logging of the application, version and runtime when it starts and stops."
+2026-12-07T00:43:24.913Z,Cloudfort.Top,0.1.0,Cloudfort.Top,".NET client SDK for the Top leaderboard, ranking and matchmaking service"
+2026-12-07T00:48:39.287Z,Viga.IO,1.0.0,novama,"File and stream utilities for .NET: checksums, portable file names and paths, file availability, stream reading and file-system watching."
+2026-12-07T00:49:09.583Z,Viga.Configuration,1.0.0,novama,"Configuration helpers for Microsoft.Extensions.Configuration: ${VAR} substitution after parsing, key/value (.env style) files, and settings bound and validated at startup."
+2026-12-07T00:49:22.53Z,Viga.Camera,1.0.0,novama,"Camera capture without UI on Windows, Linux and macOS, built on OpenCvSharp: list cameras, receive frames, take pictures, record video, and notice a disconnected camera."
+2026-12-07T00:51:49.54Z,Viga.Windows,1.0.0,novama,"Windows information without UI: a hardware fingerprint and hardware details from WMI, the Windows release, the installed .NET Framework, and the current user and groups."
+2026-12-07T00:58:29.343Z,Qwen3TTS,0.1.1,dongfangzhizhu,Qwen3-TTS 的纯 C/CUDA 原生推理引擎与 .NET 封装（不依赖 Python）。支持预置音色、指令式音色设计与参考音频音色复制，Windows/Linux 双平台。
+2026-12-07T00:58:55.89Z,Levee.Identity,0.8.0,rkingon,"The .NET framework that keeps your AI in check: wrong code fails the build with the fix in the error, and what the build can't see, Postgres refuses. Sign-in composed into the Host the same way every time: ASP.NET Core Identity's users and OpenIddict's server, their tables a context and a role of t…"
+2026-12-07T01:09:25.067Z,AwAUI,0.1.1,AwAUI,"AwAUI metapackage: core runtime, default software renderer, text stack, standard controls, and the Fluent theme."
+2026-12-07T01:11:45.17Z,yallroad,0.0.1,Fixin Labs LLC,Y'all Road: fast diff and merge by Fixin Labs. Coming soon.
