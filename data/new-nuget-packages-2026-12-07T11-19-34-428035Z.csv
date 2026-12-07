@@ -1,0 +1,49 @@
+created_at,package,version,authors,description
+2026-12-07T10:20:09.69Z,WaliyeMassar.MassarMoyenne,1.0.0,Waliye Massar,"Unofficial Moroccan grade calculator for Massar marks: subject and weighted averages (moyenne) out of 20, bac average (50% national, 25% regional, 25% continuous), the national-exam mark still needed, mentions in French and Arabic, an offline Code Massar format check and the 2026-2027 school calend…"
+2026-12-07T10:25:35.607Z,Asteroid.Doctools,1.0.0,Asteroid.Doctools,项目正式记录工具（docs/v2）：初始化记录树、出生、校验、读取、历史与归档；与游戏框架零依赖。
+2026-12-07T10:48:56.503Z,Routebase.McpServer,2.1.0,Routebase GmbH,"This package runs the Routebase MCP server over stdio for Visual Studio, VS Code and other MCP clients. With it, AI agents design, mock, test and document APIs from one OpenAPI specification in Routebase, and they act under the permissions of the API key they are given. A Routebase account and an A…"
+2026-12-07T10:51:53.12Z,CSharpHDL.Abstractions,1.0.0,d-coding,"Hardware declaration types for C# HDL, including modules, ports, signals, registers, bit widths, and clocked processes."
+2026-12-07T10:52:17.66Z,CSharpHDL.Model,1.0.0,d-coding,"The C# HDL hardware intermediate representation, model descriptors, and source locations."
+2026-12-07T10:52:39.787Z,CSharpHDL.Protocol,1.0.0,d-coding,"Canonical JSON, payload validation, and portable identities shared by C# HDL hosts and workers."
+2026-12-07T10:53:03.683Z,CSharpHDL.Ams,1.0.0,d-coding,"Mixed-signal simulation contracts for sampled analog models, converters, and solver coupling."
+2026-12-07T10:53:26.767Z,CSharpHDL.Clocks,1.0.0,d-coding,"Clock-domain descriptions, crossing analysis, synchronizers, and asynchronous FIFO support for C# HDL designs."
+2026-12-07T10:53:49.233Z,CSharpHDL.Compiler,1.0.0,d-coding,Roslyn-based analysis and lowering of C# HDL declarations into a hardware model with source diagnostics.
+2026-12-07T10:54:11.367Z,CSharpHDL.Compiler.Sdk,1.0.0,d-coding,Build integration and a Roslyn source generator for compiling C# HDL designs in .NET projects.
+2026-12-07T10:54:35.74Z,CSharpHDL.Examples.Uart,1.0.0,d-coding,"Compiled C# HDL UART reference design with the connected register bank, FIFO, PWM, and UART witness."
+2026-12-07T10:55:01.483Z,CSharpHDL.Runner.Models,1.0.0,d-coding,"Execution requests, results, stimulus, and assertion models shared by C# HDL runner components."
+2026-12-07T10:55:27.443Z,CSharpHDL.Runtime,1.0.0,d-coding,"Native .NET simulation runtime for generated C# HDL models, with scheduled inputs and observable results."
+2026-12-07T10:55:53.407Z,CSharpHDL.Traces,1.0.0,d-coding,Trace contracts and queries for inspecting C# HDL simulation observations and producing VCD.
+2026-12-07T10:55:53.46Z,RudderStack.AI.ModelContextProtocol,0.18.0,RudderStack,RudderStack AI events for MCP servers: server tracking for the official ModelContextProtocol SDK.
+2026-12-07T10:56:15.33Z,Kable.EtherNetIp,1.12.0,Johnny,Asynchronous ODVA EtherNet/IP Explicit Messaging (TCP 44818) CIP client and codec for Kable.
+2026-12-07T10:56:19.563Z,Kable.Hsms,1.12.0,Johnny,Asynchronous SEMI E37 HSMS-SS and SEMI E5 SECS-II client and codec for Kable.
+2026-12-07T10:56:29.27Z,Kable.S7,1.12.0,Johnny,"Asynchronous Siemens S7comm (RFC1006 ISO-on-TCP, TCP 102) PLC client and codec for Kable."
+2026-12-07T10:56:35.64Z,Kable.Xgt,1.12.0,Johnny,Asynchronous LS ELECTRIC XGT FEnet Ethernet (TCP 2004) protocol client and codec for Kable.
+2026-12-07T10:56:40.577Z,CSharpHDL.Verilog,1.0.0,d-coding,Verilog export APIs for supported C# HDL hardware models.
+2026-12-07T10:57:10.62Z,CSharpHDL.Verilog.Models,1.0.0,d-coding,"Request, result, and diagnostic models shared by C# HDL Verilog workflows."
+2026-12-07T10:57:36.48Z,CSharpHDL.Verilog.Physical,1.0.0,d-coding,Verilog support for constraints and physical projections used by C# HDL export workflows.
+2026-12-07T10:58:11.347Z,CSharpHDL.Vhdl,1.0.0,d-coding,VHDL export APIs for supported C# HDL hardware models.
+2026-12-07T10:58:26.077Z,GeWuYou.GFramework.Gameplay.Stats,1.3.0,GFramework.Gameplay.Stats,Engine-independent ordered evaluation of gameplay statistics.
+2026-12-07T10:58:40.09Z,CSharpHDL.Vhdl.Models,1.0.0,d-coding,"Request, result, and diagnostic models shared by C# HDL VHDL workflows."
+2026-12-07T10:59:50.753Z,CSharpHDL.Eda,1.0.0,d-coding,"FPGA workflow APIs for board profiles, constraints, netlists, build planning, and local tool jobs."
+2026-12-07T11:00:22.33Z,CSharpHDL.Generators,1.0.0,d-coding,Roslyn generator implementation that emits C# HDL model descriptors and build diagnostics.
+2026-12-07T11:00:48.483Z,CSharpHDL.ManagedKernels,1.0.0,d-coding,Managed kernel contracts and execution support for selected computations in C# HDL workflows.
+2026-12-07T11:01:10.393Z,CSharpHDL.Registers,1.0.0,d-coding,"Native simulation transport for exercising register requests, responses, and resets."
+2026-12-07T11:02:05.113Z,CSharpHDL.Services,1.0.0,d-coding,"Shared C# HDL service contracts for project, trace, and debugging clients."
+2026-12-07T11:02:11.78Z,Ucitem,0.1.0,UCITEM,"UCITEM API v1 client for .NET (netstandard2.0: .NET Framework 4.6.2+, .NET 6/8+). No dependencies."
+2026-12-07T11:02:34.65Z,CSharpHDL.Traces.Mixed,1.0.0,d-coding,Mixed-signal trace support for inspecting digital and sampled analog results together.
+2026-12-07T11:02:59.677Z,CSharpHDL.Verilog.Host,1.0.0,d-coding,Host APIs for running the C# HDL Verilog workflow.
+2026-12-07T11:03:30.897Z,CSharpHDL.Verilog.Source,1.0.0,d-coding,Source and source-map contracts for C# HDL Verilog workflows.
+2026-12-07T11:04:01.46Z,CSharpHDL.Vhdl.Host,1.0.0,d-coding,Host APIs for running the C# HDL VHDL workflow.
+2026-12-07T11:04:28.9Z,CSharpHDL.Vhdl.Source,1.0.0,d-coding,Source and source-map contracts for C# HDL VHDL workflows.
+2026-12-07T11:04:58.747Z,CSharpHDL.Eda.ToolHost,1.0.0,d-coding,Process host for executing C# HDL EDA jobs with configured tool paths and resource limits.
+2026-12-07T11:05:24.067Z,CSharpHDL.Runner,1.0.0,d-coding,"Simulation runner for applying stimuli, evaluating assertions, and capturing execution evidence."
+2026-12-07T11:05:47.62Z,CSharpHDL.Runner.Native,1.0.0,d-coding,Runner integration for executing test cases in the native C# HDL simulation runtime.
+2026-12-07T11:06:37.913Z,CSharpHDL.Services.Composition,1.0.0,d-coding,C# HDL service composition APIs for combining a C# design with existing Verilog or VHDL IP.
+2026-12-07T11:07:03.423Z,CSharpHDL.Services.Dap,1.0.0,d-coding,Debug Adapter Protocol integration for C# HDL sessions and source-level debugging.
+2026-12-07T11:07:37.133Z,CSharpHDL.Services.Worker,1.0.0,d-coding,Worker entry point for hosting C# HDL service operations in a separate process.
+2026-12-07T11:08:14.31Z,CSharpHDL.Verification,1.0.0,d-coding,"FIFO verification contracts, scenario data, and coverage models for C# HDL."
+2026-12-07T11:08:42.283Z,CSharpHDL.Verilog.Artifacts,1.0.0,d-coding,"Verilog export artifact handling, including manifests and source maps."
+2026-12-07T11:09:14.217Z,CSharpHDL.Vhdl.Artifacts,1.0.0,d-coding,"VHDL export artifact handling, including manifests and source maps."
+2026-12-07T11:10:05.993Z,CSharpHDL.Runner.Cases,1.0.0,d-coding,Reusable simulation cases for exercising C# HDL designs through the runner.
+2026-12-07T11:10:35.007Z,CSharpHDL.Services.Composition.Cli,1.0.0,d-coding,Command-line entry point for C# HDL composition workflows.
+2026-12-07T11:11:03.03Z,CSharpHDL.Services.Current,1.0.0,d-coding,Project-bound service implementations for working with the current C# HDL model and its artifacts.
