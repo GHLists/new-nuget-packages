@@ -1,0 +1,17 @@
+created_at,package,version,authors,description
+2026-12-08T13:32:32.413Z,Industream.MaterialCatalog.Client,1.0.1,Sullivan Vanet,Client library for the Industream MaterialCatalog API.
+2026-12-08T13:34:09.093Z,EasyHosting.Cli,0.1.1,eh,Command-line client for EasyHosting.
+2026-12-08T13:35:01.077Z,Moberg.Warp.Bridge.Aws,9.0.0,Moberg,"Amazon SQS / SNS bridge for Warp: sends mapped jobs to SQS queues and SNS topics through the outbox, and turns SQS messages into de-duplicated Warp jobs."
+2026-12-08T13:35:47.957Z,DHI.MikeCore.Linux.ubuntu24,25.0.3,DHI,"MIKE Core native Linux libraries for Ubuntu 24.04. This package is build for Ubuntu 24.04 but is known to also work for related distributions. NOTE: This package is 64-bit only. Please be sure to target x64 when building. For troubleshooting, visit the NuGet section on the Project Site/URL"
+2026-12-08T13:41:43.39Z,Arkki.Pdf.Signing,1.0.0,Arkki contributors,"PAdES digital signatures for Arkki.Pdf: sign (B-B, B-T with an RFC 3161 timestamp) and verify. Depends only on Microsoft's System.Security.Cryptography.Pkcs."
+2026-12-08T13:41:43.997Z,Arkki.Pdf,1.0.0,Arkki contributors,"PDF for .NET in pure managed code with no dependencies: a paginating layout engine, TrueType/OpenType fonts, images, barcodes, reading, merging, stamping, forms, links, bookmarks, attachments and AES-256 encryption. Windows, Linux and macOS."
+2026-12-08T13:51:34.203Z,MetaFrm.Core.net11.0,11.0.0,dsun,Meta Framework Core (Multi platform & Meta management)
+2026-12-08T13:54:16.44Z,Snowcloak.CommonSpec,1.0.1.2,Eauldane,CommonSync contracts and codecs for Snowcloak providers.
+2026-12-08T13:57:12.343Z,RuntimeLens.Integrations.EntityFrameworkCore,2.0.0,Ramazan Erbasaran,"Optional Entity Framework Core instrumentation for RuntimeLens providing SQL command and transaction profiling, slow/failed query detection, SQL parameter masking, and duplicate suppression."
+2026-12-08T13:57:17Z,RuntimeLens.Integrations.Redis,2.0.0,Ramazan Erbasaran,"Optional StackExchange.Redis instrumentation for RuntimeLens capturing command counts, durations, slow/failed commands, timeouts, and safe endpoint diagnostics without exposing credentials."
+2026-12-08T13:57:21.343Z,RuntimeLens.OpenTelemetry,2.0.0,Ramazan Erbasaran,"Optional OpenTelemetry interoperability package for RuntimeLens supporting ActivitySource bridging, OTLP export, resource attributes, and duplicate instrumentation suppression."
+2026-12-08T13:57:26.913Z,RuntimeLens.Storage.SQLite,2.0.0,Ramazan Erbasaran,"High-volume embedded SQLite storage provider for RuntimeLens featuring daily time-partitioned WAL shards, transparent GZip payload compression, pre-aggregated hourly rollups, O(1) retention & disk-budget enforcement, and persistent user/audit/notification tables."
+2026-12-08T13:59:55.893Z,Fable.WebWorker.CompilerPlugins,0.0.1,Caroline Ott,Fable compiler plugin that gives web workers a stable URL without string paths
+2026-12-08T13:59:56.423Z,Fable.WebWorker,0.0.1,Caroline Ott,Runtime for Fable web workers that need no string paths
+2026-12-08T13:59:57.653Z,Feliz.UseWebWorker,0.0.1,Caroline Ott,"React hook for Fable.WebWorker, for use with Feliz"
+2026-12-08T14:03:57.367Z,O24Platform,2.5.68,Linh Nguyen,Nền tảng thư viện dùng chung cho các dự án O24.
