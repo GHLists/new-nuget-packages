@@ -1,0 +1,6 @@
+created_at,package,version,authors,description
+2026-12-08T22:25:26.567Z,BimmerDock.Shared,0.2.0,BimmerDock,"What the BimmerDock apps (ESeries Link, ESeries Switch, ESeries Studio) share on one PC: the shared folder C:\ProgramData\BimmerDock, and the state file of the ESeries Link (the ICOMs it sees, their reservations and the connected car), with atomic writes and a change watcher."
+2026-12-08T22:30:42.85Z,Tedd.DNS.ZoneFiles,0.2.0,Tedd Hansen,"Reader for DNS zone files in the master file format of RFC 1035 as BIND reads it: $ORIGIN, $TTL, $GENERATE, $INCLUDE, relative names, and BIND time units. Loads zone files and directories of zone files from disk, and detects changes."
+2026-12-08T22:47:55.27Z,Spool.Client,1.0.0,Spool contributors,Typed .NET client for the SPOOL persistent messaging broker.
+2026-12-08T22:50:55.89Z,NN.Eva.RL,1.1.0,Turchak Alexander,Reinforcement learning agent on the feed-forward network of NN.Eva: learning from the failure signal (see docs/RL.md).
+2026-12-08T22:54:14.98Z,Lacre,0.1.0,Gn0m0-dei,".NET port of the lacre v1 token format: signed or sealed, compact, URL-safe tokens."
