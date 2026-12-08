@@ -1,0 +1,6 @@
+created_at,package,version,authors,description
+2026-12-08T01:22:12.02Z,AdushevaLR5NuGet.Student4grade,1.0.0,AdushevaEV,Package Description
+2026-12-08T01:23:25.637Z,Animal.Battles.Ranked,1.0.0,"Gary E. Kellstrom, III","Online ranked battles for Animal.Battles over the Animal relay: a matchmaking queue by Elo rating, the relay as referee (it plays every turn from both players' choices, so nobody can claim a win they didn't earn), identity from the player.s account on the relay, four-week seasons with a soft reset,…"
+2026-12-08T01:44:03.487Z,Appsectarium.osx-x64,1.0.0,dotnetarium,Scan source code and keep the evidence behind application security reviews.
+2026-12-08T01:50:50.903Z,Appsectarium.osx-arm64,1.0.0,dotnetarium,Scan source code and keep the evidence behind application security reviews.
+2026-12-08T01:57:27.167Z,Appsectarium,1.0.0,dotnetarium,Scan source code and keep the evidence behind application security reviews.
