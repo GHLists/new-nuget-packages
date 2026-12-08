@@ -12,32 +12,41 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 21:21 UTC
+## Latest list — 2026-12-08 22:22 UTC
 
-New packages created between 2026-12-08 20:22 UTC and 2026-12-08 21:21 UTC.
+New packages created between 2026-12-08 21:21 UTC and 2026-12-08 22:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-08T21-21-25-856664Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-08T22-22-59-392656Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-08 20:22:51 | [OtioSharp.Native.linux-arm64](https://www.nuget.org/packages/OtioSharp.Native.linux-arm64) | 0.1.0 | OtioSharp contributors | Native OpenTimelineIO library for OtioSharp on linux-arm64. Install the OtioSha… |
-| 2026-12-08 20:22:52 | [OtioSharp.Native.linux-musl-x64](https://www.nuget.org/packages/OtioSharp.Native.linux-musl-x64) | 0.1.0 | OtioSharp contributors | Native OpenTimelineIO library for OtioSharp on linux-musl-x64. Install the Otio… |
-| 2026-12-08 20:22:54 | [OtioSharp.Native.linux-x64](https://www.nuget.org/packages/OtioSharp.Native.linux-x64) | 0.1.0 | OtioSharp contributors | Native OpenTimelineIO library for OtioSharp on linux-x64. Install the OtioSharp… |
-| 2026-12-08 20:22:57 | [OtioSharp.Native.osx-arm64](https://www.nuget.org/packages/OtioSharp.Native.osx-arm64) | 0.1.0 | OtioSharp contributors | Native OpenTimelineIO library for OtioSharp on osx-arm64. Install the OtioSharp… |
-| 2026-12-08 20:22:58 | [OtioSharp.Native.win-x64](https://www.nuget.org/packages/OtioSharp.Native.win-x64) | 0.1.0 | OtioSharp contributors | Native OpenTimelineIO library for OtioSharp on win-x64. Install the OtioSharp p… |
-| 2026-12-08 20:22:59 | [OtioSharp](https://www.nuget.org/packages/OtioSharp) | 0.1.0 | OtioSharp contributors | Unofficial .NET bindings for OpenTimelineIO: read, build and write OTIO timelin… |
-| 2026-12-08 20:23:00 | [OtioSharp.Adapters.Cmx3600](https://www.nuget.org/packages/OtioSharp.Adapters.Cmx3600) | 0.1.0 | OtioSharp contributors | CMX 3600 EDL adapter for OtioSharp: a C# port of the OpenTimelineIO cmx_3600 ad… |
-| 2026-12-08 20:23:02 | [OtioSharp.Adapters.Fcpx](https://www.nuget.org/packages/OtioSharp.Adapters.Fcpx) | 0.1.0 | OtioSharp contributors | Final Cut Pro X (FCPXML) adapter for OtioSharp: a C# port of the OpenTimelineIO… |
-| 2026-12-08 20:23:03 | [OtioSharp.Bundles](https://www.nuget.org/packages/OtioSharp.Bundles) | 0.1.0 | OtioSharp contributors | OTIOZ and OTIOD file bundle adapters for OtioSharp: a C# port of the OpenTimeli… |
-| 2026-12-08 20:24:21 | [CodaQue.Dbms.ProviderManager](https://www.nuget.org/packages/CodaQue.Dbms.ProviderManager) | 1.0.1 | Sleddie | Package Description |
-| 2026-12-08 20:46:12 | [MarbleStudio.Hosting](https://www.nuget.org/packages/MarbleStudio.Hosting) | 0.1.0 | etienneamiche | Socle des backends .NET de l'écosystème services : logs JSON, OpenTelemetry, Pr… |
-| 2026-12-08 20:47:52 | [Atya.Messaging.Outbox.PostgreSql](https://www.nuget.org/packages/Atya.Messaging.Outbox.PostgreSql) | 1.0.0 | Arsen Asulyan | PostgreSQL store for the Atya transactional outbox over ADO.NET DbDataSource, w… |
-| 2026-12-08 20:48:00 | [Atya.Application.Idempotency.PostgreSql](https://www.nuget.org/packages/Atya.Application.Idempotency.PostgreSql) | 1.0.0 | Arsen Asulyan | PostgreSQL store for Atya idempotency keys over ADO.NET DbDataSource, with no O… |
-| 2026-12-08 20:58:24 | [Agentics.Extensions.Aspire.AI](https://www.nuget.org/packages/Agentics.Extensions.Aspire.AI) | 0.3.0 | Poul Kjeldager Sørensen | Aspire hosting for an AI platform that speaks the open ai-platform/1 protocol:… |
-| 2026-12-08 20:58:29 | [Agentics.Extensions.Aspire.Foundry](https://www.nuget.org/packages/Agentics.Extensions.Aspire.Foundry) | 0.3.0 | Poul Kjeldager Sørensen | Aspire hosting and emulator for Azure AI Foundry / Azure OpenAI: OpenAI-compati… |
-| 2026-12-08 20:58:31 | [Agentics.Extensions.Aspire.Git](https://www.nuget.org/packages/Agentics.Extensions.Aspire.Git) | 0.3.0 | Poul Kjeldager Sørensen | Aspire hosting for a git host: AddGitHost(...).GitHub(owner) or .AzureDevOps(or… |
-| 2026-12-08 21:10:43 | [Temporalio.Extensions.Aws.SecretsManager](https://www.nuget.org/packages/Temporalio.Extensions.Aws.SecretsManager) | 1.23.0 | Temporal | Experimental AWS Secrets Manager client config extension for the Temporal .NET… |
-| 2026-12-08 21:13:14 | [WizardsDynamicMenu](https://www.nuget.org/packages/WizardsDynamicMenu) | 1.0.1 | Matt Heidenreich | Programmatic UI menu generation library for Godot 4.x. Create complex, nested m… |
+| 2026-12-08 21:23:17 | [SeaTelemetry](https://www.nuget.org/packages/SeaTelemetry) | 1.0.0.1 | CMarais | A wrapper for OpenTelemetry |
+| 2026-12-08 21:23:45 | [BimmerDock.Ediabas](https://www.nuget.org/packages/BimmerDock.Ediabas) | 0.1.0 | BimmerDock | The EDIABAS configuration of a PC, shared by the BimmerDock apps (ESeries Switc… |
+| 2026-12-08 21:24:20 | [InternedPaths](https://www.nuget.org/packages/InternedPaths) | 0.1.3 | Andy Gerlicher | Interned, normalized absolute paths for .NET: 4-byte path handles with O(1) equ… |
+| 2026-12-08 21:28:26 | [D365Mockup.XrmToolBox](https://www.nuget.org/packages/D365Mockup.XrmToolBox) | 1.2026.12.3 | Jack Y | Design Dynamics 365 model-driven app mockups without creating anything in Datav… |
+| 2026-12-08 21:32:10 | [Elastic.Ingest.Extensions.DependencyInjection](https://www.nuget.org/packages/Elastic.Ingest.Extensions.DependencyInjection) | 1.0.0 | Elastic and contributors | Registers Elastic.Ingest.Elasticsearch channels with Microsoft.Extensions.Depen… |
+| 2026-12-08 21:45:22 | [Platform.Maui.Skia.Windows](https://www.nuget.org/packages/Platform.Maui.Skia.Windows) | 0.2.0-beta | aritchie,redth | The Windows (Win32) host for Platform.Maui.Skia: each MAUI window is one HWND t… |
+| 2026-12-08 21:45:22 | [Platform.Maui.Skia.SkiaSharp](https://www.nuget.org/packages/Platform.Maui.Skia.SkiaSharp) | 0.2.0-beta | aritchie,redth | SkiaSharp's SKCanvasView on the Skia-drawn MAUI backend: the app's PaintSurface… |
+| 2026-12-08 21:45:23 | [Platform.Maui.Skia.MacOS](https://www.nuget.org/packages/Platform.Maui.Skia.MacOS) | 0.2.0-beta | aritchie,redth | The macOS (AppKit) host for Platform.Maui.Skia: each MAUI window is one NSWindo… |
+| 2026-12-08 21:45:23 | [Platform.Maui.Skia.MacOS.Essentials](https://www.nuget.org/packages/Platform.Maui.Skia.MacOS.Essentials) | 0.2.0-beta | aritchie,redth | MAUI Essentials for Platform.Maui.Skia.MacOS, the Skia-drawn AppKit host: prefe… |
+| 2026-12-08 21:45:23 | [Platform.Maui.Skia.Maps](https://www.nuget.org/packages/Platform.Maui.Skia.Maps) | 0.2.0-beta | aritchie,redth | .NET MAUI's Map control on the Skia-drawn backend: raster tiles (OpenStreetMap,… |
+| 2026-12-08 21:45:24 | [Platform.Maui.Skia.iOS](https://www.nuget.org/packages/Platform.Maui.Skia.iOS) | 0.2.0-beta | aritchie,redth | The iOS (UIKit) host for Platform.Maui.Skia: each MAUI window is one UIWindow w… |
+| 2026-12-08 21:45:24 | [Platform.Maui.Skia](https://www.nuget.org/packages/Platform.Maui.Skia) | 0.2.0-beta | aritchie,redth | A .NET MAUI backend drawn entirely by Skia: one GPU surface per window, the sam… |
+| 2026-12-08 21:45:25 | [Platform.Maui.Skia.Linux.Essentials](https://www.nuget.org/packages/Platform.Maui.Skia.Linux.Essentials) | 0.2.0-beta | aritchie,redth | MAUI Essentials for Platform.Maui.Skia.Linux, the Skia-drawn GTK 4 host: prefer… |
+| 2026-12-08 21:45:25 | [Platform.Maui.Skia.Linux](https://www.nuget.org/packages/Platform.Maui.Skia.Linux) | 0.2.0-beta | aritchie,redth | The Linux host for Platform.Maui.Skia: each MAUI window is one GTK 4 window wit… |
+| 2026-12-08 21:45:26 | [Platform.Maui.Skia.Android](https://www.nuget.org/packages/Platform.Maui.Skia.Android) | 0.2.0-beta | aritchie,redth | The Android host for Platform.Maui.Skia: each MAUI window is one Activity with… |
+| 2026-12-08 21:45:26 | [Platform.Maui.Skia.Web.Essentials](https://www.nuget.org/packages/Platform.Maui.Skia.Web.Essentials) | 0.2.0-beta | aritchie,redth | MAUI Essentials for Platform.Maui.Skia.Web, the Skia-drawn browser backend: pre… |
+| 2026-12-08 21:45:27 | [Platform.Maui.Skia.Web](https://www.nuget.org/packages/Platform.Maui.Skia.Web) | 0.2.0-beta | aritchie,redth | The browser host for Platform.Maui.Skia: a MAUI app on WebAssembly drawn by Ski… |
+| 2026-12-08 21:45:27 | [Platform.Maui.Skia.Windows.Essentials](https://www.nuget.org/packages/Platform.Maui.Skia.Windows.Essentials) | 0.2.0-beta | aritchie,redth | MAUI Essentials for Platform.Maui.Skia.Windows, the Skia-drawn Win32 host: app… |
+| 2026-12-08 21:50:55 | [PinataLabs.Typography.Unicode](https://www.nuget.org/packages/PinataLabs.Typography.Unicode) | 1.0.0 | PinataLabs | Unicode character properties for .NET, with no font code: code points, code poi… |
+| 2026-12-08 21:59:49 | [Metrikly](https://www.nuget.org/packages/Metrikly) | 0.1.2 | Parshwa | Direct C# P/Invoke bindings and native runtime for the Metrikly C utility libra… |
+| 2026-12-08 22:15:19 | [BlaizioNw.Plot.Browser](https://www.nuget.org/packages/BlaizioNw.Plot.Browser) | 0.1.0 | blaizio-netwasm contributors | Draws BlaizioNw.Plot charts in the browser with WebGL2. |
+| 2026-12-08 22:15:19 | [BlaizioNw.Syntax](https://www.nuget.org/packages/BlaizioNw.Syntax) | 0.1.0 | blaizio-netwasm contributors | Syntax highlighting in C# ported from Blaizio.Syntax: 19 built-in languages plu… |
+| 2026-12-08 22:15:20 | [BlaizioNw.Grid.Browser](https://www.nuget.org/packages/BlaizioNw.Grid.Browser) | 0.1.0 | blaizio-netwasm contributors | Runs BlaizioNw.Grid data grids in the browser: scrolling, drags, clipboard and… |
+| 2026-12-08 22:15:21 | [BlaizioNw.Mcp](https://www.nuget.org/packages/BlaizioNw.Mcp) | 0.1.0 | blaizio-netwasm contributors | MCP server for coding assistants: BlaizioNw's component API, live-demo source a… |
+| 2026-12-08 22:15:21 | [BlaizioNw.Base](https://www.nuget.org/packages/BlaizioNw.Base) | 0.1.0 | blaizio-netwasm contributors | Headless NetWasm.UI components ported from Blaizio.Base: behaviour, ARIA and a… |
+| 2026-12-08 22:15:22 | [BlaizioNw.Ui](https://www.nuget.org/packages/BlaizioNw.Ui) | 0.1.0 | blaizio-netwasm contributors | Styled NetWasm.UI components ported from Blaizio.Ui, on BlaizioNw.Base. |
+| 2026-12-08 22:15:22 | [BlaizioNw.Grid](https://www.nuget.org/packages/BlaizioNw.Grid) | 0.1.0 | blaizio-netwasm contributors | A NetWasm.UI data grid for millions of rows: sort, filter, group, select, edit… |
 
 ## Data source
 
