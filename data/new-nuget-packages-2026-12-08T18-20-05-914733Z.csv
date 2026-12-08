@@ -1,0 +1,12 @@
+created_at,package,version,authors,description
+2026-12-08T17:29:53.48Z,Frontrun,0.1.0,Daniel Doubrovkine,"Run the .NET tests most likely to fail first, based on the code you changed and the tests that failed last time."
+2026-12-08T17:29:54.04Z,Frontrun.MSTest,0.1.0,Daniel Doubrovkine,"Run only the MSTest tests most likely to fail, based on the code you changed and the tests that failed last time."
+2026-12-08T17:29:54.543Z,Frontrun.NUnit,0.1.0,Daniel Doubrovkine,"Run the NUnit tests most likely to fail first, based on the code you changed and the tests that failed last time."
+2026-12-08T17:29:55.263Z,Frontrun.Xunit,0.1.0,Daniel Doubrovkine,"Run the xUnit v3 tests most likely to fail first, based on the code you changed and the tests that failed last time."
+2026-12-08T17:30:33.403Z,Wiknap.AspNetCore.SearchEngines,1.0.3,Wiknap,"robots.txt, sitemap.xml and a single-page app fallback that answers search engines with the right status and a per-page head"
+2026-12-08T17:36:39.513Z,ZatcaQrCode,1.0.0,ahmadnedal,"Create, read and validate the QR code on Saudi ZATCA e-invoices (Fatoora, Phase 1 and Phase 2). TLV + Base64, built-in QR renderer for SVG and PNG, Arabic and English error messages, no dependencies."
+2026-12-08T17:40:57.8Z,C-Sharp-V.Analyzer-Debug,2.2.0,David Le Bansais,Roslyn-based analysis of documentation tags to support code contracts.
+2026-12-08T17:40:59.747Z,C-Sharp-V.Analyzer,2.2.0,David Le Bansais,Roslyn-based analysis of documentation tags to support code contracts.
+2026-12-08T17:41:33.46Z,NovelAiImageSdk,0.3.1,xinvxueyuan,NovelAI image-generation SDK with Chrome-fingerprinted transport
+2026-12-08T17:44:21.42Z,Signet.License,1.0.1,Signet,"Licensing for .NET apps: activate, check offline, re-check, free a seat, find updates."
+2026-12-08T17:52:48.4Z,PA.UnitSystemConverter,0.0.1,PA.UnitSystemConverter,Package Description

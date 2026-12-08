@@ -12,31 +12,25 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 17:20 UTC
+## Latest list — 2026-12-08 18:20 UTC
 
-New packages created between 2026-12-08 16:18 UTC and 2026-12-08 17:20 UTC.
+New packages created between 2026-12-08 17:20 UTC and 2026-12-08 18:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-08T17-20-36-845935Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-08T18-20-05-914733Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-08 16:18:56 | [Sigill.Sdk.McpGateway](https://www.nuget.org/packages/Sigill.Sdk.McpGateway) | 0.17.0 | Sigill | sigill-mcp-gateway: a stdio MCP gateway that puts the Sigill SDK's policy guard… |
-| 2026-12-08 16:19:18 | [Shiny.Speech.Parakeet](https://www.nuget.org/packages/Shiny.Speech.Parakeet) | 4.0.0 | Allan Ritchie | Shiny Speech Parakeet - on-device, offline speech-to-text and audio file transc… |
-| 2026-12-08 16:19:19 | [Shiny.Speech.Whisper](https://www.nuget.org/packages/Shiny.Speech.Whisper) | 4.0.0 | Allan Ritchie | Shiny Speech Whisper - on-device, offline speech-to-text and audio file transcr… |
-| 2026-12-08 16:19:31 | [SSH.ToolImages](https://www.nuget.org/packages/SSH.ToolImages) | 1.0.0 | ssh Development UG | Load TDM DXF Files and Convert it to SVG. |
-| 2026-12-08 16:21:10 | [YP.Ops](https://www.nuget.org/packages/YP.Ops) | 1.0.0 | YP.Ops | 可嵌入任意 .NET 项目的单一运维包：定时调度、文件/数据库备份还原、本地存储、保留清理、执行记录，以及 ASP.NET Core 健康检查、诊断端点与单页… |
-| 2026-12-08 16:25:32 | [Malib](https://www.nuget.org/packages/Malib) | 0.1.0 | Malib | .NET bindings for the Malib token and grammar-aware source analysis and transfo… |
-| 2026-12-08 16:44:40 | [Vinoc.Omni](https://www.nuget.org/packages/Vinoc.Omni) | 1.3.0 | Vinoc | Official .NET SDK for the Vinoc Omni API: SMS, numbers, lookups, verification a… |
-| 2026-12-08 16:46:53 | [WatchTower15](https://www.nuget.org/packages/WatchTower15) | 1.0.0 | WatchTower15 | The WatchTower15 SDK for .NET: the public REST API, custom-metric and log inges… |
-| 2026-12-08 16:46:55 | [WatchTower15.Extensions.Hosting](https://www.nuget.org/packages/WatchTower15.Extensions.Hosting) | 1.0.0 | WatchTower15 | WatchTower15 for ASP.NET Core and Worker Services: services.AddWatchTower15(…),… |
-| 2026-12-08 16:46:57 | [WatchTower15.Serilog](https://www.nuget.org/packages/WatchTower15.Serilog) | 1.0.0 | WatchTower15 | A Serilog 4 batched sink for WatchTower15 log ingest: WriteTo.WatchTower15(…),… |
-| 2026-12-08 16:48:28 | [strelton](https://www.nuget.org/packages/strelton) | 0.0.1 | Strelton | Error tracking and application monitoring. |
-| 2026-12-08 16:50:11 | [ArielEspinoza.Results.FluentValidation](https://www.nuget.org/packages/ArielEspinoza.Results.FluentValidation) | 1.0.0 | Ariel Espinoza | Automatic FluentValidation endpoint filter for Minimal APIs integrated with Ari… |
-| 2026-12-08 16:50:12 | [ArielEspinoza.Results.AspNetCore](https://www.nuget.org/packages/ArielEspinoza.Results.AspNetCore) | 1.0.0 | Ariel Espinoza | Minimal API and ProblemDetails extensions for ArielEspinoza.Results |
-| 2026-12-08 16:50:12 | [ArielEspinoza.Results](https://www.nuget.org/packages/ArielEspinoza.Results) | 1.0.0 | Ariel Espinoza | Light Implementaion Result Pattern with Smart Enums and validation errors suppo… |
-| 2026-12-08 16:54:19 | [Trax.Scheduler.Sandbox.Launcher](https://www.nuget.org/packages/Trax.Scheduler.Sandbox.Launcher) | 1.73.0 | Theauxm | The sandbox launcher for Trax .NET: the one process that may start sandboxes: a… |
-| 2026-12-08 16:54:20 | [Trax.Api.Auth.Tailscale](https://www.nuget.org/packages/Trax.Api.Auth.Tailscale) | 1.73.0 | Theauxm | Tailnet sign-in for the Trax .NET GraphQL API: reads Tailscale serve identity h… |
-| 2026-12-08 16:56:54 | [web-shell](https://www.nuget.org/packages/web-shell) | 0.1.0-preview | WebShell | NativeAOT-compatible system WebView hosting for console applications. |
+| 2026-12-08 17:29:53 | [Frontrun](https://www.nuget.org/packages/Frontrun) | 0.1.0 | Daniel Doubrovkine | Run the .NET tests most likely to fail first, based on the code you changed and… |
+| 2026-12-08 17:29:54 | [Frontrun.MSTest](https://www.nuget.org/packages/Frontrun.MSTest) | 0.1.0 | Daniel Doubrovkine | Run only the MSTest tests most likely to fail, based on the code you changed an… |
+| 2026-12-08 17:29:54 | [Frontrun.NUnit](https://www.nuget.org/packages/Frontrun.NUnit) | 0.1.0 | Daniel Doubrovkine | Run the NUnit tests most likely to fail first, based on the code you changed an… |
+| 2026-12-08 17:29:55 | [Frontrun.Xunit](https://www.nuget.org/packages/Frontrun.Xunit) | 0.1.0 | Daniel Doubrovkine | Run the xUnit v3 tests most likely to fail first, based on the code you changed… |
+| 2026-12-08 17:30:33 | [Wiknap.AspNetCore.SearchEngines](https://www.nuget.org/packages/Wiknap.AspNetCore.SearchEngines) | 1.0.3 | Wiknap | robots.txt, sitemap.xml and a single-page app fallback that answers search engi… |
+| 2026-12-08 17:36:39 | [ZatcaQrCode](https://www.nuget.org/packages/ZatcaQrCode) | 1.0.0 | ahmadnedal | Create, read and validate the QR code on Saudi ZATCA e-invoices (Fatoora, Phase… |
+| 2026-12-08 17:40:57 | [C-Sharp-V.Analyzer-Debug](https://www.nuget.org/packages/C-Sharp-V.Analyzer-Debug) | 2.2.0 | David Le Bansais | Roslyn-based analysis of documentation tags to support code contracts. |
+| 2026-12-08 17:40:59 | [C-Sharp-V.Analyzer](https://www.nuget.org/packages/C-Sharp-V.Analyzer) | 2.2.0 | David Le Bansais | Roslyn-based analysis of documentation tags to support code contracts. |
+| 2026-12-08 17:41:33 | [NovelAiImageSdk](https://www.nuget.org/packages/NovelAiImageSdk) | 0.3.1 | xinvxueyuan | NovelAI image-generation SDK with Chrome-fingerprinted transport |
+| 2026-12-08 17:44:21 | [Signet.License](https://www.nuget.org/packages/Signet.License) | 1.0.1 | Signet | Licensing for .NET apps: activate, check offline, re-check, free a seat, find u… |
+| 2026-12-08 17:52:48 | [PA.UnitSystemConverter](https://www.nuget.org/packages/PA.UnitSystemConverter) | 0.0.1 | PA.UnitSystemConverter | Package Description |
 
 ## Data source
 
