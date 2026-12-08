@@ -1,0 +1,13 @@
+created_at,package,version,authors,description
+2026-12-08T18:34:01.203Z,DotNotStandard.Validation.Csla,10.2.0,DotNotStandard,"Validation for .NET Csla applications, including CharacterSet tests"
+2026-12-08T18:39:05.12Z,StockSharp.Server.Sbe,5.0.0,StockSharp Platform LLC https://stocksharp.com,Server.Sbe More info on web site https://stocksharp.com/store/
+2026-12-08T18:51:26.65Z,Nextorm.Extensions.ClickHouse,1.0.0,Nextorm.Extensions.ClickHouse,Nextorm repository context for the ClickHouse system catalog (system.columns and system.tables).
+2026-12-08T18:51:38.603Z,Nextorm.Extensions.MariaDb,1.0.0,Nextorm.Extensions.MariaDb,"Nextorm repository context for the MariaDB system catalog (information_schema COLUMNS, TABLES and KEY_COLUMN_USAGE)."
+2026-12-08T18:51:41.43Z,Nextorm.Extensions.MySql,1.0.0,Nextorm.Extensions.MySql,"Nextorm repository context for the MySQL system catalog (information_schema COLUMNS, TABLES and KEY_COLUMN_USAGE)."
+2026-12-08T18:51:50.127Z,Nextorm.Extensions.SqlServer,1.0.0,Nextorm.Extensions.SqlServer,"Nextorm repository context for the SQL Server system catalog (sys.objects, sys.schemas, sys.columns, sys.types and sys.indexes)."
+2026-12-08T18:51:51.63Z,Nextorm.Extensions.Sqlite,1.0.0,Nextorm.Extensions.Sqlite,"Nextorm repository context for the SQLite system catalog (sqlite_schema, pragma_table_list, pragma_table_xinfo)."
+2026-12-08T18:58:41.853Z,Flip-Flop_Plus,2.0.3,Fredrik Hagland,Flip Flop component with expanded functionality
+2026-12-08T18:59:18.76Z,SinkSharp.Sinks.NATS,1.0.0,SinkSharp,"NATS sink for SinkSharp. Publishes log events as JSON to a NATS subject via the official NATS.Net client, with optional JetStream persistence — the second SinkSharp package with an external dependency, alongside SinkSharp.Sinks.Kafka."
+2026-12-08T19:03:41.99Z,StockSharp.Studio.Runner.Core,5.0.0,StockSharp Platform LLC https://stocksharp.com,Studio.Runner.Core More info on web site https://stocksharp.com/store/
+2026-12-08T19:05:09.23Z,ShiftSoftware.ShiftIdentity.Auth.Validation,2026.12.8.1,"aza.asim,Shift Software,Nahro",Package Description
+2026-12-08T19:05:17.523Z,ShiftSoftware.ShiftIdentity.Auth,2026.12.8.1,"aza.asim,Shift Software,Nahro",Package Description
