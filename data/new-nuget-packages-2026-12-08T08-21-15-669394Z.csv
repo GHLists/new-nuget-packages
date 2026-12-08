@@ -1,0 +1,12 @@
+created_at,package,version,authors,description
+2026-12-08T07:25:10.057Z,Kthoms.Operaton.ExternalTaskClient,0.1.0,Karsten Thoms,"External task client for Operaton: long-polling fetch-and-lock workers over the REST API, typed variables, retries, BPMN errors, back-off and graceful shutdown."
+2026-12-08T07:32:16.657Z,AutoUnit,0.1.0,ramasuke,"Header-only C++20 strong typedefs. One line (AUTO_UNIT(Hp, int, Additive | Comparable);) makes a single-value wrapper type with the operators, std::hash and std::formatter you pick."
+2026-12-08T07:35:41.21Z,FSharp.SkillAnalyzers,0.1.0,Angel Munoz and contributors,"F# analyzers derived from F# engineering skills (async composition, nullness leaks, idioms, combinators/de-nesting, and failure paths)."
+2026-12-08T07:35:41.707Z,FSharp.SkillAnalyzers.Opinionated,0.1.0,Angel Munoz and contributors,"Opt-in opinionated F# analyzers for function parameter shapes, service module layout, and environment capabilities."
+2026-12-08T07:35:42.243Z,FSharp.SkillAnalyzers.NativeAot,0.1.0,Angel Munoz and contributors,"Opt-in F# analyzers for .NET Native AOT (PublishAot) pitfalls: printf value holes, silent %A/ToString data loss, AOT-unsafe JSON/quotations, and configuration binding."
+2026-12-08T07:40:30.877Z,HigLabo.X,10.0.0,Higty,X API v2 client library (excluding Ads API).
+2026-12-08T07:47:46.063Z,MapperDynamic,1.1.0,Muhammet Munzur Alhiyami,Maps entities to DTOs with expressions checked at start-up: one map gives the SQL projection (ProjectTo) and the in-memory mapper with the same values. No dependencies.
+2026-12-08T07:47:47.413Z,MapperDynamic.Querying,1.1.0,Muhammet Munzur Alhiyami,"List plans for MapperDynamic maps on EF Core: filters on source columns as SQL parameters, sorting with a stable tie-break, suggestions, and relations without foreign keys (LEFT JOIN / OUTER APPLY / EXISTS)."
+2026-12-08T07:48:25.85Z,ZarLib.x64,0.20.0,Martin Bammer,".NET bindings for the ZAR archive library. Requires the native czarlib library, bundled or installed separately."
+2026-12-08T07:48:51.723Z,ZarLib.arm64,0.20.0,Martin Bammer,".NET bindings for the ZAR archive library. Requires the native czarlib library, bundled or installed separately."
+2026-12-08T07:59:03.16Z,EmiruntumMathHelper.Lab5,1.0.0,Emiruntum,Package Description
