@@ -1,0 +1,12 @@
+created_at,package,version,authors,description
+2026-12-08T06:25:34.493Z,Bluepoint.Razorpay.Android,1.0.0,Bluepoint,.NET for Android (formerly Xamarin.Android) Binding Library - Razorpay SDK
+2026-12-08T06:38:30.24Z,NetJs.Microsoft.IdentityModel.Logging,1.0.13,Microsoft,Includes Event Source based logging support.
+2026-12-08T06:40:37.143Z,NetJs.Microsoft.IdentityModel.Tokens,1.0.13,Microsoft,"Includes types that provide support for SecurityTokens, Cryptographic operations: Signing, Verifying Signatures, Encryption."
+2026-12-08T06:40:52.723Z,NetJs.Microsoft.IdentityModel.JsonWebTokens,1.0.13,Microsoft,"Includes types that provide support for creating, serializing and validating JSON Web Tokens. This is a newer, faster version of System.IdentityModel.Tokens.Jwt that has additional functionality."
+2026-12-08T06:41:11.9Z,NetJs.System.IdentityModel.Tokens.Jwt,1.0.13,Microsoft,"Includes types that provide support for creating, serializing and validating JSON Web Tokens. As of IdentityModel 7x, this is a legacy tool that should be replaced with Microsoft.IdentityModel.JsonWebTokens."
+2026-12-08T06:41:13.577Z,NetJs.Microsoft.AspNetCore.Components.Forms,1.0.13,Samson A.,Forms and validation support for Blazor applications.
+2026-12-08T06:41:25.483Z,NetJs.Microsoft.AspNetCore.Components.Web,1.0.13,Samson A.,Support for rendering ASP.NET Core components for browsers.
+2026-12-08T06:41:44.627Z,AppWeaver.Security.Store.EfCore,1.0.0,Team AppWeaver,"EF Core implementation of the AppWeaver Security store (permission catalog and role-permission mappings). Supports both the AppWeaver DataStore component and a standalone database, with migration support."
+2026-12-08T06:43:52.887Z,GdNet.RavenDB.DependencyInjection,7.0.0,Judah Gabriel Himango,RavenDB.DependencyInjection makes it easy to put your Raven doc store and document session into AspNetCore's dependency injection container.
+2026-12-08T07:02:52.697Z,DotBlaze.Database.Oracle,1.4.6,Moh Ali,Oracle Database driver for DotBlaze.
+2026-12-08T07:10:44.313Z,ServiceCatalog,1.1.0,Service Catalog maintainers,"Service Catalog: interactive C4 viewer and editor driven by per-facet config files in a project's configs/ folder (app.context.json, app.containers.json, ...). Start with: service-catalog init"
