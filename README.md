@@ -12,16 +12,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 03:20 UTC
+## Latest list — 2026-12-08 04:21 UTC
 
-New packages created between 2026-12-08 02:18 UTC and 2026-12-08 03:20 UTC.
+New packages created between 2026-12-08 03:20 UTC and 2026-12-08 04:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-08T03-20-47-058729Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-08T04-21-16-607205Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-08 02:48:55 | [AwAUI.Templates](https://www.nuget.org/packages/AwAUI.Templates) | 0.1.3 | AwAUI | Project templates for AwAUI: desktop app, WebAssembly browser app, iOS app, And… |
-| 2026-12-08 03:07:26 | [MinimalApi.Template](https://www.nuget.org/packages/MinimalApi.Template) | 1.0.0 | CocaineCoder | 基于 MinimalApi.Extensions 系列的 ASP.NET Core Minimal API 模板（dotnet new minimalapi） |
+| 2026-12-08 03:24:51 | [Ebasoft.SolrCore.EntityDefaults](https://www.nuget.org/packages/Ebasoft.SolrCore.EntityDefaults) | 11.0.1 | Ebasoft | Connects EbaSoft.EntityDefaults entity setters to Ebasoft.SolrCore, so created… |
+| 2026-12-08 03:32:11 | [DnZip.any](https://www.nuget.org/packages/DnZip.any) | 4.0.1 | neko3cs | A .NET CLI tool for creating and updating ZIP archives with Info-ZIP compatible… |
+| 2026-12-08 03:32:12 | [DnZip.win-x64](https://www.nuget.org/packages/DnZip.win-x64) | 4.0.1 | neko3cs | A .NET CLI tool for creating and updating ZIP archives with Info-ZIP compatible… |
+| 2026-12-08 03:33:54 | [SiliconTwin.RP2350.Validate](https://www.nuget.org/packages/SiliconTwin.RP2350.Validate) | 1.4.1 | Iván Montiel Cardona | Command-line runner that boots an RP2350 firmware image on the RP2350Sharp emul… |
+| 2026-12-08 03:53:42 | [Pycom.Permissions](https://www.nuget.org/packages/Pycom.Permissions) | 0.1.0-alpha | Pycom | Pycom Permissions SDK — multi-tenant UI permissions: catalog sync, role grants,… |
+| 2026-12-08 04:00:22 | [Microservice.Data](https://www.nuget.org/packages/Microservice.Data) | 1.0.0 | Huu Duoc Nguyen <duocitx@outl… | Microservice.Data provides Dapper-based data access abstractions, entity metada… |
+| 2026-12-08 04:01:49 | [ZYC.CoreToolkit.Extensions.Persistence](https://www.nuget.org/packages/ZYC.CoreToolkit.Extensions.Persistence) | 4.0.8 | tomoko | ZYC.CoreToolkit is a set of internal utility libraries ⚙️ targeting .NET 10. It… |
+| 2026-12-08 04:09:36 | [AppWeaver.Security](https://www.nuget.org/packages/AppWeaver.Security) | 1.0.0 | Team AppWeaver | AppWeaver Security Library in AppWeaver framework. |
 
 ## Data source
 
