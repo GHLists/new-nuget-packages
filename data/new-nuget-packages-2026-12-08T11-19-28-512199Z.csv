@@ -1,0 +1,21 @@
+created_at,package,version,authors,description
+2026-12-08T10:27:33.357Z,CleanOpcUA.Tool,3.0.0-alpha14,Uwe Thomas,Command-line tools for CleanOpcUA.
+2026-12-08T10:27:38.867Z,Whatever.Gherkin.Analyzers,1.0.10,Whatever.Gherkin.Analyzers,Roslyn analyzers and code fixes for Gherkin feature files. projectPrefix and serviceNames in roslynsettings.json enable the title checks.
+2026-12-08T10:28:35.42Z,RestFetch.OpenApi,0.3.0,al0rid4l,RestFetch OpenAPI Library
+2026-12-08T10:32:49.817Z,RestFetch.OpenApi.Cli.win-x64,0.3.0,al0rid4l,RestFetch OpenAPI CLI
+2026-12-08T10:32:51.867Z,RestFetch.OpenApi.Cli.osx-arm64,0.3.0,al0rid4l,RestFetch OpenAPI CLI
+2026-12-08T10:32:53.473Z,RestFetch.OpenApi.Cli.linux-x64,0.3.0,al0rid4l,RestFetch OpenAPI CLI
+2026-12-08T10:32:55.227Z,RestFetch.OpenApi.Cli.linux-arm64,0.3.0,al0rid4l,RestFetch OpenAPI CLI
+2026-12-08T10:32:56.48Z,RestFetch.OpenApi.Cli.any,0.3.0,al0rid4l,RestFetch OpenAPI CLI
+2026-12-08T10:32:57.607Z,RestFetch.OpenApi.Cli,0.3.0,al0rid4l,RestFetch OpenAPI CLI
+2026-12-08T10:33:29.547Z,NettyApps.Platform.Encryption,1.0.0,NettyApps,AES-256-GCM (AEAD) tabanlı uygulama içi ve IConfiguration (appsettings.json) şifreleme/çözme kütüphanesi. ASP.NET Core bağımlılığı olmadan tüm .NET uygulamalarında kullanılabilir.
+2026-12-08T10:33:57.073Z,RestFetch.Transport.Impersonate,0.3.0,al0rid4l,"Browser TLS (JA3/JA4 + BoringSSL) and HTTP/2 fingerprint-emulating transport for RestFetch, powered by Rust wreq."
+2026-12-08T10:36:35.58Z,RestFetch.Transport.Hyper,0.3.0,al0rid4l,"High-performance native Rust hyper 1.x HTTP/1.1, HTTP/2, and rustls transport for RestFetch."
+2026-12-08T10:44:10.37Z,LibraryRentalService.MERVANS,1.0.0,MERVANS,Библиотека расчета стоимости проката книг с учетом льгот читателей
+2026-12-08T10:45:02.14Z,MyFirstPackage_1093,1.0.0,zhensash,Package Description
+2026-12-08T10:50:21.96Z,Charta.PDFFiller,1.0.0,Utku Celebi,"Fill existing PDF forms (AcroForm) with Charta: set text, check boxes, radio groups and choices, regenerate appearances, flatten, and save incrementally or as a full rewrite. Permanently MIT licensed, written from the ISO 32000-2 specification, no native dependencies."
+2026-12-08T10:51:50.623Z,NetJs.Microsoft.Extensions.Validation,1.0.13,Samson A.,Common validation abstractions and validation infrastructure for .NET applications.
+2026-12-08T10:59:36.8Z,VL.ProjectionMapping,1.0.1,Simon Weckert,"Projection Mapping and Immersive Setups in vvvv Mapping, edge blending and networked sync"
+2026-12-08T11:01:47.587Z,Starcloud.Kernel,0.1.0,星云创新 (Nebula Innovation),Starcloud 最小插件内核：插件描述、依赖解析、服务注册、贡献点、事件总线。无平台依赖。
+2026-12-08T11:02:02.1Z,ClientCraft.VisualBuilder.Umbraco,1.0.0,Client Craft,"Edit Umbraco pages the way they look. Click, type, drag and restyle the Block Grid and Block List blocks you already have, right on the real rendered page, per screen size, with a site-wide design library. No new document types, no content migration: Umbraco's own Save and publish, permissions and…"
+2026-12-08T11:03:30.203Z,Umbraco.Cli,0.2.0-beta,Umbraco,Command-line tool for Umbraco products and services in development and CI pipelines.
