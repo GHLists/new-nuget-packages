@@ -12,19 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 02:18 UTC
+## Latest list — 2026-12-08 03:20 UTC
 
-New packages created between 2026-12-08 01:21 UTC and 2026-12-08 02:18 UTC.
+New packages created between 2026-12-08 02:18 UTC and 2026-12-08 03:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-08T02-18-46-903132Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-08T03-20-47-058729Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-08 01:22:12 | [AdushevaLR5NuGet.Student4grade](https://www.nuget.org/packages/AdushevaLR5NuGet.Student4grade) | 1.0.0 | AdushevaEV | Package Description |
-| 2026-12-08 01:23:25 | [Animal.Battles.Ranked](https://www.nuget.org/packages/Animal.Battles.Ranked) | 1.0.0 | Gary E. Kellstrom, III | Online ranked battles for Animal.Battles over the Animal relay: a matchmaking q… |
-| 2026-12-08 01:44:03 | [Appsectarium.osx-x64](https://www.nuget.org/packages/Appsectarium.osx-x64) | 1.0.0 | dotnetarium | Scan source code and keep the evidence behind application security reviews. |
-| 2026-12-08 01:50:50 | [Appsectarium.osx-arm64](https://www.nuget.org/packages/Appsectarium.osx-arm64) | 1.0.0 | dotnetarium | Scan source code and keep the evidence behind application security reviews. |
-| 2026-12-08 01:57:27 | [Appsectarium](https://www.nuget.org/packages/Appsectarium) | 1.0.0 | dotnetarium | Scan source code and keep the evidence behind application security reviews. |
+| 2026-12-08 02:48:55 | [AwAUI.Templates](https://www.nuget.org/packages/AwAUI.Templates) | 0.1.3 | AwAUI | Project templates for AwAUI: desktop app, WebAssembly browser app, iOS app, And… |
+| 2026-12-08 03:07:26 | [MinimalApi.Template](https://www.nuget.org/packages/MinimalApi.Template) | 1.0.0 | CocaineCoder | 基于 MinimalApi.Extensions 系列的 ASP.NET Core Minimal API 模板（dotnet new minimalapi） |
 
 ## Data source
 

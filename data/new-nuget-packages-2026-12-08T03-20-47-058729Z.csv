@@ -1,0 +1,3 @@
+created_at,package,version,authors,description
+2026-12-08T02:48:55.24Z,AwAUI.Templates,0.1.3,AwAUI,"Project templates for AwAUI: desktop app, WebAssembly browser app, iOS app, Android app, and HarmonyOS NEXT NativeAOT app."
+2026-12-08T03:07:26.31Z,MinimalApi.Template,1.0.0,CocaineCoder,基于 MinimalApi.Extensions 系列的 ASP.NET Core Minimal API 模板（dotnet new minimalapi）
