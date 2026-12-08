@@ -12,24 +12,41 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 12:19 UTC
+## Latest list — 2026-12-08 13:18 UTC
 
-New packages created between 2026-12-08 11:19 UTC and 2026-12-08 12:19 UTC.
+New packages created between 2026-12-08 12:19 UTC and 2026-12-08 13:18 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-08T12-19-56-188245Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-08T13-18-54-917052Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-08 11:19:29 | [Access.It.FastEndpoints.OpenApi](https://www.nuget.org/packages/Access.It.FastEndpoints.OpenApi) | 11.0.3 | Access-It Tech Lead Task Force | OpenApi features for Fastendpoints (Microsoft.AspNetCore.OpenApi based) |
-| 2026-12-08 11:41:50 | [Abstractions.Integrations.StatensVegvesen.VehicleData](https://www.nuget.org/packages/Abstractions.Integrations.StatensVegvesen.VehicleData) | 5.0.0 | Abstractions AS | Looks up vehicles registered in Norway in the vehicle register of Statens vegve… |
-| 2026-12-08 11:41:52 | [Abstractions.Integrations.StatensVegvesen.VehicleData.Models](https://www.nuget.org/packages/Abstractions.Integrations.StatensVegvesen.VehicleData.Models) | 5.0.0 | Abstractions AS | The models of the vehicle register of Statens vegvesen, which Abstractions.Inte… |
-| 2026-12-08 11:48:51 | [Duffinvestor.VerifiableLog](https://www.nuget.org/packages/Duffinvestor.VerifiableLog) | 0.1.0 | Gareth Evans | Tamper-evident audit logs for .NET: Merkle-tree hashing (RFC 6962/9162), signed… |
-| 2026-12-08 11:49:57 | [DevelApp.JsonSubschemaForm.Blazor](https://www.nuget.org/packages/DevelApp.JsonSubschemaForm.Blazor) | 0.1.1 | DevelApp.ai ApS | Blazor adapter for the json-subschema-form core: JsfForm, JsfNode, and the defa… |
-| 2026-12-08 11:49:57 | [DevelApp.JsonSubschemaForm.Core](https://www.nuget.org/packages/DevelApp.JsonSubschemaForm.Core) | 0.1.1 | DevelApp.ai ApS | Framework-agnostic form engine: JSON Schema splitting, validation, data ownersh… |
-| 2026-12-08 11:51:08 | [Starcloud.Stellaria](https://www.nuget.org/packages/Starcloud.Stellaria) | 0.1.0 | 星云创新 (Nebula Innovation) | Starcloud.Stellaria（群星框架）：最小插件内核——插件描述、依赖解析、服务注册、贡献点、事件总线与信任裁决。无平台依赖。 |
-| 2026-12-08 11:55:38 | [JTDev.Firebase.Analytics](https://www.nuget.org/packages/JTDev.Firebase.Analytics) | 0.1.0-beta | JTDev | Firebase Analytics (Google Analytics 4) for Blazor WebAssembly: log events, set… |
-| 2026-12-08 11:55:39 | [JTDev.Firebase](https://www.nuget.org/packages/JTDev.Firebase) | 0.1.0-beta | JTDev | Firebase for Blazor WebAssembly: configures a Firebase app through the Firebase… |
-| 2026-12-08 12:04:26 | [Atc.Aspire.Hosting](https://www.nuget.org/packages/Atc.Aspire.Hosting) | 1.1.0 | atc-net | General-purpose extension methods for the Aspire AppHost: external services wit… |
+| 2026-12-08 12:20:19 | [TradeSmart](https://www.nuget.org/packages/TradeSmart) | 2.2.0 | TradeSmart Fintech Securities… | Official TradeSmart API V2 SDK for .NET |
+| 2026-12-08 12:20:20 | [TradeSmart.Tool](https://www.nuget.org/packages/TradeSmart.Tool) | 2.2.0 | TradeSmart Fintech Securities… | The login command of the TradeSmart SDK for .NET: log in once a day in the brow… |
+| 2026-12-08 12:21:30 | [Krish8714.DataverseHealthCheck](https://www.nuget.org/packages/Krish8714.DataverseHealthCheck) | 1.2026.12.4 | Karthik Ithakota | Read-only XrmToolBox tool that scans a Dataverse / Dynamics 365 environment for… |
+| 2026-12-08 12:22:56 | [MetaFrm.Razor.Storage.net11.0](https://www.nuget.org/packages/MetaFrm.Razor.Storage.net11.0) | 11.0.0 | dsun | Meta Framework (Multi platform & Meta management) |
+| 2026-12-08 12:30:13 | [C-Sharp-V.CawdBuilder-Debug](https://www.nuget.org/packages/C-Sharp-V.CawdBuilder-Debug) | 1.1.1 | David Le Bansais | The C#V Contract Analysis With Dafny Builder. |
+| 2026-12-08 12:30:14 | [BorrowedTorch.Profiling](https://www.nuget.org/packages/BorrowedTorch.Profiling) | 1.0.0 | Vladyslav Pysarenko | A frame profiler for MonoGame (compute fork): frame rate and frame times, CPU t… |
+| 2026-12-08 12:30:15 | [C-Sharp-V.CawdBuilder-Debug.linux-musl-x64](https://www.nuget.org/packages/C-Sharp-V.CawdBuilder-Debug.linux-musl-x64) | 1.1.1 | David Le Bansais | The C#V Contract Analysis With Dafny Builder. |
+| 2026-12-08 12:30:16 | [C-Sharp-V.CawdBuilder-Debug.linux-x64](https://www.nuget.org/packages/C-Sharp-V.CawdBuilder-Debug.linux-x64) | 1.1.1 | David Le Bansais | The C#V Contract Analysis With Dafny Builder. |
+| 2026-12-08 12:30:17 | [C-Sharp-V.CawdBuilder-Debug.osx-x64](https://www.nuget.org/packages/C-Sharp-V.CawdBuilder-Debug.osx-x64) | 1.1.1 | David Le Bansais | The C#V Contract Analysis With Dafny Builder. |
+| 2026-12-08 12:30:19 | [C-Sharp-V.CawdBuilder-Debug.win-x64](https://www.nuget.org/packages/C-Sharp-V.CawdBuilder-Debug.win-x64) | 1.1.1 | David Le Bansais | The C#V Contract Analysis With Dafny Builder. |
+| 2026-12-08 12:30:20 | [C-Sharp-V.CawdBuilder](https://www.nuget.org/packages/C-Sharp-V.CawdBuilder) | 1.1.1 | David Le Bansais | The C#V Contract Analysis With Dafny Builder. |
+| 2026-12-08 12:30:21 | [C-Sharp-V.CawdBuilder.linux-musl-x64](https://www.nuget.org/packages/C-Sharp-V.CawdBuilder.linux-musl-x64) | 1.1.1 | David Le Bansais | The C#V Contract Analysis With Dafny Builder. |
+| 2026-12-08 12:30:22 | [C-Sharp-V.CawdBuilder.linux-x64](https://www.nuget.org/packages/C-Sharp-V.CawdBuilder.linux-x64) | 1.1.1 | David Le Bansais | The C#V Contract Analysis With Dafny Builder. |
+| 2026-12-08 12:30:23 | [C-Sharp-V.CawdBuilder.osx-x64](https://www.nuget.org/packages/C-Sharp-V.CawdBuilder.osx-x64) | 1.1.1 | David Le Bansais | The C#V Contract Analysis With Dafny Builder. |
+| 2026-12-08 12:30:24 | [C-Sharp-V.CawdBuilder.win-x64](https://www.nuget.org/packages/C-Sharp-V.CawdBuilder.win-x64) | 1.1.1 | David Le Bansais | The C#V Contract Analysis With Dafny Builder. |
+| 2026-12-08 12:34:31 | [Darp.Utils.Avalonia.Controls](https://www.nuget.org/packages/Darp.Utils.Avalonia.Controls) | 2.3.0 | rosslight GmbH | Fluent controls for Avalonia that work with any theme defining the Windows Flue… |
+| 2026-12-08 12:34:34 | [Darp.Utils.Dialog.Avalonia](https://www.nuget.org/packages/Darp.Utils.Dialog.Avalonia) | 2.3.0 | rosslight GmbH | Implementation of Darp.Utils.Dialog for Avalonia with a dialog like the WinUI C… |
+| 2026-12-08 12:46:57 | [Stellar.Library](https://www.nuget.org/packages/Stellar.Library) | 1.0.0 | Aeron Josh O. Lebrilla | One library. CLR + LLVM. GC + Manual + Arena. Real. |
+| 2026-12-08 12:48:26 | [Animal.Lighting](https://www.nuget.org/packages/Animal.Lighting) | 1.0.0 | Gary E. Kellstrom, III | Dynamic lighting for 2D MonoGame games, on top of Animal: pixel sprites lit as… |
+| 2026-12-08 12:53:55 | [DigiTFactory.Libraries.Analyzers.Api](https://www.nuget.org/packages/DigiTFactory.Libraries.Analyzers.Api) | 0.1.0 | DigiTFactory.Libraries.Analyz… | Roslyn analyzers for the Api layer (DigiTFactory EDM quality gates QG-4xx). |
+| 2026-12-08 12:58:54 | [CGLib](https://www.nuget.org/packages/CGLib) | 1.0.1 | CGLib | CGLib 通用工具库。 |
+| 2026-12-08 12:59:14 | [NexaVoxa](https://www.nuget.org/packages/NexaVoxa) | 0.1.0 | NexaVoxa | The official .NET library for the NexaVoxa voice agent API: voice agents that m… |
+| 2026-12-08 13:00:15 | [Toptec.Notifications.Domain](https://www.nuget.org/packages/Toptec.Notifications.Domain) | 0.1.0 | Toptec | Core domain model and rules for Toptec.Notifications. |
+| 2026-12-08 13:00:17 | [Toptec.Notifications.Application](https://www.nuget.org/packages/Toptec.Notifications.Application) | 0.1.0 | Toptec | Notification processing and application contracts for Toptec.Notifications. |
+| 2026-12-08 13:00:20 | [Toptec.Notifications.Infrastructure](https://www.nuget.org/packages/Toptec.Notifications.Infrastructure) | 0.1.0 | Toptec | ADO.NET SQL Server persistence and channel providers for Toptec.Notifications. |
+| 2026-12-08 13:00:22 | [Toptec.Notifications.Hosting](https://www.nuget.org/packages/Toptec.Notifications.Hosting) | 0.1.0 | Toptec | In-process background processing and fluent host integration for Toptec.Notific… |
+| 2026-12-08 13:01:17 | [PowerForge.Abstractions](https://www.nuget.org/packages/PowerForge.Abstractions) | 3.0.202 | Przemyslaw Klys | Logging and path primitives shared by the PowerForge packages. |
 
 ## Data source
 

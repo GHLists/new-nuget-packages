@@ -1,0 +1,28 @@
+created_at,package,version,authors,description
+2026-12-08T12:20:19.583Z,TradeSmart,2.2.0,TradeSmart Fintech Securities Limited,Official TradeSmart API V2 SDK for .NET
+2026-12-08T12:20:20.777Z,TradeSmart.Tool,2.2.0,TradeSmart Fintech Securities Limited,The login command of the TradeSmart SDK for .NET: log in once a day in the browser and save the access token for TradeSmart.FromEnv().
+2026-12-08T12:21:30.117Z,Krish8714.DataverseHealthCheck,1.2026.12.4,Karthik Ithakota,"Read-only XrmToolBox tool that scans a Dataverse / Dynamics 365 environment for four common problems: Update steps without filtering attributes, synchronous webhooks and plugins that can call external services, failed or missing alternate keys, and unmanaged customizations in production. Gives a he…"
+2026-12-08T12:22:56.67Z,MetaFrm.Razor.Storage.net11.0,11.0.0,dsun,Meta Framework (Multi platform & Meta management)
+2026-12-08T12:30:13.903Z,C-Sharp-V.CawdBuilder-Debug,1.1.1,David Le Bansais,The C#V Contract Analysis With Dafny Builder.
+2026-12-08T12:30:14.047Z,BorrowedTorch.Profiling,1.0.0,Vladyslav Pysarenko,"A frame profiler for MonoGame (compute fork): frame rate and frame times, CPU time of nested scopes and of the stretches between marks, GPU time of the same stretches from timestamp queries read a few frames late, allocations, garbage collections and draw counts - averaged and worst over half a sec…"
+2026-12-08T12:30:15.37Z,C-Sharp-V.CawdBuilder-Debug.linux-musl-x64,1.1.1,David Le Bansais,The C#V Contract Analysis With Dafny Builder.
+2026-12-08T12:30:16.603Z,C-Sharp-V.CawdBuilder-Debug.linux-x64,1.1.1,David Le Bansais,The C#V Contract Analysis With Dafny Builder.
+2026-12-08T12:30:17.863Z,C-Sharp-V.CawdBuilder-Debug.osx-x64,1.1.1,David Le Bansais,The C#V Contract Analysis With Dafny Builder.
+2026-12-08T12:30:19.237Z,C-Sharp-V.CawdBuilder-Debug.win-x64,1.1.1,David Le Bansais,The C#V Contract Analysis With Dafny Builder.
+2026-12-08T12:30:20.26Z,C-Sharp-V.CawdBuilder,1.1.1,David Le Bansais,The C#V Contract Analysis With Dafny Builder.
+2026-12-08T12:30:21.537Z,C-Sharp-V.CawdBuilder.linux-musl-x64,1.1.1,David Le Bansais,The C#V Contract Analysis With Dafny Builder.
+2026-12-08T12:30:22.693Z,C-Sharp-V.CawdBuilder.linux-x64,1.1.1,David Le Bansais,The C#V Contract Analysis With Dafny Builder.
+2026-12-08T12:30:23.807Z,C-Sharp-V.CawdBuilder.osx-x64,1.1.1,David Le Bansais,The C#V Contract Analysis With Dafny Builder.
+2026-12-08T12:30:24.92Z,C-Sharp-V.CawdBuilder.win-x64,1.1.1,David Le Bansais,The C#V Contract Analysis With Dafny Builder.
+2026-12-08T12:34:31.387Z,Darp.Utils.Avalonia.Controls,2.3.0,rosslight GmbH,Fluent controls for Avalonia that work with any theme defining the Windows Fluent design tokens
+2026-12-08T12:34:34.947Z,Darp.Utils.Dialog.Avalonia,2.3.0,rosslight GmbH,Implementation of Darp.Utils.Dialog for Avalonia with a dialog like the WinUI ContentDialog
+2026-12-08T12:46:57.063Z,Stellar.Library,1.0.0,Aeron Josh O. Lebrilla,One library. CLR + LLVM. GC + Manual + Arena. Real.
+2026-12-08T12:48:26.943Z,Animal.Lighting,1.0.0,"Gary E. Kellstrom, III","Dynamic lighting for 2D MonoGame games, on top of Animal: pixel sprites lit as if they were 3D (colour, normal and height maps, or worked out from where a sprite stands), top-down or isometric; point lights that flicker and pulse, a sun, soft shadows cast by walls, glow and bloom. Also a small 3D r…"
+2026-12-08T12:53:55.003Z,DigiTFactory.Libraries.Analyzers.Api,0.1.0,DigiTFactory.Libraries.Analyzers.Api,Roslyn analyzers for the Api layer (DigiTFactory EDM quality gates QG-4xx).
+2026-12-08T12:58:54.497Z,CGLib,1.0.1,CGLib,CGLib 通用工具库。
+2026-12-08T12:59:14.63Z,NexaVoxa,0.1.0,NexaVoxa,"The official .NET library for the NexaVoxa voice agent API: voice agents that make and answer phone calls, browser calls, call campaigns, phone numbers, knowledge bases, webhooks and billing."
+2026-12-08T13:00:15.39Z,Toptec.Notifications.Domain,0.1.0,Toptec,Core domain model and rules for Toptec.Notifications.
+2026-12-08T13:00:17.17Z,Toptec.Notifications.Application,0.1.0,Toptec,Notification processing and application contracts for Toptec.Notifications.
+2026-12-08T13:00:20.677Z,Toptec.Notifications.Infrastructure,0.1.0,Toptec,ADO.NET SQL Server persistence and channel providers for Toptec.Notifications.
+2026-12-08T13:00:22.383Z,Toptec.Notifications.Hosting,0.1.0,Toptec,In-process background processing and fluent host integration for Toptec.Notifications.
+2026-12-08T13:01:17.183Z,PowerForge.Abstractions,3.0.202,Przemyslaw Klys,Logging and path primitives shared by the PowerForge packages.
