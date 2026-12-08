@@ -1,0 +1,20 @@
+created_at,package,version,authors,description
+2026-12-08T08:22:08.373Z,OfdNet.Conversion,0.3.0,icysky,OFD 转换：契约/预算、OFD→SVG、文本/图片→OFD、OFD→PNG/JPEG、OFD→PDF、PDF→OFD、OFD→HTML。
+2026-12-08T08:25:15.45Z,Copaster.Folders.LocalTools.Cli,2026.112.108.3,Copaster.Folders.LocalTools.Cli,Package Description
+2026-12-08T08:41:40.127Z,Alex.Framework.Redis,2.2.144,Alex Lee,Alex Framework Redis缓存扩展，提供以下核心功能： Redis接入 - 基于Microsoft.Extensions.Caching.StackExchangeRedis替换默认IDistributedCache； 配置驱动 - 通过Redis配置节点按需启用，未启用时不影响框架默认内存缓存； Pack集成 - 作为独立框架模块参与Alex Framework自动装配； 缓存复用 - 继续复用Alex.Framework既有CacheService、权限缓存、健康检查和键值缓存链路。
+2026-12-08T08:41:53.117Z,Alex.Framework.NetCore.Grpc,2.2.144,Alex Lee,Alex ASP.NET Core gRPC 服务端基础设施，提供 AddAlexGrpc、Pack 接入、服务端拦截器与调用日志。
+2026-12-08T08:43:22.227Z,Alex.Framework.EFCore.Oracle,2.2.144,Alex Lee,Oracle EFCore Provider，提供以下核心功能： Oracle接入 - 基于Oracle.EntityFrameworkCore接入Oracle数据库； Provider注册 - 提供Alex.Framework.EFCore的Oracle数据库适配和服务注册能力； 连接构建 - 封装Oracle连接字符串构建、DbContextOptions创建和SQL执行入口； 仓储复用 - 复用基础EFCore仓储、自动迁移、查询扩展和实体映射能力。
+2026-12-08T08:46:04.78Z,LuxVision.Core,1.0.8,LuxVision.Core,基于 Alex.Framework 的统一视觉运行基础库。
+2026-12-08T08:47:37.443Z,MapearAuto,1.0.0,Filipe Kanitz,"Biblioteca leve de mapeamento entre entidades e DTOs, sem dependências, com API compatível com o subconjunto mais usado do AutoMapper (Profile, CreateMap, ForMember, MapFrom...)."
+2026-12-08T08:49:00.99Z,DataTables.ServerSide,1.0.0,DataTables.ServerSide,"EF Core server-side processing for DataTables: paging, filtering, and sorting on IQueryable<T>."
+2026-12-08T08:54:04.65Z,TaskTracker.Cli,0.1.0,phatngth-dev,"A cross-platform .NET task tracker CLI with JSON storage, task status tracking and storage inspection commands."
+2026-12-08T09:05:43.733Z,NetJs.Microsoft.AspNetCore.Components,1.0.13,Samson A.,Components feature for ASP.NET Core.
+2026-12-08T09:08:50.237Z,C-Sharp-V.CawdCompiler-Debug.linux-x64,1.1.1,David Le Bansais,The C#V Contract Analysis With Dafny Compiler.
+2026-12-08T09:08:51.767Z,C-Sharp-V.CawdCompiler-Debug.osx-x64,1.1.1,David Le Bansais,The C#V Contract Analysis With Dafny Compiler.
+2026-12-08T09:08:53.223Z,C-Sharp-V.CawdCompiler-Debug.win-x64,1.1.1,David Le Bansais,The C#V Contract Analysis With Dafny Compiler.
+2026-12-08T09:08:54.383Z,C-Sharp-V.CawdCompiler,1.1.1,David Le Bansais,The C#V Contract Analysis With Dafny Compiler.
+2026-12-08T09:08:55.85Z,C-Sharp-V.CawdCompiler.linux-musl-x64,1.1.1,David Le Bansais,The C#V Contract Analysis With Dafny Compiler.
+2026-12-08T09:08:57.3Z,C-Sharp-V.CawdCompiler.linux-x64,1.1.1,David Le Bansais,The C#V Contract Analysis With Dafny Compiler.
+2026-12-08T09:08:58.75Z,C-Sharp-V.CawdCompiler.osx-x64,1.1.1,David Le Bansais,The C#V Contract Analysis With Dafny Compiler.
+2026-12-08T09:09:00.217Z,C-Sharp-V.CawdCompiler.win-x64,1.1.1,David Le Bansais,The C#V Contract Analysis With Dafny Compiler.
+2026-12-08T09:10:21.607Z,BHaeussermann.MyPackage,1.0.0,BHaeussermann.MyPackage,Package Description

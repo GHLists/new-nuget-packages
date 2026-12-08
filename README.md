@@ -12,25 +12,33 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 08:21 UTC
+## Latest list — 2026-12-08 09:20 UTC
 
-New packages created between 2026-12-08 07:19 UTC and 2026-12-08 08:21 UTC.
+New packages created between 2026-12-08 08:21 UTC and 2026-12-08 09:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-08T08-21-15-669394Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-08T09-20-00-677081Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-08 07:25:10 | [Kthoms.Operaton.ExternalTaskClient](https://www.nuget.org/packages/Kthoms.Operaton.ExternalTaskClient) | 0.1.0 | Karsten Thoms | External task client for Operaton: long-polling fetch-and-lock workers over the… |
-| 2026-12-08 07:32:16 | [AutoUnit](https://www.nuget.org/packages/AutoUnit) | 0.1.0 | ramasuke | Header-only C++20 strong typedefs. One line (AUTO_UNIT(Hp, int, Additive \| Comp… |
-| 2026-12-08 07:35:41 | [FSharp.SkillAnalyzers](https://www.nuget.org/packages/FSharp.SkillAnalyzers) | 0.1.0 | Angel Munoz and contributors | F# analyzers derived from F# engineering skills (async composition, nullness le… |
-| 2026-12-08 07:35:41 | [FSharp.SkillAnalyzers.Opinionated](https://www.nuget.org/packages/FSharp.SkillAnalyzers.Opinionated) | 0.1.0 | Angel Munoz and contributors | Opt-in opinionated F# analyzers for function parameter shapes, service module l… |
-| 2026-12-08 07:35:42 | [FSharp.SkillAnalyzers.NativeAot](https://www.nuget.org/packages/FSharp.SkillAnalyzers.NativeAot) | 0.1.0 | Angel Munoz and contributors | Opt-in F# analyzers for .NET Native AOT (PublishAot) pitfalls: printf value hol… |
-| 2026-12-08 07:40:30 | [HigLabo.X](https://www.nuget.org/packages/HigLabo.X) | 10.0.0 | Higty | X API v2 client library (excluding Ads API). |
-| 2026-12-08 07:47:46 | [MapperDynamic](https://www.nuget.org/packages/MapperDynamic) | 1.1.0 | Muhammet Munzur Alhiyami | Maps entities to DTOs with expressions checked at start-up: one map gives the S… |
-| 2026-12-08 07:47:47 | [MapperDynamic.Querying](https://www.nuget.org/packages/MapperDynamic.Querying) | 1.1.0 | Muhammet Munzur Alhiyami | List plans for MapperDynamic maps on EF Core: filters on source columns as SQL… |
-| 2026-12-08 07:48:25 | [ZarLib.x64](https://www.nuget.org/packages/ZarLib.x64) | 0.20.0 | Martin Bammer | .NET bindings for the ZAR archive library. Requires the native czarlib library,… |
-| 2026-12-08 07:48:51 | [ZarLib.arm64](https://www.nuget.org/packages/ZarLib.arm64) | 0.20.0 | Martin Bammer | .NET bindings for the ZAR archive library. Requires the native czarlib library,… |
-| 2026-12-08 07:59:03 | [EmiruntumMathHelper.Lab5](https://www.nuget.org/packages/EmiruntumMathHelper.Lab5) | 1.0.0 | Emiruntum | Package Description |
+| 2026-12-08 08:22:08 | [OfdNet.Conversion](https://www.nuget.org/packages/OfdNet.Conversion) | 0.3.0 | icysky | OFD 转换：契约/预算、OFD→SVG、文本/图片→OFD、OFD→PNG/JPEG、OFD→PDF、PDF→OFD、OFD→HTML。 |
+| 2026-12-08 08:25:15 | [Copaster.Folders.LocalTools.Cli](https://www.nuget.org/packages/Copaster.Folders.LocalTools.Cli) | 2026.112.108.3 | Copaster.Folders.LocalTools.C… | Package Description |
+| 2026-12-08 08:41:40 | [Alex.Framework.Redis](https://www.nuget.org/packages/Alex.Framework.Redis) | 2.2.144 | Alex Lee | Alex Framework Redis缓存扩展，提供以下核心功能： Redis接入 - 基于Microsoft.Extensions.Caching.Sta… |
+| 2026-12-08 08:41:53 | [Alex.Framework.NetCore.Grpc](https://www.nuget.org/packages/Alex.Framework.NetCore.Grpc) | 2.2.144 | Alex Lee | Alex ASP.NET Core gRPC 服务端基础设施，提供 AddAlexGrpc、Pack 接入、服务端拦截器与调用日志。 |
+| 2026-12-08 08:43:22 | [Alex.Framework.EFCore.Oracle](https://www.nuget.org/packages/Alex.Framework.EFCore.Oracle) | 2.2.144 | Alex Lee | Oracle EFCore Provider，提供以下核心功能： Oracle接入 - 基于Oracle.EntityFrameworkCore接入Oracl… |
+| 2026-12-08 08:46:04 | [LuxVision.Core](https://www.nuget.org/packages/LuxVision.Core) | 1.0.8 | LuxVision.Core | 基于 Alex.Framework 的统一视觉运行基础库。 |
+| 2026-12-08 08:47:37 | [MapearAuto](https://www.nuget.org/packages/MapearAuto) | 1.0.0 | Filipe Kanitz | Biblioteca leve de mapeamento entre entidades e DTOs, sem dependências, com API… |
+| 2026-12-08 08:49:00 | [DataTables.ServerSide](https://www.nuget.org/packages/DataTables.ServerSide) | 1.0.0 | DataTables.ServerSide | EF Core server-side processing for DataTables: paging, filtering, and sorting o… |
+| 2026-12-08 08:54:04 | [TaskTracker.Cli](https://www.nuget.org/packages/TaskTracker.Cli) | 0.1.0 | phatngth-dev | A cross-platform .NET task tracker CLI with JSON storage, task status tracking… |
+| 2026-12-08 09:05:43 | [NetJs.Microsoft.AspNetCore.Components](https://www.nuget.org/packages/NetJs.Microsoft.AspNetCore.Components) | 1.0.13 | Samson A. | Components feature for ASP.NET Core. |
+| 2026-12-08 09:08:50 | [C-Sharp-V.CawdCompiler-Debug.linux-x64](https://www.nuget.org/packages/C-Sharp-V.CawdCompiler-Debug.linux-x64) | 1.1.1 | David Le Bansais | The C#V Contract Analysis With Dafny Compiler. |
+| 2026-12-08 09:08:51 | [C-Sharp-V.CawdCompiler-Debug.osx-x64](https://www.nuget.org/packages/C-Sharp-V.CawdCompiler-Debug.osx-x64) | 1.1.1 | David Le Bansais | The C#V Contract Analysis With Dafny Compiler. |
+| 2026-12-08 09:08:53 | [C-Sharp-V.CawdCompiler-Debug.win-x64](https://www.nuget.org/packages/C-Sharp-V.CawdCompiler-Debug.win-x64) | 1.1.1 | David Le Bansais | The C#V Contract Analysis With Dafny Compiler. |
+| 2026-12-08 09:08:54 | [C-Sharp-V.CawdCompiler](https://www.nuget.org/packages/C-Sharp-V.CawdCompiler) | 1.1.1 | David Le Bansais | The C#V Contract Analysis With Dafny Compiler. |
+| 2026-12-08 09:08:55 | [C-Sharp-V.CawdCompiler.linux-musl-x64](https://www.nuget.org/packages/C-Sharp-V.CawdCompiler.linux-musl-x64) | 1.1.1 | David Le Bansais | The C#V Contract Analysis With Dafny Compiler. |
+| 2026-12-08 09:08:57 | [C-Sharp-V.CawdCompiler.linux-x64](https://www.nuget.org/packages/C-Sharp-V.CawdCompiler.linux-x64) | 1.1.1 | David Le Bansais | The C#V Contract Analysis With Dafny Compiler. |
+| 2026-12-08 09:08:58 | [C-Sharp-V.CawdCompiler.osx-x64](https://www.nuget.org/packages/C-Sharp-V.CawdCompiler.osx-x64) | 1.1.1 | David Le Bansais | The C#V Contract Analysis With Dafny Compiler. |
+| 2026-12-08 09:09:00 | [C-Sharp-V.CawdCompiler.win-x64](https://www.nuget.org/packages/C-Sharp-V.CawdCompiler.win-x64) | 1.1.1 | David Le Bansais | The C#V Contract Analysis With Dafny Compiler. |
+| 2026-12-08 09:10:21 | [BHaeussermann.MyPackage](https://www.nuget.org/packages/BHaeussermann.MyPackage) | 1.0.0 | BHaeussermann.MyPackage | Package Description |
 
 ## Data source
 
