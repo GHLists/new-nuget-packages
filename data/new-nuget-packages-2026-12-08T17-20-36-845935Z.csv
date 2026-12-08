@@ -1,0 +1,18 @@
+created_at,package,version,authors,description
+2026-12-08T16:18:56.883Z,Sigill.Sdk.McpGateway,0.17.0,Sigill,"sigill-mcp-gateway: a stdio MCP gateway that puts the Sigill SDK's policy guard (Agent Policy Control Set v2) between an agent and its MCP servers. Every tool call is sealed, decided and, when allowed, forwarded; a denied call never reaches the server. Only digests and envelope metadata leave the m…"
+2026-12-08T16:19:18.483Z,Shiny.Speech.Parakeet,4.0.0,Allan Ritchie,"Shiny Speech Parakeet - on-device, offline speech-to-text and audio file transcription with NVIDIA Parakeet TDT (through sherpa-onnx) on macOS, Windows, Linux and Android, with a model catalog and downloader"
+2026-12-08T16:19:19.21Z,Shiny.Speech.Whisper,4.0.0,Allan Ritchie,"Shiny Speech Whisper - on-device, offline speech-to-text and audio file transcription with Whisper (whisper.cpp) on macOS, Windows, Linux, iOS and Android, with a model catalog and downloader"
+2026-12-08T16:19:31.78Z,SSH.ToolImages,1.0.0,ssh Development UG,Load TDM DXF Files and Convert it to SVG.
+2026-12-08T16:21:10.083Z,YP.Ops,1.0.0,YP.Ops,可嵌入任意 .NET 项目的单一运维包：定时调度、文件/数据库备份还原、本地存储、保留清理、执行记录，以及 ASP.NET Core 健康检查、诊断端点与单页看板。
+2026-12-08T16:25:32.107Z,Malib,0.1.0,Malib,.NET bindings for the Malib token and grammar-aware source analysis and transformation engine.
+2026-12-08T16:44:40.787Z,Vinoc.Omni,1.3.0,Vinoc,"Official .NET SDK for the Vinoc Omni API: SMS, numbers, lookups, verification and webhooks, with retries, idempotency, typed errors and pagination built in."
+2026-12-08T16:46:53.213Z,WatchTower15,1.0.0,WatchTower15,"The WatchTower15 SDK for .NET: the public REST API, custom-metric and log ingest, a minute aggregator and an ILoggerProvider."
+2026-12-08T16:46:55.353Z,WatchTower15.Extensions.Hosting,1.0.0,WatchTower15,"WatchTower15 for ASP.NET Core and Worker Services: services.AddWatchTower15(…), options binding, ILoggingBuilder.AddWatchTower15() and a final flush at StopAsync."
+2026-12-08T16:46:57.34Z,WatchTower15.Serilog,1.0.0,WatchTower15,"A Serilog 4 batched sink for WatchTower15 log ingest: WriteTo.WatchTower15(…), never blocking and never failing the application."
+2026-12-08T16:48:28.897Z,strelton,0.0.1,Strelton,Error tracking and application monitoring.
+2026-12-08T16:50:11.697Z,ArielEspinoza.Results.FluentValidation,1.0.0,Ariel Espinoza,Automatic FluentValidation endpoint filter for Minimal APIs integrated with ArielEspinoza.Results.
+2026-12-08T16:50:12.323Z,ArielEspinoza.Results.AspNetCore,1.0.0,Ariel Espinoza,Minimal API and ProblemDetails extensions for ArielEspinoza.Results
+2026-12-08T16:50:12.9Z,ArielEspinoza.Results,1.0.0,Ariel Espinoza,Light Implementaion Result Pattern with Smart Enums and validation errors support
+2026-12-08T16:54:19.167Z,Trax.Scheduler.Sandbox.Launcher,1.73.0,Theauxm,"The sandbox launcher for Trax .NET: the one process that may start sandboxes: a fresh gVisor container per run under rootless podman on one host, or a Job per run on Kubernetes, k3s on one machine included, with a Kata Containers RuntimeClass, a microVM per run. Podman cannot run Kata. A hub asks i…"
+2026-12-08T16:54:20.92Z,Trax.Api.Auth.Tailscale,1.73.0,Theauxm,"Tailnet sign-in for the Trax .NET GraphQL API: reads Tailscale serve identity headers, only from a request carrying the deploy's proxy secret, registered with AddTraxTailscaleAuth. NO WARRANTY. Trax auth is plumbing, not a security product. You are solely responsible for securing systems that use i…"
+2026-12-08T16:56:54.613Z,web-shell,0.1.0-preview,WebShell,NativeAOT-compatible system WebView hosting for console applications.

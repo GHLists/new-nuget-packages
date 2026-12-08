@@ -12,31 +12,31 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 16:18 UTC
+## Latest list — 2026-12-08 17:20 UTC
 
-New packages created between 2026-12-08 15:19 UTC and 2026-12-08 16:18 UTC.
+New packages created between 2026-12-08 16:18 UTC and 2026-12-08 17:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-08T16-18-48-504673Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-08T17-20-36-845935Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-08 15:26:37 | [StudentMathLib_Khodorenkov2026](https://www.nuget.org/packages/StudentMathLib_Khodorenkov2026) | 1.0.0 | Khodorenkov | Учебный пакет для лабораторной работы 5 |
-| 2026-12-08 15:28:53 | [C-Sharp-V.CawdAnalyzer-Debug](https://www.nuget.org/packages/C-Sharp-V.CawdAnalyzer-Debug) | 1.1.1 | David Le Bansais | The C#V Contract Analysis With Dafny Analyzer. |
-| 2026-12-08 15:28:55 | [C-Sharp-V.CawdAnalyzer](https://www.nuget.org/packages/C-Sharp-V.CawdAnalyzer) | 1.1.1 | David Le Bansais | The C#V Contract Analysis With Dafny Analyzer. |
-| 2026-12-08 15:34:23 | [Blattkern](https://www.nuget.org/packages/Blattkern) | 0.2.0 | Dariusz Parys | Dependency-free .NET 10 PDF library for embedded files, PDF/A-3 associated file… |
-| 2026-12-08 15:36:29 | [Helix.Core](https://www.nuget.org/packages/Helix.Core) | 1.0.0 | Helix | CQRS propio: commands, queries, domain events, decorators (validación y logging… |
-| 2026-12-08 15:46:23 | [C-Sharp-V.Verification-Debug](https://www.nuget.org/packages/C-Sharp-V.Verification-Debug) | 1.2.1 | David Le Bansais | Adds the C#V contract verification to the build of a project. |
-| 2026-12-08 15:46:25 | [C-Sharp-V.Verification](https://www.nuget.org/packages/C-Sharp-V.Verification) | 1.2.1 | David Le Bansais | Adds the C#V contract verification to the build of a project. |
-| 2026-12-08 15:46:54 | [ParoIT.Atapi](https://www.nuget.org/packages/ParoIT.Atapi) | 1.6.0 | Mark Smith,paro IT GmbH | Managed .NET wrapper for the Windows Telephony API (TAPI 2.x). Maintained fork… |
-| 2026-12-08 15:49:14 | [Raitung.Validation.Pdf](https://www.nuget.org/packages/Raitung.Validation.Pdf) | 1.0.0 | Dariusz Parys | Validation of EN 16931 e-invoices embedded in hybrid PDFs (Factur-X, ZUGFeRD, X… |
-| 2026-12-08 15:49:15 | [Raitung.Schematron](https://www.nuget.org/packages/Raitung.Schematron) | 1.0.0 | Dariusz Parys | A Schematron engine with an XPath 2.0 subset for .NET, without third-party depe… |
-| 2026-12-08 15:49:15 | [Raitung.Ubl](https://www.nuget.org/packages/Raitung.Ubl) | 1.0.0 | Dariusz Parys | EN 16931 e-invoices for .NET in OASIS UBL 2.1: writer and reader for Invoice an… |
-| 2026-12-08 15:49:15 | [Raitung](https://www.nuget.org/packages/Raitung) | 1.0.0 | Dariusz Parys | EN 16931 e-invoices for .NET: semantic model, totals calculation, CII (Factur-X… |
-| 2026-12-08 15:49:16 | [Raitung.Validation](https://www.nuget.org/packages/Raitung.Validation) | 1.0.0 | Dariusz Parys | Validation of EN 16931 e-invoices for .NET: XSD plus the official Schematron ru… |
-| 2026-12-08 15:49:16 | [Raitung.Pdf](https://www.nuget.org/packages/Raitung.Pdf) | 1.0.0 | Dariusz Parys | Factur-X / ZUGFeRD hybrid invoices for .NET: embeds EN 16931 CII XML into an ex… |
-| 2026-12-08 15:57:57 | [Takenet.Iris.Messaging.Payment](https://www.nuget.org/packages/Takenet.Iris.Messaging.Payment) | 0.6.2 | Take Blip | Iris messaging Payment data types package |
-| 2026-12-08 15:58:40 | [CleanArch.Cli](https://www.nuget.org/packages/CleanArch.Cli) | 10.0.0 | Pierre-MarieMarchio | The tool a project generated from the CleanArch.WebApi.Templates package pins a… |
-| 2026-12-08 16:05:18 | [Enigma-Blink](https://www.nuget.org/packages/Enigma-Blink) | 1.0.0 | Blink.Enigma | Blink templates for the Enigma web framework |
+| 2026-12-08 16:18:56 | [Sigill.Sdk.McpGateway](https://www.nuget.org/packages/Sigill.Sdk.McpGateway) | 0.17.0 | Sigill | sigill-mcp-gateway: a stdio MCP gateway that puts the Sigill SDK's policy guard… |
+| 2026-12-08 16:19:18 | [Shiny.Speech.Parakeet](https://www.nuget.org/packages/Shiny.Speech.Parakeet) | 4.0.0 | Allan Ritchie | Shiny Speech Parakeet - on-device, offline speech-to-text and audio file transc… |
+| 2026-12-08 16:19:19 | [Shiny.Speech.Whisper](https://www.nuget.org/packages/Shiny.Speech.Whisper) | 4.0.0 | Allan Ritchie | Shiny Speech Whisper - on-device, offline speech-to-text and audio file transcr… |
+| 2026-12-08 16:19:31 | [SSH.ToolImages](https://www.nuget.org/packages/SSH.ToolImages) | 1.0.0 | ssh Development UG | Load TDM DXF Files and Convert it to SVG. |
+| 2026-12-08 16:21:10 | [YP.Ops](https://www.nuget.org/packages/YP.Ops) | 1.0.0 | YP.Ops | 可嵌入任意 .NET 项目的单一运维包：定时调度、文件/数据库备份还原、本地存储、保留清理、执行记录，以及 ASP.NET Core 健康检查、诊断端点与单页… |
+| 2026-12-08 16:25:32 | [Malib](https://www.nuget.org/packages/Malib) | 0.1.0 | Malib | .NET bindings for the Malib token and grammar-aware source analysis and transfo… |
+| 2026-12-08 16:44:40 | [Vinoc.Omni](https://www.nuget.org/packages/Vinoc.Omni) | 1.3.0 | Vinoc | Official .NET SDK for the Vinoc Omni API: SMS, numbers, lookups, verification a… |
+| 2026-12-08 16:46:53 | [WatchTower15](https://www.nuget.org/packages/WatchTower15) | 1.0.0 | WatchTower15 | The WatchTower15 SDK for .NET: the public REST API, custom-metric and log inges… |
+| 2026-12-08 16:46:55 | [WatchTower15.Extensions.Hosting](https://www.nuget.org/packages/WatchTower15.Extensions.Hosting) | 1.0.0 | WatchTower15 | WatchTower15 for ASP.NET Core and Worker Services: services.AddWatchTower15(…),… |
+| 2026-12-08 16:46:57 | [WatchTower15.Serilog](https://www.nuget.org/packages/WatchTower15.Serilog) | 1.0.0 | WatchTower15 | A Serilog 4 batched sink for WatchTower15 log ingest: WriteTo.WatchTower15(…),… |
+| 2026-12-08 16:48:28 | [strelton](https://www.nuget.org/packages/strelton) | 0.0.1 | Strelton | Error tracking and application monitoring. |
+| 2026-12-08 16:50:11 | [ArielEspinoza.Results.FluentValidation](https://www.nuget.org/packages/ArielEspinoza.Results.FluentValidation) | 1.0.0 | Ariel Espinoza | Automatic FluentValidation endpoint filter for Minimal APIs integrated with Ari… |
+| 2026-12-08 16:50:12 | [ArielEspinoza.Results.AspNetCore](https://www.nuget.org/packages/ArielEspinoza.Results.AspNetCore) | 1.0.0 | Ariel Espinoza | Minimal API and ProblemDetails extensions for ArielEspinoza.Results |
+| 2026-12-08 16:50:12 | [ArielEspinoza.Results](https://www.nuget.org/packages/ArielEspinoza.Results) | 1.0.0 | Ariel Espinoza | Light Implementaion Result Pattern with Smart Enums and validation errors suppo… |
+| 2026-12-08 16:54:19 | [Trax.Scheduler.Sandbox.Launcher](https://www.nuget.org/packages/Trax.Scheduler.Sandbox.Launcher) | 1.73.0 | Theauxm | The sandbox launcher for Trax .NET: the one process that may start sandboxes: a… |
+| 2026-12-08 16:54:20 | [Trax.Api.Auth.Tailscale](https://www.nuget.org/packages/Trax.Api.Auth.Tailscale) | 1.73.0 | Theauxm | Tailnet sign-in for the Trax .NET GraphQL API: reads Tailscale serve identity h… |
+| 2026-12-08 16:56:54 | [web-shell](https://www.nuget.org/packages/web-shell) | 0.1.0-preview | WebShell | NativeAOT-compatible system WebView hosting for console applications. |
 
 ## Data source
 
