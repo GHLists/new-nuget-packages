@@ -1,0 +1,18 @@
+created_at,package,version,authors,description
+2026-12-08T15:26:37.99Z,StudentMathLib_Khodorenkov2026,1.0.0,Khodorenkov,Учебный пакет для лабораторной работы 5
+2026-12-08T15:28:53.67Z,C-Sharp-V.CawdAnalyzer-Debug,1.1.1,David Le Bansais,The C#V Contract Analysis With Dafny Analyzer.
+2026-12-08T15:28:55.057Z,C-Sharp-V.CawdAnalyzer,1.1.1,David Le Bansais,The C#V Contract Analysis With Dafny Analyzer.
+2026-12-08T15:34:23.18Z,Blattkern,0.2.0,Dariusz Parys,"Dependency-free .NET 10 PDF library for embedded files, PDF/A-3 associated files, catalog XMP and incremental updates. Reads xref tables and streams, object streams and revision chains within fixed resource limits. Native AOT compatible."
+2026-12-08T15:36:29.337Z,Helix.Core,1.0.0,Helix,"CQRS propio: commands, queries, domain events, decorators (validación y logging) con Scrutor y FluentValidation."
+2026-12-08T15:46:23.483Z,C-Sharp-V.Verification-Debug,1.2.1,David Le Bansais,Adds the C#V contract verification to the build of a project.
+2026-12-08T15:46:25.987Z,C-Sharp-V.Verification,1.2.1,David Le Bansais,Adds the C#V contract verification to the build of a project.
+2026-12-08T15:46:54.877Z,ParoIT.Atapi,1.6.0,"Mark Smith,paro IT GmbH","Managed .NET wrapper for the Windows Telephony API (TAPI 2.x). Maintained fork of markjulmar/atapi.net with fixes for message ordering, async replies, x64 marshalling and shutdown. One AnyCPU assembly instead of separate x86/x64/ARM64 packages."
+2026-12-08T15:49:14.853Z,Raitung.Validation.Pdf,1.0.0,Dariusz Parys,"Validation of EN 16931 e-invoices embedded in hybrid PDFs (Factur-X, ZUGFeRD, XRechnung attachment) for .NET: extracts the invoice XML and validates it with Raitung.Validation, also from hybrid PDFs created by other tools."
+2026-12-08T15:49:15.163Z,Raitung.Schematron,1.0.0,Dariusz Parys,"A Schematron engine with an XPath 2.0 subset for .NET, without third-party dependencies: ISO Schematron with xsl:function, compiled once and reusable across threads. Reproduces Saxon where Saxon departs from the XPath specification, so verdicts match the KoSIT validator and Mustang."
+2026-12-08T15:49:15.47Z,Raitung.Ubl,1.0.0,Dariusz Parys,"EN 16931 e-invoices for .NET in OASIS UBL 2.1: writer and reader for Invoice and CreditNote from and to the Raitung model, following the CEN EN 16931 UBL syntax binding; writes and reads XRechnung 3.0 in UBL."
+2026-12-08T15:49:15.757Z,Raitung,1.0.0,Dariusz Parys,"EN 16931 e-invoices for .NET: semantic model, totals calculation, CII (Factur-X / ZUGFeRD) writer and reader, XSD validation, XRechnung data check and Leitweg-ID check."
+2026-12-08T15:49:16.063Z,Raitung.Validation,1.0.0,Dariusz Parys,"Validation of EN 16931 e-invoices for .NET: XSD plus the official Schematron rules (Factur-X / ZUGFeRD profiles by FeRD, XRechnung by KoSIT, and the CEN EN 16931 rules supplied at run time) for CII and UBL, with a classified report whose verdicts match the KoSIT validator."
+2026-12-08T15:49:16.337Z,Raitung.Pdf,1.0.0,Dariusz Parys,"Factur-X / ZUGFeRD hybrid invoices for .NET: embeds EN 16931 CII XML into an existing PDF as PDF/A-3b by an appended incremental update, and extracts it again."
+2026-12-08T15:57:57.137Z,Takenet.Iris.Messaging.Payment,0.6.2,Take Blip,Iris messaging Payment data types package
+2026-12-08T15:58:40.297Z,CleanArch.Cli,10.0.0,Pierre-MarieMarchio,The tool a project generated from the CleanArch.WebApi.Templates package pins at its template version: dotnet cleanarch.
+2026-12-08T16:05:18.623Z,Enigma-Blink,1.0.0,Blink.Enigma,Blink templates for the Enigma web framework

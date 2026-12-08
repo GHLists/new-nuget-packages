@@ -12,37 +12,31 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 15:19 UTC
+## Latest list — 2026-12-08 16:18 UTC
 
-New packages created between 2026-12-08 14:21 UTC and 2026-12-08 15:19 UTC.
+New packages created between 2026-12-08 15:19 UTC and 2026-12-08 16:18 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-08T15-19-38-273933Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-08T16-18-48-504673Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-08 14:24:29 | [Soenneker.Pdfs.Images](https://www.nuget.org/packages/Soenneker.Pdfs.Images) | 11.0.1 | Jake Soenneker | Creates PDF documents from JPEG and PNG images in managed C#. |
-| 2026-12-08 14:27:14 | [Tlib.Godot.Diagnostics](https://www.nuget.org/packages/Tlib.Godot.Diagnostics) | 0.20.0 | Tomm2000 | Package Description |
-| 2026-12-08 14:27:14 | [Tlib.Godot.Hex](https://www.nuget.org/packages/Tlib.Godot.Hex) | 0.20.0 | Tomm2000 | Package Description |
-| 2026-12-08 14:27:15 | [Tlib.Godot.Networking.Posix](https://www.nuget.org/packages/Tlib.Godot.Networking.Posix) | 0.20.0 | Tomm2000 | Package Description |
-| 2026-12-08 14:27:15 | [Tlib.Godot.Networking.Win64](https://www.nuget.org/packages/Tlib.Godot.Networking.Win64) | 0.20.0 | Tomm2000 | Package Description |
-| 2026-12-08 14:27:16 | [Tlib.Godot.Serialization](https://www.nuget.org/packages/Tlib.Godot.Serialization) | 0.20.0 | Tomm2000 | Package Description |
-| 2026-12-08 14:27:16 | [Tlib.Godot.Utils](https://www.nuget.org/packages/Tlib.Godot.Utils) | 0.20.0 | Tomm2000 | Package Description |
-| 2026-12-08 14:31:07 | [SpCraft.Net.Common.Mcp](https://www.nuget.org/packages/SpCraft.Net.Common.Mcp) | 2.0.53 | SpCraft.Net.Common.Mcp | Package Description |
-| 2026-12-08 14:37:37 | [EsUtil.Feature.TextRecognition.Core](https://www.nuget.org/packages/EsUtil.Feature.TextRecognition.Core) | 0.11.0 | tomokuni | 文字認識（Windows OCR）の UI 非依存の計算層と提示層（外観・描画計画）。 |
-| 2026-12-08 14:37:39 | [EsUtil.Feature.TextRecognition.Engines](https://www.nuget.org/packages/EsUtil.Feature.TextRecognition.Engines) | 0.11.0 | tomokuni | 文字認識（OCR）のエンジン（Windows の OCR・OneOCR・RapidOCR）を選び、生成する実装。 |
-| 2026-12-08 14:37:41 | [EsUtil.Feature.TextRecognition.OneOcr](https://www.nuget.org/packages/EsUtil.Feature.TextRecognition.OneOcr) | 0.11.0 | tomokuni | 文字認識（OneOCR / Snipping Tool の oneocr.dll）の UI 非依存の実装。 |
-| 2026-12-08 14:37:43 | [EsUtil.Feature.TextRecognition.RapidOcr](https://www.nuget.org/packages/EsUtil.Feature.TextRecognition.RapidOcr) | 0.11.0 | tomokuni | 文字認識（RapidOCR / ONNX Runtime）の UI 非依存の実装。 |
-| 2026-12-08 14:37:58 | [Wiaoj.Identifiers.OpenApi](https://www.nuget.org/packages/Wiaoj.Identifiers.OpenApi) | 0.5.7-alpha | wiaoj | OpenAPI integration for Wiaoj identifier JSON contracts. |
-| 2026-12-08 14:38:01 | [EsUtil.Ui.AvaloniaUI.TextRecognition](https://www.nuget.org/packages/EsUtil.Ui.AvaloniaUI.TextRecognition) | 0.11.0 | tomokuni | 文字認識（OCR）の結果を画像へ重ねる Avalonia UI 版コントロール。 |
-| 2026-12-08 14:38:14 | [EsUtil.Ui.MewUI.TextRecognition](https://www.nuget.org/packages/EsUtil.Ui.MewUI.TextRecognition) | 0.11.0 | tomokuni | 文字認識（OCR）の結果を画像へ重ねる MewUI 版コントロール。 |
-| 2026-12-08 14:38:25 | [EsUtil.Ui.WinForms.TextRecognition](https://www.nuget.org/packages/EsUtil.Ui.WinForms.TextRecognition) | 0.11.0 | tomokuni | 文字認識（OCR）の結果を画像へ重ねる WinForms 版コントロール。 |
-| 2026-12-08 14:38:38 | [EsUtil.Ui.WinUI3.TextRecognition](https://www.nuget.org/packages/EsUtil.Ui.WinUI3.TextRecognition) | 0.11.0 | tomokuni | 文字認識（OCR）の結果を画像へ重ねる WinUI 3 版コントロール。 |
-| 2026-12-08 14:39:37 | [Devity.Hosting.SignalR](https://www.nuget.org/packages/Devity.Hosting.SignalR) | 2027.2.0 | Devity.Hosting.SignalR | Connect a SignalR client to the app's own hub, whether Kestrel listens on a por… |
-| 2026-12-08 14:40:35 | [TF.CSharpScript](https://www.nuget.org/packages/TF.CSharpScript) | 1.0.0 | TianFan | CSharpScript |
-| 2026-12-08 14:44:27 | [Coworkee.Search.OpenSearch](https://www.nuget.org/packages/Coworkee.Search.OpenSearch) | 0.1.39 | fgilde | OpenSearch provider for Coworkee.Search: the open-source fork of Elasticsearch,… |
-| 2026-12-08 14:44:27 | [Coworkee.Search.Meilisearch](https://www.nuget.org/packages/Coworkee.Search.Meilisearch) | 0.1.39 | fgilde | Meilisearch provider for Coworkee.Search: a light search engine in one small co… |
-| 2026-12-08 14:44:44 | [Coworkee.Pdf](https://www.nuget.org/packages/Coworkee.Pdf) | 0.1.39 | fgilde | PDF templates and PDF exports: Scriban HTML templates defined in code or writte… |
-| 2026-12-08 14:44:48 | [Coworkee.Extraction](https://www.nuget.org/packages/Coworkee.Extraction) | 0.1.39 | fgilde | Document data extraction: text of PDFs, Office files, mails, scans and pictures… |
+| 2026-12-08 15:26:37 | [StudentMathLib_Khodorenkov2026](https://www.nuget.org/packages/StudentMathLib_Khodorenkov2026) | 1.0.0 | Khodorenkov | Учебный пакет для лабораторной работы 5 |
+| 2026-12-08 15:28:53 | [C-Sharp-V.CawdAnalyzer-Debug](https://www.nuget.org/packages/C-Sharp-V.CawdAnalyzer-Debug) | 1.1.1 | David Le Bansais | The C#V Contract Analysis With Dafny Analyzer. |
+| 2026-12-08 15:28:55 | [C-Sharp-V.CawdAnalyzer](https://www.nuget.org/packages/C-Sharp-V.CawdAnalyzer) | 1.1.1 | David Le Bansais | The C#V Contract Analysis With Dafny Analyzer. |
+| 2026-12-08 15:34:23 | [Blattkern](https://www.nuget.org/packages/Blattkern) | 0.2.0 | Dariusz Parys | Dependency-free .NET 10 PDF library for embedded files, PDF/A-3 associated file… |
+| 2026-12-08 15:36:29 | [Helix.Core](https://www.nuget.org/packages/Helix.Core) | 1.0.0 | Helix | CQRS propio: commands, queries, domain events, decorators (validación y logging… |
+| 2026-12-08 15:46:23 | [C-Sharp-V.Verification-Debug](https://www.nuget.org/packages/C-Sharp-V.Verification-Debug) | 1.2.1 | David Le Bansais | Adds the C#V contract verification to the build of a project. |
+| 2026-12-08 15:46:25 | [C-Sharp-V.Verification](https://www.nuget.org/packages/C-Sharp-V.Verification) | 1.2.1 | David Le Bansais | Adds the C#V contract verification to the build of a project. |
+| 2026-12-08 15:46:54 | [ParoIT.Atapi](https://www.nuget.org/packages/ParoIT.Atapi) | 1.6.0 | Mark Smith,paro IT GmbH | Managed .NET wrapper for the Windows Telephony API (TAPI 2.x). Maintained fork… |
+| 2026-12-08 15:49:14 | [Raitung.Validation.Pdf](https://www.nuget.org/packages/Raitung.Validation.Pdf) | 1.0.0 | Dariusz Parys | Validation of EN 16931 e-invoices embedded in hybrid PDFs (Factur-X, ZUGFeRD, X… |
+| 2026-12-08 15:49:15 | [Raitung.Schematron](https://www.nuget.org/packages/Raitung.Schematron) | 1.0.0 | Dariusz Parys | A Schematron engine with an XPath 2.0 subset for .NET, without third-party depe… |
+| 2026-12-08 15:49:15 | [Raitung.Ubl](https://www.nuget.org/packages/Raitung.Ubl) | 1.0.0 | Dariusz Parys | EN 16931 e-invoices for .NET in OASIS UBL 2.1: writer and reader for Invoice an… |
+| 2026-12-08 15:49:15 | [Raitung](https://www.nuget.org/packages/Raitung) | 1.0.0 | Dariusz Parys | EN 16931 e-invoices for .NET: semantic model, totals calculation, CII (Factur-X… |
+| 2026-12-08 15:49:16 | [Raitung.Validation](https://www.nuget.org/packages/Raitung.Validation) | 1.0.0 | Dariusz Parys | Validation of EN 16931 e-invoices for .NET: XSD plus the official Schematron ru… |
+| 2026-12-08 15:49:16 | [Raitung.Pdf](https://www.nuget.org/packages/Raitung.Pdf) | 1.0.0 | Dariusz Parys | Factur-X / ZUGFeRD hybrid invoices for .NET: embeds EN 16931 CII XML into an ex… |
+| 2026-12-08 15:57:57 | [Takenet.Iris.Messaging.Payment](https://www.nuget.org/packages/Takenet.Iris.Messaging.Payment) | 0.6.2 | Take Blip | Iris messaging Payment data types package |
+| 2026-12-08 15:58:40 | [CleanArch.Cli](https://www.nuget.org/packages/CleanArch.Cli) | 10.0.0 | Pierre-MarieMarchio | The tool a project generated from the CleanArch.WebApi.Templates package pins a… |
+| 2026-12-08 16:05:18 | [Enigma-Blink](https://www.nuget.org/packages/Enigma-Blink) | 1.0.0 | Blink.Enigma | Blink templates for the Enigma web framework |
 
 ## Data source
 
