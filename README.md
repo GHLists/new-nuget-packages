@@ -12,30 +12,37 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 14:21 UTC
+## Latest list — 2026-12-08 15:19 UTC
 
-New packages created between 2026-12-08 13:18 UTC and 2026-12-08 14:21 UTC.
+New packages created between 2026-12-08 14:21 UTC and 2026-12-08 15:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-08T14-21-01-146659Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-08T15-19-38-273933Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-08 13:32:32 | [Industream.MaterialCatalog.Client](https://www.nuget.org/packages/Industream.MaterialCatalog.Client) | 1.0.1 | Sullivan Vanet | Client library for the Industream MaterialCatalog API. |
-| 2026-12-08 13:34:09 | [EasyHosting.Cli](https://www.nuget.org/packages/EasyHosting.Cli) | 0.1.1 | eh | Command-line client for EasyHosting. |
-| 2026-12-08 13:35:01 | [Moberg.Warp.Bridge.Aws](https://www.nuget.org/packages/Moberg.Warp.Bridge.Aws) | 9.0.0 | Moberg | Amazon SQS / SNS bridge for Warp: sends mapped jobs to SQS queues and SNS topic… |
-| 2026-12-08 13:35:47 | [DHI.MikeCore.Linux.ubuntu24](https://www.nuget.org/packages/DHI.MikeCore.Linux.ubuntu24) | 25.0.3 | DHI | MIKE Core native Linux libraries for Ubuntu 24.04. This package is build for Ub… |
-| 2026-12-08 13:41:43 | [Arkki.Pdf.Signing](https://www.nuget.org/packages/Arkki.Pdf.Signing) | 1.0.0 | Arkki contributors | PAdES digital signatures for Arkki.Pdf: sign (B-B, B-T with an RFC 3161 timesta… |
-| 2026-12-08 13:41:43 | [Arkki.Pdf](https://www.nuget.org/packages/Arkki.Pdf) | 1.0.0 | Arkki contributors | PDF for .NET in pure managed code with no dependencies: a paginating layout eng… |
-| 2026-12-08 13:51:34 | [MetaFrm.Core.net11.0](https://www.nuget.org/packages/MetaFrm.Core.net11.0) | 11.0.0 | dsun | Meta Framework Core (Multi platform & Meta management) |
-| 2026-12-08 13:54:16 | [Snowcloak.CommonSpec](https://www.nuget.org/packages/Snowcloak.CommonSpec) | 1.0.1.2 | Eauldane | CommonSync contracts and codecs for Snowcloak providers. |
-| 2026-12-08 13:57:12 | [RuntimeLens.Integrations.EntityFrameworkCore](https://www.nuget.org/packages/RuntimeLens.Integrations.EntityFrameworkCore) | 2.0.0 | Ramazan Erbasaran | Optional Entity Framework Core instrumentation for RuntimeLens providing SQL co… |
-| 2026-12-08 13:57:17 | [RuntimeLens.Integrations.Redis](https://www.nuget.org/packages/RuntimeLens.Integrations.Redis) | 2.0.0 | Ramazan Erbasaran | Optional StackExchange.Redis instrumentation for RuntimeLens capturing command… |
-| 2026-12-08 13:57:21 | [RuntimeLens.OpenTelemetry](https://www.nuget.org/packages/RuntimeLens.OpenTelemetry) | 2.0.0 | Ramazan Erbasaran | Optional OpenTelemetry interoperability package for RuntimeLens supporting Acti… |
-| 2026-12-08 13:57:26 | [RuntimeLens.Storage.SQLite](https://www.nuget.org/packages/RuntimeLens.Storage.SQLite) | 2.0.0 | Ramazan Erbasaran | High-volume embedded SQLite storage provider for RuntimeLens featuring daily ti… |
-| 2026-12-08 13:59:55 | [Fable.WebWorker.CompilerPlugins](https://www.nuget.org/packages/Fable.WebWorker.CompilerPlugins) | 0.0.1 | Caroline Ott | Fable compiler plugin that gives web workers a stable URL without string paths |
-| 2026-12-08 13:59:56 | [Fable.WebWorker](https://www.nuget.org/packages/Fable.WebWorker) | 0.0.1 | Caroline Ott | Runtime for Fable web workers that need no string paths |
-| 2026-12-08 13:59:57 | [Feliz.UseWebWorker](https://www.nuget.org/packages/Feliz.UseWebWorker) | 0.0.1 | Caroline Ott | React hook for Fable.WebWorker, for use with Feliz |
-| 2026-12-08 14:03:57 | [O24Platform](https://www.nuget.org/packages/O24Platform) | 2.5.68 | Linh Nguyen | Nền tảng thư viện dùng chung cho các dự án O24. |
+| 2026-12-08 14:24:29 | [Soenneker.Pdfs.Images](https://www.nuget.org/packages/Soenneker.Pdfs.Images) | 11.0.1 | Jake Soenneker | Creates PDF documents from JPEG and PNG images in managed C#. |
+| 2026-12-08 14:27:14 | [Tlib.Godot.Diagnostics](https://www.nuget.org/packages/Tlib.Godot.Diagnostics) | 0.20.0 | Tomm2000 | Package Description |
+| 2026-12-08 14:27:14 | [Tlib.Godot.Hex](https://www.nuget.org/packages/Tlib.Godot.Hex) | 0.20.0 | Tomm2000 | Package Description |
+| 2026-12-08 14:27:15 | [Tlib.Godot.Networking.Posix](https://www.nuget.org/packages/Tlib.Godot.Networking.Posix) | 0.20.0 | Tomm2000 | Package Description |
+| 2026-12-08 14:27:15 | [Tlib.Godot.Networking.Win64](https://www.nuget.org/packages/Tlib.Godot.Networking.Win64) | 0.20.0 | Tomm2000 | Package Description |
+| 2026-12-08 14:27:16 | [Tlib.Godot.Serialization](https://www.nuget.org/packages/Tlib.Godot.Serialization) | 0.20.0 | Tomm2000 | Package Description |
+| 2026-12-08 14:27:16 | [Tlib.Godot.Utils](https://www.nuget.org/packages/Tlib.Godot.Utils) | 0.20.0 | Tomm2000 | Package Description |
+| 2026-12-08 14:31:07 | [SpCraft.Net.Common.Mcp](https://www.nuget.org/packages/SpCraft.Net.Common.Mcp) | 2.0.53 | SpCraft.Net.Common.Mcp | Package Description |
+| 2026-12-08 14:37:37 | [EsUtil.Feature.TextRecognition.Core](https://www.nuget.org/packages/EsUtil.Feature.TextRecognition.Core) | 0.11.0 | tomokuni | 文字認識（Windows OCR）の UI 非依存の計算層と提示層（外観・描画計画）。 |
+| 2026-12-08 14:37:39 | [EsUtil.Feature.TextRecognition.Engines](https://www.nuget.org/packages/EsUtil.Feature.TextRecognition.Engines) | 0.11.0 | tomokuni | 文字認識（OCR）のエンジン（Windows の OCR・OneOCR・RapidOCR）を選び、生成する実装。 |
+| 2026-12-08 14:37:41 | [EsUtil.Feature.TextRecognition.OneOcr](https://www.nuget.org/packages/EsUtil.Feature.TextRecognition.OneOcr) | 0.11.0 | tomokuni | 文字認識（OneOCR / Snipping Tool の oneocr.dll）の UI 非依存の実装。 |
+| 2026-12-08 14:37:43 | [EsUtil.Feature.TextRecognition.RapidOcr](https://www.nuget.org/packages/EsUtil.Feature.TextRecognition.RapidOcr) | 0.11.0 | tomokuni | 文字認識（RapidOCR / ONNX Runtime）の UI 非依存の実装。 |
+| 2026-12-08 14:37:58 | [Wiaoj.Identifiers.OpenApi](https://www.nuget.org/packages/Wiaoj.Identifiers.OpenApi) | 0.5.7-alpha | wiaoj | OpenAPI integration for Wiaoj identifier JSON contracts. |
+| 2026-12-08 14:38:01 | [EsUtil.Ui.AvaloniaUI.TextRecognition](https://www.nuget.org/packages/EsUtil.Ui.AvaloniaUI.TextRecognition) | 0.11.0 | tomokuni | 文字認識（OCR）の結果を画像へ重ねる Avalonia UI 版コントロール。 |
+| 2026-12-08 14:38:14 | [EsUtil.Ui.MewUI.TextRecognition](https://www.nuget.org/packages/EsUtil.Ui.MewUI.TextRecognition) | 0.11.0 | tomokuni | 文字認識（OCR）の結果を画像へ重ねる MewUI 版コントロール。 |
+| 2026-12-08 14:38:25 | [EsUtil.Ui.WinForms.TextRecognition](https://www.nuget.org/packages/EsUtil.Ui.WinForms.TextRecognition) | 0.11.0 | tomokuni | 文字認識（OCR）の結果を画像へ重ねる WinForms 版コントロール。 |
+| 2026-12-08 14:38:38 | [EsUtil.Ui.WinUI3.TextRecognition](https://www.nuget.org/packages/EsUtil.Ui.WinUI3.TextRecognition) | 0.11.0 | tomokuni | 文字認識（OCR）の結果を画像へ重ねる WinUI 3 版コントロール。 |
+| 2026-12-08 14:39:37 | [Devity.Hosting.SignalR](https://www.nuget.org/packages/Devity.Hosting.SignalR) | 2027.2.0 | Devity.Hosting.SignalR | Connect a SignalR client to the app's own hub, whether Kestrel listens on a por… |
+| 2026-12-08 14:40:35 | [TF.CSharpScript](https://www.nuget.org/packages/TF.CSharpScript) | 1.0.0 | TianFan | CSharpScript |
+| 2026-12-08 14:44:27 | [Coworkee.Search.OpenSearch](https://www.nuget.org/packages/Coworkee.Search.OpenSearch) | 0.1.39 | fgilde | OpenSearch provider for Coworkee.Search: the open-source fork of Elasticsearch,… |
+| 2026-12-08 14:44:27 | [Coworkee.Search.Meilisearch](https://www.nuget.org/packages/Coworkee.Search.Meilisearch) | 0.1.39 | fgilde | Meilisearch provider for Coworkee.Search: a light search engine in one small co… |
+| 2026-12-08 14:44:44 | [Coworkee.Pdf](https://www.nuget.org/packages/Coworkee.Pdf) | 0.1.39 | fgilde | PDF templates and PDF exports: Scriban HTML templates defined in code or writte… |
+| 2026-12-08 14:44:48 | [Coworkee.Extraction](https://www.nuget.org/packages/Coworkee.Extraction) | 0.1.39 | fgilde | Document data extraction: text of PDFs, Office files, mails, scans and pictures… |
 
 ## Data source
 

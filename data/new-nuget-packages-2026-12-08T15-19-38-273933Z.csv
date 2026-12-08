@@ -1,0 +1,24 @@
+created_at,package,version,authors,description
+2026-12-08T14:24:29.917Z,Soenneker.Pdfs.Images,11.0.1,Jake Soenneker,Creates PDF documents from JPEG and PNG images in managed C#.
+2026-12-08T14:27:14.03Z,Tlib.Godot.Diagnostics,0.20.0,Tomm2000,Package Description
+2026-12-08T14:27:14.527Z,Tlib.Godot.Hex,0.20.0,Tomm2000,Package Description
+2026-12-08T14:27:15.107Z,Tlib.Godot.Networking.Posix,0.20.0,Tomm2000,Package Description
+2026-12-08T14:27:15.663Z,Tlib.Godot.Networking.Win64,0.20.0,Tomm2000,Package Description
+2026-12-08T14:27:16.133Z,Tlib.Godot.Serialization,0.20.0,Tomm2000,Package Description
+2026-12-08T14:27:16.577Z,Tlib.Godot.Utils,0.20.0,Tomm2000,Package Description
+2026-12-08T14:31:07.73Z,SpCraft.Net.Common.Mcp,2.0.53,SpCraft.Net.Common.Mcp,Package Description
+2026-12-08T14:37:37.943Z,EsUtil.Feature.TextRecognition.Core,0.11.0,tomokuni,文字認識（Windows OCR）の UI 非依存の計算層と提示層（外観・描画計画）。
+2026-12-08T14:37:39.723Z,EsUtil.Feature.TextRecognition.Engines,0.11.0,tomokuni,文字認識（OCR）のエンジン（Windows の OCR・OneOCR・RapidOCR）を選び、生成する実装。
+2026-12-08T14:37:41.457Z,EsUtil.Feature.TextRecognition.OneOcr,0.11.0,tomokuni,文字認識（OneOCR / Snipping Tool の oneocr.dll）の UI 非依存の実装。
+2026-12-08T14:37:43.26Z,EsUtil.Feature.TextRecognition.RapidOcr,0.11.0,tomokuni,文字認識（RapidOCR / ONNX Runtime）の UI 非依存の実装。
+2026-12-08T14:37:58.5Z,Wiaoj.Identifiers.OpenApi,0.5.7-alpha,wiaoj,OpenAPI integration for Wiaoj identifier JSON contracts.
+2026-12-08T14:38:01.087Z,EsUtil.Ui.AvaloniaUI.TextRecognition,0.11.0,tomokuni,文字認識（OCR）の結果を画像へ重ねる Avalonia UI 版コントロール。
+2026-12-08T14:38:14.507Z,EsUtil.Ui.MewUI.TextRecognition,0.11.0,tomokuni,文字認識（OCR）の結果を画像へ重ねる MewUI 版コントロール。
+2026-12-08T14:38:25.023Z,EsUtil.Ui.WinForms.TextRecognition,0.11.0,tomokuni,文字認識（OCR）の結果を画像へ重ねる WinForms 版コントロール。
+2026-12-08T14:38:38.46Z,EsUtil.Ui.WinUI3.TextRecognition,0.11.0,tomokuni,文字認識（OCR）の結果を画像へ重ねる WinUI 3 版コントロール。
+2026-12-08T14:39:37.763Z,Devity.Hosting.SignalR,2027.2.0,Devity.Hosting.SignalR,"Connect a SignalR client to the app's own hub, whether Kestrel listens on a port or on a Unix socket (blue/green deploys), over WebSockets and in-process."
+2026-12-08T14:40:35.11Z,TF.CSharpScript,1.0.0,TianFan,CSharpScript
+2026-12-08T14:44:27.363Z,Coworkee.Search.OpenSearch,0.1.39,fgilde,"OpenSearch provider for Coworkee.Search: the open-source fork of Elasticsearch, same REST API, Apache 2.0."
+2026-12-08T14:44:27.803Z,Coworkee.Search.Meilisearch,0.1.39,fgilde,Meilisearch provider for Coworkee.Search: a light search engine in one small container; no fuzzy filters.
+2026-12-08T14:44:44.003Z,Coworkee.Pdf,0.1.39,fgilde,"PDF templates and PDF exports: Scriban HTML templates defined in code or written by administrators per tenant, rendered by a self-hosted Gotenberg; list exports and scheduled exports gain the format PDF."
+2026-12-08T14:44:48.117Z,Coworkee.Extraction,0.1.39,fgilde,"Document data extraction: text of PDFs, Office files, mails, scans and pictures (Apache Tika with OCR), values of a schema extracted with the app's AI model with evidence per field, stored next to the document, corrected by people, and PDFs in the import wizard."
