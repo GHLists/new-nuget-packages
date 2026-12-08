@@ -1,0 +1,10 @@
+created_at,package,version,authors,description
+2026-12-08T19:21:04.947Z,CodaQue.Dbms.MsSqlServer,1.0.1,Sleddie,Package Description
+2026-12-08T19:25:13.537Z,Gtk4.ProjectConverter,1.0.0.26342,"Microsoft, Piero Viano","Command-line project converter of the Gtk4 compatibility layers: rewrites a WPF, WinUI 3 or UWP project (SDK-style or classic) so it builds as a net10.0 project against Gtk4.Wpf, Gtk4.WinUI or Gtk4.Uwp, on any operating system and without Visual Studio."
+2026-12-08T19:25:16.433Z,Gtk4.Uwp,1.0.0.26342,"Microsoft, Piero Viano","Meta-package: add one PackageReference to run an existing UWP app on GTK 4 without editing controls, XAML, usings or namespaces. The package rewrites the consumer .csproj and pulls in the Gtk4.Uwp compatibility layer."
+2026-12-08T19:25:20.747Z,Gtk4.Uwp.WinUI2,1.0.0.26342,"Microsoft, Piero Viano",Package Description
+2026-12-08T19:25:26.12Z,Gtk4.Uwp.Xaml,1.0.0.26342,"Microsoft, Piero Viano",Package Description
+2026-12-08T19:25:42.513Z,Net4x.WinForms2Wpf,1.0.0.26342,Piero Viano,"Converts SDK-style Windows Forms projects into separate .NET 10 WPF (or WinUI 3) projects: designer code becomes XAML, user code is translated to WPF, and the generated C# is compile-verified."
+2026-12-08T19:32:48.943Z,SequenceProcessing,1.0.1,SequenceProcessing,Package Description
+2026-12-08T19:50:00.097Z,AWSSDK.Startups,4.1.0,Amazon Web Services,The Amazon Web Services SDK for .NET - Startups
+2026-12-08T19:52:43.37Z,Anarchy.Toolkit.Testing.Core,1.0.0,Leandro Melão Medeiros,"Shared fixtures and mockers for Core events, health metadata, and messaging contracts."
