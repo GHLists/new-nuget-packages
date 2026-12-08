@@ -1,0 +1,32 @@
+created_at,package,version,authors,description
+2026-12-08T00:21:53.947Z,MarketCanopy.Sdk,0.1.1,Market Canopy,".NET client for the Market Canopy API, generated with Kiota."
+2026-12-08T00:39:44.317Z,MyFirstNuGetPackage.Lab5,1.0.0,Бадалян Л.К.,Моя первая библиотека для лабораторной работы
+2026-12-08T00:40:25.397Z,E2E.FullValidation.370245a70e5242a9a42d50c3417073f1,1.0.0,EndToEndTests,Description of E2E.FullValidation.370245a70e5242a9a42d50c3417073f1
+2026-12-08T00:40:26.24Z,E2E.LicenseUrl.4f3f567b4cd8487aa8d64e234b5b234f,1.0.0,EndToEndTests,Description of E2E.LicenseUrl.4f3f567b4cd8487aa8d64e234b5b234f
+2026-12-08T00:40:26.41Z,E2E.LicenseFile.a5c7b09490474c45a6b39381ba864cc4,1.0.0,EndToEndTests,Description of E2E.LicenseFile.a5c7b09490474c45a6b39381ba864cc4
+2026-12-08T00:40:26.657Z,E2E.LicenseExpression.b7eb19786a3843cdaaa6f72d92c2805a,1.0.0,EndToEndTests,Description of E2E.LicenseExpression.b7eb19786a3843cdaaa6f72d92c2805a
+2026-12-08T00:40:26.723Z,E2E.EmbeddedReadmeFile.27cb280038a349b480b650045e9a34ee,1.0.0,EndToEndTests,Description of E2E.EmbeddedReadmeFile.27cb280038a349b480b650045e9a34ee
+2026-12-08T00:40:26.737Z,E2E.Deprecated.2b1aec4308c746f38c727de8f61f3268,1.0.0,EndToEndTests,Description of E2E.Deprecated.2b1aec4308c746f38c727de8f61f3268
+2026-12-08T00:40:27.28Z,E2E.SemVer1Stable.39a7b418b89c49bc809a85cd184659ef,1.0.0,EndToEndTests,Description of E2E.SemVer1Stable.39a7b418b89c49bc809a85cd184659ef
+2026-12-08T00:40:28.943Z,E2E.EmbeddedIconJpeg.f4f125ec89d140f298a8243d53ed173f,1.0.0,EndToEndTests,Description of E2E.EmbeddedIconJpeg.f4f125ec89d140f298a8243d53ed173f
+2026-12-08T00:40:28.943Z,E2E.EmbeddedIconPng.cd20b5ba980b431abbc8c61bb2d6c558,1.0.0,EndToEndTests,Description of E2E.EmbeddedIconPng.cd20b5ba980b431abbc8c61bb2d6c558
+2026-12-08T00:40:32.267Z,E2E.DotnetTool.f9b56b4c469b439f931fa4dc169d163a,1.0.0,E2E.DotnetTool,Package Description
+2026-12-08T00:40:32.583Z,E2E.SymbolsPackage.6b1b2f1a09434b6ca0706ab17a80dab1,1.0.0,EndToEndTests,Description of E2E.SymbolsPackage.6b1b2f1a09434b6ca0706ab17a80dab1
+2026-12-08T00:42:22.787Z,CkvBalusu.DurableFunctionsMonitor.DotNetIsolated.Dts,8.0.1,DurableFunctionsMonitor,DurableFunctionsMonitor.DotNetIsolated.Dts
+2026-12-08T00:51:17.753Z,Modelwright.CSharp,0.1.0,Ahsan Ullah,"C# DTO emitter for Modelwright, with Newtonsoft.Json and System.Text.Json dialects."
+2026-12-08T00:51:18.457Z,Modelwright.AutoMapper,0.1.0,Ahsan Ullah,"Emits AutoMapper profile source (source type to contract model maps) for Modelwright, with partial-method hooks for hand-written configuration."
+2026-12-08T00:51:19.107Z,Modelwright,0.1.0,Ahsan Ullah,"Fluent, code-first contract (DTO) modelling with pluggable generators."
+2026-12-08T00:56:00.473Z,SnapLiteJob,1.0.0,Manoj,"Snappy, lightweight, simple yet powerful zero-DB background job handler for .NET — Hangfire simplicity without the database bloat. Gets your job done with minimal code and configuration."
+2026-12-08T00:58:52.87Z,lab_5_3,1.0.1,Иван Тельный,Package Description
+2026-12-08T01:03:32.03Z,seiton,1.9.0,guitarrapc,Security focused static analysis linter and fixer for GitHub Actions.
+2026-12-08T01:09:13.677Z,Webority.Social.Ads,0.42.0,Webority Technologies,"Paid boosts for Webority.Social: proposes boosting a published Facebook or LinkedIn post through Webority.Ads.Ai, where a person approves it, and records which campaign build boosts which post. Opt-in, so a host that never boosts takes no Ads dependency."
+2026-12-08T01:10:48.203Z,seiton.any,1.9.0,guitarrapc,Security focused static analysis linter and fixer for GitHub Actions.
+2026-12-08T01:10:50.097Z,seiton.linux-arm64,1.9.0,guitarrapc,Security focused static analysis linter and fixer for GitHub Actions.
+2026-12-08T01:10:51.76Z,seiton.linux-musl-arm64,1.9.0,guitarrapc,Security focused static analysis linter and fixer for GitHub Actions.
+2026-12-08T01:10:53.7Z,seiton.linux-musl-x64,1.9.0,guitarrapc,Security focused static analysis linter and fixer for GitHub Actions.
+2026-12-08T01:10:55.487Z,seiton.linux-x64,1.9.0,guitarrapc,Security focused static analysis linter and fixer for GitHub Actions.
+2026-12-08T01:10:57.087Z,seiton.osx-arm64,1.9.0,guitarrapc,Security focused static analysis linter and fixer for GitHub Actions.
+2026-12-08T01:10:58.68Z,seiton.osx-x64,1.9.0,guitarrapc,Security focused static analysis linter and fixer for GitHub Actions.
+2026-12-08T01:11:22.89Z,seiton.win-arm64,1.9.0,guitarrapc,Security focused static analysis linter and fixer for GitHub Actions.
+2026-12-08T01:11:24.82Z,seiton.win-x64,1.9.0,guitarrapc,Security focused static analysis linter and fixer for GitHub Actions.
+2026-12-08T01:13:58.1Z,cecloud.extensions.sqlserverce,1.0.0,CECloud.Extensions.SqlServerCe,sqlserverce 数据库访问
