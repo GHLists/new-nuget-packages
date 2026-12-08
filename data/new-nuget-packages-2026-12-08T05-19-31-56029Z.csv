@@ -1,0 +1,16 @@
+created_at,package,version,authors,description
+2026-12-08T04:23:24.45Z,AppWeaver.Security.Authentication.AzureADB2C,1.0.0,Bytestrone,AppWeaver Security Authentication AzureADB2C Library in AppWeaver framework.
+2026-12-08T04:32:27.993Z,AppWeaver.Security.Authentication.EntraExternalID,1.0.0,Team AppWeaver,AppWeaver Security Authentication provider for Microsoft Entra External ID (CIAM). Successor to Azure AD B2C authentication in the AppWeaver framework.
+2026-12-08T04:37:57.363Z,AppWeaver.Security.Authentication.JwtBearer,1.0.0,Team AppWeaver,AppWeaver Security Authentication JWT Bearer provider for issuing and validating stateless JWT access tokens in the AppWeaver framework.
+2026-12-08T04:41:21.72Z,AppWeaver.Security.Authorization,1.0.0,Team AppWeaver,AppWeaver Security Authorization Library in AppWeaver framework.
+2026-12-08T04:43:08.097Z,AwAUI.Android,0.1.4,AwAUI,"AwAUI: a pure C# cross-platform UI engine with declarative .awaui components, CSS, self-drawn rendering, and built-in DevTools."
+2026-12-08T04:44:24.4Z,AwAUI.iOS,0.1.4,AwAUI,"AwAUI: a pure C# cross-platform UI engine with declarative .awaui components, CSS, self-drawn rendering, and built-in DevTools."
+2026-12-08T04:46:40.36Z,Minimdev.VerticalSlice.Template,1.0.0,MinimDev,"Production-ready .NET 10 Web API starter template with Vertical Slice Architecture, BuildingBlocks, SQL Server (EF Core 10), OpenTelemetry logging/tracing/metrics, Mediator, Mapster, API Versioning (/api/v1), Scalar OpenAPI UI, and Docker."
+2026-12-08T04:49:10.077Z,AppWeaver.Security.Authorization.RBAC,1.0.0,Team AppWeaver,AppWeaver Security Authorization RBAC Library in AppWeaver framework.
+2026-12-08T04:50:04.72Z,UiAutomation.Windows,0.1.0,UiAutomation contributors,"Record, locate, inspect, and automate Windows UI elements using reusable UI node paths. Includes the self-contained x64 Studio recorder and skill runner and a dotnet new app template."
+2026-12-08T04:53:23.173Z,AppWeaver.Security.Identity,1.0.0,Team AppWeaver,AppWeaver Security Identity Library in AppWeaver framework.
+2026-12-08T04:59:22.53Z,AppWeaver.Security.Identity.AzureADB2C,1.0.0,Team AppWeaver,AppWeaver Security Identity AzureADB2C Library in AppWeaver framework.
+2026-12-08T05:03:20.56Z,AppWeaver.Security.Identity.Custom,1.0.0,Team AppWeaver,AppWeaver Security Custom Identity Library in AppWeaver framework.
+2026-12-08T05:09:29.857Z,Pons.Tmdb,1.0.0,novama,"Small, resilient client for The Movie Database (TMDB) API v3: search movies and TV series, find by IMDb or TVDB id, and read movie, series and episode details. Built on IHttpClientFactory with the standard resilience pipeline and System.Text.Json source generation."
+2026-12-08T05:09:59.683Z,Pons.Plex,1.0.0,novama,"Small, resilient client for the Plex Media Server API: server identity, library sections and their folders, section scans (whole or one folder), items with paging, metadata refresh and search. Built on IHttpClientFactory with the standard resilience pipeline and System.Text.Json source generation."
+2026-12-08T05:10:14.387Z,Pons.OpenSubtitles,1.0.0,novama,"Client for the OpenSubtitles.com REST API: search and download subtitles, with account login (VIP server included), typed download quota, request pacing, movie hash and the standard resilience pipeline."
