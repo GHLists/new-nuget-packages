@@ -1,0 +1,8 @@
+created_at,package,version,authors,description
+2026-12-08T05:39:03.013Z,CodeBrix.Platform.Fonts.NotoCuneiform.OflLicenseForever,1.0.342.338,Jeremy Ellis,"A .NET 10 redistribution of the Noto Sans Cuneiform font, packaged for the CodeBrix family. Ships the single Noto Sans Cuneiform static font (upstream publishes one Regular face) covering the Unicode cuneiform blocks — Cuneiform, Cuneiform Numbers and Punctuation, and Early Dynastic Cuneiform — plu…"
+2026-12-08T05:40:05.14Z,Universal.Frameworks.CredentialExchange,1.0.0,Andrew Ong,"Format-independent credential exchange, authorization, refresh rotation, and atomic issuance contracts."
+2026-12-08T05:40:16.523Z,Universal.Frameworks.CredentialExchange.AspNetCore,1.0.0,Andrew Ong,Authenticated ASP.NET Core HTTP hosting for the Universal credential exchange profile.
+2026-12-08T05:40:31.42Z,Universal.Frameworks.CredentialExchange.SqlServer,1.0.0,Andrew Ong,Atomic SQL Server and Azure SQL persistence for Universal.Frameworks.CredentialExchange.
+2026-12-08T05:52:33.357Z,JEE.PasswordVault,1.0.0,JEE.PasswordVault,Package Description
+2026-12-08T05:57:24.13Z,Meadowlark.Foundation.Web.SignIn,0.1.0,Meadowlark Software,"Sign-in through an OpenID Connect provider, such as Microsoft Entra ID, into the session cookie of Meadowlark.Foundation.Web, with sign-in by name in development when no provider is set."
+2026-12-08T06:03:47.447Z,Alex.Framework.Grpc,2.2.143,Alex Lee,Alex gRPC 基础抽象，提供调用上下文、上下文作用域、端点配置、元数据贡献器与异常模型。

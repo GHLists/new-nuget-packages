@@ -12,29 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 05:19 UTC
+## Latest list — 2026-12-08 06:22 UTC
 
-New packages created between 2026-12-08 04:21 UTC and 2026-12-08 05:19 UTC.
+New packages created between 2026-12-08 05:19 UTC and 2026-12-08 06:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-08T05-19-31-56029Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-08T06-22-19-759995Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-08 04:23:24 | [AppWeaver.Security.Authentication.AzureADB2C](https://www.nuget.org/packages/AppWeaver.Security.Authentication.AzureADB2C) | 1.0.0 | Bytestrone | AppWeaver Security Authentication AzureADB2C Library in AppWeaver framework. |
-| 2026-12-08 04:32:27 | [AppWeaver.Security.Authentication.EntraExternalID](https://www.nuget.org/packages/AppWeaver.Security.Authentication.EntraExternalID) | 1.0.0 | Team AppWeaver | AppWeaver Security Authentication provider for Microsoft Entra External ID (CIA… |
-| 2026-12-08 04:37:57 | [AppWeaver.Security.Authentication.JwtBearer](https://www.nuget.org/packages/AppWeaver.Security.Authentication.JwtBearer) | 1.0.0 | Team AppWeaver | AppWeaver Security Authentication JWT Bearer provider for issuing and validatin… |
-| 2026-12-08 04:41:21 | [AppWeaver.Security.Authorization](https://www.nuget.org/packages/AppWeaver.Security.Authorization) | 1.0.0 | Team AppWeaver | AppWeaver Security Authorization Library in AppWeaver framework. |
-| 2026-12-08 04:43:08 | [AwAUI.Android](https://www.nuget.org/packages/AwAUI.Android) | 0.1.4 | AwAUI | AwAUI: a pure C# cross-platform UI engine with declarative .awaui components, C… |
-| 2026-12-08 04:44:24 | [AwAUI.iOS](https://www.nuget.org/packages/AwAUI.iOS) | 0.1.4 | AwAUI | AwAUI: a pure C# cross-platform UI engine with declarative .awaui components, C… |
-| 2026-12-08 04:46:40 | [Minimdev.VerticalSlice.Template](https://www.nuget.org/packages/Minimdev.VerticalSlice.Template) | 1.0.0 | MinimDev | Production-ready .NET 10 Web API starter template with Vertical Slice Architect… |
-| 2026-12-08 04:49:10 | [AppWeaver.Security.Authorization.RBAC](https://www.nuget.org/packages/AppWeaver.Security.Authorization.RBAC) | 1.0.0 | Team AppWeaver | AppWeaver Security Authorization RBAC Library in AppWeaver framework. |
-| 2026-12-08 04:50:04 | [UiAutomation.Windows](https://www.nuget.org/packages/UiAutomation.Windows) | 0.1.0 | UiAutomation contributors | Record, locate, inspect, and automate Windows UI elements using reusable UI nod… |
-| 2026-12-08 04:53:23 | [AppWeaver.Security.Identity](https://www.nuget.org/packages/AppWeaver.Security.Identity) | 1.0.0 | Team AppWeaver | AppWeaver Security Identity Library in AppWeaver framework. |
-| 2026-12-08 04:59:22 | [AppWeaver.Security.Identity.AzureADB2C](https://www.nuget.org/packages/AppWeaver.Security.Identity.AzureADB2C) | 1.0.0 | Team AppWeaver | AppWeaver Security Identity AzureADB2C Library in AppWeaver framework. |
-| 2026-12-08 05:03:20 | [AppWeaver.Security.Identity.Custom](https://www.nuget.org/packages/AppWeaver.Security.Identity.Custom) | 1.0.0 | Team AppWeaver | AppWeaver Security Custom Identity Library in AppWeaver framework. |
-| 2026-12-08 05:09:29 | [Pons.Tmdb](https://www.nuget.org/packages/Pons.Tmdb) | 1.0.0 | novama | Small, resilient client for The Movie Database (TMDB) API v3: search movies and… |
-| 2026-12-08 05:09:59 | [Pons.Plex](https://www.nuget.org/packages/Pons.Plex) | 1.0.0 | novama | Small, resilient client for the Plex Media Server API: server identity, library… |
-| 2026-12-08 05:10:14 | [Pons.OpenSubtitles](https://www.nuget.org/packages/Pons.OpenSubtitles) | 1.0.0 | novama | Client for the OpenSubtitles.com REST API: search and download subtitles, with… |
+| 2026-12-08 05:39:03 | [CodeBrix.Platform.Fonts.NotoCuneiform.OflLicenseForever](https://www.nuget.org/packages/CodeBrix.Platform.Fonts.NotoCuneiform.OflLicenseForever) | 1.0.342.338 | Jeremy Ellis | A .NET 10 redistribution of the Noto Sans Cuneiform font, packaged for the Code… |
+| 2026-12-08 05:40:05 | [Universal.Frameworks.CredentialExchange](https://www.nuget.org/packages/Universal.Frameworks.CredentialExchange) | 1.0.0 | Andrew Ong | Format-independent credential exchange, authorization, refresh rotation, and at… |
+| 2026-12-08 05:40:16 | [Universal.Frameworks.CredentialExchange.AspNetCore](https://www.nuget.org/packages/Universal.Frameworks.CredentialExchange.AspNetCore) | 1.0.0 | Andrew Ong | Authenticated ASP.NET Core HTTP hosting for the Universal credential exchange p… |
+| 2026-12-08 05:40:31 | [Universal.Frameworks.CredentialExchange.SqlServer](https://www.nuget.org/packages/Universal.Frameworks.CredentialExchange.SqlServer) | 1.0.0 | Andrew Ong | Atomic SQL Server and Azure SQL persistence for Universal.Frameworks.Credential… |
+| 2026-12-08 05:52:33 | [JEE.PasswordVault](https://www.nuget.org/packages/JEE.PasswordVault) | 1.0.0 | JEE.PasswordVault | Package Description |
+| 2026-12-08 05:57:24 | [Meadowlark.Foundation.Web.SignIn](https://www.nuget.org/packages/Meadowlark.Foundation.Web.SignIn) | 0.1.0 | Meadowlark Software | Sign-in through an OpenID Connect provider, such as Microsoft Entra ID, into th… |
+| 2026-12-08 06:03:47 | [Alex.Framework.Grpc](https://www.nuget.org/packages/Alex.Framework.Grpc) | 2.2.143 | Alex Lee | Alex gRPC 基础抽象，提供调用上下文、上下文作用域、端点配置、元数据贡献器与异常模型。 |
 
 ## Data source
 
