@@ -12,33 +12,33 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 09:20 UTC
+## Latest list — 2026-12-08 10:18 UTC
 
-New packages created between 2026-12-08 08:21 UTC and 2026-12-08 09:20 UTC.
+New packages created between 2026-12-08 09:20 UTC and 2026-12-08 10:18 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-08T09-20-00-677081Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-08T10-18-48-367402Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-08 08:22:08 | [OfdNet.Conversion](https://www.nuget.org/packages/OfdNet.Conversion) | 0.3.0 | icysky | OFD 转换：契约/预算、OFD→SVG、文本/图片→OFD、OFD→PNG/JPEG、OFD→PDF、PDF→OFD、OFD→HTML。 |
-| 2026-12-08 08:25:15 | [Copaster.Folders.LocalTools.Cli](https://www.nuget.org/packages/Copaster.Folders.LocalTools.Cli) | 2026.112.108.3 | Copaster.Folders.LocalTools.C… | Package Description |
-| 2026-12-08 08:41:40 | [Alex.Framework.Redis](https://www.nuget.org/packages/Alex.Framework.Redis) | 2.2.144 | Alex Lee | Alex Framework Redis缓存扩展，提供以下核心功能： Redis接入 - 基于Microsoft.Extensions.Caching.Sta… |
-| 2026-12-08 08:41:53 | [Alex.Framework.NetCore.Grpc](https://www.nuget.org/packages/Alex.Framework.NetCore.Grpc) | 2.2.144 | Alex Lee | Alex ASP.NET Core gRPC 服务端基础设施，提供 AddAlexGrpc、Pack 接入、服务端拦截器与调用日志。 |
-| 2026-12-08 08:43:22 | [Alex.Framework.EFCore.Oracle](https://www.nuget.org/packages/Alex.Framework.EFCore.Oracle) | 2.2.144 | Alex Lee | Oracle EFCore Provider，提供以下核心功能： Oracle接入 - 基于Oracle.EntityFrameworkCore接入Oracl… |
-| 2026-12-08 08:46:04 | [LuxVision.Core](https://www.nuget.org/packages/LuxVision.Core) | 1.0.8 | LuxVision.Core | 基于 Alex.Framework 的统一视觉运行基础库。 |
-| 2026-12-08 08:47:37 | [MapearAuto](https://www.nuget.org/packages/MapearAuto) | 1.0.0 | Filipe Kanitz | Biblioteca leve de mapeamento entre entidades e DTOs, sem dependências, com API… |
-| 2026-12-08 08:49:00 | [DataTables.ServerSide](https://www.nuget.org/packages/DataTables.ServerSide) | 1.0.0 | DataTables.ServerSide | EF Core server-side processing for DataTables: paging, filtering, and sorting o… |
-| 2026-12-08 08:54:04 | [TaskTracker.Cli](https://www.nuget.org/packages/TaskTracker.Cli) | 0.1.0 | phatngth-dev | A cross-platform .NET task tracker CLI with JSON storage, task status tracking… |
-| 2026-12-08 09:05:43 | [NetJs.Microsoft.AspNetCore.Components](https://www.nuget.org/packages/NetJs.Microsoft.AspNetCore.Components) | 1.0.13 | Samson A. | Components feature for ASP.NET Core. |
-| 2026-12-08 09:08:50 | [C-Sharp-V.CawdCompiler-Debug.linux-x64](https://www.nuget.org/packages/C-Sharp-V.CawdCompiler-Debug.linux-x64) | 1.1.1 | David Le Bansais | The C#V Contract Analysis With Dafny Compiler. |
-| 2026-12-08 09:08:51 | [C-Sharp-V.CawdCompiler-Debug.osx-x64](https://www.nuget.org/packages/C-Sharp-V.CawdCompiler-Debug.osx-x64) | 1.1.1 | David Le Bansais | The C#V Contract Analysis With Dafny Compiler. |
-| 2026-12-08 09:08:53 | [C-Sharp-V.CawdCompiler-Debug.win-x64](https://www.nuget.org/packages/C-Sharp-V.CawdCompiler-Debug.win-x64) | 1.1.1 | David Le Bansais | The C#V Contract Analysis With Dafny Compiler. |
-| 2026-12-08 09:08:54 | [C-Sharp-V.CawdCompiler](https://www.nuget.org/packages/C-Sharp-V.CawdCompiler) | 1.1.1 | David Le Bansais | The C#V Contract Analysis With Dafny Compiler. |
-| 2026-12-08 09:08:55 | [C-Sharp-V.CawdCompiler.linux-musl-x64](https://www.nuget.org/packages/C-Sharp-V.CawdCompiler.linux-musl-x64) | 1.1.1 | David Le Bansais | The C#V Contract Analysis With Dafny Compiler. |
-| 2026-12-08 09:08:57 | [C-Sharp-V.CawdCompiler.linux-x64](https://www.nuget.org/packages/C-Sharp-V.CawdCompiler.linux-x64) | 1.1.1 | David Le Bansais | The C#V Contract Analysis With Dafny Compiler. |
-| 2026-12-08 09:08:58 | [C-Sharp-V.CawdCompiler.osx-x64](https://www.nuget.org/packages/C-Sharp-V.CawdCompiler.osx-x64) | 1.1.1 | David Le Bansais | The C#V Contract Analysis With Dafny Compiler. |
-| 2026-12-08 09:09:00 | [C-Sharp-V.CawdCompiler.win-x64](https://www.nuget.org/packages/C-Sharp-V.CawdCompiler.win-x64) | 1.1.1 | David Le Bansais | The C#V Contract Analysis With Dafny Compiler. |
-| 2026-12-08 09:10:21 | [BHaeussermann.MyPackage](https://www.nuget.org/packages/BHaeussermann.MyPackage) | 1.0.0 | BHaeussermann.MyPackage | Package Description |
+| 2026-12-08 09:21:25 | [TenonAdmin.Alerting.Webhook](https://www.nuget.org/packages/TenonAdmin.Alerting.Webhook) | 0.8.2 | huguodong | TenonAdmin 群机器人告警可选包:纯 BCL 实现 IAlertSink，支持企业微信、钉钉（HMAC-SHA256 加签）与飞书（HMAC-SHA2… |
+| 2026-12-08 09:21:26 | [TenonAdmin.Storage.S3](https://www.nuget.org/packages/TenonAdmin.Storage.S3) | 0.8.2 | huguodong | TenonAdmin S3 兼容对象存储可选包:纯 BCL HttpClient + AWS SigV4 实现 IFileStorage 与 IS3FileP… |
+| 2026-12-08 09:21:29 | [TenonAdmin.Auth.Feishu](https://www.nuget.org/packages/TenonAdmin.Auth.Feishu) | 0.8.2 | huguodong | TenonAdmin 飞书登录可选包:实现 IExternalAuthProvider(飞书 OAuth2 授权码登录),裸 HttpClient 对接飞书开… |
+| 2026-12-08 09:21:29 | [TenonAdmin.Sms](https://www.nuget.org/packages/TenonAdmin.Sms) | 0.8.2 | huguodong | TenonAdmin 短信发送可选包：纯 BCL 实现 ISmsSender（阿里云 V3 ACS3-HMAC-SHA256 / 腾讯云 V3 TC3-HMA… |
+| 2026-12-08 09:21:31 | [TenonAdmin.Observability.OpenTelemetry](https://www.nuget.org/packages/TenonAdmin.Observability.OpenTelemetry) | 0.8.2 | huguodong | TenonAdmin OpenTelemetry 可观测性可选卫星包：基于原生 ActivitySource / Meter 一键导出 ASP.NET Cor… |
+| 2026-12-08 09:22:48 | [Reeve.PluginObservation](https://www.nuget.org/packages/Reeve.PluginObservation) | 1.4.0 | grzonu | Plugin observation capture and replay for Reeve: the records and checkpoints th… |
+| 2026-12-08 09:22:49 | [Reeve.PluginPackaging](https://www.nuget.org/packages/Reeve.PluginPackaging) | 1.4.0 | grzonu | The plugin packaging contract of Reeve: the build digest, the signed layer form… |
+| 2026-12-08 09:22:50 | [Reeve.PluginDeployment](https://www.nuget.org/packages/Reeve.PluginDeployment) | 1.4.0 | grzonu | Sidecar deployment declarations of Reeve plugins: parsing, validation and rende… |
+| 2026-12-08 09:22:51 | [Reeve.PluginTemplate](https://www.nuget.org/packages/Reeve.PluginTemplate) | 1.4.0 | grzonu | The dotnet new template for a Reeve plugin: an Input, Output, Trigger, Block or… |
+| 2026-12-08 09:26:50 | [Bobr](https://www.nuget.org/packages/Bobr) | 0.0.1 | bobr | bobr is an open-source control plane for AI calls. This is a placeholder that r… |
+| 2026-12-08 09:26:53 | [CoreLabs.Cqrs](https://www.nuget.org/packages/CoreLabs.Cqrs) | 1.0.0 | CoreLabs | Lightweight in-process CQRS dispatcher (mediator) for .NET: commands, queries a… |
+| 2026-12-08 09:27:29 | [AltiKare.Jurassic](https://www.nuget.org/packages/AltiKare.Jurassic) | 4.0.0 | Paul Bartrum | A .NET library to parse and execute JavaScript code. Fork of Jurassic (https://… |
+| 2026-12-08 09:35:22 | [NetJs.Microsoft.Extensions.Configuration.Binder](https://www.nuget.org/packages/NetJs.Microsoft.Extensions.Configuration.Binder) | 1.0.13 | Samson A. | Provides the functionality to bind an object to data in configuration providers… |
+| 2026-12-08 09:51:43 | [buben.firstpackage](https://www.nuget.org/packages/buben.firstpackage) | 1.0.0 | MyFirstPackage | Package Description |
+| 2026-12-08 09:59:00 | [Plexon](https://www.nuget.org/packages/Plexon) | 0.0.1 | Hellenic Development | A client for the Plexon API, every route a key can call: chat with tools, web s… |
+| 2026-12-08 10:01:53 | [SerenaMcpProxy](https://www.nuget.org/packages/SerenaMcpProxy) | 0.1.0 | usikpavel | MCP proxy and instance manager for the Serena .NET code agent: one Serena insta… |
+| 2026-12-08 10:07:04 | [Ryuji.App.Core](https://www.nuget.org/packages/Ryuji.App.Core) | 0.2.3 | Ryuji.App.Core | Package Description |
+| 2026-12-08 10:07:41 | [AppsFlyer.Maui.Bindings.Android](https://www.nuget.org/packages/AppsFlyer.Maui.Bindings.Android) | 7.1.0 | AppsFlyer | Internal Android bindings for AppsFlyer.Maui (shim AAR). |
+| 2026-12-08 10:07:43 | [AppsFlyer.Maui](https://www.nuget.org/packages/AppsFlyer.Maui) | 7.1.0 | AppsFlyer | AppsFlyer SDK for .NET MAUI (Android and iOS) via the SDK 7 RPC bridge. |
 
 ## Data source
 
