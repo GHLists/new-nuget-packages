@@ -1,0 +1,12 @@
+created_at,package,version,authors,description
+2026-12-07T23:22:25.043Z,Google.Cloud.AgentRegistryEndpoint.V1,1.0.0-beta01,Google LLC,Agent Registry Endpoint is the localized dataplane API for Agent Registry.
+2026-12-07T23:22:27.97Z,Google.Cloud.UniversalLedger.V1,1.0.0-beta01,Google LLC,Universal Ledger API.
+2026-12-07T23:24:22.44Z,Qrdx,0.0.1,QRdx,"The QRdx REST API for .NET: dynamic QR codes, scans, webhooks, barcodes, themes and AI art, and QR images in any style through GET /qr. Async, typed, trim- and AOT-safe."
+2026-12-07T23:30:47.37Z,OSK.Petra.Godot.Engagements,0.1.0,BlankDev117,Provides an implementation for engagement damage evaluators for damage sources and mitigators within godot
+2026-12-07T23:42:13.77Z,Wolfgang.DbContextBuilder-Core-EF11,0.10.0,Chris Wolfgang,"Builds EF Core 11 DbContext instances seeded with test data, on the EF Core InMemory provider or an in-memory SQLite database. For projects on EF Core 11.x."
+2026-12-07T23:42:45.45Z,OneDevice.Master.CanOpen.Testing,3.6.0,OneDevice.Master.CanOpen.Testing,"CANopen node test cases for OneDevice (CiA 301 / CiA 306, EDS-described nodes) and the CANopen test target adapter. Runs on any master: the Agent, the Portal or a CI runner."
+2026-12-07T23:42:47.81Z,OneDevice.Master.IoLink.Testing,3.6.0,OneDevice.Master.IoLink.Testing,"IO-Link device test cases for OneDevice (IO-Link Test Specification 10.032) and the IO-Link test target adapter. Runs on any master: the Agent, the Portal or a CI runner."
+2026-12-07T23:42:48.727Z,OneDevice.Master.Testing,3.6.0,OneDevice.Master.Testing,"Protocol-neutral device test framework for OneDevice: test target interface, device snapshot built from a DeviceDescriptor, runner and results as JSON or JUnit XML. Used by the Agent, the Portal and CI."
+2026-12-07T23:49:24.883Z,RA.Utilities.Yarp.Persistence,10.0.0,Redon Alla,Provides persistence support for storing and loading YARP (Yet Another Reverse Proxy) configuration.
+2026-12-07T23:56:05.46Z,Kentico.Xperience.Labs.PublishingCalendar.Admin,1.0.0-prerelease-1,Kentico Software,"Adds a publishing calendar application to the Xperience administration that shows scheduled publishing, workflow, and recent content changes across all channels."
+2026-12-08T00:08:42.017Z,CSoft.Avalonia.LinuxDirect,1.0.0,CSoft,"Reusable evdev input, mouse hotplug, touch, and software DRM/KMS output for Avalonia Linux Direct apps."

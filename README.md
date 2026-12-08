@@ -12,24 +12,25 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 23:20 UTC
+## Latest list — 2026-12-08 00:20 UTC
 
-New packages created between 2026-12-07 22:20 UTC and 2026-12-07 23:20 UTC.
+New packages created between 2026-12-07 23:20 UTC and 2026-12-08 00:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-07T23-20-27-416626Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-08T00-20-42-680265Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-07 22:23:53 | [Ekom.Payments.Teya](https://www.nuget.org/packages/Ekom.Payments.Teya) | 1.1.3 | Vettvangur | Ekom Payments Teya - Vettvangur E-Commerce solution |
-| 2026-12-07 22:23:57 | [Ekom.Payments.Rapyd](https://www.nuget.org/packages/Ekom.Payments.Rapyd) | 1.1.3 | Vettvangur | Ekom Payments Rapyd - Vettvangur E-Commerce solution |
-| 2026-12-07 22:37:40 | [SharpColorgram](https://www.nuget.org/packages/SharpColorgram) | 1.0.0 | Colorgram contributors | Extract dominant color palettes from RGB pixels, PNG, and JPEG images. |
-| 2026-12-07 22:48:12 | [AF.Umbraco.Cloudflare.R2.Media.Storage](https://www.nuget.org/packages/AF.Umbraco.Cloudflare.R2.Media.Storage) | 1.0.0 | Adriano Fabri | Cloudflare R2 media storage provider for Umbraco 15/16/17/18 (.NET 9/10; Umbrac… |
-| 2026-12-07 22:54:34 | [CerbiStream.SqlServer](https://www.nuget.org/packages/CerbiStream.SqlServer) | 3.0.0 | Thomas Nelson,Cerbi | SQL Server / Azure SQL database log destination for CerbiStream. |
-| 2026-12-07 22:54:35 | [CerbiStream.All](https://www.nuget.org/packages/CerbiStream.All) | 3.0.0 | Thomas Nelson,Cerbi | Metapackage that references CerbiStream core plus every official destination ad… |
-| 2026-12-07 22:59:20 | [Appsectarium.linux-x64](https://www.nuget.org/packages/Appsectarium.linux-x64) | 1.0.0 | dotnetarium | Scan source code and keep the evidence behind application security reviews. |
-| 2026-12-07 23:01:22 | [PocketCsvReader.Extractors](https://www.nuget.org/packages/PocketCsvReader.Extractors) | 2.107.0 | Cédric L. Charlier | Composable binary payload extractors for PocketCsvReader and standalone streams. |
-| 2026-12-07 23:06:15 | [Appsectarium.win-x64](https://www.nuget.org/packages/Appsectarium.win-x64) | 1.0.0 | dotnetarium | Scan source code and keep the evidence behind application security reviews. |
-| 2026-12-07 23:06:29 | [SignetSentry.Client](https://www.nuget.org/packages/SignetSentry.Client) | 1.4.0 | Signet | The .NET server SDK for the Signet fraud and identity API: device assessments,… |
+| 2026-12-07 23:22:25 | [Google.Cloud.AgentRegistryEndpoint.V1](https://www.nuget.org/packages/Google.Cloud.AgentRegistryEndpoint.V1) | 1.0.0-beta01 | Google LLC | Agent Registry Endpoint is the localized dataplane API for Agent Registry. |
+| 2026-12-07 23:22:27 | [Google.Cloud.UniversalLedger.V1](https://www.nuget.org/packages/Google.Cloud.UniversalLedger.V1) | 1.0.0-beta01 | Google LLC | Universal Ledger API. |
+| 2026-12-07 23:24:22 | [Qrdx](https://www.nuget.org/packages/Qrdx) | 0.0.1 | QRdx | The QRdx REST API for .NET: dynamic QR codes, scans, webhooks, barcodes, themes… |
+| 2026-12-07 23:30:47 | [OSK.Petra.Godot.Engagements](https://www.nuget.org/packages/OSK.Petra.Godot.Engagements) | 0.1.0 | BlankDev117 | Provides an implementation for engagement damage evaluators for damage sources… |
+| 2026-12-07 23:42:13 | [Wolfgang.DbContextBuilder-Core-EF11](https://www.nuget.org/packages/Wolfgang.DbContextBuilder-Core-EF11) | 0.10.0 | Chris Wolfgang | Builds EF Core 11 DbContext instances seeded with test data, on the EF Core InM… |
+| 2026-12-07 23:42:45 | [OneDevice.Master.CanOpen.Testing](https://www.nuget.org/packages/OneDevice.Master.CanOpen.Testing) | 3.6.0 | OneDevice.Master.CanOpen.Test… | CANopen node test cases for OneDevice (CiA 301 / CiA 306, EDS-described nodes)… |
+| 2026-12-07 23:42:47 | [OneDevice.Master.IoLink.Testing](https://www.nuget.org/packages/OneDevice.Master.IoLink.Testing) | 3.6.0 | OneDevice.Master.IoLink.Testi… | IO-Link device test cases for OneDevice (IO-Link Test Specification 10.032) and… |
+| 2026-12-07 23:42:48 | [OneDevice.Master.Testing](https://www.nuget.org/packages/OneDevice.Master.Testing) | 3.6.0 | OneDevice.Master.Testing | Protocol-neutral device test framework for OneDevice: test target interface, de… |
+| 2026-12-07 23:49:24 | [RA.Utilities.Yarp.Persistence](https://www.nuget.org/packages/RA.Utilities.Yarp.Persistence) | 10.0.0 | Redon Alla | Provides persistence support for storing and loading YARP (Yet Another Reverse… |
+| 2026-12-07 23:56:05 | [Kentico.Xperience.Labs.PublishingCalendar.Admin](https://www.nuget.org/packages/Kentico.Xperience.Labs.PublishingCalendar.Admin) | 1.0.0-prerelease-1 | Kentico Software | Adds a publishing calendar application to the Xperience administration that sho… |
+| 2026-12-08 00:08:42 | [CSoft.Avalonia.LinuxDirect](https://www.nuget.org/packages/CSoft.Avalonia.LinuxDirect) | 1.0.0 | CSoft | Reusable evdev input, mouse hotplug, touch, and software DRM/KMS output for Ava… |
 
 ## Data source
 
