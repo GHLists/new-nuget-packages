@@ -12,23 +12,32 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 20:22 UTC
+## Latest list — 2026-12-08 21:21 UTC
 
-New packages created between 2026-12-08 19:18 UTC and 2026-12-08 20:22 UTC.
+New packages created between 2026-12-08 20:22 UTC and 2026-12-08 21:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-08T20-22-25-291501Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-08T21-21-25-856664Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-08 19:21:04 | [CodaQue.Dbms.MsSqlServer](https://www.nuget.org/packages/CodaQue.Dbms.MsSqlServer) | 1.0.1 | Sleddie | Package Description |
-| 2026-12-08 19:25:13 | [Gtk4.ProjectConverter](https://www.nuget.org/packages/Gtk4.ProjectConverter) | 1.0.0.26342 | Microsoft, Piero Viano | Command-line project converter of the Gtk4 compatibility layers: rewrites a WPF… |
-| 2026-12-08 19:25:16 | [Gtk4.Uwp](https://www.nuget.org/packages/Gtk4.Uwp) | 1.0.0.26342 | Microsoft, Piero Viano | Meta-package: add one PackageReference to run an existing UWP app on GTK 4 with… |
-| 2026-12-08 19:25:20 | [Gtk4.Uwp.WinUI2](https://www.nuget.org/packages/Gtk4.Uwp.WinUI2) | 1.0.0.26342 | Microsoft, Piero Viano | Package Description |
-| 2026-12-08 19:25:26 | [Gtk4.Uwp.Xaml](https://www.nuget.org/packages/Gtk4.Uwp.Xaml) | 1.0.0.26342 | Microsoft, Piero Viano | Package Description |
-| 2026-12-08 19:25:42 | [Net4x.WinForms2Wpf](https://www.nuget.org/packages/Net4x.WinForms2Wpf) | 1.0.0.26342 | Piero Viano | Converts SDK-style Windows Forms projects into separate .NET 10 WPF (or WinUI 3… |
-| 2026-12-08 19:32:48 | [SequenceProcessing](https://www.nuget.org/packages/SequenceProcessing) | 1.0.1 | SequenceProcessing | Package Description |
-| 2026-12-08 19:50:00 | [AWSSDK.Startups](https://www.nuget.org/packages/AWSSDK.Startups) | 4.1.0 | Amazon Web Services | The Amazon Web Services SDK for .NET - Startups |
-| 2026-12-08 19:52:43 | [Anarchy.Toolkit.Testing.Core](https://www.nuget.org/packages/Anarchy.Toolkit.Testing.Core) | 1.0.0 | Leandro Melão Medeiros | Shared fixtures and mockers for Core events, health metadata, and messaging con… |
+| 2026-12-08 20:22:51 | [OtioSharp.Native.linux-arm64](https://www.nuget.org/packages/OtioSharp.Native.linux-arm64) | 0.1.0 | OtioSharp contributors | Native OpenTimelineIO library for OtioSharp on linux-arm64. Install the OtioSha… |
+| 2026-12-08 20:22:52 | [OtioSharp.Native.linux-musl-x64](https://www.nuget.org/packages/OtioSharp.Native.linux-musl-x64) | 0.1.0 | OtioSharp contributors | Native OpenTimelineIO library for OtioSharp on linux-musl-x64. Install the Otio… |
+| 2026-12-08 20:22:54 | [OtioSharp.Native.linux-x64](https://www.nuget.org/packages/OtioSharp.Native.linux-x64) | 0.1.0 | OtioSharp contributors | Native OpenTimelineIO library for OtioSharp on linux-x64. Install the OtioSharp… |
+| 2026-12-08 20:22:57 | [OtioSharp.Native.osx-arm64](https://www.nuget.org/packages/OtioSharp.Native.osx-arm64) | 0.1.0 | OtioSharp contributors | Native OpenTimelineIO library for OtioSharp on osx-arm64. Install the OtioSharp… |
+| 2026-12-08 20:22:58 | [OtioSharp.Native.win-x64](https://www.nuget.org/packages/OtioSharp.Native.win-x64) | 0.1.0 | OtioSharp contributors | Native OpenTimelineIO library for OtioSharp on win-x64. Install the OtioSharp p… |
+| 2026-12-08 20:22:59 | [OtioSharp](https://www.nuget.org/packages/OtioSharp) | 0.1.0 | OtioSharp contributors | Unofficial .NET bindings for OpenTimelineIO: read, build and write OTIO timelin… |
+| 2026-12-08 20:23:00 | [OtioSharp.Adapters.Cmx3600](https://www.nuget.org/packages/OtioSharp.Adapters.Cmx3600) | 0.1.0 | OtioSharp contributors | CMX 3600 EDL adapter for OtioSharp: a C# port of the OpenTimelineIO cmx_3600 ad… |
+| 2026-12-08 20:23:02 | [OtioSharp.Adapters.Fcpx](https://www.nuget.org/packages/OtioSharp.Adapters.Fcpx) | 0.1.0 | OtioSharp contributors | Final Cut Pro X (FCPXML) adapter for OtioSharp: a C# port of the OpenTimelineIO… |
+| 2026-12-08 20:23:03 | [OtioSharp.Bundles](https://www.nuget.org/packages/OtioSharp.Bundles) | 0.1.0 | OtioSharp contributors | OTIOZ and OTIOD file bundle adapters for OtioSharp: a C# port of the OpenTimeli… |
+| 2026-12-08 20:24:21 | [CodaQue.Dbms.ProviderManager](https://www.nuget.org/packages/CodaQue.Dbms.ProviderManager) | 1.0.1 | Sleddie | Package Description |
+| 2026-12-08 20:46:12 | [MarbleStudio.Hosting](https://www.nuget.org/packages/MarbleStudio.Hosting) | 0.1.0 | etienneamiche | Socle des backends .NET de l'écosystème services : logs JSON, OpenTelemetry, Pr… |
+| 2026-12-08 20:47:52 | [Atya.Messaging.Outbox.PostgreSql](https://www.nuget.org/packages/Atya.Messaging.Outbox.PostgreSql) | 1.0.0 | Arsen Asulyan | PostgreSQL store for the Atya transactional outbox over ADO.NET DbDataSource, w… |
+| 2026-12-08 20:48:00 | [Atya.Application.Idempotency.PostgreSql](https://www.nuget.org/packages/Atya.Application.Idempotency.PostgreSql) | 1.0.0 | Arsen Asulyan | PostgreSQL store for Atya idempotency keys over ADO.NET DbDataSource, with no O… |
+| 2026-12-08 20:58:24 | [Agentics.Extensions.Aspire.AI](https://www.nuget.org/packages/Agentics.Extensions.Aspire.AI) | 0.3.0 | Poul Kjeldager Sørensen | Aspire hosting for an AI platform that speaks the open ai-platform/1 protocol:… |
+| 2026-12-08 20:58:29 | [Agentics.Extensions.Aspire.Foundry](https://www.nuget.org/packages/Agentics.Extensions.Aspire.Foundry) | 0.3.0 | Poul Kjeldager Sørensen | Aspire hosting and emulator for Azure AI Foundry / Azure OpenAI: OpenAI-compati… |
+| 2026-12-08 20:58:31 | [Agentics.Extensions.Aspire.Git](https://www.nuget.org/packages/Agentics.Extensions.Aspire.Git) | 0.3.0 | Poul Kjeldager Sørensen | Aspire hosting for a git host: AddGitHost(...).GitHub(owner) or .AzureDevOps(or… |
+| 2026-12-08 21:10:43 | [Temporalio.Extensions.Aws.SecretsManager](https://www.nuget.org/packages/Temporalio.Extensions.Aws.SecretsManager) | 1.23.0 | Temporal | Experimental AWS Secrets Manager client config extension for the Temporal .NET… |
+| 2026-12-08 21:13:14 | [WizardsDynamicMenu](https://www.nuget.org/packages/WizardsDynamicMenu) | 1.0.1 | Matt Heidenreich | Programmatic UI menu generation library for Godot 4.x. Create complex, nested m… |
 
 ## Data source
 
