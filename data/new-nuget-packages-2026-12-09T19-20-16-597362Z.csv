@@ -1,0 +1,7 @@
+created_at,package,version,authors,description
+2026-12-09T18:24:25.053Z,ContentIntelligence.Umbraco,0.1.0,Putte Arvfors,"Matomo analytics inside the Umbraco backoffice: a site dashboard and an Insights tab on every page, with views, visitors, traffic sources, goals, events, site search, page flow, devices and pages that need attention. Aggregated data only; the Matomo token stays on the server."
+2026-12-09T18:54:33.32Z,EpicMorg.AtlassianUI.Avalonia,0.1.0,EpicMorg,"Atlassian UI (AUI) style theme for Avalonia: the look of Jira / Confluence / Bitbucket Data Center for stock controls, light and dark modes from the Atlassian Design System tokens, plus lozenges, badges and messages."
+2026-12-09T18:55:30.183Z,Anarchy.Toolkit.Testing.Automation,1.0.0,Leandro Melão Medeiros,"A reusable acceptance run for Anarchy Toolkit presets: bootstraps and scaffolds a solution with the anarchy-toolkit CLI, builds it, and probes every host's health against a fake Systems Manager endpoint."
+2026-12-09T18:56:59.807Z,CheeseSolutions.Theme,0.8.0,CheeseSolutions contributors,"CheeseSolutions design tokens: the suite's neutral scale, app accents, status, code and series colours for dark, light and high contrast, and the type sizes. No UI toolkit."
+2026-12-09T18:57:07.797Z,Soenneker.Calendly.Blazor,11.0.53,Jake Soenneker,A Blazor interop library for Calendly scheduling widgets
+2026-12-09T19:03:08.33Z,Bevel.Feeds,0.13.0,Khalid Abuhakmeh,"RSS 2.0, Atom and JSON Feed 1.1 for Bevel sites (preview)."
