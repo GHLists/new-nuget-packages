@@ -1,0 +1,14 @@
+created_at,package,version,authors,description
+2026-12-09T02:22:01.107Z,Sculdoc.Client,0.4.0,Supscale,"Official .NET client of the Sculdoc API: generate PDF documents from versioned templates (streamed synchronous renders, asynchronous jobs and batches), validate data against the contract of a template version, send PDFs for signature with Sculdoc Sign, typed errors and webhook verification."
+2026-12-09T02:25:55.68Z,Tamp.Observer.Connector.AspNetCore,0.2.0-alpha,Scott Singleton,"tamp-observer connector for ASP.NET Core: thin OpenTelemetry wiring that exports traces, metrics and logs over OTLP to a tamp-observer collector and stamps the tamp.project.key ingestion identity on the resource."
+2026-12-09T02:34:17.15Z,Eventium.Sdk,0.1.0,Titan Virtual Corp.,Official .NET client for the Eventium API.
+2026-12-09T02:47:09.51Z,Gt.IoTelemetry.CNC.Abstractions,1.0.3,Gt.IoTelemetry.CNC.Abstractions,Package Description
+2026-12-09T02:47:10.13Z,Gt.IoTelemetry.CNC.Focas,1.0.3,Gt.IoTelemetry.CNC.Focas,Package Description
+2026-12-09T02:47:10.727Z,Gt.IoTelemetry.CNC.Googolt.TCPJsonLine,1.0.3,Gt.IoTelemetry.CNC.Googolt.TCPJsonLine,Package Description
+2026-12-09T02:47:11.273Z,Gt.IoTelemetry.CNC.Mqtt,1.0.3,Gt.IoTelemetry.CNC.Mqtt,Package Description
+2026-12-09T02:47:11.847Z,Gt.IoTelemetry.CNC.NCLink,1.0.3,Gt.IoTelemetry.CNC.NCLink,Package Description
+2026-12-09T02:47:12.38Z,Gt.IoTelemetry.CNC.SignalR,1.0.3,Gt.IoTelemetry.CNC.SignalR,Package Description
+2026-12-09T02:47:12.913Z,Gt.IoTelemetry.CNC.Sinumerik,1.0.3,Gt.IoTelemetry.CNC.Sinumerik,Package Description
+2026-12-09T02:47:13.413Z,Gt.IoTelemetry.CNC.Tongzhi,1.0.3,Gt.IoTelemetry.CNC.Tongzhi,Package Description
+2026-12-09T02:55:27.39Z,DataNixieBroadcast,1.0.0,"makutamiserix,miserix13",The broadcast router extension to the Nixie Actor framework.
+2026-12-09T03:10:05.603Z,Plugin.Maui.ScreenSecurity.Legacy,1.0.0,FabriBertani,"Safeguard your .NET MAUI app effortlessly by preventing content exposure, screenshots, and recordings with ease."
