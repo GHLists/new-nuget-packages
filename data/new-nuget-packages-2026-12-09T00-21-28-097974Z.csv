@@ -1,0 +1,10 @@
+created_at,package,version,authors,description
+2026-12-08T23:31:37.047Z,RunicArtifex.CommandLine,0.16.0,RunicArtifex,"Parser-neutral command catalog, execution, host integration, and output kernel for .NET applications."
+2026-12-08T23:31:38.227Z,RunicArtifex.CommandLine.Processes,0.16.0,RunicArtifex,Bounded and cancellable local process execution for command-line clients.
+2026-12-08T23:31:39.423Z,RunicArtifex.CommandLine.Spectre,0.16.0,RunicArtifex,Spectre.Console presentation for Runic Command Line applications.
+2026-12-08T23:31:40.563Z,RunicArtifex.CommandLine.Testing,0.16.0,RunicArtifex,Deterministic test helpers for Runic Command Line applications.
+2026-12-08T23:34:29.463Z,Animal.Discord,1.0.0,"Gary E. Kellstrom, III","Discord for games on the Animal relay: players link their relay account to Discord (Discord's own sign-in page, which also gets them into your server) and can reset a forgotten password with it; bug reports and feedback post to forum boards and open a private ticket thread with your helpers; crash…"
+2026-12-08T23:37:36.55Z,DisVM,0.1.1,Scott J. Guyton,"A C# implementation of the Inferno Dis virtual machine, loading and executing real .dis modules in 32- or 64-bit modes."
+2026-12-08T23:45:03.18Z,Tunnelward,0.0.32,Sebastien Rousseau,"Tunnelward for .NET: signed-receipt verification and the agent side of gateway-blind mode, with nothing but the runtime."
+2026-12-08T23:51:36.057Z,DeveSoPlex,1.0.9,SoPlexSharp contributors (port of SoPlex by Zuse Institute Berlin),"C# port of SoPlex, the Sequential object-oriented simPlex LP solver."
+2026-12-08T23:56:21.19Z,OfficeHost.Protocol,0.12.0,https://github.com/Papyrine/OfficeHost/graphs/contributors,"The client side of the cell storage service of SharePoint (MS-FSSHTTP), with no ASP.NET Core, so that a browser app (Blazor WebAssembly) can use it: the shared lock desktop Word and Office for the web take on a document, and opening and saving the document under it. With the FSSHTTPB and FSSHTTPD c…"
