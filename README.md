@@ -12,17 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 04:21 UTC
+## Latest list — 2026-12-09 05:19 UTC
 
-New packages created between 2026-12-09 03:21 UTC and 2026-12-09 04:21 UTC.
+New packages created between 2026-12-09 04:21 UTC and 2026-12-09 05:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-09T04-21-07-016611Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-09T05-19-48-122049Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-09 03:31:11 | [Lindera](https://www.nuget.org/packages/Lindera) | 7.4.0 | Minoru Osuka | .NET binding for Lindera, a morphological analysis engine for CJK text, over it… |
-| 2026-12-09 03:59:01 | [AtomUI.Tools.Agent.Knowledge](https://www.nuget.org/packages/AtomUI.Tools.Agent.Knowledge) | 1.0.0 | Qinware Technologies Ltd. | AtomUI Agent knowledge models for manifests, product bundles and Token snapshot… |
-| 2026-12-09 03:59:02 | [AtomUI.Tools.Agent.Docs](https://www.nuget.org/packages/AtomUI.Tools.Agent.Docs) | 1.0.0 | Qinware Technologies Ltd. | Tool that extracts AtomUI Agent knowledge from product projects configured by a… |
+| 2026-12-09 04:31:18 | [Joy.Pan.Baidu](https://www.nuget.org/packages/Joy.Pan.Baidu) | 0.0.1 | fuy.cbt | Package Description |
+| 2026-12-09 04:46:57 | [Core.AspNet](https://www.nuget.org/packages/Core.AspNet) | 6.12.9 | XXXSS | Core.AspNet 通讯类库 |
+| 2026-12-09 04:47:29 | [Joy.Json.SystemText](https://www.nuget.org/packages/Joy.Json.SystemText) | 0.0.1 | fuy.cbt | Json Converters, Extensions |
+| 2026-12-09 05:07:30 | [Mediagene.AmazonCreatorsApi](https://www.nuget.org/packages/Mediagene.AmazonCreatorsApi) | 0.1.0 | Mediagene | Amazon Creators API client for .NET, ported from the official Node.js SDK. |
 
 ## Data source
 
