@@ -1,0 +1,4 @@
+created_at,package,version,authors,description
+2026-12-09T01:36:52.46Z,CSharpModelsToTypeScript,2.0.2,CSharpModelsToTypeScript,"A .NET tool that generates TypeScript interfaces and enums from your C# models, records and enums, using Roslyn to parse the source."
+2026-12-09T01:46:56.33Z,Reignite.BuildStamp,1.0.0,Reignite Software Performance,"Writes reignite-build.json (repository, branch, commit, build) into your build and publish output, so Reignite's production profilers can tie a trace to the exact code that was running. Build-time only; adds nothing to your app at runtime."
+2026-12-09T01:48:22.947Z,Reignite.Optimizely.Counters.ConfiguredCommerce,1.0.0,Reignite Software Performance,"Performance counters for Optimizely Configured Commerce: cache, repository and unit-of-work instrumentation registered automatically, published as EventCounters and a Meter."
