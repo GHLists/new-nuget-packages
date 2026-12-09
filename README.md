@@ -12,23 +12,29 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 21:19 UTC
+## Latest list — 2026-12-09 22:20 UTC
 
-New packages created between 2026-12-09 20:21 UTC and 2026-12-09 21:19 UTC.
+New packages created between 2026-12-09 21:19 UTC and 2026-12-09 22:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-09T21-19-27-067512Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-09T22-20-34-211875Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-09 20:27:57 | [HttpClient.API.Extensions](https://www.nuget.org/packages/HttpClient.API.Extensions) | 2.0.1 | Pablo Martinez | Configures an HttpClient from IConfiguration: base URL, timeout and a Polly v8… |
-| 2026-12-09 20:31:34 | [NetAgents.Mcp](https://www.nuget.org/packages/NetAgents.Mcp) | 0.4.0 | Alexander Nachtmann | Runtime for NetAgents.Mcp source generator: MCP transport, DI extensions, hosti… |
-| 2026-12-09 20:31:35 | [NetAgents.Mcp.Abstractions](https://www.nuget.org/packages/NetAgents.Mcp.Abstractions) | 0.4.0 | Alexander Nachtmann | Marker attributes for NetAgents.Mcp source generator: [McpServer] and [Tool]. |
-| 2026-12-09 20:31:37 | [NetAgents.Mcp.Generator](https://www.nuget.org/packages/NetAgents.Mcp.Generator) | 0.4.0 | Alexander Nachtmann | Source generator that transforms [Tool]-annotated methods into MCP-callable too… |
-| 2026-12-09 20:44:05 | [PigmentApp.Api](https://www.nuget.org/packages/PigmentApp.Api) | 1.0.0 | Adam Fisher | A strongly-typed .NET client for the Pigment External API (imports, exports, da… |
-| 2026-12-09 20:45:02 | [Smaoin.Shared.BusinessVerification](https://www.nuget.org/packages/Smaoin.Shared.BusinessVerification) | 1.3.1 | Smaoin Ltd | UK business identity verification (Companies House company lookup + HMRC VAT nu… |
-| 2026-12-09 20:45:05 | [Smaoin.Shared.Email](https://www.nuget.org/packages/Smaoin.Shared.Email) | 1.3.1 | Smaoin Ltd | SMTP email sending with MailKit and Handlebars template rendering for Smaoin si… |
-| 2026-12-09 20:45:06 | [Smaoin.Shared.Encryption](https://www.nuget.org/packages/Smaoin.Shared.Encryption) | 1.3.1 | Smaoin Ltd | AES-256 encryption service for Smaoin sites. |
-| 2026-12-09 20:45:09 | [Smaoin.Shared.Passkeys](https://www.nuget.org/packages/Smaoin.Shared.Passkeys) | 1.3.1 | Smaoin Ltd | Passkey (WebAuthn) sign-in for Smaoin sites over ASP.NET Core Identity: user ve… |
+| 2026-12-09 21:23:32 | [Occcy.Games.Math](https://www.nuget.org/packages/Occcy.Games.Math) | 1.0.0 | Björn Albowitz | Math Functions |
+| 2026-12-09 21:26:08 | [IronHive.Host.Turns](https://www.nuget.org/packages/IronHive.Host.Turns) | 0.89.0 | iyulab | IronHive Host Turns - runs an agent loop's turns as IronHive.Host.Protocol even… |
+| 2026-12-09 21:29:39 | [Leviasan.SecurityHeaders.Reporting](https://www.nuget.org/packages/Leviasan.SecurityHeaders.Reporting) | 1.0.0 | Oleksandr Rogozin | Reporting API (https://www.w3.org/TR/reporting-1/) support for ASP.NET Core: em… |
+| 2026-12-09 21:30:51 | [PaymentProviders.Api.Paddle](https://www.nuget.org/packages/PaymentProviders.Api.Paddle) | 1.0.0 | Roman Lytvyn | .NET client for the Paddle Billing API |
+| 2026-12-09 21:36:49 | [Umbraco.Community.Merchello.Testing](https://www.nuget.org/packages/Umbraco.Community.Merchello.Testing) | 3.5.0 | Lee Messenger | Fluent test builders (StoreBuilder, CustomerBuilder, ProductBuilder, BasketBuil… |
+| 2026-12-09 21:36:53 | [Umbraco.Community.Merchello.Automate](https://www.nuget.org/packages/Umbraco.Community.Merchello.Automate) | 3.5.0 | Lee Messenger | Native Umbraco Automate integration for Merchello ecommerce on Umbraco v17+. Pr… |
+| 2026-12-09 21:36:55 | [Umbraco.Community.Merchello.uSync](https://www.nuget.org/packages/Umbraco.Community.Merchello.uSync) | 3.5.0 | Lee Messenger | uSync companion package for Merchello ecommerce on Umbraco v17+. Synchronizes d… |
+| 2026-12-09 21:36:56 | [Umbraco.Community.Merchello.Deploy](https://www.nuget.org/packages/Umbraco.Community.Merchello.Deploy) | 3.5.0 | Lee Messenger | Programmatic UDI artifact connector for Merchello ecommerce on Umbraco v17+. Re… |
+| 2026-12-09 21:45:10 | [SharpRTP](https://www.nuget.org/packages/SharpRTP) | 0.9.0 | Lukas Volf | RTP payload formats, of no transport: the packets of an encoded frame, and the… |
+| 2026-12-09 21:47:47 | [MetaMask.Blazor.Core](https://www.nuget.org/packages/MetaMask.Blazor.Core) | 1.13.0 | Michiel Post | Lightweight MetaMask Blazor Extension without Nethereum or Newtonsoft.Json depe… |
+| 2026-12-09 21:48:36 | [Fisher.Aspire.Hosting](https://www.nuget.org/packages/Fisher.Aspire.Hosting) | 2.0.0 | Jeremy D. Miller | .NET Aspire AppHost hosting helper for Fisher SQLite stores |
+| 2026-12-09 21:59:02 | [GMap.NET.Utils](https://www.nuget.org/packages/GMap.NET.Utils) | 2.2.4 | Jurgen De Leon Rodriguez | GMap.NET is an open-source .NET mapping library for Windows Forms, WPF, Avaloni… |
+| 2026-12-09 22:01:32 | [Supertext.OrchardCore.Translation](https://www.nuget.org/packages/Supertext.OrchardCore.Translation) | 1.2.0 | Supertext AG | Translate Orchard Core content items into other cultures with Supertext AI tran… |
+| 2026-12-09 22:01:40 | [Supertext.Umbraco.Translation](https://www.nuget.org/packages/Supertext.Umbraco.Translation) | 1.2.0 | Supertext AG | Translate Umbraco documents into other languages with Supertext AI, from a "Tra… |
+| 2026-12-09 22:04:42 | [Pulumi.Anthropic](https://www.nuget.org/packages/Pulumi.Anthropic) | 0.1.0 | Pulumi | A Pulumi package for managing the Anthropic platform: Claude Managed Agents, sk… |
 
 ## Data source
 
