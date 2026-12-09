@@ -1,0 +1,14 @@
+created_at,package,version,authors,description
+2026-12-09T10:33:06.183Z,Blink-Templates,1.0.0,Blink,Blink: a fast Jinja/Nunjucks-style HTML template engine for .NET. No dependencies.
+2026-12-09T10:34:42.77Z,CoralCore.Draw.GL,8.0.28,Robert Persson,Addon for CoralCore.Draw drawing with OpenGL 3.3 core
+2026-12-09T10:34:45.843Z,CoralCore.OpenGL,8.0.28,Robert Persson,"Minimal OpenGL 3.3 core bindings (function pointers, no dependencies) and the IGLContext interface"
+2026-12-09T10:36:34.27Z,Opervia.ThemeKit.Cli,1.0.0,Opervia Theme Kit Contributors,"opervia-theme: create, validate, preview, render and package Opervia themes (HTML and Liquid) against local JSON data."
+2026-12-09T10:36:36.277Z,Opervia.ThemeKit.Format,0.1.0,Opervia Theme Kit Contributors,"The Opervia theme format, version 1: load and validate themes, site values and data against their schemas. No template engine."
+2026-12-09T10:36:38.273Z,Opervia.ThemeKit.Mcp,1.0.0,Opervia Theme Kit Contributors,"opervia-theme-mcp: a local MCP server (stdio) that lets an AI assistant validate, render and scaffold one Opervia theme folder."
+2026-12-09T10:36:40.217Z,Opervia.ThemeKit.Rendering,0.1.0,Opervia Theme Kit Contributors,"Sandboxed rendering of Opervia themes for one site: Liquid templates, untrusted data always encoded, limits on time, work and output."
+2026-12-09T10:50:03.82Z,Enigma-Postgres,1.0.0,Enigma.Postgres,A small async PostgreSQL client (wire protocol v3) with a pool and transactions.
+2026-12-09T10:56:47.447Z,DbMcp.win-x64,4.1.1,Kevin Valmorbida,"A local stdio MCP server for SQL Server, PostgreSQL, SQLite and Oracle: the schema, read-only queries, and changes to data only when the user confirms each one. Native AOT, no .NET runtime to install."
+2026-12-09T10:56:50.083Z,DbMcp.linux-x64,4.1.1,Kevin Valmorbida,"A local stdio MCP server for SQL Server, PostgreSQL, SQLite and Oracle: the schema, read-only queries, and changes to data only when the user confirms each one. Native AOT, no .NET runtime to install."
+2026-12-09T10:56:52.897Z,DbMcp.osx-arm64,4.1.1,Kevin Valmorbida,"A local stdio MCP server for SQL Server, PostgreSQL, SQLite and Oracle: the schema, read-only queries, and changes to data only when the user confirms each one. Native AOT, no .NET runtime to install."
+2026-12-09T10:56:54.01Z,DbMcp,4.1.1,Kevin Valmorbida,"A local stdio MCP server for SQL Server, PostgreSQL, SQLite and Oracle: the schema, read-only queries, and changes to data only when the user confirms each one. Native AOT, no .NET runtime to install."
+2026-12-09T10:58:18.59Z,Gapfy.Echo.Cli,1.0.0.3666,Gapfy,Run Echo collections and chains from files or the Gapfy API in CI.

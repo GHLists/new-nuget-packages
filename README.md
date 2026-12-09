@@ -12,24 +12,27 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 10:22 UTC
+## Latest list — 2026-12-09 11:22 UTC
 
-New packages created between 2026-12-09 09:21 UTC and 2026-12-09 10:22 UTC.
+New packages created between 2026-12-09 10:22 UTC and 2026-12-09 11:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-09T10-22-29-129109Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-09T11-22-36-618664Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-09 09:37:37 | [Beehexa.Wp2cf](https://www.nuget.org/packages/Beehexa.Wp2cf) | 0.1.0 | Beehexa Corp | wp2cf (C# edition): migrate a public WordPress site to static HTML on Cloudflar… |
-| 2026-12-09 09:39:44 | [Kable.Security](https://www.nuget.org/packages/Kable.Security) | 3.0.2 | Johnny | Standard security guards (path/hash launch guard, single-flight concurrency gua… |
-| 2026-12-09 09:44:53 | [Spire.Office.EdgeAI.Linux-x64](https://www.nuget.org/packages/Spire.Office.EdgeAI.Linux-x64) | 11.12.0 | daisyrose | Spire.Office.EdgeAI runtime payload for Linux x64. Managed assemblies plus the… |
-| 2026-12-09 09:46:55 | [Supabase.Typegen](https://www.nuget.org/packages/Supabase.Typegen) | 8.17.0 | Supabase | Official Supabase .NET tool that generates typed Supabase.Postgrest models from… |
-| 2026-12-09 09:48:05 | [DataAnalysisLibrary.Connectors.InMemory](https://www.nuget.org/packages/DataAnalysisLibrary.Connectors.InMemory) | 1.4.0 | Jacky Su | In-memory connector for DataAnalysisLibrary: query typed rows held by the appli… |
-| 2026-12-09 09:48:07 | [DataAnalysisLibrary.Federation](https://www.nuget.org/packages/DataAnalysisLibrary.Federation) | 1.4.0 | Jacky Su | Cross-source (federated) summarize for DataAnalysisLibrary: a many-to-one looku… |
-| 2026-12-09 09:51:26 | [Consentify.Umbraco](https://www.nuget.org/packages/Consentify.Umbraco) | 1.0.0 | Consentify | Adds the Consentify cookie consent banner to an Umbraco site. Add your public t… |
-| 2026-12-09 09:52:06 | [BasaltBE.Tracy](https://www.nuget.org/packages/BasaltBE.Tracy) | 1.0.1 | BasaltBE | Package Description |
-| 2026-12-09 09:52:07 | [BasaltBE.Network](https://www.nuget.org/packages/BasaltBE.Network) | 1.0.1 | BasaltBE | Package Description |
-| 2026-12-09 10:13:02 | [Fakturozrout.Client](https://www.nuget.org/packages/Fakturozrout.Client) | 0.40.1 | MedielSoft | .NET klient veřejného API Fakturožroutu: vygenerované metody z veřejného kontra… |
+| 2026-12-09 10:33:06 | [Blink-Templates](https://www.nuget.org/packages/Blink-Templates) | 1.0.0 | Blink | Blink: a fast Jinja/Nunjucks-style HTML template engine for .NET. No dependenci… |
+| 2026-12-09 10:34:42 | [CoralCore.Draw.GL](https://www.nuget.org/packages/CoralCore.Draw.GL) | 8.0.28 | Robert Persson | Addon for CoralCore.Draw drawing with OpenGL 3.3 core |
+| 2026-12-09 10:34:45 | [CoralCore.OpenGL](https://www.nuget.org/packages/CoralCore.OpenGL) | 8.0.28 | Robert Persson | Minimal OpenGL 3.3 core bindings (function pointers, no dependencies) and the I… |
+| 2026-12-09 10:36:34 | [Opervia.ThemeKit.Cli](https://www.nuget.org/packages/Opervia.ThemeKit.Cli) | 1.0.0 | Opervia Theme Kit Contributors | opervia-theme: create, validate, preview, render and package Opervia themes (HT… |
+| 2026-12-09 10:36:36 | [Opervia.ThemeKit.Format](https://www.nuget.org/packages/Opervia.ThemeKit.Format) | 0.1.0 | Opervia Theme Kit Contributors | The Opervia theme format, version 1: load and validate themes, site values and… |
+| 2026-12-09 10:36:38 | [Opervia.ThemeKit.Mcp](https://www.nuget.org/packages/Opervia.ThemeKit.Mcp) | 1.0.0 | Opervia Theme Kit Contributors | opervia-theme-mcp: a local MCP server (stdio) that lets an AI assistant validat… |
+| 2026-12-09 10:36:40 | [Opervia.ThemeKit.Rendering](https://www.nuget.org/packages/Opervia.ThemeKit.Rendering) | 0.1.0 | Opervia Theme Kit Contributors | Sandboxed rendering of Opervia themes for one site: Liquid templates, untrusted… |
+| 2026-12-09 10:50:03 | [Enigma-Postgres](https://www.nuget.org/packages/Enigma-Postgres) | 1.0.0 | Enigma.Postgres | A small async PostgreSQL client (wire protocol v3) with a pool and transactions. |
+| 2026-12-09 10:56:47 | [DbMcp.win-x64](https://www.nuget.org/packages/DbMcp.win-x64) | 4.1.1 | Kevin Valmorbida | A local stdio MCP server for SQL Server, PostgreSQL, SQLite and Oracle: the sch… |
+| 2026-12-09 10:56:50 | [DbMcp.linux-x64](https://www.nuget.org/packages/DbMcp.linux-x64) | 4.1.1 | Kevin Valmorbida | A local stdio MCP server for SQL Server, PostgreSQL, SQLite and Oracle: the sch… |
+| 2026-12-09 10:56:52 | [DbMcp.osx-arm64](https://www.nuget.org/packages/DbMcp.osx-arm64) | 4.1.1 | Kevin Valmorbida | A local stdio MCP server for SQL Server, PostgreSQL, SQLite and Oracle: the sch… |
+| 2026-12-09 10:56:54 | [DbMcp](https://www.nuget.org/packages/DbMcp) | 4.1.1 | Kevin Valmorbida | A local stdio MCP server for SQL Server, PostgreSQL, SQLite and Oracle: the sch… |
+| 2026-12-09 10:58:18 | [Gapfy.Echo.Cli](https://www.nuget.org/packages/Gapfy.Echo.Cli) | 1.0.0.3666 | Gapfy | Run Echo collections and chains from files or the Gapfy API in CI. |
 
 ## Data source
 
