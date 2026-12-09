@@ -12,28 +12,26 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 12:21 UTC
+## Latest list — 2026-12-09 13:21 UTC
 
-New packages created between 2026-12-09 11:22 UTC and 2026-12-09 12:21 UTC.
+New packages created between 2026-12-09 12:21 UTC and 2026-12-09 13:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-09T12-21-52-295084Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-09T13-21-18-81856Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-09 11:28:22 | [Anonymization.Net](https://www.nuget.org/packages/Anonymization.Net) | 0.1.0 | Israel Iyonsi | Zero-dependency, composable anonymization core for .NET: null, redact, mask, ke… |
-| 2026-12-09 11:29:42 | [SubjectRights.Net](https://www.nuget.org/packages/SubjectRights.Net) | 0.1.0 | Israel Iyonsi | Entity Framework Core data subject rights for .NET: declare personal data acros… |
-| 2026-12-09 11:29:42 | [SubjectRights.Net.AuditChain](https://www.nuget.org/packages/SubjectRights.Net.AuditChain) | 0.1.0 | Israel Iyonsi | Optional adapter that records SubjectRights.Net erasure receipts into an AuditC… |
-| 2026-12-09 11:29:58 | [Retention.Net](https://www.nuget.org/packages/Retention.Net) | 0.1.0 | Israel Iyonsi | Declarative EF Core data retention sweep for .NET: delete-on-expiry or anonymiz… |
-| 2026-12-09 11:29:59 | [Retention.Net.AuditChain](https://www.nuget.org/packages/Retention.Net.AuditChain) | 0.1.0 | Israel Iyonsi | Optional adapter that records Retention.Net sweep receipts into an AuditChain.N… |
-| 2026-12-09 11:29:59 | [Retention.Net.Hosting](https://www.nuget.org/packages/Retention.Net.Hosting) | 0.1.0 | Israel Iyonsi | Optional hosted scheduler that runs the Retention.Net sweep on a drift-free Per… |
-| 2026-12-09 11:33:24 | [UnionResult](https://www.nuget.org/packages/UnionResult) | 1.0.0 | UnionResult | Package Description |
-| 2026-12-09 11:36:59 | [ArcSharp.Analyzers](https://www.nuget.org/packages/ArcSharp.Analyzers) | 0.1.0-dev | ArcSharp contributors | Roslyn diagnostics for ArcSharp's supported C# subset and possible strong refer… |
-| 2026-12-09 11:37:19 | [Pycom.Observability](https://www.nuget.org/packages/Pycom.Observability) | 1.0.0 | Pycom | Thin OpenTelemetry conventions wrapper for Pycom services: correlation, Serilog… |
-| 2026-12-09 11:38:46 | [Tamp.Observer.Connector.Blazor](https://www.nuget.org/packages/Tamp.Observer.Connector.Blazor) | 0.3.0-alpha | Scott Singleton | tamp-observer connector for Blazor (Interactive Server and WebAssembly): sessio… |
-| 2026-12-09 11:40:34 | [Ellisys.Analysis.Automation](https://www.nuget.org/packages/Ellisys.Analysis.Automation) | 0.2.0 | Ellisys | Idiomatic C# client for the Ellisys analyzer Remote Control automation API. |
-| 2026-12-09 11:52:22 | [Blasphemous1.ModTest.Templates](https://www.nuget.org/packages/Blasphemous1.ModTest.Templates) | 0.1.0 | EltonZhang777 | Standalone dotnet template for a Blasphemous 1 verification Mod. |
-| 2026-12-09 12:04:03 | [gzVideoPlayer](https://www.nuget.org/packages/gzVideoPlayer) | 2.12.353.1 | GizmoSDK team (gizmosdk@saabg… | Native GizmoSDK plugin that plays video and audio files and network streams as… |
-| 2026-12-09 12:06:07 | [17TRACK](https://www.nuget.org/packages/17TRACK) | 2.4.0 | 17TRACK | Official 17TRACK API SDK covering Tracking API v2.4 (3,645+ carriers) and Air C… |
+| 2026-12-09 12:27:07 | [Starnet.MontenegroTaxationAuthority.Common](https://www.nuget.org/packages/Starnet.MontenegroTaxationAuthority.Common) | 1.0.0 | Starnet.MontenegroTaxationAut… | Package Description |
+| 2026-12-09 12:27:27 | [Starnet.MontenegroTaxationAuthority.WebApi.ServiceModel](https://www.nuget.org/packages/Starnet.MontenegroTaxationAuthority.WebApi.ServiceModel) | 1.0.0 | Starnet.MontenegroTaxationAut… | Package Description |
+| 2026-12-09 12:37:57 | [ArcSharp.Sdk](https://www.nuget.org/packages/ArcSharp.Sdk) | 0.1.0-dev | bolorundurowb | MSBuild SDK that builds ArcSharp programs into native executables with dotnet b… |
+| 2026-12-09 12:40:56 | [TFW.TFWInterfaces](https://www.nuget.org/packages/TFW.TFWInterfaces) | 10.0.0 | PhilJPearson_TFW | Interface definitions for TFW Applications |
+| 2026-12-09 12:41:40 | [Antmicro.Xwt.WPF](https://www.nuget.org/packages/Antmicro.Xwt.WPF) | 1.0.0 | Lluis Sanchez, Antmicro | Xwt is a cross-platform UI toolkit for creating desktop applications with .NET… |
+| 2026-12-09 12:53:13 | [DotNetAgentSurface.Cap](https://www.nuget.org/packages/DotNetAgentSurface.Cap) | 0.1.133-preview | dotnet-agent-surface contribu… | Exposes DotNetCore.CAP publishing and direct consumer execution through a DotNe… |
+| 2026-12-09 12:57:37 | [Sevencat.SharpBoot](https://www.nuget.org/packages/Sevencat.SharpBoot) | 0.1.0 | sevencat | Spring Boot 风格的 .NET IoC 注解框架：注解集合、容器无关 SPI、SpEL 表达式引擎、装配编排与 Microsoft.Extensio… |
+| 2026-12-09 12:57:40 | [Sevencat.SharpBoot.Autofac](https://www.nuget.org/packages/Sevencat.SharpBoot.Autofac) | 0.1.0 | sevencat | SharpBoot 的 Autofac 后端：Autofac 以 ILRepack 内部化内嵌，对外不暴露任何 Autofac 类型。配置适配层位于门面包 S… |
+| 2026-12-09 12:57:44 | [Sevencat.SharpBoot.DryIoc](https://www.nuget.org/packages/Sevencat.SharpBoot.DryIoc) | 0.1.0 | sevencat | SharpBoot 的 DryIoc 后端实现。DryIoc 以源码形式内嵌（public 类型已为 internal），对外不暴露任何 DryIoc 类型。… |
+| 2026-12-09 12:57:47 | [Sevencat.SharpBoot.Autofac.Host](https://www.nuget.org/packages/Sevencat.SharpBoot.Autofac.Host) | 0.1.0 | sevencat | SharpBoot 的 Autofac + 宿主合成包：一个 dll 内含 Autofac 后端（内部化）与 Generic Host / ASP.NET C… |
+| 2026-12-09 12:57:51 | [Sevencat.SharpBoot.DryIoc.Host](https://www.nuget.org/packages/Sevencat.SharpBoot.DryIoc.Host) | 0.1.0 | sevencat | SharpBoot 的 DryIoc + 宿主合成包：一个 dll 内含 DryIoc 后端（源码内嵌）与 Generic Host / ASP.NET Co… |
+| 2026-12-09 13:00:05 | [Tegl.Optional](https://www.nuget.org/packages/Tegl.Optional) | 5.0.0 | Bao Do,Nils Lück | A robust option/maybe type for C#: Option<T> and Option<T, TException> with syn… |
 
 ## Data source
 
