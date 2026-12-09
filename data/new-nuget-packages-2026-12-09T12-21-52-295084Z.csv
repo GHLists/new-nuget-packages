@@ -1,0 +1,15 @@
+created_at,package,version,authors,description
+2026-12-09T11:28:22.713Z,Anonymization.Net,0.1.0,Israel Iyonsi,"Zero-dependency, composable anonymization core for .NET: null, redact, mask, keyed-hash and delegate strategies, plus per-subject AES-GCM crypto-shredding behind a key-store seam. Idempotent by design, injected time source, BCL cryptography only."
+2026-12-09T11:29:42.01Z,SubjectRights.Net,0.1.0,Israel Iyonsi,"Entity Framework Core data subject rights for .NET: declare personal data across your EF model, fail-closed coverage-gap analysis, GDPR Art.15/20 export, and dry-run-first Art.17 erasure with per-member actions, legal hold, FK-safe ordering and PII-resistant receipts. Not legal advice."
+2026-12-09T11:29:42.643Z,SubjectRights.Net.AuditChain,0.1.0,Israel Iyonsi,Optional adapter that records SubjectRights.Net erasure receipts into an AuditChain.Net tamper-evident hash chain.
+2026-12-09T11:29:58.513Z,Retention.Net,0.1.0,Israel Iyonsi,"Declarative EF Core data retention sweep for .NET: delete-on-expiry or anonymize-and-keep, dry-run-first plan, fail-closed soundness report, legal hold, batched resumable execution and a no-PII receipt. Not legal advice."
+2026-12-09T11:29:59.167Z,Retention.Net.AuditChain,0.1.0,Israel Iyonsi,Optional adapter that records Retention.Net sweep receipts into an AuditChain.Net tamper-evident hash chain.
+2026-12-09T11:29:59.83Z,Retention.Net.Hosting,0.1.0,Israel Iyonsi,Optional hosted scheduler that runs the Retention.Net sweep on a drift-free PeriodicTimer.
+2026-12-09T11:33:24.493Z,UnionResult,1.0.0,UnionResult,Package Description
+2026-12-09T11:36:59.73Z,ArcSharp.Analyzers,0.1.0-dev,ArcSharp contributors,Roslyn diagnostics for ArcSharp's supported C# subset and possible strong reference cycles.
+2026-12-09T11:37:19.007Z,Pycom.Observability,1.0.0,Pycom,"Thin OpenTelemetry conventions wrapper for Pycom services: correlation, Serilog OTLP bridge, redaction helpers. Does not replace the OTel SDK."
+2026-12-09T11:38:46.667Z,Tamp.Observer.Connector.Blazor,0.3.0-alpha,Scott Singleton,"tamp-observer connector for Blazor (Interactive Server and WebAssembly): session replay with rrweb, browser and WebAssembly error capture, and the session-id correlation that links server errors to the exact replay."
+2026-12-09T11:40:34.25Z,Ellisys.Analysis.Automation,0.2.0,Ellisys,Idiomatic C# client for the Ellisys analyzer Remote Control automation API.
+2026-12-09T11:52:22.107Z,Blasphemous1.ModTest.Templates,0.1.0,EltonZhang777,Standalone dotnet template for a Blasphemous 1 verification Mod.
+2026-12-09T12:04:03.073Z,gzVideoPlayer,2.12.353.1,"GizmoSDK team (gizmosdk@saabgroup.com), Saab AB","Native GizmoSDK plugin that plays video and audio files and network streams as gzVideo images, with FFmpeg 9.0.3 linked statically and GPU decoding by default. A drop-in replacement of gzFFMPeg, which is still the default video plugin; an application loads one of the two."
+2026-12-09T12:06:07.54Z,17TRACK,2.4.0,17TRACK,"Official 17TRACK API SDK covering Tracking API v2.4 (3,645+ carriers) and Air Cargo API 2.0 (IATA AWB)."

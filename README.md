@@ -12,27 +12,28 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 11:22 UTC
+## Latest list — 2026-12-09 12:21 UTC
 
-New packages created between 2026-12-09 10:22 UTC and 2026-12-09 11:22 UTC.
+New packages created between 2026-12-09 11:22 UTC and 2026-12-09 12:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-09T11-22-36-618664Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-09T12-21-52-295084Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-09 10:33:06 | [Blink-Templates](https://www.nuget.org/packages/Blink-Templates) | 1.0.0 | Blink | Blink: a fast Jinja/Nunjucks-style HTML template engine for .NET. No dependenci… |
-| 2026-12-09 10:34:42 | [CoralCore.Draw.GL](https://www.nuget.org/packages/CoralCore.Draw.GL) | 8.0.28 | Robert Persson | Addon for CoralCore.Draw drawing with OpenGL 3.3 core |
-| 2026-12-09 10:34:45 | [CoralCore.OpenGL](https://www.nuget.org/packages/CoralCore.OpenGL) | 8.0.28 | Robert Persson | Minimal OpenGL 3.3 core bindings (function pointers, no dependencies) and the I… |
-| 2026-12-09 10:36:34 | [Opervia.ThemeKit.Cli](https://www.nuget.org/packages/Opervia.ThemeKit.Cli) | 1.0.0 | Opervia Theme Kit Contributors | opervia-theme: create, validate, preview, render and package Opervia themes (HT… |
-| 2026-12-09 10:36:36 | [Opervia.ThemeKit.Format](https://www.nuget.org/packages/Opervia.ThemeKit.Format) | 0.1.0 | Opervia Theme Kit Contributors | The Opervia theme format, version 1: load and validate themes, site values and… |
-| 2026-12-09 10:36:38 | [Opervia.ThemeKit.Mcp](https://www.nuget.org/packages/Opervia.ThemeKit.Mcp) | 1.0.0 | Opervia Theme Kit Contributors | opervia-theme-mcp: a local MCP server (stdio) that lets an AI assistant validat… |
-| 2026-12-09 10:36:40 | [Opervia.ThemeKit.Rendering](https://www.nuget.org/packages/Opervia.ThemeKit.Rendering) | 0.1.0 | Opervia Theme Kit Contributors | Sandboxed rendering of Opervia themes for one site: Liquid templates, untrusted… |
-| 2026-12-09 10:50:03 | [Enigma-Postgres](https://www.nuget.org/packages/Enigma-Postgres) | 1.0.0 | Enigma.Postgres | A small async PostgreSQL client (wire protocol v3) with a pool and transactions. |
-| 2026-12-09 10:56:47 | [DbMcp.win-x64](https://www.nuget.org/packages/DbMcp.win-x64) | 4.1.1 | Kevin Valmorbida | A local stdio MCP server for SQL Server, PostgreSQL, SQLite and Oracle: the sch… |
-| 2026-12-09 10:56:50 | [DbMcp.linux-x64](https://www.nuget.org/packages/DbMcp.linux-x64) | 4.1.1 | Kevin Valmorbida | A local stdio MCP server for SQL Server, PostgreSQL, SQLite and Oracle: the sch… |
-| 2026-12-09 10:56:52 | [DbMcp.osx-arm64](https://www.nuget.org/packages/DbMcp.osx-arm64) | 4.1.1 | Kevin Valmorbida | A local stdio MCP server for SQL Server, PostgreSQL, SQLite and Oracle: the sch… |
-| 2026-12-09 10:56:54 | [DbMcp](https://www.nuget.org/packages/DbMcp) | 4.1.1 | Kevin Valmorbida | A local stdio MCP server for SQL Server, PostgreSQL, SQLite and Oracle: the sch… |
-| 2026-12-09 10:58:18 | [Gapfy.Echo.Cli](https://www.nuget.org/packages/Gapfy.Echo.Cli) | 1.0.0.3666 | Gapfy | Run Echo collections and chains from files or the Gapfy API in CI. |
+| 2026-12-09 11:28:22 | [Anonymization.Net](https://www.nuget.org/packages/Anonymization.Net) | 0.1.0 | Israel Iyonsi | Zero-dependency, composable anonymization core for .NET: null, redact, mask, ke… |
+| 2026-12-09 11:29:42 | [SubjectRights.Net](https://www.nuget.org/packages/SubjectRights.Net) | 0.1.0 | Israel Iyonsi | Entity Framework Core data subject rights for .NET: declare personal data acros… |
+| 2026-12-09 11:29:42 | [SubjectRights.Net.AuditChain](https://www.nuget.org/packages/SubjectRights.Net.AuditChain) | 0.1.0 | Israel Iyonsi | Optional adapter that records SubjectRights.Net erasure receipts into an AuditC… |
+| 2026-12-09 11:29:58 | [Retention.Net](https://www.nuget.org/packages/Retention.Net) | 0.1.0 | Israel Iyonsi | Declarative EF Core data retention sweep for .NET: delete-on-expiry or anonymiz… |
+| 2026-12-09 11:29:59 | [Retention.Net.AuditChain](https://www.nuget.org/packages/Retention.Net.AuditChain) | 0.1.0 | Israel Iyonsi | Optional adapter that records Retention.Net sweep receipts into an AuditChain.N… |
+| 2026-12-09 11:29:59 | [Retention.Net.Hosting](https://www.nuget.org/packages/Retention.Net.Hosting) | 0.1.0 | Israel Iyonsi | Optional hosted scheduler that runs the Retention.Net sweep on a drift-free Per… |
+| 2026-12-09 11:33:24 | [UnionResult](https://www.nuget.org/packages/UnionResult) | 1.0.0 | UnionResult | Package Description |
+| 2026-12-09 11:36:59 | [ArcSharp.Analyzers](https://www.nuget.org/packages/ArcSharp.Analyzers) | 0.1.0-dev | ArcSharp contributors | Roslyn diagnostics for ArcSharp's supported C# subset and possible strong refer… |
+| 2026-12-09 11:37:19 | [Pycom.Observability](https://www.nuget.org/packages/Pycom.Observability) | 1.0.0 | Pycom | Thin OpenTelemetry conventions wrapper for Pycom services: correlation, Serilog… |
+| 2026-12-09 11:38:46 | [Tamp.Observer.Connector.Blazor](https://www.nuget.org/packages/Tamp.Observer.Connector.Blazor) | 0.3.0-alpha | Scott Singleton | tamp-observer connector for Blazor (Interactive Server and WebAssembly): sessio… |
+| 2026-12-09 11:40:34 | [Ellisys.Analysis.Automation](https://www.nuget.org/packages/Ellisys.Analysis.Automation) | 0.2.0 | Ellisys | Idiomatic C# client for the Ellisys analyzer Remote Control automation API. |
+| 2026-12-09 11:52:22 | [Blasphemous1.ModTest.Templates](https://www.nuget.org/packages/Blasphemous1.ModTest.Templates) | 0.1.0 | EltonZhang777 | Standalone dotnet template for a Blasphemous 1 verification Mod. |
+| 2026-12-09 12:04:03 | [gzVideoPlayer](https://www.nuget.org/packages/gzVideoPlayer) | 2.12.353.1 | GizmoSDK team (gizmosdk@saabg… | Native GizmoSDK plugin that plays video and audio files and network streams as… |
+| 2026-12-09 12:06:07 | [17TRACK](https://www.nuget.org/packages/17TRACK) | 2.4.0 | 17TRACK | Official 17TRACK API SDK covering Tracking API v2.4 (3,645+ carriers) and Air C… |
 
 ## Data source
 
