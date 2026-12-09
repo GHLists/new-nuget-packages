@@ -12,20 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 19:20 UTC
+## Latest list — 2026-12-09 20:21 UTC
 
-New packages created between 2026-12-09 18:22 UTC and 2026-12-09 19:20 UTC.
+New packages created between 2026-12-09 19:20 UTC and 2026-12-09 20:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-09T19-20-16-597362Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-09T20-21-35-790497Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-09 18:24:25 | [ContentIntelligence.Umbraco](https://www.nuget.org/packages/ContentIntelligence.Umbraco) | 0.1.0 | Putte Arvfors | Matomo analytics inside the Umbraco backoffice: a site dashboard and an Insight… |
-| 2026-12-09 18:54:33 | [EpicMorg.AtlassianUI.Avalonia](https://www.nuget.org/packages/EpicMorg.AtlassianUI.Avalonia) | 0.1.0 | EpicMorg | Atlassian UI (AUI) style theme for Avalonia: the look of Jira / Confluence / Bi… |
-| 2026-12-09 18:55:30 | [Anarchy.Toolkit.Testing.Automation](https://www.nuget.org/packages/Anarchy.Toolkit.Testing.Automation) | 1.0.0 | Leandro Melão Medeiros | A reusable acceptance run for Anarchy Toolkit presets: bootstraps and scaffolds… |
-| 2026-12-09 18:56:59 | [CheeseSolutions.Theme](https://www.nuget.org/packages/CheeseSolutions.Theme) | 0.8.0 | CheeseSolutions contributors | CheeseSolutions design tokens: the suite's neutral scale, app accents, status,… |
-| 2026-12-09 18:57:07 | [Soenneker.Calendly.Blazor](https://www.nuget.org/packages/Soenneker.Calendly.Blazor) | 11.0.53 | Jake Soenneker | A Blazor interop library for Calendly scheduling widgets |
-| 2026-12-09 19:03:08 | [Bevel.Feeds](https://www.nuget.org/packages/Bevel.Feeds) | 0.13.0 | Khalid Abuhakmeh | RSS 2.0, Atom and JSON Feed 1.1 for Bevel sites (preview). |
+| 2026-12-09 19:31:26 | [IsamsBatchApi.Core.PWSH](https://www.nuget.org/packages/IsamsBatchApi.Core.PWSH) | 0.0.5 | Craig Chamberlain | Package Description |
+| 2026-12-09 19:32:15 | [Meadowlark.Foundation.AppHost.Azure](https://www.nuget.org/packages/Meadowlark.Foundation.AppHost.Azure) | 0.1.0 | Meadowlark Software | What a Meadowlark service's Aspire app host adds when it publishes to Azure Con… |
+| 2026-12-09 19:32:16 | [Meadowlark.Foundation.DataProtection.Azure](https://www.nuget.org/packages/Meadowlark.Foundation.DataProtection.Azure) | 0.1.0 | Meadowlark Software | The AzureKeyVault way of encrypting the data protection keys of Meadowlark.Foun… |
+| 2026-12-09 19:49:48 | [SptIl2CppDoctor.Analyzers](https://www.nuget.org/packages/SptIl2CppDoctor.Analyzers) | 0.1.0-preview | TerribleTurtle | Zero-false-positive read-only Roslyn analyzers (SPTIL001-SPTIL017) and diagnost… |
+| 2026-12-09 19:49:49 | [SptIl2CppDoctor.Cli](https://www.nuget.org/packages/SptIl2CppDoctor.Cli) | 0.1.0-preview | TerribleTurtle | Read-only .NET 10 CLI porting doctor for SPT 4.1 to 5.0 (SPTushonka / EscapeFro… |
 
 ## Data source
 
