@@ -1,0 +1,18 @@
+created_at,package,version,authors,description
+2026-12-09T07:29:50.513Z,CoinLore.CryptoApi,1.0.0,CoinLore,"Free cryptocurrency API for C# and .NET. Live crypto prices, historical OHLCV, market data, technical analysis and forecasts. No API key required."
+2026-12-09T07:33:46.42Z,AwAUI.Canvas2D,0.1.5,AwAUI,Pure-C# HTML5 Canvas 2D / ZRender adapter layer for AwAUI.
+2026-12-09T07:36:23.587Z,ParoIT.BrotliSharpLib,0.4.0,"master131,paro IT GmbH","Brotli decoder (RFC 7932) in managed C# for .NET Framework 4.6.2 and later, which has no built-in Brotli support. Use it to read br-encoded HTTP responses or files in legacy applications. Decompression only. Maintained fork of master131/BrotliSharpLib with fixes for truncated and corrupt input, a m…"
+2026-12-09T07:39:20.803Z,PowerForge.Signing,3.0.203,Przemyslaw Klys,"Code-signing certificate selection, signing scheduling and signed payload evidence shared by the PowerForge packages."
+2026-12-09T07:39:39.407Z,PowerForge.Compiler.Contracts,3.0.203,Przemyslaw Klys,"PowerShell compiler models, configuration, diagnostics and provider package contracts that do not need a PowerShell host."
+2026-12-09T07:41:13.433Z,PowerForge.DotNet,3.0.203,Przemyslaw Klys,".NET publishing for the PowerForge packages: the dotnet publish pipeline, repository releases, NuGet packaging, signing and publishing, WiX/MSI installers, Microsoft Store and winget."
+2026-12-09T07:41:34.253Z,PowerForge.Apple,3.0.203,Przemyslaw Klys,"Apple app release automation for the PowerForge packages: Xcode archives, notarization, App Store Connect, TestFlight, screenshots, device and simulator deployment, and release source trust."
+2026-12-09T07:41:57.013Z,PowerForge.Integrations,3.0.203,Przemyslaw Klys,"GitHub housekeeping, sponsor recognition, repository content and Home Assistant release integrations for the PowerForge packages."
+2026-12-09T07:42:16.303Z,PowerForge.Release,3.0.203,Przemyslaw Klys,"Unified release service, project build and publish workflows, tool releases, release validation and catalog updates for the PowerForge packages."
+2026-12-09T07:47:11.783Z,CoreFrameWebAPI.Abstractions,1.0.0,CoreFrame,CoreFrameWebAPI 契约包：数据访问接口、统一返回模型、分页查询基类、配置契约与枚举。业务项目仅引用本包即可编写服务与单测。
+2026-12-09T07:47:13.697Z,CoreFrameWebAPI.AspNetCore,1.0.0,CoreFrame,CoreFrameWebAPI 宿主装配包：SqlSugar 数据访问实现、JWT 鉴权与权限策略、Swagger 文档、请求上下文与中间件。ASP.NET Core 宿主引用本包完成装配。
+2026-12-09T07:47:16.213Z,CoreFrameWebAPI.Core,1.0.0,CoreFrame,CoreFrameWebAPI 基座包：配置读取、JSON 序列化、文件日志、HTTP 客户端与通用转换工具。不依赖 ASP.NET Core，可用于任何 .NET 8 程序。
+2026-12-09T07:48:08.623Z,RunicArtifex.Translations,0.17.0,RunicArtifex,Runtime contracts for compiled Runic Translations.
+2026-12-09T07:48:10.54Z,RunicArtifex.Translations.Build,0.17.0,RunicArtifex,Deterministic MSBuild integration for RunicArtifex.Translations translation artifacts.
+2026-12-09T07:48:14.553Z,RunicArtifex.Translations.Tooling,0.17.0,RunicArtifex,"MF2 compiler, interchange, and transactional authoring facade for Runic Translations."
+2026-12-09T07:48:17.027Z,RunicArtifex.Translations.Templates,0.17.0,RunicArtifex,.NET project and item templates for Runic Translations.
+2026-12-09T07:48:18.617Z,RunicArtifex.Translations.Tool,0.17.0,RunicArtifex,Deterministic validation and generation tool for Runic Translations.

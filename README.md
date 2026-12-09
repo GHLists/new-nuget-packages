@@ -12,27 +12,31 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 07:19 UTC
+## Latest list — 2026-12-09 08:22 UTC
 
-New packages created between 2026-12-09 06:20 UTC and 2026-12-09 07:19 UTC.
+New packages created between 2026-12-09 07:19 UTC and 2026-12-09 08:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-09T07-19-15-021729Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-09T08-22-17-739263Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-09 06:22:20 | [KclTool](https://www.nuget.org/packages/KclTool) | 0.13.4 | KCL Authors | KCL CLI for .NET — bundles the cross-platform `kcl` (or `kcl.exe` on Windows) e… |
-| 2026-12-09 06:22:23 | [KclTool.runtime.linux-arm64](https://www.nuget.org/packages/KclTool.runtime.linux-arm64) | 0.13.4 | KCL Authors | Native binaries (kcl, libkcl.so) for KclTool on Linux arm64. Consumed via the m… |
-| 2026-12-09 06:22:27 | [KclTool.runtime.linux-x64](https://www.nuget.org/packages/KclTool.runtime.linux-x64) | 0.13.4 | KCL Authors | Native binaries (kcl, libkcl.so) for KclTool on Linux x64. Consumed via the mat… |
-| 2026-12-09 06:22:30 | [KclTool.runtime.osx-arm64](https://www.nuget.org/packages/KclTool.runtime.osx-arm64) | 0.13.4 | KCL Authors | Native binaries (kcl, libkcl.dylib) for KclTool on macOS arm64 (Apple Silicon).… |
-| 2026-12-09 06:22:34 | [KclTool.runtime.osx-x64](https://www.nuget.org/packages/KclTool.runtime.osx-x64) | 0.13.4 | KCL Authors | Native binaries (kcl, libkcl.dylib) for KclTool on macOS x64 (Intel). Consumed… |
-| 2026-12-09 06:22:39 | [KclTool.runtime.win-x64](https://www.nuget.org/packages/KclTool.runtime.win-x64) | 0.13.4 | KCL Authors | Native binaries (kcl.exe, kcl.dll) for KclTool on Windows x64. Consumed via the… |
-| 2026-12-09 06:23:07 | [MioKit.MouseEnhance](https://www.nuget.org/packages/MioKit.MouseEnhance) | 1.0.0 | MioKit.MouseEnhance | {"schema":"miokit.plugin-package","schemaVersion":1,"plugin":{"metadataVersion"… |
-| 2026-12-09 06:23:26 | [Rhinox.PostgreSql](https://www.nuget.org/packages/Rhinox.PostgreSql) | 0.0.42-alpha | Rodrigo Vidal | PostgreSQL provider and source generator for Rhinox. |
-| 2026-12-09 06:27:37 | [Kdbndp_V9_Txts](https://www.nuget.org/packages/Kdbndp_V9_Txts) | 8.0.3.1209 | KingbaseES | 中电科金仓.net驱动，兼容pg、oracle、mysql、sqlserver，请根据.net版本选择驱动，8.0对应net8.0 |
-| 2026-12-09 06:37:33 | [Tralys.Audio](https://www.nuget.org/packages/Tralys.Audio) | 0.1.0 | Tralys.Audio contributors | A managed audio mixer with WAV and MP3 decoders: voices with fades, looping and… |
-| 2026-12-09 06:42:13 | [StringMethodsLibrary](https://www.nuget.org/packages/StringMethodsLibrary) | 1.0.0 | Mitesh | Strings methods will verify all strings |
-| 2026-12-09 06:42:51 | [RapidRepo.Testing](https://www.nuget.org/packages/RapidRepo.Testing) | 10.1.0 | Tibor Horváth | An in-memory RapidRepo provider for unit tests: the same audit, soft-delete, op… |
-| 2026-12-09 07:00:51 | [calculatormethodsLibrary](https://www.nuget.org/packages/calculatormethodsLibrary) | 1.0.0 | Mitesh | use method for calculation |
+| 2026-12-09 07:29:50 | [CoinLore.CryptoApi](https://www.nuget.org/packages/CoinLore.CryptoApi) | 1.0.0 | CoinLore | Free cryptocurrency API for C# and .NET. Live crypto prices, historical OHLCV,… |
+| 2026-12-09 07:33:46 | [AwAUI.Canvas2D](https://www.nuget.org/packages/AwAUI.Canvas2D) | 0.1.5 | AwAUI | Pure-C# HTML5 Canvas 2D / ZRender adapter layer for AwAUI. |
+| 2026-12-09 07:36:23 | [ParoIT.BrotliSharpLib](https://www.nuget.org/packages/ParoIT.BrotliSharpLib) | 0.4.0 | master131,paro IT GmbH | Brotli decoder (RFC 7932) in managed C# for .NET Framework 4.6.2 and later, whi… |
+| 2026-12-09 07:39:20 | [PowerForge.Signing](https://www.nuget.org/packages/PowerForge.Signing) | 3.0.203 | Przemyslaw Klys | Code-signing certificate selection, signing scheduling and signed payload evide… |
+| 2026-12-09 07:39:39 | [PowerForge.Compiler.Contracts](https://www.nuget.org/packages/PowerForge.Compiler.Contracts) | 3.0.203 | Przemyslaw Klys | PowerShell compiler models, configuration, diagnostics and provider package con… |
+| 2026-12-09 07:41:13 | [PowerForge.DotNet](https://www.nuget.org/packages/PowerForge.DotNet) | 3.0.203 | Przemyslaw Klys | .NET publishing for the PowerForge packages: the dotnet publish pipeline, repos… |
+| 2026-12-09 07:41:34 | [PowerForge.Apple](https://www.nuget.org/packages/PowerForge.Apple) | 3.0.203 | Przemyslaw Klys | Apple app release automation for the PowerForge packages: Xcode archives, notar… |
+| 2026-12-09 07:41:57 | [PowerForge.Integrations](https://www.nuget.org/packages/PowerForge.Integrations) | 3.0.203 | Przemyslaw Klys | GitHub housekeeping, sponsor recognition, repository content and Home Assistant… |
+| 2026-12-09 07:42:16 | [PowerForge.Release](https://www.nuget.org/packages/PowerForge.Release) | 3.0.203 | Przemyslaw Klys | Unified release service, project build and publish workflows, tool releases, re… |
+| 2026-12-09 07:47:11 | [CoreFrameWebAPI.Abstractions](https://www.nuget.org/packages/CoreFrameWebAPI.Abstractions) | 1.0.0 | CoreFrame | CoreFrameWebAPI 契约包：数据访问接口、统一返回模型、分页查询基类、配置契约与枚举。业务项目仅引用本包即可编写服务与单测。 |
+| 2026-12-09 07:47:13 | [CoreFrameWebAPI.AspNetCore](https://www.nuget.org/packages/CoreFrameWebAPI.AspNetCore) | 1.0.0 | CoreFrame | CoreFrameWebAPI 宿主装配包：SqlSugar 数据访问实现、JWT 鉴权与权限策略、Swagger 文档、请求上下文与中间件。ASP.NET… |
+| 2026-12-09 07:47:16 | [CoreFrameWebAPI.Core](https://www.nuget.org/packages/CoreFrameWebAPI.Core) | 1.0.0 | CoreFrame | CoreFrameWebAPI 基座包：配置读取、JSON 序列化、文件日志、HTTP 客户端与通用转换工具。不依赖 ASP.NET Core，可用于任何 .… |
+| 2026-12-09 07:48:08 | [RunicArtifex.Translations](https://www.nuget.org/packages/RunicArtifex.Translations) | 0.17.0 | RunicArtifex | Runtime contracts for compiled Runic Translations. |
+| 2026-12-09 07:48:10 | [RunicArtifex.Translations.Build](https://www.nuget.org/packages/RunicArtifex.Translations.Build) | 0.17.0 | RunicArtifex | Deterministic MSBuild integration for RunicArtifex.Translations translation art… |
+| 2026-12-09 07:48:14 | [RunicArtifex.Translations.Tooling](https://www.nuget.org/packages/RunicArtifex.Translations.Tooling) | 0.17.0 | RunicArtifex | MF2 compiler, interchange, and transactional authoring facade for Runic Transla… |
+| 2026-12-09 07:48:17 | [RunicArtifex.Translations.Templates](https://www.nuget.org/packages/RunicArtifex.Translations.Templates) | 0.17.0 | RunicArtifex | .NET project and item templates for Runic Translations. |
+| 2026-12-09 07:48:18 | [RunicArtifex.Translations.Tool](https://www.nuget.org/packages/RunicArtifex.Translations.Tool) | 0.17.0 | RunicArtifex | Deterministic validation and generation tool for Runic Translations. |
 
 ## Data source
 
