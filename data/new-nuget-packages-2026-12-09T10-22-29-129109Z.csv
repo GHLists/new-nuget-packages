@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2026-12-09T09:37:37.38Z,Beehexa.Wp2cf,0.1.0,Beehexa Corp,"wp2cf (C# edition): migrate a public WordPress site to static HTML on Cloudflare Workers, keeping every URL."
+2026-12-09T09:39:44.877Z,Kable.Security,3.0.2,Johnny,"Standard security guards (path/hash launch guard, single-flight concurrency guard, and token auth validator) for Kable."
+2026-12-09T09:44:53.993Z,Spire.Office.EdgeAI.Linux-x64,11.12.0,daisyrose,"Spire.Office.EdgeAI runtime payload for Linux x64. Managed assemblies plus the self-contained local AI ServerWorker (Server and OcrHost); on build the payload is copied to the project output as ServerWorker/linux-x64/... with office.settings.json beside ServerWorker, and the two apphosts are chmod…"
+2026-12-09T09:46:55.333Z,Supabase.Typegen,8.17.0,Supabase,Official Supabase .NET tool that generates typed Supabase.Postgrest models from the database schema that `supabase gen types` describes.
+2026-12-09T09:48:05.49Z,DataAnalysisLibrary.Connectors.InMemory,1.4.0,Jacky Su,"In-memory connector for DataAnalysisLibrary: query typed rows held by the application (an uploaded CSV, a cached result) with the same requests as a database."
+2026-12-09T09:48:07.34Z,DataAnalysisLibrary.Federation,1.4.0,Jacky Su,"Cross-source (federated) summarize for DataAnalysisLibrary: a many-to-one lookup join between two tables on different sources, with hard row limits."
+2026-12-09T09:51:26.337Z,Consentify.Umbraco,1.0.0,Consentify,"Adds the Consentify cookie consent banner to an Umbraco site. Add your public token to appsettings.json and the banner script is printed first in the head of every page, so analytics and marketing tags wait for consent."
+2026-12-09T09:52:06.72Z,BasaltBE.Tracy,1.0.1,BasaltBE,Package Description
+2026-12-09T09:52:07.58Z,BasaltBE.Network,1.0.1,BasaltBE,Package Description
+2026-12-09T10:13:02.983Z,Fakturozrout.Client,0.40.1,MedielSoft,".NET klient veřejného API Fakturožroutu: vygenerované metody z veřejného kontraktu a tenká vrstva pro přihlášení, Idempotency-Key, opakování a chyby."
