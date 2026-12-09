@@ -12,29 +12,35 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 22:20 UTC
+## Latest list — 2026-12-09 23:18 UTC
 
-New packages created between 2026-12-09 21:19 UTC and 2026-12-09 22:20 UTC.
+New packages created between 2026-12-09 22:20 UTC and 2026-12-09 23:18 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-09T22-20-34-211875Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-09T23-18-58-063454Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-09 21:23:32 | [Occcy.Games.Math](https://www.nuget.org/packages/Occcy.Games.Math) | 1.0.0 | Björn Albowitz | Math Functions |
-| 2026-12-09 21:26:08 | [IronHive.Host.Turns](https://www.nuget.org/packages/IronHive.Host.Turns) | 0.89.0 | iyulab | IronHive Host Turns - runs an agent loop's turns as IronHive.Host.Protocol even… |
-| 2026-12-09 21:29:39 | [Leviasan.SecurityHeaders.Reporting](https://www.nuget.org/packages/Leviasan.SecurityHeaders.Reporting) | 1.0.0 | Oleksandr Rogozin | Reporting API (https://www.w3.org/TR/reporting-1/) support for ASP.NET Core: em… |
-| 2026-12-09 21:30:51 | [PaymentProviders.Api.Paddle](https://www.nuget.org/packages/PaymentProviders.Api.Paddle) | 1.0.0 | Roman Lytvyn | .NET client for the Paddle Billing API |
-| 2026-12-09 21:36:49 | [Umbraco.Community.Merchello.Testing](https://www.nuget.org/packages/Umbraco.Community.Merchello.Testing) | 3.5.0 | Lee Messenger | Fluent test builders (StoreBuilder, CustomerBuilder, ProductBuilder, BasketBuil… |
-| 2026-12-09 21:36:53 | [Umbraco.Community.Merchello.Automate](https://www.nuget.org/packages/Umbraco.Community.Merchello.Automate) | 3.5.0 | Lee Messenger | Native Umbraco Automate integration for Merchello ecommerce on Umbraco v17+. Pr… |
-| 2026-12-09 21:36:55 | [Umbraco.Community.Merchello.uSync](https://www.nuget.org/packages/Umbraco.Community.Merchello.uSync) | 3.5.0 | Lee Messenger | uSync companion package for Merchello ecommerce on Umbraco v17+. Synchronizes d… |
-| 2026-12-09 21:36:56 | [Umbraco.Community.Merchello.Deploy](https://www.nuget.org/packages/Umbraco.Community.Merchello.Deploy) | 3.5.0 | Lee Messenger | Programmatic UDI artifact connector for Merchello ecommerce on Umbraco v17+. Re… |
-| 2026-12-09 21:45:10 | [SharpRTP](https://www.nuget.org/packages/SharpRTP) | 0.9.0 | Lukas Volf | RTP payload formats, of no transport: the packets of an encoded frame, and the… |
-| 2026-12-09 21:47:47 | [MetaMask.Blazor.Core](https://www.nuget.org/packages/MetaMask.Blazor.Core) | 1.13.0 | Michiel Post | Lightweight MetaMask Blazor Extension without Nethereum or Newtonsoft.Json depe… |
-| 2026-12-09 21:48:36 | [Fisher.Aspire.Hosting](https://www.nuget.org/packages/Fisher.Aspire.Hosting) | 2.0.0 | Jeremy D. Miller | .NET Aspire AppHost hosting helper for Fisher SQLite stores |
-| 2026-12-09 21:59:02 | [GMap.NET.Utils](https://www.nuget.org/packages/GMap.NET.Utils) | 2.2.4 | Jurgen De Leon Rodriguez | GMap.NET is an open-source .NET mapping library for Windows Forms, WPF, Avaloni… |
-| 2026-12-09 22:01:32 | [Supertext.OrchardCore.Translation](https://www.nuget.org/packages/Supertext.OrchardCore.Translation) | 1.2.0 | Supertext AG | Translate Orchard Core content items into other cultures with Supertext AI tran… |
-| 2026-12-09 22:01:40 | [Supertext.Umbraco.Translation](https://www.nuget.org/packages/Supertext.Umbraco.Translation) | 1.2.0 | Supertext AG | Translate Umbraco documents into other languages with Supertext AI, from a "Tra… |
-| 2026-12-09 22:04:42 | [Pulumi.Anthropic](https://www.nuget.org/packages/Pulumi.Anthropic) | 0.1.0 | Pulumi | A Pulumi package for managing the Anthropic platform: Claude Managed Agents, sk… |
+| 2026-12-09 22:28:22 | [ScuroGuardiano.LibC](https://www.nuget.org/packages/ScuroGuardiano.LibC) | 0.1.0 | ScuroGuardiano,Tom Deseyn | Raw bindings to Linux and glibc APIs (syscalls, constants and structs up to Lin… |
+| 2026-12-09 22:29:12 | [WorkOS.WorkloadIdentity.Aws](https://www.nuget.org/packages/WorkOS.WorkloadIdentity.Aws) | 0.1.0 | WorkOS | AWS STS identity token provider for workload identity federation with WorkOS.ne… |
+| 2026-12-09 22:36:12 | [WorkOS.WorkloadIdentity.Gcp](https://www.nuget.org/packages/WorkOS.WorkloadIdentity.Gcp) | 0.1.0 | WorkOS | Google Cloud metadata server identity token provider for workload identity fede… |
+| 2026-12-09 22:37:12 | [WorkOS.WorkloadIdentity.GitHubActions](https://www.nuget.org/packages/WorkOS.WorkloadIdentity.GitHubActions) | 0.1.0 | WorkOS | GitHub Actions identity token provider for workload identity federation with Wo… |
+| 2026-12-09 22:37:47 | [Cortad](https://www.nuget.org/packages/Cortad) | 1.0.0 | Cortad | Sends each turn of an app's AI to Cortad Deming. |
+| 2026-12-09 22:38:35 | [Xanadu.Audio.Miniaudio.Bindings](https://www.nuget.org/packages/Xanadu.Audio.Miniaudio.Bindings) | 0.11.25.1 | Marius Keuck | C# bindings for miniaudio 0.11.25 on Windows, Linux, macOS, Android and iOS, wi… |
+| 2026-12-09 22:45:06 | [Majorsilence.Sql2Postgre.Translation](https://www.nuget.org/packages/Majorsilence.Sql2Postgre.Translation) | 0.1.0 | Peter Gill | Translates SQL Server schema and T-SQL code to PostgreSQL. Part of Majorsilence… |
+| 2026-12-09 22:45:07 | [Majorsilence.Sql2Postgre.Compat](https://www.nuget.org/packages/Majorsilence.Sql2Postgre.Compat) | 0.1.0 | Peter Gill | Optional mssql_compat helper functions, in plain SQL and PL/pgSQL, for T-SQL bu… |
+| 2026-12-09 22:45:10 | [Majorsilence.Sql2Postgre.Cli](https://www.nuget.org/packages/Majorsilence.Sql2Postgre.Cli) | 0.1.0 | Peter Gill | sql2pg: assess, convert and migrate a SQL Server database (schema, data and T-S… |
+| 2026-12-09 22:45:10 | [Majorsilence.Sql2Postgre.Data](https://www.nuget.org/packages/Majorsilence.Sql2Postgre.Data) | 0.1.0 | Peter Gill | Copies and verifies table data from SQL Server to PostgreSQL with binary COPY.… |
+| 2026-12-09 22:45:11 | [Majorsilence.Sql2Postgre.CodeConversion](https://www.nuget.org/packages/Majorsilence.Sql2Postgre.CodeConversion) | 0.1.0 | Peter Gill | Converts C# and VB.NET application code from SQL Server (ADO.NET, Dapper, Dappe… |
+| 2026-12-09 22:45:12 | [Majorsilence.Sql2Postgre.Postgres](https://www.nuget.org/packages/Majorsilence.Sql2Postgre.Postgres) | 0.1.0 | Peter Gill | Writes, orders and applies PostgreSQL scripts produced by the translator. Part… |
+| 2026-12-09 22:45:13 | [Majorsilence.Sql2Postgre.SqlServer](https://www.nuget.org/packages/Majorsilence.Sql2Postgre.SqlServer) | 0.1.0 | Peter Gill | Reads a SQL Server database's schema and code from its catalog or from T-SQL sc… |
+| 2026-12-09 22:45:14 | [Majorsilence.Sql2Postgre.Model](https://www.nuget.org/packages/Majorsilence.Sql2Postgre.Model) | 0.1.0 | Peter Gill | Neutral model of a SQL Server database, conversion diagnostics and options. Par… |
+| 2026-12-09 22:54:30 | [ioxide.redis.stackexchange](https://www.nuget.org/packages/ioxide.redis.stackexchange) | 0.37.764 | MDA2AV | Experimental: StackExchange.Redis over the ioxide io_uring runtime. A Tunnel wh… |
+| 2026-12-09 23:10:06 | [Platform.Maui.Impeller.Android](https://www.nuget.org/packages/Platform.Maui.Impeller.Android) | 0.1.0-beta | aritchie,redth | The Android host for Platform.Maui.Impeller: each MAUI window is one Activity w… |
+| 2026-12-09 23:10:11 | [Platform.Maui.Impeller.Native.Android](https://www.nuget.org/packages/Platform.Maui.Impeller.Native.Android) | 0.1.0-beta | aritchie,redth | Flutter's Impeller (libimpeller.so for arm64-v8a, x86_64 and armeabi-v7a, OpenG… |
+| 2026-12-09 23:10:11 | [Platform.Maui.Impeller.MacOS.Essentials](https://www.nuget.org/packages/Platform.Maui.Impeller.MacOS.Essentials) | 0.1.0-beta | aritchie,redth | MAUI Essentials for Platform.Maui.Impeller.MacOS, the Impeller-drawn AppKit hos… |
+| 2026-12-09 23:10:12 | [Platform.Maui.Impeller.MacOS](https://www.nuget.org/packages/Platform.Maui.Impeller.MacOS) | 0.1.0-beta | aritchie,redth | The macOS (AppKit) host for Platform.Maui.Impeller: each MAUI window is one NSW… |
+| 2026-12-09 23:10:13 | [Platform.Maui.Impeller.Web](https://www.nuget.org/packages/Platform.Maui.Impeller.Web) | 0.1.0-beta | aritchie,redth | The browser host for Platform.Maui.Impeller: a MAUI app on WebAssembly drawn by… |
+| 2026-12-09 23:10:14 | [Platform.Maui.Impeller.Native.iOS](https://www.nuget.org/packages/Platform.Maui.Impeller.Native.iOS) | 0.1.0-beta | aritchie,redth | Flutter's Impeller (impeller.framework for devices and simulators) for Platform… |
 
 ## Data source
 
