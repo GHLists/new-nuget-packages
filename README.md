@@ -12,19 +12,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 20:21 UTC
+## Latest list — 2026-12-09 21:19 UTC
 
-New packages created between 2026-12-09 19:20 UTC and 2026-12-09 20:21 UTC.
+New packages created between 2026-12-09 20:21 UTC and 2026-12-09 21:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-09T20-21-35-790497Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-09T21-19-27-067512Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-09 19:31:26 | [IsamsBatchApi.Core.PWSH](https://www.nuget.org/packages/IsamsBatchApi.Core.PWSH) | 0.0.5 | Craig Chamberlain | Package Description |
-| 2026-12-09 19:32:15 | [Meadowlark.Foundation.AppHost.Azure](https://www.nuget.org/packages/Meadowlark.Foundation.AppHost.Azure) | 0.1.0 | Meadowlark Software | What a Meadowlark service's Aspire app host adds when it publishes to Azure Con… |
-| 2026-12-09 19:32:16 | [Meadowlark.Foundation.DataProtection.Azure](https://www.nuget.org/packages/Meadowlark.Foundation.DataProtection.Azure) | 0.1.0 | Meadowlark Software | The AzureKeyVault way of encrypting the data protection keys of Meadowlark.Foun… |
-| 2026-12-09 19:49:48 | [SptIl2CppDoctor.Analyzers](https://www.nuget.org/packages/SptIl2CppDoctor.Analyzers) | 0.1.0-preview | TerribleTurtle | Zero-false-positive read-only Roslyn analyzers (SPTIL001-SPTIL017) and diagnost… |
-| 2026-12-09 19:49:49 | [SptIl2CppDoctor.Cli](https://www.nuget.org/packages/SptIl2CppDoctor.Cli) | 0.1.0-preview | TerribleTurtle | Read-only .NET 10 CLI porting doctor for SPT 4.1 to 5.0 (SPTushonka / EscapeFro… |
+| 2026-12-09 20:27:57 | [HttpClient.API.Extensions](https://www.nuget.org/packages/HttpClient.API.Extensions) | 2.0.1 | Pablo Martinez | Configures an HttpClient from IConfiguration: base URL, timeout and a Polly v8… |
+| 2026-12-09 20:31:34 | [NetAgents.Mcp](https://www.nuget.org/packages/NetAgents.Mcp) | 0.4.0 | Alexander Nachtmann | Runtime for NetAgents.Mcp source generator: MCP transport, DI extensions, hosti… |
+| 2026-12-09 20:31:35 | [NetAgents.Mcp.Abstractions](https://www.nuget.org/packages/NetAgents.Mcp.Abstractions) | 0.4.0 | Alexander Nachtmann | Marker attributes for NetAgents.Mcp source generator: [McpServer] and [Tool]. |
+| 2026-12-09 20:31:37 | [NetAgents.Mcp.Generator](https://www.nuget.org/packages/NetAgents.Mcp.Generator) | 0.4.0 | Alexander Nachtmann | Source generator that transforms [Tool]-annotated methods into MCP-callable too… |
+| 2026-12-09 20:44:05 | [PigmentApp.Api](https://www.nuget.org/packages/PigmentApp.Api) | 1.0.0 | Adam Fisher | A strongly-typed .NET client for the Pigment External API (imports, exports, da… |
+| 2026-12-09 20:45:02 | [Smaoin.Shared.BusinessVerification](https://www.nuget.org/packages/Smaoin.Shared.BusinessVerification) | 1.3.1 | Smaoin Ltd | UK business identity verification (Companies House company lookup + HMRC VAT nu… |
+| 2026-12-09 20:45:05 | [Smaoin.Shared.Email](https://www.nuget.org/packages/Smaoin.Shared.Email) | 1.3.1 | Smaoin Ltd | SMTP email sending with MailKit and Handlebars template rendering for Smaoin si… |
+| 2026-12-09 20:45:06 | [Smaoin.Shared.Encryption](https://www.nuget.org/packages/Smaoin.Shared.Encryption) | 1.3.1 | Smaoin Ltd | AES-256 encryption service for Smaoin sites. |
+| 2026-12-09 20:45:09 | [Smaoin.Shared.Passkeys](https://www.nuget.org/packages/Smaoin.Shared.Passkeys) | 1.3.1 | Smaoin Ltd | Passkey (WebAuthn) sign-in for Smaoin sites over ASP.NET Core Identity: user ve… |
 
 ## Data source
 

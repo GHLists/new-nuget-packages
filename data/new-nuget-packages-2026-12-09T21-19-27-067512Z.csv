@@ -1,0 +1,10 @@
+created_at,package,version,authors,description
+2026-12-09T20:27:57.557Z,HttpClient.API.Extensions,2.0.1,Pablo Martinez,"Configures an HttpClient from IConfiguration: base URL, timeout and a Polly v8 resilience pipeline (retry with Retry-After, circuit breaker, concurrency limiter, per-try timeout), with optional System.Diagnostics.Metrics events."
+2026-12-09T20:31:34.27Z,NetAgents.Mcp,0.4.0,Alexander Nachtmann,"Runtime for NetAgents.Mcp source generator: MCP transport, DI extensions, hosting."
+2026-12-09T20:31:35.743Z,NetAgents.Mcp.Abstractions,0.4.0,Alexander Nachtmann,Marker attributes for NetAgents.Mcp source generator: [McpServer] and [Tool].
+2026-12-09T20:31:37.3Z,NetAgents.Mcp.Generator,0.4.0,Alexander Nachtmann,Source generator that transforms [Tool]-annotated methods into MCP-callable tools with OTel instrumentation.
+2026-12-09T20:44:05.94Z,PigmentApp.Api,1.0.0,Adam Fisher,"A strongly-typed .NET client for the Pigment External API (imports, exports, data flows, files and metadata), with dependency injection helpers."
+2026-12-09T20:45:02.367Z,Smaoin.Shared.BusinessVerification,1.3.1,Smaoin Ltd,UK business identity verification (Companies House company lookup + HMRC VAT number check) for Smaoin sites.
+2026-12-09T20:45:05.62Z,Smaoin.Shared.Email,1.3.1,Smaoin Ltd,SMTP email sending with MailKit and Handlebars template rendering for Smaoin sites.
+2026-12-09T20:45:06.927Z,Smaoin.Shared.Encryption,1.3.1,Smaoin Ltd,AES-256 encryption service for Smaoin sites.
+2026-12-09T20:45:09.29Z,Smaoin.Shared.Passkeys,1.3.1,Smaoin Ltd,"Passkey (WebAuthn) sign-in for Smaoin sites over ASP.NET Core Identity: user verification required, origins checked against a list, and a passkey sign-in counted as the multi-factor proof the admin policy asks for (SEC-003)."
