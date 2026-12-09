@@ -1,0 +1,4 @@
+created_at,package,version,authors,description
+2026-12-09T17:22:53.667Z,Kernelward,0.1.0,jay-tank,"Static analyzer that flags .NET Semantic Kernel / Azure OpenAI chat-completion call sites with no explicit token limit, no execution settings, or no cancellation token -- a call that can run unbounded in cost or time."
+2026-12-09T17:40:18.233Z,Varify,0.1.0,Varify Software GmbH,"Server-side A/B testing with Varify: loads a team's experiments, assigns visitors locally and keeps their assignments sticky. Framework-agnostic; ASP.NET Core apps use Varify.AspNetCore."
+2026-12-09T17:40:18.91Z,Varify.AspNetCore,0.1.0,Varify Software GmbH,Server-side A/B testing with Varify for ASP.NET Core.
