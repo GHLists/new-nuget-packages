@@ -1,0 +1,15 @@
+created_at,package,version,authors,description
+2026-12-10T09:20:13.23Z,EasyBuild.ShipIt.any,4.0.0,Maxime Mangel,Package Description
+2026-12-10T09:20:14.07Z,EasyBuild.ShipIt.win-arm64,4.0.0,Maxime Mangel,Package Description
+2026-12-10T09:20:20.973Z,EasyBuild.ShipIt.linux-arm64,4.0.0,Maxime Mangel,Package Description
+2026-12-10T09:20:23.38Z,EasyBuild.ShipIt.win-x64,4.0.0,Maxime Mangel,Package Description
+2026-12-10T09:20:24.217Z,EasyBuild.ShipIt.osx-arm64,4.0.0,Maxime Mangel,Package Description
+2026-12-10T09:20:25.717Z,EasyBuild.ShipIt.linux-x64,4.0.0,Maxime Mangel,Package Description
+2026-12-10T09:20:26.9Z,EasyBuild.ShipIt.osx-x64,4.0.0,Maxime Mangel,Package Description
+2026-12-10T09:21:02.817Z,Yggdrasil.Crypto,0.3.0-alpha,KotBehamot,"Cryptographic primitives for MLS and PQ messaging: DHKEM(P-256), ML-KEM-768, hybrid MLKEM768-P256, HKDF, AEAD (native .NET with BouncyCastle fallback)"
+2026-12-10T09:21:03.573Z,Yggdrasil.Abstractions,0.3.0-alpha,KotBehamot,"Shared interfaces for group encryption (MLS RFC 9420, Sender Keys) — IGroupCryptoSession, factory, state store and DTOs"
+2026-12-10T09:21:04.293Z,Yggdrasil.Abstractions.Testing,0.3.0-alpha,KotBehamot,"NUnit contract tests for IGroupCryptoSession implementations (MLS, Sender Keys)"
+2026-12-10T09:21:04.923Z,Yggdrasil.Mls,0.3.0-alpha,KotBehamot,"MLS (RFC 9420) group encryption library for .NET — TreeKEM, epoch-based forward secrecy, Post-Compromise Security"
+2026-12-10T09:46:10.14Z,Odin.AspNetCore.Antiforgery.Client,0.9.148,Mark Derman,Provides a redirect-safe HTTP client for obtaining and sending ASP.NET Core antiforgery tokens.
+2026-12-10T09:46:10.933Z,Odin.AspNetCore.Antiforgery.Server,0.9.148,Mark Derman,Issues and validates ASP.NET Core antiforgery tokens for selected application endpoints.
+2026-12-10T09:59:57.023Z,TF.Coroutine,1.0.0,TianFan,Coroutine library for C#
