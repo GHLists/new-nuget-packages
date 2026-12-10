@@ -1,0 +1,18 @@
+created_at,package,version,authors,description
+2026-12-10T21:21:50.357Z,HPD-Agent.Providers.Audio.SmartTurn,0.9.8,"HPD-Research,Einstein Essibu","Pipecat Smart Turn v3 as an HPD agent's end-of-turn provider, over HPD-Audio.TurnDetection.SmartTurn (model shipped)."
+2026-12-10T21:22:09.77Z,HPD-Agent.Voice,0.9.8,"HPD-Research,Einstein Essibu","Phone and browser calls to agents on the HPD agent runtime: one channel per caller, call hooks, and the call's speech pipeline."
+2026-12-10T21:22:10.707Z,HPD-Agent.Voice.AspNetCore,0.9.8,"HPD-Research,Einstein Essibu","ASP.NET Core hosting for calls to a hosted HPD agent runtime: the call host, its routes, and their endpoints."
+2026-12-10T21:22:11.597Z,HPD-Agent.Workflows,0.9.8,"HPD-Research,Einstein Essibu","Agent workflows on the HPD agent runtime, built on HPD-Graph."
+2026-12-10T21:22:12.497Z,HPD-Agent.Workflows.AspNetCore,0.9.8,"HPD-Research,Einstein Essibu",ASP.NET Core routes for the workflows of a hosted HPD agent runtime.
+2026-12-10T21:22:13.27Z,HPD-Agent.Workflows.HpdBase,0.9.8,"HPD-Research,Einstein Essibu",HPD Base-backed workflow store and queue.
+2026-12-10T21:30:24.303Z,Logibooks.Wb.FreightForwardApi,0.3.0,Maxim Samsonov,Wildberries Freight Forward API client for Logibooks.
+2026-12-10T21:31:17.823Z,Alm4Dataverse.XrmToolBox,1.5.2,Rob Wood and ALM4Dataverse project contributors,Set up ALM4Dataverse or open its project dashboard inside XrmToolBox. The tool reuses the same React launcher and verified ALM4Dataverse setup worker as the Power Platform ToolBox companion.
+2026-12-10T21:34:38.99Z,Facturas.Net.Cli,0.0.1,German Udaeta,Unofficial .NET SDK for ARCA electronic invoicing. Not affiliated with or endorsed by ARCA.
+2026-12-10T21:34:39.183Z,Facturas.Net,0.0.1,German Udaeta,Unofficial .NET SDK for ARCA electronic invoicing. Not affiliated with or endorsed by ARCA.
+2026-12-10T21:34:39.373Z,Facturas.Net.Extensions.DependencyInjection,0.0.1,German Udaeta,Unofficial .NET SDK for ARCA electronic invoicing. Not affiliated with or endorsed by ARCA.
+2026-12-10T21:44:11.347Z,Arc56.Generated.ayushmhatre14.fake-product-detectation,1.0.1.2026121021,ayushmhatre14,Generated ARC-56 Algorand smart-contract clients for ayushmhatre14/fake-product-detectation.
+2026-12-10T21:56:19.713Z,DICodeGenerator.Library,1.0.1,Spinoza,Incremental source generator for DI service registrations.
+2026-12-10T21:59:52.813Z,DICodeGenerator.Abstracts,1.0.1,Spinoza,Attributes and lifecycle enums for DICodeGenerator.
+2026-12-10T22:03:16.49Z,Cronitor.Sdk.Serilog,2.1.0,Cronitor,Official Cronitor Serilog sink: captures Serilog errors as Cronitor events and records log entries as scope breadcrumbs.
+2026-12-10T22:07:28.243Z,UE3VM,1.0.1,Viktor Legodzinski,"Hooking, bytecode editing, decompilation and reflection for the Unreal Engine 3 UnrealScript VM of a running x64 game: function-level script hooks, structured bytecode patches with offset fixups, mid-function managed callbacks, object/property lookup and engine-version detection."
+2026-12-10T22:07:30.44Z,UE3VM.Cli,1.0.1,Viktor Legodzinski,"ue3vm-cli: decompile, diff, search and export a captured UnrealScript corpus, and identify a UE3 game's engine build."
