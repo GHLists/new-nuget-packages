@@ -1,0 +1,18 @@
+created_at,package,version,authors,description
+2026-12-10T14:25:03.837Z,Ekom.AI.U18,1.1.0,Vettvangur,Read-only Ekom order tools for Umbraco AI on Umbraco 18.
+2026-12-10T14:25:25.83Z,Ekom.AI.U19,1.1.0,Vettvangur,Read-only Ekom order tools for Umbraco AI on Umbraco 19.
+2026-12-10T14:44:33.91Z,MessageX.Core,0.1.0,Przemyslaw Klys,"Provider-neutral messaging contracts, delivery results, capabilities, and errors."
+2026-12-10T14:44:35.657Z,MessageX.Discord,0.1.0,Przemyslaw Klys,"Discord webhook, bot REST, embed, attachment, and interaction-signature support for MessageX."
+2026-12-10T14:44:37.18Z,MessageX.Hosting,0.1.0,Przemyslaw Klys,Host-neutral inbound event routing and handler contracts for MessageX.
+2026-12-10T14:44:38.817Z,MessageX.Discord.Hosting,0.1.0,Przemyslaw Klys,Verified Discord interaction and durable hosting adapters for MessageX.
+2026-12-10T14:44:40.4Z,MessageX.Hosting.AspNetCore,0.1.0,Przemyslaw Klys,Provider-neutral bounded ingress and dispatch hosting for MessageX ASP.NET Core services.
+2026-12-10T14:44:41.88Z,MessageX.Discord.Hosting.AspNetCore,0.1.0,Przemyslaw Klys,Thin verified Discord interaction endpoint adapter for MessageX ASP.NET Core hosts.
+2026-12-10T14:44:43.48Z,MessageX.Persistence.DbaClientX,0.1.0,Przemyslaw Klys,DbaClientX-backed durable inbox and transactional outbox for MessageX.
+2026-12-10T14:44:45.16Z,MessageX.Slack,0.1.0,Przemyslaw Klys,"Slack incoming-webhook, Web API, and Block Kit messaging for MessageX."
+2026-12-10T14:44:46.727Z,MessageX.Slack.Hosting,0.1.0,Przemyslaw Klys,"Verified Slack Events API, interaction, and durable hosting adapters for MessageX."
+2026-12-10T14:44:48.127Z,MessageX.Slack.Hosting.AspNetCore,0.1.0,Przemyslaw Klys,Thin verified Slack HTTP endpoint adapter for MessageX ASP.NET Core hosts.
+2026-12-10T14:44:49.64Z,MessageX.Teams,0.1.0,Przemyslaw Klys,Microsoft Teams message composition and delivery for MessageX.
+2026-12-10T14:44:51.357Z,MessageX.Teams.Hosting.AspNetCore,0.1.0,Przemyslaw Klys,Thin Microsoft Teams SDK hosting adapter for MessageX.
+2026-12-10T14:48:13.62Z,ContentIntelligence.Optimizely,0.3.0,Putte Arvfors,"Matomo analytics inside Optimizely CMS 13: a site dashboard and an Insights gadget for the page being edited, with views, visitors, traffic sources, goals, events, site search, page flow, devices and pages that need attention. Aggregated data only; the Matomo token stays on the server."
+2026-12-10T14:58:26.693Z,Growcreate.Guides,0.0.0-alpha,James Dimmer,Guides for Umbraco to assist content editors
+2026-12-10T14:59:37.967Z,CleanupMonsterX,0.1.3,CleanupMonsterX,CleanupMonsterX policy and planning engine.

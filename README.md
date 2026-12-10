@@ -12,45 +12,31 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 14:19 UTC
+## Latest list — 2026-12-10 15:19 UTC
 
-New packages created between 2026-12-10 13:19 UTC and 2026-12-10 14:19 UTC.
+New packages created between 2026-12-10 14:19 UTC and 2026-12-10 15:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-10T14-19-20-516142Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-10T15-19-24-942107Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-10 13:21:32 | [TcHmiCodeScanner](https://www.nuget.org/packages/TcHmiCodeScanner) | 1.0.0 | Abdullah Omar | TwinCAT HMI control: mobile-first scanner for QR codes, Data Matrix codes and b… |
-| 2026-12-10 13:28:26 | [WoD.Sdk.Beta.Be.Identity.Module](https://www.nuget.org/packages/WoD.Sdk.Beta.Be.Identity.Module) | 11.0.5-beta | WoD | Identity Form 1: user accounts and their slices, OTP over email, SMS, Telegram… |
-| 2026-12-10 13:28:27 | [WoD.Sdk.Beta.Be.Identity.Auth](https://www.nuget.org/packages/WoD.Sdk.Beta.Be.Identity.Auth) | 11.0.5-beta | WoD | Identity edge: cookie and API-key authentication, allowlist authorization, gues… |
-| 2026-12-10 13:28:28 | [WoD.Sdk.Beta.Be.Identity.Server](https://www.nuget.org/packages/WoD.Sdk.Beta.Be.Identity.Server) | 11.0.5-beta | WoD | Identity server: the OpenID Connect provider the Identity service runs over the… |
-| 2026-12-10 13:28:28 | [WoD.Sdk.Beta.Be.Identity.Testing](https://www.nuget.org/packages/WoD.Sdk.Beta.Be.Identity.Testing) | 11.0.5-beta | WoD | Identity test kit: a fake token issuer that signs person, service and exchanged… |
-| 2026-12-10 13:28:29 | [WoD.Sdk.Beta.Be.Identity.Providers](https://www.nuget.org/packages/WoD.Sdk.Beta.Be.Identity.Providers) | 11.0.5-beta | WoD | Identity providers: OAuth sign-in with 17 upstream providers, the Google ID-tok… |
-| 2026-12-10 13:28:30 | [WoD.Sdk.Beta.Be.Identity.Abstractions](https://www.nuget.org/packages/WoD.Sdk.Beta.Be.Identity.Abstractions) | 11.0.5-beta | WoD | Identity contract: the error codes and their ru/uz texts, the organization clai… |
-| 2026-12-10 13:28:31 | [WoD.Sdk.Beta.Be.Identity.Client](https://www.nuget.org/packages/WoD.Sdk.Beta.Be.Identity.Client) | 11.0.5-beta | WoD | Identity Forms 2 and 3: the BFF sign-in against a running Identity instance — t… |
-| 2026-12-10 13:35:18 | [RipperPay](https://www.nuget.org/packages/RipperPay) | 1.0.0 | ripper | The ripper server SDK: secret-key server routes, retries with one idempotency k… |
-| 2026-12-10 13:37:18 | [AgentAirlock.Client](https://www.nuget.org/packages/AgentAirlock.Client) | 0.18.2 | AgentAirlock.Client | .NET client for airlock serve: ask Airlock whether an AI agent's tool call may… |
-| 2026-12-10 13:38:14 | [StoreBilling.Entitlements.EntityFrameworkCore.PostgreSql](https://www.nuget.org/packages/StoreBilling.Entitlements.EntityFrameworkCore.PostgreSql) | 1.0.0 | StoreBilling contributors | PostgreSQL storage for StoreBilling.Entitlements through Entity Framework Core… |
-| 2026-12-10 13:38:14 | [StoreBilling.Entitlements.EntityFrameworkCore.Sqlite](https://www.nuget.org/packages/StoreBilling.Entitlements.EntityFrameworkCore.Sqlite) | 1.0.0 | StoreBilling contributors | SQLite storage for StoreBilling.Entitlements through Entity Framework Core (wit… |
-| 2026-12-10 13:38:15 | [StoreBilling.Entitlements.EntityFrameworkCore.SqlServer](https://www.nuget.org/packages/StoreBilling.Entitlements.EntityFrameworkCore.SqlServer) | 1.0.0 | StoreBilling contributors | SQL Server 2019+ and Azure SQL Database storage for StoreBilling.Entitlements t… |
-| 2026-12-10 13:38:27 | [MaterialWasm](https://www.nuget.org/packages/MaterialWasm) | 0.1.0 | Pearlve | Material Design 3 components in C# for NetWasm. |
-| 2026-12-10 13:40:05 | [Ekom.AI.U17](https://www.nuget.org/packages/Ekom.AI.U17) | 1.0.0 | Vettvangur | Read-only Ekom order tools for Umbraco AI on Umbraco 17. |
-| 2026-12-10 13:45:36 | [Distaff.Host.Browser](https://www.nuget.org/packages/Distaff.Host.Browser) | 1.1.0 | Jeff Nyman | Browser host for Distaff's Loom engine: a canvas, Web Audio, keyboard and mouse… |
-| 2026-12-10 13:45:37 | [Distaff.Host.Sdl](https://www.nuget.org/packages/Distaff.Host.Sdl) | 1.1.0 | Jeff Nyman | SDL3 host for Distaff's Loom engine: window, input and audio. |
-| 2026-12-10 13:46:01 | [Incursa.Mcp.Extensions.Events](https://www.nuget.org/packages/Incursa.Mcp.Extensions.Events) | 1.0.0 | Incursa | Vendor-neutral MCP Events contracts and subscription lifecycle abstractions. |
-| 2026-12-10 13:46:02 | [Incursa.Mcp.Extensions.Events.AspNetCore](https://www.nuget.org/packages/Incursa.Mcp.Extensions.Events.AspNetCore) | 1.0.0 | Incursa | ASP.NET Core hosting and secure webhook delivery for MCP Events. |
-| 2026-12-10 13:46:03 | [Incursa.OpenAI.Mcp.Extensions](https://www.nuget.org/packages/Incursa.OpenAI.Mcp.Extensions) | 1.0.0 | Incursa | OpenAI-specific server and shared MCP extension contracts for .NET. |
-| 2026-12-10 13:46:21 | [Universal.GenerativeAI.Inference](https://www.nuget.org/packages/Universal.GenerativeAI.Inference) | 1.0.0 | Andrew Ong | CPU inference for supported GGUF language and speech models. |
-| 2026-12-10 13:46:39 | [Incursa.Apps.UI.AspNetCore](https://www.nuget.org/packages/Incursa.Apps.UI.AspNetCore) | 0.1.0 | Incursa | Razor, static web asset, Tag Helper, and MCP App resource integration for Incur… |
-| 2026-12-10 13:46:41 | [Universal.GenerativeAI.Inference.Media.Windows](https://www.nuget.org/packages/Universal.GenerativeAI.Inference.Media.Windows) | 1.0.0 | Andrew Ong | Optional Windows system-codec audio and video decoding for managed GGUF inferen… |
-| 2026-12-10 13:48:21 | [Datalium.Strata.Mcp](https://www.nuget.org/packages/Datalium.Strata.Mcp) | 1.0.0 | Datalium | Strata's own Model Context Protocol client for Datalium Strata: an MCP server's… |
-| 2026-12-10 13:48:58 | [Saraff.Twain.Mcp](https://www.nuget.org/packages/Saraff.Twain.Mcp) | 0.1.0 | SARAFF | MCP server launcher for TWAIN scanners and cameras |
-| 2026-12-10 13:54:17 | [WoD.Sdk.Beta.Be.Files.Testing](https://www.nuget.org/packages/WoD.Sdk.Beta.Be.Files.Testing) | 11.0.3-beta | WoD | Files test kit: the conformance suite every Files implementation must pass, wit… |
-| 2026-12-10 13:54:18 | [WoD.Sdk.Beta.Be.Files.Server](https://www.nuget.org/packages/WoD.Sdk.Beta.Be.Files.Server) | 11.0.3-beta | WoD | Files server: delivery and share routes, upload protocols, tenancy and the admi… |
-| 2026-12-10 13:54:18 | [WoD.Sdk.Beta.Be.Files.Client](https://www.nuget.org/packages/WoD.Sdk.Beta.Be.Files.Client) | 11.0.3-beta | WoD | Files Forms 2 and 3: every Files broker over the running Files service's HTTP A… |
-| 2026-12-10 13:54:19 | [WoD.Sdk.Beta.Be.Files.Module](https://www.nuget.org/packages/WoD.Sdk.Beta.Be.Files.Module) | 11.0.3-beta | WoD | Files Form 1: the in-process store, uploads and sweep over the consumer's datab… |
-| 2026-12-10 13:54:20 | [WoD.Sdk.Beta.Be.Files.Formats](https://www.nuget.org/packages/WoD.Sdk.Beta.Be.Files.Formats) | 11.0.3-beta | WoD | Files formats: the file-type registry, magic-byte sniffing, file kinds and safe… |
-| 2026-12-10 13:54:21 | [WoD.Sdk.Beta.Be.Files.Abstractions](https://www.nuget.org/packages/WoD.Sdk.Beta.Be.Files.Abstractions) | 11.0.3-beta | WoD | Files contract: the upload, store, reference, URL and audit brokers, their mode… |
+| 2026-12-10 14:25:03 | [Ekom.AI.U18](https://www.nuget.org/packages/Ekom.AI.U18) | 1.1.0 | Vettvangur | Read-only Ekom order tools for Umbraco AI on Umbraco 18. |
+| 2026-12-10 14:25:25 | [Ekom.AI.U19](https://www.nuget.org/packages/Ekom.AI.U19) | 1.1.0 | Vettvangur | Read-only Ekom order tools for Umbraco AI on Umbraco 19. |
+| 2026-12-10 14:44:33 | [MessageX.Core](https://www.nuget.org/packages/MessageX.Core) | 0.1.0 | Przemyslaw Klys | Provider-neutral messaging contracts, delivery results, capabilities, and error… |
+| 2026-12-10 14:44:35 | [MessageX.Discord](https://www.nuget.org/packages/MessageX.Discord) | 0.1.0 | Przemyslaw Klys | Discord webhook, bot REST, embed, attachment, and interaction-signature support… |
+| 2026-12-10 14:44:37 | [MessageX.Hosting](https://www.nuget.org/packages/MessageX.Hosting) | 0.1.0 | Przemyslaw Klys | Host-neutral inbound event routing and handler contracts for MessageX. |
+| 2026-12-10 14:44:38 | [MessageX.Discord.Hosting](https://www.nuget.org/packages/MessageX.Discord.Hosting) | 0.1.0 | Przemyslaw Klys | Verified Discord interaction and durable hosting adapters for MessageX. |
+| 2026-12-10 14:44:40 | [MessageX.Hosting.AspNetCore](https://www.nuget.org/packages/MessageX.Hosting.AspNetCore) | 0.1.0 | Przemyslaw Klys | Provider-neutral bounded ingress and dispatch hosting for MessageX ASP.NET Core… |
+| 2026-12-10 14:44:41 | [MessageX.Discord.Hosting.AspNetCore](https://www.nuget.org/packages/MessageX.Discord.Hosting.AspNetCore) | 0.1.0 | Przemyslaw Klys | Thin verified Discord interaction endpoint adapter for MessageX ASP.NET Core ho… |
+| 2026-12-10 14:44:43 | [MessageX.Persistence.DbaClientX](https://www.nuget.org/packages/MessageX.Persistence.DbaClientX) | 0.1.0 | Przemyslaw Klys | DbaClientX-backed durable inbox and transactional outbox for MessageX. |
+| 2026-12-10 14:44:45 | [MessageX.Slack](https://www.nuget.org/packages/MessageX.Slack) | 0.1.0 | Przemyslaw Klys | Slack incoming-webhook, Web API, and Block Kit messaging for MessageX. |
+| 2026-12-10 14:44:46 | [MessageX.Slack.Hosting](https://www.nuget.org/packages/MessageX.Slack.Hosting) | 0.1.0 | Przemyslaw Klys | Verified Slack Events API, interaction, and durable hosting adapters for Messag… |
+| 2026-12-10 14:44:48 | [MessageX.Slack.Hosting.AspNetCore](https://www.nuget.org/packages/MessageX.Slack.Hosting.AspNetCore) | 0.1.0 | Przemyslaw Klys | Thin verified Slack HTTP endpoint adapter for MessageX ASP.NET Core hosts. |
+| 2026-12-10 14:44:49 | [MessageX.Teams](https://www.nuget.org/packages/MessageX.Teams) | 0.1.0 | Przemyslaw Klys | Microsoft Teams message composition and delivery for MessageX. |
+| 2026-12-10 14:44:51 | [MessageX.Teams.Hosting.AspNetCore](https://www.nuget.org/packages/MessageX.Teams.Hosting.AspNetCore) | 0.1.0 | Przemyslaw Klys | Thin Microsoft Teams SDK hosting adapter for MessageX. |
+| 2026-12-10 14:48:13 | [ContentIntelligence.Optimizely](https://www.nuget.org/packages/ContentIntelligence.Optimizely) | 0.3.0 | Putte Arvfors | Matomo analytics inside Optimizely CMS 13: a site dashboard and an Insights gad… |
+| 2026-12-10 14:58:26 | [Growcreate.Guides](https://www.nuget.org/packages/Growcreate.Guides) | 0.0.0-alpha | James Dimmer | Guides for Umbraco to assist content editors |
+| 2026-12-10 14:59:37 | [CleanupMonsterX](https://www.nuget.org/packages/CleanupMonsterX) | 0.1.3 | CleanupMonsterX | CleanupMonsterX policy and planning engine. |
 
 ## Data source
 
