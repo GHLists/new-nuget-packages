@@ -12,19 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 07:21 UTC
+## Latest list — 2026-12-10 08:19 UTC
 
-New packages created between 2026-12-10 06:20 UTC and 2026-12-10 07:21 UTC.
+New packages created between 2026-12-10 07:21 UTC and 2026-12-10 08:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-10T07-21-45-092367Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-10T08-19-11-023831Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-10 06:43:35 | [Flap.Plugins.Dotnet](https://www.nuget.org/packages/Flap.Plugins.Dotnet) | 0.1.1-beta1 | Devon Burriss | Plugin installers for Flap command line apps that need .NET: install a plugin f… |
-| 2026-12-10 07:00:15 | [LonCom.Daq](https://www.nuget.org/packages/LonCom.Daq) | 1.0.0 | LonCom.Daq | Package Description |
-| 2026-12-10 07:01:45 | [Sana25.Native](https://www.nuget.org/packages/Sana25.Native) | 0.0.1 | wenlee | Native C++20/CUDA P/Invoke .NET bindings for SANA-Video 2.5 (16.92B) Text-to-Au… |
-| 2026-12-10 07:02:41 | [Compze.SystemCE](https://www.nuget.org/packages/Compze.SystemCE) | 0.1.0-beta | Lidbom Solutions AB | Small conveniences over .NET's base class library, each reading better than, or… |
-| 2026-12-10 07:06:51 | [MEF.DEV.Common.AI](https://www.nuget.org/packages/MEF.DEV.Common.AI) | 1.1.0 | Natec | AI service contracts and A2A agent endpoints for the MEF.DEV platform. |
+| 2026-12-10 07:22:53 | [HyperCodecs.Imaging](https://www.nuget.org/packages/HyperCodecs.Imaging) | 3.0.0 | Glenn Watson and Contributors | Image manipulation for HyperCodecs: premultiplied frames, colour adjustments, c… |
+| 2026-12-10 07:32:12 | [Webority.Imaging.AspNetCore](https://www.nuget.org/packages/Webority.Imaging.AspNetCore) | 0.185.0 | Webority Technologies | Turns an ASP.NET Core form upload into an optimised image through Webority.Imag… |
+| 2026-12-10 07:41:45 | [Pluzhnik.AppLogger.Lab5.Test](https://www.nuget.org/packages/Pluzhnik.AppLogger.Lab5.Test) | 1.0.1 | Sofia Pluzhnik | Package Description |
+| 2026-12-10 07:44:49 | [AgentBrief.Check](https://www.nuget.org/packages/AgentBrief.Check) | 0.1.0 | Ninja Builder Team | MSBuild targets that check an AI coding agent brief (AGENT-BRIEF.md) before the… |
+| 2026-12-10 07:48:56 | [Umbraco.Analytics.UI](https://www.nuget.org/packages/Umbraco.Analytics.UI) | 19.0.0 | Umbraco | Shared backoffice charts, tables, KPI tiles and filters for Umbraco product ana… |
+| 2026-12-10 07:53:21 | [Parlam.ContentHub.Optimizely](https://www.nuget.org/packages/Parlam.ContentHub.Optimizely) | 1.0.0 | Parlam | Add-on that opens the Parlam Content Hub translation app from Optimizely CMS 13… |
 
 ## Data source
 

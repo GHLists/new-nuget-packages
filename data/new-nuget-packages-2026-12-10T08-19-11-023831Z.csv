@@ -1,0 +1,7 @@
+created_at,package,version,authors,description
+2026-12-10T07:22:53.53Z,HyperCodecs.Imaging,3.0.0,Glenn Watson and Contributors,"Image manipulation for HyperCodecs: premultiplied frames, colour adjustments, compositing, transforms, resampling and blur, with no allocation on the pixel paths."
+2026-12-10T07:32:12.227Z,Webority.Imaging.AspNetCore,0.185.0,Webority Technologies,"Turns an ASP.NET Core form upload into an optimised image through Webority.Imaging, with the fleet problem codes for a bad upload."
+2026-12-10T07:41:45.66Z,Pluzhnik.AppLogger.Lab5.Test,1.0.1,Sofia Pluzhnik,Package Description
+2026-12-10T07:44:49.747Z,AgentBrief.Check,0.1.0,Ninja Builder Team,"MSBuild targets that check an AI coding agent brief (AGENT-BRIEF.md) before the build: it must name a Goal and a ""Done when"" line. No code, no runtime dependency. Made by the Ninja Builder Team (https://ninjabuilder.app)."
+2026-12-10T07:48:56.447Z,Umbraco.Analytics.UI,19.0.0,Umbraco,"Shared backoffice charts, tables, KPI tiles and filters for Umbraco product analytics"
+2026-12-10T07:53:21.05Z,Parlam.ContentHub.Optimizely,1.0.0,Parlam,"Add-on that opens the Parlam Content Hub translation app from Optimizely CMS 13: a Parlam entry in the global menu to translate content and open the Parlam queue, setup and publishing screens."
