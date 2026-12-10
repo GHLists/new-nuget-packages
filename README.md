@@ -12,53 +12,45 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 13:19 UTC
+## Latest list — 2026-12-10 14:19 UTC
 
-New packages created between 2026-12-10 12:19 UTC and 2026-12-10 13:19 UTC.
+New packages created between 2026-12-10 13:19 UTC and 2026-12-10 14:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-10T13-19-10-648874Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-10T14-19-20-516142Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-10 12:20:52 | [Osfx.Mcp](https://www.nuget.org/packages/Osfx.Mcp) | 0.5.22-preview | iosama | Osfx tools over the Model Context Protocol: agents call your [Tool] endpoints u… |
-| 2026-12-10 12:21:27 | [ClaudeCode.Cli](https://www.nuget.org/packages/ClaudeCode.Cli) | 0.2.0 | aherrick | Ask Claude from .NET through the Claude Code CLI installed on your machine, wit… |
-| 2026-12-10 12:23:46 | [Cubusky.Stats.Rpg](https://www.nuget.org/packages/Cubusky.Stats.Rpg) | 0.1.0 | Cubusky | Cubusky.Stats.Rpg description. |
-| 2026-12-10 12:31:58 | [BTemplateBaseLibraryNET](https://www.nuget.org/packages/BTemplateBaseLibraryNET) | 5.0.5 | Marco Balsamo | BTemplateBaseLibraryNET per applicazioni BFramework .NET |
-| 2026-12-10 12:32:00 | [Vellum.Cli.Abstractions](https://www.nuget.org/packages/Vellum.Cli.Abstractions) | 0.2.15 | Endjin Limited | Vellum CLI Abstractions |
-| 2026-12-10 12:49:21 | [Twoday.Metis.Cli](https://www.nuget.org/packages/Twoday.Metis.Cli) | 1.1.2 | Best Practice Framework Contr… | .NET CLI tool ('metis') for shared Business Central repository workflows, depen… |
-| 2026-12-10 12:53:08 | [PdfGen.Net](https://www.nuget.org/packages/PdfGen.Net) | 1.0.1 | Miloš Masopust | Generování PDF v .NET nad C knihovnou PDFGen: nízkoúrovňové kreslení (PdfDocume… |
-| 2026-12-10 12:53:53 | [StArray.Seam](https://www.nuget.org/packages/StArray.Seam) | 1.0.0 | StArraySharp | Pure managed x86, x64 and ARM64 function detours. |
-| 2026-12-10 12:56:22 | [HPD-Audio.Bridging](https://www.nuget.org/packages/HPD-Audio.Bridging) | 0.9.8 | HPD-Research,Einstein Essibu | Bridges two HPD realtime media calls of any kind: AudioBridge forwards each leg… |
-| 2026-12-10 12:56:23 | [HPD-Audio.Calls](https://www.nuget.org/packages/HPD-Audio.Calls) | 0.9.8 | HPD-Research,Einstein Essibu | The call model shared by every HPD realtime media call kind: AudioCall (identit… |
-| 2026-12-10 12:56:23 | [HPD-Audio.Carriers](https://www.nuget.org/packages/HPD-Audio.Carriers) | 0.9.8 | HPD-Research,Einstein Essibu | Carrier-neutral phone calls for HPD realtime media: CarrierAudioCall over a car… |
-| 2026-12-10 12:56:24 | [HPD-Audio.Carriers.Twilio](https://www.nuget.org/packages/HPD-Audio.Carriers.Twilio) | 0.9.8 | HPD-Research,Einstein Essibu | Twilio for HPD carrier calls: TwilioCarrier (webhook signatures, TwiML, the cal… |
-| 2026-12-10 12:56:26 | [HPD-Audio.Codecs.Opus.Native](https://www.nuget.org/packages/HPD-Audio.Codecs.Opus.Native) | 0.9.8 | HPD-Research,Einstein Essibu | libopus 1.5.2 built from the pinned upstream source for HPD-Audio.Codecs.Opus,… |
-| 2026-12-10 12:56:27 | [HPD-Audio.LiveKit](https://www.nuget.org/packages/HPD-Audio.LiveKit) | 0.9.8 | HPD-Research,Einstein Essibu | LiveKit rooms as audio calls for HPD realtime media: the application joins room… |
-| 2026-12-10 12:56:28 | [HPD-Audio.Resampling](https://www.nuget.org/packages/HPD-Audio.Resampling) | 0.9.8 | HPD-Research,Einstein Essibu | Streaming windowed-sinc PCM16 resampling for HPD realtime media: AudioResampler… |
-| 2026-12-10 12:56:29 | [HPD-Audio.Rtp](https://www.nuget.org/packages/HPD-Audio.Rtp) | 0.9.8 | HPD-Research,Einstein Essibu | RTP audio sessions for HPD realtime media: one session over any datagram path,… |
-| 2026-12-10 12:56:30 | [HPD-Audio.Sip](https://www.nuget.org/packages/HPD-Audio.Sip) | 0.9.8 | HPD-Research,Einstein Essibu | SIP calls for HPD realtime media: SipEndpoint answers and places calls through… |
-| 2026-12-10 12:56:30 | [HPD-Audio.TurnDetection](https://www.nuget.org/packages/HPD-Audio.TurnDetection) | 0.9.8 | HPD-Research,Einstein Essibu | The end-of-turn detector contract for HPD realtime media: IEndOfTurnDetector, E… |
-| 2026-12-10 12:56:32 | [HPD-Audio.TurnDetection.SmartTurn](https://www.nuget.org/packages/HPD-Audio.TurnDetection.SmartTurn) | 0.9.8 | HPD-Research,Einstein Essibu | Pipecat Smart Turn v3 end-of-turn detection for HPD-Audio.TurnDetection over ON… |
-| 2026-12-10 12:56:32 | [HPD-Audio.VoiceActivity](https://www.nuget.org/packages/HPD-Audio.VoiceActivity) | 0.9.8 | HPD-Research,Einstein Essibu | Voice activity detection for HPD realtime media: the frame-based detector contr… |
-| 2026-12-10 12:56:33 | [HPD-Audio.VoiceActivity.Silero](https://www.nuget.org/packages/HPD-Audio.VoiceActivity.Silero) | 0.9.8 | HPD-Research,Einstein Essibu | Silero VAD voice activity detection for HPD-Audio.VoiceActivity over ONNX Runti… |
-| 2026-12-10 12:56:35 | [HPD-Media.Dtls.BouncyCastle](https://www.nuget.org/packages/HPD-Media.Dtls.BouncyCastle) | 0.9.8 | HPD-Research,Einstein Essibu | DTLS 1.2 handshake with the use_srtp extension (RFC 5764) for HPD realtime medi… |
-| 2026-12-10 12:56:36 | [HPD-Media.LiveKit](https://www.nuget.org/packages/HPD-Media.LiveKit) | 0.9.8 | HPD-Research,Einstein Essibu | A native LiveKit room client for HPD realtime media: the signal connection, the… |
-| 2026-12-10 12:56:40 | [HPD-Media.Sctp](https://www.nuget.org/packages/HPD-Media.Sctp) | 0.9.8 | HPD-Research,Einstein Essibu | SCTP over DTLS (RFC 9260, RFC 8261) with partial reliability (RFC 3758) and str… |
-| 2026-12-10 12:56:41 | [HPD-Media.Sdes](https://www.nuget.org/packages/HPD-Media.Sdes) | 0.9.8 | HPD-Research,Einstein Essibu | SDP security descriptions (RFC 4568 a=crypto) for HPD realtime media: parse, fo… |
-| 2026-12-10 12:56:42 | [HPD-Media.Sip](https://www.nuget.org/packages/HPD-Media.Sip) | 0.9.8 | HPD-Research,Einstein Essibu | SIP signaling core (RFC 3261 and extensions) for HPD realtime media: messages,… |
-| 2026-12-10 12:56:43 | [HPD-Media.Stun](https://www.nuget.org/packages/HPD-Media.Stun) | 0.9.8 | HPD-Research,Einstein Essibu | STUN message codec (RFC 5389) for HPD realtime media: header, attributes, XOR-M… |
-| 2026-12-10 12:56:45 | [HPD-RealtimeMedia](https://www.nuget.org/packages/HPD-RealtimeMedia) | 0.9.8 | HPD-Research,Einstein Essibu | One install for HPD realtime media audio calls, with every call kind and route:… |
-| 2026-12-10 12:56:46 | [HPD-RealtimeMedia.AspNetCore](https://www.nuget.org/packages/HPD-RealtimeMedia.AspNetCore) | 0.9.8 | HPD-Research,Einstein Essibu | Browser and carrier calls for HPD realtime media in ASP.NET Core: AddWebRtc, Ad… |
-| 2026-12-10 12:56:47 | [HPD-RealtimeMedia.Hosting](https://www.nuget.org/packages/HPD-RealtimeMedia.Hosting) | 0.9.8 | HPD-Research,Einstein Essibu | Generic-host integration for HPD realtime media calls: AddAudioCalls with a dep… |
-| 2026-12-10 13:01:03 | [Adk360.Controls](https://www.nuget.org/packages/Adk360.Controls) | 1.0.0 | Digiex | Docs: https://digiex.github.io/Xbox360ADK/ — Controls for an Xbox 360 app made… |
-| 2026-12-10 13:01:05 | [Adk360.Media](https://www.nuget.org/packages/Adk360.Media) | 1.0.0 | Digiex | Docs: https://digiex.github.io/Xbox360ADK/ — Media playback for the Xbox 360 Ho… |
-| 2026-12-10 13:01:06 | [Adk360.NativeImages](https://www.nuget.org/packages/Adk360.NativeImages) | 1.0.0 | Digiex | Docs: https://digiex.github.io/Xbox360ADK/ — Native images of assemblies an Xbo… |
-| 2026-12-10 13:01:08 | [Adk360.Platform](https://www.nuget.org/packages/Adk360.Platform) | 1.0.0 | Digiex | Docs: https://digiex.github.io/Xbox360ADK/ — Avalonia's platform on the Xbox 36… |
-| 2026-12-10 13:01:11 | [Adk360.Runtime.Xenon](https://www.nuget.org/packages/Adk360.Runtime.Xenon) | 1.0.0 | Digiex | Docs: https://digiex.github.io/Xbox360ADK/ — The Xbox 360 Homebrew App Developm… |
-| 2026-12-10 13:01:12 | [Adk360.Sdk](https://www.nuget.org/packages/Adk360.Sdk) | 1.0.0 | Digiex | Docs: https://digiex.github.io/Xbox360ADK/ — The Xbox 360 Homebrew App Developm… |
-| 2026-12-10 13:01:14 | [Adk360.Templates](https://www.nuget.org/packages/Adk360.Templates) | 1.0.0 | Digiex | Docs: https://digiex.github.io/Xbox360ADK/ — dotnet new xbox360app: an Avalonia… |
-| 2026-12-10 13:01:15 | [Adk360.Tool](https://www.nuget.org/packages/Adk360.Tool) | 1.0.0 | Digiex | Docs: https://digiex.github.io/Xbox360ADK/ — adk360: runs Xbox 360 apps made wi… |
-| 2026-12-10 13:08:12 | [victor-wiki.TokenizersSharp](https://www.nuget.org/packages/victor-wiki.TokenizersSharp) | 1.0.0 | TokenizersSharp | C# implementation of huggingface/tokenizers. |
+| 2026-12-10 13:21:32 | [TcHmiCodeScanner](https://www.nuget.org/packages/TcHmiCodeScanner) | 1.0.0 | Abdullah Omar | TwinCAT HMI control: mobile-first scanner for QR codes, Data Matrix codes and b… |
+| 2026-12-10 13:28:26 | [WoD.Sdk.Beta.Be.Identity.Module](https://www.nuget.org/packages/WoD.Sdk.Beta.Be.Identity.Module) | 11.0.5-beta | WoD | Identity Form 1: user accounts and their slices, OTP over email, SMS, Telegram… |
+| 2026-12-10 13:28:27 | [WoD.Sdk.Beta.Be.Identity.Auth](https://www.nuget.org/packages/WoD.Sdk.Beta.Be.Identity.Auth) | 11.0.5-beta | WoD | Identity edge: cookie and API-key authentication, allowlist authorization, gues… |
+| 2026-12-10 13:28:28 | [WoD.Sdk.Beta.Be.Identity.Server](https://www.nuget.org/packages/WoD.Sdk.Beta.Be.Identity.Server) | 11.0.5-beta | WoD | Identity server: the OpenID Connect provider the Identity service runs over the… |
+| 2026-12-10 13:28:28 | [WoD.Sdk.Beta.Be.Identity.Testing](https://www.nuget.org/packages/WoD.Sdk.Beta.Be.Identity.Testing) | 11.0.5-beta | WoD | Identity test kit: a fake token issuer that signs person, service and exchanged… |
+| 2026-12-10 13:28:29 | [WoD.Sdk.Beta.Be.Identity.Providers](https://www.nuget.org/packages/WoD.Sdk.Beta.Be.Identity.Providers) | 11.0.5-beta | WoD | Identity providers: OAuth sign-in with 17 upstream providers, the Google ID-tok… |
+| 2026-12-10 13:28:30 | [WoD.Sdk.Beta.Be.Identity.Abstractions](https://www.nuget.org/packages/WoD.Sdk.Beta.Be.Identity.Abstractions) | 11.0.5-beta | WoD | Identity contract: the error codes and their ru/uz texts, the organization clai… |
+| 2026-12-10 13:28:31 | [WoD.Sdk.Beta.Be.Identity.Client](https://www.nuget.org/packages/WoD.Sdk.Beta.Be.Identity.Client) | 11.0.5-beta | WoD | Identity Forms 2 and 3: the BFF sign-in against a running Identity instance — t… |
+| 2026-12-10 13:35:18 | [RipperPay](https://www.nuget.org/packages/RipperPay) | 1.0.0 | ripper | The ripper server SDK: secret-key server routes, retries with one idempotency k… |
+| 2026-12-10 13:37:18 | [AgentAirlock.Client](https://www.nuget.org/packages/AgentAirlock.Client) | 0.18.2 | AgentAirlock.Client | .NET client for airlock serve: ask Airlock whether an AI agent's tool call may… |
+| 2026-12-10 13:38:14 | [StoreBilling.Entitlements.EntityFrameworkCore.PostgreSql](https://www.nuget.org/packages/StoreBilling.Entitlements.EntityFrameworkCore.PostgreSql) | 1.0.0 | StoreBilling contributors | PostgreSQL storage for StoreBilling.Entitlements through Entity Framework Core… |
+| 2026-12-10 13:38:14 | [StoreBilling.Entitlements.EntityFrameworkCore.Sqlite](https://www.nuget.org/packages/StoreBilling.Entitlements.EntityFrameworkCore.Sqlite) | 1.0.0 | StoreBilling contributors | SQLite storage for StoreBilling.Entitlements through Entity Framework Core (wit… |
+| 2026-12-10 13:38:15 | [StoreBilling.Entitlements.EntityFrameworkCore.SqlServer](https://www.nuget.org/packages/StoreBilling.Entitlements.EntityFrameworkCore.SqlServer) | 1.0.0 | StoreBilling contributors | SQL Server 2019+ and Azure SQL Database storage for StoreBilling.Entitlements t… |
+| 2026-12-10 13:38:27 | [MaterialWasm](https://www.nuget.org/packages/MaterialWasm) | 0.1.0 | Pearlve | Material Design 3 components in C# for NetWasm. |
+| 2026-12-10 13:40:05 | [Ekom.AI.U17](https://www.nuget.org/packages/Ekom.AI.U17) | 1.0.0 | Vettvangur | Read-only Ekom order tools for Umbraco AI on Umbraco 17. |
+| 2026-12-10 13:45:36 | [Distaff.Host.Browser](https://www.nuget.org/packages/Distaff.Host.Browser) | 1.1.0 | Jeff Nyman | Browser host for Distaff's Loom engine: a canvas, Web Audio, keyboard and mouse… |
+| 2026-12-10 13:45:37 | [Distaff.Host.Sdl](https://www.nuget.org/packages/Distaff.Host.Sdl) | 1.1.0 | Jeff Nyman | SDL3 host for Distaff's Loom engine: window, input and audio. |
+| 2026-12-10 13:46:01 | [Incursa.Mcp.Extensions.Events](https://www.nuget.org/packages/Incursa.Mcp.Extensions.Events) | 1.0.0 | Incursa | Vendor-neutral MCP Events contracts and subscription lifecycle abstractions. |
+| 2026-12-10 13:46:02 | [Incursa.Mcp.Extensions.Events.AspNetCore](https://www.nuget.org/packages/Incursa.Mcp.Extensions.Events.AspNetCore) | 1.0.0 | Incursa | ASP.NET Core hosting and secure webhook delivery for MCP Events. |
+| 2026-12-10 13:46:03 | [Incursa.OpenAI.Mcp.Extensions](https://www.nuget.org/packages/Incursa.OpenAI.Mcp.Extensions) | 1.0.0 | Incursa | OpenAI-specific server and shared MCP extension contracts for .NET. |
+| 2026-12-10 13:46:21 | [Universal.GenerativeAI.Inference](https://www.nuget.org/packages/Universal.GenerativeAI.Inference) | 1.0.0 | Andrew Ong | CPU inference for supported GGUF language and speech models. |
+| 2026-12-10 13:46:39 | [Incursa.Apps.UI.AspNetCore](https://www.nuget.org/packages/Incursa.Apps.UI.AspNetCore) | 0.1.0 | Incursa | Razor, static web asset, Tag Helper, and MCP App resource integration for Incur… |
+| 2026-12-10 13:46:41 | [Universal.GenerativeAI.Inference.Media.Windows](https://www.nuget.org/packages/Universal.GenerativeAI.Inference.Media.Windows) | 1.0.0 | Andrew Ong | Optional Windows system-codec audio and video decoding for managed GGUF inferen… |
+| 2026-12-10 13:48:21 | [Datalium.Strata.Mcp](https://www.nuget.org/packages/Datalium.Strata.Mcp) | 1.0.0 | Datalium | Strata's own Model Context Protocol client for Datalium Strata: an MCP server's… |
+| 2026-12-10 13:48:58 | [Saraff.Twain.Mcp](https://www.nuget.org/packages/Saraff.Twain.Mcp) | 0.1.0 | SARAFF | MCP server launcher for TWAIN scanners and cameras |
+| 2026-12-10 13:54:17 | [WoD.Sdk.Beta.Be.Files.Testing](https://www.nuget.org/packages/WoD.Sdk.Beta.Be.Files.Testing) | 11.0.3-beta | WoD | Files test kit: the conformance suite every Files implementation must pass, wit… |
+| 2026-12-10 13:54:18 | [WoD.Sdk.Beta.Be.Files.Server](https://www.nuget.org/packages/WoD.Sdk.Beta.Be.Files.Server) | 11.0.3-beta | WoD | Files server: delivery and share routes, upload protocols, tenancy and the admi… |
+| 2026-12-10 13:54:18 | [WoD.Sdk.Beta.Be.Files.Client](https://www.nuget.org/packages/WoD.Sdk.Beta.Be.Files.Client) | 11.0.3-beta | WoD | Files Forms 2 and 3: every Files broker over the running Files service's HTTP A… |
+| 2026-12-10 13:54:19 | [WoD.Sdk.Beta.Be.Files.Module](https://www.nuget.org/packages/WoD.Sdk.Beta.Be.Files.Module) | 11.0.3-beta | WoD | Files Form 1: the in-process store, uploads and sweep over the consumer's datab… |
+| 2026-12-10 13:54:20 | [WoD.Sdk.Beta.Be.Files.Formats](https://www.nuget.org/packages/WoD.Sdk.Beta.Be.Files.Formats) | 11.0.3-beta | WoD | Files formats: the file-type registry, magic-byte sniffing, file kinds and safe… |
+| 2026-12-10 13:54:21 | [WoD.Sdk.Beta.Be.Files.Abstractions](https://www.nuget.org/packages/WoD.Sdk.Beta.Be.Files.Abstractions) | 11.0.3-beta | WoD | Files contract: the upload, store, reference, URL and audit brokers, their mode… |
 
 ## Data source
 
