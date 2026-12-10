@@ -1,0 +1,6 @@
+created_at,package,version,authors,description
+2026-12-10T01:28:25.76Z,ArachnoRete.Core,1.0.0,Steven Orton,"Core Rete discrimination network nodes, Truth Maintenance System (TMS), graph walkers, exporters, and telemetry sinks for ArachnoRete."
+2026-12-10T01:28:27.127Z,ArachnoRete.Engine,1.0.0,Steven Orton,"Fluent C# rule builder, forward-chaining execution engine, Beta-node sharing registry, and cooperative snapshots for ArachnoRete."
+2026-12-10T01:36:20.677Z,MQDModding.MQDTemplate,0.1.0,OneAutumnMango,A hot-reloadable BepInEx 5 mod template for the MQDFramework modding framework.
+2026-12-10T01:40:06.057Z,Structly.AI.Gemini,0.13.0,menk-dev,"Typed, structured LLM output for automated .NET workflows."
+2026-12-10T01:58:42.487Z,MetaFrm.Config.DefaultFactoryConfig.net11.0,11.0.1,dsun,Meta Framework (Multi platform & Meta management)
