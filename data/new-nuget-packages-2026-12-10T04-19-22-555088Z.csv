@@ -1,0 +1,17 @@
+created_at,package,version,authors,description
+2026-12-10T03:36:19.19Z,Mochi.UI.Animation,0.1.1,Javier Sarmiento,Package Description
+2026-12-10T03:36:26.237Z,Mochi.UI.HotReload,0.1.1,Javier Sarmiento,Package Description
+2026-12-10T03:37:25.827Z,Kuestenlogik.Bowire.Secrets.AzureKeyVault,2.14.0,Kuestenlogik,"Bowire secret source for Azure Key Vault — {{akv.my-vault/db-password}} reads a secret, authenticating through DefaultAzureCredential."
+2026-12-10T03:37:29.493Z,Kuestenlogik.Bowire.LearnedMethods,2.14.0,Kuestenlogik,"Bowire learned methods — forget a method a protocol plugin learned from traffic, served as a gRPC service with JSON transcoding."
+2026-12-10T03:37:36.59Z,Kuestenlogik.Bowire.SecretSources,2.14.0,Kuestenlogik,"Bowire secret sources — lists the external secret stores a request can read from and resolves their references, served as a gRPC service with JSON transcoding."
+2026-12-10T03:37:38.67Z,Kuestenlogik.Bowire.Secrets.Vault,2.14.0,Kuestenlogik,"Bowire secret source for HashiCorp Vault — {{vault.secret/app#token}} reads a key/value secret, authenticating as the Vault CLI does (VAULT_ADDR, VAULT_TOKEN or ~/.vault-token, or AppRole)."
+2026-12-10T03:37:43.077Z,Kuestenlogik.Bowire.Secrets.AwsSecretsManager,2.14.0,Kuestenlogik,"Bowire secret source for AWS Secrets Manager — {{awssm.prod/db#password}} reads a secret, or a field of a JSON secret, authenticating through the AWS default credential chain."
+2026-12-10T03:54:51.65Z,RevokeCNCerts.Core,0.1.0,al0rid4l,RevokeCNCerts Core
+2026-12-10T03:54:55.897Z,RevokeCNCerts.Engines,0.1.0,al0rid4l,RevokeCNCerts Engines
+2026-12-10T03:55:00.373Z,RevokeCNCerts.Adapters,0.1.0,al0rid4l,RevokeCNCerts Adapters
+2026-12-10T03:58:13.197Z,RevokeCNCerts.win-x64,0.1.0,al0rid4l,RevokeCNCerts Cli
+2026-12-10T03:58:14.83Z,RevokeCNCerts.osx-arm64,0.1.0,al0rid4l,RevokeCNCerts Cli
+2026-12-10T03:58:17.037Z,RevokeCNCerts.linux-x64,0.1.0,al0rid4l,RevokeCNCerts Cli
+2026-12-10T03:58:18.54Z,RevokeCNCerts.linux-arm64,0.1.0,al0rid4l,RevokeCNCerts Cli
+2026-12-10T03:58:20.457Z,RevokeCNCerts.any,0.1.0,al0rid4l,RevokeCNCerts Cli
+2026-12-10T03:58:21.247Z,RevokeCNCerts,0.1.0,al0rid4l,RevokeCNCerts Cli

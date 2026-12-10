@@ -12,16 +12,30 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 03:19 UTC
+## Latest list — 2026-12-10 04:19 UTC
 
-New packages created between 2026-12-10 02:19 UTC and 2026-12-10 03:19 UTC.
+New packages created between 2026-12-10 03:19 UTC and 2026-12-10 04:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-10T03-19-50-602341Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-10T04-19-22-555088Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-10 02:20:09 | [MetaFrm.Security.SHA512.net11.0](https://www.nuget.org/packages/MetaFrm.Security.SHA512.net11.0) | 11.0.1 | dsun | Meta Framework (Multi platform & Meta management) |
-| 2026-12-10 02:28:28 | [MetaFrm.Service.ClientApi.net11.0](https://www.nuget.org/packages/MetaFrm.Service.ClientApi.net11.0) | 11.0.1 | dsun | Meta Framework (Multi platform & Meta management) |
+| 2026-12-10 03:36:19 | [Mochi.UI.Animation](https://www.nuget.org/packages/Mochi.UI.Animation) | 0.1.1 | Javier Sarmiento | Package Description |
+| 2026-12-10 03:36:26 | [Mochi.UI.HotReload](https://www.nuget.org/packages/Mochi.UI.HotReload) | 0.1.1 | Javier Sarmiento | Package Description |
+| 2026-12-10 03:37:25 | [Kuestenlogik.Bowire.Secrets.AzureKeyVault](https://www.nuget.org/packages/Kuestenlogik.Bowire.Secrets.AzureKeyVault) | 2.14.0 | Kuestenlogik | Bowire secret source for Azure Key Vault — {{akv.my-vault/db-password}} reads a… |
+| 2026-12-10 03:37:29 | [Kuestenlogik.Bowire.LearnedMethods](https://www.nuget.org/packages/Kuestenlogik.Bowire.LearnedMethods) | 2.14.0 | Kuestenlogik | Bowire learned methods — forget a method a protocol plugin learned from traffic… |
+| 2026-12-10 03:37:36 | [Kuestenlogik.Bowire.SecretSources](https://www.nuget.org/packages/Kuestenlogik.Bowire.SecretSources) | 2.14.0 | Kuestenlogik | Bowire secret sources — lists the external secret stores a request can read fro… |
+| 2026-12-10 03:37:38 | [Kuestenlogik.Bowire.Secrets.Vault](https://www.nuget.org/packages/Kuestenlogik.Bowire.Secrets.Vault) | 2.14.0 | Kuestenlogik | Bowire secret source for HashiCorp Vault — {{vault.secret/app#token}} reads a k… |
+| 2026-12-10 03:37:43 | [Kuestenlogik.Bowire.Secrets.AwsSecretsManager](https://www.nuget.org/packages/Kuestenlogik.Bowire.Secrets.AwsSecretsManager) | 2.14.0 | Kuestenlogik | Bowire secret source for AWS Secrets Manager — {{awssm.prod/db#password}} reads… |
+| 2026-12-10 03:54:51 | [RevokeCNCerts.Core](https://www.nuget.org/packages/RevokeCNCerts.Core) | 0.1.0 | al0rid4l | RevokeCNCerts Core |
+| 2026-12-10 03:54:55 | [RevokeCNCerts.Engines](https://www.nuget.org/packages/RevokeCNCerts.Engines) | 0.1.0 | al0rid4l | RevokeCNCerts Engines |
+| 2026-12-10 03:55:00 | [RevokeCNCerts.Adapters](https://www.nuget.org/packages/RevokeCNCerts.Adapters) | 0.1.0 | al0rid4l | RevokeCNCerts Adapters |
+| 2026-12-10 03:58:13 | [RevokeCNCerts.win-x64](https://www.nuget.org/packages/RevokeCNCerts.win-x64) | 0.1.0 | al0rid4l | RevokeCNCerts Cli |
+| 2026-12-10 03:58:14 | [RevokeCNCerts.osx-arm64](https://www.nuget.org/packages/RevokeCNCerts.osx-arm64) | 0.1.0 | al0rid4l | RevokeCNCerts Cli |
+| 2026-12-10 03:58:17 | [RevokeCNCerts.linux-x64](https://www.nuget.org/packages/RevokeCNCerts.linux-x64) | 0.1.0 | al0rid4l | RevokeCNCerts Cli |
+| 2026-12-10 03:58:18 | [RevokeCNCerts.linux-arm64](https://www.nuget.org/packages/RevokeCNCerts.linux-arm64) | 0.1.0 | al0rid4l | RevokeCNCerts Cli |
+| 2026-12-10 03:58:20 | [RevokeCNCerts.any](https://www.nuget.org/packages/RevokeCNCerts.any) | 0.1.0 | al0rid4l | RevokeCNCerts Cli |
+| 2026-12-10 03:58:21 | [RevokeCNCerts](https://www.nuget.org/packages/RevokeCNCerts) | 0.1.0 | al0rid4l | RevokeCNCerts Cli |
 
 ## Data source
 
