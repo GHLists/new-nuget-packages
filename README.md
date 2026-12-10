@@ -12,28 +12,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 10:20 UTC
+## Latest list — 2026-12-10 11:20 UTC
 
-New packages created between 2026-12-10 09:19 UTC and 2026-12-10 10:20 UTC.
+New packages created between 2026-12-10 10:20 UTC and 2026-12-10 11:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-10T10-20-20-785778Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-10T11-20-19-271363Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-10 09:20:13 | [EasyBuild.ShipIt.any](https://www.nuget.org/packages/EasyBuild.ShipIt.any) | 4.0.0 | Maxime Mangel | Package Description |
-| 2026-12-10 09:20:14 | [EasyBuild.ShipIt.win-arm64](https://www.nuget.org/packages/EasyBuild.ShipIt.win-arm64) | 4.0.0 | Maxime Mangel | Package Description |
-| 2026-12-10 09:20:20 | [EasyBuild.ShipIt.linux-arm64](https://www.nuget.org/packages/EasyBuild.ShipIt.linux-arm64) | 4.0.0 | Maxime Mangel | Package Description |
-| 2026-12-10 09:20:23 | [EasyBuild.ShipIt.win-x64](https://www.nuget.org/packages/EasyBuild.ShipIt.win-x64) | 4.0.0 | Maxime Mangel | Package Description |
-| 2026-12-10 09:20:24 | [EasyBuild.ShipIt.osx-arm64](https://www.nuget.org/packages/EasyBuild.ShipIt.osx-arm64) | 4.0.0 | Maxime Mangel | Package Description |
-| 2026-12-10 09:20:25 | [EasyBuild.ShipIt.linux-x64](https://www.nuget.org/packages/EasyBuild.ShipIt.linux-x64) | 4.0.0 | Maxime Mangel | Package Description |
-| 2026-12-10 09:20:26 | [EasyBuild.ShipIt.osx-x64](https://www.nuget.org/packages/EasyBuild.ShipIt.osx-x64) | 4.0.0 | Maxime Mangel | Package Description |
-| 2026-12-10 09:21:02 | [Yggdrasil.Crypto](https://www.nuget.org/packages/Yggdrasil.Crypto) | 0.3.0-alpha | KotBehamot | Cryptographic primitives for MLS and PQ messaging: DHKEM(P-256), ML-KEM-768, hy… |
-| 2026-12-10 09:21:03 | [Yggdrasil.Abstractions](https://www.nuget.org/packages/Yggdrasil.Abstractions) | 0.3.0-alpha | KotBehamot | Shared interfaces for group encryption (MLS RFC 9420, Sender Keys) — IGroupCryp… |
-| 2026-12-10 09:21:04 | [Yggdrasil.Abstractions.Testing](https://www.nuget.org/packages/Yggdrasil.Abstractions.Testing) | 0.3.0-alpha | KotBehamot | NUnit contract tests for IGroupCryptoSession implementations (MLS, Sender Keys) |
-| 2026-12-10 09:21:04 | [Yggdrasil.Mls](https://www.nuget.org/packages/Yggdrasil.Mls) | 0.3.0-alpha | KotBehamot | MLS (RFC 9420) group encryption library for .NET — TreeKEM, epoch-based forward… |
-| 2026-12-10 09:46:10 | [Odin.AspNetCore.Antiforgery.Client](https://www.nuget.org/packages/Odin.AspNetCore.Antiforgery.Client) | 0.9.148 | Mark Derman | Provides a redirect-safe HTTP client for obtaining and sending ASP.NET Core ant… |
-| 2026-12-10 09:46:10 | [Odin.AspNetCore.Antiforgery.Server](https://www.nuget.org/packages/Odin.AspNetCore.Antiforgery.Server) | 0.9.148 | Mark Derman | Issues and validates ASP.NET Core antiforgery tokens for selected application e… |
-| 2026-12-10 09:59:57 | [TF.Coroutine](https://www.nuget.org/packages/TF.Coroutine) | 1.0.0 | TianFan | Coroutine library for C# |
+| 2026-12-10 10:38:09 | [PdfEngine.Net](https://www.nuget.org/packages/PdfEngine.Net) | 1.0.1 | Asmaa Mahmoud | HTML to PDF/A-3B engine written from scratch: own PDF writer, TrueType subsette… |
+| 2026-12-10 10:38:46 | [CookieWatch](https://www.nuget.org/packages/CookieWatch) | 1.0.0 | Björnmamman AB | CookieWatch is cookie consent management for Umbraco 17, powered by vanilla-coo… |
+| 2026-12-10 10:41:50 | [at.centauri.SmartDataCapture](https://www.nuget.org/packages/at.centauri.SmartDataCapture) | 1.0.0 | Centauri | Commercial barcode scanning SDK for .NET MAUI (Android and iOS): www.SmartDataC… |
+| 2026-12-10 10:50:56 | [LowCodeHub.Identity](https://www.nuget.org/packages/LowCodeHub.Identity) | 0.1.0 | Ahmed Abuelnour | Gateway-signed internal identity tokens for ASP.NET Core microservices: the gat… |
+| 2026-12-10 10:50:58 | [LowCodeHub.Identity.Server](https://www.nuget.org/packages/LowCodeHub.Identity.Server) | 0.1.0 | Ahmed Abuelnour | Ready-to-use identity for ASP.NET Core 11 built on ASP.NET Core Identity: regis… |
+| 2026-12-10 10:51:00 | [LowCodeHub.Identity.Server.Dapper](https://www.nuget.org/packages/LowCodeHub.Identity.Server.Dapper) | 0.1.0 | Ahmed Abuelnour | Dapper storage for LowCodeHub.Identity.Server on SQL Server or PostgreSQL: ASP.… |
+| 2026-12-10 10:51:02 | [LowCodeHub.Identity.Server.EntityFrameworkCore](https://www.nuget.org/packages/LowCodeHub.Identity.Server.EntityFrameworkCore) | 0.1.0 | Ahmed Abuelnour | Entity Framework Core storage for LowCodeHub.Identity.Server: ASP.NET Core Iden… |
+| 2026-12-10 10:56:36 | [SharpTranslate](https://www.nuget.org/packages/SharpTranslate) | 0.1.0 | hhuck | Offline machine translation for .NET (no Python): OpenNMT/Marian (Opus-MT) and… |
+| 2026-12-10 11:12:35 | [Coworkee.Widgets](https://www.nuget.org/packages/Coworkee.Widgets) | 0.1.45 | fgilde | Web components from Blazor for any page, also on other sites: custom elements w… |
 
 ## Data source
 
