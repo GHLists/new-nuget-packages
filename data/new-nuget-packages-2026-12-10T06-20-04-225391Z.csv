@@ -1,0 +1,18 @@
+created_at,package,version,authors,description
+2026-12-10T05:21:10.943Z,KetPsi.EntityFrameworkCore,1.0.0,KetPsi,"Plain EF Core LINQ that runs under Native AOT. A source generator translates each query to parameterized SQL at build time and intercepts the call; at runtime it runs on the DbContext's own connection and transaction with generated readers, without runtime query translation or compilation. Supports…"
+2026-12-10T05:30:19.56Z,KetPsi.EntityFrameworkCore.SqlServer,1.0.0,KetPsi,"SQL Server for KetPsi.EntityFrameworkCore: EF Core LINQ queries translated at build time and run on SQL Server under Native AOT. The one package an application installs; it brings KetPsi.EntityFrameworkCore and the EF Core SQL Server provider. Values are typed SqlParameters, and Contains lists and…"
+2026-12-10T05:33:44.183Z,Plugin.Maui.Spine.Server.AzureFunctions,0.261210.1909,Jonatan Söderberg,"The endpoints of Spine's server packages (push, sign-in, purchases, AI) as Azure Functions on fixed routes, for an isolated worker with the ASP.NET Core integration. A backend that references the package has the routes; no functions of its own to write."
+2026-12-10T05:33:48.833Z,Plugin.Maui.Spine.Settings,0.261210.1909,Jonatan Söderberg,"The parts every settings page of a Spine app has: an About sheet that shows the app's about.md (or about.<language>.md) as markdown, an About section with the row that opens it and the version row, a theme row (System, Light, Dark) and a language row with ""Same as the system"" first."
+2026-12-10T05:39:49.64Z,SmartCore.HtmlBuilder,1.0.0,SmartCore Contributors,"Lightweight .NET HTML builder and renderer with fluent element composition, attribute handling, and validated HTML output."
+2026-12-10T05:41:12.797Z,Bones.Cli,0.1.0,Ariel Espinoza,CLI for creating the skeleton of .NET repositories (single- or multi-package)
+2026-12-10T05:45:12.277Z,ZhEaIsNsAaBn.LayerResponse,0.9.0,Hassan Ragai,"Result pattern for .NET: return success or coded, localizable errors for expected failures instead of throwing exceptions. Includes Error records with severity and arguments, JSON round-tripping, trim/AOT support, and zero dependencies."
+2026-12-10T05:51:30.247Z,Vane.OSGi,1.0.0,netcasewqs,面向 .NET 的 OSGi 模块化插件框架实现（程序集 OSGi.NET.dll，命名空间 OSGi）：Bundle 生命周期状态机、服务注册表与服务工厂、扩展点、启动级别、版本与依赖解析、类加载隔离、Wiring 连线、PackageAdmin 刷新、条件服务与解析器，外加非托管 DLL 与原生 COM 装载链路。规范基线 OSGi Core Release 4.3，每条行为可对到规范条款；目标框架 net8.0/net10.0/net11.0，零运行时第三方依赖。
+2026-12-10T05:52:38.613Z,Tixel.Core,0.0.1,shun suzuki,Tixel .NET binding ().
+2026-12-10T05:52:39.07Z,Tixel.Pattern,0.0.1,shun suzuki,Tixel .NET binding ().
+2026-12-10T05:52:39.61Z,Tixel,0.0.1,shun suzuki,Tixel .NET binding ().
+2026-12-10T05:52:40.09Z,Tixel.Modulation,0.0.1,shun suzuki,Tixel .NET binding ().
+2026-12-10T05:52:40.56Z,Tixel.Pattern.Holo,0.0.1,shun suzuki,Tixel .NET binding ().
+2026-12-10T05:55:41.283Z,Robbiblubber.Data.MongoDb,2.0.2,Alexander Lang,The library provides an ADO.NET provider for MongoDB.
+2026-12-10T05:57:07.07Z,MinimalApi.Extensions.Cache.Npgsql,1.0.4,CocaineCoder,"Redis-like distributed cache for MinimalApi on PostgreSQL, implementing IDistributedCache via Npgsql."
+2026-12-10T05:59:44.113Z,Robbiblubber.Data.MongoDb.JavaScript,2.0.2,Alexander Lang,The library provides JavaScript support for the robbiblubber.org MongoDB ADO.NET provider.
+2026-12-10T06:00:10.23Z,Robbiblubber.Data.MongoDb.Sql,2.0.2,Alexander Lang,The library provides SQL support for the robbiblubber.org MongoDB ADO.NET provider.
