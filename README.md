@@ -12,31 +12,33 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 22:21 UTC
+## Latest list — 2026-12-10 23:18 UTC
 
-New packages created between 2026-12-10 21:19 UTC and 2026-12-10 22:21 UTC.
+New packages created between 2026-12-10 22:21 UTC and 2026-12-10 23:18 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-10T22-21-02-945024Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-10T23-18-44-615946Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-10 21:21:50 | [HPD-Agent.Providers.Audio.SmartTurn](https://www.nuget.org/packages/HPD-Agent.Providers.Audio.SmartTurn) | 0.9.8 | HPD-Research,Einstein Essibu | Pipecat Smart Turn v3 as an HPD agent's end-of-turn provider, over HPD-Audio.Tu… |
-| 2026-12-10 21:22:09 | [HPD-Agent.Voice](https://www.nuget.org/packages/HPD-Agent.Voice) | 0.9.8 | HPD-Research,Einstein Essibu | Phone and browser calls to agents on the HPD agent runtime: one channel per cal… |
-| 2026-12-10 21:22:10 | [HPD-Agent.Voice.AspNetCore](https://www.nuget.org/packages/HPD-Agent.Voice.AspNetCore) | 0.9.8 | HPD-Research,Einstein Essibu | ASP.NET Core hosting for calls to a hosted HPD agent runtime: the call host, it… |
-| 2026-12-10 21:22:11 | [HPD-Agent.Workflows](https://www.nuget.org/packages/HPD-Agent.Workflows) | 0.9.8 | HPD-Research,Einstein Essibu | Agent workflows on the HPD agent runtime, built on HPD-Graph. |
-| 2026-12-10 21:22:12 | [HPD-Agent.Workflows.AspNetCore](https://www.nuget.org/packages/HPD-Agent.Workflows.AspNetCore) | 0.9.8 | HPD-Research,Einstein Essibu | ASP.NET Core routes for the workflows of a hosted HPD agent runtime. |
-| 2026-12-10 21:22:13 | [HPD-Agent.Workflows.HpdBase](https://www.nuget.org/packages/HPD-Agent.Workflows.HpdBase) | 0.9.8 | HPD-Research,Einstein Essibu | HPD Base-backed workflow store and queue. |
-| 2026-12-10 21:30:24 | [Logibooks.Wb.FreightForwardApi](https://www.nuget.org/packages/Logibooks.Wb.FreightForwardApi) | 0.3.0 | Maxim Samsonov | Wildberries Freight Forward API client for Logibooks. |
-| 2026-12-10 21:31:17 | [Alm4Dataverse.XrmToolBox](https://www.nuget.org/packages/Alm4Dataverse.XrmToolBox) | 1.5.2 | Rob Wood and ALM4Dataverse pr… | Set up ALM4Dataverse or open its project dashboard inside XrmToolBox. The tool… |
-| 2026-12-10 21:34:38 | [Facturas.Net.Cli](https://www.nuget.org/packages/Facturas.Net.Cli) | 0.0.1 | German Udaeta | Unofficial .NET SDK for ARCA electronic invoicing. Not affiliated with or endor… |
-| 2026-12-10 21:34:39 | [Facturas.Net](https://www.nuget.org/packages/Facturas.Net) | 0.0.1 | German Udaeta | Unofficial .NET SDK for ARCA electronic invoicing. Not affiliated with or endor… |
-| 2026-12-10 21:34:39 | [Facturas.Net.Extensions.DependencyInjection](https://www.nuget.org/packages/Facturas.Net.Extensions.DependencyInjection) | 0.0.1 | German Udaeta | Unofficial .NET SDK for ARCA electronic invoicing. Not affiliated with or endor… |
-| 2026-12-10 21:44:11 | [Arc56.Generated.ayushmhatre14.fake-product-detectation](https://www.nuget.org/packages/Arc56.Generated.ayushmhatre14.fake-product-detectation) | 1.0.1.2026121021 | ayushmhatre14 | Generated ARC-56 Algorand smart-contract clients for ayushmhatre14/fake-product… |
-| 2026-12-10 21:56:19 | [DICodeGenerator.Library](https://www.nuget.org/packages/DICodeGenerator.Library) | 1.0.1 | Spinoza | Incremental source generator for DI service registrations. |
-| 2026-12-10 21:59:52 | [DICodeGenerator.Abstracts](https://www.nuget.org/packages/DICodeGenerator.Abstracts) | 1.0.1 | Spinoza | Attributes and lifecycle enums for DICodeGenerator. |
-| 2026-12-10 22:03:16 | [Cronitor.Sdk.Serilog](https://www.nuget.org/packages/Cronitor.Sdk.Serilog) | 2.1.0 | Cronitor | Official Cronitor Serilog sink: captures Serilog errors as Cronitor events and… |
-| 2026-12-10 22:07:28 | [UE3VM](https://www.nuget.org/packages/UE3VM) | 1.0.1 | Viktor Legodzinski | Hooking, bytecode editing, decompilation and reflection for the Unreal Engine 3… |
-| 2026-12-10 22:07:30 | [UE3VM.Cli](https://www.nuget.org/packages/UE3VM.Cli) | 1.0.1 | Viktor Legodzinski | ue3vm-cli: decompile, diff, search and export a captured UnrealScript corpus, a… |
+| 2026-12-10 22:28:58 | [Triordinal.ScopedDictionary](https://www.nuget.org/packages/Triordinal.ScopedDictionary) | 1.0.0 | Enis Olgac | ScopedDictionary (part of Triordinal): CTG addresses as the identities of token… |
+| 2026-12-10 22:30:57 | [E2E.SemVer1Stable.9114ad04d8de4f28a5fe3769a6f3183d](https://www.nuget.org/packages/E2E.SemVer1Stable.9114ad04d8de4f28a5fe3769a6f3183d) | 1.0.0 | EndToEndTests | Description of E2E.SemVer1Stable.9114ad04d8de4f28a5fe3769a6f3183d |
+| 2026-12-10 22:30:57 | [E2E.FullValidation.73af6d75982a4b08a4c8ffb42558977a](https://www.nuget.org/packages/E2E.FullValidation.73af6d75982a4b08a4c8ffb42558977a) | 1.0.0 | EndToEndTests | Description of E2E.FullValidation.73af6d75982a4b08a4c8ffb42558977a |
+| 2026-12-10 22:30:58 | [E2E.Deprecated.cd7420d54b064474ad4953684ac96b4b](https://www.nuget.org/packages/E2E.Deprecated.cd7420d54b064474ad4953684ac96b4b) | 1.0.0 | EndToEndTests | Description of E2E.Deprecated.cd7420d54b064474ad4953684ac96b4b |
+| 2026-12-10 22:30:58 | [E2E.LicenseFile.e015b7f82e764bfcad0f847d527e34a0](https://www.nuget.org/packages/E2E.LicenseFile.e015b7f82e764bfcad0f847d527e34a0) | 1.0.0 | EndToEndTests | Description of E2E.LicenseFile.e015b7f82e764bfcad0f847d527e34a0 |
+| 2026-12-10 22:30:58 | [E2E.EmbeddedReadmeFile.ae6b32554d4b45de9edaf2a5b6b70108](https://www.nuget.org/packages/E2E.EmbeddedReadmeFile.ae6b32554d4b45de9edaf2a5b6b70108) | 1.0.0 | EndToEndTests | Description of E2E.EmbeddedReadmeFile.ae6b32554d4b45de9edaf2a5b6b70108 |
+| 2026-12-10 22:30:58 | [E2E.EmbeddedIconJpeg.b7c315326ccf493d855cec8846f4ddc8](https://www.nuget.org/packages/E2E.EmbeddedIconJpeg.b7c315326ccf493d855cec8846f4ddc8) | 1.0.0 | EndToEndTests | Description of E2E.EmbeddedIconJpeg.b7c315326ccf493d855cec8846f4ddc8 |
+| 2026-12-10 22:30:58 | [E2E.LicenseExpression.f20a1ebf63e54a6e9ca416e780c5feca](https://www.nuget.org/packages/E2E.LicenseExpression.f20a1ebf63e54a6e9ca416e780c5feca) | 1.0.0 | EndToEndTests | Description of E2E.LicenseExpression.f20a1ebf63e54a6e9ca416e780c5feca |
+| 2026-12-10 22:30:59 | [E2E.LicenseUrl.47798a1963d847daa6fc123b95c721c8](https://www.nuget.org/packages/E2E.LicenseUrl.47798a1963d847daa6fc123b95c721c8) | 1.0.0 | EndToEndTests | Description of E2E.LicenseUrl.47798a1963d847daa6fc123b95c721c8 |
+| 2026-12-10 22:30:59 | [E2E.EmbeddedIconPng.1d4115ad21c64d37bc7a7004970d6b19](https://www.nuget.org/packages/E2E.EmbeddedIconPng.1d4115ad21c64d37bc7a7004970d6b19) | 1.0.0 | EndToEndTests | Description of E2E.EmbeddedIconPng.1d4115ad21c64d37bc7a7004970d6b19 |
+| 2026-12-10 22:31:07 | [E2E.SymbolsPackage.b53f333e1b68408aae543cf5c9e6f427](https://www.nuget.org/packages/E2E.SymbolsPackage.b53f333e1b68408aae543cf5c9e6f427) | 1.0.0 | EndToEndTests | Description of E2E.SymbolsPackage.b53f333e1b68408aae543cf5c9e6f427 |
+| 2026-12-10 22:31:08 | [E2E.DotnetTool.ac91795ea7b14f029e7b985d5c4db1d4](https://www.nuget.org/packages/E2E.DotnetTool.ac91795ea7b14f029e7b985d5c4db1d4) | 1.0.0 | E2E.DotnetTool | Package Description |
+| 2026-12-10 22:35:28 | [jasMIN.ParenStyleAnalyzer](https://www.nuget.org/packages/jasMIN.ParenStyleAnalyzer) | 1.0.0 | josundt | Keep wrapped C# calls and declarations consistent with EditorConfig rules for p… |
+| 2026-12-10 22:39:57 | [Ohirok.Repeat.ReqnrollPlugin](https://www.nuget.org/packages/Ohirok.Repeat.ReqnrollPlugin) | 0.0.12 | Oles Menzer (Oleksandr Menzer… | Reqnroll plugin that runs a scenario N times: @repeat:10 on a scenario, rule or… |
+| 2026-12-10 22:40:05 | [skir_rpc](https://www.nuget.org/packages/skir_rpc) | 0.1.0 | Tyler Fibonacci | Full HTTP/2 and streaming SkirRPC server and client library for .NET (C# and F#… |
+| 2026-12-10 22:41:31 | [Fuaran.UI.Drawing3D](https://www.nuget.org/packages/Fuaran.UI.Drawing3D) | 0.114.0 | Andrew J. Willshire | Domain-neutral 3D-to-Drawing SVG lowering for Fuaran.UI: Vec3, movable Camera3D… |
+| 2026-12-10 22:44:42 | [Manteq](https://www.nuget.org/packages/Manteq) | 0.1.0 | Wareed | Official .NET SDK for Manteq by Wareed |
+| 2026-12-10 22:45:34 | [Universal.GenerativeAI.Inference.Anthropic](https://www.nuget.org/packages/Universal.GenerativeAI.Inference.Anthropic) | 1.0.0 | Andrew Ong | Anthropic-compatible Messages endpoints for Universal.GenerativeAI.Inference. |
+| 2026-12-10 22:45:47 | [Universal.GenerativeAI.Inference.OpenAI](https://www.nuget.org/packages/Universal.GenerativeAI.Inference.OpenAI) | 1.0.0 | Andrew Ong | OpenAI-compatible ASP.NET Core endpoints for Universal.GenerativeAI.Inference. |
 
 ## Data source
 

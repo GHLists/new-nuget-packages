@@ -1,0 +1,20 @@
+created_at,package,version,authors,description
+2026-12-10T22:28:58.64Z,Triordinal.ScopedDictionary,1.0.0,Enis Olgac,"ScopedDictionary (part of Triordinal): CTG addresses as the identities of tokens, the structure kept by Triordinal DTree."
+2026-12-10T22:30:57.71Z,E2E.SemVer1Stable.9114ad04d8de4f28a5fe3769a6f3183d,1.0.0,EndToEndTests,Description of E2E.SemVer1Stable.9114ad04d8de4f28a5fe3769a6f3183d
+2026-12-10T22:30:57.94Z,E2E.FullValidation.73af6d75982a4b08a4c8ffb42558977a,1.0.0,EndToEndTests,Description of E2E.FullValidation.73af6d75982a4b08a4c8ffb42558977a
+2026-12-10T22:30:58.23Z,E2E.Deprecated.cd7420d54b064474ad4953684ac96b4b,1.0.0,EndToEndTests,Description of E2E.Deprecated.cd7420d54b064474ad4953684ac96b4b
+2026-12-10T22:30:58.243Z,E2E.LicenseFile.e015b7f82e764bfcad0f847d527e34a0,1.0.0,EndToEndTests,Description of E2E.LicenseFile.e015b7f82e764bfcad0f847d527e34a0
+2026-12-10T22:30:58.25Z,E2E.EmbeddedReadmeFile.ae6b32554d4b45de9edaf2a5b6b70108,1.0.0,EndToEndTests,Description of E2E.EmbeddedReadmeFile.ae6b32554d4b45de9edaf2a5b6b70108
+2026-12-10T22:30:58.443Z,E2E.EmbeddedIconJpeg.b7c315326ccf493d855cec8846f4ddc8,1.0.0,EndToEndTests,Description of E2E.EmbeddedIconJpeg.b7c315326ccf493d855cec8846f4ddc8
+2026-12-10T22:30:58.44Z,E2E.LicenseExpression.f20a1ebf63e54a6e9ca416e780c5feca,1.0.0,EndToEndTests,Description of E2E.LicenseExpression.f20a1ebf63e54a6e9ca416e780c5feca
+2026-12-10T22:30:59.507Z,E2E.LicenseUrl.47798a1963d847daa6fc123b95c721c8,1.0.0,EndToEndTests,Description of E2E.LicenseUrl.47798a1963d847daa6fc123b95c721c8
+2026-12-10T22:30:59.53Z,E2E.EmbeddedIconPng.1d4115ad21c64d37bc7a7004970d6b19,1.0.0,EndToEndTests,Description of E2E.EmbeddedIconPng.1d4115ad21c64d37bc7a7004970d6b19
+2026-12-10T22:31:07.813Z,E2E.SymbolsPackage.b53f333e1b68408aae543cf5c9e6f427,1.0.0,EndToEndTests,Description of E2E.SymbolsPackage.b53f333e1b68408aae543cf5c9e6f427
+2026-12-10T22:31:08.127Z,E2E.DotnetTool.ac91795ea7b14f029e7b985d5c4db1d4,1.0.0,E2E.DotnetTool,Package Description
+2026-12-10T22:35:28.65Z,jasMIN.ParenStyleAnalyzer,1.0.0,josundt,"Keep wrapped C# calls and declarations consistent with EditorConfig rules for parenthesis line breaks, one argument or parameter per line, and indentation. Apply fixes in Visual Studio or with dotnet format."
+2026-12-10T22:39:57.07Z,Ohirok.Repeat.ReqnrollPlugin,0.0.12,Oles Menzer (Oleksandr Menzerov),"Reqnroll plugin that runs a scenario N times: @repeat:10 on a scenario, rule or feature becomes ten tests, with correct Cucumber messages on every test runner. Built on the Ohirok Reqnroll plugin SDK."
+2026-12-10T22:40:05.687Z,skir_rpc,0.1.0,Tyler Fibonacci,Full HTTP/2 and streaming SkirRPC server and client library for .NET (C# and F#).
+2026-12-10T22:41:31.317Z,Fuaran.UI.Drawing3D,0.114.0,Andrew J. Willshire,"Domain-neutral 3D-to-Drawing SVG lowering for Fuaran.UI: Vec3, movable Camera3D (camera-space target pan, pluggable orientation transform, dolly/zoom, perspective and orthographic projection), bounded Primitive3D geometry, and deterministic painter's-algorithm Scene3D to DrawingSpec projection wire…"
+2026-12-10T22:44:42.1Z,Manteq,0.1.0,Wareed,Official .NET SDK for Manteq by Wareed
+2026-12-10T22:45:34.67Z,Universal.GenerativeAI.Inference.Anthropic,1.0.0,Andrew Ong,Anthropic-compatible Messages endpoints for Universal.GenerativeAI.Inference.
+2026-12-10T22:45:47.347Z,Universal.GenerativeAI.Inference.OpenAI,1.0.0,Andrew Ong,OpenAI-compatible ASP.NET Core endpoints for Universal.GenerativeAI.Inference.
