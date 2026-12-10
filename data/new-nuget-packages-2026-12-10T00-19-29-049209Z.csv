@@ -1,0 +1,4 @@
+created_at,package,version,authors,description
+2026-12-09T23:31:07.79Z,Laniakea,1.0.1,Laniakea UI contributors,"An ImGui overlay menu for .NET on Windows: write a settings class, get a themed menu with configs, share codes, themes, panels and sounds. A source generator describes your settings class at compile time, so the app can be trimmed and published with Native AOT."
+2026-12-09T23:31:08.453Z,Laniakea.Bridge,1.0.1,Laniakea UI contributors,"The game side of a Laniakea UI menu: read the menu's settings, run its buttons, publish values and notes, from any mod loader (netstandard2.0, no dependencies)."
+2026-12-09T23:31:09.09Z,Laniakea.Templates,1.0.1,Laniakea UI contributors,dotnet new laniakea: a working Laniakea UI overlay menu with one page and one panel.
