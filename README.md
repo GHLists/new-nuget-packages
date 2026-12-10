@@ -12,23 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 11:20 UTC
+## Latest list — 2026-12-10 12:19 UTC
 
-New packages created between 2026-12-10 10:20 UTC and 2026-12-10 11:20 UTC.
+New packages created between 2026-12-10 11:20 UTC and 2026-12-10 12:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-10T11-20-19-271363Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-10T12-19-48-929902Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-10 10:38:09 | [PdfEngine.Net](https://www.nuget.org/packages/PdfEngine.Net) | 1.0.1 | Asmaa Mahmoud | HTML to PDF/A-3B engine written from scratch: own PDF writer, TrueType subsette… |
-| 2026-12-10 10:38:46 | [CookieWatch](https://www.nuget.org/packages/CookieWatch) | 1.0.0 | Björnmamman AB | CookieWatch is cookie consent management for Umbraco 17, powered by vanilla-coo… |
-| 2026-12-10 10:41:50 | [at.centauri.SmartDataCapture](https://www.nuget.org/packages/at.centauri.SmartDataCapture) | 1.0.0 | Centauri | Commercial barcode scanning SDK for .NET MAUI (Android and iOS): www.SmartDataC… |
-| 2026-12-10 10:50:56 | [LowCodeHub.Identity](https://www.nuget.org/packages/LowCodeHub.Identity) | 0.1.0 | Ahmed Abuelnour | Gateway-signed internal identity tokens for ASP.NET Core microservices: the gat… |
-| 2026-12-10 10:50:58 | [LowCodeHub.Identity.Server](https://www.nuget.org/packages/LowCodeHub.Identity.Server) | 0.1.0 | Ahmed Abuelnour | Ready-to-use identity for ASP.NET Core 11 built on ASP.NET Core Identity: regis… |
-| 2026-12-10 10:51:00 | [LowCodeHub.Identity.Server.Dapper](https://www.nuget.org/packages/LowCodeHub.Identity.Server.Dapper) | 0.1.0 | Ahmed Abuelnour | Dapper storage for LowCodeHub.Identity.Server on SQL Server or PostgreSQL: ASP.… |
-| 2026-12-10 10:51:02 | [LowCodeHub.Identity.Server.EntityFrameworkCore](https://www.nuget.org/packages/LowCodeHub.Identity.Server.EntityFrameworkCore) | 0.1.0 | Ahmed Abuelnour | Entity Framework Core storage for LowCodeHub.Identity.Server: ASP.NET Core Iden… |
-| 2026-12-10 10:56:36 | [SharpTranslate](https://www.nuget.org/packages/SharpTranslate) | 0.1.0 | hhuck | Offline machine translation for .NET (no Python): OpenNMT/Marian (Opus-MT) and… |
-| 2026-12-10 11:12:35 | [Coworkee.Widgets](https://www.nuget.org/packages/Coworkee.Widgets) | 0.1.45 | fgilde | Web components from Blazor for any page, also on other sites: custom elements w… |
+| 2026-12-10 11:37:02 | [ElasticEmail.Inbox](https://www.nuget.org/packages/ElasticEmail.Inbox) | 1.0.0 | Elastic Email | Official C# / .NET SDK for the Elastic Email Inbox API: read and send conversat… |
+| 2026-12-10 11:53:56 | [Fluens.Migrations.PostgreSql.Runner](https://www.nuget.org/packages/Fluens.Migrations.PostgreSql.Runner) | 0.9.7 | P2P2 | PostgreSQL migration runner for Fluens: validated options and a FluentMigrator-… |
+| 2026-12-10 11:54:02 | [Fluens.Web.DataProtection](https://www.nuget.org/packages/Fluens.Web.DataProtection) | 0.9.7 | P2P2 | ASP.NET Core Data Protection key ring persisted to a Fluens-owned table through… |
+| 2026-12-10 12:06:01 | [BlazorTelemetryClient](https://www.nuget.org/packages/BlazorTelemetryClient) | 3.0.15 | Appliman | Preconfigured and extensible OpenTelemetry instrumentation for ASP.NET Core and… |
 
 ## Data source
 
