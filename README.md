@@ -12,31 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 15:19 UTC
+## Latest list — 2026-12-10 16:20 UTC
 
-New packages created between 2026-12-10 14:19 UTC and 2026-12-10 15:19 UTC.
+New packages created between 2026-12-10 15:19 UTC and 2026-12-10 16:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-10T15-19-24-942107Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-10T16-20-59-984379Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-10 14:25:03 | [Ekom.AI.U18](https://www.nuget.org/packages/Ekom.AI.U18) | 1.1.0 | Vettvangur | Read-only Ekom order tools for Umbraco AI on Umbraco 18. |
-| 2026-12-10 14:25:25 | [Ekom.AI.U19](https://www.nuget.org/packages/Ekom.AI.U19) | 1.1.0 | Vettvangur | Read-only Ekom order tools for Umbraco AI on Umbraco 19. |
-| 2026-12-10 14:44:33 | [MessageX.Core](https://www.nuget.org/packages/MessageX.Core) | 0.1.0 | Przemyslaw Klys | Provider-neutral messaging contracts, delivery results, capabilities, and error… |
-| 2026-12-10 14:44:35 | [MessageX.Discord](https://www.nuget.org/packages/MessageX.Discord) | 0.1.0 | Przemyslaw Klys | Discord webhook, bot REST, embed, attachment, and interaction-signature support… |
-| 2026-12-10 14:44:37 | [MessageX.Hosting](https://www.nuget.org/packages/MessageX.Hosting) | 0.1.0 | Przemyslaw Klys | Host-neutral inbound event routing and handler contracts for MessageX. |
-| 2026-12-10 14:44:38 | [MessageX.Discord.Hosting](https://www.nuget.org/packages/MessageX.Discord.Hosting) | 0.1.0 | Przemyslaw Klys | Verified Discord interaction and durable hosting adapters for MessageX. |
-| 2026-12-10 14:44:40 | [MessageX.Hosting.AspNetCore](https://www.nuget.org/packages/MessageX.Hosting.AspNetCore) | 0.1.0 | Przemyslaw Klys | Provider-neutral bounded ingress and dispatch hosting for MessageX ASP.NET Core… |
-| 2026-12-10 14:44:41 | [MessageX.Discord.Hosting.AspNetCore](https://www.nuget.org/packages/MessageX.Discord.Hosting.AspNetCore) | 0.1.0 | Przemyslaw Klys | Thin verified Discord interaction endpoint adapter for MessageX ASP.NET Core ho… |
-| 2026-12-10 14:44:43 | [MessageX.Persistence.DbaClientX](https://www.nuget.org/packages/MessageX.Persistence.DbaClientX) | 0.1.0 | Przemyslaw Klys | DbaClientX-backed durable inbox and transactional outbox for MessageX. |
-| 2026-12-10 14:44:45 | [MessageX.Slack](https://www.nuget.org/packages/MessageX.Slack) | 0.1.0 | Przemyslaw Klys | Slack incoming-webhook, Web API, and Block Kit messaging for MessageX. |
-| 2026-12-10 14:44:46 | [MessageX.Slack.Hosting](https://www.nuget.org/packages/MessageX.Slack.Hosting) | 0.1.0 | Przemyslaw Klys | Verified Slack Events API, interaction, and durable hosting adapters for Messag… |
-| 2026-12-10 14:44:48 | [MessageX.Slack.Hosting.AspNetCore](https://www.nuget.org/packages/MessageX.Slack.Hosting.AspNetCore) | 0.1.0 | Przemyslaw Klys | Thin verified Slack HTTP endpoint adapter for MessageX ASP.NET Core hosts. |
-| 2026-12-10 14:44:49 | [MessageX.Teams](https://www.nuget.org/packages/MessageX.Teams) | 0.1.0 | Przemyslaw Klys | Microsoft Teams message composition and delivery for MessageX. |
-| 2026-12-10 14:44:51 | [MessageX.Teams.Hosting.AspNetCore](https://www.nuget.org/packages/MessageX.Teams.Hosting.AspNetCore) | 0.1.0 | Przemyslaw Klys | Thin Microsoft Teams SDK hosting adapter for MessageX. |
-| 2026-12-10 14:48:13 | [ContentIntelligence.Optimizely](https://www.nuget.org/packages/ContentIntelligence.Optimizely) | 0.3.0 | Putte Arvfors | Matomo analytics inside Optimizely CMS 13: a site dashboard and an Insights gad… |
-| 2026-12-10 14:58:26 | [Growcreate.Guides](https://www.nuget.org/packages/Growcreate.Guides) | 0.0.0-alpha | James Dimmer | Guides for Umbraco to assist content editors |
-| 2026-12-10 14:59:37 | [CleanupMonsterX](https://www.nuget.org/packages/CleanupMonsterX) | 0.1.3 | CleanupMonsterX | CleanupMonsterX policy and planning engine. |
+| 2026-12-10 15:20:27 | [NHN.StatistikkAPI.Clients](https://www.nuget.org/packages/NHN.StatistikkAPI.Clients) | 0.2.0 | Team Statistikk | Client library for the Statistikk API with EntraID authentication. |
+| 2026-12-10 15:21:35 | [LitoPDF.FontSubset.Glue](https://www.nuget.org/packages/LitoPDF.FontSubset.Glue) | 2026.12.0 | Intelis,FossPDF and QuestPDF… | Turns on font subsetting in LitoPDF with one line. |
+| 2026-12-10 15:21:36 | [LitoPDF](https://www.nuget.org/packages/LitoPDF) | 2026.12.0 | Intelis,FossPDF and QuestPDF… | PDF generation library with a C# fluent API. Developed by Intelis from FossPDF… |
+| 2026-12-10 15:21:37 | [LitoPDF.FontSubset](https://www.nuget.org/packages/LitoPDF.FontSubset) | 2026.12.0 | Intelis,FossPDF and QuestPDF… | Font subsetting for LitoPDF on top of the HarfBuzz subsetter. |
+| 2026-12-10 15:27:06 | [CData.AdobeExperienceManager](https://www.nuget.org/packages/CData.AdobeExperienceManager) | 26.0.9839 | CData Software, Inc. | Enables you to use standard drivers to connect to Adobe Experience Manager obje… |
+| 2026-12-10 15:28:43 | [CData.ClaudeCompliance](https://www.nuget.org/packages/CData.ClaudeCompliance) | 26.0.9839 | CData Software, Inc. | Enables you to use standard drivers to connect to the Claude Compliance API - A… |
+| 2026-12-10 15:28:44 | [CData.ClaudeCompliance.EntityFrameworkCore10](https://www.nuget.org/packages/CData.ClaudeCompliance.EntityFrameworkCore10) | 26.0.9839 | CData Software, Inc. | Enables you to use standard drivers to connect to the Claude Compliance API - A… |
+| 2026-12-10 15:31:19 | [Osfx.AgentAuth](https://www.nuget.org/packages/Osfx.AgentAuth) | 0.6.9-preview | iosama | Osfx Agent Auth (preview): agents register with your app, a signed-in user appr… |
+| 2026-12-10 15:31:22 | [Osfx.Ai](https://www.nuget.org/packages/Osfx.Ai) | 0.6.9-preview | iosama | Osfx model access: a Microsoft.Extensions.AI chat client from one connection st… |
+| 2026-12-10 15:32:02 | [CData.Linear.EntityFrameworkCore10](https://www.nuget.org/packages/CData.Linear.EntityFrameworkCore10) | 26.0.9839 | CData Software, Inc. | Enables you to use standard drivers to connect to Linear objects. Just specify… |
 
 ## Data source
 
