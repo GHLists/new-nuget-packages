@@ -1,0 +1,6 @@
+created_at,package,version,authors,description
+2026-12-10T06:43:35.75Z,Flap.Plugins.Dotnet,0.1.1-beta1,Devon Burriss,Plugin installers for Flap command line apps that need .NET: install a plugin from a GitHub release or a NuGet tool package.
+2026-12-10T07:00:15.087Z,LonCom.Daq,1.0.0,LonCom.Daq,Package Description
+2026-12-10T07:01:45.477Z,Sana25.Native,0.0.1,wenlee,"Native C++20/CUDA P/Invoke .NET bindings for SANA-Video 2.5 (16.92B) Text-to-Audio-Video inference engine with INT4 quantization, persistent GPU residency, LoRA hot-swapping, and Digital Human Persona support."
+2026-12-10T07:02:41.55Z,Compze.SystemCE,0.1.0-beta,Lidbom Solutions AB,"Small conveniences over .NET's base class library, each reading better than, or doing what, the BCL does not: string comparisons that say how they compare, such as StartsWithOrdinal; 5.Seconds(); 1.Through(5); an immutable list with value equality; running every step of a teardown and throwing all…"
+2026-12-10T07:06:51.24Z,MEF.DEV.Common.AI,1.1.0,Natec,AI service contracts and A2A agent endpoints for the MEF.DEV platform.
