@@ -12,24 +12,37 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 09:22 UTC
+## Latest list — 2026-12-11 10:20 UTC
 
-New packages created between 2026-12-11 08:20 UTC and 2026-12-11 09:22 UTC.
+New packages created between 2026-12-11 09:22 UTC and 2026-12-11 10:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-11T09-22-05-523319Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-11T10-20-32-098803Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-11 08:28:18 | [StencilPrint.Calibration](https://www.nuget.org/packages/StencilPrint.Calibration) | 0.1.0 | js-upup | Calculate a corrected stencil print size from a measured calibration ruler. Sou… |
-| 2026-12-11 08:30:54 | [guoCAD.Templates](https://www.nuget.org/packages/guoCAD.Templates) | 1.0.1 | gwhsunny23 | AutoCAD 二次开发（CAD 插件）项目模板，基于 dotnet new 模板引擎。安装后在 Visual Studio 2022 的「创建新项目」和 d… |
-| 2026-12-11 08:40:42 | [Arazor](https://www.nuget.org/packages/Arazor) | 0.2.0 | fanglin | Write native desktop UI with Razor syntax and C#: .arazor files become Avalonia… |
-| 2026-12-11 08:49:49 | [HKInfoware.Pavan.Api](https://www.nuget.org/packages/HKInfoware.Pavan.Api) | 2.4.1 | HK Infoware Limited | Send push notifications, email, SMS and WhatsApp through Pavan from ASP.NET Web… |
-| 2026-12-11 08:50:16 | [HKInfoware.Pavan.iOS](https://www.nuget.org/packages/HKInfoware.Pavan.iOS) | 2.3.3 | HK Infoware Limited | Pavan notifications for .NET for iOS apps (direct APNs). |
-| 2026-12-11 08:55:57 | [HotPack.AutoMapper](https://www.nuget.org/packages/HotPack.AutoMapper) | 2026.12.11.5 | HotPack.AutoMapper | Package Description |
-| 2026-12-11 08:55:59 | [HotPack.Database](https://www.nuget.org/packages/HotPack.Database) | 2026.12.11.5 | HotPack.Database | Package Description |
-| 2026-12-11 09:00:55 | [JYPPX.TensorRT.CSharp.API.Tools](https://www.nuget.org/packages/JYPPX.TensorRT.CSharp.API.Tools) | 4.0.1 | JYPPX | Optional ONNX build/cache tools and full-graph YOLO26 sessions for the TensorRT… |
-| 2026-12-11 09:08:41 | [IzumiUI](https://www.nuget.org/packages/IzumiUI) | 1.0.0 | IzumiUI | Modern Avalonia control library. |
-| 2026-12-11 09:08:50 | [IzumiUI.Fonts](https://www.nuget.org/packages/IzumiUI.Fonts) | 1.0.0 | IzumiUI.Fonts | Package Description |
+| 2026-12-11 09:27:40 | [Serilog.Formatting.Datadog](https://www.nuget.org/packages/Serilog.Formatting.Datadog) | 0.1.0 | kharabasz | Write Serilog and Microsoft.Extensions.Logging events to stdout as JSON that Da… |
+| 2026-12-11 09:29:49 | [Hexta.PushCampaigns.Campaigns](https://www.nuget.org/packages/Hexta.PushCampaigns.Campaigns) | 0.9.0 | HextaSoft Digital Solutions | Push campaigns on top of Hexta.PushCampaigns: content per language, audiences b… |
+| 2026-12-11 09:29:49 | [Hexta.PushCampaigns.Images.SkiaSharp](https://www.nuget.org/packages/Hexta.PushCampaigns.Images.SkiaSharp) | 0.9.0 | HextaSoft Digital Solutions | Optional picture processing for Hexta.PushCampaigns uploads with SkiaSharp: tur… |
+| 2026-12-11 09:29:50 | [Hexta.PushCampaigns.Firebase](https://www.nuget.org/packages/Hexta.PushCampaigns.Firebase) | 0.9.0 | HextaSoft Digital Solutions | Firebase Cloud Messaging (FCM) provider for Hexta.PushCampaigns, built on the o… |
+| 2026-12-11 09:29:51 | [Hexta.PushCampaigns.AspNetCore](https://www.nuget.org/packages/Hexta.PushCampaigns.AspNetCore) | 0.9.0 | HextaSoft Digital Solutions | Minimal-API endpoints for Hexta.PushCampaigns: the campaign editor's routes (ca… |
+| 2026-12-11 09:29:52 | [Hexta.PushCampaigns](https://www.nuget.org/packages/Hexta.PushCampaigns) | 0.9.0 | HextaSoft Digital Solutions | Provider-agnostic push notification delivery for .NET: send to a device, many d… |
+| 2026-12-11 09:29:52 | [Hexta.PushCampaigns.EntityFrameworkCore](https://www.nuget.org/packages/Hexta.PushCampaigns.EntityFrameworkCore) | 0.9.0 | HextaSoft Digital Solutions | Keeps Hexta.PushCampaigns campaigns, devices, preferences, results and opens in… |
+| 2026-12-11 09:29:53 | [Hexta.PushCampaigns.WebPush](https://www.nuget.org/packages/Hexta.PushCampaigns.WebPush) | 0.9.0 | HextaSoft Digital Solutions | Web Push (browser) provider for Hexta.PushCampaigns: RFC 8030 delivery, RFC 829… |
+| 2026-12-11 09:34:19 | [Subrange.EntityFrameworkCore](https://www.nuget.org/packages/Subrange.EntityFrameworkCore) | 0.2.0 | Qluxzz | Stores Subrange types in Entity Framework Core as the plain numbers they hold,… |
+| 2026-12-11 09:35:34 | [BGPLite.Protocol](https://www.nuget.org/packages/BGPLite.Protocol) | 0.1.0 | Mikhail Movchan | Zero-dependency, BCL-only BGP-4 protocol library for .NET — RFC 4271/4760/5492/… |
+| 2026-12-11 09:40:11 | [Twenty57.Builder.ApplicationRuntime.Interfaces](https://www.nuget.org/packages/Twenty57.Builder.ApplicationRuntime.Interfaces) | 0.0.1 | Twenty57 | Defines the interfaces to enable the application runtime SDK to interface with… |
+| 2026-12-11 09:40:11 | [Twenty57.Builder.ApplicationRuntime.Sdk](https://www.nuget.org/packages/Twenty57.Builder.ApplicationRuntime.Sdk) | 0.0.1 | Twenty57 | Serves as the driver for executing a generated application. |
+| 2026-12-11 09:40:11 | [Twenty57.Builder.ApplicationRuntime.Sdk.Auth](https://www.nuget.org/packages/Twenty57.Builder.ApplicationRuntime.Sdk.Auth) | 0.0.1 | Twenty57 | Adds Microsoft Entra ID sign-in, a session cookie and the /auth endpoints to a… |
+| 2026-12-11 09:40:25 | [NET.Pdf.Runtime.Linux.X64.Part1](https://www.nuget.org/packages/NET.Pdf.Runtime.Linux.X64.Part1) | 0.4.1 | Runtime | Native linux-x64 tools for NET.Pdf. Part 1 of 2. |
+| 2026-12-11 09:40:32 | [NET.Pdf.Runtime.Linux.X64.Part2](https://www.nuget.org/packages/NET.Pdf.Runtime.Linux.X64.Part2) | 0.4.1 | Runtime | Native linux-x64 tools for NET.Pdf. Part 2 of 2. |
+| 2026-12-11 09:40:44 | [NET.Pdf.Runtime.Win.X64.Part1](https://www.nuget.org/packages/NET.Pdf.Runtime.Win.X64.Part1) | 0.4.1 | Runtime | Native win-x64 tools for NET.Pdf. Part 1 of 2. |
+| 2026-12-11 09:40:52 | [R4V9N1.Runeskald](https://www.nuget.org/packages/R4V9N1.Runeskald) | 1.1.3 | R4V9N1 | Shared library for Valheim BepInEx mods: safe networking, server config sync, v… |
+| 2026-12-11 09:40:53 | [NET.Pdf.Runtime.Win.X64.Part2](https://www.nuget.org/packages/NET.Pdf.Runtime.Win.X64.Part2) | 0.4.1 | Runtime | Native win-x64 tools for NET.Pdf. Part 2 of 2. |
+| 2026-12-11 09:42:25 | [CampaignCanvas.Automate](https://www.nuget.org/packages/CampaignCanvas.Automate) | 1.3.9 | CampaignCanvas | Umbraco Automate triggers and actions for CampaignCanvas. Start automations fro… |
+| 2026-12-11 09:54:50 | [Computerwelt.Agents](https://www.nuget.org/packages/Computerwelt.Agents) | 26.12.9140 | theolivenbaum | Coding-agent CLIs (Claude Code, Codex, Copilot, Mistral Vibe, pi, OpenCode, Gro… |
+| 2026-12-11 09:54:52 | [Computerwelt.Containers](https://www.nuget.org/packages/Computerwelt.Containers) | 26.12.9140 | theolivenbaum | Run OCI (Docker) images in the Computerwelt Linux sandbox: images pulled and ca… |
+| 2026-12-11 09:55:03 | [Computerwelt.Unkernel](https://www.nuget.org/packages/Computerwelt.Unkernel) | 26.12.9140 | theolivenbaum | A real Linux kernel (unkernel: Linux compiled to WebAssembly, running aarch64 u… |
+| 2026-12-11 09:55:05 | [Computerwelt.WebAssembly](https://www.nuget.org/packages/Computerwelt.WebAssembly) | 26.12.9140 | theolivenbaum | A managed WebAssembly engine (interpreter and IL compiler) for the Computerwelt… |
 
 ## Data source
 
