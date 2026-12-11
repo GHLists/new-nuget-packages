@@ -1,0 +1,23 @@
+created_at,package,version,authors,description
+2026-12-11T07:18:41.99Z,SpinYaff.Data.Legacy,4.1.1,Ingo Herbote,"SpinYaff upgrade path for databases of YAF.NET versions before the Entity Framework baseline (OrmLite, with its own copy of ServiceStack.OrmLite). Every forum host needs it: the upgrade runs it before the EF migrations. SpinYaff is based on YAF.NET (YetAnotherForum.NET)."
+2026-12-11T07:18:43.5Z,SpinYaff.Types,4.1.1,Ingo Herbote,SpinYaff Types and Definitions. SpinYaff is based on YAF.NET (YetAnotherForum.NET).
+2026-12-11T07:18:44.823Z,SpinYaff.Web,4.1.1,Ingo Herbote,SpinYaff Web Tag- and Html Helpers and BBCode Extensions. SpinYaff is based on YAF.NET (YetAnotherForum.NET).
+2026-12-11T07:19:47.353Z,PdfEngine.Abstractions,1.0.0,Ramana Reddy Chamakura,"UI-neutral contracts and models of the PdfEngine PDF engine: documents, pages, rendering requests, text, annotations and forms."
+2026-12-11T07:19:48.71Z,PdfEngine.Vector,1.0.0,Ramana Reddy Chamakura,"Pure C# PDF engine: parser, document model, content stream interpreter, text extraction and search, editing, forms, signatures and saving. No native code."
+2026-12-11T07:19:49.843Z,PdfEngine.Vector.Skia,1.0.0,Ramana Reddy Chamakura,Portable Skia (CPU raster) renderer for the PdfEngine.Vector display list: renders PDF pages to BGRA pixels on any platform that SkiaSharp supports.
+2026-12-11T07:23:23.753Z,Athenex.Whimclean.Auditing.EntityFrameworkCore,2.2.0,Athenex,"EF Core storage for the Whimclean audit log: the table mapping of the audit entry and a writer that commits each entry through its own DbContext, outside the command's unit of work."
+2026-12-11T07:23:41.277Z,MechEyeApiNet,2.7.0,Mech-Mind Robotics Technologies,Mech-Eye API (C#)
+2026-12-11T07:35:53.1Z,Cs3270,2026.12.11.735,Kyle Benzo,"Drive IBM mainframe (TN3270) sessions from .NET through the s3270 scripting emulator: send keys and text, read the screen, wait for host events. A C# port of the Python p3270 library."
+2026-12-11T07:53:04.36Z,Pycom.Foundation,0.3.0-alpha,Pycom,"Dependency-light pagination, validation, time, calendar, Vietnamese text, and phone primitives for Pycom SDKs and applications."
+2026-12-11T07:53:09.02Z,FubonNeo,2.5.0,Fubon Securities,Fubon Securities Neo SDK — .NET bindings for trading and market data.
+2026-12-11T08:01:07.46Z,AuthIMO.Server.AspNetCore,0.1.1,Evotec,"AuthIMO.Server for ASP.NET Core: an authentication scheme, one authorization policy per permission, and the sign-in endpoints. Targets .NET 10."
+2026-12-11T08:01:08.933Z,AuthIMO.Server.HttpListener,0.1.1,Evotec,"AuthIMO.Server for HttpListener hosts: Negotiate selection, session cookies, CSRF and the sign-in endpoints. Targets .NET 10 and .NET Framework 4.7.2."
+2026-12-11T08:01:10.36Z,AuthIMO.Server.Entra,0.1.1,Evotec,"Certificate self-rotation of a service's own Entra ID app registration, through GraphEssentialsX, for AuthIMO.Server hosts. Targets .NET 10 and .NET Framework 4.7.2."
+2026-12-11T08:01:11.837Z,AuthIMO.Server.Ldap,0.1.1,Evotec,"Active Directory sign-in over LDAP for AuthIMO.Server, for hosts that can't use Windows logon. Targets .NET 10 and .NET Framework 4.7.2."
+2026-12-11T08:01:13.19Z,AuthIMO.Server.Oidc,0.1.1,Evotec,"OpenID Connect sign-in (Entra ID, Google and standard providers) for AuthIMO.Server consoles. Targets .NET 10 and .NET Framework 4.7.2."
+2026-12-11T08:01:15.107Z,AuthIMO.Server.Otp,0.1.1,Evotec,AuthIMO one-time codes (TOTP) as the second factor for AuthIMO.Server console sign-in. Targets .NET 10.
+2026-12-11T08:01:16.607Z,AuthIMO.Server.Passkeys,0.1.1,Evotec,Passkey (WebAuthn) sign-in for AuthIMO.Server local accounts. Targets .NET 10.
+2026-12-11T08:01:17.97Z,AuthIMO.Server.AspNetCore.HtmlForgeX,0.1.1,Evotec,"HtmlForgeX access policy for ASP.NET Core hosts that sign people in with AuthIMO.Server: pages, links and actions follow the caller's permissions. Targets .NET 10."
+2026-12-11T08:01:19.463Z,AuthIMO.Server.HttpListener.HtmlForgeX,0.1.1,Evotec,"HtmlForgeX access policy for HttpListener hosts that sign people in with AuthIMO.Server: pages, links and actions follow the caller's permissions. Targets .NET 10 and .NET Framework 4.7.2."
+2026-12-11T08:06:12.823Z,Devinno.Vision.View,0.2.0,Devinno,The result view of Devinno.Vision without a UI toolkit: what to show (DvVisionView) and how it is drawn with SkiaSharp. Used through Devinno.Vision.UI (Devinno.UI screens) or Devinno.Vision.WinForms (WinForms forms).
+2026-12-11T08:06:14.87Z,Devinno.Vision.WinForms,0.2.0,Devinno,"Result view for Devinno.Vision as a WinForms control — image, overlays, judgment, disabled-step warning and ROI drag editing. No Devinno.UI needed."
