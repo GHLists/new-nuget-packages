@@ -1,0 +1,27 @@
+created_at,package,version,authors,description
+2026-12-11T22:19:24.927Z,GenHTTP.Lambda.Sources,0.15.0,Andreas Nägeli,Open-source code browser and read-only git repository endpoints for GenHTTP Lambda.
+2026-12-11T22:19:25.633Z,GenHTTP.Lambda.Web,0.15.0,Andreas Nägeli,"Frontend bundle serving, localization, branding and prerendering primitives for GenHTTP Lambda components."
+2026-12-11T22:19:26.33Z,GenHTTP.Lambda.Integrations.Local,0.15.0,Andreas Nägeli,Local filesystem and in-memory logging integrations for GenHTTP Lambda.
+2026-12-11T22:19:27.247Z,GenHTTP.Lambda.Administration,0.15.0,Andreas Nägeli,Operator administration panel for GenHTTP Lambda installations.
+2026-12-11T22:19:28.003Z,GenHTTP.Lambda.Integrations.ClaudeCode,0.15.0,Andreas Nägeli,Claude Code build agent integration for GenHTTP Lambda.
+2026-12-11T22:19:28.72Z,GenHTTP.Lambda.Mcp,0.15.0,Andreas Nägeli,Model Context Protocol (MCP) endpoints for GenHTTP Lambda: agent and operator tool servers.
+2026-12-11T22:19:29.48Z,GenHTTP.Lambda.Rest,0.15.0,Andreas Nägeli,"REST API component for GenHTTP Lambda, with OpenAPI documentation and Scalar UI."
+2026-12-11T22:19:30.15Z,GenHTTP.Lambda.Execution,0.15.0,Andreas Nägeli,"Lambda routing and execution handler for GenHTTP Lambda: serves apps by domain, subdomain, path and feature preview."
+2026-12-11T22:19:30.887Z,GenHTTP.Lambda.Integrations.PostgreSql,0.15.0,Andreas Nägeli,PostgreSQL database integration for GenHTTP Lambda: dedicated schemas and isolated roles per app.
+2026-12-11T22:19:31.89Z,GenHTTP.Lambda.Core,0.15.0,Andreas Nägeli,"Core runtime and services of GenHTTP Lambda: compiles, hosts and manages dynamic C# web apps on GenHTTP."
+2026-12-11T22:19:32.58Z,GenHTTP.Lambda.Server,0.15.0,Andreas Nägeli,"Server host runner for GenHTTP Lambda: engine selection, TLS/ACME certificates, health probes and environment settings."
+2026-12-11T22:19:33.33Z,GenHTTP.Lambda.Integrations.Sqlite,0.15.0,Andreas Nägeli,SQLite database integration for GenHTTP Lambda.
+2026-12-11T22:19:34.357Z,GenHTTP.Lambda.Editing,0.15.0,Andreas Nägeli,Web editor and git repository endpoints for managing GenHTTP Lambda apps.
+2026-12-11T22:19:34.983Z,GenHTTP.Lambda.Api,0.15.0,Andreas Nägeli,"Public extension API for GenHTTP Lambda: integration contracts for databases, file storage, secrets, logging and build agents."
+2026-12-11T22:19:35.88Z,GenHTTP.Lambda.Landing,0.15.0,Andreas Nägeli,"Landing page, /build workspace, /ship guide and /showcase UI for self-hosted and custom GenHTTP Lambda hosts."
+2026-12-11T22:19:42.093Z,Bavimail,2.0.0,ByteStudios,Official Bavimail .NET SDK
+2026-12-11T22:34:43.267Z,Steverzag.QueryShaper.EntityFrameworkCore.Sqlite,0.16.0-preview,steverzag,"SQLite presets for Steverzag.QueryShaper.EntityFrameworkCore: the members, sort types and filter conditions SQLite can't run, so a request that needs one is a 400 instead of a failure when the query runs."
+2026-12-11T22:35:57.22Z,Steverzag.QueryShaper.EntityFrameworkCore.SqlServer,0.16.0-preview,steverzag,"SQL Server presets for Steverzag.QueryShaper.EntityFrameworkCore: the members, sort types and filter conditions SQL Server can't run, so a request that needs one is a 400 instead of a failure when the query runs."
+2026-12-11T22:36:11.21Z,Steverzag.QueryShaper.EntityFrameworkCore.PostgreSql,0.16.0-preview,steverzag,"PostgreSQL presets for Steverzag.QueryShaper.EntityFrameworkCore: the members, sort types and filter conditions PostgreSQL can't run, so a request that needs one is a 400 instead of a failure when the query runs."
+2026-12-11T22:39:19.713Z,Synker.MudBlazor.Transition,0.2.3,Fazzani,"Animated Razor components for MudBlazor with English and French labels, theme support and reduced motion."
+2026-12-11T22:45:38.007Z,Arc56.Generated.AlgoNode.nup-run-site,1.0.1.2026121122,AlgoNode,Generated ARC-56 Algorand smart-contract clients for AlgoNode/nup-run-site.
+2026-12-11T22:52:07.58Z,EByte.Splicer,0.1.0,EByte,"Host side of Splicer: load plug-ins into collectible AssemblyLoadContexts, let them use each other through interfaces and unload them completely at run time, with leak diagnostics and hot reload."
+2026-12-11T22:52:08.157Z,EByte.Splicer.Abstractions,0.1.0,EByte,"Types shared by Splicer hosts and plug-ins: IPlugin, PluginInfo, IExtensions<T> and the [SplicerContract] and [SplicerPlugin] attributes."
+2026-12-11T22:52:08.687Z,EByte.Splicer.Sdk,0.1.0,EByte,"MSBuild project SDK for Splicer plug-ins: enables dynamic loading, references EByte.Splicer.Abstractions at compile time only, keeps shared assemblies out of the plug-in folder, marks contract assemblies and deploys plug-ins to the host's plug-in directory."
+2026-12-11T22:57:57.97Z,DotNetEfCore.Cli,1.0.13-preview,Dion Leurink,"Command-line tool that reflects over an existing Entity Framework Core application's compiled assembly to inspect its EF Core model and run read-only LINQ-style queries from a shell, a script or an agent that runs shell commands, without writing app code. This build targets EF Core 10 (net10.0) app…"
+2026-12-11T22:58:03.17Z,DotNetEfCore.Cli.EfCore11,1.0.13-preview,Dion Leurink,"Command-line tool that reflects over an existing Entity Framework Core application's compiled assembly to inspect its EF Core model and run read-only LINQ-style queries from a shell, a script or an agent that runs shell commands, without writing app code. This build targets EF Core 11 (net11.0) app…"
