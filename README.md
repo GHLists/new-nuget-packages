@@ -12,36 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 00:20 UTC
+## Latest list — 2026-12-11 01:18 UTC
 
-New packages created between 2026-12-10 23:18 UTC and 2026-12-11 00:20 UTC.
+New packages created between 2026-12-11 00:20 UTC and 2026-12-11 01:18 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-11T00-20-06-076724Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-11T01-18-53-94453Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-10 23:23:55 | [Akov.DataGenerator.Ai](https://www.nuget.org/packages/Akov.DataGenerator.Ai) | 3.0.0 | Oleksandr Kovanev | LLM-backed value pools for Akov.DataGenerator. A [llm:prompt] template placehol… |
-| 2026-12-10 23:24:06 | [Akov.DataGenerator.Tool](https://www.nuget.org/packages/Akov.DataGenerator.Tool) | 3.0.0 | Oleksandr Kovanev | Command line tool and MCP server for Akov.DataGenerator. Generates deterministi… |
-| 2026-12-10 23:42:35 | [AJDBLib.Core](https://www.nuget.org/packages/AJDBLib.Core) | 1.0.0 | AJDBLib.Core | A lightweight, SQL-first, provider-neutral ADO.NET micro-ORM. |
-| 2026-12-10 23:42:37 | [AJDBLib.Core.DependencyInjection](https://www.nuget.org/packages/AJDBLib.Core.DependencyInjection) | 1.0.0 | AJDBLib.Core.DependencyInject… | Dependency injection registration for AJDBLib.Core. |
-| 2026-12-10 23:42:38 | [AJDBLib.Core.MySql](https://www.nuget.org/packages/AJDBLib.Core.MySql) | 1.0.0 | AJDBLib.Core.MySql | Native MySQL bulk insert and dependency injection integration for AJDBLib.Core… |
-| 2026-12-10 23:42:39 | [AJDBLib.Core.PostgreSql](https://www.nuget.org/packages/AJDBLib.Core.PostgreSql) | 1.0.0 | AJDBLib.Core.PostgreSql | Native PostgreSQL binary COPY and dependency injection integration for AJDBLib.… |
-| 2026-12-10 23:42:40 | [AJDBLib.Core.SQLite](https://www.nuget.org/packages/AJDBLib.Core.SQLite) | 1.0.0 | AJDBLib.Core.SQLite | SQLite connection and dependency injection integration for AJDBLib.Core. |
-| 2026-12-10 23:42:41 | [AJDBLib.Core.SqlServer](https://www.nuget.org/packages/AJDBLib.Core.SqlServer) | 1.0.0 | AJDBLib.Core.SqlServer | Native SQL Server bulk insert and dependency injection integration for AJDBLIB.… |
-| 2026-12-10 23:42:42 | [AJDBLib.FileDB](https://www.nuget.org/packages/AJDBLib.FileDB) | 1.0.0 | AJDBLib.FileDB | Lightweight JSON and JSON Lines file storage for .NET applications. |
-| 2026-12-10 23:46:03 | [Kuestenlogik.Bowire.Control](https://www.nuget.org/packages/Kuestenlogik.Bowire.Control) | 2.15.0 | Kuestenlogik | Bowire control panel — an on-screen stick and controls bound to method calls, w… |
-| 2026-12-11 00:00:09 | [Universal.Operative.Sdk.Discrete.Inference](https://www.nuget.org/packages/Universal.Operative.Sdk.Discrete.Inference) | 1.0.0 | Andrew Ong | In-process GGUF model inference for Universal.Operative.Sdk.Discrete. |
-| 2026-12-11 00:02:41 | [Shiny.Actors.Jobs](https://www.nuget.org/packages/Shiny.Actors.Jobs) | 1.0.0 | aritchie,ShinyLib | Fires Shiny.Actors reminders from a Shiny.Jobs background job, so they run when… |
-| 2026-12-11 00:02:41 | [Shiny.Actors.HttpServer](https://www.nuget.org/packages/Shiny.Actors.HttpServer) | 1.0.0 | aritchie,ShinyLib | Call Shiny.Actors from another process or device - actors and streams served ov… |
-| 2026-12-11 00:02:41 | [Shiny.Actors.Testing](https://www.nuget.org/packages/Shiny.Actors.Testing) | 1.0.0 | aritchie,ShinyLib | Test Shiny.Actors in one line: fake time, in-memory storage, recorded calls and… |
-| 2026-12-11 00:02:42 | [Shiny.Actors](https://www.nuget.org/packages/Shiny.Actors) | 1.0.0 | aritchie,ShinyLib | A small, AOT-safe, Orleans-style virtual actor framework that runs anywhere .NE… |
-| 2026-12-11 00:02:42 | [Shiny.Actors.Discovery](https://www.nuget.org/packages/Shiny.Actors.Discovery) | 1.0.0 | aritchie,ShinyLib | Find other devices serving Shiny.Actors on the local network over mDNS (Bonjour… |
-| 2026-12-11 00:02:43 | [Shiny.Actors.Mesh](https://www.nuget.org/packages/Shiny.Actors.Mesh) | 1.0.0 | aritchie,ShinyLib | Call Shiny.Actors between nearby devices over Shiny.UniversalHubs - Bluetooth L… |
-| 2026-12-11 00:02:43 | [Shiny.Actors.DocumentDb](https://www.nuget.org/packages/Shiny.Actors.DocumentDb) | 1.0.0 | aritchie,ShinyLib | Shiny.Actors state and reminders in Shiny.DocumentDb - SQLite on a device, or P… |
-| 2026-12-11 00:02:43 | [Shiny.Actors.Notifications](https://www.nuget.org/packages/Shiny.Actors.Notifications) | 1.0.0 | aritchie,ShinyLib | Turns Shiny.Actors reminders into OS-scheduled local notifications (Shiny.Notif… |
-| 2026-12-11 00:07:39 | [Patina.Annotations](https://www.nuget.org/packages/Patina.Annotations) | 1.0.0-rc001 | Tom Laird-McConnell | Ownership annotations for .NET ([Owned], [Owns], [Borrowed], [Releases], [OwnsW… |
-| 2026-12-11 00:07:41 | [Patina.NET](https://www.nuget.org/packages/Patina.NET) | 1.0.0-rc001 | Tom Laird-McConnell | Compile-time ownership checking for .NET: Rust-style move and borrow rules for… |
-| 2026-12-11 00:09:06 | [Anubinx.SDL3-CS](https://www.nuget.org/packages/Anubinx.SDL3-CS) | 2026.1210.1 | ppy Pty Ltd | Package Description |
+| 2026-12-11 00:39:15 | [Dekaf.Mirroring](https://www.nuget.org/packages/Dekaf.Mirroring) | 1.34.0 | Dekaf Contributors | MirrorMaker 2 utilities for the Dekaf Kafka client - translate consumer offsets… |
+| 2026-12-11 00:39:28 | [Dekaf.SchemaRegistry.ProtobufNet](https://www.nuget.org/packages/Dekaf.SchemaRegistry.ProtobufNet) | 1.34.0 | Dekaf Contributors | Schema Registry serialization for protobuf-net contract types with the Dekaf Ka… |
+| 2026-12-11 00:41:09 | [flcdrg.Aspire.Hosting.Azure.Storage.Commands.StorageExplorer](https://www.nuget.org/packages/flcdrg.Aspire.Hosting.Azure.Storage.Commands.StorageExplorer) | 1.0.4 | David Gardiner | Aspire commands to open Azure Storage resources in Azure Storage Explorer. |
+| 2026-12-11 00:53:50 | [OASSO.MessageSender](https://www.nuget.org/packages/OASSO.MessageSender) | 1.0.0 | TobiichiOrigami | 一个轻量级的 .NET Standard 2.0 消息推送客户端，内部使用 Newtonsoft.Json 序列化。 |
+| 2026-12-11 00:55:00 | [YScriptEngine.Graph](https://www.nuget.org/packages/YScriptEngine.Graph) | 1.0.0-alpha | Yes | Visual node-graph-to-C# transpilation support for YScriptEngine. |
 
 ## Data source
 
