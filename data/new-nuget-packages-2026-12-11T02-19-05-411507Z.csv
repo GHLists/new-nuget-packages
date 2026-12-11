@@ -1,0 +1,13 @@
+created_at,package,version,authors,description
+2026-12-11T01:28:09.99Z,apim-local,0.3.0,Josh Garverick,"A local Azure API Management gateway that runs policies from APIOps artifacts, with hot reload and debuggable policy expressions."
+2026-12-11T01:42:02.52Z,MetaFrm.Config.AppsettingsJsonFactoryConfig.net11.0,11.0.1,dsun,Meta Framework (Multi platform & Meta management)
+2026-12-11T01:47:42.78Z,MetaFrm.Database.Adapter.net11.0,11.0.1,dsun,Meta Framework (Multi platform & Meta management)
+2026-12-11T01:48:47.457Z,MASS4.Localization.Data.Locales,1.0.0,Bruno Massa,Pinned CLDR locale-parent and likely-subtag data for MASS4.Localization fallback policies.
+2026-12-11T01:54:06.43Z,ZL.IotEngine.OpcUa,3.0.0,UseThink,ZL.IotEngine 的可选 OPC UA 服务端包。把 OPC UA Server（OPCFoundation.NetStandard.Opc.Ua.Server）及其依赖从核心 ZL.IotEngine 中拆出：只做 PLC 采集、不需要 OPC UA 的宿主不再携带 17 个传递依赖；需要 OPC UA 的宿主额外引用本包。netstandard2.0 不受支持（SDK 无此 TFM）。
+2026-12-11T01:54:44.933Z,LHR.ADUser,1.0.0,lhrbu,Active Directory 用户资料查询库。基于全局编录（Global Catalog）与 Windows SSPI 免密认证，支持按 Windows 集成认证身份（DOMAIN\userId）、邮箱、UPN 或短账号跨多子域与互信域林查询用户资料及安全组，原生兼容 Native AOT。
+2026-12-11T01:55:08.037Z,ZL.IotHub.Testing,3.0.0,UseThink,ZL.IotHub 测试替身（开发依赖）：进程内 VirtualPlc + `virtual` 协议插件，用于业务逻辑单测/示例零外部依赖。不连接真实 PLC，不模拟 S7/Modbus 协议头与帧上限；请勿用于生产采集。
+2026-12-11T01:55:23.63Z,ZL.IotHub.Tools.Probe,3.0.0,UseThink,ZL.IotHub 进场前自检 CLI：离线校验点表 + 活体逐点探测；默认只读，写读回需显式 --allow-write + --write-tags。输出 Markdown/JSON，退出码可用于交付门禁。
+2026-12-11T01:55:50.977Z,MetaFrm.Database.MSSQL.net11.0,11.0.1,dsun,Meta Framework (Multi platform & Meta management)
+2026-12-11T02:01:15.473Z,MetaFrm.Service.DefaultService.net11.0,11.0.1,dsun,Meta Framework (Multi platform & Meta management)
+2026-12-11T02:02:13.523Z,M.Simple.Pinyin,1.0.0.2,Mr.Sunny,"Offline Chinese pinyin, initials and phrase matching without third-party runtime dependencies."
+2026-12-11T02:11:28.453Z,Kommander.Simulation,1.16.3,Andres Gutierrez,"Deterministic simulation testing primitives for Kommander: virtual time, a simulated transport and write-ahead log, seeded randomness, replayable plans and a plan shrinker"
