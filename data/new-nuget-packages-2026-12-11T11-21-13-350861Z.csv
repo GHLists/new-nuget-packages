@@ -1,0 +1,13 @@
+created_at,package,version,authors,description
+2026-12-11T10:26:16.64Z,Aph,0.1.0,APPHOUSE SRL,Shared building blocks of the APPHOUSE .NET applications.
+2026-12-11T10:38:40.453Z,Defra.Livestock.Sdk.Storage.Postgres,0.1.0,Defra,"PostgreSQL connection set-up for Livestock Information Service (LIS) .NET services: read-write and read-only pooled NpgsqlDataSource registrations, optional AWS IAM authentication, and an Entity Framework Core helper to put a DbContext on either pool."
+2026-12-11T10:38:40.75Z,Defra.Livestock.Sdk.Storage.Mongo,0.1.0,Defra,"MongoDB setup for Livestock Information Service (LIS) .NET services: a client factory for the configured database, camel-case BSON conventions, and AWS IAM authentication support."
+2026-12-11T10:50:51.26Z,OfflineSql.AdoNet,0.1.0,Ahmed1Galal,"An ADO.NET library that enables SQL Server clients to operate offline and synchronize changes once connectivity is restored, with automatic conflict detection and resolution."
+2026-12-11T10:57:25.507Z,ZoneTree.Sql,1.0.0,Ahmed Yasin Koculu,"ZoneTree.Sql is an embedded SQL database for .NET built on ZoneTree: SQLite syntax with strict types, serializable MVCC transactions, an ADO.NET provider and a zero-allocation native API."
+2026-12-11T10:57:56.38Z,ZoneTree.Sql.Cli,1.0.0,Ahmed Yasin Koculu,ztsql: an interactive shell for ZoneTree.Sql databases.
+2026-12-11T10:58:47.137Z,ZoneTree.Sql.Cli.linux-arm64,1.0.0,Ahmed Yasin Koculu,ztsql: an interactive shell for ZoneTree.Sql databases.
+2026-12-11T10:59:08.93Z,ZoneTree.Sql.Cli.linux-x64,1.0.0,Ahmed Yasin Koculu,ztsql: an interactive shell for ZoneTree.Sql databases.
+2026-12-11T10:59:23.947Z,ZoneTree.Sql.Cli.osx-arm64,1.0.0,Ahmed Yasin Koculu,ztsql: an interactive shell for ZoneTree.Sql databases.
+2026-12-11T10:59:53.8Z,ZoneTree.Sql.Cli.win-x64,1.0.0,Ahmed Yasin Koculu,ztsql: an interactive shell for ZoneTree.Sql databases.
+2026-12-11T11:00:10.923Z,ZoneTree.Sql.Cli.osx-x64,1.0.0,Ahmed Yasin Koculu,ztsql: an interactive shell for ZoneTree.Sql databases.
+2026-12-11T11:01:18.74Z,ZoneTree.Sql.Cli.any,1.0.0,Ahmed Yasin Koculu,ztsql: an interactive shell for ZoneTree.Sql databases.
