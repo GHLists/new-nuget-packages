@@ -12,25 +12,26 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 14:22 UTC
+## Latest list — 2026-12-11 15:18 UTC
 
-New packages created between 2026-12-11 13:19 UTC and 2026-12-11 14:22 UTC.
+New packages created between 2026-12-11 14:22 UTC and 2026-12-11 15:18 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-11T14-22-09-431786Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-11T15-18-58-340665Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-11 13:20:00 | [InterleavedBinaryJson](https://www.nuget.org/packages/InterleavedBinaryJson) | 0.0.1 | InterleavedBinaryJson | A serializer that writes JSON and binary payloads as interleaved stream segment… |
-| 2026-12-11 13:21:21 | [McLauncher.Download](https://www.nuget.org/packages/McLauncher.Download) | 2.0.0 | 你的名字 | Minecraft 启动器通用下载引擎：镜像降级、主机健康冷却、断点续传、SHA1 校验、分块并发下载。不依赖 WPF。 |
-| 2026-12-11 13:22:15 | [Stremio.Icons.Tizen](https://www.nuget.org/packages/Stremio.Icons.Tizen) | 5.20.0 | Stremio | Icon set for Stremio Tizen client. Icons are installed into the TPK's res/icons… |
-| 2026-12-11 13:28:49 | [MavLinkSharp.Generators](https://www.nuget.org/packages/MavLinkSharp.Generators) | 2.0.0 | TekLot | Roslyn source generator for MavLinkSharp that produces AOT-safe, zero-reflectio… |
-| 2026-12-11 13:33:47 | [Oscova.Agents.Plugins.DeepSeek](https://www.nuget.org/packages/Oscova.Agents.Plugins.DeepSeek) | 2.0.0 | Oscova | DeepSeek speech recognition and synthesis for Oscova Agents, using a saved Deep… |
-| 2026-12-11 13:34:00 | [Oscova.Agents.Plugins.LiveVoice](https://www.nuget.org/packages/Oscova.Agents.Plugins.LiveVoice) | 2.0.0 | Oscova | Local wake detection and interruptible voice conversations for Oscova Agents. |
-| 2026-12-11 13:38:23 | [Nethermind.Libp2p.Channels](https://www.nuget.org/packages/Nethermind.Libp2p.Channels) | 1.2.3 | Nethermind | Asynchronous byte channels with reference-counted buffer ownership |
-| 2026-12-11 13:45:04 | [Decerno.DotnetMetrics](https://www.nuget.org/packages/Decerno.DotnetMetrics) | 0.1.0 | DotnetMetrics | Code metrics for C#, F# and Visual Basic: complexity, Halstead, maintainability… |
-| 2026-12-11 13:48:43 | [Xui.Graphics.Rasterization](https://www.nuget.org/packages/Xui.Graphics.Rasterization) | 0.0.374-alpha | Xui Apps | Package Description |
-| 2026-12-11 13:48:44 | [Xui.Graphics.Tessellation](https://www.nuget.org/packages/Xui.Graphics.Tessellation) | 0.0.374-alpha | Xui Apps | Package Description |
-| 2026-12-11 13:51:12 | [NwUi.Server](https://www.nuget.org/packages/NwUi.Server) | 0.21.0 | NetWasm.UI contributors | Preview: server-side rendering for NetWasm.UI. Renders a component tree to HTML… |
+| 2026-12-11 14:40:39 | [Stremio.Node.Tizen](https://www.nuget.org/packages/Stremio.Node.Tizen) | 18.20.8.2 | Stremio | Node runtime for Tizen. |
+| 2026-12-11 14:44:26 | [critterstack](https://www.nuget.org/packages/critterstack) | 1.0.0 | Jeremy D. Miller | critterstack: AI agent coordination for the Critter Stack. Cross-repo dependenc… |
+| 2026-12-11 14:47:14 | [ItCompiles.Blazor](https://www.nuget.org/packages/ItCompiles.Blazor) | 1.0.0 | Paradox | Package Description |
+| 2026-12-11 14:47:26 | [BrukerSprRemoteAPI.Client](https://www.nuget.org/packages/BrukerSprRemoteAPI.Client) | 1.0.1 | BrukerSprRemoteAPI.Client | Package Description |
+| 2026-12-11 14:47:28 | [BrukerSprRemoteAPI](https://www.nuget.org/packages/BrukerSprRemoteAPI) | 1.0.1 | BrukerSprRemoteAPI | Package Description |
+| 2026-12-11 14:50:33 | [Arazor.Templates](https://www.nuget.org/packages/Arazor.Templates) | 0.3.0 | fanglin | dotnet new templates for Arazor: dotnet new arazor is a desktop application who… |
+| 2026-12-11 14:53:27 | [ANcpLua.Ward](https://www.nuget.org/packages/ANcpLua.Ward) | 0.1.0 | Alexander Nachtmann | Roslyn rules for code that coding agents write: swallowed failures, discarded r… |
+| 2026-12-11 14:53:28 | [ANcpLua.Ward.Cli](https://www.nuget.org/packages/ANcpLua.Ward.Cli) | 0.1.0 | Alexander Nachtmann | `ward`: the rules of the ANcpLua.Ward analyzers for coding agents. `ward brief`… |
+| 2026-12-11 14:57:51 | [OpenEphys.EphysVisualization.Design](https://www.nuget.org/packages/OpenEphys.EphysVisualization.Design) | 0.1.0 | Open Ephys | GPU-drawn GUI elements for multichannel electrophysiology in Bonsai. |
+| 2026-12-11 15:05:14 | [MiniResp](https://www.nuget.org/packages/MiniResp) | 0.1.0 | azevedo1z | An in-process RESP2 test server for .NET: fake clock, direct state access, comm… |
+| 2026-12-11 15:05:15 | [MiniResp.StackExchangeRedis](https://www.nuget.org/packages/MiniResp.StackExchangeRedis) | 0.1.0 | azevedo1z | Connects StackExchange.Redis to a MiniResp test server through an in-memory str… |
+| 2026-12-11 15:09:18 | [Flywheel](https://www.nuget.org/packages/Flywheel) | 0.1.0 | Willem Meints | Inertia.js v3 server-side adapter for ASP.NET Core minimal APIs and MVC. |
 
 ## Data source
 

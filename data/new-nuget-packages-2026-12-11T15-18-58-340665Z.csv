@@ -1,0 +1,13 @@
+created_at,package,version,authors,description
+2026-12-11T14:40:39.53Z,Stremio.Node.Tizen,18.20.8.2,Stremio,Node runtime for Tizen.
+2026-12-11T14:44:26.58Z,critterstack,1.0.0,Jeremy D. Miller,"critterstack: AI agent coordination for the Critter Stack. Cross-repo dependency plans, GitHub CI and NuGet observation, agent claims, and MCP tools agents block on instead of polling. It visualizes progress and never starts work itself."
+2026-12-11T14:47:14.21Z,ItCompiles.Blazor,1.0.0,Paradox,Package Description
+2026-12-11T14:47:26.943Z,BrukerSprRemoteAPI.Client,1.0.1,BrukerSprRemoteAPI.Client,Package Description
+2026-12-11T14:47:28.48Z,BrukerSprRemoteAPI,1.0.1,BrukerSprRemoteAPI,Package Description
+2026-12-11T14:50:33.98Z,Arazor.Templates,0.3.0,fanglin,dotnet new templates for Arazor: dotnet new arazor is a desktop application whose window is written in an .arazor file.
+2026-12-11T14:53:27.82Z,ANcpLua.Ward,0.1.0,Alexander Nachtmann,"Roslyn rules for code that coding agents write: swallowed failures, discarded results, blocking async, hidden clocks, placeholders. Each rule has a fix an agent can apply; `ward explain <ID>` (package ANcpLua.Ward.Cli) prints it."
+2026-12-11T14:53:28.963Z,ANcpLua.Ward.Cli,0.1.0,Alexander Nachtmann,"`ward`: the rules of the ANcpLua.Ward analyzers for coding agents. `ward brief` before writing code, `dotnet build | ward why` after it, `ward explain WD2002` for one rule."
+2026-12-11T14:57:51.877Z,OpenEphys.EphysVisualization.Design,0.1.0,Open Ephys,GPU-drawn GUI elements for multichannel electrophysiology in Bonsai.
+2026-12-11T15:05:14.347Z,MiniResp,0.1.0,azevedo1z,"An in-process RESP2 test server for .NET: fake clock, direct state access, command log, no Docker, no dependencies."
+2026-12-11T15:05:15.217Z,MiniResp.StackExchangeRedis,0.1.0,azevedo1z,"Connects StackExchange.Redis to a MiniResp test server through an in-memory stream, with no socket."
+2026-12-11T15:09:18.437Z,Flywheel,0.1.0,Willem Meints,Inertia.js v3 server-side adapter for ASP.NET Core minimal APIs and MVC.
