@@ -1,0 +1,9 @@
+created_at,package,version,authors,description
+2026-12-11T19:20:45.433Z,DotNetDiag.HealthChecks.Azure.KeyVault.Certificates,11.0.6,Xabaril Contributors,HealthChecks.Azure.KeyVault.Certificates is the health check package for Azure Key Vault certificates
+2026-12-11T19:23:43.707Z,Stowpot.Client,0.1.0,Stowpot contributors,Typed .NET client for the Stowpot REST API.
+2026-12-11T19:27:49.39Z,Pikcube.TempoLib,0.0.1,Pikcube,Async patching library for .net
+2026-12-11T19:37:59.777Z,Toolbox.NeoVeldrid,1.0.0,"Javier ""Ciberman"" Mora","A low-level, hardware-accelerated graphics and compute library for .NET, with backends for Vulkan, Direct3D 11, and OpenGL. NeoVeldrid can be used to create high-performance 2D and 3D games, simulations, tools, and other graphical applications."
+2026-12-11T19:39:58.367Z,Toolbox.NeoVeldridSPIRV,1.0.0,"Javier ""Ciberman"" Mora","SPIR-V cross-compilation for NeoVeldrid using Silk.NET. Compiles GLSL to SPIR-V and cross-compiles SPIR-V to HLSL, GLSL, and ESSL."
+2026-12-11T20:08:05.63Z,Stilo.Diagrams,1.0.0,Francesco Paolo Passaro,"Stilo Diagrams - Blazor diagram editor with shapes, connectors, templates, data binding, and SVG export."
+2026-12-11T20:08:46.47Z,Progmasoft.InvokeLibZstd.NET,1.6.0.1,Progmasoft,"libzstd's stable API (zstd.h, zdict.h, zstd_errors.h) one to one, as P/Invoke declarations, with libzstd for every platform. For what Progmasoft.LibZstd.NET does not cover: pointers, C's names, error codes, memory freed by the caller. Not for Visual Basic, which has no pointers: use Progmasoft.LibZ…"
+2026-12-11T20:09:34.227Z,UsePurple.Sdk,1.0.0,Fuse Labs,"purple licensing and updates: activation, offline checks with signed replies (Ed25519), device identity, update checks and a Beta toggle."
