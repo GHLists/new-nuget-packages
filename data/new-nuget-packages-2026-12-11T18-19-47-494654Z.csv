@@ -1,0 +1,36 @@
+created_at,package,version,authors,description
+2026-12-11T17:19:00.917Z,WolverineFx.Aspire.Hosting.Pubsub,7.0.0,"Jeremy D. Miller,Babu Annamalai,Jaedyn Tonee",".NET Aspire hosting integration for the Google Cloud Pub/Sub emulator, for Wolverine's GCP Pub/Sub transport"
+2026-12-11T17:19:05.447Z,WolverineFx.Http.JsonPatch,7.0.0,"Jeremy D. Miller,Babu Annamalai,Jaedyn Tonee",JSON Patch (RFC 6902) support for Wolverine HTTP Endpoints
+2026-12-11T17:19:12.537Z,WolverineFx.Actors,7.0.0,"Jeremy D. Miller,Babu Annamalai,Jaedyn Tonee","Actors for Wolverine: stateful sagas kept in memory on exactly one node, placed on global partitioned slots"
+2026-12-11T17:19:14.757Z,WolverineFx.Bobcat.Http,7.0.0,"Jeremy D. Miller,Babu Annamalai,Jaedyn Tonee","Wolverine.HTTP acts for WolverineFx.Bobcat specifications through Alba: WhenPosted, WhenPut, WhenPatched and WhenDeleted with the route resolved from the request type, a template or a route name; WhenReading GET acts that make a Query slice; any 2xx accepted, Scenario overrides, typed responses."
+2026-12-11T17:19:38.747Z,WolverineFx.ServiceDefaults,7.0.0,"Jeremy D. Miller,Babu Annamalai,Jaedyn Tonee",".NET Aspire style service defaults for the Critter Stack: OpenTelemetry for every Wolverine, Marten, Polecat, Fisher and CritterWatch ActivitySource and Meter, plus Wolverine health checks on the /health and /alive endpoints an Aspire AppHost's WithHttpHealthCheck() polls."
+2026-12-11T17:27:49.277Z,Meadowlark.Foundation.AppHost.Testing,0.11.0,Meadowlark Software,"For a Meadowlark service's tests: builds the service's host with the environment its Aspire app host's model gives it, run or published, so a setting the app host gives and the host does not read stops the test, not the deploy."
+2026-12-11T17:46:24.353Z,Hmz.Core.Ai.Anthropic,0.1.0,Hmz,"Anthropic provider adapter for Hmz.Core.Ai on the official Anthropic SDK: the provider anthropic (Claude models by API key, or any Anthropic-compatible gateway), with pooled HTTP clients, the SDK's own retries and timeout off, and classified Anthropic error bodies and stop reasons."
+2026-12-11T17:46:25.163Z,Hmz.Core.Ai.OpenAI,0.1.0,Hmz,"OpenAI provider adapter for Hmz.Core.Ai: the providers openai (OpenAI, Azure OpenAI) and openai-compatible (any OpenAI-protocol endpoint such as OpenRouter, DeepSeek, Groq, vLLM, Ollama or LiteLLM), with a configurable base URL and key header, pooled HTTP clients and classified OpenAI error bodies."
+2026-12-11T17:46:27.88Z,Hmz.Core.Ai,0.1.0,Hmz,"Provider-agnostic LLM client layer for Hmz backends on Microsoft.Extensions.AI: named profiles from configuration with hot reload, a provider registry, a per-profile pipeline (limits, fallbacks, classified errors, retries, OpenTelemetry), typed structured output, usage and cost, and versioned promp…"
+2026-12-11T17:46:28.653Z,Hmz.Core.Ai.Google,0.1.0,Hmz,"Google provider adapter for Hmz.Core.Ai on the official Google.GenAI SDK: the providers google (Gemini API key) and vertex (Vertex AI project, location and credentials), with native JSON-schema output, pooled HTTP clients and classified Google error bodies."
+2026-12-11T17:46:29.397Z,Hmz.Core.Ai.Testing,0.1.0,Hmz,"Test helpers for Hmz.Core.Ai: a scripted FakeChatClient (replies, failures, captured requests) behind the real profile pipeline, and a profile builder for test configuration."
+2026-12-11T17:49:30.79Z,Parshwa.Synqra,0.1.3,Parshwa,"Direct C# P/Invoke bindings and native runtime for Synqra, the C library: threads, mutexes, atomics, semaphores and thread pools."
+2026-12-11T17:51:48.783Z,Fast.Data.Compression.Abstractions,1.0.0,zhenlei520,Package Description
+2026-12-11T17:51:50.023Z,Fast.Data.Compression.GZip,1.0.0,zhenlei520,Package Description
+2026-12-11T17:51:51.543Z,Fast.Data.Compression.GZipStable.Net100,1.0.0,zhenlei520,Package Description
+2026-12-11T17:51:52.917Z,Fast.Data.Compression.GZipStable.Net461,1.0.0,zhenlei520,Package Description
+2026-12-11T17:51:54.287Z,Fast.Data.Compression.GZipStable.Net60,1.0.0,zhenlei520,Package Description
+2026-12-11T17:51:55.543Z,Fast.Data.Compression.GZipStable.Net80,1.0.0,zhenlei520,Package Description
+2026-12-11T17:51:56.727Z,Fast.Data.Compression.LZ4,1.0.0,zhenlei520,Package Description
+2026-12-11T17:51:58.027Z,Fast.Data.Compression.Zstandard,1.0.0,zhenlei520,Package Description
+2026-12-11T17:51:59.28Z,Fast.Data.Serialization.Abstractions,1.0.0,zhenlei520,Package Description
+2026-12-11T17:52:00.487Z,Fast.Data.Serialization.Json,1.0.0,zhenlei520,Package Description
+2026-12-11T17:52:01.76Z,Fast.Data.Serialization.NewtonsoftJson,1.0.0,zhenlei520,Package Description
+2026-12-11T17:52:03.007Z,Fast.Data.Serialization.Utf8Json,1.0.0,zhenlei520,Package Description
+2026-12-11T17:52:04.267Z,Fast.Data.Serialization.Yaml,1.0.0,zhenlei520,Package Description
+2026-12-11T17:52:12.63Z,Fast.System.Net.AspNetCore,1.0.0,zhenlei520,Package Description
+2026-12-11T17:52:13.79Z,Fast.System.Reflection,1.0.0,zhenlei520,Package Description
+2026-12-11T17:52:15.053Z,Fast.System.SourceGenerator,1.0.0,zhenlei520,Package Description
+2026-12-11T17:54:23.373Z,Devfoundry,0.1.3,Parshwa,"Direct C# P/Invoke bindings and native runtime for Devfoundry, the C library: command-line parsing, diagnostics, timers and benchmarks."
+2026-12-11T17:54:25.103Z,IsAiAgent,0.9.0,sdairs,"Detect whether the current process is being invoked by an AI coding agent, and identify which one."
+2026-12-11T17:55:53.01Z,OpenAutoMapper.OData,1.3.0,D. Ivahno,"OData over view models on ASP.NET Core minimal APIs, without runtime reflection (Native AOT): $select, $filter, $orderby, $expand, $apply, paging and $metadata, composed as parameterized SQL around build-time-checked OpenAutoMapper.Sql queries."
+2026-12-11T17:58:15.017Z,Patina.Runtime,1.0.0-rc002,Tom Laird-McConnell,"Pooled buffers checked by the Patina ownership analyzer: ValueBuffer<T> (inline or rented scratch space), PooledBuffer<T> (a storable ArrayPool rental) and PooledList<T> (a growable pooled list). One line with 'using var', no rent/try/finally/return."
+2026-12-11T18:00:22.833Z,RootBeer.Binding,0.1.2,wakeup44,"Unofficial .NET for Android binding of RootBeer 0.1.2, the Android root-detection library by Scott Alexander-Bown and Mat Rollings. Works in .NET Android and .NET MAUI (Android) apps. Includes async helpers (RootBeerChecker.IsRootedAsync / RunAllChecksAsync) and a per-check RootCheckReport."
+2026-12-11T18:00:47.68Z,Lockspan,0.1.3,Parshwa,"Direct C# P/Invoke bindings and native runtime for Lockspan, the C library: hashing, MACs, key derivation, AEAD encryption and secure random numbers."
+2026-12-11T18:08:34.997Z,Optimizely.Mark.AgentSdk,0.18.0,Optimizely,Mark Agent SDK: invoke Mark agents over a Personal Access Token (PAT) from .NET. Formerly Optimizely.Opal.AgentSdk.
