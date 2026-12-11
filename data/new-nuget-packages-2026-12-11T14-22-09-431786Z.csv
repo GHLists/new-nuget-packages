@@ -1,0 +1,12 @@
+created_at,package,version,authors,description
+2026-12-11T13:20:00.78Z,InterleavedBinaryJson,0.0.1,InterleavedBinaryJson,A serializer that writes JSON and binary payloads as interleaved stream segments.
+2026-12-11T13:21:21.9Z,McLauncher.Download,2.0.0,你的名字,Minecraft 启动器通用下载引擎：镜像降级、主机健康冷却、断点续传、SHA1 校验、分块并发下载。不依赖 WPF。
+2026-12-11T13:22:15.66Z,Stremio.Icons.Tizen,5.20.0,Stremio,Icon set for Stremio Tizen client. Icons are installed into the TPK's res/icons/ directory.
+2026-12-11T13:28:49.683Z,MavLinkSharp.Generators,2.0.0,TekLot,"Roslyn source generator for MavLinkSharp that produces AOT-safe, zero-reflection MAVLink message bindings from dialect XML."
+2026-12-11T13:33:47.507Z,Oscova.Agents.Plugins.DeepSeek,2.0.0,Oscova,"DeepSeek speech recognition and synthesis for Oscova Agents, using a saved DeepSeek credential."
+2026-12-11T13:34:00.187Z,Oscova.Agents.Plugins.LiveVoice,2.0.0,Oscova,Local wake detection and interruptible voice conversations for Oscova Agents.
+2026-12-11T13:38:23.07Z,Nethermind.Libp2p.Channels,1.2.3,Nethermind,Asynchronous byte channels with reference-counted buffer ownership
+2026-12-11T13:45:04.89Z,Decerno.DotnetMetrics,0.1.0,DotnetMetrics,"Code metrics for C#, F# and Visual Basic: complexity, Halstead, maintainability, coupling, hotspots, unusual changes, near-duplicates and a ranked refactoring queue."
+2026-12-11T13:48:43.563Z,Xui.Graphics.Rasterization,0.0.374-alpha,Xui Apps,Package Description
+2026-12-11T13:48:44.84Z,Xui.Graphics.Tessellation,0.0.374-alpha,Xui Apps,Package Description
+2026-12-11T13:51:12.17Z,NwUi.Server,0.21.0,NetWasm.UI contributors,"Preview: server-side rendering for NetWasm.UI. Renders a component tree to HTML on the server (ASP.NET Core or a NetWasm wasi:http service), with the data of keyed resources, for the browser app to hydrate."
