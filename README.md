@@ -12,22 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 20:20 UTC
+## Latest list — 2026-12-11 21:19 UTC
 
-New packages created between 2026-12-11 19:19 UTC and 2026-12-11 20:20 UTC.
+New packages created between 2026-12-11 20:20 UTC and 2026-12-11 21:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-11T20-20-22-038348Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-11T21-19-35-521869Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-11 19:20:45 | [DotNetDiag.HealthChecks.Azure.KeyVault.Certificates](https://www.nuget.org/packages/DotNetDiag.HealthChecks.Azure.KeyVault.Certificates) | 11.0.6 | Xabaril Contributors | HealthChecks.Azure.KeyVault.Certificates is the health check package for Azure… |
-| 2026-12-11 19:23:43 | [Stowpot.Client](https://www.nuget.org/packages/Stowpot.Client) | 0.1.0 | Stowpot contributors | Typed .NET client for the Stowpot REST API. |
-| 2026-12-11 19:27:49 | [Pikcube.TempoLib](https://www.nuget.org/packages/Pikcube.TempoLib) | 0.0.1 | Pikcube | Async patching library for .net |
-| 2026-12-11 19:37:59 | [Toolbox.NeoVeldrid](https://www.nuget.org/packages/Toolbox.NeoVeldrid) | 1.0.0 | Javier "Ciberman" Mora | A low-level, hardware-accelerated graphics and compute library for .NET, with b… |
-| 2026-12-11 19:39:58 | [Toolbox.NeoVeldridSPIRV](https://www.nuget.org/packages/Toolbox.NeoVeldridSPIRV) | 1.0.0 | Javier "Ciberman" Mora | SPIR-V cross-compilation for NeoVeldrid using Silk.NET. Compiles GLSL to SPIR-V… |
-| 2026-12-11 20:08:05 | [Stilo.Diagrams](https://www.nuget.org/packages/Stilo.Diagrams) | 1.0.0 | Francesco Paolo Passaro | Stilo Diagrams - Blazor diagram editor with shapes, connectors, templates, data… |
-| 2026-12-11 20:08:46 | [Progmasoft.InvokeLibZstd.NET](https://www.nuget.org/packages/Progmasoft.InvokeLibZstd.NET) | 1.6.0.1 | Progmasoft | libzstd's stable API (zstd.h, zdict.h, zstd_errors.h) one to one, as P/Invoke d… |
-| 2026-12-11 20:09:34 | [UsePurple.Sdk](https://www.nuget.org/packages/UsePurple.Sdk) | 1.0.0 | Fuse Labs | purple licensing and updates: activation, offline checks with signed replies (E… |
+| 2026-12-11 20:34:19 | [Saku.Hozon](https://www.nuget.org/packages/Saku.Hozon) | 1.0.0 | Saku | A save/load library for Godot 4 C# featuring source-generated serialization, ve… |
+| 2026-12-11 20:40:38 | [CliffFormat](https://www.nuget.org/packages/CliffFormat) | 1.0.2 | CLIFF contributors | Official .NET implementation of CLIFF 1.0/1.1: data model, parser, serializer a… |
+| 2026-12-11 20:40:40 | [CliffFormat.Cli](https://www.nuget.org/packages/CliffFormat.Cli) | 1.0.2 | CLIFF contributors | Command-line validator, RESX importer/exporter and catalog generator for CLIFF… |
+| 2026-12-11 20:40:41 | [CliffFormat.Converters](https://www.nuget.org/packages/CliffFormat.Converters) | 1.0.2 | CLIFF contributors | RESX, JSON, YAML, CSV, PO, XLIFF, Fluent, Android and iOS resource converters f… |
+| 2026-12-11 20:40:43 | [CliffFormat.Generators](https://www.nuget.org/packages/CliffFormat.Generators) | 1.0.2 | CLIFF contributors | Build-time C# and JSON catalog generation for CLIFF translation sets. |
+| 2026-12-11 20:40:44 | [CliffFormat.MSBuild](https://www.nuget.org/packages/CliffFormat.MSBuild) | 1.0.2 | CLIFF contributors | MSBuild task that generates RESX files from CLIFF documents in Visual Studio an… |
+| 2026-12-11 21:00:52 | [EFCore.SoftAudit.Core](https://www.nuget.org/packages/EFCore.SoftAudit.Core) | 1.3.0 | Maksym Chmel | Soft delete and audit fields for EF Core without an ASP.NET Core dependency: a… |
 
 ## Data source
 
