@@ -12,43 +12,43 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 12:19 UTC
+## Latest list — 2026-12-11 13:19 UTC
 
-New packages created between 2026-12-11 11:21 UTC and 2026-12-11 12:19 UTC.
+New packages created between 2026-12-11 12:19 UTC and 2026-12-11 13:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-11T12-19-26-899675Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-11T13-19-18-85764Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-11 11:24:57 | [FunFair.BuildVersion.any](https://www.nuget.org/packages/FunFair.BuildVersion.any) | 6.2.21.2628-pull-43… | FunFair | Build versioning tool. |
-| 2026-12-11 11:35:25 | [Osfx.ApiKeys](https://www.nuget.org/packages/Osfx.ApiKeys) | 0.6.21-preview | iosama | Osfx API keys: a tenant's machines call the endpoints you mark [ApiKey], with k… |
-| 2026-12-11 11:36:31 | [ZhEaIsNsAaBn.AspNetCore.APIResponses](https://www.nuget.org/packages/ZhEaIsNsAaBn.AspNetCore.APIResponses) | 0.9.0 | Hassan Ragai | Maps ZhEaIsNsAaBn.LayerResponse results to HTTP responses for ASP.NET Core: one… |
-| 2026-12-11 11:36:33 | [ZhEaIsNsAaBn.AspNetCore.ExceptionHandlers](https://www.nuget.org/packages/ZhEaIsNsAaBn.AspNetCore.ExceptionHandlers) | 0.9.0 | Hassan Ragai | ASP.NET Core IExceptionHandler set for ZhEaIsNsAaBn APIs: JSON, unauthorized, e… |
-| 2026-12-11 11:41:07 | [VesselStorage](https://www.nuget.org/packages/VesselStorage) | 0.1.0-alpha | Erik Barale | An Object Storage core library for .NET |
-| 2026-12-11 11:45:31 | [Layout.WatchDog.NET](https://www.nuget.org/packages/Layout.WatchDog.NET) | 1.5.0 | Israel Ulelu, Kelechi Onyekwe… | WatchDog is a Realtime Message, Event, HTTP (Request & Response) and Exception… |
-| 2026-12-11 11:46:17 | [Layout.WatchDog.NET.Agent](https://www.nuget.org/packages/Layout.WatchDog.NET.Agent) | 1.5.0 | Israel Ulelu, Kelechi Onyekwe… | WatchDog single-agent host. Wraps the WatchDog MCP endpoint into a Harness-base… |
-| 2026-12-11 11:46:35 | [Layout.WatchDog.NET.Mcp](https://www.nuget.org/packages/Layout.WatchDog.NET.Mcp) | 1.5.0 | Israel Ulelu, Kelechi Onyekwe… | WatchDog MCP Server extension. Exposes read-only log-analysis tools over the Mo… |
-| 2026-12-11 11:46:55 | [Layout.WatchDog.NET.OpenTelemetry](https://www.nuget.org/packages/Layout.WatchDog.NET.OpenTelemetry) | 1.5.0 | Israel Ulelu, Kelechi Onyekwe… | WatchDog resource metrics production and OTLP export. Includes continuous sampl… |
-| 2026-12-11 11:48:15 | [Layout.WatchDog.NET.Storages.MongoDb](https://www.nuget.org/packages/Layout.WatchDog.NET.Storages.MongoDb) | 1.5.0 | Israel Ulelu, Kelechi Onyekwe… | WatchDog Storage extension for MongoDB. Register with UseMongoDb(connectionStri… |
-| 2026-12-11 11:48:35 | [Layout.WatchDog.NET.Storages.MySql](https://www.nuget.org/packages/Layout.WatchDog.NET.Storages.MySql) | 1.5.0 | Israel Ulelu, Kelechi Onyekwe… | WatchDog Storage extension for MySQL. Register with UseMySql(connectionString)… |
-| 2026-12-11 11:48:51 | [Layout.WatchDog.NET.Storages.PostgreSql](https://www.nuget.org/packages/Layout.WatchDog.NET.Storages.PostgreSql) | 1.5.0 | Israel Ulelu, Kelechi Onyekwe… | WatchDog Storage extension for PostgreSQL. Register with UsePostgreSql(connecti… |
-| 2026-12-11 11:49:08 | [Layout.WatchDog.NET.Storages.Sqlite](https://www.nuget.org/packages/Layout.WatchDog.NET.Storages.Sqlite) | 1.5.0 | Israel Ulelu, Kelechi Onyekwe… | WatchDog Storage extension for SQLite. Register with UseSqlite(connectionString… |
-| 2026-12-11 11:49:18 | [Wwwxiz.NuGetDoctor](https://www.nuget.org/packages/Wwwxiz.NuGetDoctor) | 1.1.0 | wwwxiz | Diagnose .NET solution & NuGet version drift, target framework mismatches, and… |
-| 2026-12-11 11:49:30 | [Layout.WatchDog.NET.Storages.SqlServer](https://www.nuget.org/packages/Layout.WatchDog.NET.Storages.SqlServer) | 1.5.0 | Israel Ulelu, Kelechi Onyekwe… | WatchDog Storage extension for Microsoft SQL Server. Register with UseSqlServer… |
-| 2026-12-11 12:03:39 | [Xpleria.LightFrame](https://www.nuget.org/packages/Xpleria.LightFrame) | 0.2.0 | Neil Patrao | A lightweight framework for .NET Applications. |
-| 2026-12-11 12:04:23 | [Xpleria.LightFrame.Abstractions](https://www.nuget.org/packages/Xpleria.LightFrame.Abstractions) | 0.2.0 | Neil Patrao | The abstractions for LightFrame Libraries. |
-| 2026-12-11 12:04:42 | [Xpleria.LightFrame.Cloud](https://www.nuget.org/packages/Xpleria.LightFrame.Cloud) | 0.2.0 | Neil Patrao | The LightFrame extension for Cloud Applications. |
-| 2026-12-11 12:05:12 | [Xpleria.LightFrame.Configuration](https://www.nuget.org/packages/Xpleria.LightFrame.Configuration) | 0.2.0 | Neil Patrao | The modular configuration system for LightFrame Libraries. |
-| 2026-12-11 12:07:00 | [sf-mod-build](https://www.nuget.org/packages/sf-mod-build) | 0.8.1 | Richard Bejtlich | Builds a Starfield mod from one project file: Papyrus compile with your own Cre… |
-| 2026-12-11 12:07:05 | [Xpleria.LightFrame.Logging.Serilog](https://www.nuget.org/packages/Xpleria.LightFrame.Logging.Serilog) | 0.2.0 | Neil Patrao | The LightFrame extension for the Serilog logging framework. |
-| 2026-12-11 12:07:44 | [Xpleria.LightFrame.NewtonsoftJson](https://www.nuget.org/packages/Xpleria.LightFrame.NewtonsoftJson) | 0.2.0 | Neil Patrao | Compatibility package for LightFrame's legacy Newtonsoft.Json configuration mod… |
-| 2026-12-11 12:08:13 | [Xpleria.LightFrame.NLog](https://www.nuget.org/packages/Xpleria.LightFrame.NLog) | 0.2.0 | Neil Patrao | The LightFrame extension for NLog Logging Framework. |
-| 2026-12-11 12:08:31 | [Xpleria.LightFrame.Observability](https://www.nuget.org/packages/Xpleria.LightFrame.Observability) | 0.2.0 | Neil Patrao | The LightFrame OpenTelemetry and health-check extension. |
-| 2026-12-11 12:08:49 | [Xpleria.LightFrame.SelfHost](https://www.nuget.org/packages/Xpleria.LightFrame.SelfHost) | 0.2.0 | Neil Patrao | The LightFrame extension for Self-Host Applications. |
-| 2026-12-11 12:09:08 | [Xpleria.LightFrame.SelfHost.Topshelf](https://www.nuget.org/packages/Xpleria.LightFrame.SelfHost.Topshelf) | 0.2.0 | Neil Patrao | The Topshelf extension for Self-Host LightFrame Applications. |
-| 2026-12-11 12:09:26 | [Xpleria.LightFrame.Topshelf](https://www.nuget.org/packages/Xpleria.LightFrame.Topshelf) | 0.2.0 | Neil Patrao | The Topshelf extension for LightFrame Applications. |
-| 2026-12-11 12:09:46 | [Xpleria.LightFrame.Web](https://www.nuget.org/packages/Xpleria.LightFrame.Web) | 0.2.0 | Neil Patrao | The LightFrame extension for Web Applications. |
-| 2026-12-11 12:10:04 | [Xpleria.LightFrame.Web.Abstractions](https://www.nuget.org/packages/Xpleria.LightFrame.Web.Abstractions) | 0.2.0 | Neil Patrao | Contains the abstractions for a Xpleria ASP .NET Core Application. |
+| 2026-12-11 12:19:46 | [FusionMapper.Migration](https://www.nuget.org/packages/FusionMapper.Migration) | 1.2.0 | gandjustas | AutoMapper to FusionMapper migration tool: symbol-based, version-independent (A… |
+| 2026-12-11 12:19:47 | [FusionMapper.Testing](https://www.nuget.org/packages/FusionMapper.Testing) | 1.2.0 | gandjustas | Testing helpers for FusionMapper: precise allocation gates and reflection-based… |
+| 2026-12-11 12:21:17 | [ManagedCode.DataContext](https://www.nuget.org/packages/ManagedCode.DataContext) | 0.1.1 | ManagedCode | Shared result limits and Microsoft.Extensions.AI tools for database context. |
+| 2026-12-11 12:21:19 | [ManagedCode.DataContext.Cosmos](https://www.nuget.org/packages/ManagedCode.DataContext.Cosmos) | 0.1.1 | ManagedCode | Schema context and typed, partition-aware queries for Azure Cosmos DB for NoSQL… |
+| 2026-12-11 12:21:20 | [ManagedCode.DataContext.Documents](https://www.nuget.org/packages/ManagedCode.DataContext.Documents) | 0.1.1 | ManagedCode | Shared bounded document-query tools for EF Core document database providers. |
+| 2026-12-11 12:21:22 | [ManagedCode.DataContext.EntityFrameworkCore](https://www.nuget.org/packages/ManagedCode.DataContext.EntityFrameworkCore) | 0.1.1 | ManagedCode | Database schema and bounded SQL queries for SQLite, PostgreSQL, and SQL Server… |
+| 2026-12-11 12:21:23 | [ManagedCode.DataContext.MongoDB](https://www.nuget.org/packages/ManagedCode.DataContext.MongoDB) | 0.1.1 | ManagedCode | Bounded, typed MongoDB query tools backed by the MongoDB EF Core provider. |
+| 2026-12-11 12:21:24 | [ManagedCode.DataContext.Neo4j](https://www.nuget.org/packages/ManagedCode.DataContext.Neo4j) | 0.1.1 | ManagedCode | Graph context and bounded parameterized Cypher queries with the official Neo4j… |
+| 2026-12-11 12:21:26 | [ManagedCode.DataContext.VectorData](https://www.nuget.org/packages/ManagedCode.DataContext.VectorData) | 0.1.1 | ManagedCode | Bounded semantic search tools over Microsoft.Extensions.VectorData collections. |
+| 2026-12-11 12:22:57 | [Lobasoft.BusinessData.Abstractions](https://www.nuget.org/packages/Lobasoft.BusinessData.Abstractions) | 1.0.0 | Lobasoft.BusinessData.Abstrac… | Package Description |
+| 2026-12-11 12:23:28 | [Iiqka.Sdk.UiCreator](https://www.nuget.org/packages/Iiqka.Sdk.UiCreator) | 1.3.7 | KUKA Deutschland GmbH | The iiQKA.UI Creator is a tool to create and manage user interfaces for the iiQ… |
+| 2026-12-11 12:23:31 | [Iiqka.Sdk.UiCreator.Layouts](https://www.nuget.org/packages/Iiqka.Sdk.UiCreator.Layouts) | 1.3.7 | KUKA Deutschland GmbH | The iiQKA.UI Creator is a tool to create and manage user interfaces for the iiQ… |
+| 2026-12-11 12:23:33 | [Kuka.Client.Common](https://www.nuget.org/packages/Kuka.Client.Common) | 1.0.3 | Kuka.Client.Common | Package Description |
+| 2026-12-11 12:23:36 | [Kuka.Controller.Session](https://www.nuget.org/packages/Kuka.Controller.Session) | 1.0.3 | Kuka.Controller.Session | Package Description |
+| 2026-12-11 12:23:39 | [Kuka.InstanceManager.Hosting](https://www.nuget.org/packages/Kuka.InstanceManager.Hosting) | 1.4.0.978 | KUKA Deutschland GmbH | Core for hosting controller services |
+| 2026-12-11 12:23:41 | [Kuka.Program.KrlFileManagement](https://www.nuget.org/packages/Kuka.Program.KrlFileManagement) | 1.0.3 | Kuka.Program.KrlFileManagement | Package Description |
+| 2026-12-11 12:23:43 | [Kuka.Program.KrlFileManagement.Client](https://www.nuget.org/packages/Kuka.Program.KrlFileManagement.Client) | 1.0.3 | Kuka.Program.KrlFileManagemen… | Package Description |
+| 2026-12-11 12:23:45 | [Kuka.Robot](https://www.nuget.org/packages/Kuka.Robot) | 1.0.3 | Kuka.Robot | Package Description |
+| 2026-12-11 12:23:47 | [Kuka.Robot.Client](https://www.nuget.org/packages/Kuka.Robot.Client) | 1.0.3 | Kuka.Robot.Client | Package Description |
+| 2026-12-11 12:23:49 | [Kuka.Variables](https://www.nuget.org/packages/Kuka.Variables) | 1.0.3 | KUKA Deutschland GmbH | PublicSystemAPI for interacting with the system using high-level programming la… |
+| 2026-12-11 12:23:52 | [Kuka.Variables.Client](https://www.nuget.org/packages/Kuka.Variables.Client) | 1.0.3 | Kuka.Variables.Client | Package Description |
+| 2026-12-11 12:44:46 | [WebReportViewer.AspNetCore](https://www.nuget.org/packages/WebReportViewer.AspNetCore) | 0.1.0 | WebReportViewer contributors | Embed Crystal Reports (.rpt) in ASP.NET Core sites: a browser viewer component… |
+| 2026-12-11 12:44:47 | [WebReportViewer.RptFormat](https://www.nuget.org/packages/WebReportViewer.RptFormat) | 0.1.0 | WebReportViewer contributors | Reads Crystal Reports (.rpt) files in plain .NET, without the Crystal runtime:… |
+| 2026-12-11 12:51:34 | [InterceptorTGUI.Core](https://www.nuget.org/packages/InterceptorTGUI.Core) | 1.0.0 | Dominig12 | Shared state and versioned data contracts for InterceptorTGUI clients. |
+| 2026-12-11 12:51:35 | [InterceptorTGUI.Sdk](https://www.nuget.org/packages/InterceptorTGUI.Sdk) | 1.0.0 | Dominig12 | Typed read-only HTTP and SSE client for the local InterceptorTGUI service. |
+| 2026-12-11 12:51:36 | [InterceptorTGUI.Sdk.DependencyInjection](https://www.nuget.org/packages/InterceptorTGUI.Sdk.DependencyInjection) | 1.0.0 | Dominig12 | Optional IHttpClientFactory registration for InterceptorTGUI SDK consumers. |
+| 2026-12-11 12:59:17 | [SimpleDomain.TestHarness](https://www.nuget.org/packages/SimpleDomain.TestHarness) | 4.0.0 | Patrick Ineichen | Test harness for testing SimpleDomain event sourced aggregate roots. |
+| 2026-12-11 12:59:19 | [SimpleDomain.EventStore](https://www.nuget.org/packages/SimpleDomain.EventStore) | 4.0.0 | Patrick Ineichen | EventStoreDB persistence for SimpleDomain. |
+| 2026-12-11 13:00:14 | [Tassi](https://www.nuget.org/packages/Tassi) | 0.1.0 | Tassi | Official .NET library for the Tassi logistics API: shipping rates, shipments, l… |
 
 ## Data source
 
