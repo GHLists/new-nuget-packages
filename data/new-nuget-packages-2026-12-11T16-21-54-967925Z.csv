@@ -1,0 +1,14 @@
+created_at,package,version,authors,description
+2026-12-11T15:21:12.47Z,DotnetPackaging.Arch,10.1.51,SuperJMN,Sweatless application distributing experience
+2026-12-11T15:24:51.613Z,Stackfork.Hosting,0.1.0,Dmitry Kravchuk,Aspire AppHost support for stackfork: run the same stack as main or as an isolated per-task workspace with its own worktrees and ports.
+2026-12-11T15:37:30.51Z,FluentEndpoints,0.1.0,Dmitry Zhukovsky,"Source-generated, AOT-friendly endpoints for ASP.NET Core: one class per endpoint with a typed Handle method."
+2026-12-11T15:37:31.887Z,FluentEndpoints.Validation,0.1.0,Dmitry Zhukovsky,"Allocation-light, AOT-safe validators with a fluent rule API, independent of ASP.NET Core."
+2026-12-11T15:48:26.797Z,ArielEspinoza.Notifications,1.0.0,Ariel Espinoza,Core notification dispatcher and dependency injection extensions for ArielEspinoza.Notifications.
+2026-12-11T15:48:27.327Z,ArielEspinoza.Notifications.Slack,1.0.0,Ariel Espinoza,"Slack channel for ArielEspinoza.Notifications, posting messages through the Slack Web API."
+2026-12-11T15:48:27.873Z,ArielEspinoza.Notifications.Abstractions,1.0.0,Ariel Espinoza,"Core abstractions, interfaces, and contracts for the ArielEspinoza.Notifications multichannel system."
+2026-12-11T15:48:28.323Z,ArielEspinoza.Notifications.MailKit,1.0.0,Ariel Espinoza,MailKit SMTP email channel implementation for ArielEspinoza.Notifications.
+2026-12-11T15:48:28.783Z,ArielEspinoza.Notifications.SignalR,1.0.0,Ariel Espinoza,Real-time broadcast notification channel using ASP.NET Core SignalR for ArielEspinoza.Notifications.
+2026-12-11T15:48:29.26Z,ArielEspinoza.Notifications.EntityFrameworkCore,1.0.0,Ariel Espinoza,Entity Framework Core database persistence channel for ArielEspinoza.Notifications.
+2026-12-11T16:02:12.63Z,Sphere10.Framework.Web.Notion,3.2.4,Herman Schoenfeld,"Notion API clients for .NET: the official version 1 API (pages, blocks, databases, data sources, search, users, comments, file uploads, views) and the private version 3 API that Notion's own applications use, each with its own object model."
+2026-12-11T16:03:18.467Z,Prawnwire,0.1.0,Prawnwire,"The official .NET client for the Prawnwire email API: sending, activity, suppressions, newsletter contacts, agent mailboxes and webhook verification."
+2026-12-11T16:08:13.627Z,ArielEspinoza.Bones,0.2.0,Ariel Espinoza,CLI for creating the skeleton of .NET repositories (single- or multi-package)
