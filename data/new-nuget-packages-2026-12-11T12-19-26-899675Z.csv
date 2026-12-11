@@ -1,0 +1,30 @@
+created_at,package,version,authors,description
+2026-12-11T11:24:57.48Z,FunFair.BuildVersion.any,6.2.21.2628-pull-43…,FunFair,Build versioning tool.
+2026-12-11T11:35:25.207Z,Osfx.ApiKeys,0.6.21-preview,iosama,"Osfx API keys: a tenant's machines call the endpoints you mark [ApiKey], with keys its managers make and revoke."
+2026-12-11T11:36:31.543Z,ZhEaIsNsAaBn.AspNetCore.APIResponses,0.9.0,Hassan Ragai,"Maps ZhEaIsNsAaBn.LayerResponse results to HTTP responses for ASP.NET Core: one BaseResponse envelope with status, coded errors, trace and transaction ids, error-code to HTTP-status mapping, and per-request error localization."
+2026-12-11T11:36:33.533Z,ZhEaIsNsAaBn.AspNetCore.ExceptionHandlers,0.9.0,Hassan Ragai,"ASP.NET Core IExceptionHandler set for ZhEaIsNsAaBn APIs: JSON, unauthorized, external-service and fallback handlers that answer with the BaseResponse envelope, registered through a fluent builder that takes extra handlers. Problem details are written as the same envelope."
+2026-12-11T11:41:07.497Z,VesselStorage,0.1.0-alpha,Erik Barale,An Object Storage core library for .NET
+2026-12-11T11:45:31.593Z,Layout.WatchDog.NET,1.5.0,"Israel Ulelu, Kelechi Onyekwere, dolayout","WatchDog is a Realtime Message, Event, HTTP (Request & Response) and Exception logger and viewer for ASP.Net Core Web Apps and APIs. It allows developers log and view messages, events, http requests made to their web application and also exception caught during runtime in their web applications, al…"
+2026-12-11T11:46:17.18Z,Layout.WatchDog.NET.Agent,1.5.0,"Israel Ulelu, Kelechi Onyekwere, dolayout",WatchDog single-agent host. Wraps the WatchDog MCP endpoint into a Harness-based inspection agent that writes traceable health reports (every conclusion must cite a log id or trace id). Optional add-on: requires an OpenAI-compatible model.
+2026-12-11T11:46:35.31Z,Layout.WatchDog.NET.Mcp,1.5.0,"Israel Ulelu, Kelechi Onyekwere, dolayout",WatchDog MCP Server extension. Exposes read-only log-analysis tools over the Model Context Protocol. Register with AddWatchDogMcp() and map with MapWatchDogMcp(). Works with or without an AI model configured.
+2026-12-11T11:46:55.517Z,Layout.WatchDog.NET.OpenTelemetry,1.5.0,"Israel Ulelu, Kelechi Onyekwere, dolayout",WatchDog resource metrics production and OTLP export. Includes continuous sampling and integrates with the host OpenTelemetry metrics pipeline.
+2026-12-11T11:48:15.933Z,Layout.WatchDog.NET.Storages.MongoDb,1.5.0,"Israel Ulelu, Kelechi Onyekwere, dolayout",WatchDog Storage extension for MongoDB. Register with UseMongoDb(connectionString) inside AddWatchDog.
+2026-12-11T11:48:35.25Z,Layout.WatchDog.NET.Storages.MySql,1.5.0,"Israel Ulelu, Kelechi Onyekwere, dolayout",WatchDog Storage extension for MySQL. Register with UseMySql(connectionString) inside AddWatchDog.
+2026-12-11T11:48:51.073Z,Layout.WatchDog.NET.Storages.PostgreSql,1.5.0,"Israel Ulelu, Kelechi Onyekwere, dolayout",WatchDog Storage extension for PostgreSQL. Register with UsePostgreSql(connectionString) inside AddWatchDog.
+2026-12-11T11:49:08.66Z,Layout.WatchDog.NET.Storages.Sqlite,1.5.0,"Israel Ulelu, Kelechi Onyekwere, dolayout",WatchDog Storage extension for SQLite. Register with UseSqlite(connectionString) inside AddWatchDog.
+2026-12-11T11:49:18.73Z,Wwwxiz.NuGetDoctor,1.1.0,wwwxiz,"Diagnose .NET solution & NuGet version drift, target framework mismatches, and safely migrate to Central Package Management (Directory.Packages.props)."
+2026-12-11T11:49:30.03Z,Layout.WatchDog.NET.Storages.SqlServer,1.5.0,"Israel Ulelu, Kelechi Onyekwere, dolayout",WatchDog Storage extension for Microsoft SQL Server. Register with UseSqlServer(connectionString) inside AddWatchDog.
+2026-12-11T12:03:39.757Z,Xpleria.LightFrame,0.2.0,Neil Patrao,A lightweight framework for .NET Applications.
+2026-12-11T12:04:23.253Z,Xpleria.LightFrame.Abstractions,0.2.0,Neil Patrao,The abstractions for LightFrame Libraries.
+2026-12-11T12:04:42.287Z,Xpleria.LightFrame.Cloud,0.2.0,Neil Patrao,The LightFrame extension for Cloud Applications.
+2026-12-11T12:05:12.7Z,Xpleria.LightFrame.Configuration,0.2.0,Neil Patrao,The modular configuration system for LightFrame Libraries.
+2026-12-11T12:07:00.827Z,sf-mod-build,0.8.1,Richard Bejtlich,"Builds a Starfield mod from one project file: Papyrus compile with your own Creation Kit compiler, your Mutagen builder, the BA2 with your own Archive2, a reproducible zip, and a release check."
+2026-12-11T12:07:05.8Z,Xpleria.LightFrame.Logging.Serilog,0.2.0,Neil Patrao,The LightFrame extension for the Serilog logging framework.
+2026-12-11T12:07:44.5Z,Xpleria.LightFrame.NewtonsoftJson,0.2.0,Neil Patrao,"Compatibility package for LightFrame's legacy Newtonsoft.Json configuration model (JsonConfig, ComponentConfig<TDevConfig,TUserSettings>, ConfigStore and the dev-config/user-settings store files). New code should use IComponentConfig from Xpleria.LightFrame.Configuration instead."
+2026-12-11T12:08:13.247Z,Xpleria.LightFrame.NLog,0.2.0,Neil Patrao,The LightFrame extension for NLog Logging Framework.
+2026-12-11T12:08:31.837Z,Xpleria.LightFrame.Observability,0.2.0,Neil Patrao,The LightFrame OpenTelemetry and health-check extension.
+2026-12-11T12:08:49.997Z,Xpleria.LightFrame.SelfHost,0.2.0,Neil Patrao,The LightFrame extension for Self-Host Applications.
+2026-12-11T12:09:08.943Z,Xpleria.LightFrame.SelfHost.Topshelf,0.2.0,Neil Patrao,The Topshelf extension for Self-Host LightFrame Applications.
+2026-12-11T12:09:26.06Z,Xpleria.LightFrame.Topshelf,0.2.0,Neil Patrao,The Topshelf extension for LightFrame Applications.
+2026-12-11T12:09:46.12Z,Xpleria.LightFrame.Web,0.2.0,Neil Patrao,The LightFrame extension for Web Applications.
+2026-12-11T12:10:04.843Z,Xpleria.LightFrame.Web.Abstractions,0.2.0,Neil Patrao,Contains the abstractions for a Xpleria ASP .NET Core Application.
