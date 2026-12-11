@@ -1,0 +1,9 @@
+created_at,package,version,authors,description
+2026-12-11T04:28:43.14Z,Mediana.Containers.Ivf,0.1.86,Vadim Belov,"Managed IVF container reader for VP8, VP9 and AV1."
+2026-12-11T04:30:12.773Z,Audit.NupkgRepro,1.0.0,audit,"Local packaging-path verification, marker payload only."
+2026-12-11T04:31:28.82Z,Ryn.Plugins.Http,0.40.0,Moh,HTTP fetch plugin for Ryn applications
+2026-12-11T04:31:30.637Z,Ryn.Plugins.Autostart,0.40.0,Moh,"Launch-at-login (autostart) plugin for Ryn: LaunchAgent on macOS, XDG autostart on Linux, HKCU Run key on Windows"
+2026-12-11T04:31:33.773Z,Ryn.Plugins.Store,0.40.0,Moh,Persistent key-value store plugin for Ryn applications
+2026-12-11T04:53:43.513Z,Starling.Mcp.Browser,0.8.0,Cody Mullins,"Lets an agent drive a Starling PageSession over the Model Context Protocol (MCP): load pages, send input, read the page and take screenshots. Loopback only, with a bearer token."
+2026-12-11T04:58:39.11Z,MetaFrm.ApiServer.net11.0,11.0.1,dsun,Meta Framework (Multi platform & Meta management)
+2026-12-11T05:02:46.34Z,Iyume.RoslynMcp,0.1.0,iyume,"Lightweight, project-level persistent Roslyn semantic daemon and MCP server for AI coding agents. Lazy .csproj loading, NuGet metadata search, extension method discovery, using resolution, and fast file diagnostics."

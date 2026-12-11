@@ -12,24 +12,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 04:20 UTC
+## Latest list — 2026-12-11 05:22 UTC
 
-New packages created between 2026-12-11 03:21 UTC and 2026-12-11 04:20 UTC.
+New packages created between 2026-12-11 04:20 UTC and 2026-12-11 05:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-11T04-20-55-282669Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-11T05-22-08-484335Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-11 03:42:47 | [Themia.Logging.Abstractions](https://www.nuget.org/packages/Themia.Logging.Abstractions) | 0.74.4 | Sarawut Phaekuntod | Logging seams shared by Themia packages that must not depend on each other. Fra… |
-| 2026-12-11 03:47:15 | [MetaFrm.Service.FirebaseAdminService.net11.0](https://www.nuget.org/packages/MetaFrm.Service.FirebaseAdminService.net11.0) | 11.0.1 | dsun | Meta Framework (Multi platform & Meta management) |
-| 2026-12-11 03:49:27 | [OpenMeteo.OmFiles.dotnet](https://www.nuget.org/packages/OpenMeteo.OmFiles.dotnet) | 0.1.0 | colinnuk | Pure C# reader for Open-Meteo OM files, locally or straight from the Open-Meteo… |
-| 2026-12-11 03:51:46 | [MetaFrm.Service.RabbitMQConsumer.net11.0](https://www.nuget.org/packages/MetaFrm.Service.RabbitMQConsumer.net11.0) | 11.0.1 | dsun | Meta Framework (Multi platform & Meta management) |
-| 2026-12-11 03:57:01 | [MetaFrm.Service.RabbitMQProducer.net11.0](https://www.nuget.org/packages/MetaFrm.Service.RabbitMQProducer.net11.0) | 11.0.1 | dsun | Meta Framework (Multi platform & Meta management) |
-| 2026-12-11 03:59:11 | [MYear.ODA.Adapter.SQLite2](https://www.nuget.org/packages/MYear.ODA.Adapter.SQLite2) | 3.0.2 | Robin.zhu | MYear.ODA.Adapter.SQLite2 是 MYear.ODA ORM的组件，利用System.Data.SQLite作驱动用于访问 SQLite… |
-| 2026-12-11 04:04:47 | [Zlink.NetworkSync](https://www.nuget.org/packages/Zlink.NetworkSync) | 0.36.1 | zlink | Managed client for tick-based input and object snapshots over ZLink STREAM. |
-| 2026-12-11 04:12:08 | [Shiny.AirPlay](https://www.nuget.org/packages/Shiny.AirPlay) | 7.3.0 | Allan Ritchie | Shiny AirPlay - discover AirPlay devices, stream audio (your own PCM or the who… |
-| 2026-12-11 04:13:08 | [Zlink.Framework.Locations.Postgresql](https://www.nuget.org/packages/Zlink.Framework.Locations.Postgresql) | 0.36.1 | Zlink.Framework.Locations.Pos… | Official PostgreSQL Location and Relocation Store provider. |
-| 2026-12-11 04:13:10 | [zlink-location-postgresql-admin](https://www.nuget.org/packages/zlink-location-postgresql-admin) | 0.36.1 | Zlink.Framework.Locations.Pos… | PostgreSQL Store schema, clock and expiry manager. |
+| 2026-12-11 04:28:43 | [Mediana.Containers.Ivf](https://www.nuget.org/packages/Mediana.Containers.Ivf) | 0.1.86 | Vadim Belov | Managed IVF container reader for VP8, VP9 and AV1. |
+| 2026-12-11 04:30:12 | [Audit.NupkgRepro](https://www.nuget.org/packages/Audit.NupkgRepro) | 1.0.0 | audit | Local packaging-path verification, marker payload only. |
+| 2026-12-11 04:31:28 | [Ryn.Plugins.Http](https://www.nuget.org/packages/Ryn.Plugins.Http) | 0.40.0 | Moh | HTTP fetch plugin for Ryn applications |
+| 2026-12-11 04:31:30 | [Ryn.Plugins.Autostart](https://www.nuget.org/packages/Ryn.Plugins.Autostart) | 0.40.0 | Moh | Launch-at-login (autostart) plugin for Ryn: LaunchAgent on macOS, XDG autostart… |
+| 2026-12-11 04:31:33 | [Ryn.Plugins.Store](https://www.nuget.org/packages/Ryn.Plugins.Store) | 0.40.0 | Moh | Persistent key-value store plugin for Ryn applications |
+| 2026-12-11 04:53:43 | [Starling.Mcp.Browser](https://www.nuget.org/packages/Starling.Mcp.Browser) | 0.8.0 | Cody Mullins | Lets an agent drive a Starling PageSession over the Model Context Protocol (MCP… |
+| 2026-12-11 04:58:39 | [MetaFrm.ApiServer.net11.0](https://www.nuget.org/packages/MetaFrm.ApiServer.net11.0) | 11.0.1 | dsun | Meta Framework (Multi platform & Meta management) |
+| 2026-12-11 05:02:46 | [Iyume.RoslynMcp](https://www.nuget.org/packages/Iyume.RoslynMcp) | 0.1.0 | iyume | Lightweight, project-level persistent Roslyn semantic daemon and MCP server for… |
 
 ## Data source
 
