@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2026-12-11T08:28:18Z,StencilPrint.Calibration,0.1.0,js-upup,Calculate a corrected stencil print size from a measured calibration ruler. Source-only C# package for .NET 8.
+2026-12-11T08:30:54.6Z,guoCAD.Templates,1.0.1,gwhsunny23,AutoCAD 二次开发（CAD 插件）项目模板，基于 dotnet new 模板引擎。安装后在 Visual Studio 2022 的「创建新项目」和 dotnet new 命令行都能直接新建出开箱即编译的插件工程：内置 guoCAD 库与 AutoCAD 2014 托管 DLL，无需配置任何引用。包含「最简命令模板」与「Ribbon 完整模板（功能区/菜单栏/工具栏/右键菜单）」两个模板。
+2026-12-11T08:40:42.383Z,Arazor,0.2.0,fanglin,"Write native desktop UI with Razor syntax and C#: .arazor files become Avalonia controls when the project is compiled. No XAML, no reflection, NativeAOT friendly."
+2026-12-11T08:49:49.687Z,HKInfoware.Pavan.Api,2.4.1,HK Infoware Limited,"Send push notifications, email, SMS and WhatsApp through Pavan from ASP.NET WebForms, VB.NET and .NET applications."
+2026-12-11T08:50:16.78Z,HKInfoware.Pavan.iOS,2.3.3,HK Infoware Limited,Pavan notifications for .NET for iOS apps (direct APNs).
+2026-12-11T08:55:57.977Z,HotPack.AutoMapper,2026.12.11.5,HotPack.AutoMapper,Package Description
+2026-12-11T08:55:59.29Z,HotPack.Database,2026.12.11.5,HotPack.Database,Package Description
+2026-12-11T09:00:55.57Z,JYPPX.TensorRT.CSharp.API.Tools,4.0.1,JYPPX,Optional ONNX build/cache tools and full-graph YOLO26 sessions for the TensorRT/CUDA core library.
+2026-12-11T09:08:41.22Z,IzumiUI,1.0.0,IzumiUI,Modern Avalonia control library.
+2026-12-11T09:08:50.767Z,IzumiUI.Fonts,1.0.0,IzumiUI.Fonts,Package Description
