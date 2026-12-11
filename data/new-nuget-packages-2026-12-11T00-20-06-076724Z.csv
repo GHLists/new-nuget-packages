@@ -1,0 +1,23 @@
+created_at,package,version,authors,description
+2026-12-10T23:23:55.977Z,Akov.DataGenerator.Ai,3.0.0,Oleksandr Kovanev,"LLM-backed value pools for Akov.DataGenerator. A [llm:prompt] template placeholder asks any IChatClient for a list of values once, caches it on disk and then samples it with the generator's seed, so generation stays deterministic, offline and free after the first run."
+2026-12-10T23:24:06.22Z,Akov.DataGenerator.Tool,3.0.0,Oleksandr Kovanev,"Command line tool and MCP server for Akov.DataGenerator. Generates deterministic test data as JSON, CSV or SQL from a JSON scheme, for people and for AI agents."
+2026-12-10T23:42:35.913Z,AJDBLib.Core,1.0.0,AJDBLib.Core,"A lightweight, SQL-first, provider-neutral ADO.NET micro-ORM."
+2026-12-10T23:42:37.047Z,AJDBLib.Core.DependencyInjection,1.0.0,AJDBLib.Core.DependencyInjection,Dependency injection registration for AJDBLib.Core.
+2026-12-10T23:42:38.19Z,AJDBLib.Core.MySql,1.0.0,AJDBLib.Core.MySql,Native MySQL bulk insert and dependency injection integration for AJDBLib.Core using MySqlConnector.
+2026-12-10T23:42:39.373Z,AJDBLib.Core.PostgreSql,1.0.0,AJDBLib.Core.PostgreSql,Native PostgreSQL binary COPY and dependency injection integration for AJDBLib.Core.
+2026-12-10T23:42:40.487Z,AJDBLib.Core.SQLite,1.0.0,AJDBLib.Core.SQLite,SQLite connection and dependency injection integration for AJDBLib.Core.
+2026-12-10T23:42:41.58Z,AJDBLib.Core.SqlServer,1.0.0,AJDBLib.Core.SqlServer,Native SQL Server bulk insert and dependency injection integration for AJDBLIB.Core.
+2026-12-10T23:42:42.69Z,AJDBLib.FileDB,1.0.0,AJDBLib.FileDB,Lightweight JSON and JSON Lines file storage for .NET applications.
+2026-12-10T23:46:03.02Z,Kuestenlogik.Bowire.Control,2.15.0,Kuestenlogik,"Bowire control panel — an on-screen stick and controls bound to method calls, with a dead man that sends neutral values when the panel goes quiet. A gRPC service with JSON transcoding and a WebSocket form for the drive stream."
+2026-12-11T00:00:09Z,Universal.Operative.Sdk.Discrete.Inference,1.0.0,Andrew Ong,In-process GGUF model inference for Universal.Operative.Sdk.Discrete.
+2026-12-11T00:02:41.073Z,Shiny.Actors.Jobs,1.0.0,"aritchie,ShinyLib","Fires Shiny.Actors reminders from a Shiny.Jobs background job, so they run when the OS wakes a backgrounded or terminated app."
+2026-12-11T00:02:41.457Z,Shiny.Actors.HttpServer,1.0.0,"aritchie,ShinyLib","Call Shiny.Actors from another process or device - actors and streams served over Shiny.Net.HttpServer, from a phone if you like."
+2026-12-11T00:02:41.827Z,Shiny.Actors.Testing,1.0.0,"aritchie,ShinyLib","Test Shiny.Actors in one line: fake time, in-memory storage, recorded calls and streams, state you can seed and inspect. Works with any test framework."
+2026-12-11T00:02:42.287Z,Shiny.Actors,1.0.0,"aritchie,ShinyLib","A small, AOT-safe, Orleans-style virtual actor framework that runs anywhere .NET runs - including .NET MAUI."
+2026-12-11T00:02:42.64Z,Shiny.Actors.Discovery,1.0.0,"aritchie,ShinyLib",Find other devices serving Shiny.Actors on the local network over mDNS (Bonjour) - no addresses to type.
+2026-12-11T00:02:43.04Z,Shiny.Actors.Mesh,1.0.0,"aritchie,ShinyLib","Call Shiny.Actors between nearby devices over Shiny.UniversalHubs - Bluetooth LE, Wi-Fi, MultipeerConnectivity and Nearby Connections - with every connection authenticated before it reaches an actor."
+2026-12-11T00:02:43.48Z,Shiny.Actors.DocumentDb,1.0.0,"aritchie,ShinyLib","Shiny.Actors state and reminders in Shiny.DocumentDb - SQLite on a device, or PostgreSQL, SQL Server, Cosmos DB, IndexedDB and the rest - with optimistic concurrency."
+2026-12-11T00:02:43.87Z,Shiny.Actors.Notifications,1.0.0,"aritchie,ShinyLib","Turns Shiny.Actors reminders into OS-scheduled local notifications (Shiny.Notifications) - on time, even when the app is not running."
+2026-12-11T00:07:39.023Z,Patina.Annotations,1.0.0-rc001,Tom Laird-McConnell,"Ownership annotations for .NET ([Owned], [Owns], [Borrowed], [Releases], [OwnsWhen]) and the Own helper. Declare who owns disposables, pooled buffers, and native memory in your API. No dependencies; add Patina.NET to check them at compile time."
+2026-12-11T00:07:41.887Z,Patina.NET,1.0.0-rc001,Tom Laird-McConnell,"Compile-time ownership checking for .NET: Rust-style move and borrow rules for disposables, pooled buffers, and native memory, delivered as a Roslyn analyzer."
+2026-12-11T00:09:06.447Z,Anubinx.SDL3-CS,2026.1210.1,ppy Pty Ltd,Package Description

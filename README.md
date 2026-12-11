@@ -12,33 +12,36 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 23:18 UTC
+## Latest list — 2026-12-11 00:20 UTC
 
-New packages created between 2026-12-10 22:21 UTC and 2026-12-10 23:18 UTC.
+New packages created between 2026-12-10 23:18 UTC and 2026-12-11 00:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-10T23-18-44-615946Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-11T00-20-06-076724Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-10 22:28:58 | [Triordinal.ScopedDictionary](https://www.nuget.org/packages/Triordinal.ScopedDictionary) | 1.0.0 | Enis Olgac | ScopedDictionary (part of Triordinal): CTG addresses as the identities of token… |
-| 2026-12-10 22:30:57 | [E2E.SemVer1Stable.9114ad04d8de4f28a5fe3769a6f3183d](https://www.nuget.org/packages/E2E.SemVer1Stable.9114ad04d8de4f28a5fe3769a6f3183d) | 1.0.0 | EndToEndTests | Description of E2E.SemVer1Stable.9114ad04d8de4f28a5fe3769a6f3183d |
-| 2026-12-10 22:30:57 | [E2E.FullValidation.73af6d75982a4b08a4c8ffb42558977a](https://www.nuget.org/packages/E2E.FullValidation.73af6d75982a4b08a4c8ffb42558977a) | 1.0.0 | EndToEndTests | Description of E2E.FullValidation.73af6d75982a4b08a4c8ffb42558977a |
-| 2026-12-10 22:30:58 | [E2E.Deprecated.cd7420d54b064474ad4953684ac96b4b](https://www.nuget.org/packages/E2E.Deprecated.cd7420d54b064474ad4953684ac96b4b) | 1.0.0 | EndToEndTests | Description of E2E.Deprecated.cd7420d54b064474ad4953684ac96b4b |
-| 2026-12-10 22:30:58 | [E2E.LicenseFile.e015b7f82e764bfcad0f847d527e34a0](https://www.nuget.org/packages/E2E.LicenseFile.e015b7f82e764bfcad0f847d527e34a0) | 1.0.0 | EndToEndTests | Description of E2E.LicenseFile.e015b7f82e764bfcad0f847d527e34a0 |
-| 2026-12-10 22:30:58 | [E2E.EmbeddedReadmeFile.ae6b32554d4b45de9edaf2a5b6b70108](https://www.nuget.org/packages/E2E.EmbeddedReadmeFile.ae6b32554d4b45de9edaf2a5b6b70108) | 1.0.0 | EndToEndTests | Description of E2E.EmbeddedReadmeFile.ae6b32554d4b45de9edaf2a5b6b70108 |
-| 2026-12-10 22:30:58 | [E2E.EmbeddedIconJpeg.b7c315326ccf493d855cec8846f4ddc8](https://www.nuget.org/packages/E2E.EmbeddedIconJpeg.b7c315326ccf493d855cec8846f4ddc8) | 1.0.0 | EndToEndTests | Description of E2E.EmbeddedIconJpeg.b7c315326ccf493d855cec8846f4ddc8 |
-| 2026-12-10 22:30:58 | [E2E.LicenseExpression.f20a1ebf63e54a6e9ca416e780c5feca](https://www.nuget.org/packages/E2E.LicenseExpression.f20a1ebf63e54a6e9ca416e780c5feca) | 1.0.0 | EndToEndTests | Description of E2E.LicenseExpression.f20a1ebf63e54a6e9ca416e780c5feca |
-| 2026-12-10 22:30:59 | [E2E.LicenseUrl.47798a1963d847daa6fc123b95c721c8](https://www.nuget.org/packages/E2E.LicenseUrl.47798a1963d847daa6fc123b95c721c8) | 1.0.0 | EndToEndTests | Description of E2E.LicenseUrl.47798a1963d847daa6fc123b95c721c8 |
-| 2026-12-10 22:30:59 | [E2E.EmbeddedIconPng.1d4115ad21c64d37bc7a7004970d6b19](https://www.nuget.org/packages/E2E.EmbeddedIconPng.1d4115ad21c64d37bc7a7004970d6b19) | 1.0.0 | EndToEndTests | Description of E2E.EmbeddedIconPng.1d4115ad21c64d37bc7a7004970d6b19 |
-| 2026-12-10 22:31:07 | [E2E.SymbolsPackage.b53f333e1b68408aae543cf5c9e6f427](https://www.nuget.org/packages/E2E.SymbolsPackage.b53f333e1b68408aae543cf5c9e6f427) | 1.0.0 | EndToEndTests | Description of E2E.SymbolsPackage.b53f333e1b68408aae543cf5c9e6f427 |
-| 2026-12-10 22:31:08 | [E2E.DotnetTool.ac91795ea7b14f029e7b985d5c4db1d4](https://www.nuget.org/packages/E2E.DotnetTool.ac91795ea7b14f029e7b985d5c4db1d4) | 1.0.0 | E2E.DotnetTool | Package Description |
-| 2026-12-10 22:35:28 | [jasMIN.ParenStyleAnalyzer](https://www.nuget.org/packages/jasMIN.ParenStyleAnalyzer) | 1.0.0 | josundt | Keep wrapped C# calls and declarations consistent with EditorConfig rules for p… |
-| 2026-12-10 22:39:57 | [Ohirok.Repeat.ReqnrollPlugin](https://www.nuget.org/packages/Ohirok.Repeat.ReqnrollPlugin) | 0.0.12 | Oles Menzer (Oleksandr Menzer… | Reqnroll plugin that runs a scenario N times: @repeat:10 on a scenario, rule or… |
-| 2026-12-10 22:40:05 | [skir_rpc](https://www.nuget.org/packages/skir_rpc) | 0.1.0 | Tyler Fibonacci | Full HTTP/2 and streaming SkirRPC server and client library for .NET (C# and F#… |
-| 2026-12-10 22:41:31 | [Fuaran.UI.Drawing3D](https://www.nuget.org/packages/Fuaran.UI.Drawing3D) | 0.114.0 | Andrew J. Willshire | Domain-neutral 3D-to-Drawing SVG lowering for Fuaran.UI: Vec3, movable Camera3D… |
-| 2026-12-10 22:44:42 | [Manteq](https://www.nuget.org/packages/Manteq) | 0.1.0 | Wareed | Official .NET SDK for Manteq by Wareed |
-| 2026-12-10 22:45:34 | [Universal.GenerativeAI.Inference.Anthropic](https://www.nuget.org/packages/Universal.GenerativeAI.Inference.Anthropic) | 1.0.0 | Andrew Ong | Anthropic-compatible Messages endpoints for Universal.GenerativeAI.Inference. |
-| 2026-12-10 22:45:47 | [Universal.GenerativeAI.Inference.OpenAI](https://www.nuget.org/packages/Universal.GenerativeAI.Inference.OpenAI) | 1.0.0 | Andrew Ong | OpenAI-compatible ASP.NET Core endpoints for Universal.GenerativeAI.Inference. |
+| 2026-12-10 23:23:55 | [Akov.DataGenerator.Ai](https://www.nuget.org/packages/Akov.DataGenerator.Ai) | 3.0.0 | Oleksandr Kovanev | LLM-backed value pools for Akov.DataGenerator. A [llm:prompt] template placehol… |
+| 2026-12-10 23:24:06 | [Akov.DataGenerator.Tool](https://www.nuget.org/packages/Akov.DataGenerator.Tool) | 3.0.0 | Oleksandr Kovanev | Command line tool and MCP server for Akov.DataGenerator. Generates deterministi… |
+| 2026-12-10 23:42:35 | [AJDBLib.Core](https://www.nuget.org/packages/AJDBLib.Core) | 1.0.0 | AJDBLib.Core | A lightweight, SQL-first, provider-neutral ADO.NET micro-ORM. |
+| 2026-12-10 23:42:37 | [AJDBLib.Core.DependencyInjection](https://www.nuget.org/packages/AJDBLib.Core.DependencyInjection) | 1.0.0 | AJDBLib.Core.DependencyInject… | Dependency injection registration for AJDBLib.Core. |
+| 2026-12-10 23:42:38 | [AJDBLib.Core.MySql](https://www.nuget.org/packages/AJDBLib.Core.MySql) | 1.0.0 | AJDBLib.Core.MySql | Native MySQL bulk insert and dependency injection integration for AJDBLib.Core… |
+| 2026-12-10 23:42:39 | [AJDBLib.Core.PostgreSql](https://www.nuget.org/packages/AJDBLib.Core.PostgreSql) | 1.0.0 | AJDBLib.Core.PostgreSql | Native PostgreSQL binary COPY and dependency injection integration for AJDBLib.… |
+| 2026-12-10 23:42:40 | [AJDBLib.Core.SQLite](https://www.nuget.org/packages/AJDBLib.Core.SQLite) | 1.0.0 | AJDBLib.Core.SQLite | SQLite connection and dependency injection integration for AJDBLib.Core. |
+| 2026-12-10 23:42:41 | [AJDBLib.Core.SqlServer](https://www.nuget.org/packages/AJDBLib.Core.SqlServer) | 1.0.0 | AJDBLib.Core.SqlServer | Native SQL Server bulk insert and dependency injection integration for AJDBLIB.… |
+| 2026-12-10 23:42:42 | [AJDBLib.FileDB](https://www.nuget.org/packages/AJDBLib.FileDB) | 1.0.0 | AJDBLib.FileDB | Lightweight JSON and JSON Lines file storage for .NET applications. |
+| 2026-12-10 23:46:03 | [Kuestenlogik.Bowire.Control](https://www.nuget.org/packages/Kuestenlogik.Bowire.Control) | 2.15.0 | Kuestenlogik | Bowire control panel — an on-screen stick and controls bound to method calls, w… |
+| 2026-12-11 00:00:09 | [Universal.Operative.Sdk.Discrete.Inference](https://www.nuget.org/packages/Universal.Operative.Sdk.Discrete.Inference) | 1.0.0 | Andrew Ong | In-process GGUF model inference for Universal.Operative.Sdk.Discrete. |
+| 2026-12-11 00:02:41 | [Shiny.Actors.Jobs](https://www.nuget.org/packages/Shiny.Actors.Jobs) | 1.0.0 | aritchie,ShinyLib | Fires Shiny.Actors reminders from a Shiny.Jobs background job, so they run when… |
+| 2026-12-11 00:02:41 | [Shiny.Actors.HttpServer](https://www.nuget.org/packages/Shiny.Actors.HttpServer) | 1.0.0 | aritchie,ShinyLib | Call Shiny.Actors from another process or device - actors and streams served ov… |
+| 2026-12-11 00:02:41 | [Shiny.Actors.Testing](https://www.nuget.org/packages/Shiny.Actors.Testing) | 1.0.0 | aritchie,ShinyLib | Test Shiny.Actors in one line: fake time, in-memory storage, recorded calls and… |
+| 2026-12-11 00:02:42 | [Shiny.Actors](https://www.nuget.org/packages/Shiny.Actors) | 1.0.0 | aritchie,ShinyLib | A small, AOT-safe, Orleans-style virtual actor framework that runs anywhere .NE… |
+| 2026-12-11 00:02:42 | [Shiny.Actors.Discovery](https://www.nuget.org/packages/Shiny.Actors.Discovery) | 1.0.0 | aritchie,ShinyLib | Find other devices serving Shiny.Actors on the local network over mDNS (Bonjour… |
+| 2026-12-11 00:02:43 | [Shiny.Actors.Mesh](https://www.nuget.org/packages/Shiny.Actors.Mesh) | 1.0.0 | aritchie,ShinyLib | Call Shiny.Actors between nearby devices over Shiny.UniversalHubs - Bluetooth L… |
+| 2026-12-11 00:02:43 | [Shiny.Actors.DocumentDb](https://www.nuget.org/packages/Shiny.Actors.DocumentDb) | 1.0.0 | aritchie,ShinyLib | Shiny.Actors state and reminders in Shiny.DocumentDb - SQLite on a device, or P… |
+| 2026-12-11 00:02:43 | [Shiny.Actors.Notifications](https://www.nuget.org/packages/Shiny.Actors.Notifications) | 1.0.0 | aritchie,ShinyLib | Turns Shiny.Actors reminders into OS-scheduled local notifications (Shiny.Notif… |
+| 2026-12-11 00:07:39 | [Patina.Annotations](https://www.nuget.org/packages/Patina.Annotations) | 1.0.0-rc001 | Tom Laird-McConnell | Ownership annotations for .NET ([Owned], [Owns], [Borrowed], [Releases], [OwnsW… |
+| 2026-12-11 00:07:41 | [Patina.NET](https://www.nuget.org/packages/Patina.NET) | 1.0.0-rc001 | Tom Laird-McConnell | Compile-time ownership checking for .NET: Rust-style move and borrow rules for… |
+| 2026-12-11 00:09:06 | [Anubinx.SDL3-CS](https://www.nuget.org/packages/Anubinx.SDL3-CS) | 2026.1210.1 | ppy Pty Ltd | Package Description |
 
 ## Data source
 
