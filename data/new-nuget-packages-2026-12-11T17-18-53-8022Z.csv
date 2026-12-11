@@ -1,0 +1,6 @@
+created_at,package,version,authors,description
+2026-12-11T16:22:57.18Z,Stremio.Translations.Tizen,1.64.0,Stremio,Translation strings for Stremio Tizen client. Translations are installed into the TPK's res/translations/ directory and read with Stremio.Translations.Translator.
+2026-12-11T16:55:25.62Z,dlebansais.IDisposableAnalyzers-Debug,5.0.0,"Johan Larsson, milleniumbug",Analyzers and fixes for IDisposable and IAsyncDisposable (fork of DotNetAnalyzers/IDisposableAnalyzers).
+2026-12-11T16:58:48.397Z,Farabeh.Tax.Service,4.0.5,Farabeh / Tax Service,Tax Service Data Library with Hardware Token and Cryptography Support for .NET 4.8
+2026-12-11T17:02:57.193Z,NwUi.Contrib.RawHtml,0.1.0,NetWasm.UI.Contrib.RawHtml contributors,"Raw HTML for NetWasm.UI, sanitized by default: Html.InnerHtml(html) as the content of any element and Html.Raw(html) as a whole tree in place. Uses the browser's setHTML() where it exists and a small allowlist sanitizer elsewhere. A community package, not part of NetWasm.UI."
+2026-12-11T17:07:35.917Z,AudioIOSharp.UILayout,0.2.0,Mike Oliphant,"An audio settings panel for AudioIOSharp in UILayout (MonoGame) applications: devices, channels, MIDI inputs, rate, buffer size and a test."
