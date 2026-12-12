@@ -1,0 +1,32 @@
+created_at,package,version,authors,description
+2026-12-12T00:23:14.63Z,SmartAssociates.SmartWire,0.2.14,Smart Associates Limited,"Smart Associates pure .NET ADO.NET driver for IBM Netezza (NPS): the NPS wire protocol over a TcpClient, with no ODBC and no native libraries. Tested on NPS 7.2 and NPS 11.2."
+2026-12-12T00:27:33.35Z,ITBees.PlusRecordings,8.0.1,ITBees,"Connector to the REST API of the Plus call recording service (VREC, nagrywanie.plus.pl): lists calls, downloads and removes recordings, and keeps them in a local archive prepared for transcription, anonymization and conclusions. The login and password come from the platform settings or from a host-…"
+2026-12-12T00:34:49.177Z,SlavRim.ModSdk,0.1.0,SlavRim,MSBuild SDK for building multi-version RimWorld mods.
+2026-12-12T00:34:50.71Z,SlavRim.ModTool,0.1.0,SlavRim,"Command-line tooling for building, deploying, and packaging multi-version RimWorld mods."
+2026-12-12T00:41:11.947Z,FluentCMS.Generators,1.0.0,FluentCMS,"The FluentCMS source generator: typed filter and sort builders for the content types, components and blocks a host declares with the schema attributes."
+2026-12-12T00:41:12.147Z,FluentCMS.Client,1.0.0,FluentCMS,"A minimal typed HTTP client for FluentCMS: Delivery reads, content management, typed filters, paging and problems."
+2026-12-12T00:41:12.857Z,FluentCMS.Plugins.Abstractions,1.0.0,FluentCMS,"The plugin contracts that need EF Core or ASP.NET Core: model contributors, migration streams and endpoint mapping."
+2026-12-12T00:41:13.557Z,FluentCMS.Plugins.Webhooks,1.0.0,FluentCMS,"Webhooks for FluentCMS: signed deliveries of content and cache events, with retries and a delivery log."
+2026-12-12T00:41:13.897Z,FluentCMS.Plugins.Media.S3,1.0.0,FluentCMS,"Media storage for FluentCMS on Amazon S3 and S3-compatible services, with private objects."
+2026-12-12T00:41:14.243Z,FluentCMS.Data.SqlServer,1.0.0,FluentCMS,"The SQL Server data provider for FluentCMS: storage conventions, JSON filters, job claiming and the system migrations."
+2026-12-12T00:41:14.57Z,FluentCMS.Templates,1.0.0,FluentCMS,"The dotnet new templates for FluentCMS: an API host with the admin (fluentcms), an admin app with the first-party admin halves (fluentcms-admin) and a plugin with its admin half (fluentcms-plugin)."
+2026-12-12T00:41:15.107Z,FluentCMS.Plugins.GraphQL,1.0.0,FluentCMS,"GraphQL for FluentCMS: queries, mutations and limits generated from the content schema, over the same services as REST."
+2026-12-12T00:41:15.773Z,FluentCMS.Analyzers,1.0.0,FluentCMS,"The FluentCMS analyzers: the rules of schema validation for the schema attributes, reported in the editor and the build instead of at start."
+2026-12-12T00:41:16.023Z,FluentCMS.Sdk,1.0.0,FluentCMS,"The public contract for FluentCMS plugins and host code: interfaces, attributes, base classes, DTOs, events and permission names."
+2026-12-12T00:41:16.48Z,FluentCMS.Core,1.0.0,FluentCMS,"The engine of FluentCMS and its HTTP surfaces: schema, content, versions, publishing, sites, identity and the authorization server, roles, jobs, plugins, and the Delivery and Management APIs."
+2026-12-12T00:41:17.377Z,FluentCMS.Admin.Hosting,1.0.0,FluentCMS,"Serves the FluentCMS admin from an ASP.NET Core host: the prebuilt first-party admin, or an admin app the host references, with its config.json from configuration, the admin client's registration and the admin page's headers."
+2026-12-12T00:41:18.457Z,FluentCMS.Testing,1.0.0,FluentCMS,"The FluentCMS test host: an instance on SQLite with a clock the test sets, and users, keys and members to act as, for the tests of a host or a plugin."
+2026-12-12T00:41:18.773Z,FluentCMS.Data.Sqlite,1.0.0,FluentCMS,"The SQLite data provider for FluentCMS: storage conventions, JSON filters, job claiming and the system migrations."
+2026-12-12T00:41:19.17Z,FluentCMS.Plugins.Mcp,1.0.0,FluentCMS,"The Model Context Protocol server of FluentCMS: Streamable HTTP at /mcp, with the tools, resources and prompts that plugins offer, run as the caller."
+2026-12-12T00:41:19.52Z,FluentCMS.Plugins.AiAssist,1.0.0,FluentCMS,"AI assist for FluentCMS: opt-in actions on fields that answer suggestions, over the provider each site chooses, with a usage log."
+2026-12-12T00:41:20.517Z,FluentCMS.Plugins.Search,1.0.0,FluentCMS,"Full-text search for FluentCMS: an index of the fields marked Searchable, on PostgreSQL full-text search, SQLite FTS5 or a match on SQL Server."
+2026-12-12T00:41:20.827Z,FluentCMS.Data.PostgreSql,1.0.0,FluentCMS,"The PostgreSQL data provider for FluentCMS: storage conventions, JSON filters, job claiming and the system migrations."
+2026-12-12T00:41:21.51Z,FluentCMS.Admin.Abstractions,1.0.0,FluentCMS,"The contract of a FluentCMS admin half: the manifest, the contribution attributes, the base classes of field editors, list cells and actions, and the services and records an admin component may use."
+2026-12-12T00:41:21.83Z,FluentCMS.Plugins.Media.AzureBlob,1.0.0,FluentCMS,"Media storage for FluentCMS on Azure Blob Storage, with a private container."
+2026-12-12T00:41:22.913Z,FluentCMS.Cli,1.0.0,FluentCMS,The fluentcms command-line tool.
+2026-12-12T00:41:23.31Z,FluentCMS.Plugins.MultiSite,1.0.0,FluentCMS,"Multi-site for FluentCMS: sites beyond the default one, and the host names that decide the site of a request."
+2026-12-12T00:41:24.067Z,FluentCMS.Plugins.Media,1.0.0,FluentCMS,"Media for FluentCMS: folders, uploads checked by their bytes, metadata per locale, file storage on the local disk, signed image transforms, and the media field type."
+2026-12-12T00:52:40.247Z,AllenNeuralDynamics.Rendering,0.1.0,Bruno Cruz,A bonsai package with display calibration and rendering workflows (BonVision) used in AIND experiments.
+2026-12-12T00:54:56.983Z,AllenNeuralDynamics.Video,0.1.0,Bruno Cruz,A bonsai package for camera acquisition and video logging used in AIND experiments.
+2026-12-12T00:54:57.33Z,AllenNeuralDynamics.Video.Design,0.1.0,Bruno Cruz,A bonsai design package with the ImGui camera visualizer used in AIND experiments.
+2026-12-12T00:55:06.823Z,AllenNeuralDynamics.AindManipulator.Design,0.5.0,Bruno Cruz,A bonsai design package with the user interface for the AIND manipulator.
