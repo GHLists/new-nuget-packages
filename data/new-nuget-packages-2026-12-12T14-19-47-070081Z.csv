@@ -1,0 +1,31 @@
+created_at,package,version,authors,description
+2026-12-12T13:25:28.137Z,NetIntelligentChat.Core,0.1.0,mahach666,"The host-independent core of NetIntelligentChat: the agent loop, chat providers and models, history, file, web and MCP tools, the module and tool-source contracts, and the interface languages. No UI and no dependency on a host application; only Newtonsoft.Json."
+2026-12-12T13:25:29.63Z,NetIntelligentChat.Sources,0.1.0,mahach666,"NetIntelligentChat as C# sources that are compiled into your project, so the host keeps a single assembly. Add the package and Newtonsoft.Json; on .NET Framework the WPF references are added for you. Use NetIntelligentChat.Core and NetIntelligentChat.Wpf instead if a separate assembly is fine."
+2026-12-12T13:25:30.6Z,NetIntelligentChat.Wpf,0.1.0,mahach666,"The chat window and the settings window for NetIntelligentChat (WPF, no XAML compiler needed) and the host builder that connects them to your application. Light and dark themes, ten interface languages, keyboard and screen-reader friendly."
+2026-12-12T13:25:37.31Z,Sevencat.Captcha,1.0.0,CaptchaSharp contributors,与后端无关的验证码生成库：基于 Sevencat.ImageFacade，支持 PNG/JPEG 静态图与运动型动画 GIF，附带单次有效、可过期、限次数的服务端挑战协议。
+2026-12-12T13:31:47.39Z,EInvoice.Edifact,0.6.1,jochenschultz,"Read, generate and convert EDIFACT INVOIC and ORDERS messages for electronic invoice and purchasing workflows."
+2026-12-12T13:31:48.747Z,EInvoice.Core,0.6.1,jochenschultz,Build electronic invoicing integrations on a shared invoice model with calculation and format adapter contracts.
+2026-12-12T13:31:50.203Z,EInvoice.Pdf,0.6.1,jochenschultz,"Create and process hybrid PDF invoices with XML embedding, extraction and PDF validation integrations."
+2026-12-12T13:31:51.86Z,EInvoice.Countries.France,0.6.1,jochenschultz,"Build French electronic invoicing workflows with invoice checks, lifecycle messages and transaction and payment reporting."
+2026-12-12T13:31:53.287Z,EInvoice.Countries.France.Pdf,0.6.1,jochenschultz,Integrate readable and hybrid PDF invoices with French electronic invoice validation.
+2026-12-12T13:31:54.83Z,EInvoice.Validation.Abstractions,0.6.1,jochenschultz,"Build invoice validation integrations with shared diagnostics, input limits and extensible validation contracts."
+2026-12-12T13:31:56.27Z,EInvoice.Validation.Engine,0.6.1,jochenschultz,Add XML Schema validation and structured SVRL diagnostics to .NET invoice workflows.
+2026-12-12T13:31:57.67Z,EInvoice.Schematron,0.6.1,jochenschultz,Run trusted Schematron business rules with the SaxonCS engine and detailed validation diagnostics.
+2026-12-12T13:31:59.127Z,EInvoice.Formats.Xml,0.6.1,jochenschultz,"Read, write and convert UBL invoices, UBL credit notes and CII documents with a shared .NET invoice model."
+2026-12-12T13:32:00.573Z,EInvoice.Erp,0.6.1,jochenschultz,Connect ERP systems to electronic invoicing with versioned invoice JSON and existing-PDF input contracts.
+2026-12-12T13:32:01.99Z,EInvoice.Profiles,0.6.1,jochenschultz,"Organize invoice standards, jurisdictions, profiles and rule versions with an extensible .NET registry."
+2026-12-12T13:32:03.33Z,EInvoice.Testing,0.6.1,jochenschultz,Create reusable electronic invoice validation cases and compare structured outcomes in .NET.
+2026-12-12T13:33:06.493Z,Zest.Djot,0.2.2,Zest Contributors,"Djot markup for .NET — a faithful F# port of the reference djot.lua parser and HTML renderer, with a small adapter contract for static-site pipelines."
+2026-12-12T13:33:07.62Z,Zest.Zess,1.1.0,Zest Contributors,"Zess — a CSS superset with nesting, variables, math expressions, colour functions, mixins and control flow, compiled to standard CSS."
+2026-12-12T13:33:08.787Z,Zest.Zeta,1.1.0,Zest Contributors,"Zeta — a Nunjucks-compatible template engine for .NET with inheritance, includes, macros, filters and safe-by-default escaping."
+2026-12-12T13:37:35.42Z,MaterialAOTWasm.Web,0.3.0,Pearlve,"The .razor control library for a MaterialWasm ahead-of-time app, and the event handler names the Razor compiler reads. An app compiles the controls with the Razor pass."
+2026-12-12T13:37:37.11Z,MaterialAOTWasm.Base,0.3.0,Pearlve,"The behavior of MaterialWasm for an ahead-of-time WebAssembly build: the DOM layer, the theme, the icons, the sizes and the signals, with no control. The material tool copies the controls into your project as source."
+2026-12-12T13:37:38.783Z,MaterialAOTWasm.Controls,0.3.0,MaterialRazorControls,"Every .razor control of MaterialWasm as one DLL, for an ahead-of-time WebAssembly app. Add MaterialAOTWasm.Base too."
+2026-12-12T13:41:27.603Z,AIGuiders.Platform.Execution.Sources.Json,0.32.3,AI Guiders,JSON format adapter for platform IFormatReader (System.Text.Json).
+2026-12-12T13:48:14.6Z,Deployify.Target.Render,1.1.0,lv3rmeulen,"Deployify target plugin for Render: deploys an Aspire app as image-backed Render services, with Postgres and Redis as Render Postgres and Render Key Value."
+2026-12-12T13:48:16.377Z,Deployify.Target.Railway,1.1.0,lv3rmeulen,"Deployify target plugin for Railway: deploys an Aspire app into a Railway environment through Railway's change-set API, with Postgres and Redis as Railway databases."
+2026-12-12T13:48:19.927Z,Deployify.Target.Fly,1.1.0,lv3rmeulen,"Deployify target plugin for Fly.io: deploys an Aspire app as Fly apps running Machines, with Postgres as Fly Managed Postgres."
+2026-12-12T13:59:10.69Z,TesseractOCR.AdaptivePreprocessor,1.0.2,Kees van Spelde,Optional image preprocessing for OCR pipelines with Magick.NET.
+2026-12-12T13:59:15.203Z,TesseractOCR.CheckBoxes,1.0.1,Kees van Spelde,Checkbox detection and hOCR integration for TesseractOCR using an embedded ONNX model.
+2026-12-12T13:59:16.997Z,TesseractOCR.Pdf.SkiaSharp,5.5.6,Kees van Spelde,"Optional PDF OCR extensions for TesseractOCR Engine and EnginePool, using PDFium and SkiaSharp."
+2026-12-12T13:59:18.603Z,TesseractOCR.Pdf.ImageMagick,5.5.6,Kees van Spelde,"Optional PDF OCR extensions for TesseractOCR Engine and EnginePool, using ImageMagick and Ghostscript."
