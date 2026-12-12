@@ -1,0 +1,4 @@
+created_at,package,version,authors,description
+2026-12-12T05:03:45.773Z,Meadowlark.Foundation.Processes.Windows,0.14.0,Meadowlark Software,"Reads another Windows process's memory, finds its window, and sends it input: injected, posted to its window, or posted with the target's own cursor and key-state functions patched."
+2026-12-12T05:03:48.833Z,Meadowlark.Foundation.Processes,0.14.0,Meadowlark Software,"Interfaces for reading another process's memory and sending it keyboard and mouse input, with byte patterns, chunked region scans and address checks that need no operating system."
+2026-12-12T05:03:49.84Z,Meadowlark.Foundation.Commands,0.14.0,Meadowlark Software,"Command-line tools built from command definitions: each names its arguments and options, registers its own services and runs in a container of its own."

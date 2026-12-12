@@ -12,22 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 04:20 UTC
+## Latest list — 2026-12-12 05:20 UTC
 
-New packages created between 2026-12-12 03:22 UTC and 2026-12-12 04:20 UTC.
+New packages created between 2026-12-12 04:20 UTC and 2026-12-12 05:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-12T04-20-38-617566Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-12T05-20-43-50513Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-12 03:24:43 | [Luovell](https://www.nuget.org/packages/Luovell) | 0.0.0 | Wei Lin | Placeholder only. Contains no library or executable code. |
-| 2026-12-12 03:33:29 | [VroidBlendShapes](https://www.nuget.org/packages/VroidBlendShapes) | 1.0.0 | VroidBlendShapes | A list of blend shape names used in VRM character models from VRoid Studio. |
-| 2026-12-12 03:37:29 | [Isent](https://www.nuget.org/packages/Isent) | 1.0.0 | isent | The official .NET SDK for the isent email API: send email, manage domains, cont… |
-| 2026-12-12 03:37:30 | [Isent.Extensions.DependencyInjection](https://www.nuget.org/packages/Isent.Extensions.DependencyInjection) | 1.0.0 | isent | Registers the isent client with Microsoft.Extensions.DependencyInjection: a typ… |
-| 2026-12-12 03:58:38 | [Sashimi343.Obrussa](https://www.nuget.org/packages/Sashimi343.Obrussa) | 0.1.0 | Kohei Kakimoto | Test quality gates for .NET + xUnit: static test checks, per-project branch cov… |
-| 2026-12-12 04:12:16 | [Vela.Avalonia.Data](https://www.nuget.org/packages/Vela.Avalonia.Data) | 0.2.0 | Vela.Avalonia Contributors | Data view controls (DataGrid, TreeView, TreeTable, DragList) for Vela.Avalonia. |
-| 2026-12-12 04:12:17 | [Vela.Avalonia.Glass](https://www.nuget.org/packages/Vela.Avalonia.Glass) | 0.2.0 | Vela.Avalonia Contributors | Optional Skia-backed optical glass surfaces (LiquidGlass, GlassCard, GlassMenu)… |
-| 2026-12-12 04:12:18 | [Vela.Avalonia.Desktop](https://www.nuget.org/packages/Vela.Avalonia.Desktop) | 0.2.0 | Vela.Avalonia Contributors | Desktop platform integration (system tray icon, native Win32/macOS bridge, and… |
+| 2026-12-12 05:03:45 | [Meadowlark.Foundation.Processes.Windows](https://www.nuget.org/packages/Meadowlark.Foundation.Processes.Windows) | 0.14.0 | Meadowlark Software | Reads another Windows process's memory, finds its window, and sends it input: i… |
+| 2026-12-12 05:03:48 | [Meadowlark.Foundation.Processes](https://www.nuget.org/packages/Meadowlark.Foundation.Processes) | 0.14.0 | Meadowlark Software | Interfaces for reading another process's memory and sending it keyboard and mou… |
+| 2026-12-12 05:03:49 | [Meadowlark.Foundation.Commands](https://www.nuget.org/packages/Meadowlark.Foundation.Commands) | 0.14.0 | Meadowlark Software | Command-line tools built from command definitions: each names its arguments and… |
 
 ## Data source
 
