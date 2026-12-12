@@ -1,0 +1,7 @@
+created_at,package,version,authors,description
+2026-12-12T01:22:12.903Z,Devolutions.PowerShell.SDK.Slim,7.6.11,Devolutions,Runtime for hosting PowerShell
+2026-12-12T02:05:25.393Z,HHO.B2xTranslator,1.0.0,HuyHo,"The shared part of HHO.B2xTranslator.Doc, .Xls and .Ppt, which convert Office 97-2003 files (.doc, .xls, .ppt) to Office Open XML: the compound file reader and the package writer. A fork of b2xtranslator for .NET 8 and .NET 10."
+2026-12-12T02:05:28.51Z,HHO.B2xTranslator.Doc,1.0.0,HuyHo,"Converts Word 97-2003 documents (.doc) to Office Open XML (.docx), to a file or a stream. A fork of b2xtranslator for .NET 8 and .NET 10."
+2026-12-12T02:05:31.633Z,HHO.B2xTranslator.Xls,1.0.0,HuyHo,"Converts Excel 97-2003 workbooks (.xls) to Office Open XML (.xlsx), to a file or a stream. A fork of b2xtranslator for .NET 8 and .NET 10."
+2026-12-12T02:05:34.777Z,HHO.B2xTranslator.Ppt,1.0.0,HuyHo,"Converts PowerPoint 97-2003 presentations (.ppt) to Office Open XML (.pptx), to a file or a stream. A fork of b2xtranslator for .NET 8 and .NET 10."
+2026-12-12T02:13:49.053Z,WobblyCWAN.ModdingToolkit,0.1.0,Wobbly-CWAN,"Base layer for Wobbly Life BepInEx mods: ToolkitMod base class, GameInfo and version checks."
