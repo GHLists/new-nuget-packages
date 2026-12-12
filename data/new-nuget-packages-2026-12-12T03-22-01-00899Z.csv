@@ -1,0 +1,4 @@
+created_at,package,version,authors,description
+2026-12-12T02:42:55.463Z,QClr.Sdk,0.1.0-preview,Allister Beharry,"MSBuild project SDK for QCLR: C# programs for QNX on nanoCLR (netnano1.0) and Mono (net10.0), and Tier 0 native executables (netrt1.0)."
+2026-12-12T02:48:02.963Z,QClr.Runtime.Mono.Qnx,0.1.0-preview,Allister Beharry,The Mono runtime for QNX 8 (x86_64 and aarch64) that QClr.Sdk deploys for net10.0 programs. Not referenced directly: QClr.Sdk downloads it.
+2026-12-12T02:48:28.263Z,QClr.Runtime.NanoClr.Qnx,0.1.0-preview,Allister Beharry,"The nanoCLR interpreter for QNX 8 (x86_64 and aarch64) that QClr.Sdk deploys for netnano1.0 programs, with its debugger build. Not referenced directly: QClr.Sdk downloads it."
