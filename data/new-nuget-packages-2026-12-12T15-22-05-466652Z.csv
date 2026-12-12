@@ -1,0 +1,16 @@
+created_at,package,version,authors,description
+2026-12-12T14:23:32.36Z,AnkitGarg.RandomMcp,0.1.1-beta,MyMCPServer,MCP server that generates random numbers in a given range. Built with the MCP C# SDK.
+2026-12-12T14:28:27.47Z,ActaDB,0.1.0,ActaDB,ActaDB is an embedded event store for .NET with conditional appends.
+2026-12-12T14:31:36.013Z,Atomtick.ZCommon,2026.12.12.1,atomtick,Package Description
+2026-12-12T14:38:35.573Z,Provident.Foundations.WinForms.Controls,11.92.1,Sam Jones,A general-purpose Windows UI Controls library for Desktop Applications.
+2026-12-12T14:43:14.743Z,OBaseLogin,27.0.8,Oesam Technology,"OBase Framework - The OBase sign-in page (four styles, light, dark or auto mode, the OBaseThemes accents) and sign-in sources (OBase accounts and WS-Federation, for example AD FS) for any ASP.NET app."
+2026-12-12T14:46:34.123Z,RealESRGANAnime.Core,1.0.0,516018579,Package Description
+2026-12-12T14:46:49.207Z,RealESRGANAnime.Models.AnimeVideoV3,1.0.0,516018579,"Embedded Real-ESRGAN animevideov3 generator (SRVGGNetCompact, fp16, ~1.2 MB) for RealESRGANAnime.Core. The .onnx file is compiled into the assembly as an EmbeddedResource."
+2026-12-12T14:46:55.823Z,RealESRGANAnime.Models.X4PlusAnime6B,1.0.0,516018579,"Embedded Real-ESRGAN x4plus anime 6B generator (RRDBNet, fp16, ~8.6 MB) for RealESRGANAnime.Core. The .onnx file is compiled into the assembly as an EmbeddedResource."
+2026-12-12T14:49:49.83Z,Http.WCF.SoapClient,1.0.0,Li Wei,Lightweight SOAP 1.2 over HTTP client helpers and minimal API endpoints that forward requests to remote SOAP and XML services and return the raw response.
+2026-12-12T14:56:34.41Z,ArturRios.Billing.Testing,0.1.0,Artur Rios,"The conformance test kit of the ArturRios.Billing family: the contract tests every billing provider and payment gateway package runs against its own stub, and FakePaymentGateway for billing engines' tests"
+2026-12-12T15:01:41.17Z,AIGuiders.Platform.Modeling.Graphs,0.2.0,AI Guiders,"Pure, zero-IO parametric Graph and ordered Syntax-Tree kernel (traversal, Tarjan SCC, topological sort, patch/diff, sort-law validation, and Mermaid/DOT/DTO projections)."
+2026-12-12T15:08:28.687Z,YuuSaku.Buffers.LazyMemoryStream,1.0.0,LazyMemoryStream,`LazyMemoryStream` is a high-performance .NET stream implementation that reserves virtual memory first and allocates physical memory lazily on access. This approach minimizes physical memory usage until data is actually written or read. `LazyMemoryStream` は、まず仮想メモリを予約し、アクセス時に遅延的に物理メモリを割り当てる高性能な .NE…
+2026-12-12T15:10:25.8Z,TimDinh.IgMarkets.Cli,1.0.0,Tim Dinh,"A command-line client for IG Markets, with secure OS credential storage and native AOT builds."
+2026-12-12T15:10:45.27Z,TimDinh.IgMarkets.Cli.osx-arm64,1.0.0,Tim Dinh,"A command-line client for IG Markets, with secure OS credential storage and native AOT builds."
+2026-12-12T15:13:24.377Z,LibCourseSchedule,0.3.0,LibCourseSchedule contributors,".NET bindings for LibCourseSchedule, a cross-format course schedule parser and converter."
