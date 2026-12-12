@@ -1,0 +1,7 @@
+created_at,package,version,authors,description
+2026-12-12T05:27:54.02Z,GeWuYou.GFramework.Gameplay.Common,2.1.0,GFramework.Gameplay.Common,Embedded JSON data and event buffers.
+2026-12-12T05:27:55.477Z,GeWuYou.GFramework.Gameplay.Grid,2.1.0,GFramework.Gameplay.Grid,Grid coordinates and distance calculations.
+2026-12-12T05:27:57.797Z,GeWuYou.GFramework.Gameplay.Timing,2.1.0,GFramework.Gameplay.Timing,Fixed timing and deterministic simulation steps.
+2026-12-12T05:29:09.12Z,LiteAPI.AspNetCore,2.5.0,Nodirbek Abdulaxadov,"Runs an ASP.NET Core app (Minimal API, controllers, middleware, DI — unchanged) on LiteAPI's Rust (tokio) HTTP/1.1 listener instead of Kestrel: builder.WebHost.UseLiteRust()."
+2026-12-12T06:07:09.377Z,AIGuiders.Platform.Authoring.Deck,0.32.1,AI Guiders,.deck grammar parser and IR (GUIDERS-ADR-0055 v0).
+2026-12-12T06:14:28.123Z,AIGuiders.Platform.Authoring.Emit.Abstractions,0.32.1,AI Guiders,"gdlc quarry plugin registry contracts (GUIDERS-ADR-0059 §10, ATC-ADR-0002)."

@@ -12,17 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 05:20 UTC
+## Latest list — 2026-12-12 06:20 UTC
 
-New packages created between 2026-12-12 04:20 UTC and 2026-12-12 05:20 UTC.
+New packages created between 2026-12-12 05:20 UTC and 2026-12-12 06:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-12T05-20-43-50513Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-12T06-20-15-808615Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-12 05:03:45 | [Meadowlark.Foundation.Processes.Windows](https://www.nuget.org/packages/Meadowlark.Foundation.Processes.Windows) | 0.14.0 | Meadowlark Software | Reads another Windows process's memory, finds its window, and sends it input: i… |
-| 2026-12-12 05:03:48 | [Meadowlark.Foundation.Processes](https://www.nuget.org/packages/Meadowlark.Foundation.Processes) | 0.14.0 | Meadowlark Software | Interfaces for reading another process's memory and sending it keyboard and mou… |
-| 2026-12-12 05:03:49 | [Meadowlark.Foundation.Commands](https://www.nuget.org/packages/Meadowlark.Foundation.Commands) | 0.14.0 | Meadowlark Software | Command-line tools built from command definitions: each names its arguments and… |
+| 2026-12-12 05:27:54 | [GeWuYou.GFramework.Gameplay.Common](https://www.nuget.org/packages/GeWuYou.GFramework.Gameplay.Common) | 2.1.0 | GFramework.Gameplay.Common | Embedded JSON data and event buffers. |
+| 2026-12-12 05:27:55 | [GeWuYou.GFramework.Gameplay.Grid](https://www.nuget.org/packages/GeWuYou.GFramework.Gameplay.Grid) | 2.1.0 | GFramework.Gameplay.Grid | Grid coordinates and distance calculations. |
+| 2026-12-12 05:27:57 | [GeWuYou.GFramework.Gameplay.Timing](https://www.nuget.org/packages/GeWuYou.GFramework.Gameplay.Timing) | 2.1.0 | GFramework.Gameplay.Timing | Fixed timing and deterministic simulation steps. |
+| 2026-12-12 05:29:09 | [LiteAPI.AspNetCore](https://www.nuget.org/packages/LiteAPI.AspNetCore) | 2.5.0 | Nodirbek Abdulaxadov | Runs an ASP.NET Core app (Minimal API, controllers, middleware, DI — unchanged)… |
+| 2026-12-12 06:07:09 | [AIGuiders.Platform.Authoring.Deck](https://www.nuget.org/packages/AIGuiders.Platform.Authoring.Deck) | 0.32.1 | AI Guiders | .deck grammar parser and IR (GUIDERS-ADR-0055 v0). |
+| 2026-12-12 06:14:28 | [AIGuiders.Platform.Authoring.Emit.Abstractions](https://www.nuget.org/packages/AIGuiders.Platform.Authoring.Emit.Abstractions) | 0.32.1 | AI Guiders | gdlc quarry plugin registry contracts (GUIDERS-ADR-0059 §10, ATC-ADR-0002). |
 
 ## Data source
 
