@@ -1,0 +1,9 @@
+created_at,package,version,authors,description
+2026-12-12T03:24:43.69Z,Luovell,0.0.0,Wei Lin,Placeholder only. Contains no library or executable code.
+2026-12-12T03:33:29.75Z,VroidBlendShapes,1.0.0,VroidBlendShapes,A list of blend shape names used in VRM character models from VRoid Studio.
+2026-12-12T03:37:29.903Z,Isent,1.0.0,isent,"The official .NET SDK for the isent email API: send email, manage domains, contacts, broadcasts and templates, and verify webhooks."
+2026-12-12T03:37:30.657Z,Isent.Extensions.DependencyInjection,1.0.0,isent,"Registers the isent client with Microsoft.Extensions.DependencyInjection: a typed HttpClient from IHttpClientFactory, options bound from the ""Isent"" configuration section, and a webhook verifier."
+2026-12-12T03:58:38.607Z,Sashimi343.Obrussa,0.1.0,Kohei Kakimoto,"Test quality gates for .NET + xUnit: static test checks, per-project branch coverage and mutation score (Stryker.NET) thresholds."
+2026-12-12T04:12:16.893Z,Vela.Avalonia.Data,0.2.0,Vela.Avalonia Contributors,"Data view controls (DataGrid, TreeView, TreeTable, DragList) for Vela.Avalonia."
+2026-12-12T04:12:17.6Z,Vela.Avalonia.Glass,0.2.0,Vela.Avalonia Contributors,"Optional Skia-backed optical glass surfaces (LiquidGlass, GlassCard, GlassMenu) and SkSL ambient shaders for Vela.Avalonia."
+2026-12-12T04:12:18.307Z,Vela.Avalonia.Desktop,0.2.0,Vela.Avalonia Contributors,"Desktop platform integration (system tray icon, native Win32/macOS bridge, and tray flyouts) for Vela.Avalonia."
