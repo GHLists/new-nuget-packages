@@ -1,0 +1,6 @@
+created_at,package,version,authors,description
+2026-12-12T07:23:47.717Z,Plugin.Maui.Realm,0.1.0,"Amin Parsa,Realm Inc.","A local object database for .NET MAUI apps on Android and iOS, built on Realm Core. A community-maintained, MAUI-only fork of realm-dotnet."
+2026-12-12T07:40:29.77Z,Net4x.CompileTimeMapper,1.0.0.26346,Piero Viano,Remove Automapper from your project.
+2026-12-12T07:40:32.603Z,Net4x.CompileTimeMapper.Generation.Core,1.0.0.26346,Piero Viano,"The AutoMapper-free mapper generation core of CompileTimeMapper: a mapping model in, C# source out."
+2026-12-12T07:40:35.23Z,Net4x.CompileTimeMapper.Generator,1.0.0.26346,Piero Viano,Generates the mappers of a solution converted off AutoMapper at build time from its .map files.
+2026-12-12T07:57:18.273Z,EBitSaaS.Engine,0.0.1,System Administrator,Core services and infrastructure for EBit SaaS platform for dynamic CRUD operations and runtime report generation.
