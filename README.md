@@ -12,18 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 21:19 UTC
+## Latest list — 2026-12-12 22:20 UTC
 
-New packages created between 2026-12-12 20:19 UTC and 2026-12-12 21:19 UTC.
+New packages created between 2026-12-12 21:19 UTC and 2026-12-12 22:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-12T21-19-17-31927Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-12T22-20-54-170084Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-12 20:22:39 | [ArturRios.Billing.Stripe.Gateway](https://www.nuget.org/packages/ArturRios.Billing.Stripe.Gateway) | 0.1.0 | Artur Rios | Stripe behind ArturRios.Billing.Gateway's IPaymentGateway: cards through the Pa… |
-| 2026-12-12 20:24:13 | [Pakt.Mcp](https://www.nuget.org/packages/Pakt.Mcp) | 1.0.0 | Mert Eser | MCP server for Pakt: finds the box with the lowest chargeable weight (desi or k… |
-| 2026-12-12 20:51:16 | [Codebelt.Agentic.Cli](https://www.nuget.org/packages/Codebelt.Agentic.Cli) | 0.15.0 | gimlichael | The executable capabilities of the Agentic skills by Codebelt, run on demand wi… |
-| 2026-12-12 21:03:39 | [Forvalte](https://www.nuget.org/packages/Forvalte) | 1.0.0 | Ingreio | Forvalte billing API client, offline license verification, and webhook verifica… |
+| 2026-12-12 22:05:30 | [Bin.Operations](https://www.nuget.org/packages/Bin.Operations) | 0.4.1 | Kots(Константин Телеснин) | Библиотека для выполнения операций .NET в отдельных областях DI. Контекст опера… |
 
 ## Data source
 
