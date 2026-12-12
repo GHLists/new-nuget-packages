@@ -1,0 +1,5 @@
+created_at,package,version,authors,description
+2026-12-12T20:22:39.283Z,ArturRios.Billing.Stripe.Gateway,0.1.0,Artur Rios,"Stripe behind ArturRios.Billing.Gateway's IPaymentGateway: cards through the Payment Element, saved methods, payments, refunds and notifications"
+2026-12-12T20:24:13.763Z,Pakt.Mcp,1.0.0,Mert Eser,"MCP server for Pakt: finds the box with the lowest chargeable weight (desi or kg, whichever is larger) for an order, compares boxes and plans which box sizes to stock."
+2026-12-12T20:51:16.65Z,Codebelt.Agentic.Cli,0.15.0,gimlichael,"The executable capabilities of the Agentic skills by Codebelt, run on demand with dnx: deterministic commit, pull request, changelog and release workflows, .NET scaffolding, dependency, test, benchmark and documentation tooling."
+2026-12-12T21:03:39.1Z,Forvalte,1.0.0,Ingreio,"Forvalte billing API client, offline license verification, and webhook verification."
