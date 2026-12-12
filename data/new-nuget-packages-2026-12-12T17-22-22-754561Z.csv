@@ -1,0 +1,18 @@
+created_at,package,version,authors,description
+2026-12-12T16:22:39.1Z,AutoTicket.Extensions.Logging,1.2.2,Solutions Group Unlimited LLC,"ILogger provider that sends error events to the AutoTicket service, which turns them into Azure DevOps work items. Works in ASP.NET Core, worker services and any app that uses Microsoft.Extensions.Logging: builder.Logging.AddAutoTicket(key, appName). Durable local buffer, batching, scrubbing of per…"
+2026-12-12T16:23:05.813Z,AutoTicket.Logging.Core,1.2.2,Solutions Group Unlimited LLC,"The shared engine of the AutoTicket logging plug-ins for NLog and Microsoft.Extensions.Logging: event contract, scrubbing of personal data and secrets, repeat collapsing, durable buffer and shipping to the AutoTicket service. You normally install AutoTicket.NLog or AutoTicket.Extensions.Logging, wh…"
+2026-12-12T16:23:28.74Z,AutoTicket.NLog,1.2.2,Solutions Group Unlimited LLC,"NLog target that sends error events to the AutoTicket service, which turns them into Azure DevOps work items. Durable local buffer, batching, scrubbing of personal data and secrets, and repeat collapsing are built in. Also sends feature requests and bug reports from your users."
+2026-12-12T16:23:34.857Z,SpinYaff.RazorPages,5.0.1,Ingo Herbote,SpinYaff UI using ASP.NET Core MVC Razor Pages. SpinYaff is based on YAF.NET (YetAnotherForum.NET).
+2026-12-12T16:23:36.283Z,SpinYaff.UI.Chat,5.0.1,Ingo Herbote,Chat UI for SpinYaff (a forum extension). SpinYaff is based on YAF.NET (YetAnotherForum.NET).
+2026-12-12T16:31:57.913Z,Regel.Sdk,0.2.1,Regel Technology,"Official Regel .NET 10 SDK for SMS, campaigns, departmental wallets and encrypted SMS."
+2026-12-12T16:32:30.753Z,DotCraft.Agents.Google,0.19.0,DotHarness,Google Gemini Interactions model provider for DotCraft.
+2026-12-12T16:46:37.563Z,X12NetCore,1.0.0,Anton Peiris,WinForms controls and X12 payload serialization/deserialization for .NET Core.
+2026-12-12T16:49:17.583Z,OpenKnowledgeFormat,0.3.0,"Dmitry Karataev,AI-Guiders","Vendor-neutral .NET library for Open Knowledge Format (OKF) v0.3 built on unified Markdig AST, SharpYaml (YAML 1.2 Core Schema), typed Extensions, bundle conformance validation, and DI."
+2026-12-12T16:52:14.58Z,Azrng.DevLogDashboard,1.0.0,Azrng,轻量级开发调试日志面板，无需数据库依赖，开箱即用
+2026-12-12T16:55:03.697Z,RazorEngineCoreX.SourceGenerator,1.0.1,RazorEngineCoreX contributors,Compile-time Razor template generator for RazorEngineCoreX. Generates strongly-typed render classes from .cshtml AdditionalFiles with zero runtime Roslyn/ALC.
+2026-12-12T16:55:07.93Z,RazorEngineCoreX.AspNetCore,1.0.1,RazorEngineCoreX contributors,"ASP.NET Core / Microsoft.Extensions integration for RazorEngineCoreX: DI, IOptions configuration, ILogging telemetry bridge, render facade."
+2026-12-12T16:55:14.473Z,RazorEngineCoreX.Testing,1.0.1,RazorEngineCoreX contributors,"Assertion helpers for testing RazorEngineCoreX templates: exact/contains/regex assertions, snapshot testing and compilation diagnostics assertions. Test-framework agnostic."
+2026-12-12T16:55:21.307Z,RazorEngineCoreX.Testing.Xunit,1.0.1,RazorEngineCoreX contributors,xUnit adapters for RazorEngineCoreX.Testing assertions.
+2026-12-12T16:55:28.34Z,RazorEngineCoreX.Testing.NUnit,1.0.1,RazorEngineCoreX contributors,NUnit adapters for RazorEngineCoreX.Testing assertions.
+2026-12-12T16:59:14.36Z,AIGuiders.AgentNotes.Modeling,3.1.0,"Dmitry Karataev,AIGuiders","Pure functional F# domain model for the Atlas OKF profile, contour/layer/transfer algebra, and bundle graph (ADR 022 / ADR 026 / ADR 028)."
+2026-12-12T17:16:13.687Z,DPMDEV.RFSLibNet,2.0.2,Derek Papworth,Richmond Furniture Scheme shared network and Graph services
