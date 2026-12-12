@@ -1,0 +1,15 @@
+created_at,package,version,authors,description
+2026-12-12T22:29:07.513Z,Ferrum.Excel,0.1.0,Patrick Kearns,"High-performance column-selective .xlsx / Excel reader for .NET. Faster than the other readers measured in this repo's harness on macOS, Windows, and Linux for the 100,000-row and 1,000,000-row policies fixtures, filtered and unfiltered. Excel.Scan reads one local worksheet, projects chosen columns…"
+2026-12-12T22:30:58.447Z,MasonLab.Fbr.DigitalInvoicing,0.1.0-preview,MasonLab,Unofficial open-source client for Pakistan FBR Digital Invoicing (DI) API. Not affiliated with FBR or PRAL.
+2026-12-12T22:30:59.13Z,MasonLab.Fbr.DigitalInvoicing.Qr,0.1.0-preview,MasonLab,"Dependency-free QR code (version 2, 25x25) for FBR Digital Invoicing invoice numbers, with SVG output. Unofficial; not affiliated with FBR or PRAL."
+2026-12-12T22:30:59.887Z,MasonLab.Fbr.DigitalInvoicing.Testing,0.1.0-preview,MasonLab,"In-process fake FBR Digital Invoicing server for development and tests, with a strict mode that applies the SDK validator."
+2026-12-12T22:39:27.363Z,Sigixo.Client,0.1.0,Sigixo,"Cliente .NET de la API pública de Sigixo: documentos, render, trabajos, plantillas, consumo, lotes y webhooks firmados."
+2026-12-12T22:50:56.647Z,UnicodeKruti,0.1.0,Jawwad Ahmad,Convert Hindi text between Unicode and KrutiDev 010. Free online converter at unicodekruti.com
+2026-12-12T22:52:22.633Z,JayCo413.DataManager.Base,2.1.2,"Slade Digital, LLC","Provider-agnostic building blocks for data access, database migrations, environment copy orchestration, and content conversion."
+2026-12-12T22:52:23.657Z,JayCo413.DataManager.Excel,2.1.2,"Slade Digital, LLC","Excel workbook import, query, export, and update support for DataManager consumers."
+2026-12-12T22:52:24.673Z,JayCo413.DataManager.PostgreSql,2.1.2,"Slade Digital, LLC",PostgreSQL (Npgsql) provider implementation for DataManager base database abstractions.
+2026-12-12T22:52:25.583Z,JayCo413.DataManager.Sqlite,2.1.2,"Slade Digital, LLC",SQLite provider implementation for DataManager base database abstractions.
+2026-12-12T22:52:26.653Z,JayCo413.DataManager.SqlServer,2.1.2,"Slade Digital, LLC",SQL Server provider implementation for DataManager base database abstractions.
+2026-12-12T22:52:37.27Z,JayCo413.AvaloniaMdi,1.0.0,"Slade Digital, LLC","Multiple-document interface (window-in-window) for Avalonia: a desktop surface with movable, resizable, minimizable and maximizable child windows, cascade and tile layouts, and a replaceable classic theme. Runs wherever Avalonia runs."
+2026-12-12T22:54:05.99Z,AIGuiders.Platform.Modeling.Cockpit.Las,0.2.2,AI Guiders,"Lamp Annunciator System (LAS) — W/C/A Korry cell shapes, Dark Cockpit filtering and master lamp algebra (F# SSOT)."
+2026-12-12T22:55:12.057Z,Dotbound,0.1.0,David Retzlaff,MCP server and CLI for DDD and Clean Architecture analysis of C# solutions.
