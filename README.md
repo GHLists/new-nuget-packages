@@ -12,31 +12,27 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 17:22 UTC
+## Latest list — 2026-12-12 18:21 UTC
 
-New packages created between 2026-12-12 16:21 UTC and 2026-12-12 17:22 UTC.
+New packages created between 2026-12-12 17:22 UTC and 2026-12-12 18:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-12T17-22-22-754561Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-12T18-21-42-878164Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-12 16:22:39 | [AutoTicket.Extensions.Logging](https://www.nuget.org/packages/AutoTicket.Extensions.Logging) | 1.2.2 | Solutions Group Unlimited LLC | ILogger provider that sends error events to the AutoTicket service, which turns… |
-| 2026-12-12 16:23:05 | [AutoTicket.Logging.Core](https://www.nuget.org/packages/AutoTicket.Logging.Core) | 1.2.2 | Solutions Group Unlimited LLC | The shared engine of the AutoTicket logging plug-ins for NLog and Microsoft.Ext… |
-| 2026-12-12 16:23:28 | [AutoTicket.NLog](https://www.nuget.org/packages/AutoTicket.NLog) | 1.2.2 | Solutions Group Unlimited LLC | NLog target that sends error events to the AutoTicket service, which turns them… |
-| 2026-12-12 16:23:34 | [SpinYaff.RazorPages](https://www.nuget.org/packages/SpinYaff.RazorPages) | 5.0.1 | Ingo Herbote | SpinYaff UI using ASP.NET Core MVC Razor Pages. SpinYaff is based on YAF.NET (Y… |
-| 2026-12-12 16:23:36 | [SpinYaff.UI.Chat](https://www.nuget.org/packages/SpinYaff.UI.Chat) | 5.0.1 | Ingo Herbote | Chat UI for SpinYaff (a forum extension). SpinYaff is based on YAF.NET (YetAnot… |
-| 2026-12-12 16:31:57 | [Regel.Sdk](https://www.nuget.org/packages/Regel.Sdk) | 0.2.1 | Regel Technology | Official Regel .NET 10 SDK for SMS, campaigns, departmental wallets and encrypt… |
-| 2026-12-12 16:32:30 | [DotCraft.Agents.Google](https://www.nuget.org/packages/DotCraft.Agents.Google) | 0.19.0 | DotHarness | Google Gemini Interactions model provider for DotCraft. |
-| 2026-12-12 16:46:37 | [X12NetCore](https://www.nuget.org/packages/X12NetCore) | 1.0.0 | Anton Peiris | WinForms controls and X12 payload serialization/deserialization for .NET Core. |
-| 2026-12-12 16:49:17 | [OpenKnowledgeFormat](https://www.nuget.org/packages/OpenKnowledgeFormat) | 0.3.0 | Dmitry Karataev,AI-Guiders | Vendor-neutral .NET library for Open Knowledge Format (OKF) v0.3 built on unifi… |
-| 2026-12-12 16:52:14 | [Azrng.DevLogDashboard](https://www.nuget.org/packages/Azrng.DevLogDashboard) | 1.0.0 | Azrng | 轻量级开发调试日志面板，无需数据库依赖，开箱即用 |
-| 2026-12-12 16:55:03 | [RazorEngineCoreX.SourceGenerator](https://www.nuget.org/packages/RazorEngineCoreX.SourceGenerator) | 1.0.1 | RazorEngineCoreX contributors | Compile-time Razor template generator for RazorEngineCoreX. Generates strongly-… |
-| 2026-12-12 16:55:07 | [RazorEngineCoreX.AspNetCore](https://www.nuget.org/packages/RazorEngineCoreX.AspNetCore) | 1.0.1 | RazorEngineCoreX contributors | ASP.NET Core / Microsoft.Extensions integration for RazorEngineCoreX: DI, IOpti… |
-| 2026-12-12 16:55:14 | [RazorEngineCoreX.Testing](https://www.nuget.org/packages/RazorEngineCoreX.Testing) | 1.0.1 | RazorEngineCoreX contributors | Assertion helpers for testing RazorEngineCoreX templates: exact/contains/regex… |
-| 2026-12-12 16:55:21 | [RazorEngineCoreX.Testing.Xunit](https://www.nuget.org/packages/RazorEngineCoreX.Testing.Xunit) | 1.0.1 | RazorEngineCoreX contributors | xUnit adapters for RazorEngineCoreX.Testing assertions. |
-| 2026-12-12 16:55:28 | [RazorEngineCoreX.Testing.NUnit](https://www.nuget.org/packages/RazorEngineCoreX.Testing.NUnit) | 1.0.1 | RazorEngineCoreX contributors | NUnit adapters for RazorEngineCoreX.Testing assertions. |
-| 2026-12-12 16:59:14 | [AIGuiders.AgentNotes.Modeling](https://www.nuget.org/packages/AIGuiders.AgentNotes.Modeling) | 3.1.0 | Dmitry Karataev,AIGuiders | Pure functional F# domain model for the Atlas OKF profile, contour/layer/transf… |
-| 2026-12-12 17:16:13 | [DPMDEV.RFSLibNet](https://www.nuget.org/packages/DPMDEV.RFSLibNet) | 2.0.2 | Derek Papworth | Richmond Furniture Scheme shared network and Graph services |
+| 2026-12-12 17:25:13 | [AgentKit.Embeddings](https://www.nuget.org/packages/AgentKit.Embeddings) | 0.1.21 | Lenka Scherfel | The OpenAI-compatible embeddings call (OpenAI, Qwen through DashScope, local se… |
+| 2026-12-12 17:32:17 | [Atomtick.ZConfiguration](https://www.nuget.org/packages/Atomtick.ZConfiguration) | 2026.12.12 | atomtick | A class library for high-performance read and write configuration based on XML. |
+| 2026-12-12 17:36:42 | [Lotfi](https://www.nuget.org/packages/Lotfi) | 0.1.0 | Qorion | Exact fuzzy logic for modern .NET, Unity and Unreal. Mamdani, Sugeno and Tsukam… |
+| 2026-12-12 17:54:13 | [Monitorio.Sdk](https://www.nuget.org/packages/Monitorio.Sdk) | 2.2.0 | Monitor.io | Official Monitor.io .NET library: job monitoring, telemetry pings, error tracki… |
+| 2026-12-12 17:54:14 | [Monitorio.Sdk.AspNetCore](https://www.nuget.org/packages/Monitorio.Sdk.AspNetCore) | 2.2.0 | Monitor.io | Official Monitor.io ASP.NET Core integration: unhandled request exception captu… |
+| 2026-12-12 17:54:14 | [Monitorio.Sdk.Serilog](https://www.nuget.org/packages/Monitorio.Sdk.Serilog) | 2.2.0 | Monitor.io | Official Monitor.io Serilog sink: captures Serilog errors as Monitor.io events… |
+| 2026-12-12 18:02:39 | [Instancium.Scrubber](https://www.nuget.org/packages/Instancium.Scrubber) | 1.0.0 | Instancium | Zero-AI, country-agnostic deterministic secret and PII scrubbing library for .N… |
+| 2026-12-12 18:02:59 | [ApeFree.MixP2P](https://www.nuget.org/packages/ApeFree.MixP2P) | 1.1.0.61213 | GuijieLi | A lightweight and resilient WebRTC P2P communication library with MQTT-based si… |
+| 2026-12-12 18:03:02 | [ApeFree.MixP2P.BytesIO](https://www.nuget.org/packages/ApeFree.MixP2P.BytesIO) | 1.1.0.61213 | GuijieLi | STTech.BytesIO BytesClient adapter and ApeRpc transport helpers for ApeFree.Mix… |
+| 2026-12-12 18:08:02 | [ApeFree.PyramidMenu.Dialogs](https://www.nuget.org/packages/ApeFree.PyramidMenu.Dialogs) | 2.1.0.61213 | GuijieLi | ApeFree.ApeDialogs specification implementation built on ApeFree.PyramidMenu, p… |
+| 2026-12-12 18:11:47 | [Smolt.Modules](https://www.nuget.org/packages/Smolt.Modules) | 0.1.0 | mattchanner | The contract for Smolt modules written in .NET: reference this alone to write a… |
+| 2026-12-12 18:11:48 | [Smolt.Cli](https://www.nuget.org/packages/Smolt.Cli) | 0.1.0 | mattchanner | The smolt command: run Smolt scripts and their tests, use the REPL, format scri… |
+| 2026-12-12 18:11:49 | [Smolt](https://www.nuget.org/packages/Smolt) | 0.1.0 | mattchanner | Smolt, a small scripting language for .NET: run scripts in your application, gi… |
 
 ## Data source
 

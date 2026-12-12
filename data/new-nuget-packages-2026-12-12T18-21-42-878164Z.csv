@@ -1,0 +1,14 @@
+created_at,package,version,authors,description
+2026-12-12T17:25:13.75Z,AgentKit.Embeddings,0.1.21,Lenka Scherfel,"The OpenAI-compatible embeddings call (OpenAI, Qwen through DashScope, local servers) as outcomes, never exceptions: one text or a batch in, unit-length vectors out, or a reason with the provider's Retry-After. The key only goes to the configured https base URL or a loopback IP literal, no redirect…"
+2026-12-12T17:32:17.97Z,Atomtick.ZConfiguration,2026.12.12,atomtick,A class library for high-performance read and write configuration based on XML.
+2026-12-12T17:36:42.39Z,Lotfi,0.1.0,Qorion,"Exact fuzzy logic for modern .NET, Unity and Unreal. Mamdani, Sugeno and Tsukamoto inference with analytic, sampling-free defuzzification of piecewise-linear fuzzy sets; FuzzyLite (.fll) and MATLAB (.fis) import and export; compatibility modes checked against pyfuzzylite, scikit-fuzzy, MATLAB and G…"
+2026-12-12T17:54:13.647Z,Monitorio.Sdk,2.2.0,Monitor.io,"Official Monitor.io .NET library: job monitoring, telemetry pings, error tracking and Monitor API access."
+2026-12-12T17:54:14.363Z,Monitorio.Sdk.AspNetCore,2.2.0,Monitor.io,"Official Monitor.io ASP.NET Core integration: unhandled request exception capture, request context, user, routing transaction and breadcrumbs."
+2026-12-12T17:54:14.84Z,Monitorio.Sdk.Serilog,2.2.0,Monitor.io,Official Monitor.io Serilog sink: captures Serilog errors as Monitor.io events and records log entries as scope breadcrumbs.
+2026-12-12T18:02:39.23Z,Instancium.Scrubber,1.0.0,Instancium,"Zero-AI, country-agnostic deterministic secret and PII scrubbing library for .NET 10 with declarative JSON Rule Packs, mandatory anti-ReDoS enforcement, and strictly RAM-only reversible tokenization."
+2026-12-12T18:02:59.827Z,ApeFree.MixP2P,1.1.0.61213,GuijieLi,A lightweight and resilient WebRTC P2P communication library with MQTT-based signaling powered by ApeRpc.
+2026-12-12T18:03:02.033Z,ApeFree.MixP2P.BytesIO,1.1.0.61213,GuijieLi,STTech.BytesIO BytesClient adapter and ApeRpc transport helpers for ApeFree.MixP2P.
+2026-12-12T18:08:02.22Z,ApeFree.PyramidMenu.Dialogs,2.1.0.61213,GuijieLi,"ApeFree.ApeDialogs specification implementation built on ApeFree.PyramidMenu, providing cross-host DialogMenu components for Console, Bot, Headless, and Visual UI."
+2026-12-12T18:11:47.64Z,Smolt.Modules,0.1.0,mattchanner,The contract for Smolt modules written in .NET: reference this alone to write a module scripts can import.
+2026-12-12T18:11:48.41Z,Smolt.Cli,0.1.0,mattchanner,"The smolt command: run Smolt scripts and their tests, use the REPL, format scripts, and run the language server and debug adapter that editors use."
+2026-12-12T18:11:49.017Z,Smolt,0.1.0,mattchanner,"Smolt, a small scripting language for .NET: run scripts in your application, give them your objects and call the functions they define."
