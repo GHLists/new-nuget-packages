@@ -1,0 +1,37 @@
+created_at,package,version,authors,description
+2026-12-12T11:22:25.92Z,Akov.NetDocsProcessor.Tool,2.0.0,Oleksandr Kovanev,"Command line tool and MCP server that give AI agents accurate knowledge of compiled .NET libraries: a compact API outline, type details, search, API diff between versions and documentation gaps. Works on a dll or a NuGet package from the local cache."
+2026-12-12T11:22:37.74Z,Musictopia2.AndroidWirelessDebuggingTool,11.0.1,AndroidWirelessDebuggingTool,Package Description
+2026-12-12T11:23:03.133Z,Musictopia2.CreatePwaTool,11.0.1,CreatePwaTool,Package Description
+2026-12-12T11:28:12.477Z,Musictopia2.TemporaryPwaHostTool,11.0.10,TemporaryPwaHostTool,Package Description
+2026-12-12T11:33:42.033Z,MetaFrm.BarcodeScanner.Utility.net11.0,11.0.1,dsun,Meta Framework (Multi platform & Meta management)
+2026-12-12T11:37:09.05Z,FaceGuard,1.0.0,Ajay Shanmugavel,"Offline face verification for Android and Windows (.NET MAUI): on-device face registration and verification with anti-spoofing, device integrity and geofence checks. No server, no cloud. Website: https://faceguardlib.vercel.app/"
+2026-12-12T11:39:04.317Z,Musictopia2.BrowserDeviceLibrary,11.0.2,BrowserDeviceLibrary,Package Description
+2026-12-12T11:39:32.513Z,MetaFrm.Compressor.GZipCompressor.net11.0,11.0.1,dsun,Meta Framework (Multi platform & Meta management)
+2026-12-12T11:39:39.69Z,Glacier.Data,1.0.0,Ian Cowley,"Pure C# .NET 10 Native AOT data pipeline, Keras-style model training loop, DDP gradient bucketer, and TensorBoard .tfevents / JSONL telemetry bridge for the Glacier ecosystem."
+2026-12-12T11:43:00.997Z,TelegramRelay,1.0.0,Adam Salisbury,"Run a Telegram bot that reaches its owner: send notifications and alerts, ask questions and wait for the answer, and handle commands and button taps. Small, dependency-light, and built on the plain Telegram Bot API."
+2026-12-12T11:43:28.47Z,TelegramRelay.Cli,1.0.0,Adam Salisbury,"tg: a command-line tool for scripts and AI agents to reach you on Telegram. Send a message with ""tg send"", or ask a question and wait for your answer with ""tg ask"". Built on the TelegramRelay library."
+2026-12-12T11:45:16.183Z,Glacier.Onnx,1.0.0,Ian Cowley,"Pure C# .NET 10 Native AOT zero-dependency ONNX, TFLite FlatBuffers, TensorFlow GraphDef, Keras, and Safetensors model parser, converter, INT8/UINT8 quantized runtime, and SIMD-accelerated GraphSession execution engine."
+2026-12-12T11:53:23.327Z,Typeport.Duplex.Core,0.1.0,ayecue,Package Description
+2026-12-12T11:53:24.563Z,Typeport.Duplex.Driver.Stream,0.1.0,ayecue,Package Description
+2026-12-12T11:53:36.113Z,Typeport.Tools,0.1.0,ayecue,The typeport command and MSBuild targets that generate C# from typeport schema and protocol folders before compiling.
+2026-12-12T11:53:37.357Z,Typeport.Typecast.Binary,0.1.0,ayecue,Package Description
+2026-12-12T11:53:37.983Z,Typeport.Typecast.Core,0.1.0,ayecue,Package Description
+2026-12-12T11:53:38.78Z,Typeport.Typecast.Json,0.1.0,ayecue,Package Description
+2026-12-12T11:53:39.533Z,Typeport.Typecast.Stream,0.1.0,ayecue,Package Description
+2026-12-12T11:53:40.28Z,Typeport.Typecast.Termbase,0.1.0,ayecue,Package Description
+2026-12-12T11:53:40.997Z,Typeport.Typedef.Core,0.1.0,ayecue,Package Description
+2026-12-12T11:55:34.16Z,Musictopia2.MauiDeviceBasicLibrary,11.0.4,MauiDeviceBasicLibrary,Package Description
+2026-12-12T11:59:38.57Z,Musictopia2.QrCodeLibrary,11.0.5,QrCodeLibrary,Package Description
+2026-12-12T12:00:28.997Z,Musictopia2.Reminders.BlazorReminderPopupLibrary,11.0.2,Reminders.BlazorReminderPopupLibrary,Package Description
+2026-12-12T12:01:31.09Z,Musictopia2.Reminders.WebSoundRepeaterLibrary,11.0.2,Reminders.WebSoundRepeaterLibrary,Package Description
+2026-12-12T12:04:04.267Z,Musictopia2.Scoresheets.SignalRLibrary,11.0.1,Scoresheets.SignalRLibrary,Package Description
+2026-12-12T12:11:05.06Z,Musictopia2.UpdateManager.StaticSiteManagementCoreLibrary,11.0.74,UpdateManager.StaticSiteManagementCoreLibrary,Package Description
+2026-12-12T12:12:02.347Z,Distill,0.1.0,Derthert,"Turn PDF, Word, Excel, PowerPoint, HTML and CSV files into clean, structured Markdown and heading-aware chunks for LLMs and RAG. Pure managed .NET: no Python, no native binaries, no cloud calls."
+2026-12-12T12:12:03.427Z,Distill.Tool,0.1.0,Derthert,Command-line tool for Distill: convert documents and whole folders into clean Markdown or retrieval chunks (JSON Lines).
+2026-12-12T12:12:25.99Z,NeoKolors.Tui.Widgets,2026.4.0,KryKom,Package Description
+2026-12-12T12:12:26.607Z,NeoKolors.Tui.Lifecycle.Core,2026.4.0,KryKom,Package Description
+2026-12-12T12:12:28.07Z,NeoKolors.Tui.Lifecycle.Inline,2026.4.0,KryKom,Package Description
+2026-12-12T12:12:29.31Z,NeoKolors.Tui.Lifecycle.Game3D,2026.4.0,KryKom,Package Description
+2026-12-12T12:12:29.65Z,NeoKolors.Tui.Lifecycle.Apps,2026.4.0,KryKom,Package Description
+2026-12-12T12:12:31.087Z,NeoKolors.Tui.Lifecycle.Game2D,2026.4.0,KryKom,Package Description
+2026-12-12T12:12:31.453Z,NeoKolors.Tui.Elements,2026.4.0,KryKom,Package Description
