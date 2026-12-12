@@ -12,50 +12,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 12:21 UTC
+## Latest list — 2026-12-12 13:20 UTC
 
-New packages created between 2026-12-12 11:20 UTC and 2026-12-12 12:21 UTC.
+New packages created between 2026-12-12 12:21 UTC and 2026-12-12 13:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-12T12-21-31-465017Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-12T13-20-45-300768Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-12 11:22:25 | [Akov.NetDocsProcessor.Tool](https://www.nuget.org/packages/Akov.NetDocsProcessor.Tool) | 2.0.0 | Oleksandr Kovanev | Command line tool and MCP server that give AI agents accurate knowledge of comp… |
-| 2026-12-12 11:22:37 | [Musictopia2.AndroidWirelessDebuggingTool](https://www.nuget.org/packages/Musictopia2.AndroidWirelessDebuggingTool) | 11.0.1 | AndroidWirelessDebuggingTool | Package Description |
-| 2026-12-12 11:23:03 | [Musictopia2.CreatePwaTool](https://www.nuget.org/packages/Musictopia2.CreatePwaTool) | 11.0.1 | CreatePwaTool | Package Description |
-| 2026-12-12 11:28:12 | [Musictopia2.TemporaryPwaHostTool](https://www.nuget.org/packages/Musictopia2.TemporaryPwaHostTool) | 11.0.10 | TemporaryPwaHostTool | Package Description |
-| 2026-12-12 11:33:42 | [MetaFrm.BarcodeScanner.Utility.net11.0](https://www.nuget.org/packages/MetaFrm.BarcodeScanner.Utility.net11.0) | 11.0.1 | dsun | Meta Framework (Multi platform & Meta management) |
-| 2026-12-12 11:37:09 | [FaceGuard](https://www.nuget.org/packages/FaceGuard) | 1.0.0 | Ajay Shanmugavel | Offline face verification for Android and Windows (.NET MAUI): on-device face r… |
-| 2026-12-12 11:39:04 | [Musictopia2.BrowserDeviceLibrary](https://www.nuget.org/packages/Musictopia2.BrowserDeviceLibrary) | 11.0.2 | BrowserDeviceLibrary | Package Description |
-| 2026-12-12 11:39:32 | [MetaFrm.Compressor.GZipCompressor.net11.0](https://www.nuget.org/packages/MetaFrm.Compressor.GZipCompressor.net11.0) | 11.0.1 | dsun | Meta Framework (Multi platform & Meta management) |
-| 2026-12-12 11:39:39 | [Glacier.Data](https://www.nuget.org/packages/Glacier.Data) | 1.0.0 | Ian Cowley | Pure C# .NET 10 Native AOT data pipeline, Keras-style model training loop, DDP… |
-| 2026-12-12 11:43:00 | [TelegramRelay](https://www.nuget.org/packages/TelegramRelay) | 1.0.0 | Adam Salisbury | Run a Telegram bot that reaches its owner: send notifications and alerts, ask q… |
-| 2026-12-12 11:43:28 | [TelegramRelay.Cli](https://www.nuget.org/packages/TelegramRelay.Cli) | 1.0.0 | Adam Salisbury | tg: a command-line tool for scripts and AI agents to reach you on Telegram. Sen… |
-| 2026-12-12 11:45:16 | [Glacier.Onnx](https://www.nuget.org/packages/Glacier.Onnx) | 1.0.0 | Ian Cowley | Pure C# .NET 10 Native AOT zero-dependency ONNX, TFLite FlatBuffers, TensorFlow… |
-| 2026-12-12 11:53:23 | [Typeport.Duplex.Core](https://www.nuget.org/packages/Typeport.Duplex.Core) | 0.1.0 | ayecue | Package Description |
-| 2026-12-12 11:53:24 | [Typeport.Duplex.Driver.Stream](https://www.nuget.org/packages/Typeport.Duplex.Driver.Stream) | 0.1.0 | ayecue | Package Description |
-| 2026-12-12 11:53:36 | [Typeport.Tools](https://www.nuget.org/packages/Typeport.Tools) | 0.1.0 | ayecue | The typeport command and MSBuild targets that generate C# from typeport schema… |
-| 2026-12-12 11:53:37 | [Typeport.Typecast.Binary](https://www.nuget.org/packages/Typeport.Typecast.Binary) | 0.1.0 | ayecue | Package Description |
-| 2026-12-12 11:53:37 | [Typeport.Typecast.Core](https://www.nuget.org/packages/Typeport.Typecast.Core) | 0.1.0 | ayecue | Package Description |
-| 2026-12-12 11:53:38 | [Typeport.Typecast.Json](https://www.nuget.org/packages/Typeport.Typecast.Json) | 0.1.0 | ayecue | Package Description |
-| 2026-12-12 11:53:39 | [Typeport.Typecast.Stream](https://www.nuget.org/packages/Typeport.Typecast.Stream) | 0.1.0 | ayecue | Package Description |
-| 2026-12-12 11:53:40 | [Typeport.Typecast.Termbase](https://www.nuget.org/packages/Typeport.Typecast.Termbase) | 0.1.0 | ayecue | Package Description |
-| 2026-12-12 11:53:40 | [Typeport.Typedef.Core](https://www.nuget.org/packages/Typeport.Typedef.Core) | 0.1.0 | ayecue | Package Description |
-| 2026-12-12 11:55:34 | [Musictopia2.MauiDeviceBasicLibrary](https://www.nuget.org/packages/Musictopia2.MauiDeviceBasicLibrary) | 11.0.4 | MauiDeviceBasicLibrary | Package Description |
-| 2026-12-12 11:59:38 | [Musictopia2.QrCodeLibrary](https://www.nuget.org/packages/Musictopia2.QrCodeLibrary) | 11.0.5 | QrCodeLibrary | Package Description |
-| 2026-12-12 12:00:28 | [Musictopia2.Reminders.BlazorReminderPopupLibrary](https://www.nuget.org/packages/Musictopia2.Reminders.BlazorReminderPopupLibrary) | 11.0.2 | Reminders.BlazorReminderPopup… | Package Description |
-| 2026-12-12 12:01:31 | [Musictopia2.Reminders.WebSoundRepeaterLibrary](https://www.nuget.org/packages/Musictopia2.Reminders.WebSoundRepeaterLibrary) | 11.0.2 | Reminders.WebSoundRepeaterLib… | Package Description |
-| 2026-12-12 12:04:04 | [Musictopia2.Scoresheets.SignalRLibrary](https://www.nuget.org/packages/Musictopia2.Scoresheets.SignalRLibrary) | 11.0.1 | Scoresheets.SignalRLibrary | Package Description |
-| 2026-12-12 12:11:05 | [Musictopia2.UpdateManager.StaticSiteManagementCoreLibrary](https://www.nuget.org/packages/Musictopia2.UpdateManager.StaticSiteManagementCoreLibrary) | 11.0.74 | UpdateManager.StaticSiteManag… | Package Description |
-| 2026-12-12 12:12:02 | [Distill](https://www.nuget.org/packages/Distill) | 0.1.0 | Derthert | Turn PDF, Word, Excel, PowerPoint, HTML and CSV files into clean, structured Ma… |
-| 2026-12-12 12:12:03 | [Distill.Tool](https://www.nuget.org/packages/Distill.Tool) | 0.1.0 | Derthert | Command-line tool for Distill: convert documents and whole folders into clean M… |
-| 2026-12-12 12:12:25 | [NeoKolors.Tui.Widgets](https://www.nuget.org/packages/NeoKolors.Tui.Widgets) | 2026.4.0 | KryKom | Package Description |
-| 2026-12-12 12:12:26 | [NeoKolors.Tui.Lifecycle.Core](https://www.nuget.org/packages/NeoKolors.Tui.Lifecycle.Core) | 2026.4.0 | KryKom | Package Description |
-| 2026-12-12 12:12:28 | [NeoKolors.Tui.Lifecycle.Inline](https://www.nuget.org/packages/NeoKolors.Tui.Lifecycle.Inline) | 2026.4.0 | KryKom | Package Description |
-| 2026-12-12 12:12:29 | [NeoKolors.Tui.Lifecycle.Game3D](https://www.nuget.org/packages/NeoKolors.Tui.Lifecycle.Game3D) | 2026.4.0 | KryKom | Package Description |
-| 2026-12-12 12:12:29 | [NeoKolors.Tui.Lifecycle.Apps](https://www.nuget.org/packages/NeoKolors.Tui.Lifecycle.Apps) | 2026.4.0 | KryKom | Package Description |
-| 2026-12-12 12:12:31 | [NeoKolors.Tui.Lifecycle.Game2D](https://www.nuget.org/packages/NeoKolors.Tui.Lifecycle.Game2D) | 2026.4.0 | KryKom | Package Description |
-| 2026-12-12 12:12:31 | [NeoKolors.Tui.Elements](https://www.nuget.org/packages/NeoKolors.Tui.Elements) | 2026.4.0 | KryKom | Package Description |
+| 2026-12-12 12:22:55 | [Musictopia2.SimplePwaApp](https://www.nuget.org/packages/Musictopia2.SimplePwaApp) | 11.0.3 | musictopia | SimplePwaApp |
+| 2026-12-12 12:26:31 | [Okito.CookieConsent.Umbraco](https://www.nuget.org/packages/Okito.CookieConsent.Umbraco) | 1.0.0 | Okito | Cookie consent banner for Umbraco with Google Consent Mode v2, IAB TCF v2.4 and… |
+| 2026-12-12 12:31:54 | [ArturRios.Billing](https://www.nuget.org/packages/ArturRios.Billing) | 0.1.0 | Artur Rios | The provider-neutral billing contract: IBillingProvider, its neutral types and… |
+| 2026-12-12 12:31:57 | [ArturRios.Billing.Gateway](https://www.nuget.org/packages/ArturRios.Billing.Gateway) | 0.1.0 | Artur Rios | The payment-gateway contract a billing engine uses to move money through a paym… |
+| 2026-12-12 12:40:19 | [Savo](https://www.nuget.org/packages/Savo) | 1.0.2 | Savo contributors | A package manager for LLM skills: install, discover and load specialist skill p… |
+| 2026-12-12 12:44:04 | [Distill.Mcp](https://www.nuget.org/packages/Distill.Mcp) | 0.2.0 | Derthert | MCP server for Distill: lets Claude, Copilot, Cursor and any other MCP client r… |
+| 2026-12-12 13:11:09 | [ZoneTree.Sql.Client](https://www.nuget.org/packages/ZoneTree.Sql.Client) | 1.0.1 | Ahmed Yasin Koculu | The client of ZoneTree.Sql.Server: a native API shaped like ZoneTree.Sql's, and… |
+| 2026-12-12 13:11:09 | [ZoneTree.Sql.Server](https://www.nuget.org/packages/ZoneTree.Sql.Server) | 1.0.1 | Ahmed Yasin Koculu | ZoneTree.Sql.Server serves ZoneTree.Sql databases to other processes over TCP a… |
 
 ## Data source
 

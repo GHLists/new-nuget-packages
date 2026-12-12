@@ -1,0 +1,9 @@
+created_at,package,version,authors,description
+2026-12-12T12:22:55.74Z,Musictopia2.SimplePwaApp,11.0.3,musictopia,SimplePwaApp
+2026-12-12T12:26:31.73Z,Okito.CookieConsent.Umbraco,1.0.0,Okito,"Cookie consent banner for Umbraco with Google Consent Mode v2, IAB TCF v2.4 and an early blocker for tracking tags. For GDPR, KVKK, CCPA and LGPD. Needs an Okito account (free plan available)."
+2026-12-12T12:31:54.32Z,ArturRios.Billing,0.1.0,Artur Rios,"The provider-neutral billing contract: IBillingProvider, its neutral types and results, the shared helpers every provider package uses, and a null provider for running with billing off"
+2026-12-12T12:31:57.147Z,ArturRios.Billing.Gateway,0.1.0,Artur Rios,"The payment-gateway contract a billing engine uses to move money through a payment company: cards, saved methods, payments, refunds and notifications"
+2026-12-12T12:40:19.327Z,Savo,1.0.2,Savo contributors,"A package manager for LLM skills: install, discover and load specialist skill packages for LLMs from the command line."
+2026-12-12T12:44:04.7Z,Distill.Mcp,0.2.0,Derthert,"MCP server for Distill: lets Claude, Copilot, Cursor and any other MCP client read PDF, Word, Excel, PowerPoint, EPUB, HTML and more as clean Markdown."
+2026-12-12T13:11:09.25Z,ZoneTree.Sql.Client,1.0.1,Ahmed Yasin Koculu,"The client of ZoneTree.Sql.Server: a native API shaped like ZoneTree.Sql's, and an ADO.NET provider, over PureGate.Socket."
+2026-12-12T13:11:09.927Z,ZoneTree.Sql.Server,1.0.1,Ahmed Yasin Koculu,"ZoneTree.Sql.Server serves ZoneTree.Sql databases to other processes over TCP and Unix sockets, through PureGate.Socket: many sessions per connection, statements by number, results in columnar batches."
