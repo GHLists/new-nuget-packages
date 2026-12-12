@@ -1,0 +1,79 @@
+created_at,package,version,authors,description
+2026-12-12T06:22:55.64Z,YuuSaku.Text.Utf8Json,1.0.0,Utf8Json,"'Utf8Json' is a high-performance, memory-efficient JSON parsing library for .NET that operates directly on UTF-8 encoded data. Unlike `System.Text.Json.JsonDocument`, Utf8Json minimizes memory allocations by avoiding unnecessary string copies during parsing. 'Utf8Json' は、UTF-8 エンコードされたデータを直接操作する、高性…"
+2026-12-12T06:25:04.943Z,AIGuiders.Platform.Authoring.Sat.Adr,0.32.2,AI Guiders,ADR facts-block Sat observer (SAT-001 Epic B / FSHARP-0006 / FSHARP-0007).
+2026-12-12T06:30:22.82Z,AIGuiders.Platform.Authoring.Sat.Config,0.32.2,AI Guiders,Config quarry Sat observer and pilot *.config.gdl parser (SAT-001 Epic C / ADR-0064).
+2026-12-12T06:35:10.747Z,AIGuiders.Platform.Authoring.Sat.IdeSession,0.32.2,AI Guiders,IDE session gate catalog SAT observer (SAT-001 Epic D).
+2026-12-12T06:44:02.317Z,ViewStateReader.Tool,0.1.0,cadamsmith,Command-line ViewState decoder: point it at a saved Web Forms page or a raw __VIEWSTATE value and get JSON.
+2026-12-12T06:44:02.787Z,ViewStateReader,0.1.0,cadamsmith,"Safe, read-only decoder for ASP.NET Web Forms ViewState. Reads the ObjectStateFormatter token stream as plain data and never deserializes objects, so it is safe to run on untrusted input."
+2026-12-12T06:45:00.713Z,AIGuiders.Platform.Execution.Cockpit.Abstractions,0.32.2,AI Guiders,"Cockpit layer contracts: CCU, DAL, channel, CDS, compositor (CIDE ADR 0036/0097/0102)."
+2026-12-12T06:45:02.12Z,AIGuiders.Platform.Execution.Cockpit.Cds,0.32.2,AI Guiders,CDS execution shell — decision shapes in Platform.Modeling.Cockpit.Cds (F#).
+2026-12-12T06:45:03.537Z,AIGuiders.Platform.Execution.Cockpit.Channels,0.32.2,AI Guiders,"Channel CCU runtime: IDE Health, Environment Readiness (CIDE ADR 0036/0095)."
+2026-12-12T06:45:05.01Z,AIGuiders.Platform.Execution.Cockpit.Composition,0.32.2,AI Guiders,Surface compositor scene/payload DTOs for desk seats/tiles (ADR 0036).
+2026-12-12T06:45:06.46Z,AIGuiders.Platform.Execution.Cockpit.DataBus,0.32.2,AI Guiders,Thin in-process DataBus runtime — event schema in Platform.Modeling.Cockpit.DataBus (F#).
+2026-12-12T06:45:08.47Z,AIGuiders.Platform.Execution.Cockpit.Ids,0.32.2,AI Guiders,IDS overlay contracts (CIDE ADR 0079) — orthogonal to CDS.
+2026-12-12T06:45:09.93Z,AIGuiders.Platform.Execution.Cockpit.Transport,0.32.2,AI Guiders,Bounded ingress transport kit (CIDE ADR 0094).
+2026-12-12T06:45:11.31Z,AIGuiders.Platform.Execution.CommandPlane,0.32.2,AI Guiders,"Command plane hub: GoF command contracts and registry (GUIDERS-ADR-0009, ADR-0040)."
+2026-12-12T06:45:12.807Z,AIGuiders.Platform.Execution.CommandPlane.ArgSuggestions,0.32.2,AI Guiders,Federated arg suggestion broker and planet provider registry (GUIDERS-ADR-0040).
+2026-12-12T06:45:14.23Z,AIGuiders.Platform.Execution.CommandPlane.Binding,0.32.2,AI Guiders,"Binding mechanic core: gesture catalog, layered merge (GUIDERS-ADR-0017)."
+2026-12-12T06:45:15.813Z,AIGuiders.Platform.Execution.CommandPlane.Binding.Sources,0.32.2,AI Guiders,Binding catalog meta-bundle: Toml + Json + File + Database (GUIDERS-ADR-0017).
+2026-12-12T06:45:17.417Z,AIGuiders.Platform.Execution.CommandPlane.Binding.Sources.Database,0.32.2,AI Guiders,Database transport for binding catalogs (GUIDERS-ADR-0017).
+2026-12-12T06:45:18.883Z,AIGuiders.Platform.Execution.CommandPlane.Binding.Sources.File,0.32.2,AI Guiders,File transport for binding catalogs (GUIDERS-ADR-0017).
+2026-12-12T06:45:20.423Z,AIGuiders.Platform.Execution.CommandPlane.Binding.Sources.Json,0.32.2,AI Guiders,JSON binding catalog format (GUIDERS-ADR-0017).
+2026-12-12T06:45:22.05Z,AIGuiders.Platform.Execution.CommandPlane.Binding.Sources.Toml,0.32.2,AI Guiders,"TOML binding catalog format (hotkeys.toml quarry, GUIDERS-ADR-0017)."
+2026-12-12T06:45:23.54Z,AIGuiders.Platform.Execution.CommandPlane.Catalog,0.32.2,AI Guiders,"Command catalog guild: descriptors, index, merge, content sources contract (GUIDERS-ADR-0039, ADR-0040)."
+2026-12-12T06:45:25Z,AIGuiders.Platform.Execution.CommandPlane.Catalog.CodeGen,0.32.2,AI Guiders,Emit MCP and wire artifacts from .catalog (GUIDERS-ADR-0047).
+2026-12-12T06:45:26.45Z,AIGuiders.Platform.Execution.CommandPlane.Catalog.Sources,0.32.2,AI Guiders,Command catalog sources meta-bundle: File + Database + JSON/TOML/XML facades (GUIDERS-ADR-0013).
+2026-12-12T06:45:28.047Z,AIGuiders.Platform.Execution.CommandPlane.Catalog.Sources.Database,0.32.2,AI Guiders,Database-backed command catalog source (delegate loader) (GUIDERS-ADR-0013).
+2026-12-12T06:45:29.51Z,AIGuiders.Platform.Execution.CommandPlane.Catalog.Sources.File,0.32.2,AI Guiders,"File-backed command catalog sources: path + extension dispatch, embedded resources (GUIDERS-ADR-0013)."
+2026-12-12T06:45:31.06Z,AIGuiders.Platform.Execution.CommandPlane.Catalog.Sources.Json,0.32.2,AI Guiders,JSON command catalog source reader (GUIDERS-ADR-0013).
+2026-12-12T06:45:32.793Z,AIGuiders.Platform.Execution.CommandPlane.Catalog.Sources.Toml,0.32.2,AI Guiders,TOML command catalog source reader (GUIDERS-ADR-0013).
+2026-12-12T06:45:34.337Z,AIGuiders.Platform.Execution.CommandPlane.Catalog.Sources.Xml,0.32.2,AI Guiders,XML command catalog source reader (GUIDERS-ADR-0013).
+2026-12-12T06:45:35.787Z,AIGuiders.Platform.Execution.CommandPlane.Constructors,0.32.2,AI Guiders,"Value constructors for command arg tails — surface-agnostic (GUIDERS-ADR-0035, ADR-0038)."
+2026-12-12T06:45:37.33Z,AIGuiders.Platform.Execution.CommandPlane.Melody,0.32.2,AI Guiders,"Melody invocation mechanic: descriptors, line profile, policy (GUIDERS-ADR-0015)."
+2026-12-12T06:45:38.813Z,AIGuiders.Platform.Execution.CommandPlane.PrefixArmed,0.32.2,AI Guiders,Prefix-Armed Completion (PAC) — profile-driven arg-tail mechanic (GUIDERS-ADR-0038).
+2026-12-12T06:45:40.31Z,AIGuiders.Platform.Execution.CommandPlane.PrefixArmed.Locale,0.32.2,AI Guiders,PAC locale date profile adapter (GUIDERS-ADR-0037).
+2026-12-12T06:45:41.75Z,AIGuiders.Platform.Execution.CommandPlane.Slash,0.32.2,AI Guiders,"Slash invocation mechanic: catalog index, resolve, completion, guidance (GUIDERS-ADR-0015)."
+2026-12-12T06:45:43.347Z,AIGuiders.Platform.Execution.Configurations.Project,0.32.2,AI Guiders,CDP project.toml document IR (format-agnostic).
+2026-12-12T06:45:44.827Z,AIGuiders.Platform.Execution.Configurations.Project.Sources,0.32.2,AI Guiders,Source-aware loaders for project.toml → ProjectDocument.
+2026-12-12T06:45:46.267Z,AIGuiders.Platform.Execution.Configurations.Workspace,0.32.2,AI Guiders,workspace.toml document IR (format-agnostic).
+2026-12-12T06:45:47.673Z,AIGuiders.Platform.Execution.Configurations.Workspace.Sources,0.32.2,AI Guiders,Source-aware loaders for workspace.toml → WorkspaceDocument.
+2026-12-12T06:45:49.157Z,AIGuiders.Platform.Execution.Documentation.Anchors,0.32.2,AI Guiders,Obsolete shim — types forwarded to Documentation.Relations (federation ship-17).
+2026-12-12T06:45:50.7Z,AIGuiders.Platform.Execution.Documentation.Correspondence.Core,0.32.2,AI Guiders,"Correspondence IR: forward/reverse anchors, result bundle (GUIDERS-ADR-0028)."
+2026-12-12T06:45:52.15Z,AIGuiders.Platform.Execution.Documentation.Correspondence.Resolve,0.32.2,AI Guiders,Compose forward + reverse correspondence bundle (GUIDERS-ADR-0028).
+2026-12-12T06:45:53.663Z,AIGuiders.Platform.Execution.Documentation.Correspondence.Reverse,0.32.2,AI Guiders,Reverse doc↔code scan in markdown (GUIDERS-ADR-0028).
+2026-12-12T06:45:55.237Z,AIGuiders.Platform.Execution.Documentation.Correspondence.Workspace,0.32.2,AI Guiders,Forward ADR/feature map from workspace document (GUIDERS-ADR-0028).
+2026-12-12T06:45:56.737Z,AIGuiders.Platform.Execution.Documentation.LinkCheck,0.32.2,AI Guiders,Markdown Family:doc anchor dry-resolve (GUIDERS-ADR-0027).
+2026-12-12T06:45:58.097Z,AIGuiders.Platform.Execution.Documentation.LinkMutate,0.32.2,AI Guiders,Patch Family:doc bracket wires after symbol rename (GUIDERS-ADR-0027).
+2026-12-12T06:45:59.53Z,AIGuiders.Platform.Execution.Documentation.Relations,0.32.2,AI Guiders,Family:doc RelationSpec / bracket wire resolve against symbol catalogs.
+2026-12-12T06:46:01.123Z,AIGuiders.Platform.Execution.Documentation.Reports,0.32.2,AI Guiders,"Generated notation vocabulary reports (ReaderId, catalog aliases)."
+2026-12-12T06:46:02.523Z,AIGuiders.Platform.Execution.Ide.Session,0.32.2,AI Guiders,IDE solution session orchestrator host — loads Modeling graph via ports.
+2026-12-12T06:46:04.04Z,AIGuiders.Platform.Execution.Ide.Session.Sources,0.32.2,AI Guiders,IDE session port IO — slnx/workspace scan (plan §7).
+2026-12-12T06:46:05.37Z,AIGuiders.Platform.Execution.Language,0.32.2,AI Guiders,Language Resolver Center — federation gateway for IDE language verbs.
+2026-12-12T06:46:06.883Z,AIGuiders.Platform.Execution.Language.Adapters.Fcs,0.32.2,AI Guiders,F# Compiler Service host lifecycle — materialize/invalidate @ WorkspaceView revision (ship-3).
+2026-12-12T06:46:08.333Z,AIGuiders.Platform.Execution.Language.CSharp.Anchors,0.32.2,AI Guiders,Obsolete shim — types forwarded to Language.CSharp.Relations (federation ship-16).
+2026-12-12T06:46:09.813Z,AIGuiders.Platform.Execution.Language.CSharp.Relations,0.32.2,AI Guiders,C# RelationSpec / bracket wire resolve via Roslyn syntax parse.
+2026-12-12T06:46:11.337Z,AIGuiders.Platform.Execution.Language.CSharp.Symbols,0.32.2,AI Guiders,C# syntax-tree symbol index for documentation anchors (no MSBuild).
+2026-12-12T06:46:12.817Z,AIGuiders.Platform.Execution.Language.Xml.Anchors,0.32.2,AI Guiders,Obsolete shim — types forwarded to Language.Xml.Relations (federation ship-16).
+2026-12-12T06:46:14.303Z,AIGuiders.Platform.Execution.Language.Xml.Relations,0.32.2,AI Guiders,XML RelationSpec / X: wire resolve via text walk.
+2026-12-12T06:46:15.7Z,AIGuiders.Platform.Execution.LanguageIntelligence,0.32.2,AI Guiders,LanguageIntelligence contracts — IRelationResolver + Modeling seam (GUIDERS-ADR-0025).
+2026-12-12T06:46:17.1Z,AIGuiders.Platform.Execution.LanguageIntelligence.Bundled,0.32.2,AI Guiders,"Bundled editor slash commands and catalog projections (GUIDERS-ADR-0025 P1, ADR-0043)."
+2026-12-12T06:46:18.483Z,AIGuiders.Platform.Execution.LanguageIntelligence.Edit,0.32.2,AI Guiders,"Editor buffer context and command registry (GUIDERS-ADR-0025 P1, ADR-0043)."
+2026-12-12T06:46:19.863Z,AIGuiders.Platform.Execution.LanguageIntelligence.Line,0.32.2,AI Guiders,"Line-range parse and text ops (GUIDERS-ADR-0025 P1, ADR-0043)."
+2026-12-12T06:46:21.367Z,AIGuiders.Platform.Execution.LanguageIntelligence.Markup,0.32.2,AI Guiders,"Text dialects and insert transforms (GUIDERS-ADR-0025 P1, ADR-0043)."
+2026-12-12T06:46:22.753Z,AIGuiders.Platform.Execution.LanguageIntelligence.Relations,0.32.2,AI Guiders,"Relation wire IR: legacy bracket span projection, family classify, format (code/xml/navigation)."
+2026-12-12T06:46:24.237Z,AIGuiders.Platform.Execution.MCPlane,0.32.2,AI Guiders,"MCPlane agent ingress envelope — pulse, detail tiers, next hints (GUIDERS-ADR-0020)."
+2026-12-12T06:46:25.677Z,AIGuiders.Platform.Execution.Presentation.Binding,0.32.2,AI Guiders,Runtime display binding profile builder (GUIDERS-ADR-0058 v1 stub).
+2026-12-12T06:46:27.137Z,AIGuiders.Platform.Execution.Routing,0.32.2,AI Guiders,Route + Execute + test override seam for AI Guiders intent organs.
+2026-12-12T06:46:28.563Z,AIGuiders.Platform.Execution.Sources,0.32.2,AI Guiders,"Platform source contract: ISource, IFormatReader, transport (GUIDERS-ADR-0029)."
+2026-12-12T06:46:30.05Z,AIGuiders.Platform.Execution.Sources.File,0.32.2,AI Guiders,File transport + extension format dispatch for platform sources.
+2026-12-12T06:46:31.423Z,AIGuiders.Platform.Execution.Sources.Toml,0.32.2,AI Guiders,TOML format adapter for platform IFormatReader (Tomlyn).
+2026-12-12T06:46:32.957Z,AIGuiders.Platform.Execution.Utilities.Adoption,0.32.2,AI Guiders,Scan federation planet repos for hyperlane pins and conformance specs; emit adoption alliance tables.
+2026-12-12T06:46:34.453Z,AIGuiders.Platform.Execution.Utilities.Adoption.Reports.Markdown,0.32.2,AI Guiders,Markdown report writer for adoption alliance tables.
+2026-12-12T06:46:35.923Z,AIGuiders.Platform.Execution.Utilities.Adoption.Sources,0.32.2,AI Guiders,"Adoption source adapters: csproj, package.json, conformance specs, planet tree transport."
+2026-12-12T06:46:50.457Z,AIGuiders.Platform.IntermediateRepresentation.Presentation,0.32.2,AI Guiders,"Presentation topology IR — logical hosts, roles, display binding (GUIDERS-ADR-0058)."
+2026-12-12T06:46:51.787Z,AIGuiders.Platform.Language.CSharp,0.32.2,AI Guiders,Standard ship plugin language.csharp (LRC + activation).
+2026-12-12T06:47:14.887Z,AIGuiders.Platform.Notations.Presentation.Topology,0.32.2,AI Guiders,Parse presentation topology wires → IR.Presentation (GUIDERS-ADR-0058).
+2026-12-12T06:49:11.85Z,RazorEngineCoreX,1.0.0,RazorEngineCoreX contributors,A fork of RazorEngineCore: a lightweight modern .NET Razor runtime with production-ready extensions.
+2026-12-12T06:51:07.077Z,RazorEngineCoreX.Extensions,1.0.0,RazorEngineCoreX contributors,"Production-oriented extensions for RazorEngineCoreX: caching, rendering, HTML safety, registry, layout/include/section, precompile, diagnostics and security policy."
+2026-12-12T06:51:10.753Z,RazorEngineCoreX.Tooling,1.0.0,RazorEngineCoreX.Tooling,CLI tooling for precompiling and verifying RazorEngineCoreX template packages.
+2026-12-12T06:58:11Z,Wwwxiz.MigrationDoctor,1.0.0,wwwxiz,"Zero-database ORM migration safety & zero-downtime linter (C# Entity Framework Core via Roslyn AST, extensible multi-language engine)."
