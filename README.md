@@ -12,18 +12,27 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 09:19 UTC
+## Latest list — 2026-12-12 10:18 UTC
 
-New packages created between 2026-12-12 08:18 UTC and 2026-12-12 09:19 UTC.
+New packages created between 2026-12-12 09:19 UTC and 2026-12-12 10:18 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-12T09-19-40-252362Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-12T10-18-41-114502Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-12 08:38:26 | [Guiro.Xunit](https://www.nuget.org/packages/Guiro.Xunit) | 0.1.0 | insigmo | xUnit v3 fixtures for Guiro: a guiro server per test class or collection, an ap… |
-| 2026-12-12 08:38:27 | [Guiro](https://www.nuget.org/packages/Guiro) | 0.1.0 | insigmo | Client for guiro, a tool that reads and drives any desktop GUI. Write UI tests… |
-| 2026-12-12 08:53:53 | [BiliLite.Danmaku](https://www.nuget.org/packages/BiliLite.Danmaku) | 0.1.0 | xiaoyaocz,cotaku,muyan | 一个 NuGet 包同时提供两个弹幕库的 UWP 与 WinUI3 程序集，使用方按工程目标框架自动选取。 UWP（uap10.0） NSDanmaku.dl… |
-| 2026-12-12 08:56:20 | [Agentics.Extensions.Aspire.Fabric](https://www.nuget.org/packages/Agentics.Extensions.Aspire.Fabric) | 0.3.1 | Poul Kjeldager Sørensen | Aspire hosting for Microsoft Fabric and Power BI semantic models: AddFabric(...… |
+| 2026-12-12 09:20:38 | [B2R2.FParsec](https://www.nuget.org/packages/B2R2.FParsec) | 2.0.0 | Stephan Tolksdorf | FParsec is a parser combinator library for F#. This is the fork of FParsec that… |
+| 2026-12-12 09:31:26 | [IntrepidDeveloper.Aspire.Hosting.Railway.MongoDB](https://www.nuget.org/packages/IntrepidDeveloper.Aspire.Hosting.Railway.MongoDB) | 17.1.0 | Chris Vanderplank / Intrepid… | Publish official Aspire MongoDB resources as Railway-managed MongoDB on deploy. |
+| 2026-12-12 09:31:27 | [IntrepidDeveloper.Aspire.Hosting.Railway.MySql](https://www.nuget.org/packages/IntrepidDeveloper.Aspire.Hosting.Railway.MySql) | 17.1.0 | Chris Vanderplank / Intrepid… | Publish official Aspire MySQL resources as Railway-managed MySQL on deploy. |
+| 2026-12-12 09:44:14 | [LizoLayout](https://www.nuget.org/packages/LizoLayout) | 0.0.1 | Juan Chávez | Name reservation for the Lizo layout engine. The implementation starts at 0.1.0. |
+| 2026-12-12 09:49:23 | [LoggingNetwork.Client](https://www.nuget.org/packages/LoggingNetwork.Client) | 0.1.0 | Adam Salisbury | An ILogger provider that sends an application's logs to logging.network in the… |
+| 2026-12-12 09:50:31 | [Mediana.Codecs.HuffYuv](https://www.nuget.org/packages/Mediana.Codecs.HuffYuv) | 0.1.88 | Vadim Belov | Managed multimedia building blocks for .NET. |
+| 2026-12-12 09:53:44 | [NuciWeb.Geolocation](https://www.nuget.org/packages/NuciWeb.Geolocation) | 1.0.0 | Horațiu Mlendea | IP geolocation lookup wrapper |
+| 2026-12-12 09:58:01 | [Mafesoft.Maui.PdfViewer](https://www.nuget.org/packages/Mafesoft.Maui.PdfViewer) | 1.0.0 | Federico Mazzanti | Cross-platform PDF viewer control for .NET MAUI. One rendering engine for every… |
+| 2026-12-12 09:58:11 | [OpenEInvoice.Validator](https://www.nuget.org/packages/OpenEInvoice.Validator) | 1.0.0 | OpenEInvoice contributors | Validation for OpenEInvoice: checks an e-invoice XML file or a ZUGFeRD / Factur… |
+| 2026-12-12 09:58:12 | [OpenEInvoice.Excel](https://www.nuget.org/packages/OpenEInvoice.Excel) | 1.0.0 | OpenEInvoice contributors | Excel export for OpenEInvoice: converts an e-invoice (ZUGFeRD, Factur-X, XRechn… |
+| 2026-12-12 09:58:13 | [OpenEInvoice.Pdf](https://www.nuget.org/packages/OpenEInvoice.Pdf) | 1.0.0 | OpenEInvoice contributors | PDF/A-3 support for OpenEInvoice: embed ZUGFeRD, Factur-X and XRechnung invoice… |
+| 2026-12-12 09:58:13 | [OpenEInvoice](https://www.nuget.org/packages/OpenEInvoice) | 1.0.0 | OpenEInvoice contributors | Community-maintained open-source .NET library for reading and creating e-invoic… |
+| 2026-12-12 10:11:48 | [Soenneker.Email.Parser](https://www.nuget.org/packages/Soenneker.Email.Parser) | 11.0.1 | Jake Soenneker | A high-performance span-based email address parser and validator for .NET with… |
 
 ## Data source
 
