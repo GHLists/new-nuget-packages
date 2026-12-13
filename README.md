@@ -12,29 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 11:20 UTC
+## Latest list — 2026-12-13 12:19 UTC
 
-New packages created between 2026-12-13 10:18 UTC and 2026-12-13 11:20 UTC.
+New packages created between 2026-12-13 11:20 UTC and 2026-12-13 12:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-13T11-20-33-444697Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-13T12-19-20-201811Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-13 10:24:54 | [TedToolkit.Geometry.Tess](https://www.nuget.org/packages/TedToolkit.Geometry.Tess) | 2026.12.13 | TedToolkit | Geometry tessellation and mesh generation for TedToolkit.Geometry. |
-| 2026-12-13 10:24:56 | [TedToolkit.Geometry](https://www.nuget.org/packages/TedToolkit.Geometry) | 2026.12.13 | TedToolkit | Managed double-precision geometry for .NET. |
-| 2026-12-13 10:24:59 | [TedToolkit.Geometry.Record](https://www.nuget.org/packages/TedToolkit.Geometry.Record) | 2026.12.13 | TedToolkit | Serializable geometry records for TedToolkit.Geometry. |
-| 2026-12-13 10:25:00 | [TedToolkit.Geometry.Sketch](https://www.nuget.org/packages/TedToolkit.Geometry.Sketch) | 2026.12.13 | TedToolkit | Managed sketch geometry and constraints for TedToolkit.Geometry. |
-| 2026-12-13 10:25:01 | [TedToolkit.Geometry.Convert](https://www.nuget.org/packages/TedToolkit.Geometry.Convert) | 2026.12.13 | TedToolkit | Geometry conversion and STEP import for TedToolkit.Geometry. |
-| 2026-12-13 10:25:02 | [TedToolkit.Geometry.Ops](https://www.nuget.org/packages/TedToolkit.Geometry.Ops) | 2026.12.13 | TedToolkit | Managed boundary representation operations for TedToolkit.Geometry. |
-| 2026-12-13 10:33:17 | [ReadonlyDbContextGenerator.Design](https://www.nuget.org/packages/ReadonlyDbContextGenerator.Design) | 0.6.0 | Yevhen Cherkes | Writes the EF Core model manifest ({Context}.readonlymodel.json) that ReadonlyD… |
-| 2026-12-13 11:01:46 | [Iyu.AI](https://www.nuget.org/packages/Iyu.AI) | 0.1.0 | iyulab | One model connection for a host and every AI feature in it: options, a start-up… |
-| 2026-12-13 11:01:48 | [Iyu.AI.IronHive](https://www.nuget.org/packages/Iyu.AI.IronHive) | 0.1.0 | iyulab | The model provider for Iyu.AI over IronProw and IronHive: any OpenAI-compatible… |
-| 2026-12-13 11:02:35 | [ScriptBeam](https://www.nuget.org/packages/ScriptBeam) | 0.1.0 | ngwes | Runs C# script text against a context object and returns a typed result, with c… |
-| 2026-12-13 11:02:36 | [ScriptBeam.Authoring](https://www.nuget.org/packages/ScriptBeam.Authoring) | 0.1.0 | ngwes | Write ScriptBeam scripts as C# classes, with the help of the IDE: a source gene… |
-| 2026-12-13 11:07:03 | [Forge.AI.InterCom](https://www.nuget.org/packages/Forge.AI.InterCom) | 0.1.0 | Zoltan Juhasz | A .NET tool for a requester and a reviewer AI agent that exchange letters in a… |
-| 2026-12-13 11:09:08 | [monstermcGui](https://www.nuget.org/packages/monstermcGui) | 1.1.0 | MONSTERMC | A commercial, hand-built control library for VB.NET WinForms (targets .NET Fram… |
-| 2026-12-13 11:11:02 | [AlamoEngineTools.PG.StarWarsGame.Localisation](https://www.nuget.org/packages/AlamoEngineTools.PG.StarWarsGame.Localisation) | 5.0.2 | Alamo Engine Tools and Contri… | Provides language definitions, an in-memory translation database, and format ad… |
-| 2026-12-13 11:13:24 | [BalobinUniqueLogger](https://www.nuget.org/packages/BalobinUniqueLogger) | 1.0.0 | Балобин Тимофей Александрович | Package Description |
+| 2026-12-13 11:22:19 | [Timofeeva.Ekaterina.ComplexMath](https://www.nuget.org/packages/Timofeeva.Ekaterina.ComplexMath) | 1.0.0 | Timofeeva Ekaterina | Complex numbers library (lab 5): public API and internal helpers. |
+| 2026-12-13 11:26:21 | [ReplayOps.Android.Binding](https://www.nuget.org/packages/ReplayOps.Android.Binding) | 0.5.0 | Cunda AI | Native binding of the ReplayOps Android SDK (ai.replayops:replayops-android 0.5… |
+| 2026-12-13 11:26:24 | [ReplayOps.iOS.Binding](https://www.nuget.org/packages/ReplayOps.iOS.Binding) | 0.5.0 | Cunda AI | Native binding of the ReplayOps iOS SDK (ReplayOps.xcframework 0.5.0). Use Repl… |
+| 2026-12-13 11:26:25 | [ReplayOps.Mobile](https://www.nuget.org/packages/ReplayOps.Mobile) | 0.5.0 | Cunda AI | ReplayOps for .NET for Android and .NET for iOS apps (MAUI included): session r… |
+| 2026-12-13 11:26:27 | [ReplayOps.Maui](https://www.nuget.org/packages/ReplayOps.Maui) | 0.5.0 | Cunda AI | ReplayOps for .NET MAUI: one line in MauiProgram (builder.UseReplayOps) records… |
+| 2026-12-13 11:39:37 | [MyChromelySdk.Templates](https://www.nuget.org/packages/MyChromelySdk.Templates) | 1.0.0 | MyChromelySdk.Templates | Package Description |
+| 2026-12-13 11:40:14 | [MaterialsExam.Templates](https://www.nuget.org/packages/MaterialsExam.Templates) | 1.0.0 | MaterialsExam | Учебный проект C# WinForms с базой SQL Server и пошаговой инструкцией. |
+| 2026-12-13 11:41:22 | [MyChromelySdk.Runtime](https://www.nuget.org/packages/MyChromelySdk.Runtime) | 1.0.0 | MyChromelySdk.Runtime | Package Description |
+| 2026-12-13 11:42:21 | [AsyncAwaitAuditor.Mcp](https://www.nuget.org/packages/AsyncAwaitAuditor.Mcp) | 0.1.1 | Bilal Mehrban | Read-only Roslyn async/await analysis exposed as a STDIO MCP server: loads a .s… |
+| 2026-12-13 12:04:12 | [EByte.Splicer.AspNetCore.Abstractions](https://www.nuget.org/packages/EByte.Splicer.AspNetCore.Abstractions) | 0.3.0 | EByte | The [SplicerWebPlugin] attribute, with which Splicer plug-ins describe their we… |
 
 ## Data source
 

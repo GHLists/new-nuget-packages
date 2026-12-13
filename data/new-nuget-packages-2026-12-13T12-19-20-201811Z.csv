@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2026-12-13T11:22:19.997Z,Timofeeva.Ekaterina.ComplexMath,1.0.0,Timofeeva Ekaterina,Complex numbers library (lab 5): public API and internal helpers.
+2026-12-13T11:26:21.803Z,ReplayOps.Android.Binding,0.5.0,Cunda AI,Native binding of the ReplayOps Android SDK (ai.replayops:replayops-android 0.5.0). Use ReplayOps.Mobile or ReplayOps.Maui in apps.
+2026-12-13T11:26:24.05Z,ReplayOps.iOS.Binding,0.5.0,Cunda AI,Native binding of the ReplayOps iOS SDK (ReplayOps.xcframework 0.5.0). Use ReplayOps.Mobile or ReplayOps.Maui in apps.
+2026-12-13T11:26:25.737Z,ReplayOps.Mobile,0.5.0,Cunda AI,"ReplayOps for .NET for Android and .NET for iOS apps (MAUI included): session replay, crashes, hangs, handled errors, network, performance and custom events, recorded by the native ReplayOps SDKs. For MAUI, add ReplayOps.Maui as well."
+2026-12-13T11:26:27.367Z,ReplayOps.Maui,0.5.0,Cunda AI,"ReplayOps for .NET MAUI: one line in MauiProgram (builder.UseReplayOps) records sessions, crashes, hangs and errors on Android and iOS, names screens after MAUI pages and masks elements from XAML."
+2026-12-13T11:39:37.31Z,MyChromelySdk.Templates,1.0.0,MyChromelySdk.Templates,Package Description
+2026-12-13T11:40:14.937Z,MaterialsExam.Templates,1.0.0,MaterialsExam,Учебный проект C# WinForms с базой SQL Server и пошаговой инструкцией.
+2026-12-13T11:41:22.927Z,MyChromelySdk.Runtime,1.0.0,MyChromelySdk.Runtime,Package Description
+2026-12-13T11:42:21.947Z,AsyncAwaitAuditor.Mcp,0.1.1,Bilal Mehrban,"Read-only Roslyn async/await analysis exposed as a STDIO MCP server: loads a .sln/.slnx and reports semantically confirmed blocking calls (.Result, .Wait(), GetAwaiter().GetResult())."
+2026-12-13T12:04:12.907Z,EByte.Splicer.AspNetCore.Abstractions,0.3.0,EByte,"The [SplicerWebPlugin] attribute, with which Splicer plug-ins describe their web frontend (entry module and icon) for EByte.Splicer.AspNetCore."
