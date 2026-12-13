@@ -1,0 +1,26 @@
+created_at,package,version,authors,description
+2026-12-13T14:20:05.84Z,Dmitriev.ComplexMath.Lab5,1.0.0,Dmitriev Alexander,Библиотека комплексных чисел с классами public и internal (ЛР №5 ИСРПО)
+2026-12-13T14:28:16.54Z,SourceCrafter.LiteSpeedLink.Grains,2.26.347.283,Pedro Gil Mora,LiteSpeedLink grains: keyed handler instances with one call at a time per key.
+2026-12-13T14:28:18.137Z,SourceCrafter.LiteSpeedLink.Grains.Network,2.26.347.283,Pedro Gil Mora,"LiteSpeedLink replicated grains over the network: the cluster peer contract over TCP with mutual TLS, per-peer send queues and JSON topology."
+2026-12-13T14:28:19.9Z,SourceCrafter.LiteSpeedLink.Grains.Storage.Postgres,2.26.347.283,Pedro Gil Mora,"LiteSpeedLink grains: persistent grain state in PostgreSQL (Npgsql), one table with an etag compare on every update."
+2026-12-13T14:28:21.567Z,SourceCrafter.LiteSpeedLink.Grains.Storage.Redis,2.26.347.283,Pedro Gil Mora,"LiteSpeedLink grains: persistent grain state in Redis (StackExchange.Redis), one hash per grain with etag compare-and-set."
+2026-12-13T14:39:07.873Z,Intruder.Api,1.0.8,Panoramic Data Limited,"A typed .NET client for Intruder REST API v1, including targets, scans, issues, attack surface services and AI pentests, with pagination and rate-limit retries."
+2026-12-13T14:46:12.543Z,eeCLOUD.Core,4.7.0,Petruzzellis Giovanni,"The eeCLOUD runtime for .NET 8 with the Application API, data models, Object Graph support, telemetry hooks and volatile local eeCACHE on Windows. No external drivers."
+2026-12-13T14:46:34.613Z,Eternet.WiFi.Control.Contracts,2.0.0,Eternet.WiFi.Control.Contracts,Package Description
+2026-12-13T14:46:44.227Z,eeCLOUD.MySQL,4.7.0,Petruzzellis Giovanni,"Store JSON documents and linked object graphs in MySQL with MySqlConnector. Supports clustered writes, batched graph reads and signed 64-bit JSON counters."
+2026-12-13T14:46:48.437Z,eeCLOUD.MsSQL,4.7.0,Petruzzellis Giovanni,"Store JSON documents and linked object graphs in Microsoft SQL Server with Microsoft.Data.SqlClient. Supports clustered writes, batched graph reads and Windows LocalDB."
+2026-12-13T14:46:54.587Z,Dapplo.StripWolf.Server.Contracts,1.0.0,Dapplo,"The JSON contracts (request and response types plus a source-generated JsonSerializerContext) of the StripWolf Server API, /api/stripwolf/v1."
+2026-12-13T14:46:58.907Z,eeCLOUD.Sftp,4.7.0,Petruzzellis Giovanni,Store binary files over SFTP with SSH.NET through the eeCLOUD Application API. Use byte arrays and logical record identifiers without installing SQL drivers.
+2026-12-13T14:47:02.963Z,eeCLOUD.RemoteCache,4.7.0,Petruzzellis Giovanni,Connect .NET applications to a remote eeCACHE service over gRPC and HTTP/2. Includes protocol contracts and a reusable client channel with optional TLS.
+2026-12-13T14:48:51.34Z,CustomPropertyToolkit.Validation.Core,1.0.3,lukasprogram,Core validation rules and APIs for CustomPropertyToolkit.
+2026-12-13T14:58:18.923Z,KeelMatrix.ImageMetadataFilter,0.1.0,KeelMatrix,Filter supported JPEG and PNG metadata through caller-owned streams while preserving compressed image bytes and an explicit presentation allowlist.
+2026-12-13T14:58:53.637Z,Aprillz.MewUI.Backend.MewVG.Browser,0.23.0,Aprillz,MewVG WebGL2 backend for Aprillz.MewUI Browser First Boot
+2026-12-13T14:58:55.207Z,Aprillz.MewUI.Backend.MewVG.Framebuffer,0.23.0,Aprillz,MewVG (NanoVG) EGL backend for the Aprillz.MewUI Linux framebuffer platform
+2026-12-13T14:59:06.64Z,Aprillz.MewUI.Markdown.Math,0.23.0,Aprillz,LaTeX math for the MewUI Markdown controls: formulas typeset by CSharpMath and drawn as vector paths on every backend.
+2026-12-13T14:59:11.53Z,Aprillz.MewUI.Platform.Browser,0.23.0,Aprillz,Browser canvas platform host for Aprillz.MewUI
+2026-12-13T14:59:12.853Z,Aprillz.MewUI.Platform.Framebuffer,0.23.0,Aprillz,"Linux framebuffer platform host (DRM/KMS or fbdev, libinput) for Aprillz.MewUI"
+2026-12-13T14:59:29.46Z,Aprillz.MewUI.Terminal,0.23.0,Aprillz,"Terminal emulator control for MewUI, with the VT parser, buffer and input encoding ported from Windows Terminal."
+2026-12-13T15:00:47.543Z,KeelMatrix.JsonReconcile,0.1.0,KeelMatrix,"Reconcile stale JSON edits in .NET with presence-aware conflicts, bounded exact-number semantics, and no automatic persistence."
+2026-12-13T15:03:59.86Z,KeelMatrix.MailDelta,0.1.0,KeelMatrix,Reconcile an IMAP folder into repeatable UID and flag deltas with caller-owned checkpoints.
+2026-12-13T15:08:15.783Z,RichDisplay,0.1.0,RichDisplay contributors,"A tiny, host-neutral display protocol for .NET: libraries describe how their objects show as MIME bundles, notebook hosts show them, and neither depends on the other."
+2026-12-13T15:10:39.027Z,KeelMatrix.SavToZsav,0.1.0,KeelMatrix,Convert supported existing SPSS SAV files to ZSAV while preserving their dictionary and bytecode payload bytes.

@@ -12,38 +12,39 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 14:19 UTC
+## Latest list — 2026-12-13 15:19 UTC
 
-New packages created between 2026-12-13 13:19 UTC and 2026-12-13 14:19 UTC.
+New packages created between 2026-12-13 14:19 UTC and 2026-12-13 15:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-13T14-19-51-717604Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-13T15-19-39-823815Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-13 13:21:04 | [BindingLens](https://www.nuget.org/packages/BindingLens) | 0.0.1-placeholder | AnilOptimizely | [Placeholder] Model binding and validation diagnostics for ASP.NET Core applica… |
-| 2026-12-13 13:21:05 | [AuthLens](https://www.nuget.org/packages/AuthLens) | 0.0.1-placeholder | AnilOptimizely | [Placeholder] Authentication scheme and authorization policy diagnostics for AS… |
-| 2026-12-13 13:21:05 | [WebPolicyLens](https://www.nuget.org/packages/WebPolicyLens) | 0.0.1-placeholder | AnilOptimizely | [Placeholder] CORS, forwarded headers, cookie and request-culture policy diagno… |
-| 2026-12-13 13:21:06 | [HeadlessLens](https://www.nuget.org/packages/HeadlessLens) | 0.0.1-placeholder | AnilOptimizely | [Placeholder] Headless CMS integration diagnostics (content delivery API, webho… |
-| 2026-12-13 13:21:07 | [ErrorLens](https://www.nuget.org/packages/ErrorLens) | 0.0.1-placeholder | AnilOptimizely | [Placeholder] Error response diagnostics (exception handler, ProblemDetails, st… |
-| 2026-12-13 13:21:07 | [EndpointLens](https://www.nuget.org/packages/EndpointLens) | 0.0.1-placeholder | AnilOptimizely | [Placeholder] Endpoint routing diagnostics: why a request matched or missed an… |
-| 2026-12-13 13:23:00 | [Sigill.Sdk.VerifyRun](https://www.nuget.org/packages/Sigill.Sdk.VerifyRun) | 0.18.0 | Sigill | sigill-verify-run: verify a Sigill agent run bundle on your own machine, agains… |
-| 2026-12-13 13:31:08 | [Reglet.Css](https://www.nuget.org/packages/Reglet.Css) | 1.14.0 | Maik Rehder | HTML to PDF with a CSS layout for Reglet: CSS 2.1 boxes, margins, padding, bord… |
-| 2026-12-13 13:31:09 | [Reglet.Doc](https://www.nuget.org/packages/Reglet.Doc) | 1.14.0 | Maik Rehder | Word 97–2003 (.doc) reader for Reglet: text, character and paragraph formatting… |
-| 2026-12-13 13:31:16 | [Reglet.Imaging](https://www.nuget.org/packages/Reglet.Imaging) | 1.14.0 | Maik Rehder | Rasterizer and XPS writer for Reglet: renders PDF pages and documents to PNG im… |
-| 2026-12-13 13:31:17 | [Reglet.Markdown](https://www.nuget.org/packages/Reglet.Markdown) | 1.14.0 | Maik Rehder | Markdown (CommonMark with GitHub tables, strikethrough, task lists and autolink… |
-| 2026-12-13 13:31:24 | [Reglet.Rtf](https://www.nuget.org/packages/Reglet.Rtf) | 1.14.0 | Maik Rehder | RTF (Rich Text Format 1.9) writer and reader for Reglet. |
-| 2026-12-13 13:40:03 | [NPinyin.Core.pks](https://www.nuget.org/packages/NPinyin.Core.pks) | 4.0.2 | pks888 | 汉字拼音转换库，覆盖 44,440 个汉字（含扩展B），支持词级多音消歧与高性能静态查表。NPinyin.Core 的增强分支。 |
-| 2026-12-13 13:41:04 | [KeelMatrix.CliXmlDiagnostics](https://www.nuget.org/packages/KeelMatrix.CliXmlDiagnostics) | 0.1.0 | KeelMatrix | Decode captured PowerShell CLIXML diagnostics and preserve adjacent ordinary te… |
-| 2026-12-13 13:45:40 | [TGateway.OpcClassicFoundation](https://www.nuget.org/packages/TGateway.OpcClassicFoundation) | 2.4.6 | TGateway.OpcClassicFoundation | Package Description |
-| 2026-12-13 13:45:43 | [TGateway.OpcUaFoundation](https://www.nuget.org/packages/TGateway.OpcUaFoundation) | 2.4.6 | TGateway.OpcUaFoundation | Package Description |
-| 2026-12-13 13:46:04 | [TGateway.PROFoundation](https://www.nuget.org/packages/TGateway.PROFoundation) | 2.4.6 | TGateway.PROFoundation | Package Description |
-| 2026-12-13 13:46:16 | [TOpcUa](https://www.nuget.org/packages/TOpcUa) | 1.2.1 | TOpcUa | OPC UA client and server for .NET with subscriptions, historical access, comple… |
-| 2026-12-13 13:46:19 | [TOpcUa.Generators](https://www.nuget.org/packages/TOpcUa.Generators) | 1.2.1 | TOpcUa.Generators | Compile-time OPC UA protocol and business model generation for TOpcUa. |
-| 2026-12-13 13:46:22 | [TOpcUa.Hosting](https://www.nuget.org/packages/TOpcUa.Hosting) | 1.2.1 | TOpcUa.Hosting | Integrate TOpcUa clients and servers with the .NET Generic Host, configuration… |
-| 2026-12-13 13:46:26 | [TOpcUa.Https](https://www.nuget.org/packages/TOpcUa.Https) | 1.2.1 | TOpcUa.Https | TouchSocket HTTPS Binary and Compact JSON host for the standalone OPC UA server. |
-| 2026-12-13 13:49:50 | [WorkPulse.Tracker.AspNetCore](https://www.nuget.org/packages/WorkPulse.Tracker.AspNetCore) | 1.0.2 | IT Farm | ASP.NET Core integration for WorkPulse.Tracker: reports every request as a page… |
-| 2026-12-13 13:53:15 | [Plank.K4os.LZ4](https://www.nuget.org/packages/Plank.K4os.LZ4) | 1.3.8.2 | Milosz Krajewski,Kuinox | K4os LZ4 block compression with fixes for invalid zero match offsets and empty… |
-| 2026-12-13 13:58:14 | [Fuaran.DB.Dialect.DuckDb](https://www.nuget.org/packages/Fuaran.DB.Dialect.DuckDb) | 0.8.0 | Andrew J. Willshire | Fuaran.DB.Dialect.DuckDb — the DuckDB dialect of the Fuaran.DB provider: double… |
+| 2026-12-13 14:20:05 | [Dmitriev.ComplexMath.Lab5](https://www.nuget.org/packages/Dmitriev.ComplexMath.Lab5) | 1.0.0 | Dmitriev Alexander | Библиотека комплексных чисел с классами public и internal (ЛР №5 ИСРПО) |
+| 2026-12-13 14:28:16 | [SourceCrafter.LiteSpeedLink.Grains](https://www.nuget.org/packages/SourceCrafter.LiteSpeedLink.Grains) | 2.26.347.283 | Pedro Gil Mora | LiteSpeedLink grains: keyed handler instances with one call at a time per key. |
+| 2026-12-13 14:28:18 | [SourceCrafter.LiteSpeedLink.Grains.Network](https://www.nuget.org/packages/SourceCrafter.LiteSpeedLink.Grains.Network) | 2.26.347.283 | Pedro Gil Mora | LiteSpeedLink replicated grains over the network: the cluster peer contract ove… |
+| 2026-12-13 14:28:19 | [SourceCrafter.LiteSpeedLink.Grains.Storage.Postgres](https://www.nuget.org/packages/SourceCrafter.LiteSpeedLink.Grains.Storage.Postgres) | 2.26.347.283 | Pedro Gil Mora | LiteSpeedLink grains: persistent grain state in PostgreSQL (Npgsql), one table… |
+| 2026-12-13 14:28:21 | [SourceCrafter.LiteSpeedLink.Grains.Storage.Redis](https://www.nuget.org/packages/SourceCrafter.LiteSpeedLink.Grains.Storage.Redis) | 2.26.347.283 | Pedro Gil Mora | LiteSpeedLink grains: persistent grain state in Redis (StackExchange.Redis), on… |
+| 2026-12-13 14:39:07 | [Intruder.Api](https://www.nuget.org/packages/Intruder.Api) | 1.0.8 | Panoramic Data Limited | A typed .NET client for Intruder REST API v1, including targets, scans, issues,… |
+| 2026-12-13 14:46:12 | [eeCLOUD.Core](https://www.nuget.org/packages/eeCLOUD.Core) | 4.7.0 | Petruzzellis Giovanni | The eeCLOUD runtime for .NET 8 with the Application API, data models, Object Gr… |
+| 2026-12-13 14:46:34 | [Eternet.WiFi.Control.Contracts](https://www.nuget.org/packages/Eternet.WiFi.Control.Contracts) | 2.0.0 | Eternet.WiFi.Control.Contracts | Package Description |
+| 2026-12-13 14:46:44 | [eeCLOUD.MySQL](https://www.nuget.org/packages/eeCLOUD.MySQL) | 4.7.0 | Petruzzellis Giovanni | Store JSON documents and linked object graphs in MySQL with MySqlConnector. Sup… |
+| 2026-12-13 14:46:48 | [eeCLOUD.MsSQL](https://www.nuget.org/packages/eeCLOUD.MsSQL) | 4.7.0 | Petruzzellis Giovanni | Store JSON documents and linked object graphs in Microsoft SQL Server with Micr… |
+| 2026-12-13 14:46:54 | [Dapplo.StripWolf.Server.Contracts](https://www.nuget.org/packages/Dapplo.StripWolf.Server.Contracts) | 1.0.0 | Dapplo | The JSON contracts (request and response types plus a source-generated JsonSeri… |
+| 2026-12-13 14:46:58 | [eeCLOUD.Sftp](https://www.nuget.org/packages/eeCLOUD.Sftp) | 4.7.0 | Petruzzellis Giovanni | Store binary files over SFTP with SSH.NET through the eeCLOUD Application API.… |
+| 2026-12-13 14:47:02 | [eeCLOUD.RemoteCache](https://www.nuget.org/packages/eeCLOUD.RemoteCache) | 4.7.0 | Petruzzellis Giovanni | Connect .NET applications to a remote eeCACHE service over gRPC and HTTP/2. Inc… |
+| 2026-12-13 14:48:51 | [CustomPropertyToolkit.Validation.Core](https://www.nuget.org/packages/CustomPropertyToolkit.Validation.Core) | 1.0.3 | lukasprogram | Core validation rules and APIs for CustomPropertyToolkit. |
+| 2026-12-13 14:58:18 | [KeelMatrix.ImageMetadataFilter](https://www.nuget.org/packages/KeelMatrix.ImageMetadataFilter) | 0.1.0 | KeelMatrix | Filter supported JPEG and PNG metadata through caller-owned streams while prese… |
+| 2026-12-13 14:58:53 | [Aprillz.MewUI.Backend.MewVG.Browser](https://www.nuget.org/packages/Aprillz.MewUI.Backend.MewVG.Browser) | 0.23.0 | Aprillz | MewVG WebGL2 backend for Aprillz.MewUI Browser First Boot |
+| 2026-12-13 14:58:55 | [Aprillz.MewUI.Backend.MewVG.Framebuffer](https://www.nuget.org/packages/Aprillz.MewUI.Backend.MewVG.Framebuffer) | 0.23.0 | Aprillz | MewVG (NanoVG) EGL backend for the Aprillz.MewUI Linux framebuffer platform |
+| 2026-12-13 14:59:06 | [Aprillz.MewUI.Markdown.Math](https://www.nuget.org/packages/Aprillz.MewUI.Markdown.Math) | 0.23.0 | Aprillz | LaTeX math for the MewUI Markdown controls: formulas typeset by CSharpMath and… |
+| 2026-12-13 14:59:11 | [Aprillz.MewUI.Platform.Browser](https://www.nuget.org/packages/Aprillz.MewUI.Platform.Browser) | 0.23.0 | Aprillz | Browser canvas platform host for Aprillz.MewUI |
+| 2026-12-13 14:59:12 | [Aprillz.MewUI.Platform.Framebuffer](https://www.nuget.org/packages/Aprillz.MewUI.Platform.Framebuffer) | 0.23.0 | Aprillz | Linux framebuffer platform host (DRM/KMS or fbdev, libinput) for Aprillz.MewUI |
+| 2026-12-13 14:59:29 | [Aprillz.MewUI.Terminal](https://www.nuget.org/packages/Aprillz.MewUI.Terminal) | 0.23.0 | Aprillz | Terminal emulator control for MewUI, with the VT parser, buffer and input encod… |
+| 2026-12-13 15:00:47 | [KeelMatrix.JsonReconcile](https://www.nuget.org/packages/KeelMatrix.JsonReconcile) | 0.1.0 | KeelMatrix | Reconcile stale JSON edits in .NET with presence-aware conflicts, bounded exact… |
+| 2026-12-13 15:03:59 | [KeelMatrix.MailDelta](https://www.nuget.org/packages/KeelMatrix.MailDelta) | 0.1.0 | KeelMatrix | Reconcile an IMAP folder into repeatable UID and flag deltas with caller-owned… |
+| 2026-12-13 15:08:15 | [RichDisplay](https://www.nuget.org/packages/RichDisplay) | 0.1.0 | RichDisplay contributors | A tiny, host-neutral display protocol for .NET: libraries describe how their ob… |
+| 2026-12-13 15:10:39 | [KeelMatrix.SavToZsav](https://www.nuget.org/packages/KeelMatrix.SavToZsav) | 0.1.0 | KeelMatrix | Convert supported existing SPSS SAV files to ZSAV while preserving their dictio… |
 
 ## Data source
 
