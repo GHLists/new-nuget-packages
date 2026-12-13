@@ -1,0 +1,9 @@
+created_at,package,version,authors,description
+2026-12-13T02:26:43.13Z,MetaFrm.Maui.Essentials.net11.0,11.0.1,dsun,Meta Framework (Multi platform & Meta management)
+2026-12-13T02:37:38.577Z,MetaFrm.Razor.Alert.Modal.net11.0,11.0.1,dsun,Meta Framework (Multi platform & Meta management)
+2026-12-13T02:42:14.633Z,Gua.GameBuild,1.5.4,Gua contributors,Game-owned native integrity verification and automatic prebuilt mode selection for Windows x64 .NET games.
+2026-12-13T02:42:57.94Z,MetaFrm.Razor.Alert.Toast.net11.0,11.0.1,dsun,Meta Framework (Multi platform & Meta management)
+2026-12-13T02:53:08.05Z,MetaFrm.Razor.Browser.net11.0,11.0.1,dsun,Meta Framework (Multi platform & Meta management)
+2026-12-13T02:59:07.253Z,Webority.Fonts,1.4.0,Webority Technologies,"The Webority Sans and Webority Serif font files for .NET, embedded and opened as streams: Webority Sans as Latin TrueType, Webority Serif as OpenType."
+2026-12-13T03:13:31.893Z,ZeroCSharp.Compression,0.23.0,Zero C# contributors,"Streaming DEFLATE, gzip, zlib and ZIP archives for zero-mode programs."
+2026-12-13T03:15:42.353Z,Link.AutoUpdater.Server.Api,1.1.1-pre,Link,Link.AutoUpdater 的 WebAPI 分发与管理服务（EF Core + 文件型包存储），提供清单/文件下载与管理 CRUD/上传。
