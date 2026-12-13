@@ -12,26 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 00:20 UTC
+## Latest list — 2026-12-13 01:18 UTC
 
-New packages created between 2026-12-12 23:20 UTC and 2026-12-13 00:20 UTC.
+New packages created between 2026-12-13 00:20 UTC and 2026-12-13 01:18 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-13T00-20-41-039177Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-13T01-18-54-882071Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-12 23:22:50 | [Dotbound.Attributes](https://www.nuget.org/packages/Dotbound.Attributes) | 0.2.0 | David Retzlaff | Attributes that declare the Dotbound architecture model (layers, bounded contex… |
-| 2026-12-12 23:40:40 | [BioLang](https://www.nuget.org/packages/BioLang) | 1.9.0 | Raj Bandi | The BioLang bioinformatics engine for .NET: call BioLang's builtins with .NET v… |
-| 2026-12-12 23:49:43 | [PnP.Core.Modernization](https://www.nuget.org/packages/PnP.Core.Modernization) | 1.19.37-nightly | PnP | Convert classic SharePoint Online wiki, web part, blog, publishing, and Enterpr… |
-| 2026-12-12 23:52:38 | [Typeport.Duplex.Driver.Stream.Sources](https://www.nuget.org/packages/Typeport.Duplex.Driver.Stream.Sources) | 0.1.2 | ayecue | The C# sources of Typeport.Duplex.Driver.Stream, compiled into the project that… |
-| 2026-12-12 23:58:41 | [Arcanic.Repository.Dapper](https://www.nuget.org/packages/Arcanic.Repository.Dapper) | 0.1.0 | Intello Solutions | The repository and unit of work patterns on Dapper: base repositories for the w… |
-| 2026-12-12 23:58:42 | [Arcanic.Repository.Dapper.Sqlite](https://www.nuget.org/packages/Arcanic.Repository.Dapper.Sqlite) | 0.1.0 | Intello Solutions | SQLite for the Dapper repositories of Arcanic.Repository: UseDapperSqlite(conne… |
-| 2026-12-12 23:58:43 | [Arcanic.Repository.Abstractions](https://www.nuget.org/packages/Arcanic.Repository.Abstractions) | 0.1.0 | Intello Solutions | Abstractions for Arcanic.Repository: Entity, AggregateRoot, IRepository and IUn… |
-| 2026-12-12 23:58:44 | [Arcanic.Repository.EntityFrameworkCore](https://www.nuget.org/packages/Arcanic.Repository.EntityFrameworkCore) | 0.1.0 | Intello Solutions | The repository and unit of work patterns on Entity Framework Core: base reposit… |
-| 2026-12-12 23:58:44 | [Arcanic.Repository](https://www.nuget.org/packages/Arcanic.Repository) | 0.1.0 | Intello Solutions | The core of Arcanic.Repository, whatever the data access technology: the IUnitO… |
-| 2026-12-12 23:58:45 | [Arcanic.Repository.OpenTelemetry](https://www.nuget.org/packages/Arcanic.Repository.OpenTelemetry) | 0.1.0 | Intello Solutions | OpenTelemetry integration for Arcanic.Repository (Entity Framework Core and Dap… |
-| 2026-12-13 00:08:00 | [DatadogNet.RUMPrelaunch.Android](https://www.nuget.org/packages/DatadogNet.RUMPrelaunch.Android) | 3.17.0.1 | s.bokatuk | Packages dd-sdk-android-rum-prelaunch. Opt-in Android content provider for meas… |
-| 2026-12-13 00:08:07 | [DatadogNet.RUMInternal.Android](https://www.nuget.org/packages/DatadogNet.RUMInternal.Android) | 3.17.0.1 | s.bokatuk | Packages dd-sdk-android-rum-internal. Startup timing infrastructure shared by D… |
+| 2026-12-13 00:29:13 | [AvroSharp.Idl](https://www.nuget.org/packages/AvroSharp.Idl) | 1.3.0 | zcsizmadia | Avro IDL (.avdl) for AvroSharp: protocols, schemas and imports, read as Apache… |
+| 2026-12-13 00:29:14 | [AvroSharp.Migration](https://www.nuget.org/packages/AvroSharp.Migration) | 1.3.0 | zcsizmadia | Analyzers and code fixes that migrate code from Apache.Avro to AvroSharp: schem… |
+| 2026-12-13 00:37:19 | [AIGuiders.Platform.Modeling.Presentation](https://www.nuget.org/packages/AIGuiders.Platform.Modeling.Presentation) | 0.2.6 | AI Guiders | Pure presentation domain — operators, tokens, screen composition algebra, logic… |
+| 2026-12-13 00:49:52 | [Pons.Http](https://www.nuget.org/packages/Pons.Http) | 1.1.0 | novama | Small HTTP building blocks for Pons API clients: validated addresses and deadli… |
+| 2026-12-13 00:57:43 | [Pons.Bazarr](https://www.nuget.org/packages/Pons.Bazarr) | 1.1.0 | novama | Read-only, resilient Bazarr API client with typed responses and source-generate… |
+| 2026-12-13 00:57:55 | [Pons.Radarr](https://www.nuget.org/packages/Pons.Radarr) | 1.1.0 | novama | Read-only, resilient Radarr API client with typed responses and source-generate… |
+| 2026-12-13 00:57:59 | [Pons.Sonarr](https://www.nuget.org/packages/Pons.Sonarr) | 1.1.0 | novama | Read-only, resilient Sonarr API client with typed responses and source-generate… |
+| 2026-12-13 01:00:50 | [Pons.Tautulli](https://www.nuget.org/packages/Pons.Tautulli) | 1.1.0 | novama | Read-only, resilient Tautulli API client with typed responses and source-genera… |
+| 2026-12-13 01:00:55 | [Pons.Seerr](https://www.nuget.org/packages/Pons.Seerr) | 1.1.0 | novama | Resilient Seerr API client with typed responses and source-generated JSON. |
+| 2026-12-13 01:02:24 | [RxDBDotNet.SqlServer](https://www.nuget.org/packages/RxDBDotNet.SqlServer) | 2.0.0 | Ziptility,RxDBDotNet Contribu… | First-class SQL Server persistence provider for RxDBDotNet with RowVersion opti… |
 
 ## Data source
 
