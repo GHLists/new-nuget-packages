@@ -1,0 +1,16 @@
+created_at,package,version,authors,description
+2026-12-13T10:24:54.973Z,TedToolkit.Geometry.Tess,2026.12.13,TedToolkit,Geometry tessellation and mesh generation for TedToolkit.Geometry.
+2026-12-13T10:24:56.833Z,TedToolkit.Geometry,2026.12.13,TedToolkit,Managed double-precision geometry for .NET.
+2026-12-13T10:24:59.16Z,TedToolkit.Geometry.Record,2026.12.13,TedToolkit,Serializable geometry records for TedToolkit.Geometry.
+2026-12-13T10:25:00.39Z,TedToolkit.Geometry.Sketch,2026.12.13,TedToolkit,Managed sketch geometry and constraints for TedToolkit.Geometry.
+2026-12-13T10:25:01.407Z,TedToolkit.Geometry.Convert,2026.12.13,TedToolkit,Geometry conversion and STEP import for TedToolkit.Geometry.
+2026-12-13T10:25:02.43Z,TedToolkit.Geometry.Ops,2026.12.13,TedToolkit,Managed boundary representation operations for TedToolkit.Geometry.
+2026-12-13T10:33:17.783Z,ReadonlyDbContextGenerator.Design,0.6.0,Yevhen Cherkes,Writes the EF Core model manifest ({Context}.readonlymodel.json) that ReadonlyDbContextGenerator reads to classify entity members exactly. The manifest is written by dotnet ef migrations add and remove.
+2026-12-13T11:01:46.393Z,Iyu.AI,0.1.0,iyulab,"One model connection for a host and every AI feature in it: options, a start-up check, the host's IChatClient registered once with its output limit, reasoning effort and time limit, empty and truncated answers turned into an exception that names the call's purpose, and a scripted client for tests.…"
+2026-12-13T11:01:48.027Z,Iyu.AI.IronHive,0.1.0,iyulab,"The model provider for Iyu.AI over IronProw and IronHive: any OpenAI-compatible model service the host names, with the host's own address, key and model."
+2026-12-13T11:02:35.167Z,ScriptBeam,0.1.0,ngwes,"Runs C# script text against a context object and returns a typed result, with compiled code that can always be unloaded and an optional distributed cache of compiled scripts."
+2026-12-13T11:02:36.96Z,ScriptBeam.Authoring,0.1.0,ngwes,"Write ScriptBeam scripts as C# classes, with the help of the IDE: a source generator gives each script class the members of its context, and every build turns the classes into .csx scripts, each one checked to compile as the ScriptBeam engine compiles it."
+2026-12-13T11:07:03.19Z,Forge.AI.InterCom,0.1.0,Zoltan Juhasz,"A .NET tool for a requester and a reviewer AI agent that exchange letters in a shared local mailbox: the requester sends a plan or a finished change, the reviewer acknowledges it, reports progress and answers, and every deadline is decided by the publish time in the letters."
+2026-12-13T11:09:08.47Z,monstermcGui,1.1.0,MONSTERMC,"A commercial, hand-built control library for VB.NET WinForms (targets .NET Framework 3.5+). 120+ controls: buttons, inputs, panels, charts, data grids, dialogs, window chrome/effects, animation helpers, and a full runtime localization/translation system. See the README for the complete reference."
+2026-12-13T11:11:02.67Z,AlamoEngineTools.PG.StarWarsGame.Localisation,5.0.2,Alamo Engine Tools and Contributors,"Provides language definitions, an in-memory translation database, and format adapters (DAT, XML, CSV, Properties) for Petroglyph Star Wars game localisations."
+2026-12-13T11:13:24.16Z,BalobinUniqueLogger,1.0.0,Балобин Тимофей Александрович,Package Description

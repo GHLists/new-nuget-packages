@@ -12,29 +12,29 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 10:18 UTC
+## Latest list — 2026-12-13 11:20 UTC
 
-New packages created between 2026-12-13 09:20 UTC and 2026-12-13 10:18 UTC.
+New packages created between 2026-12-13 10:18 UTC and 2026-12-13 11:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-13T10-18-54-619834Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-13T11-20-33-444697Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-13 09:20:30 | [RDFSharp.Extensions.AmazonDynamo](https://www.nuget.org/packages/RDFSharp.Extensions.AmazonDynamo) | 4.2.0 | Marco De Salvo | RDFSharp extensions for storage and query of RDF data on Amazon DynamoDB |
-| 2026-12-13 09:28:45 | [BlazorA2UI.Agent](https://www.nuget.org/packages/BlazorA2UI.Agent) | 1.0.0 | Mohsen Esmailpour | Agent-side helpers for A2UI v1.0: typed component builders for the basic catalo… |
-| 2026-12-13 09:28:45 | [BlazorA2UI](https://www.nuget.org/packages/BlazorA2UI) | 1.0.0 | Mohsen Esmailpour | Blazor components for A2UI v1.0: renders agent-generated surfaces with native R… |
-| 2026-12-13 09:28:46 | [BlazorA2UI.Agent.AspNetCore](https://www.nuget.org/packages/BlazorA2UI.Agent.AspNetCore) | 1.0.0 | Mohsen Esmailpour | An ASP.NET Core endpoint for A2UI v1.0 agents: it receives the renderer's messa… |
-| 2026-12-13 09:28:46 | [BlazorA2UI.Core](https://www.nuget.org/packages/BlazorA2UI.Core) | 1.0.0 | Mohsen Esmailpour | UI-framework-agnostic A2UI v1.0 renderer core for .NET: message processing, dat… |
-| 2026-12-13 09:37:39 | [IronHive.Host.AspNetCore](https://www.nuget.org/packages/IronHive.Host.AspNetCore) | 0.91.0 | iyulab | IronHive Host AspNetCore - maps an agent route into an ASP.NET Core app for a b… |
-| 2026-12-13 09:38:42 | [ScriptFoundry.ContextSource](https://www.nuget.org/packages/ScriptFoundry.ContextSource) | 0.5.0 | Federico Alterio | Writes the C# source of a ScriptFoundry script context from a description of it… |
-| 2026-12-13 09:39:48 | [AIKernel.Contracts.Video](https://www.nuget.org/packages/AIKernel.Contracts.Video) | 0.4.1 | Takuya Sogawa | Video generation requests and results using operator-registered models. |
-| 2026-12-13 09:40:49 | [theSTRIDEsPath.thePropertyBag](https://www.nuget.org/packages/theSTRIDEsPath.thePropertyBag) | 0.26.347.939 | the STRIDEs Path by Juergen P… | A simple Proeprty Bag Class. |
-| 2026-12-13 09:43:07 | [Saraff.Tiff.Compression.Ccitt](https://www.nuget.org/packages/Saraff.Tiff.Compression.Ccitt) | 2.2.0 | SARAFF SOFTWARE | CCITT RLE/RLEW, Group 3, and Group 4 compression codecs for Saraff.Tiff. |
-| 2026-12-13 09:48:08 | [WolfSodium](https://www.nuget.org/packages/WolfSodium) | 0.0.1 | Chew Lik Hern | Hardened modified wolfssl for C# |
-| 2026-12-13 10:04:04 | [D2Phap.SusanooUI](https://www.nuget.org/packages/D2Phap.SusanooUI) | 0.1.1213 | Duong Dieu Phap | Controls, styles and design tokens for Avalonia 12 desktop apps, built on the S… |
-| 2026-12-13 10:04:05 | [D2Phap.SusanooUI.Showcase](https://www.nuget.org/packages/D2Phap.SusanooUI.Showcase) | 0.1.1213 | Duong Dieu Phap | Gallery building blocks for Susanoo UI apps: sections, state pins, the 8-pt gri… |
-| 2026-12-13 10:04:12 | [KeelMatrix.Ucum](https://www.nuget.org/packages/KeelMatrix.Ucum) | 0.1.0 | KeelMatrix | Validate supported UCUM unit pairs and convert bounded numeric batches locally… |
-| 2026-12-13 10:06:03 | [KeelMatrix.RData](https://www.nuget.org/packages/KeelMatrix.RData) | 0.1.0 | KeelMatrix | Read supported RDS and RData datasets into typed .NET values without installing… |
+| 2026-12-13 10:24:54 | [TedToolkit.Geometry.Tess](https://www.nuget.org/packages/TedToolkit.Geometry.Tess) | 2026.12.13 | TedToolkit | Geometry tessellation and mesh generation for TedToolkit.Geometry. |
+| 2026-12-13 10:24:56 | [TedToolkit.Geometry](https://www.nuget.org/packages/TedToolkit.Geometry) | 2026.12.13 | TedToolkit | Managed double-precision geometry for .NET. |
+| 2026-12-13 10:24:59 | [TedToolkit.Geometry.Record](https://www.nuget.org/packages/TedToolkit.Geometry.Record) | 2026.12.13 | TedToolkit | Serializable geometry records for TedToolkit.Geometry. |
+| 2026-12-13 10:25:00 | [TedToolkit.Geometry.Sketch](https://www.nuget.org/packages/TedToolkit.Geometry.Sketch) | 2026.12.13 | TedToolkit | Managed sketch geometry and constraints for TedToolkit.Geometry. |
+| 2026-12-13 10:25:01 | [TedToolkit.Geometry.Convert](https://www.nuget.org/packages/TedToolkit.Geometry.Convert) | 2026.12.13 | TedToolkit | Geometry conversion and STEP import for TedToolkit.Geometry. |
+| 2026-12-13 10:25:02 | [TedToolkit.Geometry.Ops](https://www.nuget.org/packages/TedToolkit.Geometry.Ops) | 2026.12.13 | TedToolkit | Managed boundary representation operations for TedToolkit.Geometry. |
+| 2026-12-13 10:33:17 | [ReadonlyDbContextGenerator.Design](https://www.nuget.org/packages/ReadonlyDbContextGenerator.Design) | 0.6.0 | Yevhen Cherkes | Writes the EF Core model manifest ({Context}.readonlymodel.json) that ReadonlyD… |
+| 2026-12-13 11:01:46 | [Iyu.AI](https://www.nuget.org/packages/Iyu.AI) | 0.1.0 | iyulab | One model connection for a host and every AI feature in it: options, a start-up… |
+| 2026-12-13 11:01:48 | [Iyu.AI.IronHive](https://www.nuget.org/packages/Iyu.AI.IronHive) | 0.1.0 | iyulab | The model provider for Iyu.AI over IronProw and IronHive: any OpenAI-compatible… |
+| 2026-12-13 11:02:35 | [ScriptBeam](https://www.nuget.org/packages/ScriptBeam) | 0.1.0 | ngwes | Runs C# script text against a context object and returns a typed result, with c… |
+| 2026-12-13 11:02:36 | [ScriptBeam.Authoring](https://www.nuget.org/packages/ScriptBeam.Authoring) | 0.1.0 | ngwes | Write ScriptBeam scripts as C# classes, with the help of the IDE: a source gene… |
+| 2026-12-13 11:07:03 | [Forge.AI.InterCom](https://www.nuget.org/packages/Forge.AI.InterCom) | 0.1.0 | Zoltan Juhasz | A .NET tool for a requester and a reviewer AI agent that exchange letters in a… |
+| 2026-12-13 11:09:08 | [monstermcGui](https://www.nuget.org/packages/monstermcGui) | 1.1.0 | MONSTERMC | A commercial, hand-built control library for VB.NET WinForms (targets .NET Fram… |
+| 2026-12-13 11:11:02 | [AlamoEngineTools.PG.StarWarsGame.Localisation](https://www.nuget.org/packages/AlamoEngineTools.PG.StarWarsGame.Localisation) | 5.0.2 | Alamo Engine Tools and Contri… | Provides language definitions, an in-memory translation database, and format ad… |
+| 2026-12-13 11:13:24 | [BalobinUniqueLogger](https://www.nuget.org/packages/BalobinUniqueLogger) | 1.0.0 | Балобин Тимофей Александрович | Package Description |
 
 ## Data source
 
