@@ -12,20 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 04:21 UTC
+## Latest list — 2026-12-13 05:19 UTC
 
-New packages created between 2026-12-13 03:22 UTC and 2026-12-13 04:21 UTC.
+New packages created between 2026-12-13 04:21 UTC and 2026-12-13 05:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-13T04-21-17-798043Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-13T05-19-53-098989Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-13 03:43:50 | [Computerwelt.Unkernel.Gpu](https://www.nuget.org/packages/Computerwelt.Unkernel.Gpu) | 26.12.9200 | theolivenbaum | Optional host GPU for the Computerwelt Linux sandbox: a headless OpenGL ES cont… |
-| 2026-12-13 04:05:07 | [KrapkaNet.Messaging.Routing](https://www.nuget.org/packages/KrapkaNet.Messaging.Routing) | 0.0.43-PR008-01 | Artem Dolya | Map routing keys to the message types registered for a consumer. |
-| 2026-12-13 04:05:07 | [KrapkaNet.Handling.Commands.Abstractions](https://www.nuget.org/packages/KrapkaNet.Handling.Commands.Abstractions) | 0.0.43-PR008-01 | Artem Dolya | Contracts for typed command handlers, processors and the context of a command d… |
-| 2026-12-13 04:05:11 | [KrapkaNet.Handling.DependencyInjection](https://www.nuget.org/packages/KrapkaNet.Handling.DependencyInjection) | 0.0.43-PR008-01 | Artem Dolya | Find the typed handlers of an assembly and register them in a dependency inject… |
-| 2026-12-13 04:05:14 | [KrapkaNet.Handling.Context](https://www.nuget.org/packages/KrapkaNet.Handling.Context) | 0.0.43-PR008-01 | Artem Dolya | The ready-made handler context that pairs a request identifier with its typed i… |
-| 2026-12-13 04:05:15 | [KrapkaNet.HealthChecks.AspNetCore](https://www.nuget.org/packages/KrapkaNet.HealthChecks.AspNetCore) | 0.0.43-PR008-01 | Artem Dolya | Map liveness and readiness probe endpoints in ASP.NET Core and register the hea… |
+| 2026-12-13 04:29:37 | [ExGrid.Mcp](https://www.nuget.org/packages/ExGrid.Mcp) | 0.4.0 | AkiraMisawa | The documentation of the ExGrid family for a coding agent: a Model Context Prot… |
+| 2026-12-13 04:29:40 | [ExGrid.Templates](https://www.nuget.org/packages/ExGrid.Templates) | 0.4.0 | AkiraMisawa | dotnet new exgrid: a Blazor Web App with an ExGrid on its first page, under the… |
+| 2026-12-13 04:53:57 | [NCode.Jose.Discovery.Abstractions](https://www.nuget.org/packages/NCode.Jose.Discovery.Abstractions) | 0.13.0 | NCode Group | Contracts of remote JSON Web Key Sets for NCode.Jose: the key set source, its o… |
+| 2026-12-13 04:53:59 | [NCode.Jose.Discovery](https://www.nuget.org/packages/NCode.Jose.Discovery) | 0.13.0 | NCode Group | Remote JSON Web Key Sets for NCode.Jose: fetches a jwks_uri over HTTPS through… |
+| 2026-12-13 04:54:57 | [Finatic.Server](https://www.nuget.org/packages/Finatic.Server) | 0.1.0 | Finatic | Finatic server SDK for .NET: sessions, Connect portal URLs, account data and or… |
+| 2026-12-13 05:07:36 | [SharpAstro.TianWen.DAL](https://www.nuget.org/packages/SharpAstro.TianWen.DAL) | 5.0.571 | TianWen.DAL | Defines a vendor-neutral access layer for consumer astronomical devices like ZW… |
+| 2026-12-13 05:10:41 | [MetaFrm.Razor.Home.net11.0](https://www.nuget.org/packages/MetaFrm.Razor.Home.net11.0) | 11.0.1 | dsun | Meta Framework (Multi platform & Meta management) |
 
 ## Data source
 

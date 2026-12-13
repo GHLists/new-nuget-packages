@@ -1,0 +1,8 @@
+created_at,package,version,authors,description
+2026-12-13T04:29:37.28Z,ExGrid.Mcp,0.4.0,AkiraMisawa,"The documentation of the ExGrid family for a coding agent: a Model Context Protocol server that answers from its version's text, which it carries, over standard input and output. No key and no network."
+2026-12-13T04:29:40.953Z,ExGrid.Templates,0.4.0,AkiraMisawa,"dotnet new exgrid: a Blazor Web App with an ExGrid on its first page, under the built-in Chrome or MudBlazor, on the version of the ExGrid family this package carries."
+2026-12-13T04:53:57.13Z,NCode.Jose.Discovery.Abstractions,0.13.0,NCode Group,"Contracts of remote JSON Web Key Sets for NCode.Jose: the key set source, its options and the discovery options, and the discovery exception with its machine-readable failure codes."
+2026-12-13T04:53:59.3Z,NCode.Jose.Discovery,0.13.0,NCode Group,"Remote JSON Web Key Sets for NCode.Jose: fetches a jwks_uri over HTTPS through IHttpClientFactory under a vetted transport policy, caches its public keys within bounds, refreshes for an unknown kid, and resolves the JWT validator's keys."
+2026-12-13T04:54:57.557Z,Finatic.Server,0.1.0,Finatic,"Finatic server SDK for .NET: sessions, Connect portal URLs, account data and orders, webhook verification, safe retries and pagination."
+2026-12-13T05:07:36.2Z,SharpAstro.TianWen.DAL,5.0.571,TianWen.DAL,"Defines a vendor-neutral access layer for consumer astronomical devices like ZWO, SvBony, etc."
+2026-12-13T05:10:41.307Z,MetaFrm.Razor.Home.net11.0,11.0.1,dsun,Meta Framework (Multi platform & Meta management)
