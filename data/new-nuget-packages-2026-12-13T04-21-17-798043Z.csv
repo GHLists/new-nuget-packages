@@ -1,0 +1,7 @@
+created_at,package,version,authors,description
+2026-12-13T03:43:50.67Z,Computerwelt.Unkernel.Gpu,26.12.9200,theolivenbaum,"Optional host GPU for the Computerwelt Linux sandbox: a headless OpenGL ES context (EGL, surfaceless) and WebGPU through Silk.NET, for host-supplied renderers behind the sandbox's virtio-gpu, vtest and Vulkan links. Native libraries are the host's: libEGL/libGLESv2 (Mesa) and wgpu-native."
+2026-12-13T04:05:07.107Z,KrapkaNet.Messaging.Routing,0.0.43-PR008-01,Artem Dolya,Map routing keys to the message types registered for a consumer.
+2026-12-13T04:05:07.843Z,KrapkaNet.Handling.Commands.Abstractions,0.0.43-PR008-01,Artem Dolya,"Contracts for typed command handlers, processors and the context of a command delivery."
+2026-12-13T04:05:11.09Z,KrapkaNet.Handling.DependencyInjection,0.0.43-PR008-01,Artem Dolya,Find the typed handlers of an assembly and register them in a dependency injection container.
+2026-12-13T04:05:14.677Z,KrapkaNet.Handling.Context,0.0.43-PR008-01,Artem Dolya,The ready-made handler context that pairs a request identifier with its typed input.
+2026-12-13T04:05:15.387Z,KrapkaNet.HealthChecks.AspNetCore,0.0.43-PR008-01,Artem Dolya,Map liveness and readiness probe endpoints in ASP.NET Core and register the health checks that gate readiness.

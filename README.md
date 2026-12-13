@@ -12,22 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 03:22 UTC
+## Latest list — 2026-12-13 04:21 UTC
 
-New packages created between 2026-12-13 02:18 UTC and 2026-12-13 03:22 UTC.
+New packages created between 2026-12-13 03:22 UTC and 2026-12-13 04:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-13T03-22-14-511457Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-13T04-21-17-798043Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-13 02:26:43 | [MetaFrm.Maui.Essentials.net11.0](https://www.nuget.org/packages/MetaFrm.Maui.Essentials.net11.0) | 11.0.1 | dsun | Meta Framework (Multi platform & Meta management) |
-| 2026-12-13 02:37:38 | [MetaFrm.Razor.Alert.Modal.net11.0](https://www.nuget.org/packages/MetaFrm.Razor.Alert.Modal.net11.0) | 11.0.1 | dsun | Meta Framework (Multi platform & Meta management) |
-| 2026-12-13 02:42:14 | [Gua.GameBuild](https://www.nuget.org/packages/Gua.GameBuild) | 1.5.4 | Gua contributors | Game-owned native integrity verification and automatic prebuilt mode selection… |
-| 2026-12-13 02:42:57 | [MetaFrm.Razor.Alert.Toast.net11.0](https://www.nuget.org/packages/MetaFrm.Razor.Alert.Toast.net11.0) | 11.0.1 | dsun | Meta Framework (Multi platform & Meta management) |
-| 2026-12-13 02:53:08 | [MetaFrm.Razor.Browser.net11.0](https://www.nuget.org/packages/MetaFrm.Razor.Browser.net11.0) | 11.0.1 | dsun | Meta Framework (Multi platform & Meta management) |
-| 2026-12-13 02:59:07 | [Webority.Fonts](https://www.nuget.org/packages/Webority.Fonts) | 1.4.0 | Webority Technologies | The Webority Sans and Webority Serif font files for .NET, embedded and opened a… |
-| 2026-12-13 03:13:31 | [ZeroCSharp.Compression](https://www.nuget.org/packages/ZeroCSharp.Compression) | 0.23.0 | Zero C# contributors | Streaming DEFLATE, gzip, zlib and ZIP archives for zero-mode programs. |
-| 2026-12-13 03:15:42 | [Link.AutoUpdater.Server.Api](https://www.nuget.org/packages/Link.AutoUpdater.Server.Api) | 1.1.1-pre | Link | Link.AutoUpdater 的 WebAPI 分发与管理服务（EF Core + 文件型包存储），提供清单/文件下载与管理 CRUD/上传。 |
+| 2026-12-13 03:43:50 | [Computerwelt.Unkernel.Gpu](https://www.nuget.org/packages/Computerwelt.Unkernel.Gpu) | 26.12.9200 | theolivenbaum | Optional host GPU for the Computerwelt Linux sandbox: a headless OpenGL ES cont… |
+| 2026-12-13 04:05:07 | [KrapkaNet.Messaging.Routing](https://www.nuget.org/packages/KrapkaNet.Messaging.Routing) | 0.0.43-PR008-01 | Artem Dolya | Map routing keys to the message types registered for a consumer. |
+| 2026-12-13 04:05:07 | [KrapkaNet.Handling.Commands.Abstractions](https://www.nuget.org/packages/KrapkaNet.Handling.Commands.Abstractions) | 0.0.43-PR008-01 | Artem Dolya | Contracts for typed command handlers, processors and the context of a command d… |
+| 2026-12-13 04:05:11 | [KrapkaNet.Handling.DependencyInjection](https://www.nuget.org/packages/KrapkaNet.Handling.DependencyInjection) | 0.0.43-PR008-01 | Artem Dolya | Find the typed handlers of an assembly and register them in a dependency inject… |
+| 2026-12-13 04:05:14 | [KrapkaNet.Handling.Context](https://www.nuget.org/packages/KrapkaNet.Handling.Context) | 0.0.43-PR008-01 | Artem Dolya | The ready-made handler context that pairs a request identifier with its typed i… |
+| 2026-12-13 04:05:15 | [KrapkaNet.HealthChecks.AspNetCore](https://www.nuget.org/packages/KrapkaNet.HealthChecks.AspNetCore) | 0.0.43-PR008-01 | Artem Dolya | Map liveness and readiness probe endpoints in ASP.NET Core and register the hea… |
 
 ## Data source
 
