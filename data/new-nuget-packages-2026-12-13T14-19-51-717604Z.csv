@@ -1,0 +1,25 @@
+created_at,package,version,authors,description
+2026-12-13T13:21:04.663Z,BindingLens,0.0.1-placeholder,AnilOptimizely,[Placeholder] Model binding and validation diagnostics for ASP.NET Core applications. Part of the Lens family for .NET.
+2026-12-13T13:21:05.447Z,AuthLens,0.0.1-placeholder,AnilOptimizely,[Placeholder] Authentication scheme and authorization policy diagnostics for ASP.NET Core applications. Part of the Lens family for .NET.
+2026-12-13T13:21:05.993Z,WebPolicyLens,0.0.1-placeholder,AnilOptimizely,"[Placeholder] CORS, forwarded headers, cookie and request-culture policy diagnostics for ASP.NET Core applications. Part of the Lens family for .NET."
+2026-12-13T13:21:06.637Z,HeadlessLens,0.0.1-placeholder,AnilOptimizely,"[Placeholder] Headless CMS integration diagnostics (content delivery API, webhooks, preview, cache invalidation) for ASP.NET Core applications. Part of the Lens family for .NET."
+2026-12-13T13:21:07.187Z,ErrorLens,0.0.1-placeholder,AnilOptimizely,"[Placeholder] Error response diagnostics (exception handler, ProblemDetails, status code) for ASP.NET Core applications. Part of the Lens family for .NET."
+2026-12-13T13:21:07.74Z,EndpointLens,0.0.1-placeholder,AnilOptimizely,"[Placeholder] Endpoint routing diagnostics: why a request matched or missed an endpoint (404/405/415) and which policies applied, for ASP.NET Core applications. Part of the Lens family for .NET."
+2026-12-13T13:23:00.557Z,Sigill.Sdk.VerifyRun,0.18.0,Sigill,"sigill-verify-run: verify a Sigill agent run bundle on your own machine, against your own trust anchors. No network access and no account: signatures, the chain of events, RFC 3161 timestamps, signer certificates, and supplied content against its sealed digests."
+2026-12-13T13:31:08.42Z,Reglet.Css,1.14.0,Maik Rehder,"HTML to PDF with a CSS layout for Reglet: CSS 2.1 boxes, margins, padding, borders, backgrounds, text, lists, images and pages."
+2026-12-13T13:31:09.873Z,Reglet.Doc,1.14.0,Maik Rehder,"Word 97–2003 (.doc) reader for Reglet: text, character and paragraph formatting, styles, lists, tables, pictures, notes, comments, headers and sections."
+2026-12-13T13:31:16.25Z,Reglet.Imaging,1.14.0,Maik Rehder,"Rasterizer and XPS writer for Reglet: renders PDF pages and documents to PNG images and writes documents as XPS, without dependencies."
+2026-12-13T13:31:17.757Z,Reglet.Markdown,1.14.0,Maik Rehder,"Markdown (CommonMark with GitHub tables, strikethrough, task lists and autolinks) and plain text reader and writer for Reglet."
+2026-12-13T13:31:24.487Z,Reglet.Rtf,1.14.0,Maik Rehder,RTF (Rich Text Format 1.9) writer and reader for Reglet.
+2026-12-13T13:40:03.337Z,NPinyin.Core.pks,4.0.2,pks888,"汉字拼音转换库，覆盖 44,440 个汉字（含扩展B），支持词级多音消歧与高性能静态查表。NPinyin.Core 的增强分支。"
+2026-12-13T13:41:04.477Z,KeelMatrix.CliXmlDiagnostics,0.1.0,KeelMatrix,Decode captured PowerShell CLIXML diagnostics and preserve adjacent ordinary text without hosting PowerShell.
+2026-12-13T13:45:40.18Z,TGateway.OpcClassicFoundation,2.4.6,TGateway.OpcClassicFoundation,Package Description
+2026-12-13T13:45:43.583Z,TGateway.OpcUaFoundation,2.4.6,TGateway.OpcUaFoundation,Package Description
+2026-12-13T13:46:04.737Z,TGateway.PROFoundation,2.4.6,TGateway.PROFoundation,Package Description
+2026-12-13T13:46:16.857Z,TOpcUa,1.2.1,TOpcUa,"OPC UA client and server for .NET with subscriptions, historical access, complex types and Binary, JSON and XML codecs."
+2026-12-13T13:46:19.77Z,TOpcUa.Generators,1.2.1,TOpcUa.Generators,Compile-time OPC UA protocol and business model generation for TOpcUa.
+2026-12-13T13:46:22.513Z,TOpcUa.Hosting,1.2.1,TOpcUa.Hosting,"Integrate TOpcUa clients and servers with the .NET Generic Host, configuration and dependency injection."
+2026-12-13T13:46:26.327Z,TOpcUa.Https,1.2.1,TOpcUa.Https,TouchSocket HTTPS Binary and Compact JSON host for the standalone OPC UA server.
+2026-12-13T13:49:50.55Z,WorkPulse.Tracker.AspNetCore,1.0.2,IT Farm,ASP.NET Core integration for WorkPulse.Tracker: reports every request as a page view and answers 503 for all requests while the application's service is switched off centrally.
+2026-12-13T13:53:15.967Z,Plank.K4os.LZ4,1.3.8.2,"Milosz Krajewski,Kuinox",K4os LZ4 block compression with fixes for invalid zero match offsets and empty block encoding.
+2026-12-13T13:58:14.967Z,Fuaran.DB.Dialect.DuckDb,0.8.0,Andrew J. Willshire,"Fuaran.DB.Dialect.DuckDb — the DuckDB dialect of the Fuaran.DB provider: double-quote quoting, positional parameter markers, LIMIT … OFFSET paging with nulls last, strings read under the POSIX (binary code-point) collation, fixed-precision DECIMAL(38, 10) exact decimals with static product-overflow…"
