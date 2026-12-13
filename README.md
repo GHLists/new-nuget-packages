@@ -12,28 +12,35 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 06:20 UTC
+## Latest list — 2026-12-13 07:20 UTC
 
-New packages created between 2026-12-13 05:19 UTC and 2026-12-13 06:20 UTC.
+New packages created between 2026-12-13 06:20 UTC and 2026-12-13 07:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-13T06-20-33-040603Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-13T07-20-37-52525Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-13 05:21:27 | [McModInfo.Parser](https://www.nuget.org/packages/McModInfo.Parser) | 1.0.0 | LuLu-ling | Fast, allocation-conscious, non-locking parser for Minecraft mod files: mod inf… |
-| 2026-12-13 05:25:49 | [SharpAstro.QHYCCD.SDK](https://www.nuget.org/packages/SharpAstro.QHYCCD.SDK) | 3.0.451 | QHYCCD.SDK | Implements accessing the QHYCCD cameras using .NET |
-| 2026-12-13 05:25:55 | [SharpAstro.ZWOptical.SDK](https://www.nuget.org/packages/SharpAstro.ZWOptical.SDK) | 7.0.1071 | ZWOptical.SDK | Implements accessing the ZWO ASI, EAF and EFW devices using .NET |
-| 2026-12-13 05:26:00 | [OpenCvSharp5.TensorExtensions](https://www.nuget.org/packages/OpenCvSharp5.TensorExtensions) | 5.1.0.20261213 | shimat | Borrow OpenCvSharp Mat data as a strided TensorSpan. |
-| 2026-12-13 05:26:30 | [SharpAstro.ToupTek.SDK](https://www.nuget.org/packages/SharpAstro.ToupTek.SDK) | 2.0.361 | ToupTek.SDK | Implements accessing ToupTek cameras, and the rebadged families on the same SDK… |
-| 2026-12-13 05:29:56 | [MetaFrm.Razor.Login.net11.0](https://www.nuget.org/packages/MetaFrm.Razor.Login.net11.0) | 11.0.1 | dsun | Meta Framework (Multi platform & Meta management) |
-| 2026-12-13 05:36:07 | [MetaFrm.Razor.Logout.net11.0](https://www.nuget.org/packages/MetaFrm.Razor.Logout.net11.0) | 11.0.1 | dsun | Meta Framework (Multi platform & Meta management) |
-| 2026-12-13 05:38:22 | [AwAUI.Cli](https://www.nuget.org/packages/AwAUI.Cli) | 0.2.9 | AwAUI | AwAUI development tools for project scaffolding, diagnostics and live UI debugg… |
-| 2026-12-13 05:39:11 | [SharpAstro.PlayerOne.SDK](https://www.nuget.org/packages/SharpAstro.PlayerOne.SDK) | 3.15.281 | PlayerOne.SDK | Implements accessing Player One cameras and filter wheels using .NET |
-| 2026-12-13 05:39:33 | [SharpAstro.SVBony.SDK](https://www.nuget.org/packages/SharpAstro.SVBony.SDK) | 1.17.161 | SVBony.SDK | Implements accessing SVBONY cameras (the SVBCameraSDK line: SV305, SV405CC, SV5… |
-| 2026-12-13 05:44:49 | [MetaFrm.Razor.NavMenu.net11.0](https://www.nuget.org/packages/MetaFrm.Razor.NavMenu.net11.0) | 11.0.1 | dsun | Meta Framework (Multi platform & Meta management) |
-| 2026-12-13 05:57:11 | [IndieBoost.Maui](https://www.nuget.org/packages/IndieBoost.Maui) | 0.1.0 | TforT | TforT Indie Boost promotion banner SDK for .NET MAUI Android applications. |
-| 2026-12-13 06:03:53 | [WebNet.OrleansToolkit.MartenGrainDirectory](https://www.nuget.org/packages/WebNet.OrleansToolkit.MartenGrainDirectory) | 1.0.0 | makutamiserix,miserix13 | The Marten grain directory provider for .NET Orleans |
-| 2026-12-13 06:05:41 | [MetaFrm.Razor.PasswordReset.net11.0](https://www.nuget.org/packages/MetaFrm.Razor.PasswordReset.net11.0) | 11.0.1 | dsun | Meta Framework (Multi platform & Meta management) |
+| 2026-12-13 06:24:25 | [MetaFrm.Razor.Register.net11.0](https://www.nuget.org/packages/MetaFrm.Razor.Register.net11.0) | 11.0.1 | dsun | Meta Framework (Multi platform & Meta management) |
+| 2026-12-13 06:26:56 | [RagEval.Cli](https://www.nuget.org/packages/RagEval.Cli) | 2.0.0 | Hari Prasad Kasavajjala | Command-line RAG quality gate for RagEval.NET: evaluate a dataset with an LLM j… |
+| 2026-12-13 06:26:56 | [RagEval.Extensions.AI](https://www.nuget.org/packages/RagEval.Extensions.AI) | 2.0.0 | hpkhariprasad | Microsoft.Extensions.AI adapter for RagEval.NET — use any IChatClient as the ev… |
+| 2026-12-13 06:29:41 | [MetaFrm.RemoteDesktop.Core.net11.0](https://www.nuget.org/packages/MetaFrm.RemoteDesktop.Core.net11.0) | 11.0.1 | dsun | Meta Framework (Multi platform & Meta management) |
+| 2026-12-13 06:31:44 | [NCode.Jwt.AspNetCore](https://www.nuget.org/packages/NCode.Jwt.AspNetCore) | 0.14.0 | NCode Group | Opt-in ASP.NET Core support for NCode.Jose: the Bearer authentication scheme, w… |
+| 2026-12-13 06:39:23 | [MetaFrm.Stock.Utility.net11.0](https://www.nuget.org/packages/MetaFrm.Stock.Utility.net11.0) | 11.0.1 | dsun | Meta Framework (Multi platform & Meta management) |
+| 2026-12-13 06:46:11 | [PhiEng](https://www.nuget.org/packages/PhiEng) | 0.5.0 | Omar Ansari | High-performance deterministic rigid-body physics engine (facade package). |
+| 2026-12-13 06:46:12 | [PhiEng.Broadphase](https://www.nuget.org/packages/PhiEng.Broadphase) | 0.5.0 | Omar Ansari | Broadphase collision detection (spatial hash, AABB tree). |
+| 2026-12-13 06:46:14 | [PhiEng.Collision](https://www.nuget.org/packages/PhiEng.Collision) | 0.5.0 | Omar Ansari | Collision detection primitives (GJK, EPA, SAT, broadphase). |
+| 2026-12-13 06:46:15 | [PhiEng.Dynamics](https://www.nuget.org/packages/PhiEng.Dynamics) | 0.5.0 | Omar Ansari | Rigid-body dynamics (2D/3D worlds, solver, joints, snapshots). |
+| 2026-12-13 06:46:17 | [PhiEng.Electromagnetics](https://www.nuget.org/packages/PhiEng.Electromagnetics) | 0.5.0 | Omar Ansari | Electrostatics and electrodynamics for PhiEng: Coulomb forces, Lorentz forces a… |
+| 2026-12-13 06:46:18 | [PhiEng.Math](https://www.nuget.org/packages/PhiEng.Math) | 0.5.0 | Omar Ansari | Math primitives for PhiEng (Vec2, Vec3, Mat2, Mat3, Quat, Transform2, Transform… |
+| 2026-12-13 06:46:20 | [PhiEng.Native](https://www.nuget.org/packages/PhiEng.Native) | 0.5.0 | Omar Ansari | Native FFI bridge for PhiEng (P/Invoke to phieng.dll/.so/.dylib). |
+| 2026-12-13 06:46:22 | [PhiEng.Quantum](https://www.nuget.org/packages/PhiEng.Quantum) | 0.5.0 | Omar Ansari | Quantum mechanics for PhiEng: states, operators, matrices and solvers. |
+| 2026-12-13 06:48:57 | [Meadowlark.Foundation.Jobs](https://www.nuget.org/packages/Meadowlark.Foundation.Jobs) | 0.16.0 | Meadowlark Software | Background work for a generic host: scheduled jobs with a status board, run in… |
+| 2026-12-13 06:50:40 | [CanKit.Pro.CANopen.Cia510](https://www.nuget.org/packages/CanKit.Pro.CANopen.Cia510) | 1.7.0 | Dietmar Borgards | CiA 510 CANopen SDO and EMCY services over J1939 parameter groups. |
+| 2026-12-13 06:50:44 | [CanKit.Pro.CANopen.Cia410](https://www.nuget.org/packages/CanKit.Pro.CANopen.Cia410) | 1.7.0 | Dietmar Borgards | CiA 410 inclinometer device and tool profiles, CANopen Safety and J1939 mapping. |
+| 2026-12-13 06:51:00 | [MetaFrm.RemoteDesktop.Control.net11.0](https://www.nuget.org/packages/MetaFrm.RemoteDesktop.Control.net11.0) | 11.0.1 | dsun | Meta Framework (Multi platform & Meta management) |
+| 2026-12-13 07:11:23 | [infraspeckit](https://www.nuget.org/packages/infraspeckit) | 0.1.0 | InfraSpecKit contributors | Validate infrastructure YAML, generate Excel and HTML documents, and test confi… |
+| 2026-12-13 07:14:18 | [SharpAstro.Canon.SDK](https://www.nuget.org/packages/SharpAstro.Canon.SDK) | 5.0.1701 | FC.SDK | Canon EOS camera control via PTP over USB and WiFi — pure managed C#, no EDSDK… |
+| 2026-12-13 07:14:19 | [SharpAstro.Canon.SDK.Raw](https://www.nuget.org/packages/SharpAstro.Canon.SDK.Raw) | 5.0.1701 | FC.SDK.Raw | Canon CR2 / CR3 raw-file decoder — pure managed C#, no external libraw / dcraw… |
 
 ## Data source
 

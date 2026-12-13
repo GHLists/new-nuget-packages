@@ -1,0 +1,22 @@
+created_at,package,version,authors,description
+2026-12-13T06:24:25.11Z,MetaFrm.Razor.Register.net11.0,11.0.1,dsun,Meta Framework (Multi platform & Meta management)
+2026-12-13T06:26:56.187Z,RagEval.Cli,2.0.0,Hari Prasad Kasavajjala,"Command-line RAG quality gate for RagEval.NET: evaluate a dataset with an LLM judge, compare against a baseline, and write JSON, CSV, Markdown or HTML reports. Exits non-zero when quality regresses, so it drops straight into CI without writing test code."
+2026-12-13T06:26:56.753Z,RagEval.Extensions.AI,2.0.0,hpkhariprasad,"Microsoft.Extensions.AI adapter for RagEval.NET — use any IChatClient as the evaluation judge, including Anthropic Claude, Azure OpenAI, OpenAI, and Ollama."
+2026-12-13T06:29:41.55Z,MetaFrm.RemoteDesktop.Core.net11.0,11.0.1,dsun,Meta Framework (Multi platform & Meta management)
+2026-12-13T06:31:44.787Z,NCode.Jwt.AspNetCore,0.14.0,NCode Group,"Opt-in ASP.NET Core support for NCode.Jose: the Bearer authentication scheme, which reads a JWT from the Authorization header only, validates it with the JWT validator under a policy the host states, builds the principal from its claims, and challenges a failed token with invalid_token alone."
+2026-12-13T06:39:23.557Z,MetaFrm.Stock.Utility.net11.0,11.0.1,dsun,Meta Framework (Multi platform & Meta management)
+2026-12-13T06:46:11.16Z,PhiEng,0.5.0,Omar Ansari,High-performance deterministic rigid-body physics engine (facade package).
+2026-12-13T06:46:12.79Z,PhiEng.Broadphase,0.5.0,Omar Ansari,"Broadphase collision detection (spatial hash, AABB tree)."
+2026-12-13T06:46:14.383Z,PhiEng.Collision,0.5.0,Omar Ansari,"Collision detection primitives (GJK, EPA, SAT, broadphase)."
+2026-12-13T06:46:15.907Z,PhiEng.Dynamics,0.5.0,Omar Ansari,"Rigid-body dynamics (2D/3D worlds, solver, joints, snapshots)."
+2026-12-13T06:46:17.457Z,PhiEng.Electromagnetics,0.5.0,Omar Ansari,"Electrostatics and electrodynamics for PhiEng: Coulomb forces, Lorentz forces and the electrostatic grid."
+2026-12-13T06:46:18.997Z,PhiEng.Math,0.5.0,Omar Ansari,"Math primitives for PhiEng (Vec2, Vec3, Mat2, Mat3, Quat, Transform2, Transform3)."
+2026-12-13T06:46:20.94Z,PhiEng.Native,0.5.0,Omar Ansari,Native FFI bridge for PhiEng (P/Invoke to phieng.dll/.so/.dylib).
+2026-12-13T06:46:22.48Z,PhiEng.Quantum,0.5.0,Omar Ansari,"Quantum mechanics for PhiEng: states, operators, matrices and solvers."
+2026-12-13T06:48:57.69Z,Meadowlark.Foundation.Jobs,0.16.0,Meadowlark Software,"Background work for a generic host: scheduled jobs with a status board, run in one process at a time, work that runs once and stops the host, and step timings logged as one line."
+2026-12-13T06:50:40.893Z,CanKit.Pro.CANopen.Cia510,1.7.0,Dietmar Borgards,CiA 510 CANopen SDO and EMCY services over J1939 parameter groups.
+2026-12-13T06:50:44.77Z,CanKit.Pro.CANopen.Cia410,1.7.0,Dietmar Borgards,"CiA 410 inclinometer device and tool profiles, CANopen Safety and J1939 mapping."
+2026-12-13T06:51:00.357Z,MetaFrm.RemoteDesktop.Control.net11.0,11.0.1,dsun,Meta Framework (Multi platform & Meta management)
+2026-12-13T07:11:23.687Z,infraspeckit,0.1.0,InfraSpecKit contributors,"Validate infrastructure YAML, generate Excel and HTML documents, and test configurations with saved JSON or explicit Azure reads."
+2026-12-13T07:14:18.673Z,SharpAstro.Canon.SDK,5.0.1701,FC.SDK,"Canon EOS camera control via PTP over USB and WiFi — pure managed C#, no EDSDK binary required"
+2026-12-13T07:14:19.157Z,SharpAstro.Canon.SDK.Raw,5.0.1701,FC.SDK.Raw,"Canon CR2 / CR3 raw-file decoder — pure managed C#, no external libraw / dcraw / EDSDK. Sibling to FC.SDK (Canon PTP device communication): one package for talking to the camera, one for decoding the files it writes."
