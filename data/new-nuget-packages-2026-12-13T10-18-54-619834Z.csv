@@ -1,0 +1,16 @@
+created_at,package,version,authors,description
+2026-12-13T09:20:30.177Z,RDFSharp.Extensions.AmazonDynamo,4.2.0,Marco De Salvo,RDFSharp extensions for storage and query of RDF data on Amazon DynamoDB
+2026-12-13T09:28:45.373Z,BlazorA2UI.Agent,1.0.0,Mohsen Esmailpour,"Agent-side helpers for A2UI v1.0: typed component builders for the basic catalog, message builders, a JSONL writer, a validator that checks messages the way a renderer would, handling of the messages a renderer sends back, renderer function calls, and LLM prompt generation and response parsing."
+2026-12-13T09:28:45.69Z,BlazorA2UI,1.0.0,Mohsen Esmailpour,"Blazor components for A2UI v1.0: renders agent-generated surfaces with native Razor components, a host-controlled media allowlist and class-only styling."
+2026-12-13T09:28:46.017Z,BlazorA2UI.Agent.AspNetCore,1.0.0,Mohsen Esmailpour,"An ASP.NET Core endpoint for A2UI v1.0 agents: it receives the renderer's messages, runs the agent's turn and streams its messages back as JSON Lines or server-sent events, checking each one the way a renderer would."
+2026-12-13T09:28:46.36Z,BlazorA2UI.Core,1.0.0,Mohsen Esmailpour,"UI-framework-agnostic A2UI v1.0 renderer core for .NET: message processing, data model, data binding, function evaluation and validation."
+2026-12-13T09:37:39.817Z,IronHive.Host.AspNetCore,0.91.0,iyulab,"IronHive Host AspNetCore - maps an agent route into an ASP.NET Core app for a browser page: same-origin, JSON-only, size-capped, authorized requests; host-held model settings; tools the page runs; the conversation held by the page and checked as untrusted input."
+2026-12-13T09:38:42.16Z,ScriptFoundry.ContextSource,0.5.0,Federico Alterio,"Writes the C# source of a ScriptFoundry script context from a description of its variables, host nodes and functions."
+2026-12-13T09:39:48.203Z,AIKernel.Contracts.Video,0.4.1,Takuya Sogawa,Video generation requests and results using operator-registered models.
+2026-12-13T09:40:49.3Z,theSTRIDEsPath.thePropertyBag,0.26.347.939,the STRIDEs Path by Juergen Pott,A simple Proeprty Bag Class.
+2026-12-13T09:43:07.61Z,Saraff.Tiff.Compression.Ccitt,2.2.0,SARAFF SOFTWARE,"CCITT RLE/RLEW, Group 3, and Group 4 compression codecs for Saraff.Tiff."
+2026-12-13T09:48:08.217Z,WolfSodium,0.0.1,Chew Lik Hern,Hardened modified wolfssl for C#
+2026-12-13T10:04:04.55Z,D2Phap.SusanooUI,0.1.1213,Duong Dieu Phap,"Controls, styles and design tokens for Avalonia 12 desktop apps, built on the Simple theme."
+2026-12-13T10:04:05.157Z,D2Phap.SusanooUI.Showcase,0.1.1213,Duong Dieu Phap,"Gallery building blocks for Susanoo UI apps: sections, state pins, the 8-pt grid overlay, template audit and snapshots."
+2026-12-13T10:04:12.587Z,KeelMatrix.Ucum,0.1.0,KeelMatrix,Validate supported UCUM unit pairs and convert bounded numeric batches locally using reusable conversion plans.
+2026-12-13T10:06:03.707Z,KeelMatrix.RData,0.1.0,KeelMatrix,Read supported RDS and RData datasets into typed .NET values without installing R.
