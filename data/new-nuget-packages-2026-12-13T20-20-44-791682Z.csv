@@ -1,0 +1,20 @@
+created_at,package,version,authors,description
+2026-12-13T19:32:58.333Z,Czemi.Numerics,1.0.0,Ssemakula Mukiibi,Various numeric functions
+2026-12-13T19:33:29.903Z,Yatt.Templates,1.0.0,Yatt,"dotnet new templates for production-ready .NET 10 services, one per architecture style. Each template ships a complete solution with tests, Docker and GitHub Actions CI. Usage: dotnet new install Yatt.Templates, then dotnet new yatt-clean -o MyService."
+2026-12-13T19:35:26.943Z,Flap.Tui,0.2.0,Devon Burriss,"Full-screen terminal UIs for F#. Native AOT and Fable compatible (except the real terminal driver). Depends on Flap.Console, and on Flap for the command integration (TuiCommand)."
+2026-12-13T19:39:09.81Z,Lab5.Sample.ComplexMath.20261213,1.0.0,Ковалева Алёна Александровна,Lab 5: public API and internal implementation.
+2026-12-13T19:40:10.227Z,ManagedPipeWire,1.0.0,Tiglate Pileser III,Managed .NET playback streams and PCM playback controls for PipeWire on Linux.
+2026-12-13T19:48:36.737Z,Meziantou.FuzzTesting.Metadata,1.0.0,Gérald Barré,"Assembly and portable PDB rewriter built on System.Reflection.Metadata, used by Meziantou.FuzzTesting to instrument assemblies."
+2026-12-13T19:48:37.003Z,Meziantou.FuzzTesting.Core,1.0.0,Gérald Barré,Protocol shared by the fuzzing engine and the agent process.
+2026-12-13T19:48:37.267Z,Meziantou.FuzzTesting.Xunit,1.0.0,Gérald Barré,Runs the seeds and the regression inputs of fuzz targets as xUnit v3 tests.
+2026-12-13T19:48:37.593Z,Meziantou.FuzzTesting.Runtime,1.0.0,Gérald Barré,Coverage and comparison hooks called by code instrumented by Meziantou.FuzzTesting.
+2026-12-13T19:48:37.867Z,Meziantou.FuzzTesting.Solver,1.0.0,Gérald Barré,Bit-vector constraint solvers (built-in and Z3) used by Meziantou.FuzzTesting.
+2026-12-13T19:48:38.193Z,Meziantou.FuzzTesting.Engine,1.0.0,Gérald Barré,"The fuzzing engine of Meziantou.FuzzTesting: agent processes, corpus, mutations, solver, crash detection. Ships the agent."
+2026-12-13T19:48:38.503Z,Meziantou.FuzzTesting.Runtime.Json,1.0.0,Gérald Barré,"Comparison hooks of Meziantou.FuzzTesting for System.Text.Json. Loaded in the context of the fuzz target, so they use its System.Text.Json (an instrumented copy, or the one of the runtime)."
+2026-12-13T19:48:38.823Z,Meziantou.FuzzTesting.Abstractions,1.0.0,Gérald Barré,Attributes and input API used to write fuzz targets for Meziantou.FuzzTesting.
+2026-12-13T19:48:39.143Z,Meziantou.FuzzTesting.Instrumentation,1.0.0,Gérald Barré,"IL rewriter (System.Reflection.Metadata) adding the coverage, comparison and concolic hooks of Meziantou.FuzzTesting."
+2026-12-13T20:00:47.523Z,HoneyDrunk.Flow.Abstractions,0.1.1,HoneyDrunk Studios,"Contracts for HoneyDrunk workflows: definitions, steps, compensation, the engine and the state a provider keeps."
+2026-12-13T20:00:48.843Z,HoneyDrunk.Flow.Providers.Data,0.1.1,HoneyDrunk Studios,Durable HoneyDrunk workflow state over HoneyDrunk.Data's Entity Framework layer: workflow instances survive a restart and are shared by every host on one database.
+2026-12-13T20:00:50.14Z,HoneyDrunk.Flow.Providers.InMemory,0.1.1,HoneyDrunk Studios,In-memory HoneyDrunk workflow state for tests and local development. Not for production composition.
+2026-12-13T20:07:32.037Z,DoughnutsPublishing.ScriptRunner.Tool.win-x64,1.0.29,S. Doug Hunt,"ScriptRunner as a .NET tool: run SQL scripts and migrations against PostgreSQL, SQL Server, MySQL, Oracle, DB2 and SQLite from an interactive console UI or the command line (CI/CD), with a checksummed migration journal and schema create script generation. Install with dotnet tool install -g Doughnu…"
+2026-12-13T20:07:36.533Z,DoughnutsPublishing.ScriptRunner.Tool,1.0.29,S. Doug Hunt,"ScriptRunner as a .NET tool: run SQL scripts and migrations against PostgreSQL, SQL Server, MySQL, Oracle, DB2 and SQLite from an interactive console UI or the command line (CI/CD), with a checksummed migration journal and schema create script generation. Install with dotnet tool install -g Doughnu…"
