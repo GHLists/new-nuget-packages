@@ -1,0 +1,17 @@
+created_at,package,version,authors,description
+2026-12-13T22:23:35.93Z,Zed.EntityFrameworkCore,2.0.0,ztepsic,Zed.EntityFrameworkCore is a library for Entity FrameworkC ore support
+2026-12-13T22:43:11.817Z,Leal,0.0.21,Leal,Package Description
+2026-12-13T22:45:36.52Z,ManagedAlsa,1.0.0,Tiglate Pileser III,"Managed .NET playback output, device discovery, and PCM playback controls for ALSA on Linux."
+2026-12-13T22:46:06.337Z,ZeroCSharp.HttpServer,0.24.0,Zero C# contributors,"Minimal HTTP APIs for native zero03 programs, with route parameters and source-generated JSON."
+2026-12-13T22:46:17.437Z,ZeroCSharp.Check,0.24.0,Zero C# contributors,Check a C# or F# .NET project for porting to zero mode.
+2026-12-13T22:47:17.067Z,Simkl.NET,0.1.0,José Fariña,A .NET wrapper library for the Simkl API: AUTH V2 authentication and synchronization of the user's library.
+2026-12-13T22:47:17.877Z,Simkl.NET.HttpClientFactory,0.1.0,José Fariña,A .NET wrapper library for the Simkl API: AUTH V2 authentication and synchronization of the user's library.
+2026-12-13T22:51:34.963Z,OssBrewers.Prism.Flowline.Testing,1.1.0,OSS Brewers,"The rules every Prism.Flowline store must keep, written once and runnable against any implementation: instances, events, logs, approvals, request-port requests, gate policies, audit, audit records, blobs, domain-event subscriptions, checkpoints and the cache. Each contract is a plain class whose ca…"
+2026-12-13T22:56:03.89Z,dsretenovic.monad.linux-arm64,2.2.5,Duško Sretenović,watches what your machine is playing and logs it as a timeline
+2026-12-13T22:56:06.2Z,dsretenovic.monad.linux-x64,2.2.5,Duško Sretenović,watches what your machine is playing and logs it as a timeline
+2026-12-13T22:56:08.817Z,dsretenovic.monad.osx-arm64,2.2.5,Duško Sretenović,watches what your machine is playing and logs it as a timeline
+2026-12-13T22:56:11.32Z,dsretenovic.monad.osx-x64,2.2.5,Duško Sretenović,watches what your machine is playing and logs it as a timeline
+2026-12-13T22:56:13.613Z,dsretenovic.monad.win-arm64,2.2.5,Duško Sretenović,watches what your machine is playing and logs it as a timeline
+2026-12-13T22:56:16.08Z,dsretenovic.monad.win-x64,2.2.5,Duško Sretenović,watches what your machine is playing and logs it as a timeline
+2026-12-13T22:56:17.11Z,dsretenovic.monad,2.2.5,Duško Sretenović,watches what your machine is playing and logs it as a timeline
+2026-12-13T22:57:21.543Z,OfficeEngine,0.1.0,OfficeEngine contributors,"Single-package distribution of OfficeEngine: create, read, edit and save Word (.docx) and Excel (.xlsx) documents, and convert them to PDF through an external engine."

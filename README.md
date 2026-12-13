@@ -12,24 +12,30 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 22:21 UTC
+## Latest list — 2026-12-13 23:19 UTC
 
-New packages created between 2026-12-13 21:21 UTC and 2026-12-13 22:21 UTC.
+New packages created between 2026-12-13 22:21 UTC and 2026-12-13 23:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-13T22-21-40-161889Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-13T23-19-27-528324Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-13 21:29:29 | [TextEmbeddings.NET](https://www.nuget.org/packages/TextEmbeddings.NET) | 0.2.1 | Lance Wright | CPU-friendly ONNX text embeddings and lightweight semantic search for .NET. |
-| 2026-12-13 21:29:30 | [TextEmbeddings.NET.PgVector](https://www.nuget.org/packages/TextEmbeddings.NET.PgVector) | 0.2.1 | Lance Wright | PostgreSQL/pgvector native candidate search and conversion helpers for TextEmbe… |
-| 2026-12-13 21:29:33 | [TextEmbeddings.NET.SqlServer](https://www.nuget.org/packages/TextEmbeddings.NET.SqlServer) | 0.2.1 | Lance Wright | SQL Server 2025 and Azure SQL native vector semantic candidate search for TextE… |
-| 2026-12-13 21:29:33 | [MeddlingIdiot.Velopack.Avalonia](https://www.nuget.org/packages/MeddlingIdiot.Velopack.Avalonia) | 1.2.4 | MeddlingIdiot | An Avalonia window showing a Velopack update downloading and installing, driven… |
-| 2026-12-13 21:29:34 | [MeddlingIdiot.Velopack.Wpf](https://www.nuget.org/packages/MeddlingIdiot.Velopack.Wpf) | 1.2.4 | MeddlingIdiot | A WPF window showing a Velopack update downloading and installing, driven by Me… |
-| 2026-12-13 21:30:41 | [Arkanis.EntityFrameworkCore.SchemaReleases](https://www.nuget.org/packages/Arkanis.EntityFrameworkCore.SchemaReleases) | 1.0.0 | FatalMerlin, TheKronnY and co… | Zero-downtime EF Core migrations on PostgreSQL: classifies migrations as expand… |
-| 2026-12-13 21:37:03 | [AintScenarioPracticeEngine](https://www.nuget.org/packages/AintScenarioPracticeEngine) | 0.1.0 | AintScenarioPracticeEngine | AINT Conversation Practice Toolkit - general wellbeing conversation practice pr… |
-| 2026-12-13 22:01:59 | [StrictTime](https://www.nuget.org/packages/StrictTime) | 0.1.0 | Nour Ibrahim | Explicit temporal types and validation policies for .NET. |
-| 2026-12-13 22:04:29 | [MasonLab.PostgresSearch](https://www.nuget.org/packages/MasonLab.PostgresSearch) | 0.1.0 | MasonLab | Search box and command-palette search for EF Core on PostgreSQL that works for… |
-| 2026-12-13 22:08:02 | [StowDB.Client](https://www.nuget.org/packages/StowDB.Client) | 2.0.0-rc1 | System D AB | The .NET client for StowDB, the correct, concise document database for .NET: ty… |
+| 2026-12-13 22:23:35 | [Zed.EntityFrameworkCore](https://www.nuget.org/packages/Zed.EntityFrameworkCore) | 2.0.0 | ztepsic | Zed.EntityFrameworkCore is a library for Entity FrameworkC ore support |
+| 2026-12-13 22:43:11 | [Leal](https://www.nuget.org/packages/Leal) | 0.0.21 | Leal | Package Description |
+| 2026-12-13 22:45:36 | [ManagedAlsa](https://www.nuget.org/packages/ManagedAlsa) | 1.0.0 | Tiglate Pileser III | Managed .NET playback output, device discovery, and PCM playback controls for A… |
+| 2026-12-13 22:46:06 | [ZeroCSharp.HttpServer](https://www.nuget.org/packages/ZeroCSharp.HttpServer) | 0.24.0 | Zero C# contributors | Minimal HTTP APIs for native zero03 programs, with route parameters and source-… |
+| 2026-12-13 22:46:17 | [ZeroCSharp.Check](https://www.nuget.org/packages/ZeroCSharp.Check) | 0.24.0 | Zero C# contributors | Check a C# or F# .NET project for porting to zero mode. |
+| 2026-12-13 22:47:17 | [Simkl.NET](https://www.nuget.org/packages/Simkl.NET) | 0.1.0 | José Fariña | A .NET wrapper library for the Simkl API: AUTH V2 authentication and synchroniz… |
+| 2026-12-13 22:47:17 | [Simkl.NET.HttpClientFactory](https://www.nuget.org/packages/Simkl.NET.HttpClientFactory) | 0.1.0 | José Fariña | A .NET wrapper library for the Simkl API: AUTH V2 authentication and synchroniz… |
+| 2026-12-13 22:51:34 | [OssBrewers.Prism.Flowline.Testing](https://www.nuget.org/packages/OssBrewers.Prism.Flowline.Testing) | 1.1.0 | OSS Brewers | The rules every Prism.Flowline store must keep, written once and runnable again… |
+| 2026-12-13 22:56:03 | [dsretenovic.monad.linux-arm64](https://www.nuget.org/packages/dsretenovic.monad.linux-arm64) | 2.2.5 | Duško Sretenović | watches what your machine is playing and logs it as a timeline |
+| 2026-12-13 22:56:06 | [dsretenovic.monad.linux-x64](https://www.nuget.org/packages/dsretenovic.monad.linux-x64) | 2.2.5 | Duško Sretenović | watches what your machine is playing and logs it as a timeline |
+| 2026-12-13 22:56:08 | [dsretenovic.monad.osx-arm64](https://www.nuget.org/packages/dsretenovic.monad.osx-arm64) | 2.2.5 | Duško Sretenović | watches what your machine is playing and logs it as a timeline |
+| 2026-12-13 22:56:11 | [dsretenovic.monad.osx-x64](https://www.nuget.org/packages/dsretenovic.monad.osx-x64) | 2.2.5 | Duško Sretenović | watches what your machine is playing and logs it as a timeline |
+| 2026-12-13 22:56:13 | [dsretenovic.monad.win-arm64](https://www.nuget.org/packages/dsretenovic.monad.win-arm64) | 2.2.5 | Duško Sretenović | watches what your machine is playing and logs it as a timeline |
+| 2026-12-13 22:56:16 | [dsretenovic.monad.win-x64](https://www.nuget.org/packages/dsretenovic.monad.win-x64) | 2.2.5 | Duško Sretenović | watches what your machine is playing and logs it as a timeline |
+| 2026-12-13 22:56:17 | [dsretenovic.monad](https://www.nuget.org/packages/dsretenovic.monad) | 2.2.5 | Duško Sretenović | watches what your machine is playing and logs it as a timeline |
+| 2026-12-13 22:57:21 | [OfficeEngine](https://www.nuget.org/packages/OfficeEngine) | 0.1.0 | OfficeEngine contributors | Single-package distribution of OfficeEngine: create, read, edit and save Word (… |
 
 ## Data source
 
