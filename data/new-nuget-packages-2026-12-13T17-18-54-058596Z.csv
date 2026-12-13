@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2026-12-13T16:23:16.97Z,AppLogger.Gromova2026,1.0.0,Veronika Gromova,Simple logger library for lab work 5
+2026-12-13T16:23:34.07Z,KeelMatrix.DnsReadiness,0.1.0,KeelMatrix,"Check whether expected DNS-01 TXT values are visible at every discovered authoritative nameserver, with bounded waiting and per-server evidence."
+2026-12-13T16:25:33.193Z,Saraff.DjVu.Tiff,0.2.0,SARAFF SOFTWARE,TIFF to DjVu and DjVu to TIFF conversion bridge.
+2026-12-13T16:35:05.31Z,GeWuYou.GFramework.Networking.Steam,2.6.0,GFramework.Networking.Steam,"Engine-independent Steamworks peer transport, lobby platform, native library resolver, and local loopback test runtime for GFramework.Networking."
+2026-12-13T16:40:05.603Z,Wivaryn.Cli,0.1.0-preview2,Wivaryn,"Project-local command-line tools for developing, building, and publishing Wivaryn applications."
+2026-12-13T16:49:47.727Z,Dwekat.Praytime,0.1.0,Praytime,Offline Islamic prayer time calculation with 24 methods and IANA time zones.
+2026-12-13T16:55:49.653Z,LogicArray.Pulse9,1.0.0,LogicArray,"Client for the Pulse9 Control API, webhook events and app control."
+2026-12-13T16:58:51.433Z,OIU.Libs.Data.InMemory,3.5.0.69,Lester Pastrana,Package Description
+2026-12-13T17:07:45.277Z,KeelMatrix.ParquetPrune,0.1.0,KeelMatrix,Create a standalone Parquet file containing selected columns by copying their compressed chunks in a managed .NET stream operation.
+2026-12-13T17:08:45.963Z,SwastikCodes.Docs,0.3.2,Shwastik Tech Solutions Pvt Ltd,"API documentation and a request collection for ASP.NET Core, read from your minimal APIs and controllers (parameters, bodies, responses, sign-in) or from your OpenAPI document (Microsoft.AspNetCore.OpenApi, Swashbuckle, NSwag). Served at /swc/docs and /swc/collection. No dependencies."
