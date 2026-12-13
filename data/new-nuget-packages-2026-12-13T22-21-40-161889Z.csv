@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2026-12-13T21:29:29.247Z,TextEmbeddings.NET,0.2.1,Lance Wright,CPU-friendly ONNX text embeddings and lightweight semantic search for .NET.
+2026-12-13T21:29:30.58Z,TextEmbeddings.NET.PgVector,0.2.1,Lance Wright,PostgreSQL/pgvector native candidate search and conversion helpers for TextEmbeddings.NET.
+2026-12-13T21:29:33.253Z,TextEmbeddings.NET.SqlServer,0.2.1,Lance Wright,SQL Server 2025 and Azure SQL native vector semantic candidate search for TextEmbeddings.NET.
+2026-12-13T21:29:33.26Z,MeddlingIdiot.Velopack.Avalonia,1.2.4,MeddlingIdiot,"An Avalonia window showing a Velopack update downloading and installing, driven by MeddlingIdiot.Velopack's StartupAsync progress callback. Opens only when an update is actually being downloaded."
+2026-12-13T21:29:34.553Z,MeddlingIdiot.Velopack.Wpf,1.2.4,MeddlingIdiot,"A WPF window showing a Velopack update downloading and installing, driven by MeddlingIdiot.Velopack's StartupAsync progress callback. Opens only when an update is actually being downloaded."
+2026-12-13T21:30:41.33Z,Arkanis.EntityFrameworkCore.SchemaReleases,1.0.0,"FatalMerlin, TheKronnY and contributors","Zero-downtime EF Core migrations on PostgreSQL: classifies migrations as expand or contract, holds contract migrations back until the previous release is confirmed and no running instance still needs the old schema, and ships the guards that keep a migration chain reversible and backwards compatibl…"
+2026-12-13T21:37:03.16Z,AintScenarioPracticeEngine,0.1.0,AintScenarioPracticeEngine,AINT Conversation Practice Toolkit - general wellbeing conversation practice prompts. Not therapy or medical advice.
+2026-12-13T22:01:59.25Z,StrictTime,0.1.0,Nour Ibrahim,Explicit temporal types and validation policies for .NET.
+2026-12-13T22:04:29.93Z,MasonLab.PostgresSearch,0.1.0,MasonLab,"Search box and command-palette search for EF Core on PostgreSQL that works for Urdu and Arabic as well as English: Arabic and Urdu letter variants, diacritics and digits fold to one form, typos are forgiven, and codes match by value. Trigram and full-text GIN indexes declared in the model, no extra…"
+2026-12-13T22:08:02.193Z,StowDB.Client,2.0.0-rc1,System D AB,"The .NET client for StowDB, the correct, concise document database for .NET: typed queries checked at build time, and answers that say what happened."
