@@ -1,0 +1,15 @@
+created_at,package,version,authors,description
+2026-12-13T05:21:27.607Z,McModInfo.Parser,1.0.0,LuLu-ling,"Fast, allocation-conscious, non-locking parser for Minecraft mod files: mod information and dependencies of Fabric, Legacy Fabric, Quilt, Forge, NeoForge and LiteLoader mods, plus their Jar-in-Jar (JiJ) dependencies and the links between them."
+2026-12-13T05:25:49.353Z,SharpAstro.QHYCCD.SDK,3.0.451,QHYCCD.SDK,Implements accessing the QHYCCD cameras using .NET
+2026-12-13T05:25:55.007Z,SharpAstro.ZWOptical.SDK,7.0.1071,ZWOptical.SDK,"Implements accessing the ZWO ASI, EAF and EFW devices using .NET"
+2026-12-13T05:26:00.477Z,OpenCvSharp5.TensorExtensions,5.1.0.20261213,shimat,Borrow OpenCvSharp Mat data as a strided TensorSpan.
+2026-12-13T05:26:30.693Z,SharpAstro.ToupTek.SDK,2.0.361,ToupTek.SDK,"Implements accessing ToupTek cameras, and the rebadged families on the same SDK, using .NET"
+2026-12-13T05:29:56.49Z,MetaFrm.Razor.Login.net11.0,11.0.1,dsun,Meta Framework (Multi platform & Meta management)
+2026-12-13T05:36:07.8Z,MetaFrm.Razor.Logout.net11.0,11.0.1,dsun,Meta Framework (Multi platform & Meta management)
+2026-12-13T05:38:22.77Z,AwAUI.Cli,0.2.9,AwAUI,"AwAUI development tools for project scaffolding, diagnostics and live UI debugging."
+2026-12-13T05:39:11.443Z,SharpAstro.PlayerOne.SDK,3.15.281,PlayerOne.SDK,Implements accessing Player One cameras and filter wheels using .NET
+2026-12-13T05:39:33.453Z,SharpAstro.SVBony.SDK,1.17.161,SVBony.SDK,"Implements accessing SVBONY cameras (the SVBCameraSDK line: SV305, SV405CC, SV505C, SV605CC, SV705C, SV905C, SC432M) using .NET"
+2026-12-13T05:44:49.913Z,MetaFrm.Razor.NavMenu.net11.0,11.0.1,dsun,Meta Framework (Multi platform & Meta management)
+2026-12-13T05:57:11.693Z,IndieBoost.Maui,0.1.0,TforT,TforT Indie Boost promotion banner SDK for .NET MAUI Android applications.
+2026-12-13T06:03:53.14Z,WebNet.OrleansToolkit.MartenGrainDirectory,1.0.0,"makutamiserix,miserix13",The Marten grain directory provider for .NET Orleans
+2026-12-13T06:05:41.503Z,MetaFrm.Razor.PasswordReset.net11.0,11.0.1,dsun,Meta Framework (Multi platform & Meta management)
