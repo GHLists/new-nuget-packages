@@ -12,37 +12,30 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 12:21 UTC
+## Latest list — 2026-12-14 13:19 UTC
 
-New packages created between 2026-12-14 11:21 UTC and 2026-12-14 12:21 UTC.
+New packages created between 2026-12-14 12:21 UTC and 2026-12-14 13:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-14T12-21-15-835313Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-14T13-19-37-960221Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-14 11:23:42 | [Umbraco.Community.TipTapExtensions.RteLanguageSwitch](https://www.nuget.org/packages/Umbraco.Community.TipTapExtensions.RteLanguageSwitch) | 1.0.0 | Johan Reitsma | Tiptap toolbar button to set the lang attribute on selected text in the Umbraco… |
-| 2026-12-14 11:23:42 | [Umbraco.Community.TipTapExtensions.AccessibleTable](https://www.nuget.org/packages/Umbraco.Community.TipTapExtensions.AccessibleTable) | 1.0.0 | Johan Reitsma | Tiptap table header and footer rows for the Umbraco rich text editor, rendered… |
-| 2026-12-14 11:38:06 | [Fitko.FitConnect.EUDIWallet.DYou](https://www.nuget.org/packages/Fitko.FitConnect.EUDIWallet.DYou) | 0.1.0 | Fitko | Integration of the German EUDI-Wallet d-you |
-| 2026-12-14 11:43:22 | [JobOrbit.Abstractions](https://www.nuget.org/packages/JobOrbit.Abstractions) | 1.1.0 | JobOrbit Contributors | JobOrbit job handler interfaces, scheduling contracts, triggers and execution m… |
-| 2026-12-14 11:43:44 | [JobOrbit.Core](https://www.nuget.org/packages/JobOrbit.Core) | 1.1.0 | JobOrbit Contributors | JobOrbit event-driven job scheduler for .NET 10. Schedule background jobs with… |
-| 2026-12-14 11:43:53 | [JobOrbit.Persistence.MySql](https://www.nuget.org/packages/JobOrbit.Persistence.MySql) | 1.1.0 | JobOrbit Contributors | MySQL persistence, schema migrations and configuration binding for the JobOrbit… |
-| 2026-12-14 11:44:02 | [JobOrbit.AdminApi](https://www.nuget.org/packages/JobOrbit.AdminApi) | 1.1.0 | JobOrbit Contributors | ASP.NET Core management endpoints for JobOrbit jobs, triggers, workflows and ex… |
-| 2026-12-14 11:44:13 | [JobOrbit.Dashboard](https://www.nuget.org/packages/JobOrbit.Dashboard) | 1.1.0 | JobOrbit Contributors | Embeddable ASP.NET Core dashboard for JobOrbit (Vue 3 + HYS UI). |
-| 2026-12-14 11:47:10 | [Lobasoft.RemoteExecution.Abstractions](https://www.nuget.org/packages/Lobasoft.RemoteExecution.Abstractions) | 2.0.0 | Lobasoft | Abstractions for running commands on remote servers in Lobasoft ERP system. |
-| 2026-12-14 11:54:31 | [VpBridge](https://www.nuget.org/packages/VpBridge) | 1.0.1 | mino-ri | VST3 interface bridge for .NET |
-| 2026-12-14 11:54:32 | [VpBridge.ModelGenerator](https://www.nuget.org/packages/VpBridge.ModelGenerator) | 1.0.1 | mino-ri | Model source generator for VpBridge |
-| 2026-12-14 12:03:13 | [xw.OpenCvSharp4.DisparityWLS](https://www.nuget.org/packages/xw.OpenCvSharp4.DisparityWLS) | 4.11.0 | OpenCvSharp4.DisparityWLS con… | 为 OpenCvSharp4 补上 cv::ximgproc::createDisparityWLSFilter 能力（SGBM/BM 视差图 WLS 滤波… |
-| 2026-12-14 12:03:58 | [xw.OpenCvSharp4.DisparityWLS413](https://www.nuget.org/packages/xw.OpenCvSharp4.DisparityWLS413) | 4.13.0 | OpenCvSharp4.DisparityWLS con… | 为 OpenCvSharp4 4.13 补上 cv::ximgproc::createDisparityWLSFilter 能力（SGBM/BM 视差图 WL… |
-| 2026-12-14 12:04:48 | [xw.OpenCvSharp4.ScanSegment](https://www.nuget.org/packages/xw.OpenCvSharp4.ScanSegment) | 4.11.0 | OpenCvSharp4.ScanSegment cont… | 为 OpenCvSharp4 补上 cv::ximgproc::ScanSegment 快速超像素分割能力，基于 OpenCV 4.11 静态链接原生库，wi… |
-| 2026-12-14 12:05:07 | [xw.OpenCvSharp4.ScanSegment413](https://www.nuget.org/packages/xw.OpenCvSharp4.ScanSegment413) | 4.13.0 | OpenCvSharp4.ScanSegment cont… | 为 OpenCvSharp4 补上 cv::ximgproc::ScanSegment 快速超像素分割能力，基于 OpenCV 4.13 静态链接原生库，wi… |
-| 2026-12-14 12:05:55 | [xw.OpenCvSharp4.EdgeAwareInterpolator](https://www.nuget.org/packages/xw.OpenCvSharp4.EdgeAwareInterpolator) | 4.11.0 | OpenCvSharp4.EdgeAwareInterpo… | 为 OpenCvSharp4 补上 cv::ximgproc::EdgeAwareInterpolator 稀疏匹配→稠密场插值能力，基于 OpenCV 4.… |
-| 2026-12-14 12:06:16 | [xw.OpenCvSharp4.EdgeAwareInterpolator413](https://www.nuget.org/packages/xw.OpenCvSharp4.EdgeAwareInterpolator413) | 4.13.0 | OpenCvSharp4.EdgeAwareInterpo… | 为 OpenCvSharp4 补上 cv::ximgproc::EdgeAwareInterpolator 稀疏匹配→稠密场插值能力，基于 OpenCV 4.… |
-| 2026-12-14 12:07:14 | [xw.OpenCvSharp4.BEBLID](https://www.nuget.org/packages/xw.OpenCvSharp4.BEBLID) | 4.11.0 | OpenCvSharp4.BEBLID contribut… | 为 OpenCvSharp4 补上 cv::xfeatures2d::BEBLID 高效二值描述子能力，基于 OpenCV 4.11 静态链接原生库，win-… |
-| 2026-12-14 12:07:34 | [xw.OpenCvSharp4.BEBLID413](https://www.nuget.org/packages/xw.OpenCvSharp4.BEBLID413) | 4.13.0 | OpenCvSharp4.BEBLID contribut… | 为 OpenCvSharp4 补上 cv::xfeatures2d::BEBLID 高效二值描述子能力，基于 OpenCV 4.13 静态链接原生库，win-… |
-| 2026-12-14 12:07:52 | [OSKSoft.OSKPugPdf.Legacy](https://www.nuget.org/packages/OSKSoft.OSKPugPdf.Legacy) | 0.9.0 | Samuele Gaggioli (from the wo… | Modernization of legacy WkHtmlToPdf .net core wrapper, only compatible with Win… |
-| 2026-12-14 12:08:10 | [xw.OpenCvSharp4.QuasiDenseStereo](https://www.nuget.org/packages/xw.OpenCvSharp4.QuasiDenseStereo) | 4.11.0 | OpenCvSharp4.QuasiDenseStereo… | 为 OpenCvSharp4 补上 cv::stereo::QuasiDenseStereo 准稠密立体匹配能力，基于 OpenCV 4.11 静态链接原生库… |
-| 2026-12-14 12:08:52 | [xw.OpenCvSharp4.QuasiDenseStereo413](https://www.nuget.org/packages/xw.OpenCvSharp4.QuasiDenseStereo413) | 4.13.0 | OpenCvSharp4.QuasiDenseStereo… | 为 OpenCvSharp4 补上 cv::stereo::QuasiDenseStereo 准稠密立体匹配能力，基于 OpenCV 4.13 静态链接原生库… |
-| 2026-12-14 12:11:58 | [PANiXiDA.Core.ArchitectureTests.EntityFrameworkCore](https://www.nuget.org/packages/PANiXiDA.Core.ArchitectureTests.EntityFrameworkCore) | 1.0.4 | PANiXiDA | Runtime architecture tests for Entity Framework Core persistence conventions in… |
+| 2026-12-14 12:37:48 | [LiquidGlassAvaloniaUI](https://www.nuget.org/packages/LiquidGlassAvaloniaUI) | 1.1.0 | KaranocaVe | Physically-based Apple Liquid Glass UI controls and 29+ iOS 26/27 components fo… |
+| 2026-12-14 12:46:11 | [NetEvolve.Schemas](https://www.nuget.org/packages/NetEvolve.Schemas) | 0.660.0 | NetEvolve, samtrion | Format-agnostic, span-based .NET libraries for reading, validating, and queryin… |
+| 2026-12-14 12:52:06 | [MyUniqueMathLib_2026](https://www.nuget.org/packages/MyUniqueMathLib_2026) | 1.0.1 | Ivan | Package Description |
+| 2026-12-14 12:52:31 | [xw.OpenCvSharp4.FindEllipses](https://www.nuget.org/packages/xw.OpenCvSharp4.FindEllipses) | 4.11.0 | OpenCvSharp4.FindEllipses con… | 为 OpenCvSharp4 补上 cv::ximgproc::findEllipses 快速椭圆检测能力，基于 OpenCV 4.11 静态链接原生库，wi… |
+| 2026-12-14 12:52:52 | [xw.OpenCvSharp4.FindEllipses413](https://www.nuget.org/packages/xw.OpenCvSharp4.FindEllipses413) | 4.13.0 | OpenCvSharp4.FindEllipses con… | 为 OpenCvSharp4 补上 cv::ximgproc::findEllipses 快速椭圆检测能力，基于 OpenCV 4.13 静态链接原生库，wi… |
+| 2026-12-14 12:53:32 | [xw.OpenCvSharp4.Plot](https://www.nuget.org/packages/xw.OpenCvSharp4.Plot) | 4.11.0 | OpenCvSharp4.Plot contributors | 为 OpenCvSharp4 补上 cv::plot::Plot2d 2D 数据绘图能力，基于 OpenCV 4.11 静态链接原生库，win-x64。 |
+| 2026-12-14 12:53:46 | [xw.OpenCvSharp4.Plot413](https://www.nuget.org/packages/xw.OpenCvSharp4.Plot413) | 4.13.0 | OpenCvSharp4.Plot contributors | 为 OpenCvSharp4 补上 cv::plot::Plot2d 2D 数据绘图能力，基于 OpenCV 4.13 静态链接原生库，win-x64。 |
+| 2026-12-14 12:54:24 | [xw.OpenCvSharp4.Rapid](https://www.nuget.org/packages/xw.OpenCvSharp4.Rapid) | 4.11.0 | OpenCvSharp4.Rapid contributo… | 为 OpenCvSharp4 补上 cv::rapid 轮廓式 3D 物体跟踪（RAPID/OLS/GOS + 管线函数），基于 OpenCV 4.11 静态… |
+| 2026-12-14 12:54:40 | [xw.OpenCvSharp4.Rapid413](https://www.nuget.org/packages/xw.OpenCvSharp4.Rapid413) | 4.13.0 | OpenCvSharp4.Rapid contributo… | 为 OpenCvSharp4 补上 cv::rapid 轮廓式 3D 物体跟踪（RAPID/OLS/GOS + 管线函数），基于 OpenCV 4.13 静态… |
+| 2026-12-14 12:55:25 | [xw.OpenCvSharp4.StructuredLight](https://www.nuget.org/packages/xw.OpenCvSharp4.StructuredLight) | 4.11.0 | OpenCvSharp4.StructuredLight… | 为 OpenCvSharp4 补上 cv::structured_light 编码结构光（GrayCodePattern/SinusoidalPattern）… |
+| 2026-12-14 12:55:40 | [xw.OpenCvSharp4.StructuredLight413](https://www.nuget.org/packages/xw.OpenCvSharp4.StructuredLight413) | 4.13.0 | OpenCvSharp4.StructuredLight… | 为 OpenCvSharp4 补上 cv::structured_light 编码结构光（GrayCodePattern/SinusoidalPattern）… |
+| 2026-12-14 12:56:14 | [xw.OpenCvSharp4.LineDescriptor](https://www.nuget.org/packages/xw.OpenCvSharp4.LineDescriptor) | 4.11.0 | OpenCvSharp4.LineDescriptor c… | 为 OpenCvSharp4 补上 cv::line_descriptor::BinaryDescriptor 线段检测/描述子/匹配能力，基于 OpenCV… |
+| 2026-12-14 12:56:29 | [xw.OpenCvSharp4.LineDescriptor413](https://www.nuget.org/packages/xw.OpenCvSharp4.LineDescriptor413) | 4.13.0 | OpenCvSharp4.LineDescriptor c… | 为 OpenCvSharp4 补上 cv::line_descriptor::BinaryDescriptor 线段检测/描述子/匹配能力，基于 OpenCV… |
+| 2026-12-14 12:58:24 | [Net.Code.DiffMatchPatch](https://www.nuget.org/packages/Net.Code.DiffMatchPatch) | 1.0.0 | Jeroen Haegebaert | Diff, match and patch for plain text. A modernized, allocation-conscious C# evo… |
+| 2026-12-14 13:02:49 | [Intent.Modules.Common.DriftReporting](https://www.nuget.org/packages/Intent.Modules.Common.DriftReporting) | 1.0.2 | Intent Architect | The contract drift reporter modules build on: subclass DriftReporterBase, add f… |
+| 2026-12-14 13:04:11 | [Moberg.Warp.Provider.Sqlite](https://www.nuget.org/packages/Moberg.Warp.Provider.Sqlite) | 9.1.0 | Moberg | SQLite provider for Moberg.Warp, for single-host deployments: job claim and row… |
 
 ## Data source
 
