@@ -12,30 +12,33 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 23:19 UTC
+## Latest list — 2026-12-14 00:21 UTC
 
-New packages created between 2026-12-13 22:21 UTC and 2026-12-13 23:19 UTC.
+New packages created between 2026-12-13 23:19 UTC and 2026-12-14 00:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-13T23-19-27-528324Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-14T00-21-41-924196Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-13 22:23:35 | [Zed.EntityFrameworkCore](https://www.nuget.org/packages/Zed.EntityFrameworkCore) | 2.0.0 | ztepsic | Zed.EntityFrameworkCore is a library for Entity FrameworkC ore support |
-| 2026-12-13 22:43:11 | [Leal](https://www.nuget.org/packages/Leal) | 0.0.21 | Leal | Package Description |
-| 2026-12-13 22:45:36 | [ManagedAlsa](https://www.nuget.org/packages/ManagedAlsa) | 1.0.0 | Tiglate Pileser III | Managed .NET playback output, device discovery, and PCM playback controls for A… |
-| 2026-12-13 22:46:06 | [ZeroCSharp.HttpServer](https://www.nuget.org/packages/ZeroCSharp.HttpServer) | 0.24.0 | Zero C# contributors | Minimal HTTP APIs for native zero03 programs, with route parameters and source-… |
-| 2026-12-13 22:46:17 | [ZeroCSharp.Check](https://www.nuget.org/packages/ZeroCSharp.Check) | 0.24.0 | Zero C# contributors | Check a C# or F# .NET project for porting to zero mode. |
-| 2026-12-13 22:47:17 | [Simkl.NET](https://www.nuget.org/packages/Simkl.NET) | 0.1.0 | José Fariña | A .NET wrapper library for the Simkl API: AUTH V2 authentication and synchroniz… |
-| 2026-12-13 22:47:17 | [Simkl.NET.HttpClientFactory](https://www.nuget.org/packages/Simkl.NET.HttpClientFactory) | 0.1.0 | José Fariña | A .NET wrapper library for the Simkl API: AUTH V2 authentication and synchroniz… |
-| 2026-12-13 22:51:34 | [OssBrewers.Prism.Flowline.Testing](https://www.nuget.org/packages/OssBrewers.Prism.Flowline.Testing) | 1.1.0 | OSS Brewers | The rules every Prism.Flowline store must keep, written once and runnable again… |
-| 2026-12-13 22:56:03 | [dsretenovic.monad.linux-arm64](https://www.nuget.org/packages/dsretenovic.monad.linux-arm64) | 2.2.5 | Duško Sretenović | watches what your machine is playing and logs it as a timeline |
-| 2026-12-13 22:56:06 | [dsretenovic.monad.linux-x64](https://www.nuget.org/packages/dsretenovic.monad.linux-x64) | 2.2.5 | Duško Sretenović | watches what your machine is playing and logs it as a timeline |
-| 2026-12-13 22:56:08 | [dsretenovic.monad.osx-arm64](https://www.nuget.org/packages/dsretenovic.monad.osx-arm64) | 2.2.5 | Duško Sretenović | watches what your machine is playing and logs it as a timeline |
-| 2026-12-13 22:56:11 | [dsretenovic.monad.osx-x64](https://www.nuget.org/packages/dsretenovic.monad.osx-x64) | 2.2.5 | Duško Sretenović | watches what your machine is playing and logs it as a timeline |
-| 2026-12-13 22:56:13 | [dsretenovic.monad.win-arm64](https://www.nuget.org/packages/dsretenovic.monad.win-arm64) | 2.2.5 | Duško Sretenović | watches what your machine is playing and logs it as a timeline |
-| 2026-12-13 22:56:16 | [dsretenovic.monad.win-x64](https://www.nuget.org/packages/dsretenovic.monad.win-x64) | 2.2.5 | Duško Sretenović | watches what your machine is playing and logs it as a timeline |
-| 2026-12-13 22:56:17 | [dsretenovic.monad](https://www.nuget.org/packages/dsretenovic.monad) | 2.2.5 | Duško Sretenović | watches what your machine is playing and logs it as a timeline |
-| 2026-12-13 22:57:21 | [OfficeEngine](https://www.nuget.org/packages/OfficeEngine) | 0.1.0 | OfficeEngine contributors | Single-package distribution of OfficeEngine: create, read, edit and save Word (… |
+| 2026-12-13 23:28:19 | [DocSight](https://www.nuget.org/packages/DocSight) | 0.1.0 | Magnus Samuelsen | Streaming Word (.docx, .docm, .dotx) to Markdown converter for .NET 10. Zero de… |
+| 2026-12-13 23:40:50 | [mutato.win-x64](https://www.nuget.org/packages/mutato.win-x64) | 0.9.5 | Stuart Lang | Mutation testing for .NET: seeds small deliberate bugs (mutants) into your C# a… |
+| 2026-12-13 23:40:59 | [mutato.win-arm64](https://www.nuget.org/packages/mutato.win-arm64) | 0.9.5 | Stuart Lang | Mutation testing for .NET: seeds small deliberate bugs (mutants) into your C# a… |
+| 2026-12-13 23:41:08 | [mutato.linux-x64](https://www.nuget.org/packages/mutato.linux-x64) | 0.9.5 | Stuart Lang | Mutation testing for .NET: seeds small deliberate bugs (mutants) into your C# a… |
+| 2026-12-13 23:41:18 | [mutato.linux-arm64](https://www.nuget.org/packages/mutato.linux-arm64) | 0.9.5 | Stuart Lang | Mutation testing for .NET: seeds small deliberate bugs (mutants) into your C# a… |
+| 2026-12-13 23:41:27 | [mutato.osx-x64](https://www.nuget.org/packages/mutato.osx-x64) | 0.9.5 | Stuart Lang | Mutation testing for .NET: seeds small deliberate bugs (mutants) into your C# a… |
+| 2026-12-13 23:41:36 | [mutato.osx-arm64](https://www.nuget.org/packages/mutato.osx-arm64) | 0.9.5 | Stuart Lang | Mutation testing for .NET: seeds small deliberate bugs (mutants) into your C# a… |
+| 2026-12-13 23:41:44 | [mutato](https://www.nuget.org/packages/mutato) | 0.9.5 | Stuart Lang | Mutation testing for .NET: seeds small deliberate bugs (mutants) into your C# a… |
+| 2026-12-13 23:58:32 | [ManagedMpd](https://www.nuget.org/packages/ManagedMpd) | 1.0.0 | Tiglate Pileser III | Zero-dependency managed .NET client, real-time idle watcher, and lossless mpd.c… |
+| 2026-12-14 00:00:37 | [Rhinox.SqlServer](https://www.nuget.org/packages/Rhinox.SqlServer) | 0.0.43-alpha | Rodrigo Vidal | SQL Server provider and source generator for Rhinox. |
+| 2026-12-14 00:11:32 | [CoAgentLib.Agent](https://www.nuget.org/packages/CoAgentLib.Agent) | 0.0.0.3 | Okan Topçu | Base agent, plan contracts, and World Model for CoAgentLib. |
+| 2026-12-14 00:11:56 | [CoAgentLib.Solver](https://www.nuget.org/packages/CoAgentLib.Solver) | 0.0.0.3 | Okan Topçu | CoLib constraint solver for the CoAgentLib coherence evaluators. |
+| 2026-12-14 00:12:07 | [CoAgentLib.CoMeta.Models](https://www.nuget.org/packages/CoAgentLib.CoMeta.Models) | 0.0.0.3 | Okan Topçu | CoMeta network models and serialization support for CoAgentLib. |
+| 2026-12-14 00:12:12 | [CoAgentLib.DeCo](https://www.nuget.org/packages/CoAgentLib.DeCo) | 0.0.0.3 | Okan Topçu | Deliberative coherence for CoMeta models using the CoAgentLib solver. |
+| 2026-12-14 00:12:44 | [CoAgentLib.Cognition](https://www.nuget.org/packages/CoAgentLib.Cognition) | 0.0.0.3 | Okan Topçu | Compose all seven coherence types, revise models, replay decisions and learn fr… |
+| 2026-12-14 00:12:49 | [CoAgentLib](https://www.nuget.org/packages/CoAgentLib) | 0.0.0.3 | Okan Topçu | Develop cognitive agents with seven types of coherence, model composition, plan… |
+| 2026-12-14 00:12:52 | [RZ.Foundation.Blazor.Auth.Auth0](https://www.nuget.org/packages/RZ.Foundation.Blazor.Auth.Auth0) | 0.6.0 | RZ.Foundation.Blazor.Auth.Aut… | Package Description |
+| 2026-12-14 00:13:11 | [CoAgentLib.HLA](https://www.nuget.org/packages/CoAgentLib.HLA) | 0.0.0.3 | Okan Topçu | Optional HLA adapter and FIPA ACL conversations for CoAgentLib using Fora RTI. |
+| 2026-12-14 00:13:16 | [CoAgentLib.CBML](https://www.nuget.org/packages/CoAgentLib.CBML) | 0.0.0.3 | Okan Topçu | Import C-BML Light orders as CoMeta decision models. |
 
 ## Data source
 
