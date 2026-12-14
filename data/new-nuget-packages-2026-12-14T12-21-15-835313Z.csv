@@ -1,0 +1,24 @@
+created_at,package,version,authors,description
+2026-12-14T11:23:42.58Z,Umbraco.Community.TipTapExtensions.RteLanguageSwitch,1.0.0,Johan Reitsma,Tiptap toolbar button to set the lang attribute on selected text in the Umbraco rich text editor (WCAG 3.1.2).
+2026-12-14T11:23:42.9Z,Umbraco.Community.TipTapExtensions.AccessibleTable,1.0.0,Johan Reitsma,"Tiptap table header and footer rows for the Umbraco rich text editor, rendered as semantic thead, tbody and tfoot."
+2026-12-14T11:38:06.087Z,Fitko.FitConnect.EUDIWallet.DYou,0.1.0,Fitko,Integration of the German EUDI-Wallet d-you
+2026-12-14T11:43:22.033Z,JobOrbit.Abstractions,1.1.0,JobOrbit Contributors,"JobOrbit job handler interfaces, scheduling contracts, triggers and execution models for .NET 10."
+2026-12-14T11:43:44.227Z,JobOrbit.Core,1.1.0,JobOrbit Contributors,"JobOrbit event-driven job scheduler for .NET 10. Schedule background jobs with Cron, intervals, events and workflows. Includes in-memory storage, retries and HTTP jobs."
+2026-12-14T11:43:53.42Z,JobOrbit.Persistence.MySql,1.1.0,JobOrbit Contributors,"MySQL persistence, schema migrations and configuration binding for the JobOrbit .NET job scheduler."
+2026-12-14T11:44:02.08Z,JobOrbit.AdminApi,1.1.0,JobOrbit Contributors,"ASP.NET Core management endpoints for JobOrbit jobs, triggers, workflows and execution history. Integrates with host authorization policies."
+2026-12-14T11:44:13.38Z,JobOrbit.Dashboard,1.1.0,JobOrbit Contributors,Embeddable ASP.NET Core dashboard for JobOrbit (Vue 3 + HYS UI).
+2026-12-14T11:47:10.973Z,Lobasoft.RemoteExecution.Abstractions,2.0.0,Lobasoft,Abstractions for running commands on remote servers in Lobasoft ERP system.
+2026-12-14T11:54:31.86Z,VpBridge,1.0.1,mino-ri,VST3 interface bridge for .NET
+2026-12-14T11:54:32.48Z,VpBridge.ModelGenerator,1.0.1,mino-ri,Model source generator for VpBridge
+2026-12-14T12:03:13.167Z,xw.OpenCvSharp4.DisparityWLS,4.11.0,OpenCvSharp4.DisparityWLS contributors,为 OpenCvSharp4 补上 cv::ximgproc::createDisparityWLSFilter 能力（SGBM/BM 视差图 WLS 滤波 + 左右一致性置信度），基于 OpenCV 4.11 静态链接原生库，win-x64。
+2026-12-14T12:03:58.617Z,xw.OpenCvSharp4.DisparityWLS413,4.13.0,OpenCvSharp4.DisparityWLS contributors,为 OpenCvSharp4 4.13 补上 cv::ximgproc::createDisparityWLSFilter 能力（SGBM/BM 视差图 WLS 滤波 + 左右一致性置信度），基于 OpenCV 4.13.0 静态链接原生库，win-x64。不依赖 opencv_world / CUDA / OpenVINO。
+2026-12-14T12:04:48.28Z,xw.OpenCvSharp4.ScanSegment,4.11.0,OpenCvSharp4.ScanSegment contributors,为 OpenCvSharp4 补上 cv::ximgproc::ScanSegment 快速超像素分割能力，基于 OpenCV 4.11 静态链接原生库，win-x64。
+2026-12-14T12:05:07.7Z,xw.OpenCvSharp4.ScanSegment413,4.13.0,OpenCvSharp4.ScanSegment contributors,为 OpenCvSharp4 补上 cv::ximgproc::ScanSegment 快速超像素分割能力，基于 OpenCV 4.13 静态链接原生库，win-x64。
+2026-12-14T12:05:55.333Z,xw.OpenCvSharp4.EdgeAwareInterpolator,4.11.0,OpenCvSharp4.EdgeAwareInterpolator contributors,为 OpenCvSharp4 补上 cv::ximgproc::EdgeAwareInterpolator 稀疏匹配→稠密场插值能力，基于 OpenCV 4.11 静态链接原生库，win-x64。
+2026-12-14T12:06:16.257Z,xw.OpenCvSharp4.EdgeAwareInterpolator413,4.13.0,OpenCvSharp4.EdgeAwareInterpolator contributors,为 OpenCvSharp4 补上 cv::ximgproc::EdgeAwareInterpolator 稀疏匹配→稠密场插值能力，基于 OpenCV 4.13 静态链接原生库，win-x64。
+2026-12-14T12:07:14.987Z,xw.OpenCvSharp4.BEBLID,4.11.0,OpenCvSharp4.BEBLID contributors,为 OpenCvSharp4 补上 cv::xfeatures2d::BEBLID 高效二值描述子能力，基于 OpenCV 4.11 静态链接原生库，win-x64。
+2026-12-14T12:07:34.303Z,xw.OpenCvSharp4.BEBLID413,4.13.0,OpenCvSharp4.BEBLID contributors,为 OpenCvSharp4 补上 cv::xfeatures2d::BEBLID 高效二值描述子能力，基于 OpenCV 4.13 静态链接原生库，win-x64。
+2026-12-14T12:07:52.143Z,OSKSoft.OSKPugPdf.Legacy,0.9.0,Samuele Gaggioli (from the work of Pelle Branden),"Modernization of legacy WkHtmlToPdf .net core wrapper, only compatible with Windows. Contains bugfixes and the last available executable, high performance but doesn't work with modern HTML documents and the executable could contain security holes. Fork of the original PugPdf by Pelle Branden (https…"
+2026-12-14T12:08:10.073Z,xw.OpenCvSharp4.QuasiDenseStereo,4.11.0,OpenCvSharp4.QuasiDenseStereo contributors,为 OpenCvSharp4 补上 cv::stereo::QuasiDenseStereo 准稠密立体匹配能力，基于 OpenCV 4.11 静态链接原生库，win-x64。
+2026-12-14T12:08:52.67Z,xw.OpenCvSharp4.QuasiDenseStereo413,4.13.0,OpenCvSharp4.QuasiDenseStereo contributors,为 OpenCvSharp4 补上 cv::stereo::QuasiDenseStereo 准稠密立体匹配能力，基于 OpenCV 4.13 静态链接原生库，win-x64。
+2026-12-14T12:11:58.237Z,PANiXiDA.Core.ArchitectureTests.EntityFrameworkCore,1.0.4,PANiXiDA,Runtime architecture tests for Entity Framework Core persistence conventions in .NET applications.

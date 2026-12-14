@@ -12,32 +12,37 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 11:21 UTC
+## Latest list — 2026-12-14 12:21 UTC
 
-New packages created between 2026-12-14 10:20 UTC and 2026-12-14 11:21 UTC.
+New packages created between 2026-12-14 11:21 UTC and 2026-12-14 12:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-14T11-21-25-61727Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-14T12-21-15-835313Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-14 10:35:44 | [Re.Module.Testing](https://www.nuget.org/packages/Re.Module.Testing) | 0.1.0-pre | Hoxiee | Test host for Rook game modules: a real host and command runner over in-memory… |
-| 2026-12-14 10:35:46 | [Re.Module.Analyzers](https://www.nuget.org/packages/Re.Module.Analyzers) | 0.1.0-pre | Hoxiee | Compile-time Roslyn analyzers and MSBuild reference checks for Rook modules. Op… |
-| 2026-12-14 10:36:37 | [Clover.Bindery](https://www.nuget.org/packages/Clover.Bindery) | 0.3.0 | Bindery contributors | Contract-first C# bindings for Swift and Kotlin, including the build integratio… |
-| 2026-12-14 10:46:33 | [CampaignCanvas.uSync](https://www.nuget.org/packages/CampaignCanvas.uSync) | 1.3.10 | CampaignCanvas | uSync add-on for CampaignCanvas. Export and import forms, email templates and n… |
-| 2026-12-14 11:01:39 | [StoneToolkit.Common](https://www.nuget.org/packages/StoneToolkit.Common) | 1.0.0 | stone6409 | General-purpose base library for .NET: Serilog based logging, binary helpers, c… |
-| 2026-12-14 11:01:40 | [StoneToolkit.Extension](https://www.nuget.org/packages/StoneToolkit.Extension) | 1.0.0 | stone6409 | Extension methods and Windows utilities (registry, auto start, scheduled task,… |
-| 2026-12-14 11:01:41 | [StoneToolkit.Web](https://www.nuget.org/packages/StoneToolkit.Web) | 1.0.0 | stone6409 | ASP.NET Core web infrastructure: JWT and API key authentication, HttpClient wra… |
-| 2026-12-14 11:01:41 | [StoneToolkit.WpfControl](https://www.nuget.org/packages/StoneToolkit.WpfControl) | 1.0.0 | stone6409 | WPF custom controls: PropertyGrid, ColorPicker, SplitLayout, Markdown editor an… |
-| 2026-12-14 11:01:42 | [StoneToolkit.WpfShape](https://www.nuget.org/packages/StoneToolkit.WpfShape) | 1.0.0 | stone6409 | WPF shape drawing primitives: arc, ruler, text and custom shapes. |
-| 2026-12-14 11:01:43 | [StoneToolkit.OpenAi](https://www.nuget.org/packages/StoneToolkit.OpenAi) | 1.0.0 | stone6409 | Lightweight OpenAI client wrapper built on Newtonsoft.Json. |
-| 2026-12-14 11:01:43 | [StoneToolkit.WpfCommon](https://www.nuget.org/packages/StoneToolkit.WpfCommon) | 1.0.0 | stone6409 | Common WPF infrastructure: MVVM base types, dialogs, theming and WPF helper ext… |
-| 2026-12-14 11:01:44 | [StoneToolkit.WpfCustomControl](https://www.nuget.org/packages/StoneToolkit.WpfCustomControl) | 1.0.0 | stone6409 | Templated WPF custom controls with theme support. |
-| 2026-12-14 11:01:45 | [StoneToolkit.WpfUserControl](https://www.nuget.org/packages/StoneToolkit.WpfUserControl) | 1.0.0 | stone6409 | Reusable WPF user controls, including the About dialog. |
-| 2026-12-14 11:05:29 | [Mangle.Datalog.Toml](https://www.nuget.org/packages/Mangle.Datalog.Toml) | 1.0.0 | Eugene Bolshakov | TOML interoperability for Mangle.Datalog: convert TOML tables, arrays, and scal… |
-| 2026-12-14 11:05:29 | [Mangle.Datalog](https://www.nuget.org/packages/Mangle.Datalog) | 1.0.0 | Eugene Bolshakov | Mangle Datalog for .NET: a deductive database and logic programming library wit… |
-| 2026-12-14 11:05:30 | [Mangle.Datalog.Protobuf](https://www.nuget.org/packages/Mangle.Datalog.Protobuf) | 1.0.0 | Eugene Bolshakov | Protocol buffer interoperability for Mangle.Datalog: convert Google.Protobuf me… |
-| 2026-12-14 11:10:17 | [Iyu.DataQuery](https://www.nuget.org/packages/Iyu.DataQuery) | 0.1.0 | iyulab | Questions about an application's data answered from what the caller may see: a… |
-| 2026-12-14 11:10:21 | [Iyu.DataQuery.PostgreSql](https://www.nuget.org/packages/Iyu.DataQuery.PostgreSql) | 0.1.0 | iyulab | The PostgreSQL executor for Iyu.DataQuery: a statement a model wrote runs on a… |
+| 2026-12-14 11:23:42 | [Umbraco.Community.TipTapExtensions.RteLanguageSwitch](https://www.nuget.org/packages/Umbraco.Community.TipTapExtensions.RteLanguageSwitch) | 1.0.0 | Johan Reitsma | Tiptap toolbar button to set the lang attribute on selected text in the Umbraco… |
+| 2026-12-14 11:23:42 | [Umbraco.Community.TipTapExtensions.AccessibleTable](https://www.nuget.org/packages/Umbraco.Community.TipTapExtensions.AccessibleTable) | 1.0.0 | Johan Reitsma | Tiptap table header and footer rows for the Umbraco rich text editor, rendered… |
+| 2026-12-14 11:38:06 | [Fitko.FitConnect.EUDIWallet.DYou](https://www.nuget.org/packages/Fitko.FitConnect.EUDIWallet.DYou) | 0.1.0 | Fitko | Integration of the German EUDI-Wallet d-you |
+| 2026-12-14 11:43:22 | [JobOrbit.Abstractions](https://www.nuget.org/packages/JobOrbit.Abstractions) | 1.1.0 | JobOrbit Contributors | JobOrbit job handler interfaces, scheduling contracts, triggers and execution m… |
+| 2026-12-14 11:43:44 | [JobOrbit.Core](https://www.nuget.org/packages/JobOrbit.Core) | 1.1.0 | JobOrbit Contributors | JobOrbit event-driven job scheduler for .NET 10. Schedule background jobs with… |
+| 2026-12-14 11:43:53 | [JobOrbit.Persistence.MySql](https://www.nuget.org/packages/JobOrbit.Persistence.MySql) | 1.1.0 | JobOrbit Contributors | MySQL persistence, schema migrations and configuration binding for the JobOrbit… |
+| 2026-12-14 11:44:02 | [JobOrbit.AdminApi](https://www.nuget.org/packages/JobOrbit.AdminApi) | 1.1.0 | JobOrbit Contributors | ASP.NET Core management endpoints for JobOrbit jobs, triggers, workflows and ex… |
+| 2026-12-14 11:44:13 | [JobOrbit.Dashboard](https://www.nuget.org/packages/JobOrbit.Dashboard) | 1.1.0 | JobOrbit Contributors | Embeddable ASP.NET Core dashboard for JobOrbit (Vue 3 + HYS UI). |
+| 2026-12-14 11:47:10 | [Lobasoft.RemoteExecution.Abstractions](https://www.nuget.org/packages/Lobasoft.RemoteExecution.Abstractions) | 2.0.0 | Lobasoft | Abstractions for running commands on remote servers in Lobasoft ERP system. |
+| 2026-12-14 11:54:31 | [VpBridge](https://www.nuget.org/packages/VpBridge) | 1.0.1 | mino-ri | VST3 interface bridge for .NET |
+| 2026-12-14 11:54:32 | [VpBridge.ModelGenerator](https://www.nuget.org/packages/VpBridge.ModelGenerator) | 1.0.1 | mino-ri | Model source generator for VpBridge |
+| 2026-12-14 12:03:13 | [xw.OpenCvSharp4.DisparityWLS](https://www.nuget.org/packages/xw.OpenCvSharp4.DisparityWLS) | 4.11.0 | OpenCvSharp4.DisparityWLS con… | 为 OpenCvSharp4 补上 cv::ximgproc::createDisparityWLSFilter 能力（SGBM/BM 视差图 WLS 滤波… |
+| 2026-12-14 12:03:58 | [xw.OpenCvSharp4.DisparityWLS413](https://www.nuget.org/packages/xw.OpenCvSharp4.DisparityWLS413) | 4.13.0 | OpenCvSharp4.DisparityWLS con… | 为 OpenCvSharp4 4.13 补上 cv::ximgproc::createDisparityWLSFilter 能力（SGBM/BM 视差图 WL… |
+| 2026-12-14 12:04:48 | [xw.OpenCvSharp4.ScanSegment](https://www.nuget.org/packages/xw.OpenCvSharp4.ScanSegment) | 4.11.0 | OpenCvSharp4.ScanSegment cont… | 为 OpenCvSharp4 补上 cv::ximgproc::ScanSegment 快速超像素分割能力，基于 OpenCV 4.11 静态链接原生库，wi… |
+| 2026-12-14 12:05:07 | [xw.OpenCvSharp4.ScanSegment413](https://www.nuget.org/packages/xw.OpenCvSharp4.ScanSegment413) | 4.13.0 | OpenCvSharp4.ScanSegment cont… | 为 OpenCvSharp4 补上 cv::ximgproc::ScanSegment 快速超像素分割能力，基于 OpenCV 4.13 静态链接原生库，wi… |
+| 2026-12-14 12:05:55 | [xw.OpenCvSharp4.EdgeAwareInterpolator](https://www.nuget.org/packages/xw.OpenCvSharp4.EdgeAwareInterpolator) | 4.11.0 | OpenCvSharp4.EdgeAwareInterpo… | 为 OpenCvSharp4 补上 cv::ximgproc::EdgeAwareInterpolator 稀疏匹配→稠密场插值能力，基于 OpenCV 4.… |
+| 2026-12-14 12:06:16 | [xw.OpenCvSharp4.EdgeAwareInterpolator413](https://www.nuget.org/packages/xw.OpenCvSharp4.EdgeAwareInterpolator413) | 4.13.0 | OpenCvSharp4.EdgeAwareInterpo… | 为 OpenCvSharp4 补上 cv::ximgproc::EdgeAwareInterpolator 稀疏匹配→稠密场插值能力，基于 OpenCV 4.… |
+| 2026-12-14 12:07:14 | [xw.OpenCvSharp4.BEBLID](https://www.nuget.org/packages/xw.OpenCvSharp4.BEBLID) | 4.11.0 | OpenCvSharp4.BEBLID contribut… | 为 OpenCvSharp4 补上 cv::xfeatures2d::BEBLID 高效二值描述子能力，基于 OpenCV 4.11 静态链接原生库，win-… |
+| 2026-12-14 12:07:34 | [xw.OpenCvSharp4.BEBLID413](https://www.nuget.org/packages/xw.OpenCvSharp4.BEBLID413) | 4.13.0 | OpenCvSharp4.BEBLID contribut… | 为 OpenCvSharp4 补上 cv::xfeatures2d::BEBLID 高效二值描述子能力，基于 OpenCV 4.13 静态链接原生库，win-… |
+| 2026-12-14 12:07:52 | [OSKSoft.OSKPugPdf.Legacy](https://www.nuget.org/packages/OSKSoft.OSKPugPdf.Legacy) | 0.9.0 | Samuele Gaggioli (from the wo… | Modernization of legacy WkHtmlToPdf .net core wrapper, only compatible with Win… |
+| 2026-12-14 12:08:10 | [xw.OpenCvSharp4.QuasiDenseStereo](https://www.nuget.org/packages/xw.OpenCvSharp4.QuasiDenseStereo) | 4.11.0 | OpenCvSharp4.QuasiDenseStereo… | 为 OpenCvSharp4 补上 cv::stereo::QuasiDenseStereo 准稠密立体匹配能力，基于 OpenCV 4.11 静态链接原生库… |
+| 2026-12-14 12:08:52 | [xw.OpenCvSharp4.QuasiDenseStereo413](https://www.nuget.org/packages/xw.OpenCvSharp4.QuasiDenseStereo413) | 4.13.0 | OpenCvSharp4.QuasiDenseStereo… | 为 OpenCvSharp4 补上 cv::stereo::QuasiDenseStereo 准稠密立体匹配能力，基于 OpenCV 4.13 静态链接原生库… |
+| 2026-12-14 12:11:58 | [PANiXiDA.Core.ArchitectureTests.EntityFrameworkCore](https://www.nuget.org/packages/PANiXiDA.Core.ArchitectureTests.EntityFrameworkCore) | 1.0.4 | PANiXiDA | Runtime architecture tests for Entity Framework Core persistence conventions in… |
 
 ## Data source
 
