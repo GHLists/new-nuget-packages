@@ -12,18 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 20:22 UTC
+## Latest list — 2026-12-14 21:22 UTC
 
-New packages created between 2026-12-14 19:21 UTC and 2026-12-14 20:22 UTC.
+New packages created between 2026-12-14 20:22 UTC and 2026-12-14 21:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-14T20-22-09-306716Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-14T21-22-27-16067Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-14 19:33:16 | [MinRef](https://www.nuget.org/packages/MinRef) | 0.1.0 | Tosox | Generate minimal, compilable reference assemblies for exactly the API surface y… |
-| 2026-12-14 19:35:18 | [Bit.Bmail](https://www.nuget.org/packages/Bit.Bmail) | 11.2.0-pre-01 | bit platform | Checks an email address before an app takes it for an account: whether it belon… |
-| 2026-12-14 19:54:15 | [Respect.CommandLine.Abstractions](https://www.nuget.org/packages/Respect.CommandLine.Abstractions) | 0.1.0 | Respect | Serializable command model and contracts for Respect.CommandLine applications a… |
-| 2026-12-14 19:54:16 | [Respect.CommandLine](https://www.nuget.org/packages/Respect.CommandLine) | 0.1.0 | Respect | Declarative .NET CLI framework with POSIX/GNU parsing, typed binding, help, com… |
+| 2026-12-14 20:23:33 | [EgonsoftHU.Extensions.DependencyInjection.Autofac.Serilog](https://www.nuget.org/packages/EgonsoftHU.Extensions.DependencyInjection.Autofac.Serilog) | 11.9.0 | Gabor Csizmadia | A dependency module (derived from Autofac.Module) that enables injecting a cont… |
+| 2026-12-14 20:28:40 | [JasperFx.DynamicLinq](https://www.nuget.org/packages/JasperFx.DynamicLinq) | 3.25.0 | Jeremy D. Miller,Jaedyn Tonee | The Dynamic LINQ engine for the Critter Stack, built on System.Linq.Dynamic.Cor… |
+| 2026-12-14 20:36:31 | [SpryCad.Templates](https://www.nuget.org/packages/SpryCad.Templates) | 0.1.0 | SpryCAD | Project templates for SpryCAD add-ins. dotnet new spryaddin makes an add-in tha… |
+| 2026-12-14 20:39:30 | [Coflnet.Mailer.Client](https://www.nuget.org/packages/Coflnet.Mailer.Client) | 0.1.0 | Coflnet | Client for sending and tracking transactional email with Coflnet Mailer |
+| 2026-12-14 20:50:40 | [DotCharm.Lipgloss](https://www.nuget.org/packages/DotCharm.Lipgloss) | 1.0.0 | Applied Inference Lab | A .NET 11 feature-for-feature port of Charmbracelet's Lipgloss v2: declarative… |
+| 2026-12-14 21:05:48 | [Onisha](https://www.nuget.org/packages/Onisha) | 0.1.0 | Sebastien Ros | High-performance Oniguruma 6.9.10 regular expression engine for .NET (netstanda… |
 
 ## Data source
 
