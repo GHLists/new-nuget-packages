@@ -1,0 +1,5 @@
+created_at,package,version,authors,description
+2026-12-14T22:50:49.953Z,ManagedCompressions.Xz,0.5.0,Evariops,"The XZ format (.xz, LZMA2) in fully managed C#: liblzma 5.8.4's bytes and verdicts, no native code, no P/Invoke."
+2026-12-14T22:50:50.74Z,ManagedCompressions.Zlib,0.5.0,Evariops,"DEFLATE (RFC 1951), zlib (RFC 1950) and gzip (RFC 1952) in fully managed C#: zlib-ng's verdicts, no native code, no P/Invoke."
+2026-12-14T22:54:08.683Z,Boring,0.1.0,MDA2AV,"A boring epoll TCP engine for .NET. A few reactor threads only wait and accept, and every connection is served on the .NET thread pool, so a handler that blocks or computes holds only its own thread. Pooled receive buffers, System.IO.Pipelines adapters, read and send timeouts, and TLS on a bundled…"
+2026-12-14T23:06:26.27Z,Nikita.Lab5Demo.20261215,1.0.0,PolyakovNikita,Учебная библиотека для демонстрации public и internal.

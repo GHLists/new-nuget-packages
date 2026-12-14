@@ -12,22 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 22:21 UTC
+## Latest list — 2026-12-14 23:21 UTC
 
-New packages created between 2026-12-14 21:22 UTC and 2026-12-14 22:21 UTC.
+New packages created between 2026-12-14 22:21 UTC and 2026-12-14 23:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-14T22-21-00-757768Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-14T23-21-20-27054Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-14 21:38:03 | [SI.Rosetta.Policies.HostBuilder](https://www.nuget.org/packages/SI.Rosetta.Policies.HostBuilder) | 1.41.0 | SI.Rosetta.Policies.HostBuild… | Package Description |
-| 2026-12-14 21:38:06 | [SI.Rosetta.Policies.KurrentDB](https://www.nuget.org/packages/SI.Rosetta.Policies.KurrentDB) | 1.41.0 | SI.Rosetta.Policies.KurrentDB | Package Description |
-| 2026-12-14 21:38:10 | [SI.Rosetta.Policies.TestKit](https://www.nuget.org/packages/SI.Rosetta.Policies.TestKit) | 1.41.0 | SI.Informational.Systems | Test Kit for SI.Rosetta Policies |
-| 2026-12-14 21:38:15 | [SI.Rosetta.Policies](https://www.nuget.org/packages/SI.Rosetta.Policies) | 1.41.0 | SI.Rosetta.Policies | Package Description |
-| 2026-12-14 21:55:57 | [ManagedCode.FreeHand](https://www.nuget.org/packages/ManagedCode.FreeHand) | 0.0.1 | ManagedCode | Run-scoped context, usage, recovery and tool discovery for Microsoft.Extensions… |
-| 2026-12-14 21:55:57 | [ManagedCode.FreeHand.Providers](https://www.nuget.org/packages/ManagedCode.FreeHand.Providers) | 0.0.1 | ManagedCode | Native OpenAI and Anthropic prompt caching and request error handling for FreeH… |
-| 2026-12-14 21:55:57 | [ManagedCode.FreeHand.AgentFramework](https://www.nuget.org/packages/ManagedCode.FreeHand.AgentFramework) | 0.0.1 | ManagedCode | Planning, bounded todo loops and OpenTelemetry for Microsoft Agent Framework. |
-| 2026-12-14 22:01:09 | [Cirreum.Runtime.Console](https://www.nuget.org/packages/Cirreum.Runtime.Console) | 1.0.0 | Cirreum Contributors | The Cirreum Runtime for console applications: headless programs such as job hos… |
+| 2026-12-14 22:50:49 | [ManagedCompressions.Xz](https://www.nuget.org/packages/ManagedCompressions.Xz) | 0.5.0 | Evariops | The XZ format (.xz, LZMA2) in fully managed C#: liblzma 5.8.4's bytes and verdi… |
+| 2026-12-14 22:50:50 | [ManagedCompressions.Zlib](https://www.nuget.org/packages/ManagedCompressions.Zlib) | 0.5.0 | Evariops | DEFLATE (RFC 1951), zlib (RFC 1950) and gzip (RFC 1952) in fully managed C#: zl… |
+| 2026-12-14 22:54:08 | [Boring](https://www.nuget.org/packages/Boring) | 0.1.0 | MDA2AV | A boring epoll TCP engine for .NET. A few reactor threads only wait and accept,… |
+| 2026-12-14 23:06:26 | [Nikita.Lab5Demo.20261215](https://www.nuget.org/packages/Nikita.Lab5Demo.20261215) | 1.0.0 | PolyakovNikita | Учебная библиотека для демонстрации public и internal. |
 
 ## Data source
 
