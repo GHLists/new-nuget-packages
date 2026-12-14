@@ -12,27 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 08:21 UTC
+## Latest list — 2026-12-14 09:20 UTC
 
-New packages created between 2026-12-14 07:18 UTC and 2026-12-14 08:21 UTC.
+New packages created between 2026-12-14 08:21 UTC and 2026-12-14 09:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-14T08-21-23-061118Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-14T09-20-09-613866Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-14 07:24:38 | [Audacity01.DevKit](https://www.nuget.org/packages/Audacity01.DevKit) | 1.1.0 | Vaibhav Joshi | One command-line tool for everyday developer chores: format and validate JSON,… |
-| 2026-12-14 07:30:33 | [Superboyiii.NeoExpress.Express](https://www.nuget.org/packages/Superboyiii.NeoExpress.Express) | 3.11.3 | The Neo Project | neo-express is a Neo developer blockchain tool |
-| 2026-12-14 07:30:37 | [Superboyiii.NeoExpress.Trace](https://www.nuget.org/packages/Superboyiii.NeoExpress.Trace) | 3.11.3 | The Neo Project | neotrace generates debug trace files for existing blocks and/or transactions |
-| 2026-12-14 07:30:41 | [Superboyiii.NeoExpress.Debug](https://www.nuget.org/packages/Superboyiii.NeoExpress.Debug) | 3.11.3 | The Neo Project | Source-level (Debug Adapter Protocol) debugger for Neo N3 smart contracts |
-| 2026-12-14 07:30:43 | [Superboyiii.NeoExpress.BlockchainToolkit](https://www.nuget.org/packages/Superboyiii.NeoExpress.BlockchainToolkit) | 3.11.3 | The Neo Project | Package Description |
-| 2026-12-14 07:30:44 | [Superboyiii.NeoExpress.Assertions](https://www.nuget.org/packages/Superboyiii.NeoExpress.Assertions) | 3.11.3 | The Neo Project | Package Description |
-| 2026-12-14 07:30:46 | [Superboyiii.NeoExpress.BuildTasks](https://www.nuget.org/packages/Superboyiii.NeoExpress.BuildTasks) | 3.11.3 | The Neo Project | Package Description |
-| 2026-12-14 07:30:47 | [Superboyiii.NeoExpress.Collector](https://www.nuget.org/packages/Superboyiii.NeoExpress.Collector) | 3.11.3 | The Neo Project | Package Description |
-| 2026-12-14 07:30:50 | [Superboyiii.NeoExpress.Test.Runner](https://www.nuget.org/packages/Superboyiii.NeoExpress.Test.Runner) | 3.11.3 | The Neo Project | neo-test-runner is a utility for executing contract unit tests in an emulated N… |
-| 2026-12-14 07:30:53 | [Superboyiii.NeoExpress.Test.Harness](https://www.nuget.org/packages/Superboyiii.NeoExpress.Test.Harness) | 3.11.3 | The Neo Project | Package Description |
-| 2026-12-14 07:30:56 | [Superboyiii.NeoExpress.WorkNet](https://www.nuget.org/packages/Superboyiii.NeoExpress.WorkNet) | 3.11.3 | The Neo Project | Package Description |
-| 2026-12-14 07:32:22 | [Shorthand.UmbracoAnalytics](https://www.nuget.org/packages/Shorthand.UmbracoAnalytics) | 19.0.0 | Karl-Johan Sjögren | Cookieless, privacy friendly analytics for Umbraco. Collects visitors, page vie… |
-| 2026-12-14 07:34:14 | [Synker.MudMotion](https://www.nuget.org/packages/Synker.MudMotion) | 1.0.1 | Fazzani | Animated Razor components and CSS effects for MudBlazor. Add button feedback, l… |
+| 2026-12-14 08:35:56 | [Sevencat.SharpBoot.Host](https://www.nuget.org/packages/Sevencat.SharpBoot.Host) | 0.2.0 | sevencat | SharpBoot 的宿主集成包：Generic Host / ASP.NET Core 的 IServiceProviderFactory 桥接，以及 Mi… |
+| 2026-12-14 08:38:26 | [Hawkynt.NativeForms.Designer](https://www.nuget.org/packages/Hawkynt.NativeForms.Designer) | 1.0.0.24 | Hawkynt | The NativeForms Designer: a standalone, cross-platform visual designer for Nati… |
+| 2026-12-14 08:38:27 | [Hawkynt.NativeForms.Flags](https://www.nuget.org/packages/Hawkynt.NativeForms.Flags) | 1.0.0.1 | Hawkynt | Country and region flags for NativeForms as pre-rendered PNG images at 16, 24 a… |
+| 2026-12-14 08:38:29 | [Hawkynt.NativeForms.Templates](https://www.nuget.org/packages/Hawkynt.NativeForms.Templates) | 1.0.0.3 | Hawkynt | dotnet new templates for NativeForms: nativeforms-form creates MyForm.cs and My… |
+| 2026-12-14 08:41:14 | [GoesSoftware.VsCli](https://www.nuget.org/packages/GoesSoftware.VsCli) | 2.8.4 | vitoxie | Quaff / GoBridge 空间资产管理 CLI 工具（Agents / Skills / MCP / Space Tools / Space Serv… |
+| 2026-12-14 08:43:59 | [Robbiblubber.Data](https://www.nuget.org/packages/Robbiblubber.Data) | 3.1.0 | Alexander Lang | The library provides support extensions for ADO.NET. |
+| 2026-12-14 08:45:03 | [LegoBluetooth.Common](https://www.nuget.org/packages/LegoBluetooth.Common) | 1.0.0 | Laurent Ellerbach | LEGO Bluetooth Low Energy protocol messages, devices, and hub implementations f… |
+| 2026-12-14 09:05:02 | [UE.Toolkit.DenshattackProtoTypes](https://www.nuget.org/packages/UE.Toolkit.DenshattackProtoTypes) | 1.0.2 | Rirurin | UE Toolkit generated classes and structs for Denshattack! (UE 5.6) |
+| 2026-12-14 09:05:03 | [UE.Toolkit.IOStoreTest51Types](https://www.nuget.org/packages/UE.Toolkit.IOStoreTest51Types) | 1.0.2 | Rirurin | UE Toolkit generated classes and structs for Third Person Sample (UE 5.1) |
+| 2026-12-14 09:05:05 | [UE.Toolkit.IrisTypes](https://www.nuget.org/packages/UE.Toolkit.IrisTypes) | 1.0.2 | Rirurin | UE Toolkit generated classes and structs for Life is Strange: Reunion (UE 5.5) |
 
 ## Data source
 

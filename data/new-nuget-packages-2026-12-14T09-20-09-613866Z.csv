@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2026-12-14T08:35:56.883Z,Sevencat.SharpBoot.Host,0.2.0,sevencat,SharpBoot 的宿主集成包：Generic Host / ASP.NET Core 的 IServiceProviderFactory 桥接，以及 Microsoft.Extensions.Configuration 适配层（appsettings.json、环境变量、命令行、内嵌资源）。Web 与需要读配置文件的控制台引本包。
+2026-12-14T08:38:26.06Z,Hawkynt.NativeForms.Designer,1.0.0.24,Hawkynt,"The NativeForms Designer: a standalone, cross-platform visual designer for NativeForms forms and user controls, reading and writing MyForm.Designer.cs. Launch it from Visual Studio, VS Code or Rider."
+2026-12-14T08:38:27.74Z,Hawkynt.NativeForms.Flags,1.0.0.1,Hawkynt,"Country and region flags for NativeForms as pre-rendered PNG images at 16, 24 and 32 pixels, loaded into an ImageList keyed by region code, for the CulturePicker and any other control that shows flags. Rendered from flag-icons (MIT)."
+2026-12-14T08:38:29.307Z,Hawkynt.NativeForms.Templates,1.0.0.3,Hawkynt,"dotnet new templates for NativeForms: nativeforms-form creates MyForm.cs and MyForm.Designer.cs for a form or a generic form, ready for the NativeForms Designer."
+2026-12-14T08:41:14.643Z,GoesSoftware.VsCli,2.8.4,vitoxie,Quaff / GoBridge 空间资产管理 CLI 工具（Agents / Skills / MCP / Space Tools / Space Services）
+2026-12-14T08:43:59.027Z,Robbiblubber.Data,3.1.0,Alexander Lang,The library provides support extensions for ADO.NET.
+2026-12-14T08:45:03.893Z,LegoBluetooth.Common,1.0.0,Laurent Ellerbach,"LEGO Bluetooth Low Energy protocol messages, devices, and hub implementations for .NET."
+2026-12-14T09:05:02.157Z,UE.Toolkit.DenshattackProtoTypes,1.0.2,Rirurin,UE Toolkit generated classes and structs for Denshattack! (UE 5.6)
+2026-12-14T09:05:03.75Z,UE.Toolkit.IOStoreTest51Types,1.0.2,Rirurin,UE Toolkit generated classes and structs for Third Person Sample (UE 5.1)
+2026-12-14T09:05:05.373Z,UE.Toolkit.IrisTypes,1.0.2,Rirurin,UE Toolkit generated classes and structs for Life is Strange: Reunion (UE 5.5)
