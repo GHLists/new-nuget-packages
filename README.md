@@ -12,18 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 01:22 UTC
+## Latest list — 2026-12-14 02:19 UTC
 
-New packages created between 2026-12-14 00:21 UTC and 2026-12-14 01:22 UTC.
+New packages created between 2026-12-14 01:22 UTC and 2026-12-14 02:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-14T01-22-06-99222Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-14T02-19-04-823969Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-14 00:28:22 | [OssBrewers.Prism.Flowline.Cache.Redis](https://www.nuget.org/packages/OssBrewers.Prism.Flowline.Cache.Redis) | 1.1.1 | OSS Brewers | Redis adapter for Prism.Flowline: the general cache, the Redis Streams event bu… |
-| 2026-12-14 00:28:59 | [OssBrewers.Prism.Flowline.Stores.SqlServer](https://www.nuget.org/packages/OssBrewers.Prism.Flowline.Stores.SqlServer) | 1.1.1 | OSS Brewers | SQL Server implementations of the Prism.Flowline store contracts over EF Core:… |
-| 2026-12-14 00:29:49 | [OssBrewers.Prism.Flowline.Messaging.RabbitMQ](https://www.nuget.org/packages/OssBrewers.Prism.Flowline.Messaging.RabbitMQ) | 1.1.1 | OSS Brewers | RabbitMQ adapter for Prism.Flowline: a topic-exchange workflow event broker for… |
-| 2026-12-14 01:01:41 | [HelixForge.Testing](https://www.nuget.org/packages/HelixForge.Testing) | 0.10.0 | TekLot,HelixForge.Testing | Reusable in-memory transport, device, runtime, and instrument fakes for testing… |
+| 2026-12-14 01:48:33 | [QClr.Qnx](https://www.nuget.org/packages/QClr.Qnx) | 0.2.1-preview | Allister Beharry | QNX for C# on QCLR's Mono runtime: message passing (channels, connections, mess… |
+| 2026-12-14 01:49:31 | [ManagedWasapi](https://www.nuget.org/packages/ManagedWasapi) | 1.0.0 | Tiglate Pileser III | Stereo PCM rendering and playback controls for Windows WASAPI shared mode. |
+| 2026-12-14 01:49:43 | [CsvKit](https://www.nuget.org/packages/CsvKit) | 1.0.0 | Tateeda | A SIMD accelerated, allocation free CSV reader and RFC 4180 writer for .NET. |
+| 2026-12-14 01:49:47 | [CsvKit.Linq](https://www.nuget.org/packages/CsvKit.Linq) | 1.0.0 | Tateeda | A LINQ provider for CsvKit: queries that read only the columns and rows they us… |
+| 2026-12-14 02:00:04 | [AITooling](https://www.nuget.org/packages/AITooling) | 0.1.0 | AITooling | Lets AI models call your ASP.NET Core actions and tool classes: publishes their… |
+| 2026-12-14 02:04:47 | [QClr.Usb](https://www.nuget.org/packages/QClr.Usb) | 0.2.1-preview | Allister Beharry | USB devices from C# Tier 0 programs (netrt1.0) on QNX 8, through QNX's libusbdi… |
 
 ## Data source
 

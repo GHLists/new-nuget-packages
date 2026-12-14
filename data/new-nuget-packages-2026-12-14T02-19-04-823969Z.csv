@@ -1,0 +1,7 @@
+created_at,package,version,authors,description
+2026-12-14T01:48:33.223Z,QClr.Qnx,0.2.1-preview,Allister Beharry,"QNX for C# on QCLR's Mono runtime: message passing (channels, connections, messages and pulses), I2C and GPIO, and real-time diagnostics (scheduling, thread states, IPC counters)."
+2026-12-14T01:49:31.647Z,ManagedWasapi,1.0.0,Tiglate Pileser III,Stereo PCM rendering and playback controls for Windows WASAPI shared mode.
+2026-12-14T01:49:43.133Z,CsvKit,1.0.0,Tateeda,"A SIMD accelerated, allocation free CSV reader and RFC 4180 writer for .NET."
+2026-12-14T01:49:47.087Z,CsvKit.Linq,1.0.0,Tateeda,"A LINQ provider for CsvKit: queries that read only the columns and rows they use, join with other LINQ providers, and write their results as CSV."
+2026-12-14T02:00:04.567Z,AITooling,0.1.0,AITooling,"Lets AI models call your ASP.NET Core actions and tool classes: publishes their definitions each time the app starts, and runs a chat with OpenAI, Claude or Gemini that calls them."
+2026-12-14T02:04:47.72Z,QClr.Usb,0.2.1-preview,Allister Beharry,"USB devices from C# Tier 0 programs (netrt1.0) on QNX 8, through QNX's libusbdi with no QNX camera stack: QClr.Usb.Video streams UVC webcams into the program's own storage, with no allocation. Needs QClr.Sdk of the same version and the QNX SDP."
