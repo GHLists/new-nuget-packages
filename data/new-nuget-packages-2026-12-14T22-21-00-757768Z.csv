@@ -1,0 +1,9 @@
+created_at,package,version,authors,description
+2026-12-14T21:38:03.33Z,SI.Rosetta.Policies.HostBuilder,1.41.0,SI.Rosetta.Policies.HostBuilder,Package Description
+2026-12-14T21:38:06.677Z,SI.Rosetta.Policies.KurrentDB,1.41.0,SI.Rosetta.Policies.KurrentDB,Package Description
+2026-12-14T21:38:10.977Z,SI.Rosetta.Policies.TestKit,1.41.0,SI.Informational.Systems,Test Kit for SI.Rosetta Policies
+2026-12-14T21:38:15.003Z,SI.Rosetta.Policies,1.41.0,SI.Rosetta.Policies,Package Description
+2026-12-14T21:55:57.337Z,ManagedCode.FreeHand,0.0.1,ManagedCode,"Run-scoped context, usage, recovery and tool discovery for Microsoft.Extensions.AI."
+2026-12-14T21:55:57.6Z,ManagedCode.FreeHand.Providers,0.0.1,ManagedCode,Native OpenAI and Anthropic prompt caching and request error handling for FreeHand.
+2026-12-14T21:55:57.917Z,ManagedCode.FreeHand.AgentFramework,0.0.1,ManagedCode,"Planning, bounded todo loops and OpenTelemetry for Microsoft Agent Framework."
+2026-12-14T22:01:09.613Z,Cirreum.Runtime.Console,1.0.0,Cirreum Contributors,"The Cirreum Runtime for console applications: headless programs such as job hosts, daemons and tools."

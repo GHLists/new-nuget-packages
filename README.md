@@ -12,20 +12,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 21:22 UTC
+## Latest list — 2026-12-14 22:21 UTC
 
-New packages created between 2026-12-14 20:22 UTC and 2026-12-14 21:22 UTC.
+New packages created between 2026-12-14 21:22 UTC and 2026-12-14 22:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-14T21-22-27-16067Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-14T22-21-00-757768Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-14 20:23:33 | [EgonsoftHU.Extensions.DependencyInjection.Autofac.Serilog](https://www.nuget.org/packages/EgonsoftHU.Extensions.DependencyInjection.Autofac.Serilog) | 11.9.0 | Gabor Csizmadia | A dependency module (derived from Autofac.Module) that enables injecting a cont… |
-| 2026-12-14 20:28:40 | [JasperFx.DynamicLinq](https://www.nuget.org/packages/JasperFx.DynamicLinq) | 3.25.0 | Jeremy D. Miller,Jaedyn Tonee | The Dynamic LINQ engine for the Critter Stack, built on System.Linq.Dynamic.Cor… |
-| 2026-12-14 20:36:31 | [SpryCad.Templates](https://www.nuget.org/packages/SpryCad.Templates) | 0.1.0 | SpryCAD | Project templates for SpryCAD add-ins. dotnet new spryaddin makes an add-in tha… |
-| 2026-12-14 20:39:30 | [Coflnet.Mailer.Client](https://www.nuget.org/packages/Coflnet.Mailer.Client) | 0.1.0 | Coflnet | Client for sending and tracking transactional email with Coflnet Mailer |
-| 2026-12-14 20:50:40 | [DotCharm.Lipgloss](https://www.nuget.org/packages/DotCharm.Lipgloss) | 1.0.0 | Applied Inference Lab | A .NET 11 feature-for-feature port of Charmbracelet's Lipgloss v2: declarative… |
-| 2026-12-14 21:05:48 | [Onisha](https://www.nuget.org/packages/Onisha) | 0.1.0 | Sebastien Ros | High-performance Oniguruma 6.9.10 regular expression engine for .NET (netstanda… |
+| 2026-12-14 21:38:03 | [SI.Rosetta.Policies.HostBuilder](https://www.nuget.org/packages/SI.Rosetta.Policies.HostBuilder) | 1.41.0 | SI.Rosetta.Policies.HostBuild… | Package Description |
+| 2026-12-14 21:38:06 | [SI.Rosetta.Policies.KurrentDB](https://www.nuget.org/packages/SI.Rosetta.Policies.KurrentDB) | 1.41.0 | SI.Rosetta.Policies.KurrentDB | Package Description |
+| 2026-12-14 21:38:10 | [SI.Rosetta.Policies.TestKit](https://www.nuget.org/packages/SI.Rosetta.Policies.TestKit) | 1.41.0 | SI.Informational.Systems | Test Kit for SI.Rosetta Policies |
+| 2026-12-14 21:38:15 | [SI.Rosetta.Policies](https://www.nuget.org/packages/SI.Rosetta.Policies) | 1.41.0 | SI.Rosetta.Policies | Package Description |
+| 2026-12-14 21:55:57 | [ManagedCode.FreeHand](https://www.nuget.org/packages/ManagedCode.FreeHand) | 0.0.1 | ManagedCode | Run-scoped context, usage, recovery and tool discovery for Microsoft.Extensions… |
+| 2026-12-14 21:55:57 | [ManagedCode.FreeHand.Providers](https://www.nuget.org/packages/ManagedCode.FreeHand.Providers) | 0.0.1 | ManagedCode | Native OpenAI and Anthropic prompt caching and request error handling for FreeH… |
+| 2026-12-14 21:55:57 | [ManagedCode.FreeHand.AgentFramework](https://www.nuget.org/packages/ManagedCode.FreeHand.AgentFramework) | 0.0.1 | ManagedCode | Planning, bounded todo loops and OpenTelemetry for Microsoft Agent Framework. |
+| 2026-12-14 22:01:09 | [Cirreum.Runtime.Console](https://www.nuget.org/packages/Cirreum.Runtime.Console) | 1.0.0 | Cirreum Contributors | The Cirreum Runtime for console applications: headless programs such as job hos… |
 
 ## Data source
 
