@@ -1,0 +1,5 @@
+created_at,package,version,authors,description
+2026-12-14T19:33:16.54Z,MinRef,0.1.0,Tosox,"Generate minimal, compilable reference assemblies for exactly the API surface your project uses from a binary dependency."
+2026-12-14T19:35:18.14Z,Bit.Bmail,11.2.0-pre-01,bit platform,"Checks an email address before an app takes it for an account: whether it belongs to a throwaway email service, on the newest disposable-email-domains list of the day the package was packed, and the canonical form of the inbox it reaches, so a +tag or Gmail's dots make no second account."
+2026-12-14T19:54:15.683Z,Respect.CommandLine.Abstractions,0.1.0,Respect,Serializable command model and contracts for Respect.CommandLine applications and optional plugins. Carries no engine dependency.
+2026-12-14T19:54:16.207Z,Respect.CommandLine,0.1.0,Respect,"Declarative .NET CLI framework with POSIX/GNU parsing, typed binding, help, completion, diagnostics, JSON output, and optional runtime command registration."

@@ -12,24 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 19:21 UTC
+## Latest list — 2026-12-14 20:22 UTC
 
-New packages created between 2026-12-14 18:19 UTC and 2026-12-14 19:21 UTC.
+New packages created between 2026-12-14 19:21 UTC and 2026-12-14 20:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-14T19-21-47-248539Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-14T20-22-09-306716Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-14 18:27:09 | [SBuild.Manifests](https://www.nuget.org/packages/SBuild.Manifests) | 4.0.0 | sabaka-chabaka | Manifest for SabakaBuild. |
-| 2026-12-14 18:27:47 | [NuanceLabs.Net.LiveKit](https://www.nuget.org/packages/NuanceLabs.Net.LiveKit) | 0.1.1-preview | Matt Hurley | LiveKit room connector and transport for NuanceLabs.Net, built on Livekit.Rtc.D… |
-| 2026-12-14 18:52:52 | [Belin.Cli](https://www.nuget.org/packages/Belin.Cli) | 2026.12.0 | CedX | Command line interface for common administrative tasks, such as database manage… |
-| 2026-12-14 19:08:10 | [VikashKumar.XrmToolBox.DataverseActionStudio](https://www.nuget.org/packages/VikashKumar.XrmToolBox.DataverseActionStudio) | 1.2026.12.1 | Vikash Kumar | Dataverse Action Studio runs common Dataverse operations on one record through… |
-| 2026-12-14 19:09:21 | [RA.Utilities.Yarp.UI.Blazor](https://www.nuget.org/packages/RA.Utilities.Yarp.UI.Blazor) | 10.0.0 | Redon Alla | Provides Blazor components for the RA.Utilities YARP (Yet Another Reverse Proxy… |
-| 2026-12-14 19:11:25 | [SilverBullet.Parallelization](https://www.nuget.org/packages/SilverBullet.Parallelization) | 1.0.0 | SilverBullet Team | Parallel job processing for .NET with batch, channel, streaming, priority and p… |
-| 2026-12-14 19:13:48 | [ConcurrencyGuard.EntityFrameworkCore](https://www.nuget.org/packages/ConcurrencyGuard.EntityFrameworkCore) | 1.0.14 | ranouf | EF Core model conventions and atomic optimistic concurrency integration. |
-| 2026-12-14 19:13:49 | [ConcurrencyGuard.AspNetCore](https://www.nuget.org/packages/ConcurrencyGuard.AspNetCore) | 1.0.14 | ranouf | ASP.NET Core ETag and If-Match integration for EF Core. |
-| 2026-12-14 19:13:51 | [ConcurrencyGuard.OpenApi](https://www.nuget.org/packages/ConcurrencyGuard.OpenApi) | 1.0.14 | ranouf | Endpoint-specific OpenAPI metadata for ConcurrencyGuard. |
-| 2026-12-14 19:14:42 | [Autotouch](https://www.nuget.org/packages/Autotouch) | 0.1.0 | Autotouch AI | Official .NET SDK for Autotouch AI — AI-first sales engagement platform. |
+| 2026-12-14 19:33:16 | [MinRef](https://www.nuget.org/packages/MinRef) | 0.1.0 | Tosox | Generate minimal, compilable reference assemblies for exactly the API surface y… |
+| 2026-12-14 19:35:18 | [Bit.Bmail](https://www.nuget.org/packages/Bit.Bmail) | 11.2.0-pre-01 | bit platform | Checks an email address before an app takes it for an account: whether it belon… |
+| 2026-12-14 19:54:15 | [Respect.CommandLine.Abstractions](https://www.nuget.org/packages/Respect.CommandLine.Abstractions) | 0.1.0 | Respect | Serializable command model and contracts for Respect.CommandLine applications a… |
+| 2026-12-14 19:54:16 | [Respect.CommandLine](https://www.nuget.org/packages/Respect.CommandLine) | 0.1.0 | Respect | Declarative .NET CLI framework with POSIX/GNU parsing, typed binding, help, com… |
 
 ## Data source
 
