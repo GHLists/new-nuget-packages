@@ -12,24 +12,36 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 09:20 UTC
+## Latest list — 2026-12-14 10:20 UTC
 
-New packages created between 2026-12-14 08:21 UTC and 2026-12-14 09:20 UTC.
+New packages created between 2026-12-14 09:20 UTC and 2026-12-14 10:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-14T09-20-09-613866Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-14T10-20-17-515942Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-14 08:35:56 | [Sevencat.SharpBoot.Host](https://www.nuget.org/packages/Sevencat.SharpBoot.Host) | 0.2.0 | sevencat | SharpBoot 的宿主集成包：Generic Host / ASP.NET Core 的 IServiceProviderFactory 桥接，以及 Mi… |
-| 2026-12-14 08:38:26 | [Hawkynt.NativeForms.Designer](https://www.nuget.org/packages/Hawkynt.NativeForms.Designer) | 1.0.0.24 | Hawkynt | The NativeForms Designer: a standalone, cross-platform visual designer for Nati… |
-| 2026-12-14 08:38:27 | [Hawkynt.NativeForms.Flags](https://www.nuget.org/packages/Hawkynt.NativeForms.Flags) | 1.0.0.1 | Hawkynt | Country and region flags for NativeForms as pre-rendered PNG images at 16, 24 a… |
-| 2026-12-14 08:38:29 | [Hawkynt.NativeForms.Templates](https://www.nuget.org/packages/Hawkynt.NativeForms.Templates) | 1.0.0.3 | Hawkynt | dotnet new templates for NativeForms: nativeforms-form creates MyForm.cs and My… |
-| 2026-12-14 08:41:14 | [GoesSoftware.VsCli](https://www.nuget.org/packages/GoesSoftware.VsCli) | 2.8.4 | vitoxie | Quaff / GoBridge 空间资产管理 CLI 工具（Agents / Skills / MCP / Space Tools / Space Serv… |
-| 2026-12-14 08:43:59 | [Robbiblubber.Data](https://www.nuget.org/packages/Robbiblubber.Data) | 3.1.0 | Alexander Lang | The library provides support extensions for ADO.NET. |
-| 2026-12-14 08:45:03 | [LegoBluetooth.Common](https://www.nuget.org/packages/LegoBluetooth.Common) | 1.0.0 | Laurent Ellerbach | LEGO Bluetooth Low Energy protocol messages, devices, and hub implementations f… |
-| 2026-12-14 09:05:02 | [UE.Toolkit.DenshattackProtoTypes](https://www.nuget.org/packages/UE.Toolkit.DenshattackProtoTypes) | 1.0.2 | Rirurin | UE Toolkit generated classes and structs for Denshattack! (UE 5.6) |
-| 2026-12-14 09:05:03 | [UE.Toolkit.IOStoreTest51Types](https://www.nuget.org/packages/UE.Toolkit.IOStoreTest51Types) | 1.0.2 | Rirurin | UE Toolkit generated classes and structs for Third Person Sample (UE 5.1) |
-| 2026-12-14 09:05:05 | [UE.Toolkit.IrisTypes](https://www.nuget.org/packages/UE.Toolkit.IrisTypes) | 1.0.2 | Rirurin | UE Toolkit generated classes and structs for Life is Strange: Reunion (UE 5.5) |
+| 2026-12-14 09:25:16 | [Linthing.Dict](https://www.nuget.org/packages/Linthing.Dict) | 1.0.2026.1214 | Linthing.Net | Linthing 离线词典数据资源包（PinYin 类别），供 Linthing.NxSlen 拼音方案按需引用；词典数据基于 CC-CEDICT（CC-BY… |
+| 2026-12-14 09:26:42 | [Deskcheck.Adapters.InApp](https://www.nuget.org/packages/Deskcheck.Adapters.InApp) | 0.1.3 | Deskcheck | The loopback DIP host and the DIP operations shared by the in-app Deskcheck ada… |
+| 2026-12-14 09:26:43 | [Deskcheck.Adapters.Uia](https://www.nuget.org/packages/Deskcheck.Adapters.Uia) | 0.1.3 | Deskcheck | The Deskcheck UI Automation adapter: identifies and drives the controls of a Wi… |
+| 2026-12-14 09:26:44 | [Deskcheck.Adapters.Uia.Core](https://www.nuget.org/packages/Deskcheck.Adapters.Uia.Core) | 0.1.3 | Deskcheck | The rule set of the Deskcheck UI Automation adapter (naming, listing, hit-testi… |
+| 2026-12-14 09:26:46 | [Deskcheck.Adapters.WinForms](https://www.nuget.org/packages/Deskcheck.Adapters.WinForms) | 0.1.3 | Deskcheck | The in-app Deskcheck adapter for Windows Forms on .NET 8 or later: a Deskcheck… |
+| 2026-12-14 09:26:47 | [Deskcheck.Adapters.Wpf](https://www.nuget.org/packages/Deskcheck.Adapters.Wpf) | 0.1.3 | Deskcheck | The in-app Deskcheck adapter for WPF on .NET 8 or later: a Deskcheck build of t… |
+| 2026-12-14 09:26:48 | [Deskcheck.Db.Firebird](https://www.nuget.org/packages/Deskcheck.Db.Firebird) | 0.1.3 | Deskcheck | The Deskcheck Firebird database engine: a database file on a Firebird server, r… |
+| 2026-12-14 09:26:51 | [Deskcheck.Db.MariaDb](https://www.nuget.org/packages/Deskcheck.Db.MariaDb) | 0.1.3 | Deskcheck | The Deskcheck MariaDB database engine: a server database reset by drop, create… |
+| 2026-12-14 09:26:53 | [Deskcheck.Db.PostgreSql](https://www.nuget.org/packages/Deskcheck.Db.PostgreSql) | 0.1.3 | Deskcheck | The Deskcheck PostgreSQL database engine: a server database reset by a forced d… |
+| 2026-12-14 09:26:54 | [Deskcheck.Db.Sqlite](https://www.nuget.org/packages/Deskcheck.Db.Sqlite) | 0.1.3 | Deskcheck | The Deskcheck SQLite database engine: a file database beside its reserved marke… |
+| 2026-12-14 09:26:57 | [Deskcheck.Db.SqlServer](https://www.nuget.org/packages/Deskcheck.Db.SqlServer) | 0.1.3 | Deskcheck | The Deskcheck SQL Server database provider: runs a project's SQL and reads the… |
+| 2026-12-14 09:26:58 | [Deskcheck.Dip](https://www.nuget.org/packages/Deskcheck.Dip) | 0.1.3 | Deskcheck | The Deskcheck Identity Protocol (DIP v1) messages and their strict JSON parser,… |
+| 2026-12-14 09:26:59 | [Deskcheck.Runner](https://www.nuget.org/packages/Deskcheck.Runner) | 0.1.3 | Deskcheck | The Deskcheck GUI-test runner as a library: the test-file formats, configuratio… |
+| 2026-12-14 09:30:16 | [AntChain.SDK.DOOS](https://www.nuget.org/packages/AntChain.SDK.DOOS) | 1.0.0 | Ant Chain, Inc | Ant Chain DOOS SDK Library for .NET |
+| 2026-12-14 09:30:33 | [MyInsuranceToolsISRPO](https://www.nuget.org/packages/MyInsuranceToolsISRPO) | 1.0.0 | KirillTonkonogov | Простые расчёты для страховой компании: страховой платёж и зарплата агента. |
+| 2026-12-14 09:33:10 | [AF.Common](https://www.nuget.org/packages/AF.Common) | 1.0.0 | alessiofilippucci | Types shared by the AF packages and the applications built on them: audit contr… |
+| 2026-12-14 09:47:36 | [AF.Auth](https://www.nuget.org/packages/AF.Auth) | 1.0.0 | alessiofilippucci | Authentication for ASP.NET Core APIs on Identity and EF Core: JWT access tokens… |
+| 2026-12-14 09:51:19 | [ProjectOperations-DW-Maps-Automation](https://www.nuget.org/packages/ProjectOperations-DW-Maps-Automation) | 1.0.0 | ProjectOperations-DW-Maps-Aut… | Windows x64 standalone automation for running Dynamics 365 Project Operations D… |
+| 2026-12-14 09:55:57 | [Agentics.Extensions.Aspire.Anthropic](https://www.nuget.org/packages/Agentics.Extensions.Aspire.Anthropic) | 0.4.0 | Poul Kjeldager Sørensen | Aspire hosting and emulator for the Anthropic API: AddAnthropicOrganization(...… |
+| 2026-12-14 09:56:08 | [Agentics.Extensions.Aspire.Hetzner](https://www.nuget.org/packages/Agentics.Extensions.Aspire.Hetzner) | 0.4.0 | Poul Kjeldager Sørensen | Aspire hosting and emulator for Hetzner's Inference API: AddHetzner(...) is the… |
+| 2026-12-14 09:56:16 | [Agentics.Extensions.Aspire.OpenAIOrganization](https://www.nuget.org/packages/Agentics.Extensions.Aspire.OpenAIOrganization) | 0.4.0 | Poul Kjeldager Sørensen | Aspire hosting and emulator for an OpenAI API organisation: AddOpenAIOrganizati… |
+| 2026-12-14 09:56:30 | [Agentics.Extensions.Aspire.VercelAIGateway](https://www.nuget.org/packages/Agentics.Extensions.Aspire.VercelAIGateway) | 0.4.0 | Poul Kjeldager Sørensen | Aspire hosting and emulator for Vercel AI Gateway: AddVercelAIGateway(...) is t… |
 
 ## Data source
 
