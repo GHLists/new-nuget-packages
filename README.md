@@ -12,23 +12,27 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 07:18 UTC
+## Latest list — 2026-12-14 08:21 UTC
 
-New packages created between 2026-12-14 06:20 UTC and 2026-12-14 07:18 UTC.
+New packages created between 2026-12-14 07:18 UTC and 2026-12-14 08:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-14T07-18-56-071917Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-14T08-21-23-061118Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-14 06:21:29 | [DocuNet.Core](https://www.nuget.org/packages/DocuNet.Core) | 0.1.0 | dom | Core types for DocuNet: RasterImage, multi-page Document and an explicit, Nativ… |
-| 2026-12-14 06:21:30 | [DocuNet.Pdf](https://www.nuget.org/packages/DocuNet.Pdf) | 0.1.0 | dom | Pure managed, Native AOT-compatible PDF parser, writer, lossless merger, image… |
-| 2026-12-14 06:21:30 | [DocuNet.Imaging](https://www.nuget.org/packages/DocuNet.Imaging) | 0.1.0 | dom | Pure managed, Native AOT-compatible PNG, JPEG, multi-page TIFF (incl. CCITT Gro… |
-| 2026-12-14 06:29:11 | [Azure.ResourceManager.AppNetwork](https://www.nuget.org/packages/Azure.ResourceManager.AppNetwork) | 1.0.0 | Microsoft | Microsoft Azure management client SDK for Azure resource provider Microsoft.App… |
-| 2026-12-14 06:47:09 | [Hubbity](https://www.nuget.org/packages/Hubbity) | 1.0.0 | Maanfee Team (MF) | A SignalR-like real-time communication library built on top of Maanfee.WebSocke… |
-| 2026-12-14 06:48:39 | [NoMagicStrings.EntityTypeConfigurations.Generators](https://www.nuget.org/packages/NoMagicStrings.EntityTypeConfigurations.Generators) | 1.1.0.2 | NoMagicStrings.EntityTypeConf… | Package Description |
-| 2026-12-14 06:51:12 | [dotnet-console](https://www.nuget.org/packages/dotnet-console) | 0.2.0 | Sumra Yasmin | A Rails-console-style REPL for .NET apps: boots your app and gives you a C# pro… |
-| 2026-12-14 07:06:26 | [SunLog.Sdk](https://www.nuget.org/packages/SunLog.Sdk) | 1.1.0 | SunLog Contributors | High-performance, zero-dependency .NET client SDK for SunLog error tracking and… |
-| 2026-12-14 07:06:27 | [SunLog.Sdk.AspNetCore](https://www.nuget.org/packages/SunLog.Sdk.AspNetCore) | 1.1.0 | SunLog Contributors | One-line ASP.NET Core integration for SunLog (exception capture, ILogger sink,… |
+| 2026-12-14 07:24:38 | [Audacity01.DevKit](https://www.nuget.org/packages/Audacity01.DevKit) | 1.1.0 | Vaibhav Joshi | One command-line tool for everyday developer chores: format and validate JSON,… |
+| 2026-12-14 07:30:33 | [Superboyiii.NeoExpress.Express](https://www.nuget.org/packages/Superboyiii.NeoExpress.Express) | 3.11.3 | The Neo Project | neo-express is a Neo developer blockchain tool |
+| 2026-12-14 07:30:37 | [Superboyiii.NeoExpress.Trace](https://www.nuget.org/packages/Superboyiii.NeoExpress.Trace) | 3.11.3 | The Neo Project | neotrace generates debug trace files for existing blocks and/or transactions |
+| 2026-12-14 07:30:41 | [Superboyiii.NeoExpress.Debug](https://www.nuget.org/packages/Superboyiii.NeoExpress.Debug) | 3.11.3 | The Neo Project | Source-level (Debug Adapter Protocol) debugger for Neo N3 smart contracts |
+| 2026-12-14 07:30:43 | [Superboyiii.NeoExpress.BlockchainToolkit](https://www.nuget.org/packages/Superboyiii.NeoExpress.BlockchainToolkit) | 3.11.3 | The Neo Project | Package Description |
+| 2026-12-14 07:30:44 | [Superboyiii.NeoExpress.Assertions](https://www.nuget.org/packages/Superboyiii.NeoExpress.Assertions) | 3.11.3 | The Neo Project | Package Description |
+| 2026-12-14 07:30:46 | [Superboyiii.NeoExpress.BuildTasks](https://www.nuget.org/packages/Superboyiii.NeoExpress.BuildTasks) | 3.11.3 | The Neo Project | Package Description |
+| 2026-12-14 07:30:47 | [Superboyiii.NeoExpress.Collector](https://www.nuget.org/packages/Superboyiii.NeoExpress.Collector) | 3.11.3 | The Neo Project | Package Description |
+| 2026-12-14 07:30:50 | [Superboyiii.NeoExpress.Test.Runner](https://www.nuget.org/packages/Superboyiii.NeoExpress.Test.Runner) | 3.11.3 | The Neo Project | neo-test-runner is a utility for executing contract unit tests in an emulated N… |
+| 2026-12-14 07:30:53 | [Superboyiii.NeoExpress.Test.Harness](https://www.nuget.org/packages/Superboyiii.NeoExpress.Test.Harness) | 3.11.3 | The Neo Project | Package Description |
+| 2026-12-14 07:30:56 | [Superboyiii.NeoExpress.WorkNet](https://www.nuget.org/packages/Superboyiii.NeoExpress.WorkNet) | 3.11.3 | The Neo Project | Package Description |
+| 2026-12-14 07:32:22 | [Shorthand.UmbracoAnalytics](https://www.nuget.org/packages/Shorthand.UmbracoAnalytics) | 19.0.0 | Karl-Johan Sjögren | Cookieless, privacy friendly analytics for Umbraco. Collects visitors, page vie… |
+| 2026-12-14 07:34:14 | [Synker.MudMotion](https://www.nuget.org/packages/Synker.MudMotion) | 1.0.1 | Fazzani | Animated Razor components and CSS effects for MudBlazor. Add button feedback, l… |
 
 ## Data source
 
