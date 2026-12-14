@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2026-12-14T18:27:09.887Z,SBuild.Manifests,4.0.0,sabaka-chabaka,Manifest for SabakaBuild.
+2026-12-14T18:27:47.99Z,NuanceLabs.Net.LiveKit,0.1.1-preview,Matt Hurley,"LiveKit room connector and transport for NuanceLabs.Net, built on Livekit.Rtc.Dotnet. Runs Nuance Labs Live conversations from .NET."
+2026-12-14T18:52:52.997Z,Belin.Cli,2026.12.0,CedX,"Command line interface for common administrative tasks, such as database management, service management and software installation."
+2026-12-14T19:08:10.65Z,VikashKumar.XrmToolBox.DataverseActionStudio,1.2026.12.1,Vikash Kumar,"Dataverse Action Studio runs common Dataverse operations on one record through one guided flow: find the action in a searchable catalogue, pick the record, validate the inputs, review the exact change and the connected environment, confirm in proportion to the risk, and inspect the real outcome wit…"
+2026-12-14T19:09:21.19Z,RA.Utilities.Yarp.UI.Blazor,10.0.0,Redon Alla,Provides Blazor components for the RA.Utilities YARP (Yet Another Reverse Proxy) gateway administration UI.
+2026-12-14T19:11:25.677Z,SilverBullet.Parallelization,1.0.0,SilverBullet Team,"Parallel job processing for .NET with batch, channel, streaming, priority and pipeline engines. Configure concurrency, retries and rate limits, and observe results through events and metrics."
+2026-12-14T19:13:48.293Z,ConcurrencyGuard.EntityFrameworkCore,1.0.14,ranouf,EF Core model conventions and atomic optimistic concurrency integration.
+2026-12-14T19:13:49.707Z,ConcurrencyGuard.AspNetCore,1.0.14,ranouf,ASP.NET Core ETag and If-Match integration for EF Core.
+2026-12-14T19:13:51.233Z,ConcurrencyGuard.OpenApi,1.0.14,ranouf,Endpoint-specific OpenAPI metadata for ConcurrencyGuard.
+2026-12-14T19:14:42.007Z,Autotouch,0.1.0,Autotouch AI,Official .NET SDK for Autotouch AI — AI-first sales engagement platform.
