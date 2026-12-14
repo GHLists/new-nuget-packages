@@ -1,0 +1,47 @@
+created_at,package,version,authors,description
+2026-12-14T13:23:30.66Z,SubZeroDev.Licensing.Operator,2.0.0,SubZeroDev,Operator command-line client for a self-hosted SubZeroDev Licensing authority.
+2026-12-14T13:23:32.66Z,SubZeroDev.Licensing.Client,0.1.2,SubZeroDev,Package Description
+2026-12-14T13:23:36.607Z,SubZeroDev.Licensing.Client.Transport,0.1.2,SubZeroDev,Package Description
+2026-12-14T13:23:38.78Z,SubZeroDev.Licensing.Domain,0.1.2,SubZeroDev,Package Description
+2026-12-14T13:23:40.83Z,SubZeroDev.Licensing.MachineIdentity.Windows,0.1.2,SubZeroDev,Package Description
+2026-12-14T13:23:42.87Z,SubZeroDev.Licensing.Verification,0.1.2,SubZeroDev,Package Description
+2026-12-14T13:26:00.873Z,Stebet.SqlFormatter.Analyzers,2612.1413.4045.5,Stebet,Lint and format SQL additional files in C# and Visual Basic projects.
+2026-12-14T13:26:02.29Z,Stebet.SqlFormatter.any,2612.1413.4045.5,Stebet,EditorConfig-driven formatter and style linter for standard SQL and SQL Server T-SQL.
+2026-12-14T13:26:04.237Z,Stebet.SqlFormatter.linux-arm64,2612.1413.4045.5,Stebet,EditorConfig-driven formatter and style linter for standard SQL and SQL Server T-SQL.
+2026-12-14T13:26:06.14Z,Shipink,0.1.0,Shipink,".NET client for the Shipink shipping API: orders, rates, shipments and labels, tracking, warehouses and carriers."
+2026-12-14T13:26:06.157Z,Stebet.SqlFormatter.linux-x64,2612.1413.4045.5,Stebet,EditorConfig-driven formatter and style linter for standard SQL and SQL Server T-SQL.
+2026-12-14T13:26:08.057Z,Stebet.SqlFormatter.osx-arm64,2612.1413.4045.5,Stebet,EditorConfig-driven formatter and style linter for standard SQL and SQL Server T-SQL.
+2026-12-14T13:26:09.89Z,Stebet.SqlFormatter.osx-x64,2612.1413.4045.5,Stebet,EditorConfig-driven formatter and style linter for standard SQL and SQL Server T-SQL.
+2026-12-14T13:26:11.7Z,Stebet.SqlFormatter.win-arm64,2612.1413.4045.5,Stebet,EditorConfig-driven formatter and style linter for standard SQL and SQL Server T-SQL.
+2026-12-14T13:26:13.52Z,Stebet.SqlFormatter.win-x64,2612.1413.4045.5,Stebet,EditorConfig-driven formatter and style linter for standard SQL and SQL Server T-SQL.
+2026-12-14T13:26:14.94Z,Stebet.SqlFormatter,2612.1413.4045.5,Stebet,EditorConfig-driven formatter and style linter for standard SQL and SQL Server T-SQL.
+2026-12-14T13:30:37.713Z,TabTabGo.Messaging.Text.SmartSmsGateway,8.0.1,TabTabGo,SmartSmsGateway SMS client for TabTabGo messaging.
+2026-12-14T13:30:38.563Z,TabTabGo.Messaging.Queue.AzureStorage,8.0.1,TabTabGo,Azure Storage Queue manager for TabTabGo messaging.
+2026-12-14T13:30:39.283Z,TabTabGo.Messaging.Queue,8.0.1,TabTabGo,Queue port and QueueException for TabTabGo messaging.
+2026-12-14T13:30:40.697Z,TabTabGo.Messaging.Email,8.0.1,TabTabGo,"Email port, base client and configuration for TabTabGo messaging."
+2026-12-14T13:30:40Z,TabTabGo.Messaging.Email.SendGrid,8.0.1,TabTabGo,SendGrid email client for TabTabGo messaging.
+2026-12-14T13:30:41.607Z,TabTabGo.Messaging.Text.Twilio,8.0.1,TabTabGo,Twilio SMS and WhatsApp clients for TabTabGo messaging.
+2026-12-14T13:30:42.29Z,TabTabGo.Messaging.Email.Smtp,8.0.1,TabTabGo,SMTP email client for TabTabGo messaging.
+2026-12-14T13:30:43.04Z,TabTabGo.Messaging.Notification.Expo,8.0.1,TabTabGo,Expo push notification provider for TabTabGo messaging.
+2026-12-14T13:30:43.777Z,TabTabGo.Messaging,8.0.1,TabTabGo,"Domain models, enums, exceptions and ports for TabTabGo messaging (email, text, push, queue)."
+2026-12-14T13:30:44.457Z,TabTabGo.Messaging.Email.Imap,8.0.1,TabTabGo,Read-only IMAP mailbox client for TabTabGo messaging (MailKit).
+2026-12-14T13:30:45.133Z,TabTabGo.Messaging.Text,8.0.1,TabTabGo,Text message (SMS / WhatsApp) port and base client for TabTabGo messaging.
+2026-12-14T13:30:45.96Z,TabTabGo.Messaging.Notification,8.0.1,TabTabGo,Push notification port and NotificationManager for TabTabGo messaging.
+2026-12-14T13:32:43.317Z,Sundex.Landscape,0.0.1-n202612141322…,Sundex contributors,"Sundex graphics, UI and game development libraries for .NET."
+2026-12-14T13:32:51.833Z,Sundex.Render3D,0.0.1-n202612141322…,Sundex contributors,"Sundex graphics, UI and game development libraries for .NET."
+2026-12-14T13:40:24.02Z,dllm.win-x64,0.1.0,DirectLLM contributors,"DirectLLM's command-line tool: runs GGUF models (Qwen3, Qwen3.5, Qwen4, Llama 3, Granite) on any Direct3D 12 GPU, the CPU or both, chats, downloads models and serves the OpenAI and Anthropic APIs. Windows 10/11 x64."
+2026-12-14T13:40:25.337Z,dllm,0.1.0,DirectLLM contributors,"DirectLLM's command-line tool: runs GGUF models (Qwen3, Qwen3.5, Qwen4, Llama 3, Granite) on any Direct3D 12 GPU, the CPU or both, chats, downloads models and serves the OpenAI and Anthropic APIs. Windows 10/11 x64."
+2026-12-14T13:46:24.93Z,RedBird.MonoBridge,1.0.1,Viktor Legodzinski,"Call a Unity game's Mono runtime from CoreCLR (.NET 8+) in the same process, and back: typed Mono API, thread attach, GC handles, Unity main-thread dispatch and a quit gate."
+2026-12-14T13:46:27.063Z,RedBird.MonoBridge.Hooks,1.0.1,Viktor Legodzinski,Intercept a Unity game's Mono internal calls (engine API) from CoreCLR by detouring their native implementation with RedBird.NET. Companion package of RedBird.MonoBridge.
+2026-12-14T13:53:18.377Z,TeaSuite.Raft,0.0.1,rokeller,Implements the Raft consensus algorithm for use in .Net applications.
+2026-12-14T13:53:18.92Z,TeaSuite.Raft.HttpTransport,0.0.1,rokeller,Implements Raft RPC transport using HTTP REST APIs.
+2026-12-14T13:53:28.76Z,IWG.Cute,1.0.0,Andre Sharpe,Contentful Update Tool and Extractor. Bulk upload and download from excel/csv/tsv/yaml/json/sql. Bulk content generator via AI using prompts in your Contentful space.
+2026-12-14T13:54:14.103Z,KestrelAcme.Yarp,0.4.0,KestrelAcme contributors,"Automatic HTTPS for YARP: KestrelAcme orders a Let's Encrypt (ACME) certificate for every host your YARP routes match, on its first visit, and follows route changes."
+2026-12-14T13:54:26.517Z,Nitalyzer,0.0.1,nietras,Package Description
+2026-12-14T13:59:51.333Z,HsSqlCore.Compiler,0.1.0,tse-wei-chen,"Provider-driver-free F# SQL parser, static analysis and cross-dialect compiler for .NET."
+2026-12-14T14:00:52.403Z,DirectLLM,0.1.0,DirectLLM contributors,"Local LLM inference engine for Windows: runs GGUF models (Qwen3, Qwen3.5, Qwen4, Llama 3, Granite) on any Direct3D 12 GPU, the CPU or both, with chat templates, image input, structured output, LoRA adapters and speculative decoding. Windows 10/11 x64."
+2026-12-14T14:02:48.13Z,stream-agents,0.1.0,GetStream,Server-side .NET SDK for Stream Agents: build voice and chat AI agents that run on Stream.
+2026-12-14T14:05:08.88Z,Graphene.ClickUpTool,1.26.12.14,ClickUpTool,ClickUp agent tool with a compact capability catalog and on-demand operation schemas.
+2026-12-14T14:06:16.34Z,NaiveDiffusion.Cli.win-x64,0.1.0,An Long,"Command-line text-to-image on DirectML: SDXL, Anima, Qwen-Image 2.1 and Krea 2 from ComfyUI's safetensors files."
+2026-12-14T14:06:17.77Z,NaiveDiffusion.Cli,0.1.0,An Long,"Command-line text-to-image on DirectML: SDXL, Anima, Qwen-Image 2.1 and Krea 2 from ComfyUI's safetensors files."
+2026-12-14T14:14:55.917Z,Core.AspNet.Identity,1.0.0.26348,Piero Viano,Dependency bundle for ASP.NET Identity 2.x application APIs.
