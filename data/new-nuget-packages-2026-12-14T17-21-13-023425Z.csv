@@ -1,0 +1,8 @@
+created_at,package,version,authors,description
+2026-12-14T16:42:15.157Z,Tubatools.GamepadTester,1.0.0,图吧工具箱,手柄测试：按键、摇杆漂移与圆度、扳机行程、震动、回报率与 HID 原始数据
+2026-12-14T16:43:08.16Z,DigitalWorker.EncapsulateCLI,1.0.0,Agile Design llc,Zero-configuration .NET 10 Roslyn CLI that detects Feature Envy and Primitive Obsession encapsulation smells in C# code.
+2026-12-14T16:46:39.533Z,BwrApi.Client,1.0.1,BWRAPI contributors,".NET binding of the BWRAPI C ABI 1.0 (BWAPI for StarCraft: Remastered): reads a running game into column tables, issues commands, drives its lobby and menus, and draws in it from a module inside the game."
+2026-12-14T16:46:48.463Z,Nullean.Plumb.Templates,0.3.0,Nullean and contributors,"dotnet new template for a Nullean.Plumb app: a domain, services and a web host that answers HTML and JSON."
+2026-12-14T16:55:35.107Z,Ybd.AbpLite.Jwt.Redis,1.0.0,ybd,Ybd.AbpLite.Jwt 的 Redis 刷新令牌存储：直接使用 StackExchange.Redis，配合 AbpCachingStackExchangeRedisModule。
+2026-12-14T17:04:20.51Z,Beep.Log.NLog,1.0.3,Beep.Log.NLog,Package Description
+2026-12-14T17:13:15.623Z,AlibabaCloud.SDK.Workorder20210510,1.0.0,Alibaba Cloud,Alibaba Cloud Workorder (20210510) SDK Library for .NET
