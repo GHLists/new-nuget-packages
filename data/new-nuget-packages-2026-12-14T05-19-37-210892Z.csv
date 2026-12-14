@@ -1,0 +1,7 @@
+created_at,package,version,authors,description
+2026-12-14T04:28:01.733Z,Gua.Reporting,1.0.1,Gua contributors,Gua QA foundation: Gua.Reporting.
+2026-12-14T04:32:10.23Z,GeWuYou.GFramework.Godot.Vfx,2.8.0,GFramework.Godot.Vfx,"Opt-in Godot 4.8 VFX, sprite-sheet manifest, act choreography, hitstop/camera-trauma, gl_compatibility shader, and pooled effect budget adapters for GFramework."
+2026-12-14T04:32:44.483Z,Gua.Reporting.Cloud,1.0.1,Gua contributors,Gua QA foundation: Gua.Reporting.Cloud.
+2026-12-14T04:54:46.91Z,QClr.PiHw.Framebuffer,0.2.1-preview,Allister Beharry,"Draw on a Raspberry Pi 4's HDMI display from C# on QNX, on QCLR's Mono runtime: rectangles, text, numbers and RGB images on the firmware framebuffer."
+2026-12-14T04:56:19.497Z,QClr.PiHw.RobotHat,0.2.1-preview,Allister Beharry,"A C# driver for SunFounder's Robot HAT (PiCar-X) on QNX, on QCLR's Mono runtime: servos, DC motors, PWM and the ADC with battery voltage, over QClr.Qnx's I2C and GPIO."
+2026-12-14T05:01:09.253Z,Ruth.JYC.Deployment.Package,2026.12.14,ruthlessafei,site.pkg 的读写端：AES-256-GCM 加解密、键名映射、模块白名单。工具（写包）与业务站（读包）共用，保证格式与密钥永远一致。
