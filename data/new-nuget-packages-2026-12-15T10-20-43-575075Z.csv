@@ -1,0 +1,17 @@
+created_at,package,version,authors,description
+2026-12-15T09:21:22.393Z,SchwiftyNET,2026.11.4,SchwiftyNET,"SchwiftyNet is a .NET port of schwifty, the Python library for IBANs (ISO 13616), BICs (ISO 9362) and the national account numbers they're built from. It has the same data as schwifty: account number formats for 127 countries and national check digit algorithms for 24 of them. It also includes bank…"
+2026-12-15T09:21:45.897Z,SilverBullet.Extras,1.0.0,SilverBullet Team contributors,"Utility extensions for JSON, streams, concurrency, bit operations and Persian and English number conversion."
+2026-12-15T09:30:31.677Z,MahApps.Metro.Templates,3.0.0,"Jan Karger, Bastian Schmidt, Dennis Daume, Brendan Forster, Alex Mitchell, Paul Jenkins, Jake Ginni…","Templates for MahApps.Metro: a WPF application whose window is a MetroWindow, in the WinUI look of that set, on its own, with the MVVM Toolkit, or with a HamburgerMenu beside a Frame that keeps its history, and a MetroWindow to add to a project that has one already. Install with: dotnet new install…"
+2026-12-15T09:35:17.787Z,Pantheon.ErrorReporting,1.0.7,itzmerobby,Provider-neutral error reporting abstractions for Pantheon applications.
+2026-12-15T09:35:20.437Z,Pantheon.ErrorReporting.Sentry,1.0.7,itzmerobby,Sentry error-reporting module for Pantheon applications.
+2026-12-15T09:48:02.98Z,NoesisVision.TechToolkit,0.1.0,NoesisVision,"Implementation patterns that Noesis skills write .NET code with: the use case of an application service, its registration in the container and its ASP.NET Core endpoint."
+2026-12-15T09:55:10.35Z,LuminKcp.Core,2.0.0,TheLight233,Transport-independent KCP protocol with indexed windows and pooled datagram storage.
+2026-12-15T09:55:34.23Z,LuminKcp,2.0.0,TheLight233,"Event-driven UDP client, server and sessions for LuminKcp."
+2026-12-15T09:55:56.753Z,Evently.Kafka,0.0.8-beta,Evently.Kafka,Evently for kafka
+2026-12-15T09:55:57.987Z,Evently.Core,0.0.4-beta,Evently.Core,Evently Core
+2026-12-15T09:57:52.637Z,JustyBase.DriverIpc,0.9.0,Krzysztof Dusko,"Out-of-process database driver hosting for NativeAOT hosts: a length-framed JSON protocol over stdio/TCP, a RemoteDbConnection client implementing ADO.NET over IPC, the matching driver-host runner, and on-demand driver extension packaging. Heavy or native drivers ship as separate AOT sidecar execut…"
+2026-12-15T09:57:56.993Z,JustyBase.Mcp,0.9.0,Krzysztof Dusko,"Read-only MCP (Model Context Protocol) server tools over JustyBase hosts: connection/schema browsing, guarded read-only queries and SQL analysis for external AI agents. Hosts supply connections and snapshots through IMcpHostContext."
+2026-12-15T09:57:58.537Z,JustyBase.MsSql,0.9.0,Krzysztof Dusko,"UI-agnostic SQL Server metadata, parser schema, and DDL integration components."
+2026-12-15T09:58:00.21Z,JustyBase.MySql,0.9.0,Krzysztof Dusko,"UI-agnostic MySQL metadata, parser schema, and DDL integration components."
+2026-12-15T09:58:06.83Z,JustyBase.Oracle,0.9.0,Krzysztof Dusko,"UI-agnostic Oracle metadata, parser schema, and DDL integration components."
+2026-12-15T09:58:08.363Z,JustyBase.Postgres,0.9.0,Krzysztof Dusko,"UI-agnostic PostgreSQL metadata, parser schema, and DDL integration components."
