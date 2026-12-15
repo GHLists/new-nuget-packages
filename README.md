@@ -12,20 +12,34 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 11:19 UTC
+## Latest list — 2026-12-15 12:21 UTC
 
-New packages created between 2026-12-15 10:20 UTC and 2026-12-15 11:19 UTC.
+New packages created between 2026-12-15 11:19 UTC and 2026-12-15 12:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-15T11-19-48-220076Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-15T12-21-30-358368Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-15 10:35:45 | [KentOS.Bildirim.Client](https://www.nuget.org/packages/KentOS.Bildirim.Client) | 1.0.0 | KentOS | KentOS.Bildirim bildirim sunucusunun (API v2) .NET istemcisi. SMS, e-posta, FCM… |
-| 2026-12-15 10:39:44 | [QClr.Templates](https://www.nuget.org/packages/QClr.Templates) | 0.2.2-preview | Allister Beharry | dotnet new templates for QCLR, C# on QNX 8: qclr-rt (Tier 0, netrt1.0: ahead-of… |
-| 2026-12-15 10:49:56 | [Pacem.Mapping](https://www.nuget.org/packages/Pacem.Mapping) | 2.0.1-alberti | Cristian Merighi | Compile-time object mapping: a Roslyn source generator writes new-object, in-pl… |
-| 2026-12-15 10:50:46 | [TUnit.Impact.Cli](https://www.nuget.org/packages/TUnit.Impact.Cli) | 1.94.1-beta | Tom Longhurst | Experimental repository-wide TUnit test selection from Git changes before build… |
-| 2026-12-15 10:51:36 | [Mma.AI](https://www.nuget.org/packages/Mma.AI) | 11.1.0 | MMA | Provider-agnostic AI/LLM, structured JSON output, embeddings, and OpenTelemetry… |
-| 2026-12-15 10:54:46 | [ZL.Iot.Runner.Infrastructure](https://www.nuget.org/packages/ZL.Iot.Runner.Infrastructure) | 1.2.0 | dingyuw | Runner 存储基础设施：SqlSugar 会话、动态表、批量事务、窄表查询与 FieldMapping 写入 |
+| 2026-12-15 11:22:06 | [Respect.CommandLine.Process](https://www.nuget.org/packages/Respect.CommandLine.Process) | 0.2.0 | Respect | Optional out-of-process command transport for Respect.CommandLine. Runs command… |
+| 2026-12-15 11:24:22 | [AwAUI.Extensions.Hosting](https://www.nuget.org/packages/AwAUI.Extensions.Hosting) | 0.2.18 | AwAUI | Zero-dependency, reflection-free dependency injection and application hosting b… |
+| 2026-12-15 11:24:36 | [AwAUI.Localization](https://www.nuget.org/packages/AwAUI.Localization) | 0.2.18 | AwAUI | Official modular localization core for AwAUI: pluggable sources, culture fallba… |
+| 2026-12-15 11:24:37 | [AwAUI.Localization.Json](https://www.nuget.org/packages/AwAUI.Localization.Json) | 0.2.18 | AwAUI | JSON localization format for AwAUI: loads nested JSON objects (flattened to dot… |
+| 2026-12-15 11:24:39 | [AwAUI.Localization.Po](https://www.nuget.org/packages/AwAUI.Localization.Po) | 0.2.18 | AwAUI | GNU gettext .po localization format for AwAUI: msgctxt, plural forms with Plura… |
+| 2026-12-15 11:24:40 | [AwAUI.Localization.Xml](https://www.nuget.org/packages/AwAUI.Localization.Xml) | 0.2.18 | AwAUI | XML localization format for AwAUI: Android-style resources (string/plurals/stri… |
+| 2026-12-15 11:24:45 | [AwAUI.Media.Browser](https://www.nuget.org/packages/AwAUI.Media.Browser) | 0.2.18 | AwAUI | AwAUI Media backend for browser WebAssembly applications. |
+| 2026-12-15 11:25:20 | [AwAUI.WebView.Browser](https://www.nuget.org/packages/AwAUI.WebView.Browser) | 0.2.18 | AwAUI | AwAUI WebView backend for browser WebAssembly applications. |
+| 2026-12-15 11:30:59 | [Beep.Converter](https://www.nuget.org/packages/Beep.Converter) | 1.0.0 | Beep.Converter | Package Description |
+| 2026-12-15 11:31:15 | [E2E.Bidi](https://www.nuget.org/packages/E2E.Bidi) | 0.13.0 | hardkoded | Experimental WebDriver BiDi browser engine for the community .NET port of the e… |
+| 2026-12-15 11:31:16 | [E2E.Bidi.XUnit.V3](https://www.nuget.org/packages/E2E.Bidi.XUnit.V3) | 0.13.0 | hardkoded | BidiTest for the E2E .NET port: a ready base class that drives a browser throug… |
+| 2026-12-15 11:31:20 | [E2E.Bidi.NUnit](https://www.nuget.org/packages/E2E.Bidi.NUnit) | 0.13.0 | hardkoded | BidiTest for the E2E .NET port: a ready base class that drives a browser throug… |
+| 2026-12-15 11:31:21 | [E2E.Bidi.TUnit](https://www.nuget.org/packages/E2E.Bidi.TUnit) | 0.13.0 | hardkoded | BidiTest for the E2E .NET port: a ready base class that drives a browser throug… |
+| 2026-12-15 11:31:29 | [Hyperfluid](https://www.nuget.org/packages/Hyperfluid) | 0.19.0 | Nudibranches | Hyperfluid API client |
+| 2026-12-15 11:44:00 | [ApiShape.Core](https://www.nuget.org/packages/ApiShape.Core) | 1.0.0 | lttruc1402 | Field selection for .NET objects: shape a response from an expression such as "… |
+| 2026-12-15 11:44:00 | [ApiShape.AspNetCore](https://www.nuget.org/packages/ApiShape.AspNetCore) | 1.0.0 | lttruc1402 | ASP.NET Core integration for ApiShape: ?fields= partial responses for minimal A… |
+| 2026-12-15 11:44:26 | [SrtsNetLayer.Analyzers](https://www.nuget.org/packages/SrtsNetLayer.Analyzers) | 0.2.6 | Darcara | Analyzer for SignalR-TypeScript-NetLayer Server package |
+| 2026-12-15 11:45:47 | [FleetFlow.Contracts](https://www.nuget.org/packages/FleetFlow.Contracts) | 0.1.0 | Fariha Shahid | Versioned public event contracts and Kafka topic names for FleetFlow services. |
+| 2026-12-15 11:45:49 | [FleetFlow.SharedKernel](https://www.nuget.org/packages/FleetFlow.SharedKernel) | 0.1.0 | Fariha Shahid | Dependency-free domain primitives (domain events) shared by FleetFlow service d… |
+| 2026-12-15 11:57:11 | [Kuzmina5lab](https://www.nuget.org/packages/Kuzmina5lab) | 1.0.0 | Tanya | Package Description |
 
 ## Data source
 

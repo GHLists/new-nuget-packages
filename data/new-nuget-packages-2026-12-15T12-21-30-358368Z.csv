@@ -1,0 +1,21 @@
+created_at,package,version,authors,description
+2026-12-15T11:22:06.88Z,Respect.CommandLine.Process,0.2.0,Respect,Optional out-of-process command transport for Respect.CommandLine. Runs command handlers in a worker process over a versioned line-delimited JSON protocol on standard streams.
+2026-12-15T11:24:22.653Z,AwAUI.Extensions.Hosting,0.2.18,AwAUI,"Zero-dependency, reflection-free dependency injection and application hosting bridge for AwAUI: a NativeAOT-safe lightweight container, hosted services, and IServiceProvider integration for components and AwAppBuilder."
+2026-12-15T11:24:36.053Z,AwAUI.Localization,0.2.18,AwAUI,"Official modular localization core for AwAUI: pluggable sources, culture fallback chains, layered catalogs, ICU-style plural/select formatting, and reactive UI integration."
+2026-12-15T11:24:37.517Z,AwAUI.Localization.Json,0.2.18,AwAUI,JSON localization format for AwAUI: loads nested JSON objects (flattened to dotted keys) and plural objects via System.Text.Json readers without serializer reflection.
+2026-12-15T11:24:39.043Z,AwAUI.Localization.Po,0.2.18,AwAUI,"GNU gettext .po localization format for AwAUI: msgctxt, plural forms with Plural-Forms expressions, multi-line strings and escapes."
+2026-12-15T11:24:40.493Z,AwAUI.Localization.Xml,0.2.18,AwAUI,"XML localization format for AwAUI: Android-style resources (string/plurals/string-array with nested groups), plus .resx compatibility, parsed with XmlReader (trim/AOT safe)."
+2026-12-15T11:24:45.563Z,AwAUI.Media.Browser,0.2.18,AwAUI,AwAUI Media backend for browser WebAssembly applications.
+2026-12-15T11:25:20.67Z,AwAUI.WebView.Browser,0.2.18,AwAUI,AwAUI WebView backend for browser WebAssembly applications.
+2026-12-15T11:30:59.237Z,Beep.Converter,1.0.0,Beep.Converter,Package Description
+2026-12-15T11:31:15.533Z,E2E.Bidi,0.13.0,hardkoded,"Experimental WebDriver BiDi browser engine for the community .NET port of the e2e agentic testing framework: Chromium and Firefox, with no automation library. Not an official TesterArmy product."
+2026-12-15T11:31:16.663Z,E2E.Bidi.XUnit.V3,0.13.0,hardkoded,"BidiTest for the E2E .NET port: a ready base class that drives a browser through WebDriver BiDi, with no automation library. Experimental."
+2026-12-15T11:31:20.03Z,E2E.Bidi.NUnit,0.13.0,hardkoded,"BidiTest for the E2E .NET port: a ready base class that drives a browser through WebDriver BiDi, with no automation library. Experimental."
+2026-12-15T11:31:21.153Z,E2E.Bidi.TUnit,0.13.0,hardkoded,"BidiTest for the E2E .NET port: a ready base class that drives a browser through WebDriver BiDi, with no automation library. Experimental."
+2026-12-15T11:31:29.183Z,Hyperfluid,0.19.0,Nudibranches,Hyperfluid API client
+2026-12-15T11:44:00.127Z,ApiShape.Core,1.0.0,lttruc1402,"Field selection for .NET objects: shape a response from an expression such as ""id,customer[name],lines[sku]"" into DTOs, dictionaries or JSON written straight to a Utf8JsonWriter, following the DTO's System.Text.Json contract. Cached plans, compiled hot paths, no DTO allocation for JSON."
+2026-12-15T11:44:00.91Z,ApiShape.AspNetCore,1.0.0,lttruc1402,"ASP.NET Core integration for ApiShape: ?fields= partial responses for minimal APIs and MVC, streamed straight to the response body, with 400 problem details for malformed expressions."
+2026-12-15T11:44:26.41Z,SrtsNetLayer.Analyzers,0.2.6,Darcara,Analyzer for SignalR-TypeScript-NetLayer Server package
+2026-12-15T11:45:47.943Z,FleetFlow.Contracts,0.1.0,Fariha Shahid,Versioned public event contracts and Kafka topic names for FleetFlow services.
+2026-12-15T11:45:49.17Z,FleetFlow.SharedKernel,0.1.0,Fariha Shahid,Dependency-free domain primitives (domain events) shared by FleetFlow service domains.
+2026-12-15T11:57:11.863Z,Kuzmina5lab,1.0.0,Tanya,Package Description
