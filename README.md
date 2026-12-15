@@ -12,27 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 02:20 UTC
+## Latest list — 2026-12-15 03:22 UTC
 
-New packages created between 2026-12-15 01:20 UTC and 2026-12-15 02:20 UTC.
+New packages created between 2026-12-15 02:20 UTC and 2026-12-15 03:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-15T02-20-00-222199Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-15T03-22-43-021718Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-15 01:29:02 | [Vercuski.BuildingBlocks.AspNetCore](https://www.nuget.org/packages/Vercuski.BuildingBlocks.AspNetCore) | 0.1.0 | Scott Vercuski | Correlation IDs, application version reporting and JSON health check responses… |
-| 2026-12-15 01:29:28 | [Vercuski.BuildingBlocks.Data](https://www.nuget.org/packages/Vercuski.BuildingBlocks.Data) | 0.1.0 | Scott Vercuski | Separate read and write database connections for CQRS applications, on any ADO.… |
-| 2026-12-15 01:29:49 | [Vercuski.BuildingBlocks.Data.MySql](https://www.nuget.org/packages/Vercuski.BuildingBlocks.Data.MySql) | 0.1.0 | Scott Vercuski | MySQL and MariaDB provider for Vercuski.BuildingBlocks.Data. |
-| 2026-12-15 01:30:09 | [Vercuski.BuildingBlocks.Data.PostgreSql](https://www.nuget.org/packages/Vercuski.BuildingBlocks.Data.PostgreSql) | 0.1.0 | Scott Vercuski | PostgreSQL provider for Vercuski.BuildingBlocks.Data. |
-| 2026-12-15 01:30:29 | [Vercuski.BuildingBlocks.Data.SqlServer](https://www.nuget.org/packages/Vercuski.BuildingBlocks.Data.SqlServer) | 0.1.0 | Scott Vercuski | SQL Server provider for Vercuski.BuildingBlocks.Data. |
-| 2026-12-15 01:30:45 | [Vercuski.BuildingBlocks.Domain](https://www.nuget.org/packages/Vercuski.BuildingBlocks.Domain) | 0.1.0 | Scott Vercuski | Base types for domain entities. No dependencies. |
-| 2026-12-15 01:38:16 | [Core.AspNet.Web.Entity](https://www.nuget.org/packages/Core.AspNet.Web.Entity) | 1.0.0.26348 | Piero Viano | System.Web.Entity on .NET 10 - the EntityDataSource control, running on Entity… |
-| 2026-12-15 01:42:01 | [Extension.AdoDb](https://www.nuget.org/packages/Extension.AdoDb) | 1.0.0.26349 | Extension.AdoDb | Dapper-style extension methods for the ADODB Connection of Standard.AdoDb: GetS… |
-| 2026-12-15 01:44:27 | [Net4x.PackageConfigToPackageReference](https://www.nuget.org/packages/Net4x.PackageConfigToPackageReference) | 1.0.0.26348 | PackageConfigToPackageReferen… | Package Description |
-| 2026-12-15 01:46:43 | [XLibur.DocumentFormat.OpenXml.Framework](https://www.nuget.org/packages/XLibur.DocumentFormat.OpenXml.Framework) | 3.5.100 | XLibur | The Open XML SDK provides tools for working with Office Word, Excel, and PowerP… |
-| 2026-12-15 01:46:44 | [XLibur.DocumentFormat.OpenXml](https://www.nuget.org/packages/XLibur.DocumentFormat.OpenXml) | 3.5.100 | XLibur | The Open XML SDK provides tools for working with Office Word, Excel, and PowerP… |
-| 2026-12-15 01:46:46 | [XLibur.DocumentFormat.OpenXml.Linq](https://www.nuget.org/packages/XLibur.DocumentFormat.OpenXml.Linq) | 3.5.100 | XLibur | Provides additional LINQ functionality to the Open XML SDK to allow operations… |
-| 2026-12-15 01:46:46 | [XLibur.DocumentFormat.OpenXml.Features](https://www.nuget.org/packages/XLibur.DocumentFormat.OpenXml.Features) | 3.5.100 | XLibur | Provides additional functionality to the Open XML SDK. |
+| 2026-12-15 02:39:20 | [BizFlow.Abstractions](https://www.nuget.org/packages/BizFlow.Abstractions) | 1.0.3-beta | BizFlow.Abstractions | Task pipeline management system for .NET |
+| 2026-12-15 02:39:35 | [BizFlow.Core](https://www.nuget.org/packages/BizFlow.Core) | 1.0.3-beta | Denis R. (RDA83) | Task pipeline management system for .NET |
+| 2026-12-15 02:42:11 | [Altemiq.CommandLine.Interceptor.Generator](https://www.nuget.org/packages/Altemiq.CommandLine.Interceptor.Generator) | 3.0.2-beta | Ross King | Altemiq CommandLine assemblies. |
+| 2026-12-15 02:42:25 | [oniprobe](https://www.nuget.org/packages/oniprobe) | 0.10.0 | ozy-the-sysadmin and contribu… | Test Oxygen Not Included mods inside the real game: isolated background game in… |
+| 2026-12-15 02:48:15 | [GcdsWrapper.Blazor.Templates](https://www.nuget.org/packages/GcdsWrapper.Blazor.Templates) | 0.1.0 | Sean Stilwell | dotnet new templates for creating Blazor applications with GcdsWrapper.Blazor. |
 
 ## Data source
 
