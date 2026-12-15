@@ -1,0 +1,14 @@
+created_at,package,version,authors,description
+2026-12-15T13:32:57.137Z,FstSharp,0.1.0,Mikhail Ilyushin,Finite state transducer library for .NET. Dependency-free and AOT-compatible.
+2026-12-15T13:33:09.047Z,Vela.Avalonia.Mobile,0.3.0,Vela.Avalonia Contributors,"Mobile navigation, sheets, safe areas, and touch gestures for Vela.Avalonia."
+2026-12-15T13:40:39.537Z,DynamicDave.Umbraco.TranslationHealth,19.0.0,DynamicDave,"Shows which pages are translated, missing, outdated or unpublished per language, and adds dictionary tools: a missing-translations report, and dictionary export and import as CSV or XLIFF with a test run, history and undo."
+2026-12-15T13:48:13.3Z,CacheOrchestrator.AspNetCore.FusionCache,3.1.0,Ales Marinsek,FusionCache Output Cache store for CacheOrchestrator.AspNetCore.
+2026-12-15T13:54:11.917Z,Doka.Graph,10.0.0,Dominic Kalkbrenner,Typed graph semantics and algorithms independent of Entity Framework Core.
+2026-12-15T13:54:53Z,Doka.EntityFrameworkCore.Graph,10.0.0,Dominic Kalkbrenner,Typed graph mapping and host integration for Entity Framework Core.
+2026-12-15T13:55:33.9Z,Doka.EntityFrameworkCore.Graph.MySql,10.0.0,Dominic Kalkbrenner,MySQL and MariaDB graph integration through the Doka EF Core provider.
+2026-12-15T13:56:14.147Z,Doka.EntityFrameworkCore.Graph.Postgres,10.0.0,Dominic Kalkbrenner,PostgreSQL integration for the shared typed EF Core graph execution.
+2026-12-15T13:56:53.627Z,Doka.EntityFrameworkCore.Graph.Sqlite,10.0.0,Dominic Kalkbrenner,SQLite integration for the shared typed EF Core graph execution.
+2026-12-15T13:57:33.347Z,Doka.EntityFrameworkCore.Graph.SqlServer,10.0.0,Dominic Kalkbrenner,SQL Server integration for the shared typed EF Core graph execution.
+2026-12-15T13:59:01.94Z,Kiyote.Code,0.1.0,Todd Lang,"Libraries for AWS, buffers, data access, files, geometry, imaging, mathematics, and simulations."
+2026-12-15T14:03:48.5Z,Muonroi.SecurityTesting.Enterprise,3.0.0,Le Anh Phi,"Commercial runtime security audit engine for Muonroi applications: 7-persona JWT minter, stateful BOLA/BFLA & Mass Assignment verifier, EF/HTTP/Log/Bus IAST sink interceptors, and SHA-256 compliance evidence exporter."
+2026-12-15T14:03:58.267Z,Muonroi.SecurityTesting,3.0.0,Le Anh Phi,"Runtime API security anatomy scanner, static OWASP policy gate, 1-at-a-time validation boundary coverage runner, and SARIF v2.1.0 exporter for Muonroi applications."

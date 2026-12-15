@@ -12,29 +12,27 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 13:21 UTC
+## Latest list — 2026-12-15 14:20 UTC
 
-New packages created between 2026-12-15 12:21 UTC and 2026-12-15 13:21 UTC.
+New packages created between 2026-12-15 13:21 UTC and 2026-12-15 14:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-15T13-21-19-042646Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-15T14-20-10-721275Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-15 12:22:57 | [UblValidator.Net](https://www.nuget.org/packages/UblValidator.Net) | 0.1.0 | Fatih Akarsu | UBL XSD + Schematron validation for .NET. Built-in GİB UBL-TR (e-Fatura / e-Arş… |
-| 2026-12-15 12:23:55 | [Searchus](https://www.nuget.org/packages/Searchus) | 0.1.0 | vdasus | fzf-style fuzzy search for .NET: subsequence matching with fzf scoring, ranking… |
-| 2026-12-15 12:23:57 | [Searchus.Avalonia](https://www.nuget.org/packages/Searchus.Avalonia) | 0.1.0 | vdasus | Avalonia controls for Searchus fzf-style fuzzy search: a FuzzyComboBox with ran… |
-| 2026-12-15 12:23:59 | [Searchus.Blazor](https://www.nuget.org/packages/Searchus.Blazor) | 0.1.0 | vdasus | Blazor fuzzy-search combo box built on Searchus: fzf-style matching, ranked res… |
-| 2026-12-15 12:24:00 | [Searchus.WinForms](https://www.nuget.org/packages/Searchus.WinForms) | 0.1.0 | vdasus | fzf-style fuzzy search for Windows Forms: filters and sorts ComboBox, ListBox a… |
-| 2026-12-15 12:24:01 | [Searchus.Wpf](https://www.nuget.org/packages/Searchus.Wpf) | 0.1.0 | vdasus | fzf-style fuzzy search for WPF: an attached behavior for editable ComboBox and… |
-| 2026-12-15 12:33:01 | [Shofli.linux-arm64](https://www.nuget.org/packages/Shofli.linux-arm64) | 0.1.0 | Moaid Hathot | Shofli watches videos so you don't have to: paste a YouTube (or any) video link… |
-| 2026-12-15 12:33:07 | [Shofli.linux-x64](https://www.nuget.org/packages/Shofli.linux-x64) | 0.1.0 | Moaid Hathot | Shofli watches videos so you don't have to: paste a YouTube (or any) video link… |
-| 2026-12-15 12:33:13 | [Shofli.osx-arm64](https://www.nuget.org/packages/Shofli.osx-arm64) | 0.1.0 | Moaid Hathot | Shofli watches videos so you don't have to: paste a YouTube (or any) video link… |
-| 2026-12-15 12:33:18 | [Shofli.osx-x64](https://www.nuget.org/packages/Shofli.osx-x64) | 0.1.0 | Moaid Hathot | Shofli watches videos so you don't have to: paste a YouTube (or any) video link… |
-| 2026-12-15 12:33:23 | [Shofli.win-arm64](https://www.nuget.org/packages/Shofli.win-arm64) | 0.1.0 | Moaid Hathot | Shofli watches videos so you don't have to: paste a YouTube (or any) video link… |
-| 2026-12-15 12:33:29 | [Shofli.win-x64](https://www.nuget.org/packages/Shofli.win-x64) | 0.1.0 | Moaid Hathot | Shofli watches videos so you don't have to: paste a YouTube (or any) video link… |
-| 2026-12-15 12:33:30 | [Shofli](https://www.nuget.org/packages/Shofli) | 0.1.0 | Moaid Hathot | Shofli watches videos so you don't have to: paste a YouTube (or any) video link… |
-| 2026-12-15 12:36:24 | [NkkinSoft.Sqlite.Raw](https://www.nuget.org/packages/NkkinSoft.Sqlite.Raw) | 1.2.0 | NkkinSoft | Modern .NET 10/.NET 11 native SQLite provider for NkkinSqlite. Forked from SQLi… |
-| 2026-12-15 12:50:54 | [Engobe.Plugin.ContactForm](https://www.nuget.org/packages/Engobe.Plugin.ContactForm) | 1.0.0 | PepperPix | Accessible contact forms for Engobe. Currently requires Nanopix form hosting or… |
+| 2026-12-15 13:32:57 | [FstSharp](https://www.nuget.org/packages/FstSharp) | 0.1.0 | Mikhail Ilyushin | Finite state transducer library for .NET. Dependency-free and AOT-compatible. |
+| 2026-12-15 13:33:09 | [Vela.Avalonia.Mobile](https://www.nuget.org/packages/Vela.Avalonia.Mobile) | 0.3.0 | Vela.Avalonia Contributors | Mobile navigation, sheets, safe areas, and touch gestures for Vela.Avalonia. |
+| 2026-12-15 13:40:39 | [DynamicDave.Umbraco.TranslationHealth](https://www.nuget.org/packages/DynamicDave.Umbraco.TranslationHealth) | 19.0.0 | DynamicDave | Shows which pages are translated, missing, outdated or unpublished per language… |
+| 2026-12-15 13:48:13 | [CacheOrchestrator.AspNetCore.FusionCache](https://www.nuget.org/packages/CacheOrchestrator.AspNetCore.FusionCache) | 3.1.0 | Ales Marinsek | FusionCache Output Cache store for CacheOrchestrator.AspNetCore. |
+| 2026-12-15 13:54:11 | [Doka.Graph](https://www.nuget.org/packages/Doka.Graph) | 10.0.0 | Dominic Kalkbrenner | Typed graph semantics and algorithms independent of Entity Framework Core. |
+| 2026-12-15 13:54:53 | [Doka.EntityFrameworkCore.Graph](https://www.nuget.org/packages/Doka.EntityFrameworkCore.Graph) | 10.0.0 | Dominic Kalkbrenner | Typed graph mapping and host integration for Entity Framework Core. |
+| 2026-12-15 13:55:33 | [Doka.EntityFrameworkCore.Graph.MySql](https://www.nuget.org/packages/Doka.EntityFrameworkCore.Graph.MySql) | 10.0.0 | Dominic Kalkbrenner | MySQL and MariaDB graph integration through the Doka EF Core provider. |
+| 2026-12-15 13:56:14 | [Doka.EntityFrameworkCore.Graph.Postgres](https://www.nuget.org/packages/Doka.EntityFrameworkCore.Graph.Postgres) | 10.0.0 | Dominic Kalkbrenner | PostgreSQL integration for the shared typed EF Core graph execution. |
+| 2026-12-15 13:56:53 | [Doka.EntityFrameworkCore.Graph.Sqlite](https://www.nuget.org/packages/Doka.EntityFrameworkCore.Graph.Sqlite) | 10.0.0 | Dominic Kalkbrenner | SQLite integration for the shared typed EF Core graph execution. |
+| 2026-12-15 13:57:33 | [Doka.EntityFrameworkCore.Graph.SqlServer](https://www.nuget.org/packages/Doka.EntityFrameworkCore.Graph.SqlServer) | 10.0.0 | Dominic Kalkbrenner | SQL Server integration for the shared typed EF Core graph execution. |
+| 2026-12-15 13:59:01 | [Kiyote.Code](https://www.nuget.org/packages/Kiyote.Code) | 0.1.0 | Todd Lang | Libraries for AWS, buffers, data access, files, geometry, imaging, mathematics,… |
+| 2026-12-15 14:03:48 | [Muonroi.SecurityTesting.Enterprise](https://www.nuget.org/packages/Muonroi.SecurityTesting.Enterprise) | 3.0.0 | Le Anh Phi | Commercial runtime security audit engine for Muonroi applications: 7-persona JW… |
+| 2026-12-15 14:03:58 | [Muonroi.SecurityTesting](https://www.nuget.org/packages/Muonroi.SecurityTesting) | 3.0.0 | Le Anh Phi | Runtime API security anatomy scanner, static OWASP policy gate, 1-at-a-time val… |
 
 ## Data source
 
