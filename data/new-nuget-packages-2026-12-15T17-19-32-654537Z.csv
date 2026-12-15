@@ -1,0 +1,8 @@
+created_at,package,version,authors,description
+2026-12-15T16:38:43.513Z,JavaScriptSharp,1.0.0,Joel Christner,"JavaScriptSharp is a simple library to integrate JavaScript code into your application, using Node.js."
+2026-12-15T16:40:04.62Z,PANiXiDA.Core.ArchitectureTests.Presentation.Http,1.0.7,PANiXiDA,Reusable architecture tests for HTTP endpoint groups in .NET applications.
+2026-12-15T16:40:25.247Z,OSKSoft.OSKPugPdf,0.9.0,Samuele Gaggioli (from the work of Pelle Branden),"Drop-in replacement of PugPdf and OSKSoft.OSKPugPdf.Legacy that converts HTML to PDF with a headless Chromium-based browser, through OSKHtmlToPdf, on Windows, Linux and macOS. Same API as PugPdf, modern HTML and CSS. Fork of the original PugPdf by Pelle Branden (https://github.com/pug-pelle-p/pugpd…"
+2026-12-15T16:47:01.197Z,ReindeerRenderingKernel,0.1.0-alpha,Ian Johnson,"A layered graph layout engine derived from the layered algorithm of the Eclipse Layout Kernel (ELK), giving the numbers elkjs gives. RrkElkEngine and AddReindeerRenderingKernel() make it SplashTheMusical's elk layout."
+2026-12-15T16:51:30.473Z,Orkosi,0.1.0,Orkosi,"The official .NET library for the Orkosi API: create products, run tasks, publish to social networks and manage ads from your own code."
+2026-12-15T17:00:29.86Z,Wiaoj.Idempotency.StackExchangeRedis,0.5.9-alpha,wiaoj,Redis-backed idempotency storage.
+2026-12-15T17:00:39.97Z,Wiaoj.DistributedCounter.StackExchangeRedis,0.5.9-alpha,wiaoj,Redis-backed distributed counters for Wiaoj.DistributedCounter.
