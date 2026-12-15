@@ -12,26 +12,35 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 19:19 UTC
+## Latest list — 2026-12-15 20:19 UTC
 
-New packages created between 2026-12-15 18:20 UTC and 2026-12-15 19:19 UTC.
+New packages created between 2026-12-15 19:19 UTC and 2026-12-15 20:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-15T19-19-44-18681Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-15T20-19-57-106668Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-15 18:39:39 | [Vlitz.Recording.Conformance](https://www.nuget.org/packages/Vlitz.Recording.Conformance) | 0.6.36 | Vlitz | The experience recording conformance suite: checks a game's recording manifest… |
-| 2026-12-15 18:39:50 | [Vlitz.Recording.Contract](https://www.nuget.org/packages/Vlitz.Recording.Contract) | 0.6.36 | Vlitz | The experience recording contract: its JSON Schemas and validator, the manifest… |
-| 2026-12-15 18:44:29 | [LindeId.Connector.Contracts](https://www.nuget.org/packages/LindeId.Connector.Contracts) | 2.0.0 | Linde ID | Contratos Protobuf y tipos gRPC para el intercambio de solicitudes y resultados… |
-| 2026-12-15 18:44:32 | [LindeId.Connector](https://www.nuget.org/packages/LindeId.Connector) | 2.0.0 | Linde ID | SDK para conectar aplicaciones .NET 10 con Linde ID mediante gRPC saliente o RE… |
-| 2026-12-15 18:52:34 | [NanoByte.Common.EtoForms.Mac](https://www.nuget.org/packages/NanoByte.Common.EtoForms.Mac) | 3.8.0 | Bastian Eicher | Builds upon NanoByte.Common.EtoForms and adds native macOS implementations and… |
-| 2026-12-15 18:52:35 | [NanoByte.Common.EtoForms.Gtk](https://www.nuget.org/packages/NanoByte.Common.EtoForms.Gtk) | 3.8.0 | Bastian Eicher | Builds upon NanoByte.Common.EtoForms and adds native GTK implementations and st… |
-| 2026-12-15 18:52:35 | [NanoByte.Common.EtoForms.WinForms](https://www.nuget.org/packages/NanoByte.Common.EtoForms.WinForms) | 3.8.0 | Bastian Eicher | Builds upon NanoByte.Common.EtoForms and adds native Windows Forms implementati… |
-| 2026-12-15 18:56:37 | [MasonLab.SharedKernel](https://www.nuget.org/packages/MasonLab.SharedKernel) | 0.1.0 | MasonLab | Base entity types and domain events for .NET domain models: id, audit and soft-… |
-| 2026-12-15 18:59:11 | [NetCoreBackend.NArchitecture.Core.RateLimiting](https://www.nuget.org/packages/NetCoreBackend.NArchitecture.Core.RateLimiting) | 1.0.0 | Caner Demirkol, Contributors | Provide rate limiting whose values change at run time: a shared Redis counter f… |
-| 2026-12-15 19:06:30 | [Dwekat.Praytime.Client](https://www.nuget.org/packages/Dwekat.Praytime.Client) | 0.1.0 | Praytime.Client | Server-side .NET client for the Praytime prayer times API. |
-| 2026-12-15 19:12:47 | [PlugsterNet](https://www.nuget.org/packages/PlugsterNet) | 1.0.0 | David Scheliga | ASP.NET plugin framework |
-| 2026-12-15 19:13:27 | [Gefvert.Cfgc.Build](https://www.nuget.org/packages/Gefvert.Cfgc.Build) | 0.1.0 | Mats Gefvert | Compiles cfgc .def.yaml/.def.json files on build, and copies the compiled .conf… |
+| 2026-12-15 19:35:54 | [Rulidot.Aspire.Hosting](https://www.nuget.org/packages/Rulidot.Aspire.Hosting) | 0.1.0 | Mayuki Sawatari | Run an Aspire AppHost's containers on Rulidot, with no Docker: builder.UseRulid… |
+| 2026-12-15 19:35:55 | [Rulidot.Host](https://www.nuget.org/packages/Rulidot.Host) | 0.1.0 | Mayuki Sawatari | The host of Rulidot's Linux kernel: WASI, the kernel's CPUs and tasks, and its… |
+| 2026-12-15 19:35:56 | [rulic](https://www.nuget.org/packages/rulic) | 0.1.0 | Mayuki Sawatari | The rulic command: OCI (Docker) containers on Rulidot, each in a Linux micro-VM… |
+| 2026-12-15 19:35:56 | [Rulidot](https://www.nuget.org/packages/Rulidot) | 0.1.0 | Mayuki Sawatari | Linux on .NET: boot a Linux guest (aarch64 user space: Alpine, Debian or a Busy… |
+| 2026-12-15 19:35:57 | [Rulidot.Runtime](https://www.nuget.org/packages/Rulidot.Runtime) | 0.1.0 | Mayuki Sawatari | The runtime of Rulidot: a WebAssembly-to-CIL compiler and the runtime that the… |
+| 2026-12-15 19:35:57 | [MasonLab.DesignTokens](https://www.nuget.org/packages/MasonLab.DesignTokens) | 0.1.0 | MasonLab | Read W3C Design Tokens (DTCG 2025.10) in .NET and generate CSS, Tailwind, SCSS,… |
+| 2026-12-15 19:35:58 | [Rulidot.Kernel](https://www.nuget.org/packages/Rulidot.Kernel) | 0.1.0 | Mayuki Sawatari | The Linux kernel that Rulidot runs: upstream unkernel's kernel (WebAssembly) bu… |
+| 2026-12-15 19:35:58 | [MasonLab.DesignTokens.Tool](https://www.nuget.org/packages/MasonLab.DesignTokens.Tool) | 0.1.0 | MasonLab | The design-tokens command: generate CSS, Tailwind, SCSS, C#, TypeScript, XAML,… |
+| 2026-12-15 19:35:59 | [Rulidot.Containers](https://www.nuget.org/packages/Rulidot.Containers) | 0.1.0 | Mayuki Sawatari | OCI (Docker) containers on Rulidot: pull linux/arm64 images, run each container… |
+| 2026-12-15 19:35:59 | [Rulidot.Containers.DockerApi](https://www.nuget.org/packages/Rulidot.Containers.DockerApi) | 0.1.0 | Mayuki Sawatari | A Docker Engine API server over Rulidot.Containers, so that the docker CLI, Tes… |
+| 2026-12-15 19:36:00 | [Rulidot.Testcontainers](https://www.nuget.org/packages/Rulidot.Testcontainers) | 0.1.0 | Mayuki Sawatari | Run Testcontainers' containers on Rulidot, with no Docker: referenced by a test… |
+| 2026-12-15 19:36:01 | [Rulidot.Cli](https://www.nuget.org/packages/Rulidot.Cli) | 0.1.0 | Mayuki Sawatari | The rulidot command: boot Rulidot's Linux (aarch64 user space: Alpine, Debian o… |
+| 2026-12-15 19:40:42 | [ETLBox.Aws.Storage](https://www.nuget.org/packages/ETLBox.Aws.Storage) | 3.12.0 | ETLBoxperts GmbH | This is the Tables connector for ETLBox. It supports working with Azure Table S… |
+| 2026-12-15 19:41:07 | [ETLBox.Azure.Storage](https://www.nuget.org/packages/ETLBox.Azure.Storage) | 3.12.0 | ETLBoxperts GmbH | This is the Azure Blob Storage connector for ETLBox. It cd C:\Users\AndreasLenn… |
+| 2026-12-15 19:41:43 | [Cadmus.Export.Json](https://www.nuget.org/packages/Cadmus.Export.Json) | 18.2.0 | Daniele Fusi | Cadmus export JSON components. |
+| 2026-12-15 19:41:51 | [Cadmus.Api.Security](https://www.nuget.org/packages/Cadmus.Api.Security) | 18.2.0 | Daniele Fusi | Cadmus API security: security headers, HTTPS, CORS, forwarded headers, safe pro… |
+| 2026-12-15 19:45:37 | [ETLBox.GoogleCloud.Storage](https://www.nuget.org/packages/ETLBox.GoogleCloud.Storage) | 3.12.0 | ETLBoxperts GmbH | This is the Tables connector for ETLBox. It supports working with Azure Table S… |
+| 2026-12-15 19:45:53 | [MasonLab.Subscriptions.Polar](https://www.nuget.org/packages/MasonLab.Subscriptions.Polar) | 0.1.0 | MasonLab | Polar (polar.sh) payment provider for MasonLab.Subscriptions: hosted checkouts,… |
+| 2026-12-15 19:45:53 | [MasonLab.Subscriptions.EntityFrameworkCore](https://www.nuget.org/packages/MasonLab.Subscriptions.EntityFrameworkCore) | 0.1.0 | MasonLab | EF Core storage for MasonLab.Subscriptions: one call maps plans, prices, subscr… |
+| 2026-12-15 19:45:54 | [MasonLab.Subscriptions](https://www.nuget.org/packages/MasonLab.Subscriptions) | 0.1.0 | MasonLab | A subscription billing engine for .NET, without I/O: the subscription state mac… |
+| 2026-12-15 19:57:39 | [AWSSDK.CODA](https://www.nuget.org/packages/AWSSDK.CODA) | 4.1.100 | Amazon Web Services | The Amazon Web Services SDK for .NET - AWS IAM CODA |
 
 ## Data source
 
