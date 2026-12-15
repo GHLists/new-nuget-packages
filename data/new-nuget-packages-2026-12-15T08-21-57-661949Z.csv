@@ -1,0 +1,16 @@
+created_at,package,version,authors,description
+2026-12-15T07:27:19.08Z,ZhEaIsNsAaBn.Serilog.BasicLog,0.9.0,Hassan Ragai,"Lean Serilog registration for ASP.NET Core with a fluent builder: bootstrap logger, console and rolling file sinks (Compact JSON outside Development, readable template in Development), async sink wrapping, correlation and enrichment verbs, [LogIgnore] destructuring with sensitive-name redaction, on…"
+2026-12-15T07:27:21.207Z,ZhEaIsNsAaBn.OpenAPI.Basics,0.9.0,Hassan Ragai,"OpenAPI basics for ASP.NET Core on the native Microsoft.AspNetCore.OpenApi generator (no Swashbuckle): fluent builder registration, per-version documents, security schemes wired from authentication, BaseResponse/Error envelope schemas with ProblemDetails error responses and auto-generated error exa…"
+2026-12-15T07:27:23.963Z,ZhEaIsNsAaBn.Domain,0.9.0,Hassan Ragai,"Entity contracts for .NET: base, audit, soft-delete and status interfaces with value-type keys, plus role attributes (soft-delete flag, created/updated/deleted stamps, seed ignore) for entities that do not implement the interfaces. Contracts and attributes only - zero dependencies, no EF Core, no A…"
+2026-12-15T07:29:44.97Z,Aprillz.MewUI.Framebuffer,0.23.0,Aprillz,"MewUI metapackage for the Linux framebuffer - includes Core, the framebuffer platform host (DRM/KMS or fbdev, libinput), and the MewVG (NanoVG/EGL) rendering backend."
+2026-12-15T07:33:52.307Z,Fishwork.UnityRoslyn,0.1.0,猫咪红茶,Fishwork Unity Roslyn 源生成器公共基础设施：代码写入器、符号读取、诊断与增量管线、字面量/标识符/符号扩展等通用能力，以源码文件形式随消费方项目编译。
+2026-12-15T07:42:15.293Z,VideoApp,1.0.0,VideoApp,Package Description
+2026-12-15T07:46:55.523Z,MartinsDi,1.0.0,Martin R. Han,Unconventional light-weight C# dependency injection framework facilitated by source generation.
+2026-12-15T07:47:09.133Z,Packld,0.1.4,Summpot,Compress .NET Native AOT executables and shared libraries during linking. Includes the packld driver for Windows and Linux on x64 and Arm64.
+2026-12-15T07:55:36.503Z,GISEye.Toolset.Templates,0.10.0,JDHui,dotnet new templates for GISEye toolsets.
+2026-12-15T07:58:03.197Z,Mediana.Containers.Mxf,0.1.93,Vadim Belov,Managed multimedia building blocks for .NET.
+2026-12-15T08:05:11.277Z,PowerPrompt.win-x64,1.0.0,Stefan Greve,"Renders the PowerShell prompt of profile.ps1 as a native executable that reads the Git state from the repository files, without starting git."
+2026-12-15T08:05:12.86Z,PowerPrompt.linux-x64,1.0.0,Stefan Greve,"Renders the PowerShell prompt of profile.ps1 as a native executable that reads the Git state from the repository files, without starting git."
+2026-12-15T08:05:14.44Z,PowerPrompt.osx-arm64,1.0.0,Stefan Greve,"Renders the PowerShell prompt of profile.ps1 as a native executable that reads the Git state from the repository files, without starting git."
+2026-12-15T08:05:16.153Z,PowerPrompt,1.0.0,Stefan Greve,"Renders the PowerShell prompt of profile.ps1 as a native executable that reads the Git state from the repository files, without starting git."
+2026-12-15T08:07:25.11Z,Rezvov.MathTools,1.0.0,Miron Rezvov,Simple mathematical operations library
