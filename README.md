@@ -12,27 +12,35 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 14:20 UTC
+## Latest list — 2026-12-15 15:22 UTC
 
-New packages created between 2026-12-15 13:21 UTC and 2026-12-15 14:20 UTC.
+New packages created between 2026-12-15 14:20 UTC and 2026-12-15 15:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-15T14-20-10-721275Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-15T15-22-18-310117Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-15 13:32:57 | [FstSharp](https://www.nuget.org/packages/FstSharp) | 0.1.0 | Mikhail Ilyushin | Finite state transducer library for .NET. Dependency-free and AOT-compatible. |
-| 2026-12-15 13:33:09 | [Vela.Avalonia.Mobile](https://www.nuget.org/packages/Vela.Avalonia.Mobile) | 0.3.0 | Vela.Avalonia Contributors | Mobile navigation, sheets, safe areas, and touch gestures for Vela.Avalonia. |
-| 2026-12-15 13:40:39 | [DynamicDave.Umbraco.TranslationHealth](https://www.nuget.org/packages/DynamicDave.Umbraco.TranslationHealth) | 19.0.0 | DynamicDave | Shows which pages are translated, missing, outdated or unpublished per language… |
-| 2026-12-15 13:48:13 | [CacheOrchestrator.AspNetCore.FusionCache](https://www.nuget.org/packages/CacheOrchestrator.AspNetCore.FusionCache) | 3.1.0 | Ales Marinsek | FusionCache Output Cache store for CacheOrchestrator.AspNetCore. |
-| 2026-12-15 13:54:11 | [Doka.Graph](https://www.nuget.org/packages/Doka.Graph) | 10.0.0 | Dominic Kalkbrenner | Typed graph semantics and algorithms independent of Entity Framework Core. |
-| 2026-12-15 13:54:53 | [Doka.EntityFrameworkCore.Graph](https://www.nuget.org/packages/Doka.EntityFrameworkCore.Graph) | 10.0.0 | Dominic Kalkbrenner | Typed graph mapping and host integration for Entity Framework Core. |
-| 2026-12-15 13:55:33 | [Doka.EntityFrameworkCore.Graph.MySql](https://www.nuget.org/packages/Doka.EntityFrameworkCore.Graph.MySql) | 10.0.0 | Dominic Kalkbrenner | MySQL and MariaDB graph integration through the Doka EF Core provider. |
-| 2026-12-15 13:56:14 | [Doka.EntityFrameworkCore.Graph.Postgres](https://www.nuget.org/packages/Doka.EntityFrameworkCore.Graph.Postgres) | 10.0.0 | Dominic Kalkbrenner | PostgreSQL integration for the shared typed EF Core graph execution. |
-| 2026-12-15 13:56:53 | [Doka.EntityFrameworkCore.Graph.Sqlite](https://www.nuget.org/packages/Doka.EntityFrameworkCore.Graph.Sqlite) | 10.0.0 | Dominic Kalkbrenner | SQLite integration for the shared typed EF Core graph execution. |
-| 2026-12-15 13:57:33 | [Doka.EntityFrameworkCore.Graph.SqlServer](https://www.nuget.org/packages/Doka.EntityFrameworkCore.Graph.SqlServer) | 10.0.0 | Dominic Kalkbrenner | SQL Server integration for the shared typed EF Core graph execution. |
-| 2026-12-15 13:59:01 | [Kiyote.Code](https://www.nuget.org/packages/Kiyote.Code) | 0.1.0 | Todd Lang | Libraries for AWS, buffers, data access, files, geometry, imaging, mathematics,… |
-| 2026-12-15 14:03:48 | [Muonroi.SecurityTesting.Enterprise](https://www.nuget.org/packages/Muonroi.SecurityTesting.Enterprise) | 3.0.0 | Le Anh Phi | Commercial runtime security audit engine for Muonroi applications: 7-persona JW… |
-| 2026-12-15 14:03:58 | [Muonroi.SecurityTesting](https://www.nuget.org/packages/Muonroi.SecurityTesting) | 3.0.0 | Le Anh Phi | Runtime API security anatomy scanner, static OWASP policy gate, 1-at-a-time val… |
+| 2026-12-15 14:21:21 | [Codeer.LowCode.Blazor.Connectors.M365.Server](https://www.nuget.org/packages/Codeer.LowCode.Blazor.Connectors.M365.Server) | 0.1.0 | Codeer | Microsoft 365 connector for Elaphos. Binds modules to SharePoint Online lists a… |
+| 2026-12-15 14:21:29 | [Codeer.LowCode.Blazor.Connectors.M365.Extras](https://www.nuget.org/packages/Codeer.LowCode.Blazor.Connectors.M365.Extras) | 0.1.0 | Codeer | Connects Codeer.LowCode.Blazor.Extras to Microsoft 365 for Elaphos. Delivers th… |
+| 2026-12-15 14:21:36 | [Codeer.LowCode.Blazor.Connectors.M365.Designer](https://www.nuget.org/packages/Codeer.LowCode.Blazor.Connectors.M365.Designer) | 0.1.0 | Codeer | Designer support for Codeer.LowCode.Blazor.Connectors.M365.Server. Registers th… |
+| 2026-12-15 14:23:34 | [SoftBand.Notification.Client](https://www.nuget.org/packages/SoftBand.Notification.Client) | 1.0.1 | SoftBand | SoftBand Notification Client library for Blazor WebAssembly applications, suppo… |
+| 2026-12-15 14:24:29 | [Lait.Umbraco.BunnyStream](https://www.nuget.org/packages/Lait.Umbraco.BunnyStream) | 0.1.0 | LAIT | Pick, upload and manage Bunny.net Stream videos from the Umbraco backoffice: a… |
+| 2026-12-15 14:25:16 | [SqlServerCe.Managed](https://www.nuget.org/packages/SqlServerCe.Managed) | 1.0.0 | System.Data.SqlServerCe.Manag… | Fully managed SQL Server Compact provider for .NET 8 and later. Read and write… |
+| 2026-12-15 14:35:15 | [MewUI.NaiveUI](https://www.nuget.org/packages/MewUI.NaiveUI) | 0.1.0 | MewUI.NaiveUI Contributors | NaiveUI design system theme pack and extended controls for Aprillz.MewUI. |
+| 2026-12-15 14:43:26 | [Respect.CommandLine.Typed](https://www.nuget.org/packages/Respect.CommandLine.Typed) | 1.0.0 | Respect | Optional typed command contract and Roslyn source generator for Respect.Command… |
+| 2026-12-15 14:43:39 | [Duxel.Browser.App](https://www.nuget.org/packages/Duxel.Browser.App) | 0.5.0 | dimohy | Publish .NET 11 screens and games as native WebAssembly with WebGPU and WebGL 2… |
+| 2026-12-15 14:43:49 | [Duxel.Game.Server](https://www.nuget.org/packages/Duxel.Game.Server) | 0.5.0 | dimohy | Host one game per server instance with QUIC, optional WebSocket players, shared… |
+| 2026-12-15 14:43:57 | [Duxel.GameHost](https://www.nuget.org/packages/Duxel.GameHost) | 0.5.0 | dimohy | Run an independent game server with QUIC, optional WebSocket players, local HTT… |
+| 2026-12-15 14:45:17 | [Altinn.Authorization.ServiceDefaults.Cache](https://www.nuget.org/packages/Altinn.Authorization.ServiceDefaults.Cache) | 7.0.0 | Altinn.Authorization.ServiceD… | Package Description |
+| 2026-12-15 14:48:04 | [Quacker](https://www.nuget.org/packages/Quacker) | 1.0.0 | Ben Mazzarol | Compile time Duck typing for C# |
+| 2026-12-15 14:52:30 | [NCode.Registration.Analyzers](https://www.nuget.org/packages/NCode.Registration.Analyzers) | 1.2.0 | NCode Group | Roslyn analyzers that report, as build warnings, the registration smells a comp… |
+| 2026-12-15 14:55:57 | [Meziantou.Framework.Globalization.Dates](https://www.nuget.org/packages/Meziantou.Framework.Globalization.Dates) | 1.0.0 | meziantou | Format dates and times in hundreds of locales from the fields to display ("Jan… |
+| 2026-12-15 14:55:57 | [Meziantou.Framework.Globalization.DisplayNames](https://www.nuget.org/packages/Meziantou.Framework.Globalization.DisplayNames) | 1.0.0 | meziantou | Get the names of languages, regions, scripts and calendars in hundreds of local… |
+| 2026-12-15 14:55:57 | [Meziantou.Framework.Globalization.Lists](https://www.nuget.org/packages/Meziantou.Framework.Globalization.Lists) | 1.0.0 | meziantou | Format lists of items ("a, b, and c", "a or b") in hundreds of locales, with th… |
+| 2026-12-15 14:55:58 | [Meziantou.Framework.Globalization.PluralRules](https://www.nuget.org/packages/Meziantou.Framework.Globalization.PluralRules) | 1.0.0 | meziantou | Select the plural form of a number in more than 200 languages, with the plural… |
+| 2026-12-15 14:55:58 | [Meziantou.Framework.Globalization.Locales](https://www.nuget.org/packages/Meziantou.Framework.Globalization.Locales) | 1.0.0 | meziantou | The conventions of a locale from the Unicode CLDR: first day of the week, weeke… |
+| 2026-12-15 14:55:58 | [Meziantou.Framework.Globalization.RelativeTime](https://www.nuget.org/packages/Meziantou.Framework.Globalization.RelativeTime) | 1.0.0 | meziantou | Format relative times ("in 3 days", "yesterday", "il y a 2 heures") in hundreds… |
+| 2026-12-15 14:55:58 | [Meziantou.Framework.Globalization.Units](https://www.nuget.org/packages/Meziantou.Framework.Globalization.Units) | 1.0.0 | meziantou | Format measures ("42.5 km/h", "3 kilograms"), compact numbers ("1.2K", "3,4 Mio… |
 
 ## Data source
 
