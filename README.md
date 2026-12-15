@@ -12,21 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 05:21 UTC
+## Latest list — 2026-12-15 06:19 UTC
 
-New packages created between 2026-12-15 04:20 UTC and 2026-12-15 05:21 UTC.
+New packages created between 2026-12-15 05:21 UTC and 2026-12-15 06:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-15T05-21-04-065101Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-15T06-19-43-732857Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-15 04:38:30 | [Stunts.Extensions](https://www.nuget.org/packages/Stunts.Extensions) | 1.0.0-rc | Daniel Cazzulino | Synchronization, logging, metrics, tracing, data annotation, and guard behavior… |
-| 2026-12-15 04:38:30 | [ManualStunts](https://www.nuget.org/packages/ManualStunts) | 1.0.0-rc | Daniel Cazzulino | An example of hand-coding stunts using the behavior pipeline directly. This is… |
-| 2026-12-15 04:38:31 | [Stunts.CompiledProxy](https://www.nuget.org/packages/Stunts.CompiledProxy) | 1.0.0-rc | Daniel Cazzulino | An extensible source generator library for arbitrary stunt (a.k.a. dynamic prox… |
-| 2026-12-15 04:53:50 | [SpiralLab.RealLink2](https://www.nuget.org/packages/SpiralLab.RealLink2) | 1.0.0 | (c)SpiralLAB (hcchoi@spiralla… | Build MQTT 5 clients for semiconductor and display equipment. Exchange JSON and… |
-| 2026-12-15 04:54:01 | [SpiralLab.RealLink2.Gateway](https://www.nuget.org/packages/SpiralLab.RealLink2.Gateway) | 1.0.0 | (c)SpiralLAB (hcchoi@spiralla… | Connect industrial devices and factory hosts to RealLink2 MQTT topics. Map PLC… |
-| 2026-12-15 05:06:44 | [Apick.Api](https://www.nuget.org/packages/Apick.Api) | 1.0.0 | APICK | Dependency-free .NET client for the APICK RESTful API: Korean business lookup,… |
-| 2026-12-15 05:09:08 | [MartinsLog](https://www.nuget.org/packages/MartinsLog) | 1.0.0 | Martin R. Han | Light-weight C# library providing an ILogger abstraction, utility methods, simp… |
+| 2026-12-15 05:43:44 | [Patina.Runtime.Native](https://www.nuget.org/packages/Patina.Runtime.Native) | 2.0.0 | Tom Laird-McConnell | Native-memory allocators checked by the Patina ownership analyzer: NativeBuffer… |
+| 2026-12-15 05:54:35 | [Metigator.NumberSystem.HH](https://www.nuget.org/packages/Metigator.NumberSystem.HH) | 1.0.0 | Hamdy Hegazy | A package to Convert from number system to any other number system |
+| 2026-12-15 05:58:35 | [MasonLab.CommandLine](https://www.nuget.org/packages/MasonLab.CommandLine) | 0.1.0 | MasonLab | Small helpers for System.CommandLine 3: fluent With/Does to build commands in o… |
+| 2026-12-15 05:59:29 | [Linthing.Led.Core](https://www.nuget.org/packages/Linthing.Led.Core) | 0.0.2026.1215 | Linthing.Net | LED 车道显示屏统一接入库：一套 ILedDevice 接口覆盖 DtLed（485 通用协议 V2.8）、HmLed（红门 V2.2）、FkLed（显示语… |
+| 2026-12-15 05:59:58 | [api-version-platform](https://www.nuget.org/packages/api-version-platform) | 1.0.2 | mohammad-wq | Version your API documentation from one Markdown file, publish it to the cloud:… |
 
 ## Data source
 

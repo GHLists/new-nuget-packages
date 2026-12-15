@@ -1,0 +1,6 @@
+created_at,package,version,authors,description
+2026-12-15T05:43:44.82Z,Patina.Runtime.Native,2.0.0,Tom Laird-McConnell,"Native-memory allocators checked by the Patina ownership analyzer: NativeBufferPool<T> (fixed slots, handed out as NativeBuffer<T>), NativeArena (a bump arena freed all at once), NativeHeap, the INativeAllocator layer under them, and NativeMemoryManager<T> for Memory<T> APIs. They implement Patina.…"
+2026-12-15T05:54:35.753Z,Metigator.NumberSystem.HH,1.0.0,Hamdy Hegazy,A package to Convert from number system to any other number system
+2026-12-15T05:58:35.223Z,MasonLab.CommandLine,0.1.0,MasonLab,"Small helpers for System.CommandLine 3: fluent With/Does to build commands in one expression, enum options that reject undefined values such as -t 9, comma-separated and key=value options, value checks, and a Run method with fixed exit codes (0 done, 1 failed, 2 usage), error prefixes, exception-to…"
+2026-12-15T05:59:29.673Z,Linthing.Led.Core,0.0.2026.1215,Linthing.Net,LED 车道显示屏统一接入库：一套 ILedDevice 接口覆盖 DtLed（485 通用协议 V2.8）、HmLed（红门 V2.2）、FkLed（显示语音控制卡）三家厂商，零第三方依赖，支持 .NET 8 与 .NET 10。
+2026-12-15T05:59:58.2Z,api-version-platform,1.0.2,mohammad-wq,"Version your API documentation from one Markdown file, publish it to the cloud: the `avp` CLI plus a local web UI."
