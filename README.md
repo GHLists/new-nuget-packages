@@ -12,21 +12,26 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 17:19 UTC
+## Latest list — 2026-12-15 18:20 UTC
 
-New packages created between 2026-12-15 16:21 UTC and 2026-12-15 17:19 UTC.
+New packages created between 2026-12-15 17:19 UTC and 2026-12-15 18:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-15T17-19-32-654537Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-15T18-20-33-558379Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-15 16:38:43 | [JavaScriptSharp](https://www.nuget.org/packages/JavaScriptSharp) | 1.0.0 | Joel Christner | JavaScriptSharp is a simple library to integrate JavaScript code into your appl… |
-| 2026-12-15 16:40:04 | [PANiXiDA.Core.ArchitectureTests.Presentation.Http](https://www.nuget.org/packages/PANiXiDA.Core.ArchitectureTests.Presentation.Http) | 1.0.7 | PANiXiDA | Reusable architecture tests for HTTP endpoint groups in .NET applications. |
-| 2026-12-15 16:40:25 | [OSKSoft.OSKPugPdf](https://www.nuget.org/packages/OSKSoft.OSKPugPdf) | 0.9.0 | Samuele Gaggioli (from the wo… | Drop-in replacement of PugPdf and OSKSoft.OSKPugPdf.Legacy that converts HTML t… |
-| 2026-12-15 16:47:01 | [ReindeerRenderingKernel](https://www.nuget.org/packages/ReindeerRenderingKernel) | 0.1.0-alpha | Ian Johnson | A layered graph layout engine derived from the layered algorithm of the Eclipse… |
-| 2026-12-15 16:51:30 | [Orkosi](https://www.nuget.org/packages/Orkosi) | 0.1.0 | Orkosi | The official .NET library for the Orkosi API: create products, run tasks, publi… |
-| 2026-12-15 17:00:29 | [Wiaoj.Idempotency.StackExchangeRedis](https://www.nuget.org/packages/Wiaoj.Idempotency.StackExchangeRedis) | 0.5.9-alpha | wiaoj | Redis-backed idempotency storage. |
-| 2026-12-15 17:00:39 | [Wiaoj.DistributedCounter.StackExchangeRedis](https://www.nuget.org/packages/Wiaoj.DistributedCounter.StackExchangeRedis) | 0.5.9-alpha | wiaoj | Redis-backed distributed counters for Wiaoj.DistributedCounter. |
+| 2026-12-15 17:32:03 | [Skathi.Runtime.osx-arm64](https://www.nuget.org/packages/Skathi.Runtime.osx-arm64) | 0.13.0 | Skathi | Prebuilt Skathi desktop and development engines for osx-arm64. |
+| 2026-12-15 17:32:07 | [Skathi.Runtime.win-x64](https://www.nuget.org/packages/Skathi.Runtime.win-x64) | 0.13.0 | Skathi | Prebuilt Skathi desktop and development engines for win-x64. |
+| 2026-12-15 17:32:14 | [Skathi.Runtime.linux-x64](https://www.nuget.org/packages/Skathi.Runtime.linux-x64) | 0.13.0 | Skathi | Prebuilt Skathi desktop and development engines for linux-x64. |
+| 2026-12-15 17:32:21 | [Skathi.Runtime.linux-arm64](https://www.nuget.org/packages/Skathi.Runtime.linux-arm64) | 0.13.0 | Skathi | Prebuilt Skathi desktop and development engines for linux-arm64. |
+| 2026-12-15 17:32:21 | [Skathi.Hosting](https://www.nuget.org/packages/Skathi.Hosting) | 0.13.0 | Skathi | Skathi Generic Host integration, native module generator and build targets. |
+| 2026-12-15 17:33:31 | [SkyEditor.CtrToolkit](https://www.nuget.org/packages/SkyEditor.CtrToolkit) | 3.0.1 | SkyEditor.CtrToolkit | Library for opening and editing Nintendo 3DS ROM files |
+| 2026-12-15 17:34:30 | [AlibabaCloud.SDK.AccessAnalyzer20240201](https://www.nuget.org/packages/AlibabaCloud.SDK.AccessAnalyzer20240201) | 1.0.0 | Alibaba Cloud | Alibaba Cloud AccessAnalyzer (20240201) SDK Library for .NET |
+| 2026-12-15 17:41:58 | [Crela.License](https://www.nuget.org/packages/Crela.License) | 1.2.0 | Crela | License verification SDK for Crela marketplace tools (.NET, Unity). Reads the J… |
+| 2026-12-15 17:43:23 | [ZipLogger.BotProtection.AspNetCore](https://www.nuget.org/packages/ZipLogger.BotProtection.AspNetCore) | 1.0.1 | Ahaliav Fox | Server-side Bot Protection for ASP.NET Core on ZipLogger: middleware that enfor… |
+| 2026-12-15 17:43:35 | [Oznerol-Logan-Gman.GameTools](https://www.nuget.org/packages/Oznerol-Logan-Gman.GameTools) | 1.0.0 | Oznerol-Logan-Gman | Game utilities for instructional use. |
+| 2026-12-15 17:50:53 | [Taskferry.Generator](https://www.nuget.org/packages/Taskferry.Generator) | 0.1.0 | redd34 | Roslyn source generator for taskferry: turns the #[dotnet_export] bindings mani… |
+| 2026-12-15 17:50:53 | [Taskferry.Runtime](https://www.nuget.org/packages/Taskferry.Runtime) | 0.1.0 | redd34 | Runtime for taskferry: NativeAOT-compatible bridge from async Rust (Tokio, Stre… |
 
 ## Data source
 

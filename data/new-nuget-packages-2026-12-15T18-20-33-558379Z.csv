@@ -1,0 +1,13 @@
+created_at,package,version,authors,description
+2026-12-15T17:32:03.23Z,Skathi.Runtime.osx-arm64,0.13.0,Skathi,Prebuilt Skathi desktop and development engines for osx-arm64.
+2026-12-15T17:32:07.73Z,Skathi.Runtime.win-x64,0.13.0,Skathi,Prebuilt Skathi desktop and development engines for win-x64.
+2026-12-15T17:32:14.707Z,Skathi.Runtime.linux-x64,0.13.0,Skathi,Prebuilt Skathi desktop and development engines for linux-x64.
+2026-12-15T17:32:21.197Z,Skathi.Runtime.linux-arm64,0.13.0,Skathi,Prebuilt Skathi desktop and development engines for linux-arm64.
+2026-12-15T17:32:21.783Z,Skathi.Hosting,0.13.0,Skathi,"Skathi Generic Host integration, native module generator and build targets."
+2026-12-15T17:33:31.013Z,SkyEditor.CtrToolkit,3.0.1,SkyEditor.CtrToolkit,Library for opening and editing Nintendo 3DS ROM files
+2026-12-15T17:34:30.43Z,AlibabaCloud.SDK.AccessAnalyzer20240201,1.0.0,Alibaba Cloud,Alibaba Cloud AccessAnalyzer (20240201) SDK Library for .NET
+2026-12-15T17:41:58.29Z,Crela.License,1.2.0,Crela,"License verification SDK for Crela marketplace tools (.NET, Unity). Reads the JWT handed over by the Crela launcher from an environment variable or cache file and verifies it offline with Ed25519. No dependencies."
+2026-12-15T17:43:23.017Z,ZipLogger.BotProtection.AspNetCore,1.0.1,Ahaliav Fox,"Server-side Bot Protection for ASP.NET Core on ZipLogger: middleware that enforces the protection rules you configure in ZipLogger. It validates signed verification tokens locally (ES256, no network call per request), challenges or blocks unverified and automated traffic on protected pages and APIs…"
+2026-12-15T17:43:35.197Z,Oznerol-Logan-Gman.GameTools,1.0.0,Oznerol-Logan-Gman,Game utilities for instructional use.
+2026-12-15T17:50:53.447Z,Taskferry.Generator,0.1.0,redd34,"Roslyn source generator for taskferry: turns the #[dotnet_export] bindings manifest into C# bindings, copies the Rust native library to the output, and can pack native libraries per RID. Set TaskferryCargoTargetDir to your cargo target directory. Usually brought in by Taskferry.Runtime."
+2026-12-15T17:50:53.937Z,Taskferry.Runtime,0.1.0,redd34,"Runtime for taskferry: NativeAOT-compatible bridge from async Rust (Tokio, Stream) to .NET Task, IAsyncEnumerable and IMemoryOwner. Depends on Taskferry.Generator, which generates the bindings from the #[dotnet_export] manifest."
