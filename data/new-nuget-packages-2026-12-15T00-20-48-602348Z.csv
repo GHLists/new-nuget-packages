@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2026-12-14T23:27:57.417Z,Herrick.AI,1.0.0,Andrew Herrick,"One client for the AI plans and keys you already have: Claude, ChatGPT and Codex, Gemini, Grok, Azure AI Foundry, Ollama and Foundry Local, through their command lines and APIs. It uses your plans first, moves on when one runs out or fails, and spends money only if you allow it."
+2026-12-14T23:28:13.1Z,PaymentProviders.Api.Airwallex,1.0.0,Roman Lytvyn,.NET client for the Airwallex API
+2026-12-14T23:31:05.917Z,White.Functional,1.0.0,Tamas Feher,"Lightweight, ROP-free Result and Error primitives for modern .NET."
+2026-12-14T23:47:13.853Z,ComponStat,1.2.0,EPCVR,"ComponStat is a C# Libary for viewing component status and information, for an example: Usage, Temperature, VRam, Ram, Storage, Usage, and Clock Speed."
+2026-12-14T23:50:44.75Z,its99studios.GDC.Mono,2.0.0,its99studios,GDC dialogue language compiler and runtime for Godot .NET projects.
+2026-12-14T23:53:57.98Z,OpenPhysical.TinyCryptoNet,3.0.0,Mistial Dev,"Tiny-Crypto for .NET 8 with span-based AES and SHA-2, X.509 and CMS validation, PIV and TWIC formats, GlobalPlatform SCP and OSDP Secure Channel. Requires the matching native library."
+2026-12-14T23:55:13.487Z,UniversalOffice.Fonts,0.11.0,Eric Kono,"Open fonts for the UniversalOffice .NET converters (optional): the Noto families that draw the scripts the Office fonts' metric substitutes lack — Arabic, Hebrew, Syriac, Thaana, the Indic scripts, Thai, Lao, Khmer, Myanmar, Tibetan, Georgian, Armenian, Ethiopic, Cherokee, Mongolian, Yi, mathematic…"
+2026-12-14T23:58:43.25Z,MESCIUS.ActiveReports.AI.Web.ja,20.2.0,MESCIUS inc.,ActiveReports AI Web は、WebデザイナにAI帳票機能を統合するASP.NET Coreミドルウェアを提供します。AIアシスタンスライブラリを使用して、レポートの作成やデータ領域の生成をサポートします。
+2026-12-15T00:02:26.473Z,Arc56.Generated.n-a-n-d-a-n.ScholarStream,1.0.1.2026121423,n-a-n-d-a-n,Generated ARC-56 Algorand smart-contract clients for n-a-n-d-a-n/ScholarStream.
+2026-12-15T00:04:44.45Z,MESCIUS.ActiveReports.Design.AI.Reporting.ja,20.2.3,MESCIUS inc.,ActiveReportsは、.NET または .NET Frameworkアプリで帳票を作成するライブラリです。

@@ -12,18 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 23:21 UTC
+## Latest list — 2026-12-15 00:20 UTC
 
-New packages created between 2026-12-14 22:21 UTC and 2026-12-14 23:21 UTC.
+New packages created between 2026-12-14 23:21 UTC and 2026-12-15 00:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-14T23-21-20-27054Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-15T00-20-48-602348Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-14 22:50:49 | [ManagedCompressions.Xz](https://www.nuget.org/packages/ManagedCompressions.Xz) | 0.5.0 | Evariops | The XZ format (.xz, LZMA2) in fully managed C#: liblzma 5.8.4's bytes and verdi… |
-| 2026-12-14 22:50:50 | [ManagedCompressions.Zlib](https://www.nuget.org/packages/ManagedCompressions.Zlib) | 0.5.0 | Evariops | DEFLATE (RFC 1951), zlib (RFC 1950) and gzip (RFC 1952) in fully managed C#: zl… |
-| 2026-12-14 22:54:08 | [Boring](https://www.nuget.org/packages/Boring) | 0.1.0 | MDA2AV | A boring epoll TCP engine for .NET. A few reactor threads only wait and accept,… |
-| 2026-12-14 23:06:26 | [Nikita.Lab5Demo.20261215](https://www.nuget.org/packages/Nikita.Lab5Demo.20261215) | 1.0.0 | PolyakovNikita | Учебная библиотека для демонстрации public и internal. |
+| 2026-12-14 23:27:57 | [Herrick.AI](https://www.nuget.org/packages/Herrick.AI) | 1.0.0 | Andrew Herrick | One client for the AI plans and keys you already have: Claude, ChatGPT and Code… |
+| 2026-12-14 23:28:13 | [PaymentProviders.Api.Airwallex](https://www.nuget.org/packages/PaymentProviders.Api.Airwallex) | 1.0.0 | Roman Lytvyn | .NET client for the Airwallex API |
+| 2026-12-14 23:31:05 | [White.Functional](https://www.nuget.org/packages/White.Functional) | 1.0.0 | Tamas Feher | Lightweight, ROP-free Result and Error primitives for modern .NET. |
+| 2026-12-14 23:47:13 | [ComponStat](https://www.nuget.org/packages/ComponStat) | 1.2.0 | EPCVR | ComponStat is a C# Libary for viewing component status and information, for an… |
+| 2026-12-14 23:50:44 | [its99studios.GDC.Mono](https://www.nuget.org/packages/its99studios.GDC.Mono) | 2.0.0 | its99studios | GDC dialogue language compiler and runtime for Godot .NET projects. |
+| 2026-12-14 23:53:57 | [OpenPhysical.TinyCryptoNet](https://www.nuget.org/packages/OpenPhysical.TinyCryptoNet) | 3.0.0 | Mistial Dev | Tiny-Crypto for .NET 8 with span-based AES and SHA-2, X.509 and CMS validation,… |
+| 2026-12-14 23:55:13 | [UniversalOffice.Fonts](https://www.nuget.org/packages/UniversalOffice.Fonts) | 0.11.0 | Eric Kono | Open fonts for the UniversalOffice .NET converters (optional): the Noto familie… |
+| 2026-12-14 23:58:43 | [MESCIUS.ActiveReports.AI.Web.ja](https://www.nuget.org/packages/MESCIUS.ActiveReports.AI.Web.ja) | 20.2.0 | MESCIUS inc. | ActiveReports AI Web は、WebデザイナにAI帳票機能を統合するASP.NET Coreミドルウェアを提供します。AIアシスタンスライブラ… |
+| 2026-12-15 00:02:26 | [Arc56.Generated.n-a-n-d-a-n.ScholarStream](https://www.nuget.org/packages/Arc56.Generated.n-a-n-d-a-n.ScholarStream) | 1.0.1.2026121423 | n-a-n-d-a-n | Generated ARC-56 Algorand smart-contract clients for n-a-n-d-a-n/ScholarStream. |
+| 2026-12-15 00:04:44 | [MESCIUS.ActiveReports.Design.AI.Reporting.ja](https://www.nuget.org/packages/MESCIUS.ActiveReports.Design.AI.Reporting.ja) | 20.2.3 | MESCIUS inc. | ActiveReportsは、.NET または .NET Frameworkアプリで帳票を作成するライブラリです。 |
 
 ## Data source
 
