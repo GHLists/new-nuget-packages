@@ -1,0 +1,7 @@
+created_at,package,version,authors,description
+2026-12-15T10:35:45.453Z,KentOS.Bildirim.Client,1.0.0,KentOS,"KentOS.Bildirim bildirim sunucusunun (API v2) .NET istemcisi. SMS, e-posta, FCM push ve Telegram gönderir; durum sorgular; kimlik için yalnız Client ID + API anahtarı ister. Güvenli yeniden deneme (idempotency), tipli hatalar, DI ve Native AOT desteği."
+2026-12-15T10:39:44.79Z,QClr.Templates,0.2.2-preview,Allister Beharry,"dotnet new templates for QCLR, C# on QNX 8: qclr-rt (Tier 0, netrt1.0: ahead-of-time compiled, no GC), qclr-nano (Tier 1, netnano1.0: nanoCLR) and qclr-net10 (Tier 2, net10.0: Mono). Install with dotnet new install QClr.Templates::0.2.2-preview, then dotnet new qclr-rt -n MyApp. The projects use QC…"
+2026-12-15T10:49:56.587Z,Pacem.Mapping,2.0.1-alberti,Cristian Merighi,"Compile-time object mapping: a Roslyn source generator writes new-object, in-place, clone and LINQ projection mappings from partial method declarations."
+2026-12-15T10:50:46.933Z,TUnit.Impact.Cli,1.94.1-beta,Tom Longhurst,Experimental repository-wide TUnit test selection from Git changes before building test projects.
+2026-12-15T10:51:36.063Z,Mma.AI,11.1.0,MMA,"Provider-agnostic AI/LLM, structured JSON output, embeddings, and OpenTelemetry GenAI pipeline built on Microsoft.Extensions.AI for MMA solutions."
+2026-12-15T10:54:46.683Z,ZL.Iot.Runner.Infrastructure,1.2.0,dingyuw,Runner 存储基础设施：SqlSugar 会话、动态表、批量事务、窄表查询与 FieldMapping 写入
