@@ -1,0 +1,13 @@
+created_at,package,version,authors,description
+2026-12-15T18:39:39.107Z,Vlitz.Recording.Conformance,0.6.36,Vlitz,"The experience recording conformance suite: checks a game's recording manifest and fixtures against the contract, and proves its replay worker reproduces every checkpoint and refuses every mutation."
+2026-12-15T18:39:50.417Z,Vlitz.Recording.Contract,0.6.36,Vlitz,"The experience recording contract: its JSON Schemas and validator, the manifest hash, the data-class rules, and the shared replay runtime a game's replay worker runs with its own callbacks."
+2026-12-15T18:44:29.97Z,LindeId.Connector.Contracts,2.0.0,Linde ID,Contratos Protobuf y tipos gRPC para el intercambio de solicitudes y resultados entre Linde ID Connector y el servicio de verificación.
+2026-12-15T18:44:32.073Z,LindeId.Connector,2.0.0,Linde ID,SDK para conectar aplicaciones .NET 10 con Linde ID mediante gRPC saliente o REST y validar documentos con las fuentes de datos de tu organización.
+2026-12-15T18:52:34.013Z,NanoByte.Common.EtoForms.Mac,3.8.0,Bastian Eicher,Builds upon NanoByte.Common.EtoForms and adds native macOS implementations and styling for its controls.
+2026-12-15T18:52:35.26Z,NanoByte.Common.EtoForms.Gtk,3.8.0,Bastian Eicher,Builds upon NanoByte.Common.EtoForms and adds native GTK implementations and styling for its controls.
+2026-12-15T18:52:35.9Z,NanoByte.Common.EtoForms.WinForms,3.8.0,Bastian Eicher,Builds upon NanoByte.Common.EtoForms and adds native Windows Forms implementations and styling for its controls.
+2026-12-15T18:56:37.52Z,MasonLab.SharedKernel,0.1.0,MasonLab,"Base entity types and domain events for .NET domain models: id, audit and soft-delete interfaces with matching base classes, and aggregates that collect domain events for dispatch on save. No dependencies, no framework, trim- and AOT-safe."
+2026-12-15T18:59:11.78Z,NetCoreBackend.NArchitecture.Core.RateLimiting,1.0.0,"Caner Demirkol, Contributors","Provide rate limiting whose values change at run time: a shared Redis counter for several servers, server memory without Redis, a memory fallback while Redis is down, and endpoint-pattern custom policies."
+2026-12-15T19:06:30Z,Dwekat.Praytime.Client,0.1.0,Praytime.Client,Server-side .NET client for the Praytime prayer times API.
+2026-12-15T19:12:47.057Z,PlugsterNet,1.0.0,David Scheliga,ASP.NET plugin framework
+2026-12-15T19:13:27.61Z,Gefvert.Cfgc.Build,0.1.0,Mats Gefvert,"Compiles cfgc .def.yaml/.def.json files on build, and copies the compiled .config.yaml/.config.json files to the output. No global tool install required."

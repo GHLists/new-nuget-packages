@@ -12,26 +12,26 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 18:20 UTC
+## Latest list — 2026-12-15 19:19 UTC
 
-New packages created between 2026-12-15 17:19 UTC and 2026-12-15 18:20 UTC.
+New packages created between 2026-12-15 18:20 UTC and 2026-12-15 19:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-15T18-20-33-558379Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-15T19-19-44-18681Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-15 17:32:03 | [Skathi.Runtime.osx-arm64](https://www.nuget.org/packages/Skathi.Runtime.osx-arm64) | 0.13.0 | Skathi | Prebuilt Skathi desktop and development engines for osx-arm64. |
-| 2026-12-15 17:32:07 | [Skathi.Runtime.win-x64](https://www.nuget.org/packages/Skathi.Runtime.win-x64) | 0.13.0 | Skathi | Prebuilt Skathi desktop and development engines for win-x64. |
-| 2026-12-15 17:32:14 | [Skathi.Runtime.linux-x64](https://www.nuget.org/packages/Skathi.Runtime.linux-x64) | 0.13.0 | Skathi | Prebuilt Skathi desktop and development engines for linux-x64. |
-| 2026-12-15 17:32:21 | [Skathi.Runtime.linux-arm64](https://www.nuget.org/packages/Skathi.Runtime.linux-arm64) | 0.13.0 | Skathi | Prebuilt Skathi desktop and development engines for linux-arm64. |
-| 2026-12-15 17:32:21 | [Skathi.Hosting](https://www.nuget.org/packages/Skathi.Hosting) | 0.13.0 | Skathi | Skathi Generic Host integration, native module generator and build targets. |
-| 2026-12-15 17:33:31 | [SkyEditor.CtrToolkit](https://www.nuget.org/packages/SkyEditor.CtrToolkit) | 3.0.1 | SkyEditor.CtrToolkit | Library for opening and editing Nintendo 3DS ROM files |
-| 2026-12-15 17:34:30 | [AlibabaCloud.SDK.AccessAnalyzer20240201](https://www.nuget.org/packages/AlibabaCloud.SDK.AccessAnalyzer20240201) | 1.0.0 | Alibaba Cloud | Alibaba Cloud AccessAnalyzer (20240201) SDK Library for .NET |
-| 2026-12-15 17:41:58 | [Crela.License](https://www.nuget.org/packages/Crela.License) | 1.2.0 | Crela | License verification SDK for Crela marketplace tools (.NET, Unity). Reads the J… |
-| 2026-12-15 17:43:23 | [ZipLogger.BotProtection.AspNetCore](https://www.nuget.org/packages/ZipLogger.BotProtection.AspNetCore) | 1.0.1 | Ahaliav Fox | Server-side Bot Protection for ASP.NET Core on ZipLogger: middleware that enfor… |
-| 2026-12-15 17:43:35 | [Oznerol-Logan-Gman.GameTools](https://www.nuget.org/packages/Oznerol-Logan-Gman.GameTools) | 1.0.0 | Oznerol-Logan-Gman | Game utilities for instructional use. |
-| 2026-12-15 17:50:53 | [Taskferry.Generator](https://www.nuget.org/packages/Taskferry.Generator) | 0.1.0 | redd34 | Roslyn source generator for taskferry: turns the #[dotnet_export] bindings mani… |
-| 2026-12-15 17:50:53 | [Taskferry.Runtime](https://www.nuget.org/packages/Taskferry.Runtime) | 0.1.0 | redd34 | Runtime for taskferry: NativeAOT-compatible bridge from async Rust (Tokio, Stre… |
+| 2026-12-15 18:39:39 | [Vlitz.Recording.Conformance](https://www.nuget.org/packages/Vlitz.Recording.Conformance) | 0.6.36 | Vlitz | The experience recording conformance suite: checks a game's recording manifest… |
+| 2026-12-15 18:39:50 | [Vlitz.Recording.Contract](https://www.nuget.org/packages/Vlitz.Recording.Contract) | 0.6.36 | Vlitz | The experience recording contract: its JSON Schemas and validator, the manifest… |
+| 2026-12-15 18:44:29 | [LindeId.Connector.Contracts](https://www.nuget.org/packages/LindeId.Connector.Contracts) | 2.0.0 | Linde ID | Contratos Protobuf y tipos gRPC para el intercambio de solicitudes y resultados… |
+| 2026-12-15 18:44:32 | [LindeId.Connector](https://www.nuget.org/packages/LindeId.Connector) | 2.0.0 | Linde ID | SDK para conectar aplicaciones .NET 10 con Linde ID mediante gRPC saliente o RE… |
+| 2026-12-15 18:52:34 | [NanoByte.Common.EtoForms.Mac](https://www.nuget.org/packages/NanoByte.Common.EtoForms.Mac) | 3.8.0 | Bastian Eicher | Builds upon NanoByte.Common.EtoForms and adds native macOS implementations and… |
+| 2026-12-15 18:52:35 | [NanoByte.Common.EtoForms.Gtk](https://www.nuget.org/packages/NanoByte.Common.EtoForms.Gtk) | 3.8.0 | Bastian Eicher | Builds upon NanoByte.Common.EtoForms and adds native GTK implementations and st… |
+| 2026-12-15 18:52:35 | [NanoByte.Common.EtoForms.WinForms](https://www.nuget.org/packages/NanoByte.Common.EtoForms.WinForms) | 3.8.0 | Bastian Eicher | Builds upon NanoByte.Common.EtoForms and adds native Windows Forms implementati… |
+| 2026-12-15 18:56:37 | [MasonLab.SharedKernel](https://www.nuget.org/packages/MasonLab.SharedKernel) | 0.1.0 | MasonLab | Base entity types and domain events for .NET domain models: id, audit and soft-… |
+| 2026-12-15 18:59:11 | [NetCoreBackend.NArchitecture.Core.RateLimiting](https://www.nuget.org/packages/NetCoreBackend.NArchitecture.Core.RateLimiting) | 1.0.0 | Caner Demirkol, Contributors | Provide rate limiting whose values change at run time: a shared Redis counter f… |
+| 2026-12-15 19:06:30 | [Dwekat.Praytime.Client](https://www.nuget.org/packages/Dwekat.Praytime.Client) | 0.1.0 | Praytime.Client | Server-side .NET client for the Praytime prayer times API. |
+| 2026-12-15 19:12:47 | [PlugsterNet](https://www.nuget.org/packages/PlugsterNet) | 1.0.0 | David Scheliga | ASP.NET plugin framework |
+| 2026-12-15 19:13:27 | [Gefvert.Cfgc.Build](https://www.nuget.org/packages/Gefvert.Cfgc.Build) | 0.1.0 | Mats Gefvert | Compiles cfgc .def.yaml/.def.json files on build, and copies the compiled .conf… |
 
 ## Data source
 
