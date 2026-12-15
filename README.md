@@ -12,33 +12,27 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 01:20 UTC
+## Latest list — 2026-12-15 02:20 UTC
 
-New packages created between 2026-12-15 00:20 UTC and 2026-12-15 01:20 UTC.
+New packages created between 2026-12-15 01:20 UTC and 2026-12-15 02:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-15T01-20-15-897947Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-15T02-20-00-222199Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-15 00:21:01 | [Iyu.DocumentQuery.FluxIndex](https://www.nuget.org/packages/Iyu.DocumentQuery.FluxIndex) | 0.1.0 | iyulab | The FluxIndex index for Iyu.DocumentQuery, on FluxIndex's PostgreSQL (pgvector)… |
-| 2026-12-15 00:21:02 | [Iyu.DocumentQuery](https://www.nuget.org/packages/Iyu.DocumentQuery) | 0.1.0 | iyulab | Evidence from an application's own documents, limited to what the caller may se… |
-| 2026-12-15 00:21:47 | [Mediana.Codecs.Vc3](https://www.nuget.org/packages/Mediana.Codecs.Vc3) | 0.1.91 | Vadim Belov | Managed multimedia building blocks for .NET. |
-| 2026-12-15 00:22:26 | [Mediana.Containers.Vc3](https://www.nuget.org/packages/Mediana.Containers.Vc3) | 0.1.91 | Vadim Belov | Managed elementary VC-3 stream reader for DNxHD and DNxHR. |
-| 2026-12-15 00:27:17 | [QClr.TFLite](https://www.nuget.org/packages/QClr.TFLite) | 0.2.2-preview | Allister Beharry | TensorFlow Lite for C# on QNX, on QCLR's Mono runtime: load .tflite models, run… |
-| 2026-12-15 00:32:48 | [White.Domain](https://www.nuget.org/packages/White.Domain) | 1.0.0 | White.Domain | Package Description |
-| 2026-12-15 00:36:34 | [Testando_123_Alberto_PackecReport_Generator](https://www.nuget.org/packages/Testando_123_Alberto_PackecReport_Generator) | 1.0.0 | Prof Vinícius Costa Santos | A library for generating reports in various formats. |
-| 2026-12-15 00:38:08 | [NeuralCodecs.Core](https://www.nuget.org/packages/NeuralCodecs.Core) | 0.5.0 | Dillion Lowry | Shared abstractions for NeuralCodecs: codec and text-to-speech interfaces, audi… |
-| 2026-12-15 00:38:36 | [NeuralCodecs.Onnx](https://www.nuget.org/packages/NeuralCodecs.Onnx) | 0.5.0 | Dillion Lowry | ONNX Runtime engine for NeuralCodecs: neural audio codecs (DAC, SNAC, Mimi, NeM… |
-| 2026-12-15 00:38:57 | [NeuralCodecs.Onnx.CPU](https://www.nuget.org/packages/NeuralCodecs.Onnx.CPU) | 0.5.0 | Dillion Lowry | CPU runtime for NeuralCodecs.Onnx. Brings in the ONNX Runtime and ONNX Runtime… |
-| 2026-12-15 00:39:17 | [NeuralCodecs.Onnx.GPU.Windows](https://www.nuget.org/packages/NeuralCodecs.Onnx.GPU.Windows) | 0.5.0 | Dillion Lowry | CUDA runtime for NeuralCodecs.Onnx on Windows x64. Brings in the ONNX Runtime 1… |
-| 2026-12-15 00:39:32 | [NeuralCodecs.Onnx.GPU.Linux](https://www.nuget.org/packages/NeuralCodecs.Onnx.GPU.Linux) | 0.5.0 | Dillion Lowry | CUDA runtime for NeuralCodecs.Onnx on Linux x64. Brings in the ONNX Runtime 1.3… |
-| 2026-12-15 00:43:39 | [Skail.Platform.Runtime.Testing](https://www.nuget.org/packages/Skail.Platform.Runtime.Testing) | 2.3.2 | Skail | Package Description |
-| 2026-12-15 00:45:27 | [StrictTime.Analyzers](https://www.nuget.org/packages/StrictTime.Analyzers) | 0.2.0 | StrictTime | Roslyn diagnostics for selected unsafe DateTime conversions and comparisons. |
-| 2026-12-15 00:47:52 | [StevanFreeborn.Extensions.Configuration.Secure](https://www.nuget.org/packages/StevanFreeborn.Extensions.Configuration.Secure) | 0.0.0 | Stevan Freeborn | A secure, encrypted configuration provider for .NET applications with AES-GCM e… |
-| 2026-12-15 00:47:53 | [StevanFreeborn.Extensions.Configuration.Secure.Cli](https://www.nuget.org/packages/StevanFreeborn.Extensions.Configuration.Secure.Cli) | 0.0.0 | Stevan Freeborn | CLI tool for managing encrypted configuration values used by StevanFreeborn.Ext… |
-| 2026-12-15 00:51:52 | [CacheKit.Memory](https://www.nuget.org/packages/CacheKit.Memory) | 0.1.0 | Felipe Rogério Name | A minimal CacheKit for your application. |
-| 2026-12-15 00:53:05 | [NeuralCodecs.Torch](https://www.nuget.org/packages/NeuralCodecs.Torch) | 0.5.0 | Dillion Lowry | Neural audio codec implementations in .NET. |
-| 2026-12-15 01:00:43 | [BYO.Plugin.Agents](https://www.nuget.org/packages/BYO.Plugin.Agents) | 1.3.0-gbbd654d7d1 | softwareworkercom | Agentic Software Factory agents for SoftwareWorker BYO (Build Your Own) CLI. |
+| 2026-12-15 01:29:02 | [Vercuski.BuildingBlocks.AspNetCore](https://www.nuget.org/packages/Vercuski.BuildingBlocks.AspNetCore) | 0.1.0 | Scott Vercuski | Correlation IDs, application version reporting and JSON health check responses… |
+| 2026-12-15 01:29:28 | [Vercuski.BuildingBlocks.Data](https://www.nuget.org/packages/Vercuski.BuildingBlocks.Data) | 0.1.0 | Scott Vercuski | Separate read and write database connections for CQRS applications, on any ADO.… |
+| 2026-12-15 01:29:49 | [Vercuski.BuildingBlocks.Data.MySql](https://www.nuget.org/packages/Vercuski.BuildingBlocks.Data.MySql) | 0.1.0 | Scott Vercuski | MySQL and MariaDB provider for Vercuski.BuildingBlocks.Data. |
+| 2026-12-15 01:30:09 | [Vercuski.BuildingBlocks.Data.PostgreSql](https://www.nuget.org/packages/Vercuski.BuildingBlocks.Data.PostgreSql) | 0.1.0 | Scott Vercuski | PostgreSQL provider for Vercuski.BuildingBlocks.Data. |
+| 2026-12-15 01:30:29 | [Vercuski.BuildingBlocks.Data.SqlServer](https://www.nuget.org/packages/Vercuski.BuildingBlocks.Data.SqlServer) | 0.1.0 | Scott Vercuski | SQL Server provider for Vercuski.BuildingBlocks.Data. |
+| 2026-12-15 01:30:45 | [Vercuski.BuildingBlocks.Domain](https://www.nuget.org/packages/Vercuski.BuildingBlocks.Domain) | 0.1.0 | Scott Vercuski | Base types for domain entities. No dependencies. |
+| 2026-12-15 01:38:16 | [Core.AspNet.Web.Entity](https://www.nuget.org/packages/Core.AspNet.Web.Entity) | 1.0.0.26348 | Piero Viano | System.Web.Entity on .NET 10 - the EntityDataSource control, running on Entity… |
+| 2026-12-15 01:42:01 | [Extension.AdoDb](https://www.nuget.org/packages/Extension.AdoDb) | 1.0.0.26349 | Extension.AdoDb | Dapper-style extension methods for the ADODB Connection of Standard.AdoDb: GetS… |
+| 2026-12-15 01:44:27 | [Net4x.PackageConfigToPackageReference](https://www.nuget.org/packages/Net4x.PackageConfigToPackageReference) | 1.0.0.26348 | PackageConfigToPackageReferen… | Package Description |
+| 2026-12-15 01:46:43 | [XLibur.DocumentFormat.OpenXml.Framework](https://www.nuget.org/packages/XLibur.DocumentFormat.OpenXml.Framework) | 3.5.100 | XLibur | The Open XML SDK provides tools for working with Office Word, Excel, and PowerP… |
+| 2026-12-15 01:46:44 | [XLibur.DocumentFormat.OpenXml](https://www.nuget.org/packages/XLibur.DocumentFormat.OpenXml) | 3.5.100 | XLibur | The Open XML SDK provides tools for working with Office Word, Excel, and PowerP… |
+| 2026-12-15 01:46:46 | [XLibur.DocumentFormat.OpenXml.Linq](https://www.nuget.org/packages/XLibur.DocumentFormat.OpenXml.Linq) | 3.5.100 | XLibur | Provides additional LINQ functionality to the Open XML SDK to allow operations… |
+| 2026-12-15 01:46:46 | [XLibur.DocumentFormat.OpenXml.Features](https://www.nuget.org/packages/XLibur.DocumentFormat.OpenXml.Features) | 3.5.100 | XLibur | Provides additional functionality to the Open XML SDK. |
 
 ## Data source
 

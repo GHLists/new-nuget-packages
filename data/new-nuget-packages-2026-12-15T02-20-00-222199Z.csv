@@ -1,0 +1,14 @@
+created_at,package,version,authors,description
+2026-12-15T01:29:02.027Z,Vercuski.BuildingBlocks.AspNetCore,0.1.0,Scott Vercuski,"Correlation IDs, application version reporting and JSON health check responses for ASP.NET Core services."
+2026-12-15T01:29:28.11Z,Vercuski.BuildingBlocks.Data,0.1.0,Scott Vercuski,"Separate read and write database connections for CQRS applications, on any ADO.NET engine, with a health check for both."
+2026-12-15T01:29:49.783Z,Vercuski.BuildingBlocks.Data.MySql,0.1.0,Scott Vercuski,MySQL and MariaDB provider for Vercuski.BuildingBlocks.Data.
+2026-12-15T01:30:09.693Z,Vercuski.BuildingBlocks.Data.PostgreSql,0.1.0,Scott Vercuski,PostgreSQL provider for Vercuski.BuildingBlocks.Data.
+2026-12-15T01:30:29.167Z,Vercuski.BuildingBlocks.Data.SqlServer,0.1.0,Scott Vercuski,SQL Server provider for Vercuski.BuildingBlocks.Data.
+2026-12-15T01:30:45.57Z,Vercuski.BuildingBlocks.Domain,0.1.0,Scott Vercuski,Base types for domain entities. No dependencies.
+2026-12-15T01:38:16.033Z,Core.AspNet.Web.Entity,1.0.0.26348,Piero Viano,"System.Web.Entity on .NET 10 - the EntityDataSource control, running on Entity Framework 6."
+2026-12-15T01:42:01.27Z,Extension.AdoDb,1.0.0.26349,Extension.AdoDb,"Dapper-style extension methods for the ADODB Connection of Standard.AdoDb: GetScalar, SetData and GetRecordset over statements written with DapperLibrary's {N} placeholders."
+2026-12-15T01:44:27.293Z,Net4x.PackageConfigToPackageReference,1.0.0.26348,PackageConfigToPackageReference.Logic,Package Description
+2026-12-15T01:46:43.723Z,XLibur.DocumentFormat.OpenXml.Framework,3.5.100,XLibur,"The Open XML SDK provides tools for working with Office Word, Excel, and PowerPoint documents. It supports scenarios such as: - High-performance generation of word-processing documents, spreadsheets, and presentations. - Populating content in Word files from an XML data source. - Splitting up (shre…"
+2026-12-15T01:46:44.953Z,XLibur.DocumentFormat.OpenXml,3.5.100,XLibur,"The Open XML SDK provides tools for working with Office Word, Excel, and PowerPoint documents. It supports scenarios such as: - High-performance generation of word-processing documents, spreadsheets, and presentations. - Populating content in Word files from an XML data source. - Splitting up (shre…"
+2026-12-15T01:46:46.137Z,XLibur.DocumentFormat.OpenXml.Linq,3.5.100,XLibur,Provides additional LINQ functionality to the Open XML SDK to allow operations using XLINQ.
+2026-12-15T01:46:46.85Z,XLibur.DocumentFormat.OpenXml.Features,3.5.100,XLibur,Provides additional functionality to the Open XML SDK.
