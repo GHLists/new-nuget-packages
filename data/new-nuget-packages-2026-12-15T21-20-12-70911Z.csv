@@ -1,0 +1,21 @@
+created_at,package,version,authors,description
+2026-12-15T20:20:14.357Z,gAPI.EntityFrameworkDisk,0.0.5-beta,Willem Beltman,"A high-performance, file-based embedded database engine for .NET, storing structured entity data directly as binary files on disk with primary key indexing and change tracking."
+2026-12-15T20:20:15.883Z,gAPI.Storage.Core,0.0.5-beta,Willem Beltman,"Shared abstractions, contracts, DTOs, and interfaces for gAPI file storage services and clients."
+2026-12-15T20:20:18.737Z,gAPI.Core.ServiceBus.AzureServiceBus,0.0.5-beta,Willem Beltman,Azure Service Bus messaging transport and connection provider for gAPI.AutoBus and distributed microservices.
+2026-12-15T20:20:20.337Z,gAPI.Core.ServiceBus.Fabric,0.0.5-beta,Willem Beltman,High-performance Fabric socket and streaming transport connection provider for gAPI.AutoBus.
+2026-12-15T20:20:21.983Z,gAPI.Core.ServiceBus.RabbitMQ,0.0.5-beta,Willem Beltman,RabbitMQ messaging and transport connection provider for gAPI.AutoBus and distributed microservices.
+2026-12-15T20:20:24.85Z,gAPI.Storage.Client,0.0.5-beta,Willem Beltman,"Client library for connecting to a gAPI Storage Server or Azure Blob Storage with seamless file upload, download, and management."
+2026-12-15T20:20:40.763Z,Ferrite.ImuFusion,1.0.20261215.5,meruune,"Pure netstandard2.1 zero-GC IMU sensor abstractions, mount axis remapping, and Madgwick/Complementary attitude fusion filters."
+2026-12-15T20:20:57.153Z,Ferrite.Drivers.Mpu6050,1.0.20261215.5,meruune,Pure netstandard2.1 zero-GC MPU-6050 6-axis IMU driver.
+2026-12-15T20:21:13.95Z,Ferrite.Drivers.Bmi160,1.0.20261215.5,meruune,Pure netstandard2.1 zero-GC Bosch BMI160 6-axis IMU driver (SPI/I2C).
+2026-12-15T20:21:34.423Z,Ferrite.Drivers.Mt6701,1.0.20261215.5,meruune,"Pure netstandard2.1 zero-GC MT6701 14-bit magnetic encoder driver (SPI/I2C) with LUT CRC-6, nonlinearity compensation, unwrapping, and LPF velocity."
+2026-12-15T20:21:46.49Z,Ferrite.Templates,1.0.20261215.5,meruune,"Project templates (empty and blinky) for FerriteFX native-compiled C# microcontroller apps (STM32, ESP32, AVR)."
+2026-12-15T20:23:01.133Z,FetchTVClient,1.0.1,Neil Colvin,Unofficial Australian Fetch TV control and local media service client for Mighty and Mini.
+2026-12-15T20:27:48.613Z,SwitchboardApplicationProxy.Scripting,7.5.0,Joel Christner,Runs Python and JavaScript scripts that inspect and change requests and responses in applications that embed Switchboard (SwitchboardApplicationProxy). The standalone Switchboard server includes it.
+2026-12-15T20:33:54.04Z,Ferrite.Sdk,1.0.20261215.5,meruune,"Complete FerriteFX bare-metal C# SDK: zero-GC runtime libraries, Roslyn PAC generators and safety analyzers, MSIL-to-C23 transpiler, native linker scripts, and CLI flasher/runner."
+2026-12-15T20:37:13.27Z,Toolbox.NeoVeldrid.StartupUtilities,1.0.0,"Javier ""Ciberman"" Mora",Helper classes for creating and managing application windows and user input.
+2026-12-15T20:37:23.133Z,Toolbox.NeoVeldrid.SDL2,1.0.0,"Javier ""Ciberman"" Mora",SDL2 windowing support for NeoVeldrid via Silk.NET.SDL.
+2026-12-15T20:45:59.73Z,UltraDES.Synchronization,0.1.0,"Lucas Alves,LACSED/UFMG","Synchronizing automata for UltraDES: careful reset words (Roman, Eppstein, Natarajan, Trahtman), initial-state opacity, and recovery supervision."
+2026-12-15T20:48:44.543Z,UltraDES.MaxPlus,3.1.0,Developers of LACSED,"Max-plus (tropical) and min-plus algebra for UltraDES: semiring scalars, matrices and vectors, Kleene star, residuation, spectral theory (Karp and Howard algorithms, eigenvectors, critical graph, cyclicity, transient), max-plus linear systems with just-in-time control, timed event graphs, and heaps…"
+2026-12-15T21:09:20.47Z,OT4J.Agent,1.0.0,OT4J,OT4J observability agent for .NET — same wire contract as the Java and Node agents.
+2026-12-15T21:10:26.15Z,d365fo-er-cli,0.2.0,Paul Noakes,Command-line toolkit for Electronic Reporting (ER) configurations in Dynamics 365 Finance & Supply Chain Management. Every command returns a JSON envelope for AI agents.

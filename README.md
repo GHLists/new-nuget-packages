@@ -12,35 +12,34 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 20:19 UTC
+## Latest list — 2026-12-15 21:20 UTC
 
-New packages created between 2026-12-15 19:19 UTC and 2026-12-15 20:19 UTC.
+New packages created between 2026-12-15 20:19 UTC and 2026-12-15 21:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-15T20-19-57-106668Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-15T21-20-12-70911Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-15 19:35:54 | [Rulidot.Aspire.Hosting](https://www.nuget.org/packages/Rulidot.Aspire.Hosting) | 0.1.0 | Mayuki Sawatari | Run an Aspire AppHost's containers on Rulidot, with no Docker: builder.UseRulid… |
-| 2026-12-15 19:35:55 | [Rulidot.Host](https://www.nuget.org/packages/Rulidot.Host) | 0.1.0 | Mayuki Sawatari | The host of Rulidot's Linux kernel: WASI, the kernel's CPUs and tasks, and its… |
-| 2026-12-15 19:35:56 | [rulic](https://www.nuget.org/packages/rulic) | 0.1.0 | Mayuki Sawatari | The rulic command: OCI (Docker) containers on Rulidot, each in a Linux micro-VM… |
-| 2026-12-15 19:35:56 | [Rulidot](https://www.nuget.org/packages/Rulidot) | 0.1.0 | Mayuki Sawatari | Linux on .NET: boot a Linux guest (aarch64 user space: Alpine, Debian or a Busy… |
-| 2026-12-15 19:35:57 | [Rulidot.Runtime](https://www.nuget.org/packages/Rulidot.Runtime) | 0.1.0 | Mayuki Sawatari | The runtime of Rulidot: a WebAssembly-to-CIL compiler and the runtime that the… |
-| 2026-12-15 19:35:57 | [MasonLab.DesignTokens](https://www.nuget.org/packages/MasonLab.DesignTokens) | 0.1.0 | MasonLab | Read W3C Design Tokens (DTCG 2025.10) in .NET and generate CSS, Tailwind, SCSS,… |
-| 2026-12-15 19:35:58 | [Rulidot.Kernel](https://www.nuget.org/packages/Rulidot.Kernel) | 0.1.0 | Mayuki Sawatari | The Linux kernel that Rulidot runs: upstream unkernel's kernel (WebAssembly) bu… |
-| 2026-12-15 19:35:58 | [MasonLab.DesignTokens.Tool](https://www.nuget.org/packages/MasonLab.DesignTokens.Tool) | 0.1.0 | MasonLab | The design-tokens command: generate CSS, Tailwind, SCSS, C#, TypeScript, XAML,… |
-| 2026-12-15 19:35:59 | [Rulidot.Containers](https://www.nuget.org/packages/Rulidot.Containers) | 0.1.0 | Mayuki Sawatari | OCI (Docker) containers on Rulidot: pull linux/arm64 images, run each container… |
-| 2026-12-15 19:35:59 | [Rulidot.Containers.DockerApi](https://www.nuget.org/packages/Rulidot.Containers.DockerApi) | 0.1.0 | Mayuki Sawatari | A Docker Engine API server over Rulidot.Containers, so that the docker CLI, Tes… |
-| 2026-12-15 19:36:00 | [Rulidot.Testcontainers](https://www.nuget.org/packages/Rulidot.Testcontainers) | 0.1.0 | Mayuki Sawatari | Run Testcontainers' containers on Rulidot, with no Docker: referenced by a test… |
-| 2026-12-15 19:36:01 | [Rulidot.Cli](https://www.nuget.org/packages/Rulidot.Cli) | 0.1.0 | Mayuki Sawatari | The rulidot command: boot Rulidot's Linux (aarch64 user space: Alpine, Debian o… |
-| 2026-12-15 19:40:42 | [ETLBox.Aws.Storage](https://www.nuget.org/packages/ETLBox.Aws.Storage) | 3.12.0 | ETLBoxperts GmbH | This is the Tables connector for ETLBox. It supports working with Azure Table S… |
-| 2026-12-15 19:41:07 | [ETLBox.Azure.Storage](https://www.nuget.org/packages/ETLBox.Azure.Storage) | 3.12.0 | ETLBoxperts GmbH | This is the Azure Blob Storage connector for ETLBox. It cd C:\Users\AndreasLenn… |
-| 2026-12-15 19:41:43 | [Cadmus.Export.Json](https://www.nuget.org/packages/Cadmus.Export.Json) | 18.2.0 | Daniele Fusi | Cadmus export JSON components. |
-| 2026-12-15 19:41:51 | [Cadmus.Api.Security](https://www.nuget.org/packages/Cadmus.Api.Security) | 18.2.0 | Daniele Fusi | Cadmus API security: security headers, HTTPS, CORS, forwarded headers, safe pro… |
-| 2026-12-15 19:45:37 | [ETLBox.GoogleCloud.Storage](https://www.nuget.org/packages/ETLBox.GoogleCloud.Storage) | 3.12.0 | ETLBoxperts GmbH | This is the Tables connector for ETLBox. It supports working with Azure Table S… |
-| 2026-12-15 19:45:53 | [MasonLab.Subscriptions.Polar](https://www.nuget.org/packages/MasonLab.Subscriptions.Polar) | 0.1.0 | MasonLab | Polar (polar.sh) payment provider for MasonLab.Subscriptions: hosted checkouts,… |
-| 2026-12-15 19:45:53 | [MasonLab.Subscriptions.EntityFrameworkCore](https://www.nuget.org/packages/MasonLab.Subscriptions.EntityFrameworkCore) | 0.1.0 | MasonLab | EF Core storage for MasonLab.Subscriptions: one call maps plans, prices, subscr… |
-| 2026-12-15 19:45:54 | [MasonLab.Subscriptions](https://www.nuget.org/packages/MasonLab.Subscriptions) | 0.1.0 | MasonLab | A subscription billing engine for .NET, without I/O: the subscription state mac… |
-| 2026-12-15 19:57:39 | [AWSSDK.CODA](https://www.nuget.org/packages/AWSSDK.CODA) | 4.1.100 | Amazon Web Services | The Amazon Web Services SDK for .NET - AWS IAM CODA |
+| 2026-12-15 20:20:14 | [gAPI.EntityFrameworkDisk](https://www.nuget.org/packages/gAPI.EntityFrameworkDisk) | 0.0.5-beta | Willem Beltman | A high-performance, file-based embedded database engine for .NET, storing struc… |
+| 2026-12-15 20:20:15 | [gAPI.Storage.Core](https://www.nuget.org/packages/gAPI.Storage.Core) | 0.0.5-beta | Willem Beltman | Shared abstractions, contracts, DTOs, and interfaces for gAPI file storage serv… |
+| 2026-12-15 20:20:18 | [gAPI.Core.ServiceBus.AzureServiceBus](https://www.nuget.org/packages/gAPI.Core.ServiceBus.AzureServiceBus) | 0.0.5-beta | Willem Beltman | Azure Service Bus messaging transport and connection provider for gAPI.AutoBus… |
+| 2026-12-15 20:20:20 | [gAPI.Core.ServiceBus.Fabric](https://www.nuget.org/packages/gAPI.Core.ServiceBus.Fabric) | 0.0.5-beta | Willem Beltman | High-performance Fabric socket and streaming transport connection provider for… |
+| 2026-12-15 20:20:21 | [gAPI.Core.ServiceBus.RabbitMQ](https://www.nuget.org/packages/gAPI.Core.ServiceBus.RabbitMQ) | 0.0.5-beta | Willem Beltman | RabbitMQ messaging and transport connection provider for gAPI.AutoBus and distr… |
+| 2026-12-15 20:20:24 | [gAPI.Storage.Client](https://www.nuget.org/packages/gAPI.Storage.Client) | 0.0.5-beta | Willem Beltman | Client library for connecting to a gAPI Storage Server or Azure Blob Storage wi… |
+| 2026-12-15 20:20:40 | [Ferrite.ImuFusion](https://www.nuget.org/packages/Ferrite.ImuFusion) | 1.0.20261215.5 | meruune | Pure netstandard2.1 zero-GC IMU sensor abstractions, mount axis remapping, and… |
+| 2026-12-15 20:20:57 | [Ferrite.Drivers.Mpu6050](https://www.nuget.org/packages/Ferrite.Drivers.Mpu6050) | 1.0.20261215.5 | meruune | Pure netstandard2.1 zero-GC MPU-6050 6-axis IMU driver. |
+| 2026-12-15 20:21:13 | [Ferrite.Drivers.Bmi160](https://www.nuget.org/packages/Ferrite.Drivers.Bmi160) | 1.0.20261215.5 | meruune | Pure netstandard2.1 zero-GC Bosch BMI160 6-axis IMU driver (SPI/I2C). |
+| 2026-12-15 20:21:34 | [Ferrite.Drivers.Mt6701](https://www.nuget.org/packages/Ferrite.Drivers.Mt6701) | 1.0.20261215.5 | meruune | Pure netstandard2.1 zero-GC MT6701 14-bit magnetic encoder driver (SPI/I2C) wit… |
+| 2026-12-15 20:21:46 | [Ferrite.Templates](https://www.nuget.org/packages/Ferrite.Templates) | 1.0.20261215.5 | meruune | Project templates (empty and blinky) for FerriteFX native-compiled C# microcont… |
+| 2026-12-15 20:23:01 | [FetchTVClient](https://www.nuget.org/packages/FetchTVClient) | 1.0.1 | Neil Colvin | Unofficial Australian Fetch TV control and local media service client for Might… |
+| 2026-12-15 20:27:48 | [SwitchboardApplicationProxy.Scripting](https://www.nuget.org/packages/SwitchboardApplicationProxy.Scripting) | 7.5.0 | Joel Christner | Runs Python and JavaScript scripts that inspect and change requests and respons… |
+| 2026-12-15 20:33:54 | [Ferrite.Sdk](https://www.nuget.org/packages/Ferrite.Sdk) | 1.0.20261215.5 | meruune | Complete FerriteFX bare-metal C# SDK: zero-GC runtime libraries, Roslyn PAC gen… |
+| 2026-12-15 20:37:13 | [Toolbox.NeoVeldrid.StartupUtilities](https://www.nuget.org/packages/Toolbox.NeoVeldrid.StartupUtilities) | 1.0.0 | Javier "Ciberman" Mora | Helper classes for creating and managing application windows and user input. |
+| 2026-12-15 20:37:23 | [Toolbox.NeoVeldrid.SDL2](https://www.nuget.org/packages/Toolbox.NeoVeldrid.SDL2) | 1.0.0 | Javier "Ciberman" Mora | SDL2 windowing support for NeoVeldrid via Silk.NET.SDL. |
+| 2026-12-15 20:45:59 | [UltraDES.Synchronization](https://www.nuget.org/packages/UltraDES.Synchronization) | 0.1.0 | Lucas Alves,LACSED/UFMG | Synchronizing automata for UltraDES: careful reset words (Roman, Eppstein, Nata… |
+| 2026-12-15 20:48:44 | [UltraDES.MaxPlus](https://www.nuget.org/packages/UltraDES.MaxPlus) | 3.1.0 | Developers of LACSED | Max-plus (tropical) and min-plus algebra for UltraDES: semiring scalars, matric… |
+| 2026-12-15 21:09:20 | [OT4J.Agent](https://www.nuget.org/packages/OT4J.Agent) | 1.0.0 | OT4J | OT4J observability agent for .NET — same wire contract as the Java and Node age… |
+| 2026-12-15 21:10:26 | [d365fo-er-cli](https://www.nuget.org/packages/d365fo-er-cli) | 0.2.0 | Paul Noakes | Command-line toolkit for Electronic Reporting (ER) configurations in Dynamics 3… |
 
 ## Data source
 
