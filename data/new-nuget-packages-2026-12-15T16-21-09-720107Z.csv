@@ -1,0 +1,19 @@
+created_at,package,version,authors,description
+2026-12-15T15:29:26.007Z,InauguralSwim,0.1.0-alpha,Ian Johnson,"Writes TypeScript, Dart and Java from a documented subset of C#."
+2026-12-15T15:29:27.077Z,InauguralSwim.Annotations,0.1.0-alpha,Ian Johnson,"The attributes of InauguralSwim's escape hatches, Bind, Native, DotNetOnly and TargetName, as a source file that compiles into the project as internal classes. The compiler writes no use of them, and the package is a development dependency, so the library's assembly and package carry nothing of Ina…"
+2026-12-15T15:29:28.267Z,InauguralSwim.Tool,0.1.0-alpha,Ian Johnson,"The command swim, which writes the targets of swim.json from its C# units."
+2026-12-15T15:29:29.6Z,InauguralSwim.Build,0.1.0-alpha,Ian Johnson,"Runs swim check after compile when the project's folder holds swim.json, and fails the build with each construct outside the subset as an error at its file and line. dotnet build -t:SwimBuild writes the packages of swim.json. The package carries the transpiler, so the project needs no tool installe…"
+2026-12-15T15:29:45.303Z,OSKSoft.OSKHtmlToPdf,0.9.1,Samuele Gaggioli,"Converts HTML pages to PDF documents and images with headless Chromium: multiple objects, headers and footers, outlines and tables of contents."
+2026-12-15T15:30:40.127Z,OSKSoft.OSKHtmlToPdf.Cli,0.9.1,Samuele Gaggioli,Command line program that converts HTML pages to PDF documents and images with headless Chromium.
+2026-12-15T15:31:23.36Z,ViettelConnect.MySign,1.0.1,ViettelConnect Contributors,"Community .NET SDK for Viettel MySign remote signing. Signs SHA256 hashes only: the signer approves each request in the MySign mobile app. Supports synchronous, status-polling and callback flows."
+2026-12-15T15:34:16.813Z,PANiXiDA.Core.ArchitectureTests.DependencyInjection,1.0.6,PANiXiDA,Runtime architecture tests for module service registration in .NET applications.
+2026-12-15T15:34:18.437Z,PANiXiDA.Core.ArchitectureTests.TestConventions,1.0.6,PANiXiDA,Reusable architecture tests for source file and test method conventions in .NET applications.
+2026-12-15T15:35:05.213Z,Flogger.Sdk,0.1.0,Flogger,"Logs, traces and errors for .NET apps, sent to Flogger. Built on OpenTelemetry."
+2026-12-15T15:35:06.017Z,Flogger.Sdk.AspNetCore,0.1.0,Flogger,"ASP.NET Core integration for Flogger: request tracing, error capture with request context, and error ids in responses."
+2026-12-15T15:35:06.7Z,Flogger.Sdk.Serilog,0.1.0,Flogger,"Serilog sink for Flogger: logs over OpenTelemetry, and logged exceptions as Flogger errors."
+2026-12-15T15:43:01.757Z,SharpDeps,1.0.0,SharpDeps.Cli,"Local C# code search and dependency analysis for AI coding agents. Use the SharpDeps CLI or Model Context Protocol (MCP) server to find callers, interface implementations, dependency injection registrations, ASP.NET Core routes and linked Markdown. Includes incremental Roslyn indexing and Skills ov…"
+2026-12-15T15:46:52.63Z,CleanOpcUA.NodeSetTxt,3.0.0-alpha14,Uwe Thomas,Package Description
+2026-12-15T15:46:55.96Z,Findx.Net,11.1.2026.1216,Findx,Package Description
+2026-12-15T15:48:22.233Z,Tasselli.Presence.AspNetCore,0.35.0,fabricators,Optional ASP.NET Core routes and realtime hub for Tasselli document presence.
+2026-12-15T15:59:59.28Z,Ybd.AbpLite.Serilog,1.0.0,ybd,宿主 Serilog 日志配置约定：UseAbpLiteSerilog / AddAbpLiteSerilog 读取 Serilog 配置节（模板放在 Configs/logging.json，支持 Configs/*.json、环境变量、命令行覆盖），整节缺失时使用内嵌默认配置兜底；通过 ReadFrom.Services 接入 DI 中的 sink / enricher，不接管入口生命周期。
+2026-12-15T16:06:33.687Z,MeghJs.MeghUI,0.3.0,MeghJs,"Megh UI kit for WPF: the futuristic Megh look (glass, neon Megh blues), dark and light themes, 160+ icons."

@@ -12,35 +12,32 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 15:22 UTC
+## Latest list — 2026-12-15 16:21 UTC
 
-New packages created between 2026-12-15 14:20 UTC and 2026-12-15 15:22 UTC.
+New packages created between 2026-12-15 15:22 UTC and 2026-12-15 16:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-15T15-22-18-310117Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-15T16-21-09-720107Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-15 14:21:21 | [Codeer.LowCode.Blazor.Connectors.M365.Server](https://www.nuget.org/packages/Codeer.LowCode.Blazor.Connectors.M365.Server) | 0.1.0 | Codeer | Microsoft 365 connector for Elaphos. Binds modules to SharePoint Online lists a… |
-| 2026-12-15 14:21:29 | [Codeer.LowCode.Blazor.Connectors.M365.Extras](https://www.nuget.org/packages/Codeer.LowCode.Blazor.Connectors.M365.Extras) | 0.1.0 | Codeer | Connects Codeer.LowCode.Blazor.Extras to Microsoft 365 for Elaphos. Delivers th… |
-| 2026-12-15 14:21:36 | [Codeer.LowCode.Blazor.Connectors.M365.Designer](https://www.nuget.org/packages/Codeer.LowCode.Blazor.Connectors.M365.Designer) | 0.1.0 | Codeer | Designer support for Codeer.LowCode.Blazor.Connectors.M365.Server. Registers th… |
-| 2026-12-15 14:23:34 | [SoftBand.Notification.Client](https://www.nuget.org/packages/SoftBand.Notification.Client) | 1.0.1 | SoftBand | SoftBand Notification Client library for Blazor WebAssembly applications, suppo… |
-| 2026-12-15 14:24:29 | [Lait.Umbraco.BunnyStream](https://www.nuget.org/packages/Lait.Umbraco.BunnyStream) | 0.1.0 | LAIT | Pick, upload and manage Bunny.net Stream videos from the Umbraco backoffice: a… |
-| 2026-12-15 14:25:16 | [SqlServerCe.Managed](https://www.nuget.org/packages/SqlServerCe.Managed) | 1.0.0 | System.Data.SqlServerCe.Manag… | Fully managed SQL Server Compact provider for .NET 8 and later. Read and write… |
-| 2026-12-15 14:35:15 | [MewUI.NaiveUI](https://www.nuget.org/packages/MewUI.NaiveUI) | 0.1.0 | MewUI.NaiveUI Contributors | NaiveUI design system theme pack and extended controls for Aprillz.MewUI. |
-| 2026-12-15 14:43:26 | [Respect.CommandLine.Typed](https://www.nuget.org/packages/Respect.CommandLine.Typed) | 1.0.0 | Respect | Optional typed command contract and Roslyn source generator for Respect.Command… |
-| 2026-12-15 14:43:39 | [Duxel.Browser.App](https://www.nuget.org/packages/Duxel.Browser.App) | 0.5.0 | dimohy | Publish .NET 11 screens and games as native WebAssembly with WebGPU and WebGL 2… |
-| 2026-12-15 14:43:49 | [Duxel.Game.Server](https://www.nuget.org/packages/Duxel.Game.Server) | 0.5.0 | dimohy | Host one game per server instance with QUIC, optional WebSocket players, shared… |
-| 2026-12-15 14:43:57 | [Duxel.GameHost](https://www.nuget.org/packages/Duxel.GameHost) | 0.5.0 | dimohy | Run an independent game server with QUIC, optional WebSocket players, local HTT… |
-| 2026-12-15 14:45:17 | [Altinn.Authorization.ServiceDefaults.Cache](https://www.nuget.org/packages/Altinn.Authorization.ServiceDefaults.Cache) | 7.0.0 | Altinn.Authorization.ServiceD… | Package Description |
-| 2026-12-15 14:48:04 | [Quacker](https://www.nuget.org/packages/Quacker) | 1.0.0 | Ben Mazzarol | Compile time Duck typing for C# |
-| 2026-12-15 14:52:30 | [NCode.Registration.Analyzers](https://www.nuget.org/packages/NCode.Registration.Analyzers) | 1.2.0 | NCode Group | Roslyn analyzers that report, as build warnings, the registration smells a comp… |
-| 2026-12-15 14:55:57 | [Meziantou.Framework.Globalization.Dates](https://www.nuget.org/packages/Meziantou.Framework.Globalization.Dates) | 1.0.0 | meziantou | Format dates and times in hundreds of locales from the fields to display ("Jan… |
-| 2026-12-15 14:55:57 | [Meziantou.Framework.Globalization.DisplayNames](https://www.nuget.org/packages/Meziantou.Framework.Globalization.DisplayNames) | 1.0.0 | meziantou | Get the names of languages, regions, scripts and calendars in hundreds of local… |
-| 2026-12-15 14:55:57 | [Meziantou.Framework.Globalization.Lists](https://www.nuget.org/packages/Meziantou.Framework.Globalization.Lists) | 1.0.0 | meziantou | Format lists of items ("a, b, and c", "a or b") in hundreds of locales, with th… |
-| 2026-12-15 14:55:58 | [Meziantou.Framework.Globalization.PluralRules](https://www.nuget.org/packages/Meziantou.Framework.Globalization.PluralRules) | 1.0.0 | meziantou | Select the plural form of a number in more than 200 languages, with the plural… |
-| 2026-12-15 14:55:58 | [Meziantou.Framework.Globalization.Locales](https://www.nuget.org/packages/Meziantou.Framework.Globalization.Locales) | 1.0.0 | meziantou | The conventions of a locale from the Unicode CLDR: first day of the week, weeke… |
-| 2026-12-15 14:55:58 | [Meziantou.Framework.Globalization.RelativeTime](https://www.nuget.org/packages/Meziantou.Framework.Globalization.RelativeTime) | 1.0.0 | meziantou | Format relative times ("in 3 days", "yesterday", "il y a 2 heures") in hundreds… |
-| 2026-12-15 14:55:58 | [Meziantou.Framework.Globalization.Units](https://www.nuget.org/packages/Meziantou.Framework.Globalization.Units) | 1.0.0 | meziantou | Format measures ("42.5 km/h", "3 kilograms"), compact numbers ("1.2K", "3,4 Mio… |
+| 2026-12-15 15:29:26 | [InauguralSwim](https://www.nuget.org/packages/InauguralSwim) | 0.1.0-alpha | Ian Johnson | Writes TypeScript, Dart and Java from a documented subset of C#. |
+| 2026-12-15 15:29:27 | [InauguralSwim.Annotations](https://www.nuget.org/packages/InauguralSwim.Annotations) | 0.1.0-alpha | Ian Johnson | The attributes of InauguralSwim's escape hatches, Bind, Native, DotNetOnly and… |
+| 2026-12-15 15:29:28 | [InauguralSwim.Tool](https://www.nuget.org/packages/InauguralSwim.Tool) | 0.1.0-alpha | Ian Johnson | The command swim, which writes the targets of swim.json from its C# units. |
+| 2026-12-15 15:29:29 | [InauguralSwim.Build](https://www.nuget.org/packages/InauguralSwim.Build) | 0.1.0-alpha | Ian Johnson | Runs swim check after compile when the project's folder holds swim.json, and fa… |
+| 2026-12-15 15:29:45 | [OSKSoft.OSKHtmlToPdf](https://www.nuget.org/packages/OSKSoft.OSKHtmlToPdf) | 0.9.1 | Samuele Gaggioli | Converts HTML pages to PDF documents and images with headless Chromium: multipl… |
+| 2026-12-15 15:30:40 | [OSKSoft.OSKHtmlToPdf.Cli](https://www.nuget.org/packages/OSKSoft.OSKHtmlToPdf.Cli) | 0.9.1 | Samuele Gaggioli | Command line program that converts HTML pages to PDF documents and images with… |
+| 2026-12-15 15:31:23 | [ViettelConnect.MySign](https://www.nuget.org/packages/ViettelConnect.MySign) | 1.0.1 | ViettelConnect Contributors | Community .NET SDK for Viettel MySign remote signing. Signs SHA256 hashes only:… |
+| 2026-12-15 15:34:16 | [PANiXiDA.Core.ArchitectureTests.DependencyInjection](https://www.nuget.org/packages/PANiXiDA.Core.ArchitectureTests.DependencyInjection) | 1.0.6 | PANiXiDA | Runtime architecture tests for module service registration in .NET applications. |
+| 2026-12-15 15:34:18 | [PANiXiDA.Core.ArchitectureTests.TestConventions](https://www.nuget.org/packages/PANiXiDA.Core.ArchitectureTests.TestConventions) | 1.0.6 | PANiXiDA | Reusable architecture tests for source file and test method conventions in .NET… |
+| 2026-12-15 15:35:05 | [Flogger.Sdk](https://www.nuget.org/packages/Flogger.Sdk) | 0.1.0 | Flogger | Logs, traces and errors for .NET apps, sent to Flogger. Built on OpenTelemetry. |
+| 2026-12-15 15:35:06 | [Flogger.Sdk.AspNetCore](https://www.nuget.org/packages/Flogger.Sdk.AspNetCore) | 0.1.0 | Flogger | ASP.NET Core integration for Flogger: request tracing, error capture with reque… |
+| 2026-12-15 15:35:06 | [Flogger.Sdk.Serilog](https://www.nuget.org/packages/Flogger.Sdk.Serilog) | 0.1.0 | Flogger | Serilog sink for Flogger: logs over OpenTelemetry, and logged exceptions as Flo… |
+| 2026-12-15 15:43:01 | [SharpDeps](https://www.nuget.org/packages/SharpDeps) | 1.0.0 | SharpDeps.Cli | Local C# code search and dependency analysis for AI coding agents. Use the Shar… |
+| 2026-12-15 15:46:52 | [CleanOpcUA.NodeSetTxt](https://www.nuget.org/packages/CleanOpcUA.NodeSetTxt) | 3.0.0-alpha14 | Uwe Thomas | Package Description |
+| 2026-12-15 15:46:55 | [Findx.Net](https://www.nuget.org/packages/Findx.Net) | 11.1.2026.1216 | Findx | Package Description |
+| 2026-12-15 15:48:22 | [Tasselli.Presence.AspNetCore](https://www.nuget.org/packages/Tasselli.Presence.AspNetCore) | 0.35.0 | fabricators | Optional ASP.NET Core routes and realtime hub for Tasselli document presence. |
+| 2026-12-15 15:59:59 | [Ybd.AbpLite.Serilog](https://www.nuget.org/packages/Ybd.AbpLite.Serilog) | 1.0.0 | ybd | 宿主 Serilog 日志配置约定：UseAbpLiteSerilog / AddAbpLiteSerilog 读取 Serilog 配置节（模板放在 Con… |
+| 2026-12-15 16:06:33 | [MeghJs.MeghUI](https://www.nuget.org/packages/MeghJs.MeghUI) | 0.3.0 | MeghJs | Megh UI kit for WPF: the futuristic Megh look (glass, neon Megh blues), dark an… |
 
 ## Data source
 
