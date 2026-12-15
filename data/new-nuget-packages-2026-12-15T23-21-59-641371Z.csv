@@ -1,0 +1,14 @@
+created_at,package,version,authors,description
+2026-12-15T22:25:58.243Z,UnitTestEx.Azure.Functions.Durable,7.1.0-preview,Avanade,Preview Functions entry points and attribute-based discovery over the host-neutral UnitTestEx.DurableTask in-memory test host.
+2026-12-15T22:29:12.493Z,Inception,1.0.0,Joel Christner,"Inception is a simple library to run C# source files from your application, compiled when they are needed and executed in separate processes."
+2026-12-15T22:34:14.05Z,BMD.NovaCore.AspNetCore,0.2.0,Muhammed Ali AK,"NovaCore web building blocks: modular host defaults, ProblemDetails, Result to HTTP, OpenAPI, JWT auth, permission authorization, rate limiting."
+2026-12-15T22:34:14.697Z,BMD.NovaCore.Scalar,0.2.0,Muhammed Ali AK,"NovaCore add-on: the Scalar API reference UI for the OpenAPI document, mapped in Development."
+2026-12-15T22:34:15.45Z,BMD.NovaCore.OpenTelemetry,0.2.0,Muhammed Ali AK,"NovaCore add-on: OpenTelemetry logs, metrics and tracing for ASP.NET Core, HttpClient and the runtime, exported over OTLP."
+2026-12-15T22:34:16.173Z,BMD.NovaCore.EntityFrameworkCore,0.2.0,Muhammed Ali AK,"NovaCore persistence building blocks: module-owned EF Core DbContexts, audit stamping, startup migrations and in-process domain events."
+2026-12-15T22:34:16.837Z,BMD.NovaCore.Abstractions,0.2.0,Muhammed Ali AK,"NovaCore building blocks: Result, paging, base entities and messaging abstractions."
+2026-12-15T22:34:17.467Z,BMD.NovaCore.MultiTenancy,0.2.0,Muhammed Ali AK,"NovaCore add-on: tenants, memberships, the tenant life cycle and the per-request tenant resolution of a multi-tenant host."
+2026-12-15T22:34:18.11Z,BMD.NovaCore.Identity.OpenIddict,0.2.0,Muhammed Ali AK,NovaCore add-on: an OpenID Connect provider built on ASP.NET Core Identity and OpenIddict.
+2026-12-15T22:34:18.783Z,BMD.NovaCore.Serilog,0.2.0,Muhammed Ali AK,"NovaCore add-on: Serilog structured logging for the host (console, plus Seq when configured)."
+2026-12-15T22:46:32.513Z,LoroSharp,1.21.1,lorosharp contributors,"UniFFI C# bindings for Loro, a high-performance CRDT library for local-first apps, with native libraries for Windows, Linux, macOS, Android, and iOS."
+2026-12-15T23:02:50.453Z,Elekto.XsltApply,1.0.0,Elekto Produtos Financeiros,"Applies XSLT transforms to XML configuration files in place, by naming convention: under the directories given, each NAME.CONFIG.xslt transforms the file NAME beside it. Keeps the blank lines of the original file, adds a small extension for repeated blocks (my:replaceWith and my:replace), and can t…"
+2026-12-15T23:05:28.107Z,CipherBird,2.0.0,Crdzbird,"CipherBird for .NET: SHA-2, BLAKE2b, BLAKE3, HMAC, HKDF, Argon2id, XChaCha20-Poly1305, AES-256-GCM, key-committing AEAD, Ed25519, X25519, P-256 ECDSA (ES256), ML-KEM, ML-DSA, hybrid post-quantum KEM and signatures, BLS12-381 and composable sealed envelopes, from one bundled native engine for Window…"
