@@ -1,0 +1,10 @@
+created_at,package,version,authors,description
+2026-12-15T08:24:21.74Z,Mehedi.Mediator,1.0.0,Md Mehedi Hasan,"A small, fast in-process mediator for .NET: requests (commands/queries), notifications with sequential or parallel publishing, streaming requests, and ordered pipeline behaviors, resolved through Microsoft.Extensions.DependencyInjection."
+2026-12-15T08:24:31.41Z,Kleidouchos,0.5.0,kleidouchos contributors,"Read, write, delete and list secrets through one small interface, in the store your configuration names: HashiCorp Vault and OpenBao, a folder of files, or memory. Nothing beyond the .NET runtime."
+2026-12-15T08:24:36.387Z,Kleidouchos.AwsSecretsManager,0.5.0,kleidouchos contributors,"The aws-secrets-manager provider for Kleidouchos, on the AWS SDK for .NET. Call AwsSecretsManager.Register() once before opening a store."
+2026-12-15T08:32:48.37Z,ModsuModTemplate,0.1.0,ModsuDev,dotnet new template for creating Modsu mods for osu!lazer.
+2026-12-15T08:33:05.31Z,ModsuPluginTemplate,0.1.0,ModsuDev,dotnet new template for creating Modsu plugins for osu!lazer.
+2026-12-15T08:44:19.903Z,LTRData.DiscUtils.StorageSpaces,1.0.93,"Kenneth Bell,LordMike,Olof Lagerkvist","Managed .NET support for reading Windows Storage Spaces pools (experimental, read-only)."
+2026-12-15T08:46:11.993Z,MasonLab.Globalization,0.1.0,MasonLab,"Culture and money helpers for .NET with no dependencies: compose a culture, a currency and a date style into one read-only CultureInfo so ToString(""C"") and every formatter just work; ISO 4217 minor units, rounding and minor-unit conversion; the ISO code spaced from the amount (""PKR 209,090.70""); la…"
+2026-12-15T09:00:32.97Z,MeshTopologyToolkit.UltimateTrim,0.0.104,MeshTopologyToolkit contributors,"Ultimate Trim toolkit: trim sheet description, trim texture generation and automatic mapping of meshes onto trims."
+2026-12-15T09:00:44.187Z,MeshTopologyToolkit.UltimateTrim.Editor,0.0.104,MeshTopologyToolkit contributors,Visual editor for the mapping of model surfaces to the trims of an Ultimate Trim sheet. Install as a dotnet tool and run trimedit.
