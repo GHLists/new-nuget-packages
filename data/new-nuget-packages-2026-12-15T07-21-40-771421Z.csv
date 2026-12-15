@@ -1,0 +1,13 @@
+created_at,package,version,authors,description
+2026-12-15T06:30:34.98Z,TrKit,0.5.0,akiciemir,"Turkish text hygiene: correct I/ı casing, cleaning, ASCII folding, slugs, mojibake repair, noun suffixes, number readings, tokenizing, Snowball stemming, deasciifying and search keys. Same spec and test vectors as the Python, Go, JS, PHP, Java and Rust ports."
+2026-12-15T06:32:13.53Z,SharpCN,1.0.0,thecapt1917,SharpCN-UI: Modern shadcn/ui inspired UI component library for C# WPF (.NET 10+) with zero third-party dependencies.
+2026-12-15T06:32:15.11Z,SharpCN.Icons,1.0.0,thecapt1917,Optional expanded Lucide vector icon pack for SharpCN-UI WPF with zero third-party dependencies.
+2026-12-15T06:38:43.973Z,Sipk.Notifikasi.Client,1.8.0,PSI,"Klien HTTP untuk mengirim email lewat service notifikasi SIPK (POST /api/emails, GET /api/emails/{id}/attachments) dengan token user (diteruskan)."
+2026-12-15T06:41:39.747Z,Kurii.LoupeMediaBox,1.0.0,Kurii,"The LoupeMediaBox core for .NET: a picture box for images, video and audio (zoom, pan, layers, layer styles, a media player, editing hooks), with the native library for Windows x64 and Linux x64. The controls are in LoupeMediaBox.Wpf, .WinForms and .Avalonia."
+2026-12-15T06:41:41.48Z,Kurii.LoupeMediaBox.Wpf,1.0.0,Kurii,"LoupeMediaBox as a WPF control: images, video and audio with zoom, pan, layers and a media player."
+2026-12-15T06:41:43.14Z,Kurii.LoupeMediaBox.WinForms,1.0.0,Kurii,"LoupeMediaBox as a Windows Forms control: images, video and audio with zoom, pan, layers and a media player."
+2026-12-15T06:41:44.843Z,Kurii.LoupeMediaBox.Avalonia,1.0.0,Kurii,"LoupeMediaBox as an Avalonia control (Windows, Linux): images, video and audio with zoom, pan, layers and a media player."
+2026-12-15T06:42:32.94Z,Naqel.Abstractions,1.0.0-preview,Proless,"The contracts of Naqel: sources, targets, resolvers and storage for transfers, which Naqel.Core and the protocol packages implement, and what plugins for the Naqel app implement."
+2026-12-15T06:47:55.277Z,Naqel.Plugin.Http,0.1.3-preview,Proless,"Downloads and uploads over HTTP and HTTPS, with parallel parts and resuming."
+2026-12-15T06:48:25.12Z,Naqel.Plugin.BitTorrent,0.1.3-preview,Proless,"Downloads magnet links and torrent files over BitTorrent, and seeds them, with MonoTorrent."
+2026-12-15T06:58:46.27Z,Gasco_Khazeen_C4C,1.0.0,Gasco,Package Description

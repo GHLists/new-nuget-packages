@@ -12,19 +12,26 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 06:19 UTC
+## Latest list — 2026-12-15 07:21 UTC
 
-New packages created between 2026-12-15 05:21 UTC and 2026-12-15 06:19 UTC.
+New packages created between 2026-12-15 06:19 UTC and 2026-12-15 07:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-15T06-19-43-732857Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-15T07-21-40-771421Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-15 05:43:44 | [Patina.Runtime.Native](https://www.nuget.org/packages/Patina.Runtime.Native) | 2.0.0 | Tom Laird-McConnell | Native-memory allocators checked by the Patina ownership analyzer: NativeBuffer… |
-| 2026-12-15 05:54:35 | [Metigator.NumberSystem.HH](https://www.nuget.org/packages/Metigator.NumberSystem.HH) | 1.0.0 | Hamdy Hegazy | A package to Convert from number system to any other number system |
-| 2026-12-15 05:58:35 | [MasonLab.CommandLine](https://www.nuget.org/packages/MasonLab.CommandLine) | 0.1.0 | MasonLab | Small helpers for System.CommandLine 3: fluent With/Does to build commands in o… |
-| 2026-12-15 05:59:29 | [Linthing.Led.Core](https://www.nuget.org/packages/Linthing.Led.Core) | 0.0.2026.1215 | Linthing.Net | LED 车道显示屏统一接入库：一套 ILedDevice 接口覆盖 DtLed（485 通用协议 V2.8）、HmLed（红门 V2.2）、FkLed（显示语… |
-| 2026-12-15 05:59:58 | [api-version-platform](https://www.nuget.org/packages/api-version-platform) | 1.0.2 | mohammad-wq | Version your API documentation from one Markdown file, publish it to the cloud:… |
+| 2026-12-15 06:30:34 | [TrKit](https://www.nuget.org/packages/TrKit) | 0.5.0 | akiciemir | Turkish text hygiene: correct I/ı casing, cleaning, ASCII folding, slugs, mojib… |
+| 2026-12-15 06:32:13 | [SharpCN](https://www.nuget.org/packages/SharpCN) | 1.0.0 | thecapt1917 | SharpCN-UI: Modern shadcn/ui inspired UI component library for C# WPF (.NET 10+… |
+| 2026-12-15 06:32:15 | [SharpCN.Icons](https://www.nuget.org/packages/SharpCN.Icons) | 1.0.0 | thecapt1917 | Optional expanded Lucide vector icon pack for SharpCN-UI WPF with zero third-pa… |
+| 2026-12-15 06:38:43 | [Sipk.Notifikasi.Client](https://www.nuget.org/packages/Sipk.Notifikasi.Client) | 1.8.0 | PSI | Klien HTTP untuk mengirim email lewat service notifikasi SIPK (POST /api/emails… |
+| 2026-12-15 06:41:39 | [Kurii.LoupeMediaBox](https://www.nuget.org/packages/Kurii.LoupeMediaBox) | 1.0.0 | Kurii | The LoupeMediaBox core for .NET: a picture box for images, video and audio (zoo… |
+| 2026-12-15 06:41:41 | [Kurii.LoupeMediaBox.Wpf](https://www.nuget.org/packages/Kurii.LoupeMediaBox.Wpf) | 1.0.0 | Kurii | LoupeMediaBox as a WPF control: images, video and audio with zoom, pan, layers… |
+| 2026-12-15 06:41:43 | [Kurii.LoupeMediaBox.WinForms](https://www.nuget.org/packages/Kurii.LoupeMediaBox.WinForms) | 1.0.0 | Kurii | LoupeMediaBox as a Windows Forms control: images, video and audio with zoom, pa… |
+| 2026-12-15 06:41:44 | [Kurii.LoupeMediaBox.Avalonia](https://www.nuget.org/packages/Kurii.LoupeMediaBox.Avalonia) | 1.0.0 | Kurii | LoupeMediaBox as an Avalonia control (Windows, Linux): images, video and audio… |
+| 2026-12-15 06:42:32 | [Naqel.Abstractions](https://www.nuget.org/packages/Naqel.Abstractions) | 1.0.0-preview | Proless | The contracts of Naqel: sources, targets, resolvers and storage for transfers,… |
+| 2026-12-15 06:47:55 | [Naqel.Plugin.Http](https://www.nuget.org/packages/Naqel.Plugin.Http) | 0.1.3-preview | Proless | Downloads and uploads over HTTP and HTTPS, with parallel parts and resuming. |
+| 2026-12-15 06:48:25 | [Naqel.Plugin.BitTorrent](https://www.nuget.org/packages/Naqel.Plugin.BitTorrent) | 0.1.3-preview | Proless | Downloads magnet links and torrent files over BitTorrent, and seeds them, with… |
+| 2026-12-15 06:58:46 | [Gasco_Khazeen_C4C](https://www.nuget.org/packages/Gasco_Khazeen_C4C) | 1.0.0 | Gasco | Package Description |
 
 ## Data source
 
