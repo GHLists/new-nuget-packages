@@ -12,34 +12,31 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 21:20 UTC
+## Latest list — 2026-12-15 22:21 UTC
 
-New packages created between 2026-12-15 20:19 UTC and 2026-12-15 21:20 UTC.
+New packages created between 2026-12-15 21:20 UTC and 2026-12-15 22:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-15T21-20-12-70911Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-15T22-21-09-21033Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-15 20:20:14 | [gAPI.EntityFrameworkDisk](https://www.nuget.org/packages/gAPI.EntityFrameworkDisk) | 0.0.5-beta | Willem Beltman | A high-performance, file-based embedded database engine for .NET, storing struc… |
-| 2026-12-15 20:20:15 | [gAPI.Storage.Core](https://www.nuget.org/packages/gAPI.Storage.Core) | 0.0.5-beta | Willem Beltman | Shared abstractions, contracts, DTOs, and interfaces for gAPI file storage serv… |
-| 2026-12-15 20:20:18 | [gAPI.Core.ServiceBus.AzureServiceBus](https://www.nuget.org/packages/gAPI.Core.ServiceBus.AzureServiceBus) | 0.0.5-beta | Willem Beltman | Azure Service Bus messaging transport and connection provider for gAPI.AutoBus… |
-| 2026-12-15 20:20:20 | [gAPI.Core.ServiceBus.Fabric](https://www.nuget.org/packages/gAPI.Core.ServiceBus.Fabric) | 0.0.5-beta | Willem Beltman | High-performance Fabric socket and streaming transport connection provider for… |
-| 2026-12-15 20:20:21 | [gAPI.Core.ServiceBus.RabbitMQ](https://www.nuget.org/packages/gAPI.Core.ServiceBus.RabbitMQ) | 0.0.5-beta | Willem Beltman | RabbitMQ messaging and transport connection provider for gAPI.AutoBus and distr… |
-| 2026-12-15 20:20:24 | [gAPI.Storage.Client](https://www.nuget.org/packages/gAPI.Storage.Client) | 0.0.5-beta | Willem Beltman | Client library for connecting to a gAPI Storage Server or Azure Blob Storage wi… |
-| 2026-12-15 20:20:40 | [Ferrite.ImuFusion](https://www.nuget.org/packages/Ferrite.ImuFusion) | 1.0.20261215.5 | meruune | Pure netstandard2.1 zero-GC IMU sensor abstractions, mount axis remapping, and… |
-| 2026-12-15 20:20:57 | [Ferrite.Drivers.Mpu6050](https://www.nuget.org/packages/Ferrite.Drivers.Mpu6050) | 1.0.20261215.5 | meruune | Pure netstandard2.1 zero-GC MPU-6050 6-axis IMU driver. |
-| 2026-12-15 20:21:13 | [Ferrite.Drivers.Bmi160](https://www.nuget.org/packages/Ferrite.Drivers.Bmi160) | 1.0.20261215.5 | meruune | Pure netstandard2.1 zero-GC Bosch BMI160 6-axis IMU driver (SPI/I2C). |
-| 2026-12-15 20:21:34 | [Ferrite.Drivers.Mt6701](https://www.nuget.org/packages/Ferrite.Drivers.Mt6701) | 1.0.20261215.5 | meruune | Pure netstandard2.1 zero-GC MT6701 14-bit magnetic encoder driver (SPI/I2C) wit… |
-| 2026-12-15 20:21:46 | [Ferrite.Templates](https://www.nuget.org/packages/Ferrite.Templates) | 1.0.20261215.5 | meruune | Project templates (empty and blinky) for FerriteFX native-compiled C# microcont… |
-| 2026-12-15 20:23:01 | [FetchTVClient](https://www.nuget.org/packages/FetchTVClient) | 1.0.1 | Neil Colvin | Unofficial Australian Fetch TV control and local media service client for Might… |
-| 2026-12-15 20:27:48 | [SwitchboardApplicationProxy.Scripting](https://www.nuget.org/packages/SwitchboardApplicationProxy.Scripting) | 7.5.0 | Joel Christner | Runs Python and JavaScript scripts that inspect and change requests and respons… |
-| 2026-12-15 20:33:54 | [Ferrite.Sdk](https://www.nuget.org/packages/Ferrite.Sdk) | 1.0.20261215.5 | meruune | Complete FerriteFX bare-metal C# SDK: zero-GC runtime libraries, Roslyn PAC gen… |
-| 2026-12-15 20:37:13 | [Toolbox.NeoVeldrid.StartupUtilities](https://www.nuget.org/packages/Toolbox.NeoVeldrid.StartupUtilities) | 1.0.0 | Javier "Ciberman" Mora | Helper classes for creating and managing application windows and user input. |
-| 2026-12-15 20:37:23 | [Toolbox.NeoVeldrid.SDL2](https://www.nuget.org/packages/Toolbox.NeoVeldrid.SDL2) | 1.0.0 | Javier "Ciberman" Mora | SDL2 windowing support for NeoVeldrid via Silk.NET.SDL. |
-| 2026-12-15 20:45:59 | [UltraDES.Synchronization](https://www.nuget.org/packages/UltraDES.Synchronization) | 0.1.0 | Lucas Alves,LACSED/UFMG | Synchronizing automata for UltraDES: careful reset words (Roman, Eppstein, Nata… |
-| 2026-12-15 20:48:44 | [UltraDES.MaxPlus](https://www.nuget.org/packages/UltraDES.MaxPlus) | 3.1.0 | Developers of LACSED | Max-plus (tropical) and min-plus algebra for UltraDES: semiring scalars, matric… |
-| 2026-12-15 21:09:20 | [OT4J.Agent](https://www.nuget.org/packages/OT4J.Agent) | 1.0.0 | OT4J | OT4J observability agent for .NET — same wire contract as the Java and Node age… |
-| 2026-12-15 21:10:26 | [d365fo-er-cli](https://www.nuget.org/packages/d365fo-er-cli) | 0.2.0 | Paul Noakes | Command-line toolkit for Electronic Reporting (ER) configurations in Dynamics 3… |
+| 2026-12-15 21:21:03 | [PeachBrackets.Scripting](https://www.nuget.org/packages/PeachBrackets.Scripting) | 0.10.2 | PeachBrackets.Scripting | Opt-in JavaScript for PeachBrackets, run by the Jint interpreter: a DOM, events… |
+| 2026-12-15 21:21:05 | [PeachBrackets.Media.GStreamer](https://www.nuget.org/packages/PeachBrackets.Media.GStreamer) | 0.10.2 | PeachBrackets.Media.GStreamer | A GStreamer media provider for PeachBrackets: the audio and video of an HTML do… |
+| 2026-12-15 21:21:06 | [PeachBrackets.Media.MediaFoundation](https://www.nuget.org/packages/PeachBrackets.Media.MediaFoundation) | 0.10.2 | PeachBrackets.Media.MediaFoun… | A Media Foundation media provider for PeachBrackets that works from any .NET pr… |
+| 2026-12-15 21:21:08 | [PeachBrackets.Media.Platform](https://www.nuget.org/packages/PeachBrackets.Media.Platform) | 0.10.2 | PeachBrackets.Media.Platform | The media provider for the platform PeachBrackets runs on: one call picks the d… |
+| 2026-12-15 21:24:00 | [DiyDevExpress.Xpf.BarisControl](https://www.nuget.org/packages/DiyDevExpress.Xpf.BarisControl) | 23.1.3 | Cherry.Net | Baris WPF/WinForms 控件库（K3Controller） |
+| 2026-12-15 21:30:17 | [PeachBrackets.Media.Android](https://www.nuget.org/packages/PeachBrackets.Media.Android) | 0.10.2 | PeachBrackets.Media.Android | An Android media provider for PeachBrackets: the audio and video of an HTML doc… |
+| 2026-12-15 21:31:30 | [PeachBrackets.Media.Windows](https://www.nuget.org/packages/PeachBrackets.Media.Windows) | 0.10.2 | PeachBrackets.Media.Windows | A Windows media provider for PeachBrackets: the audio and video of an HTML docu… |
+| 2026-12-15 21:36:44 | [DemaConsulting.SbomMark](https://www.nuget.org/packages/DemaConsulting.SbomMark) | 0.1.0 | DEMA Consulting | Core library of SbomMark: the shared engine that generates CycloneDX and SPDX s… |
+| 2026-12-15 21:36:44 | [DemaConsulting.SbomMark.MSBuild](https://www.nuget.org/packages/DemaConsulting.SbomMark.MSBuild) | 0.1.0 | DEMA Consulting | MSBuild extension of SbomMark: generates CycloneDX and SPDX software bills of m… |
+| 2026-12-15 21:36:45 | [DemaConsulting.SbomMark.Tool](https://www.nuget.org/packages/DemaConsulting.SbomMark.Tool) | 0.1.0 | DEMA Consulting | Command-line tool of SbomMark: generates, reports on, and checks CycloneDX and… |
+| 2026-12-15 21:37:14 | [Limbo.Umbraco.Christmas](https://www.nuget.org/packages/Limbo.Umbraco.Christmas) | 19.0.0 | Anders Bjerner | Christmas decorations for Umbraco. |
+| 2026-12-15 21:41:43 | [Cratis.Showrunner.Watchdog.Contracts](https://www.nuget.org/packages/Cratis.Showrunner.Watchdog.Contracts) | 4.4.0 | Cratis | The public event contracts of the Showrunner watchdog: the facts published when… |
+| 2026-12-15 21:43:32 | [PeachBrackets.Media.Apple](https://www.nuget.org/packages/PeachBrackets.Media.Apple) | 0.10.2 | PeachBrackets.Media.Apple | An Apple media provider for PeachBrackets: the audio and video of an HTML docum… |
+| 2026-12-15 21:44:36 | [Umbraco.Community.Postmark](https://www.nuget.org/packages/Umbraco.Community.Postmark) | 17.0.0 | Yoyo | Sends Umbraco emails through the Postmark API. |
+| 2026-12-15 22:05:51 | [Patchbay.Eiscp](https://www.nuget.org/packages/Patchbay.Eiscp) | 1.0.0 | leberkas-org | Akka.Streams-based eISCP client for Onkyo, Integra, and Pioneer AV receivers |
+| 2026-12-15 22:06:28 | [BorrowedTorch.Procedural](https://www.nuget.org/packages/BorrowedTorch.Procedural) | 0.1.0 | Vladyslav Pysarenko | Procedural props for seeded worlds: a kit of parts that snap together at named… |
+| 2026-12-15 22:07:31 | [Azure.Bicep.Testing.Framework](https://www.nuget.org/packages/Azure.Bicep.Testing.Framework) | 0.50.24 | Microsoft | Test Bicep infrastructure with evaluated snapshots of resources and outputs. In… |
 
 ## Data source
 
