@@ -12,18 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 04:20 UTC
+## Latest list — 2026-12-15 05:21 UTC
 
-New packages created between 2026-12-15 03:22 UTC and 2026-12-15 04:20 UTC.
+New packages created between 2026-12-15 04:20 UTC and 2026-12-15 05:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-15T04-20-14-214575Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-15T05-21-04-065101Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-15 03:24:37 | [DP.Blazor.MapLibre.DirectionsPlugin](https://www.nuget.org/packages/DP.Blazor.MapLibre.DirectionsPlugin) | 2.1.3 | Denis Polagaev | Routing directions with interactive waypoints plugin for DP.Blazor.MapLibre. |
-| 2026-12-15 03:24:40 | [DP.Blazor.MapLibre.NightLayerPlugin](https://www.nuget.org/packages/DP.Blazor.MapLibre.NightLayerPlugin) | 2.1.3 | Denis Polagaev | Day/night terminator overlay plugin for DP.Blazor.MapLibre. No external JavaScr… |
-| 2026-12-15 03:24:41 | [DP.Blazor.MapLibre.InspectPlugin](https://www.nuget.org/packages/DP.Blazor.MapLibre.InspectPlugin) | 2.1.3 | Denis Polagaev | Vector source inspect control plugin for DP.Blazor.MapLibre. |
-| 2026-12-15 04:04:23 | [TFM.Imaging](https://www.nuget.org/packages/TFM.Imaging) | 1.26.349.3 | Two Fat Monkeys | Pure managed image decoding for .NET: JPEG, PNG, GIF, TIFF and WebP, with EXIF.… |
+| 2026-12-15 04:38:30 | [Stunts.Extensions](https://www.nuget.org/packages/Stunts.Extensions) | 1.0.0-rc | Daniel Cazzulino | Synchronization, logging, metrics, tracing, data annotation, and guard behavior… |
+| 2026-12-15 04:38:30 | [ManualStunts](https://www.nuget.org/packages/ManualStunts) | 1.0.0-rc | Daniel Cazzulino | An example of hand-coding stunts using the behavior pipeline directly. This is… |
+| 2026-12-15 04:38:31 | [Stunts.CompiledProxy](https://www.nuget.org/packages/Stunts.CompiledProxy) | 1.0.0-rc | Daniel Cazzulino | An extensible source generator library for arbitrary stunt (a.k.a. dynamic prox… |
+| 2026-12-15 04:53:50 | [SpiralLab.RealLink2](https://www.nuget.org/packages/SpiralLab.RealLink2) | 1.0.0 | (c)SpiralLAB (hcchoi@spiralla… | Build MQTT 5 clients for semiconductor and display equipment. Exchange JSON and… |
+| 2026-12-15 04:54:01 | [SpiralLab.RealLink2.Gateway](https://www.nuget.org/packages/SpiralLab.RealLink2.Gateway) | 1.0.0 | (c)SpiralLAB (hcchoi@spiralla… | Connect industrial devices and factory hosts to RealLink2 MQTT topics. Map PLC… |
+| 2026-12-15 05:06:44 | [Apick.Api](https://www.nuget.org/packages/Apick.Api) | 1.0.0 | APICK | Dependency-free .NET client for the APICK RESTful API: Korean business lookup,… |
+| 2026-12-15 05:09:08 | [MartinsLog](https://www.nuget.org/packages/MartinsLog) | 1.0.0 | Martin R. Han | Light-weight C# library providing an ILogger abstraction, utility methods, simp… |
 
 ## Data source
 
