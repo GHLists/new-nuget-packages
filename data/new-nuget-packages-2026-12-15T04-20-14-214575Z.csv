@@ -1,0 +1,5 @@
+created_at,package,version,authors,description
+2026-12-15T03:24:37.31Z,DP.Blazor.MapLibre.DirectionsPlugin,2.1.3,Denis Polagaev,Routing directions with interactive waypoints plugin for DP.Blazor.MapLibre.
+2026-12-15T03:24:40.373Z,DP.Blazor.MapLibre.NightLayerPlugin,2.1.3,Denis Polagaev,Day/night terminator overlay plugin for DP.Blazor.MapLibre. No external JavaScript dependency.
+2026-12-15T03:24:41.013Z,DP.Blazor.MapLibre.InspectPlugin,2.1.3,Denis Polagaev,Vector source inspect control plugin for DP.Blazor.MapLibre.
+2026-12-15T04:04:23.85Z,TFM.Imaging,1.26.349.3,Two Fat Monkeys,"Pure managed image decoding for .NET: JPEG, PNG, GIF, TIFF and WebP, with EXIF. Output in PDF image layout, with JPEG, PNG and CCITT passed through undecoded where a PDF can embed them. No dependencies, no native code, Blazor WebAssembly safe."

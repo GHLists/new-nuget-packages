@@ -12,19 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 03:22 UTC
+## Latest list — 2026-12-15 04:20 UTC
 
-New packages created between 2026-12-15 02:20 UTC and 2026-12-15 03:22 UTC.
+New packages created between 2026-12-15 03:22 UTC and 2026-12-15 04:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-15T03-22-43-021718Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-15T04-20-14-214575Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-15 02:39:20 | [BizFlow.Abstractions](https://www.nuget.org/packages/BizFlow.Abstractions) | 1.0.3-beta | BizFlow.Abstractions | Task pipeline management system for .NET |
-| 2026-12-15 02:39:35 | [BizFlow.Core](https://www.nuget.org/packages/BizFlow.Core) | 1.0.3-beta | Denis R. (RDA83) | Task pipeline management system for .NET |
-| 2026-12-15 02:42:11 | [Altemiq.CommandLine.Interceptor.Generator](https://www.nuget.org/packages/Altemiq.CommandLine.Interceptor.Generator) | 3.0.2-beta | Ross King | Altemiq CommandLine assemblies. |
-| 2026-12-15 02:42:25 | [oniprobe](https://www.nuget.org/packages/oniprobe) | 0.10.0 | ozy-the-sysadmin and contribu… | Test Oxygen Not Included mods inside the real game: isolated background game in… |
-| 2026-12-15 02:48:15 | [GcdsWrapper.Blazor.Templates](https://www.nuget.org/packages/GcdsWrapper.Blazor.Templates) | 0.1.0 | Sean Stilwell | dotnet new templates for creating Blazor applications with GcdsWrapper.Blazor. |
+| 2026-12-15 03:24:37 | [DP.Blazor.MapLibre.DirectionsPlugin](https://www.nuget.org/packages/DP.Blazor.MapLibre.DirectionsPlugin) | 2.1.3 | Denis Polagaev | Routing directions with interactive waypoints plugin for DP.Blazor.MapLibre. |
+| 2026-12-15 03:24:40 | [DP.Blazor.MapLibre.NightLayerPlugin](https://www.nuget.org/packages/DP.Blazor.MapLibre.NightLayerPlugin) | 2.1.3 | Denis Polagaev | Day/night terminator overlay plugin for DP.Blazor.MapLibre. No external JavaScr… |
+| 2026-12-15 03:24:41 | [DP.Blazor.MapLibre.InspectPlugin](https://www.nuget.org/packages/DP.Blazor.MapLibre.InspectPlugin) | 2.1.3 | Denis Polagaev | Vector source inspect control plugin for DP.Blazor.MapLibre. |
+| 2026-12-15 04:04:23 | [TFM.Imaging](https://www.nuget.org/packages/TFM.Imaging) | 1.26.349.3 | Two Fat Monkeys | Pure managed image decoding for .NET: JPEG, PNG, GIF, TIFF and WebP, with EXIF.… |
 
 ## Data source
 
