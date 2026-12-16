@@ -1,0 +1,17 @@
+created_at,package,version,authors,description
+2026-12-16T18:23:04.83Z,RemiCrawford.GameTools,1.0.0,RemiCrawford,Game utilities for instructional use.
+2026-12-16T18:23:32.913Z,Toolbox.Rendering,1.0.0,Switch Toolbox 2,Rendering backend used for Switch Toolbox 2 and Layout Studio.
+2026-12-16T18:23:40.14Z,Toolbox.Rendering.Veldrid,1.0.0,Switch Toolbox 2,"Veldrid backend for Toolbox.Rendering, used for Switch Toolbox 2 and Layout Studio."
+2026-12-16T18:23:58.103Z,CommonSSL,0.0.3,QudsLab,"CommonSSL (Common Standard Security Library): standard post-quantum TLS 1.3 and crypto library. The native library for Linux, Windows and macOS is inside the package; nothing is downloaded."
+2026-12-16T18:23:58.827Z,TinySSL,0.0.3,QudsLab,"TinySSL (Tiny Super Secure Layer): small post-quantum TLS 1.3 and crypto library. The native library for Linux, Windows and macOS is inside the package; nothing is downloaded."
+2026-12-16T18:27:38.617Z,PaymentProviders.Api.Wise,1.0.0,Roman Lytvyn,.NET client for the Wise Platform API
+2026-12-16T18:41:27.957Z,WarHub.ArmouryModel.Source.Yaml,0.15.0,Amadeusz Sadowski,YAML reading for BattleScribe-schema wargame data (WarHub ArmouryModel).
+2026-12-16T18:44:29.45Z,Masasamjant.Framework.Plugins.Abstractions,1.0.0,Masasamjant.Framework.Plugins.Abstractions,Provides plugin abstractions and interfaces.
+2026-12-16T18:47:05.147Z,Masasamjant.Framework.Plugins.Core,1.0.0,Masasamjant.Framework.Plugins.Core,Provides plugin core implementations.
+2026-12-16T18:48:40.637Z,Masasamjant.Framework.Plugins.Runtime,1.0.0,Masasamjant.Framework.Plugins.Runtime,Provides plugin runtime implementations.
+2026-12-16T18:51:53.407Z,NoahTristanBalili.GameTools,1.0.0,NoahTristanBalili,Game utilities for instructional use.
+2026-12-16T19:05:29.3Z,Fizzy.GameTools,1.0.0,Fizzy,Game ultilities for instructional use.
+2026-12-16T19:07:47.953Z,Elastic.Ingest.ElasticAgent,1.2.0,Elastic and contributors,"A buffered channel that sends events to the HTTP endpoint input of Elastic Agent (the Custom HTTP Endpoint Logs integration) over Elastic.Transport: JSON array per request, secret header or HMAC signature, gzip, and retries for the answers that can pass"
+2026-12-16T19:07:49.113Z,Elastic.Channels.DiskSpooling,1.2.0,Elastic and contributors,A durable disk spool for Elastic.Channels: batches are written to disk before they are exported and resume after a restart.
+2026-12-16T19:13:57.587Z,Microsoft.iOS.Runtime.iossimulator-arm64.net10.0_27.3,27.3.10074,Microsoft,Microsoft iOS runtime pack for iossimulator-arm64. Please do not reference directly.
+2026-12-16T19:13:59.473Z,Microsoft.iOS.Runtime.iossimulator-arm64.net10.0_27.3.Msi.arm64,27.3.10074,Microsoft,Microsoft iOS runtime pack for iossimulator-arm64. Please do not reference directly.
