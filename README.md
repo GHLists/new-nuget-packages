@@ -12,28 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 17:22 UTC
+## Latest list — 2026-12-16 18:21 UTC
 
-New packages created between 2026-12-16 16:19 UTC and 2026-12-16 17:22 UTC.
+New packages created between 2026-12-16 17:22 UTC and 2026-12-16 18:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-16T17-22-53-092514Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-16T18-21-08-862349Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-16 16:29:18 | [BorrowedTorch.MonoGame.Framework.Compute.WindowsDX.FSR](https://www.nuget.org/packages/BorrowedTorch.MonoGame.Framework.Compute.WindowsDX.FSR) | 2.4.0 | Elzianor | AMD FidelityFX SDK 2.4.0's DLLs for BorrowedTorch.MonoGame.Framework.Compute.Wi… |
-| 2026-12-16 16:32:22 | [Cross.EventBus.Contract](https://www.nuget.org/packages/Cross.EventBus.Contract) | 2.0.0 | Denis Peshkov | Contract-слой Cross.EventBus: IntegrationEvent, IEventBusTransport, подписки, e… |
-| 2026-12-16 16:45:20 | [Corra.Mcp](https://www.nuget.org/packages/Corra.Mcp) | 1.0.0 | Timefiber | Connect AI agents to Corra's MCP servers with the official MCP C# SDK: Corra Wa… |
-| 2026-12-16 16:45:20 | [Corra.DBaaS](https://www.nuget.org/packages/Corra.DBaaS) | 1.0.0 | Timefiber | Corra DBaaS: create, scale, back up and connect to managed databases. Part of t… |
-| 2026-12-16 16:45:21 | [Corra.DataWarehouse](https://www.nuget.org/packages/Corra.DataWarehouse) | 1.0.0 | Timefiber | Corra Data Warehouse: upload CSV files to a secure file drop (multipart, parall… |
-| 2026-12-16 16:45:22 | [Corra.Intelligence](https://www.nuget.org/packages/Corra.Intelligence) | 1.0.0 | Timefiber | Corra Intelligence: ask the Insights Agent, start analyses and read findings, d… |
-| 2026-12-16 16:45:22 | [Corra.Extensions.NETCore.Setup](https://www.nuget.org/packages/Corra.Extensions.NETCore.Setup) | 1.0.0 | Timefiber | Corra SDK for .NET clients from IConfiguration (appsettings "Corra" section) an… |
-| 2026-12-16 16:45:23 | [Corra.Core](https://www.nuget.org/packages/Corra.Core) | 1.0.0 | Timefiber | The Corra SDK for .NET runtime: credentials (Corra account access keys), the OA… |
-| 2026-12-16 16:52:05 | [Xenhey.BPM.Core.Net10](https://www.nuget.org/packages/Xenhey.BPM.Core.Net10) | 1.0.0 | Xenhey | Xenhey Business Process Model |
-| 2026-12-16 16:52:46 | [SharpSight.Agent.Core](https://www.nuget.org/packages/SharpSight.Agent.Core) | 0.2.0 | Just-Silver | SharpSight 运行时 Agent 的共享协议、实例发现与命名管道通信层（WPF/Avalonia Agent 共用）。 |
-| 2026-12-16 16:52:47 | [SharpSight.Agent.Wpf](https://www.nuget.org/packages/SharpSight.Agent.Wpf) | 0.2.0 | Just-Silver | WPF 应用进程内运行时 Agent：视觉树、属性/绑定、命令、路由输入与原生截图，供 DotNetDebuggerMcp 使用。 |
-| 2026-12-16 16:52:48 | [SharpSight.Agent.Avalonia](https://www.nuget.org/packages/SharpSight.Agent.Avalonia) | 0.2.0 | Just-Silver | Avalonia 应用进程内运行时 Agent：视觉树、属性/绑定、命令、路由输入与原生截图，供 DotNetDebuggerMcp 使用。 |
-| 2026-12-16 16:55:30 | [AvaloniaVerticalGrid](https://www.nuget.org/packages/AvaloniaVerticalGrid) | 1.0.0 | AvaloniaVerticalGrid | Package Description |
-| 2026-12-16 17:13:34 | [MassTransit.Quartz4](https://www.nuget.org/packages/MassTransit.Quartz4) | 9.3.1 | Chris Patterson | MassTransit Quartz.NET 4 scheduler support; MassTransit provides a developer-fo… |
+| 2026-12-16 17:24:10 | [HotSearch](https://www.nuget.org/packages/HotSearch) | 0.1.0 | Lumbridge | Turns plain English into FHIR search queries, such as "patients named Smith bor… |
+| 2026-12-16 17:24:11 | [HotSearch.Cli](https://www.nuget.org/packages/HotSearch.Cli) | 0.1.0 | Lumbridge | The hotsearch command: turns plain English into FHIR search queries, and explai… |
+| 2026-12-16 17:41:09 | [LCTCS.Shared.BannerGeoData](https://www.nuget.org/packages/LCTCS.Shared.BannerGeoData) | 1.1.103 | LCTCS.Shared.BannerGeoData | Package Description |
 
 ## Data source
 

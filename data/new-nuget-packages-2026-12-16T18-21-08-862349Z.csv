@@ -1,0 +1,4 @@
+created_at,package,version,authors,description
+2026-12-16T17:24:10.397Z,HotSearch,0.1.0,Lumbridge,"Turns plain English into FHIR search queries, such as ""patients named Smith born after 1980"" into Patient?name=Smith&birthdate=gt1980, and explains a query in English. STU3, R4 and R5. It only writes the query, and has no dependencies."
+2026-12-16T17:24:11.053Z,HotSearch.Cli,0.1.0,Lumbridge,"The hotsearch command: turns plain English into FHIR search queries, and explains a query in English. STU3, R4 and R5."
+2026-12-16T17:41:09.35Z,LCTCS.Shared.BannerGeoData,1.1.103,LCTCS.Shared.BannerGeoData,Package Description
