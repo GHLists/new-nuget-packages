@@ -1,0 +1,4 @@
+created_at,package,version,authors,description
+2026-12-16T04:43:59.467Z,Mehedi.EventBus.InMemory,2.0.0,Md Mehedi Hasan,"In-process transport for Mehedi.EventBus.Abstractions: publish integration events and run typed handlers and consume filters inside one application, through the same dispatcher as broker transports. For tests, local development, samples and modular monoliths. Swap in a broker transport such as Kafk…"
+2026-12-16T05:01:56.167Z,EInvoice.Diagnostics,0.1.0,jochenschultz,Turn invoice validation reports into practical English and German guidance. Read SVRL offline or pass findings from your existing validator.
+2026-12-16T05:09:39.417Z,Findx.Playwright,11.1.2026.1217,Findx,基于 Playwright 的 HTML 转 PDF 组件：单例浏览器、隔离 BrowserContext、并发与超时可控、输出原子写入，用于替换 Findx.DinkToPdf。
