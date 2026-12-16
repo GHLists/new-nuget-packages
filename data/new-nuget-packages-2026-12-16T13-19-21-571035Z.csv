@@ -1,0 +1,14 @@
+created_at,package,version,authors,description
+2026-12-16T12:20:36.903Z,Laraue.Telegram.NET.UpdatesQueue.EFCore.PostgreSql,8.0.0,Belyanskiy Ilya,"Laraue.Telegram.NET updates queue for PostgreSQL via EF Core, shared by several application instances."
+2026-12-16T12:22:13.64Z,Tillor,0.3.0,Tillor BV,Official Tillor API SDK for .NET
+2026-12-16T12:30:51.337Z,PaymentProviders.Api.Chargebee,1.0.0,Roman Lytvyn,.NET client for the Chargebee API
+2026-12-16T12:46:37.093Z,StreamScribe.Tool,2.4.1,Marcin Janczak,StreamScribe protocol inspection and baseline checks.
+2026-12-16T12:51:46.49Z,LuminaUI.Video,0.8.0,LuminaUI Contributors,Avalonia video controls with platform-specific playback backends.
+2026-12-16T12:55:53.34Z,Packet.Ax25.OfdmFm,0.57.0,Tom Fanning M0LTE and Packet.NET contributors,"AX.25 helpers shared by OFDM-FM modem hosts: header questions for packet host adapters, with link tuning, frame port and transport to follow. Source: github.com/packet-net/packet.net."
+2026-12-16T13:00:34.493Z,BridgingIT.DevKit.Presentation.Web.Notifications,10.0.137,BridgingIT GmbH,"bITdevKit: Empowering developers with modular components for modern application development, centered around Domain-Driven Design principles. Our goal is to empower developers by offering modular components that can be easily integrated into your projects. Whether you're working with repositories,…"
+2026-12-16T13:03:34.333Z,HHDev.Timing.PluginSdk,26.99.7.309-preview,HH Development,Build HH Timing V2 session calculators and WPF displays in one plugin project. Includes the hhtiming-plugin template and generates PluginInfo.json. Requires HH Timing V2 for build references.
+2026-12-16T13:07:32.867Z,LuminaUI.Video.Android,0.8.0,LuminaUI Contributors,Android Media3 backend for LuminaUI.Video.
+2026-12-16T13:07:34.473Z,LuminaUI.Video.Apple,0.8.0,LuminaUI Contributors,Apple AVFoundation backend for LuminaUI.Video.
+2026-12-16T13:07:36.13Z,LuminaUI.Video.Core,0.8.0,LuminaUI Contributors,Shared Avalonia video controls and playback interfaces for LuminaUI.Video.
+2026-12-16T13:07:37.693Z,LuminaUI.Video.Linux,0.8.0,LuminaUI Contributors,Linux libmpv backend for LuminaUI.Video.
+2026-12-16T13:10:23.72Z,Tsabo.Data.Schema.EntityFrameworkCore,1.0.0,Jeremy Brown,Entity Framework Core schema reader for Tsabo.Data.Schema. Reads a SchemaDefinition from any EF Core DbContext using provider-agnostic relational metadata.

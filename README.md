@@ -12,27 +12,27 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 12:20 UTC
+## Latest list — 2026-12-16 13:19 UTC
 
-New packages created between 2026-12-16 11:20 UTC and 2026-12-16 12:20 UTC.
+New packages created between 2026-12-16 12:20 UTC and 2026-12-16 13:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-16T12-20-29-069755Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-16T13-19-21-571035Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-16 11:25:18 | [VSharp.Cli](https://www.nuget.org/packages/VSharp.Cli) | 1.0.0 | vsharp | V# 命令行：文件执行 + REPL。 |
-| 2026-12-16 11:25:45 | [VSharp.Core](https://www.nuget.org/packages/VSharp.Core) | 1.0.0 | VSharp.Core | V# 语言核心：词法分析、语法分析、AST。 |
-| 2026-12-16 11:26:06 | [VSharp.Runtime](https://www.nuget.org/packages/VSharp.Runtime) | 1.0.0 | VSharp.Runtime | V# 运行时：解释器、作用域、内置函数、引擎门面。 |
-| 2026-12-16 11:34:50 | [Duxel.LiquidGlass](https://www.nuget.org/packages/Duxel.LiquidGlass) | 0.5.9 | dimohy | Optional Liquid Glass controls, optical effects and interaction for Duxel. Use… |
-| 2026-12-16 11:41:59 | [Eikon.Preview](https://www.nuget.org/packages/Eikon.Preview) | 0.0.2 | Eel2000 | The [Preview] attribute for Eikon, the live canvas previewer for .NET MAUI (lik… |
-| 2026-12-16 12:01:58 | [ComPDF_Generation.NetCore](https://www.nuget.org/packages/ComPDF_Generation.NetCore) | 2.0.0 | PDF Technologies, Inc. | Generate PDFs on Windows x64 and Linux x64 from HTML, JSON templates, EML and M… |
-| 2026-12-16 12:08:35 | [VatSysExtensions.Core](https://www.nuget.org/packages/VatSysExtensions.Core) | 0.4.0 | Eoin Motherway | A basic set of helpers and abstractions for vatSys plugins. |
-| 2026-12-16 12:08:35 | [VatSysExtensions.Fallout](https://www.nuget.org/packages/VatSysExtensions.Fallout) | 0.4.0 | Eoin Motherway | Fallout build tasks that package and install vatSys extensions. |
-| 2026-12-16 12:08:37 | [VatSysExtensions.Hosting](https://www.nuget.org/packages/VatSysExtensions.Hosting) | 0.4.0 | Eoin Motherway | Hosting framework for creating vatSys extensions. |
-| 2026-12-16 12:08:38 | [VatSysExtensions.Messaging](https://www.nuget.org/packages/VatSysExtensions.Messaging) | 0.4.0 | Eoin Motherway | Inter-plugin messaging for vatSys plugins. |
-| 2026-12-16 12:08:39 | [VatSysExtensions.Messaging.MediatR](https://www.nuget.org/packages/VatSysExtensions.Messaging.MediatR) | 0.4.0 | Eoin Motherway | Handles the messages of the vatSys Extensions messenger with MediatR. |
-| 2026-12-16 12:08:40 | [VatSysExtensions.Wpf](https://www.nuget.org/packages/VatSysExtensions.Wpf) | 0.4.0 | Eoin Motherway | Support for WPF views in vatSys windows. |
-| 2026-12-16 12:08:57 | [ComPDF_Generation.NetFramework](https://www.nuget.org/packages/ComPDF_Generation.NetFramework) | 2.0.0 | PDF Technologies, Inc. | Generate PDFs from HTML, JSON templates, EML and MSG email, or C# layout elemen… |
+| 2026-12-16 12:20:36 | [Laraue.Telegram.NET.UpdatesQueue.EFCore.PostgreSql](https://www.nuget.org/packages/Laraue.Telegram.NET.UpdatesQueue.EFCore.PostgreSql) | 8.0.0 | Belyanskiy Ilya | Laraue.Telegram.NET updates queue for PostgreSQL via EF Core, shared by several… |
+| 2026-12-16 12:22:13 | [Tillor](https://www.nuget.org/packages/Tillor) | 0.3.0 | Tillor BV | Official Tillor API SDK for .NET |
+| 2026-12-16 12:30:51 | [PaymentProviders.Api.Chargebee](https://www.nuget.org/packages/PaymentProviders.Api.Chargebee) | 1.0.0 | Roman Lytvyn | .NET client for the Chargebee API |
+| 2026-12-16 12:46:37 | [StreamScribe.Tool](https://www.nuget.org/packages/StreamScribe.Tool) | 2.4.1 | Marcin Janczak | StreamScribe protocol inspection and baseline checks. |
+| 2026-12-16 12:51:46 | [LuminaUI.Video](https://www.nuget.org/packages/LuminaUI.Video) | 0.8.0 | LuminaUI Contributors | Avalonia video controls with platform-specific playback backends. |
+| 2026-12-16 12:55:53 | [Packet.Ax25.OfdmFm](https://www.nuget.org/packages/Packet.Ax25.OfdmFm) | 0.57.0 | Tom Fanning M0LTE and Packet.… | AX.25 helpers shared by OFDM-FM modem hosts: header questions for packet host a… |
+| 2026-12-16 13:00:34 | [BridgingIT.DevKit.Presentation.Web.Notifications](https://www.nuget.org/packages/BridgingIT.DevKit.Presentation.Web.Notifications) | 10.0.137 | BridgingIT GmbH | bITdevKit: Empowering developers with modular components for modern application… |
+| 2026-12-16 13:03:34 | [HHDev.Timing.PluginSdk](https://www.nuget.org/packages/HHDev.Timing.PluginSdk) | 26.99.7.309-preview | HH Development | Build HH Timing V2 session calculators and WPF displays in one plugin project.… |
+| 2026-12-16 13:07:32 | [LuminaUI.Video.Android](https://www.nuget.org/packages/LuminaUI.Video.Android) | 0.8.0 | LuminaUI Contributors | Android Media3 backend for LuminaUI.Video. |
+| 2026-12-16 13:07:34 | [LuminaUI.Video.Apple](https://www.nuget.org/packages/LuminaUI.Video.Apple) | 0.8.0 | LuminaUI Contributors | Apple AVFoundation backend for LuminaUI.Video. |
+| 2026-12-16 13:07:36 | [LuminaUI.Video.Core](https://www.nuget.org/packages/LuminaUI.Video.Core) | 0.8.0 | LuminaUI Contributors | Shared Avalonia video controls and playback interfaces for LuminaUI.Video. |
+| 2026-12-16 13:07:37 | [LuminaUI.Video.Linux](https://www.nuget.org/packages/LuminaUI.Video.Linux) | 0.8.0 | LuminaUI Contributors | Linux libmpv backend for LuminaUI.Video. |
+| 2026-12-16 13:10:23 | [Tsabo.Data.Schema.EntityFrameworkCore](https://www.nuget.org/packages/Tsabo.Data.Schema.EntityFrameworkCore) | 1.0.0 | Jeremy Brown | Entity Framework Core schema reader for Tsabo.Data.Schema. Reads a SchemaDefini… |
 
 ## Data source
 
