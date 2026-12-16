@@ -1,0 +1,9 @@
+created_at,package,version,authors,description
+2026-12-16T14:24:31.33Z,MoretusPDF,0.1.0,Atypical Consulting,"Deterministic, fully managed PDF generation (QuestPDF-style fluent API) plus merge and vector background on existing PDFs. MIT licensed, no commercial licence."
+2026-12-16T14:33:17.86Z,Fuza.GameTools,1.0.0,Fuza,Game utilities for instructional use.
+2026-12-16T14:34:05.38Z,Santiago.GameTools,1.0.1,Santiago,Game utilities for instructional use.
+2026-12-16T15:02:56.47Z,Sunmeat.Scribe,1.0.0,Олександр Загоруйко,"Your data. Beautiful documents. Generate PDF reports, Word documents, Excel spreadsheets, PowerPoint presentations, interactive HTML reports, Markdown, CSV and TSV, charts, themes, certificates, invoices and data-bound Word templates from one fluent .NET API."
+2026-12-16T15:06:33.157Z,Lokad.StTropez,0.1.0,Lokad,"StTropez is a browser code editor with split views, change review and language server support. Includes compiled JavaScript, TypeScript declarations, CSS and a regex worker. No runtime dependencies."
+2026-12-16T15:09:21.33Z,TypeSafe.AI.Sdk.Microsoft.Extensions.AI,0.7.3,Dario Kondratiuk,"Experimental Microsoft.Extensions.AI IDecisionClient for the TypeSafe AI SDK. Binary, choice, and score decisions over System One. Not an official TypeSafe product."
+2026-12-16T15:09:45.997Z,DotCharm.Bubbles,1.0.0,Applied Inference Lab,"A .NET 11 feature-for-feature port of Charmbracelet's Bubbles v2: reusable TUI components (Spinner, TextInput, TextArea, Table, List, Viewport, Progress, FilePicker, Tree, Help, Key, Paginator, Timer, Stopwatch, Cursor) built on DotCharm.BubbleTea, DotCharm.Lipgloss, and DotCharm.Harmonica."
+2026-12-16T15:12:35.947Z,Webority.Outbox.Testing,0.24.0,Webority Technologies,"Test doubles for Webority.Outbox: a recording queue handler with scripted outcomes, a recording wake signal, the SQLite model changes a test context needs, and registration helpers. No test-framework dependency."
