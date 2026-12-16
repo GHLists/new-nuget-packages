@@ -1,0 +1,33 @@
+created_at,package,version,authors,description
+2026-12-16T01:23:12.117Z,Gaois.Altcha,0.1.0,Gaois.Altcha,ALTCHA challenge storage and ASP.NET Core request verification for Gaois applications.
+2026-12-16T01:41:27.83Z,YellowDogMan.bc7enc.NET,0.3.0,"yosh, Yellow Dog Man Studios",".NET wrapper for the bc7enc_rdo block compression library, using P/Invoke"
+2026-12-16T01:43:42.297Z,Underdog.LicenseSigning,3.0.0,Underdog,厂商侧离线授权签发库（v3）：RSA 密钥对生成、UGL3 全载荷 RSA-SHA256 授权签发与载荷解析。仅限厂商服务端/发证工具使用，请勿分发给客户。
+2026-12-16T01:47:32.867Z,E2E.LicenseUrl.fc320a52fd8e4ce2b23698ec4e8ac3a8,1.0.0,EndToEndTests,Description of E2E.LicenseUrl.fc320a52fd8e4ce2b23698ec4e8ac3a8
+2026-12-16T01:47:32.87Z,E2E.FullValidation.042941bf95e6449090cc086d698b1e4f,1.0.0,EndToEndTests,Description of E2E.FullValidation.042941bf95e6449090cc086d698b1e4f
+2026-12-16T01:47:32.887Z,E2E.LicenseExpression.1e986b1d44f24aa99a0423955397a7a1,1.0.0,EndToEndTests,Description of E2E.LicenseExpression.1e986b1d44f24aa99a0423955397a7a1
+2026-12-16T01:47:32.91Z,E2E.EmbeddedIconPng.66c304c65dfc469da04389df33a8f4e7,1.0.0,EndToEndTests,Description of E2E.EmbeddedIconPng.66c304c65dfc469da04389df33a8f4e7
+2026-12-16T01:47:32.937Z,E2E.Deprecated.0420ef3288da4d0fb8a5c785329e19e3,1.0.0,EndToEndTests,Description of E2E.Deprecated.0420ef3288da4d0fb8a5c785329e19e3
+2026-12-16T01:47:32.977Z,E2E.SemVer1Stable.e9f44e4fa6c14780ba37d0e6b15c0814,1.0.0,EndToEndTests,Description of E2E.SemVer1Stable.e9f44e4fa6c14780ba37d0e6b15c0814
+2026-12-16T01:47:32.99Z,E2E.LicenseFile.43433e6c46dd4e98b64f41569c013d07,1.0.0,EndToEndTests,Description of E2E.LicenseFile.43433e6c46dd4e98b64f41569c013d07
+2026-12-16T01:47:33.12Z,E2E.EmbeddedIconJpeg.8cc3b9f1b8de4299a1a10a43c897bacd,1.0.0,EndToEndTests,Description of E2E.EmbeddedIconJpeg.8cc3b9f1b8de4299a1a10a43c897bacd
+2026-12-16T01:47:33.13Z,E2E.EmbeddedReadmeFile.da878f7b19604eb1bbd261469e09672f,1.0.0,EndToEndTests,Description of E2E.EmbeddedReadmeFile.da878f7b19604eb1bbd261469e09672f
+2026-12-16T01:47:43.437Z,E2E.SymbolsPackage.745a8ee2ca884b5ca78ee95439f13bd5,1.0.0,EndToEndTests,Description of E2E.SymbolsPackage.745a8ee2ca884b5ca78ee95439f13bd5
+2026-12-16T01:47:44.557Z,E2E.DotnetTool.be2893694c0f4555a644bd3b265175a4,1.0.0,E2E.DotnetTool,Package Description
+2026-12-16T01:49:29.693Z,E2E.SemVer1Stable.a3d5a1408384476cb267a3477e1e0a80,1.0.0,EndToEndTests,Description of E2E.SemVer1Stable.a3d5a1408384476cb267a3477e1e0a80
+2026-12-16T01:49:29.973Z,E2E.LicenseUrl.f44c21ce4c454412bf6017388c9fce96,1.0.0,EndToEndTests,Description of E2E.LicenseUrl.f44c21ce4c454412bf6017388c9fce96
+2026-12-16T01:49:30.177Z,E2E.Deprecated.3134afb8522a48d383a04358a4e80d18,1.0.0,EndToEndTests,Description of E2E.Deprecated.3134afb8522a48d383a04358a4e80d18
+2026-12-16T01:49:30.1Z,E2E.EmbeddedIconJpeg.090a096351584adaa8712ea0ee8936d9,1.0.0,EndToEndTests,Description of E2E.EmbeddedIconJpeg.090a096351584adaa8712ea0ee8936d9
+2026-12-16T01:49:30.283Z,E2E.EmbeddedReadmeFile.aff47e999c8c47bea2fde3b7f8add883,1.0.0,EndToEndTests,Description of E2E.EmbeddedReadmeFile.aff47e999c8c47bea2fde3b7f8add883
+2026-12-16T01:49:30.603Z,E2E.LicenseFile.a57126c99e4b46a0839fe1377e170622,1.0.0,EndToEndTests,Description of E2E.LicenseFile.a57126c99e4b46a0839fe1377e170622
+2026-12-16T01:49:30.607Z,E2E.LicenseExpression.0ae8e1159b2147e7b11c93f1c378b33a,1.0.0,EndToEndTests,Description of E2E.LicenseExpression.0ae8e1159b2147e7b11c93f1c378b33a
+2026-12-16T01:49:30.83Z,E2E.EmbeddedIconPng.3ceeb391886b4d15a5d8490ec5504737,1.0.0,EndToEndTests,Description of E2E.EmbeddedIconPng.3ceeb391886b4d15a5d8490ec5504737
+2026-12-16T01:49:30Z,E2E.FullValidation.a289be87c69f4665a6e0bb9a309b4262,1.0.0,EndToEndTests,Description of E2E.FullValidation.a289be87c69f4665a6e0bb9a309b4262
+2026-12-16T01:49:46.657Z,E2E.SymbolsPackage.6a00c65c2ca54aad9a08d0e53e58cb2c,1.0.0,EndToEndTests,Description of E2E.SymbolsPackage.6a00c65c2ca54aad9a08d0e53e58cb2c
+2026-12-16T01:49:47.397Z,E2E.DotnetTool.8653dd1e5de445b7808d6b15d9c6bf87,1.0.0,E2E.DotnetTool,Package Description
+2026-12-16T01:58:15.94Z,CfSharp,1.0.0,MirrorPulse Team,"Safe, idiomatic .NET APIs for Windows Cloud Files sync providers."
+2026-12-16T01:58:16.81Z,CfSharp.Native,1.0.0,MirrorPulse Team,Complete native bindings for the Windows Cloud Files API.
+2026-12-16T01:58:17.593Z,CfSharp.Storage.Sqlite,1.0.0,MirrorPulse Team,Official SQLite durable-state provider for CfSharp.
+2026-12-16T02:04:33.223Z,NewLife.UI,1.0.2026.1216-beta1…,新生命开发团队,"Lightweight, fully managed and AOT-friendly UI framework: element tree, layout, styling, controls and input routing on top of the NewLife.Imaging rasterizer. 纯托管轻量界面框架。"
+2026-12-16T02:04:34.84Z,NewLife.UI.Linux,1.0.2026.1216-beta1…,新生命开发团队,"Linux platform back-end for NewLife.UI: display-server detection, window creation and presentation over X11 and Wayland. 新生命界面框架 Linux 平台后端。"
+2026-12-16T02:04:36.6Z,NewLife.UI.Windows,1.0.2026.1216-beta1…,新生命开发团队,"Windows platform back-end for NewLife.UI: window creation, message loop, input collection and GDI presentation. 新生命界面框架 Windows 平台后端。"
+2026-12-16T02:06:04.63Z,mdterm,1.6.0,fasterinnerlooper,"Render Markdown files as styled terminal output: FIGlet headings, tables, code blocks, a table of contents, and optional images and Mermaid diagrams."
