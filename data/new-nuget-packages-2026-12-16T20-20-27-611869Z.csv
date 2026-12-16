@@ -1,0 +1,39 @@
+created_at,package,version,authors,description
+2026-12-16T19:21:29.783Z,DotBahn.Boards,2.1.3,Robin L. Velte,.NET client for DB OpenBoards API.
+2026-12-16T19:23:54.727Z,DotBahn.Ai,2.1.3,Robin L. Velte,AI tool definitions for DotBahn client packages.
+2026-12-16T19:27:04.88Z,WyFo.GameTools,1.0.0,WyFo,Game utilities for instructional use.
+2026-12-16T19:36:33.133Z,GKAR.MessageBroker.NotificacaoPush,3.15.0,gkar,Projeto para as configurações de mensageria do processo de Notificações Push
+2026-12-16T19:44:38.087Z,PaymentProviders.Api.Omise,1.0.0,Roman Lytvyn,.NET client for the Omise payment API
+2026-12-16T20:03:17.983Z,Forever.Microsoft.DotNet.ApiCompat.Task,8.0.1160,Microsoft,Forever CLR community build of Microsoft.DotNet.ApiCompat.Task for .NET 8 post-EOL maintenance. MSBuild tasks and targets to perform api compatibility checks on assemblies and packages.
+2026-12-16T20:03:19.953Z,Forever.Microsoft.DotNet.ApiCompat.Tool,8.0.1160,Microsoft,Forever CLR community build of Microsoft.DotNet.ApiCompat.Tool for .NET 8 post-EOL maintenance. Tool to perform api compatibility checks on assemblies and packages.
+2026-12-16T20:03:21.513Z,Forever.Microsoft.NET.Build.Containers,8.0.1160,Microsoft,Forever CLR community build of Microsoft.NET.Build.Containers for .NET 8 post-EOL maintenance. Tasks and targets to natively publish .NET applications as containers.
+2026-12-16T20:05:39.1Z,Forever.NuGet.Build.Tasks,8.0.1160,Microsoft,Forever CLR community build of NuGet.Build.Tasks for .NET 8 post-EOL maintenance. NuGet tasks for MSBuild and dotnet restore.
+2026-12-16T20:05:41.167Z,Forever.NuGet.CommandLine,8.0.1160,Microsoft,Forever CLR community build of NuGet.CommandLine for .NET 8 post-EOL maintenance. NuGet Command Line Interface.
+2026-12-16T20:05:43.047Z,Forever.NuGet.Commands,8.0.1160,Microsoft,Forever CLR community build of NuGet.Commands for .NET 8 post-EOL maintenance. Complete commands common to command-line and GUI NuGet clients.
+2026-12-16T20:05:44.81Z,Forever.NuGet.Common,8.0.1160,Microsoft,Forever CLR community build of NuGet.Common for .NET 8 post-EOL maintenance. Common utilities and interfaces for all NuGet libraries.
+2026-12-16T20:05:46.513Z,Forever.NuGet.Configuration,8.0.1160,Microsoft,Forever CLR community build of NuGet.Configuration for .NET 8 post-EOL maintenance. NuGet's configuration settings implementation.
+2026-12-16T20:05:48.17Z,Forever.NuGet.Credentials,8.0.1160,Microsoft,Forever CLR community build of NuGet.Credentials for .NET 8 post-EOL maintenance. NuGet client's authentication models.
+2026-12-16T20:05:49.92Z,Forever.NuGet.DependencyResolver.Core,8.0.1160,Microsoft,Forever CLR community build of NuGet.DependencyResolver.Core for .NET 8 post-EOL maintenance. NuGet's PackageReference dependency resolver implementation.
+2026-12-16T20:05:51.5Z,Forever.NuGet.Frameworks,8.0.1160,Microsoft,Forever CLR community build of NuGet.Frameworks for .NET 8 post-EOL maintenance. NuGet's understanding of target frameworks.
+2026-12-16T20:05:53.127Z,Forever.NuGet.LibraryModel,8.0.1160,Microsoft,Forever CLR community build of NuGet.LibraryModel for .NET 8 post-EOL maintenance. NuGet's types and interfaces for understanding dependencies.
+2026-12-16T20:05:54.873Z,Forever.NuGet.PackageManagement,8.0.1160,Microsoft,Forever CLR community build of NuGet.PackageManagement for .NET 8 post-EOL maintenance. NuGet Package Management functionality for Visual Studio installation flow.
+2026-12-16T20:05:56.66Z,Forever.NuGet.Packaging,8.0.1160,Microsoft,"Forever CLR community build of NuGet.Packaging for .NET 8 post-EOL maintenance. NuGet's understanding of packages. Reading nuspec, nupkgs and package signing."
+2026-12-16T20:05:58.227Z,Forever.NuGet.Packaging.Core,8.0.1160,Microsoft,Forever CLR community build of NuGet.Packaging.Core for .NET 8 post-EOL maintenance. The (former home to) core data structures for NuGet.Packaging. Contains only the type forwarders to the new assembly.
+2026-12-16T20:05:59.927Z,Forever.NuGet.ProjectModel,8.0.1160,Microsoft,"Forever CLR community build of NuGet.ProjectModel for .NET 8 post-EOL maintenance. NuGet's core types and interfaces for PackageReference-based restore, such as lock files, assets file and internal restore models."
+2026-12-16T20:06:01.77Z,Forever.NuGet.Protocol,8.0.1160,Microsoft,Forever CLR community build of NuGet.Protocol for .NET 8 post-EOL maintenance. NuGet's implementation for interacting with feeds. Contains functionality for all feed types.
+2026-12-16T20:06:03.437Z,Forever.NuGet.Resolver,8.0.1160,Microsoft,Forever CLR community build of NuGet.Resolver for .NET 8 post-EOL maintenance. NuGet's dependency resolver for packages.config based projects.
+2026-12-16T20:06:05.03Z,Forever.NuGet.Versioning,8.0.1160,Microsoft,Forever CLR community build of NuGet.Versioning for .NET 8 post-EOL maintenance. NuGet's implementation of Semantic Versioning.
+2026-12-16T20:06:25.843Z,Forever.Microsoft.Diagnostics.NETCore.Client,8.0.1160,Microsoft,Forever CLR community build of Microsoft.Diagnostics.NETCore.Client for .NET 8 post-EOL maintenance. .NET Core Diagnostics Client Library
+2026-12-16T20:06:28.063Z,Forever.dotnet-counters,8.0.1160,Microsoft,Forever CLR community build of dotnet-counters for .NET 8 post-EOL maintenance. .NET Performance Counter Tool
+2026-12-16T20:06:30.017Z,Forever.dotnet-gcdump,8.0.1160,Microsoft,Forever CLR community build of dotnet-gcdump for .NET 8 post-EOL maintenance. .NET Managed Heap Dump and Analysis Tool
+2026-12-16T20:06:31.97Z,Forever.dotnet-stack,8.0.1160,Microsoft,Forever CLR community build of dotnet-stack for .NET 8 post-EOL maintenance. .NET Stack Printing Tool
+2026-12-16T20:06:33.927Z,Forever.dotnet-trace,8.0.1160,Microsoft,Forever CLR community build of dotnet-trace for .NET 8 post-EOL maintenance. .NET Performance Trace Tool
+2026-12-16T20:06:54.42Z,Joist.Pagination,1.0.0,Joist contributors,"Keyset (cursor) pagination for any IQueryable, including EF Core: fast on deep pages and stable while data changes. No ASP.NET Core dependency."
+2026-12-16T20:06:55.19Z,Joist.AI.Budgets,1.0.0,Joist contributors,"Cost control for AI calls made through Microsoft.Extensions.AI: per-tenant and per-user budgets that hold under concurrency, cost per request and feature, cheaper-model fallback, and runaway-loop limits."
+2026-12-16T20:06:55.99Z,Joist.AspNetCore.Pagination,1.0.0,Joist contributors,"ASP.NET Core integration for Joist.Pagination: binds ?cursor=&limit= in Minimal APIs, enforces page-size limits and turns invalid cursors into 400 ProblemDetails."
+2026-12-16T20:06:56.72Z,Joist.AspNetCore.Problems,1.0.0,Joist contributors,"Map exceptions to RFC 9457 ProblemDetails in ASP.NET Core with one line per type, with traceId and instance included and no internal details leaked."
+2026-12-16T20:06:57.453Z,Joist.AspNetCore.ApiContracts,1.0.0,Joist contributors,"Catch breaking API changes in a unit test: reads the contract of an ASP.NET Core app (Minimal APIs and controllers), compares it with a committed baseline, and explains what would break clients."
+2026-12-16T20:06:58.1Z,Joist.AspNetCore,1.0.0,Joist contributors,"All of Joist for ASP.NET Core Minimal APIs in one package: idempotency keys, exception-to-ProblemDetails mapping and cursor pagination, set up with AddJoist() and UseJoist()."
+2026-12-16T20:06:58.867Z,Joist.AspNetCore.Idempotency,1.0.0,Joist contributors,"Idempotency keys for ASP.NET Core: a retried POST runs once and the stored response is replayed. In-memory and IDistributedCache (Redis, SQL Server) stores."
+2026-12-16T20:12:54.967Z,SharpKind.Analyzers,3.0.0,Andy Hawkins,Roslyn analysers for the Power of 10 rules (SK0001-SK0010) and Path.Combine file paths (SK0011).
+2026-12-16T20:12:57.35Z,ReceptyOks.Chat.Maui,1.0.0,DariuszTom,"Reusable .NET MAUI AI chat view (streaming responses, markdown rendering, attachments, conversation history) with pluggable agent, storage and dialog abstractions."

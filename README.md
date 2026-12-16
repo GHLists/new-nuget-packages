@@ -12,30 +12,52 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 19:19 UTC
+## Latest list — 2026-12-16 20:20 UTC
 
-New packages created between 2026-12-16 18:21 UTC and 2026-12-16 19:19 UTC.
+New packages created between 2026-12-16 19:19 UTC and 2026-12-16 20:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-16T19-19-52-045865Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-16T20-20-27-611869Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-16 18:23:04 | [RemiCrawford.GameTools](https://www.nuget.org/packages/RemiCrawford.GameTools) | 1.0.0 | RemiCrawford | Game utilities for instructional use. |
-| 2026-12-16 18:23:32 | [Toolbox.Rendering](https://www.nuget.org/packages/Toolbox.Rendering) | 1.0.0 | Switch Toolbox 2 | Rendering backend used for Switch Toolbox 2 and Layout Studio. |
-| 2026-12-16 18:23:40 | [Toolbox.Rendering.Veldrid](https://www.nuget.org/packages/Toolbox.Rendering.Veldrid) | 1.0.0 | Switch Toolbox 2 | Veldrid backend for Toolbox.Rendering, used for Switch Toolbox 2 and Layout Stu… |
-| 2026-12-16 18:23:58 | [CommonSSL](https://www.nuget.org/packages/CommonSSL) | 0.0.3 | QudsLab | CommonSSL (Common Standard Security Library): standard post-quantum TLS 1.3 and… |
-| 2026-12-16 18:23:58 | [TinySSL](https://www.nuget.org/packages/TinySSL) | 0.0.3 | QudsLab | TinySSL (Tiny Super Secure Layer): small post-quantum TLS 1.3 and crypto librar… |
-| 2026-12-16 18:27:38 | [PaymentProviders.Api.Wise](https://www.nuget.org/packages/PaymentProviders.Api.Wise) | 1.0.0 | Roman Lytvyn | .NET client for the Wise Platform API |
-| 2026-12-16 18:41:27 | [WarHub.ArmouryModel.Source.Yaml](https://www.nuget.org/packages/WarHub.ArmouryModel.Source.Yaml) | 0.15.0 | Amadeusz Sadowski | YAML reading for BattleScribe-schema wargame data (WarHub ArmouryModel). |
-| 2026-12-16 18:44:29 | [Masasamjant.Framework.Plugins.Abstractions](https://www.nuget.org/packages/Masasamjant.Framework.Plugins.Abstractions) | 1.0.0 | Masasamjant.Framework.Plugins… | Provides plugin abstractions and interfaces. |
-| 2026-12-16 18:47:05 | [Masasamjant.Framework.Plugins.Core](https://www.nuget.org/packages/Masasamjant.Framework.Plugins.Core) | 1.0.0 | Masasamjant.Framework.Plugins… | Provides plugin core implementations. |
-| 2026-12-16 18:48:40 | [Masasamjant.Framework.Plugins.Runtime](https://www.nuget.org/packages/Masasamjant.Framework.Plugins.Runtime) | 1.0.0 | Masasamjant.Framework.Plugins… | Provides plugin runtime implementations. |
-| 2026-12-16 18:51:53 | [NoahTristanBalili.GameTools](https://www.nuget.org/packages/NoahTristanBalili.GameTools) | 1.0.0 | NoahTristanBalili | Game utilities for instructional use. |
-| 2026-12-16 19:05:29 | [Fizzy.GameTools](https://www.nuget.org/packages/Fizzy.GameTools) | 1.0.0 | Fizzy | Game ultilities for instructional use. |
-| 2026-12-16 19:07:47 | [Elastic.Ingest.ElasticAgent](https://www.nuget.org/packages/Elastic.Ingest.ElasticAgent) | 1.2.0 | Elastic and contributors | A buffered channel that sends events to the HTTP endpoint input of Elastic Agen… |
-| 2026-12-16 19:07:49 | [Elastic.Channels.DiskSpooling](https://www.nuget.org/packages/Elastic.Channels.DiskSpooling) | 1.2.0 | Elastic and contributors | A durable disk spool for Elastic.Channels: batches are written to disk before t… |
-| 2026-12-16 19:13:57 | [Microsoft.iOS.Runtime.iossimulator-arm64.net10.0_27.3](https://www.nuget.org/packages/Microsoft.iOS.Runtime.iossimulator-arm64.net10.0_27.3) | 27.3.10074 | Microsoft | Microsoft iOS runtime pack for iossimulator-arm64. Please do not reference dire… |
-| 2026-12-16 19:13:59 | [Microsoft.iOS.Runtime.iossimulator-arm64.net10.0_27.3.Msi.arm64](https://www.nuget.org/packages/Microsoft.iOS.Runtime.iossimulator-arm64.net10.0_27.3.Msi.arm64) | 27.3.10074 | Microsoft | Microsoft iOS runtime pack for iossimulator-arm64. Please do not reference dire… |
+| 2026-12-16 19:21:29 | [DotBahn.Boards](https://www.nuget.org/packages/DotBahn.Boards) | 2.1.3 | Robin L. Velte | .NET client for DB OpenBoards API. |
+| 2026-12-16 19:23:54 | [DotBahn.Ai](https://www.nuget.org/packages/DotBahn.Ai) | 2.1.3 | Robin L. Velte | AI tool definitions for DotBahn client packages. |
+| 2026-12-16 19:27:04 | [WyFo.GameTools](https://www.nuget.org/packages/WyFo.GameTools) | 1.0.0 | WyFo | Game utilities for instructional use. |
+| 2026-12-16 19:36:33 | [GKAR.MessageBroker.NotificacaoPush](https://www.nuget.org/packages/GKAR.MessageBroker.NotificacaoPush) | 3.15.0 | gkar | Projeto para as configurações de mensageria do processo de Notificações Push |
+| 2026-12-16 19:44:38 | [PaymentProviders.Api.Omise](https://www.nuget.org/packages/PaymentProviders.Api.Omise) | 1.0.0 | Roman Lytvyn | .NET client for the Omise payment API |
+| 2026-12-16 20:03:17 | [Forever.Microsoft.DotNet.ApiCompat.Task](https://www.nuget.org/packages/Forever.Microsoft.DotNet.ApiCompat.Task) | 8.0.1160 | Microsoft | Forever CLR community build of Microsoft.DotNet.ApiCompat.Task for .NET 8 post-… |
+| 2026-12-16 20:03:19 | [Forever.Microsoft.DotNet.ApiCompat.Tool](https://www.nuget.org/packages/Forever.Microsoft.DotNet.ApiCompat.Tool) | 8.0.1160 | Microsoft | Forever CLR community build of Microsoft.DotNet.ApiCompat.Tool for .NET 8 post-… |
+| 2026-12-16 20:03:21 | [Forever.Microsoft.NET.Build.Containers](https://www.nuget.org/packages/Forever.Microsoft.NET.Build.Containers) | 8.0.1160 | Microsoft | Forever CLR community build of Microsoft.NET.Build.Containers for .NET 8 post-E… |
+| 2026-12-16 20:05:39 | [Forever.NuGet.Build.Tasks](https://www.nuget.org/packages/Forever.NuGet.Build.Tasks) | 8.0.1160 | Microsoft | Forever CLR community build of NuGet.Build.Tasks for .NET 8 post-EOL maintenanc… |
+| 2026-12-16 20:05:41 | [Forever.NuGet.CommandLine](https://www.nuget.org/packages/Forever.NuGet.CommandLine) | 8.0.1160 | Microsoft | Forever CLR community build of NuGet.CommandLine for .NET 8 post-EOL maintenanc… |
+| 2026-12-16 20:05:43 | [Forever.NuGet.Commands](https://www.nuget.org/packages/Forever.NuGet.Commands) | 8.0.1160 | Microsoft | Forever CLR community build of NuGet.Commands for .NET 8 post-EOL maintenance.… |
+| 2026-12-16 20:05:44 | [Forever.NuGet.Common](https://www.nuget.org/packages/Forever.NuGet.Common) | 8.0.1160 | Microsoft | Forever CLR community build of NuGet.Common for .NET 8 post-EOL maintenance. Co… |
+| 2026-12-16 20:05:46 | [Forever.NuGet.Configuration](https://www.nuget.org/packages/Forever.NuGet.Configuration) | 8.0.1160 | Microsoft | Forever CLR community build of NuGet.Configuration for .NET 8 post-EOL maintena… |
+| 2026-12-16 20:05:48 | [Forever.NuGet.Credentials](https://www.nuget.org/packages/Forever.NuGet.Credentials) | 8.0.1160 | Microsoft | Forever CLR community build of NuGet.Credentials for .NET 8 post-EOL maintenanc… |
+| 2026-12-16 20:05:49 | [Forever.NuGet.DependencyResolver.Core](https://www.nuget.org/packages/Forever.NuGet.DependencyResolver.Core) | 8.0.1160 | Microsoft | Forever CLR community build of NuGet.DependencyResolver.Core for .NET 8 post-EO… |
+| 2026-12-16 20:05:51 | [Forever.NuGet.Frameworks](https://www.nuget.org/packages/Forever.NuGet.Frameworks) | 8.0.1160 | Microsoft | Forever CLR community build of NuGet.Frameworks for .NET 8 post-EOL maintenance… |
+| 2026-12-16 20:05:53 | [Forever.NuGet.LibraryModel](https://www.nuget.org/packages/Forever.NuGet.LibraryModel) | 8.0.1160 | Microsoft | Forever CLR community build of NuGet.LibraryModel for .NET 8 post-EOL maintenan… |
+| 2026-12-16 20:05:54 | [Forever.NuGet.PackageManagement](https://www.nuget.org/packages/Forever.NuGet.PackageManagement) | 8.0.1160 | Microsoft | Forever CLR community build of NuGet.PackageManagement for .NET 8 post-EOL main… |
+| 2026-12-16 20:05:56 | [Forever.NuGet.Packaging](https://www.nuget.org/packages/Forever.NuGet.Packaging) | 8.0.1160 | Microsoft | Forever CLR community build of NuGet.Packaging for .NET 8 post-EOL maintenance.… |
+| 2026-12-16 20:05:58 | [Forever.NuGet.Packaging.Core](https://www.nuget.org/packages/Forever.NuGet.Packaging.Core) | 8.0.1160 | Microsoft | Forever CLR community build of NuGet.Packaging.Core for .NET 8 post-EOL mainten… |
+| 2026-12-16 20:05:59 | [Forever.NuGet.ProjectModel](https://www.nuget.org/packages/Forever.NuGet.ProjectModel) | 8.0.1160 | Microsoft | Forever CLR community build of NuGet.ProjectModel for .NET 8 post-EOL maintenan… |
+| 2026-12-16 20:06:01 | [Forever.NuGet.Protocol](https://www.nuget.org/packages/Forever.NuGet.Protocol) | 8.0.1160 | Microsoft | Forever CLR community build of NuGet.Protocol for .NET 8 post-EOL maintenance.… |
+| 2026-12-16 20:06:03 | [Forever.NuGet.Resolver](https://www.nuget.org/packages/Forever.NuGet.Resolver) | 8.0.1160 | Microsoft | Forever CLR community build of NuGet.Resolver for .NET 8 post-EOL maintenance.… |
+| 2026-12-16 20:06:05 | [Forever.NuGet.Versioning](https://www.nuget.org/packages/Forever.NuGet.Versioning) | 8.0.1160 | Microsoft | Forever CLR community build of NuGet.Versioning for .NET 8 post-EOL maintenance… |
+| 2026-12-16 20:06:25 | [Forever.Microsoft.Diagnostics.NETCore.Client](https://www.nuget.org/packages/Forever.Microsoft.Diagnostics.NETCore.Client) | 8.0.1160 | Microsoft | Forever CLR community build of Microsoft.Diagnostics.NETCore.Client for .NET 8… |
+| 2026-12-16 20:06:28 | [Forever.dotnet-counters](https://www.nuget.org/packages/Forever.dotnet-counters) | 8.0.1160 | Microsoft | Forever CLR community build of dotnet-counters for .NET 8 post-EOL maintenance.… |
+| 2026-12-16 20:06:30 | [Forever.dotnet-gcdump](https://www.nuget.org/packages/Forever.dotnet-gcdump) | 8.0.1160 | Microsoft | Forever CLR community build of dotnet-gcdump for .NET 8 post-EOL maintenance. .… |
+| 2026-12-16 20:06:31 | [Forever.dotnet-stack](https://www.nuget.org/packages/Forever.dotnet-stack) | 8.0.1160 | Microsoft | Forever CLR community build of dotnet-stack for .NET 8 post-EOL maintenance. .N… |
+| 2026-12-16 20:06:33 | [Forever.dotnet-trace](https://www.nuget.org/packages/Forever.dotnet-trace) | 8.0.1160 | Microsoft | Forever CLR community build of dotnet-trace for .NET 8 post-EOL maintenance. .N… |
+| 2026-12-16 20:06:54 | [Joist.Pagination](https://www.nuget.org/packages/Joist.Pagination) | 1.0.0 | Joist contributors | Keyset (cursor) pagination for any IQueryable, including EF Core: fast on deep… |
+| 2026-12-16 20:06:55 | [Joist.AI.Budgets](https://www.nuget.org/packages/Joist.AI.Budgets) | 1.0.0 | Joist contributors | Cost control for AI calls made through Microsoft.Extensions.AI: per-tenant and… |
+| 2026-12-16 20:06:55 | [Joist.AspNetCore.Pagination](https://www.nuget.org/packages/Joist.AspNetCore.Pagination) | 1.0.0 | Joist contributors | ASP.NET Core integration for Joist.Pagination: binds ?cursor=&limit= in Minimal… |
+| 2026-12-16 20:06:56 | [Joist.AspNetCore.Problems](https://www.nuget.org/packages/Joist.AspNetCore.Problems) | 1.0.0 | Joist contributors | Map exceptions to RFC 9457 ProblemDetails in ASP.NET Core with one line per typ… |
+| 2026-12-16 20:06:57 | [Joist.AspNetCore.ApiContracts](https://www.nuget.org/packages/Joist.AspNetCore.ApiContracts) | 1.0.0 | Joist contributors | Catch breaking API changes in a unit test: reads the contract of an ASP.NET Cor… |
+| 2026-12-16 20:06:58 | [Joist.AspNetCore](https://www.nuget.org/packages/Joist.AspNetCore) | 1.0.0 | Joist contributors | All of Joist for ASP.NET Core Minimal APIs in one package: idempotency keys, ex… |
+| 2026-12-16 20:06:58 | [Joist.AspNetCore.Idempotency](https://www.nuget.org/packages/Joist.AspNetCore.Idempotency) | 1.0.0 | Joist contributors | Idempotency keys for ASP.NET Core: a retried POST runs once and the stored resp… |
+| 2026-12-16 20:12:54 | [SharpKind.Analyzers](https://www.nuget.org/packages/SharpKind.Analyzers) | 3.0.0 | Andy Hawkins | Roslyn analysers for the Power of 10 rules (SK0001-SK0010) and Path.Combine fil… |
+| 2026-12-16 20:12:57 | [ReceptyOks.Chat.Maui](https://www.nuget.org/packages/ReceptyOks.Chat.Maui) | 1.0.0 | DariuszTom | Reusable .NET MAUI AI chat view (streaming responses, markdown rendering, attac… |
 
 ## Data source
 
