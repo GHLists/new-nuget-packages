@@ -1,0 +1,15 @@
+created_at,package,version,authors,description
+2026-12-16T16:29:18.223Z,BorrowedTorch.MonoGame.Framework.Compute.WindowsDX.FSR,2.4.0,Elzianor,"AMD FidelityFX SDK 2.4.0's DLLs for BorrowedTorch.MonoGame.Framework.Compute.WindowsDX 3.8.6.204 and later: the FidelityFX API loader, FSR 3.1 upscaling - which AMD's driver may replace with FSR 4 on a Radeon RX 9000 - and FSR 3.1 frame generation, put beside the game's executable, where UpscalerBa…"
+2026-12-16T16:32:22.297Z,Cross.EventBus.Contract,2.0.0,Denis Peshkov,"Contract-слой Cross.EventBus: IntegrationEvent, IEventBusTransport, подписки, endpoint formatters и общие расширения для .NET. Базовый пакет для facade и провайдеров (RabbitMQ / Azure Service Bus) без привязки к брокеру."
+2026-12-16T16:45:20.15Z,Corra.Mcp,1.0.0,Timefiber,"Connect AI agents to Corra's MCP servers with the official MCP C# SDK: Corra Warehouse MCP workload sign-in (OAuth client credentials with private_key_jwt or mTLS, endpoint discovery, cached tokens), typed tool calls, errors mapped to the Corra SDK's exceptions, and Corra Capabilities MCP discovery…"
+2026-12-16T16:45:20.807Z,Corra.DBaaS,1.0.0,Timefiber,"Corra DBaaS: create, scale, back up and connect to managed databases. Part of the Corra SDK for .NET."
+2026-12-16T16:45:21.41Z,Corra.DataWarehouse,1.0.0,Timefiber,"Corra Data Warehouse: upload CSV files to a secure file drop (multipart, parallel, resumable) and follow each load. Part of the Corra SDK for .NET."
+2026-12-16T16:45:22.09Z,Corra.Intelligence,1.0.0,Timefiber,"Corra Intelligence: ask the Insights Agent, start analyses and read findings, dashboards, charts, forecasts, segments and scheduled analyses. Part of the Corra SDK for .NET."
+2026-12-16T16:45:22.773Z,Corra.Extensions.NETCore.Setup,1.0.0,Timefiber,"Corra SDK for .NET clients from IConfiguration (appsettings ""Corra"" section) and dependency injection, like AWSSDK.Extensions.NETCore.Setup."
+2026-12-16T16:45:23.367Z,Corra.Core,1.0.0,Timefiber,"The Corra SDK for .NET runtime: credentials (Corra account access keys), the OAuth 2.0 token exchange, retries, errors, paginators, waiters and logging shared by Corra.Intelligence, Corra.DataWarehouse and Corra.DBaaS."
+2026-12-16T16:52:05.113Z,Xenhey.BPM.Core.Net10,1.0.0,Xenhey,Xenhey Business Process Model
+2026-12-16T16:52:46.57Z,SharpSight.Agent.Core,0.2.0,Just-Silver,SharpSight 运行时 Agent 的共享协议、实例发现与命名管道通信层（WPF/Avalonia Agent 共用）。
+2026-12-16T16:52:47.723Z,SharpSight.Agent.Wpf,0.2.0,Just-Silver,WPF 应用进程内运行时 Agent：视觉树、属性/绑定、命令、路由输入与原生截图，供 DotNetDebuggerMcp 使用。
+2026-12-16T16:52:48.887Z,SharpSight.Agent.Avalonia,0.2.0,Just-Silver,Avalonia 应用进程内运行时 Agent：视觉树、属性/绑定、命令、路由输入与原生截图，供 DotNetDebuggerMcp 使用。
+2026-12-16T16:55:30.03Z,AvaloniaVerticalGrid,1.0.0,AvaloniaVerticalGrid,Package Description
+2026-12-16T17:13:34.13Z,MassTransit.Quartz4,9.3.1,Chris Patterson,"MassTransit Quartz.NET 4 scheduler support; MassTransit provides a developer-focused, modern platform for creating distributed applications without complexity."
