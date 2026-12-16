@@ -12,17 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 05:21 UTC
+## Latest list — 2026-12-16 06:21 UTC
 
-New packages created between 2026-12-16 04:21 UTC and 2026-12-16 05:21 UTC.
+New packages created between 2026-12-16 05:21 UTC and 2026-12-16 06:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-16T05-21-50-721929Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-16T06-21-14-05719Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-16 04:43:59 | [Mehedi.EventBus.InMemory](https://www.nuget.org/packages/Mehedi.EventBus.InMemory) | 2.0.0 | Md Mehedi Hasan | In-process transport for Mehedi.EventBus.Abstractions: publish integration even… |
-| 2026-12-16 05:01:56 | [EInvoice.Diagnostics](https://www.nuget.org/packages/EInvoice.Diagnostics) | 0.1.0 | jochenschultz | Turn invoice validation reports into practical English and German guidance. Rea… |
-| 2026-12-16 05:09:39 | [Findx.Playwright](https://www.nuget.org/packages/Findx.Playwright) | 11.1.2026.1217 | Findx | 基于 Playwright 的 HTML 转 PDF 组件：单例浏览器、隔离 BrowserContext、并发与超时可控、输出原子写入，用于替换 Findx… |
+| 2026-12-16 06:03:48 | [Webority.Support.Notices](https://www.nuget.org/packages/Webority.Support.Notices) | 0.93.0 | Webority Technologies | Staff notices for Webority support: the team's ticket alerts raised in the staf… |
 
 ## Data source
 
