@@ -1,0 +1,5 @@
+created_at,package,version,authors,description
+2026-12-16T06:24:02.413Z,TwoPay.Sdk,1.0.0,2Pay,"Official .NET SDK for the 2Pay B2B API: buy and sell USDT for AZN with signed requests, idempotent orders and verified webhooks."
+2026-12-16T06:58:14.75Z,EInvoice.KoSIT,1.2.0,jochenschultz,Use the official KoSIT scenario engine from .NET and retain the original XML assessment alongside an HTML summary.
+2026-12-16T06:58:16.47Z,EInvoice.Repair,1.2.0,jochenschultz,Review source-bound invoice corrections and revalidate selected changes against your original rules.
+2026-12-16T07:00:12.46Z,ISRPO.Sobolev.RentalTools,1.0.0,Sobolev,Учебный пакет: расчёт суток проката и скидки

@@ -12,15 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 06:21 UTC
+## Latest list — 2026-12-16 07:19 UTC
 
-New packages created between 2026-12-16 05:21 UTC and 2026-12-16 06:21 UTC.
+New packages created between 2026-12-16 06:21 UTC and 2026-12-16 07:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-16T06-21-14-05719Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-16T07-19-55-508826Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-16 06:03:48 | [Webority.Support.Notices](https://www.nuget.org/packages/Webority.Support.Notices) | 0.93.0 | Webority Technologies | Staff notices for Webority support: the team's ticket alerts raised in the staf… |
+| 2026-12-16 06:24:02 | [TwoPay.Sdk](https://www.nuget.org/packages/TwoPay.Sdk) | 1.0.0 | 2Pay | Official .NET SDK for the 2Pay B2B API: buy and sell USDT for AZN with signed r… |
+| 2026-12-16 06:58:14 | [EInvoice.KoSIT](https://www.nuget.org/packages/EInvoice.KoSIT) | 1.2.0 | jochenschultz | Use the official KoSIT scenario engine from .NET and retain the original XML as… |
+| 2026-12-16 06:58:16 | [EInvoice.Repair](https://www.nuget.org/packages/EInvoice.Repair) | 1.2.0 | jochenschultz | Review source-bound invoice corrections and revalidate selected changes against… |
+| 2026-12-16 07:00:12 | [ISRPO.Sobolev.RentalTools](https://www.nuget.org/packages/ISRPO.Sobolev.RentalTools) | 1.0.0 | Sobolev | Учебный пакет: расчёт суток проката и скидки |
 
 ## Data source
 
