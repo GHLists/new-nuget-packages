@@ -12,35 +12,29 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 08:19 UTC
+## Latest list — 2026-12-16 09:22 UTC
 
-New packages created between 2026-12-16 07:19 UTC and 2026-12-16 08:19 UTC.
+New packages created between 2026-12-16 08:19 UTC and 2026-12-16 09:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-16T08-19-26-428733Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-16T09-22-03-544035Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-16 07:20:04 | [TEasy](https://www.nuget.org/packages/TEasy) | 1.0.0 | TEasy | TEasy application framework for .NET Web and hosted applications, with applicat… |
-| 2026-12-16 07:28:01 | [Playgrid](https://www.nuget.org/packages/Playgrid) | 0.2.0 | Parshwa | Direct C# P/Invoke bindings and native runtime for Playgrid, the C library: gam… |
-| 2026-12-16 07:28:31 | [Mehedi.EventBus.Outbox](https://www.nuget.org/packages/Mehedi.EventBus.Outbox) | 1.0.0 | Md Mehedi Hasan | Transactional outbox and idempotent inbox for Mehedi.EventBus on EF Core: stage… |
-| 2026-12-16 07:28:57 | [Sphere10.Framework.Workflow](https://www.nuget.org/packages/Sphere10.Framework.Workflow) | 3.2.7 | Herman Schoenfeld | Durable workflows for Sphere10 Framework. A fluent workflow builder atop the St… |
-| 2026-12-16 07:42:26 | [LevelUp.Bifrost.Agents.AgentFramework](https://www.nuget.org/packages/LevelUp.Bifrost.Agents.AgentFramework) | 4.1.0 | Levelup Software | Opt-in Microsoft Agent Framework (Microsoft.Agents.AI) adapter for Bifrost. Hos… |
-| 2026-12-16 07:42:27 | [LevelUp.Bifrost.Agents.AgentFramework.Npgsql](https://www.nuget.org/packages/LevelUp.Bifrost.Agents.AgentFramework.Npgsql) | 4.1.0 | Levelup Software | PostgreSQL-backed IDurableAgentSessionStore for Bifrost.Agents.AgentFramework w… |
-| 2026-12-16 07:42:29 | [LevelUp.Bifrost.Aspire](https://www.nuget.org/packages/LevelUp.Bifrost.Aspire) | 4.1.0 | Levelup Software | .NET Aspire resource builder extensions for Bifrost Inspector, OpenTelemetry in… |
-| 2026-12-16 07:42:30 | [LevelUp.Bifrost.Caching.Fusion](https://www.nuget.org/packages/LevelUp.Bifrost.Caching.Fusion) | 4.1.0 | Levelup Software | Default distributed HybridCache implementation for Bifrost powered by ZiggyCrea… |
-| 2026-12-16 07:42:34 | [LevelUp.Bifrost.Durable.Redis](https://www.nuget.org/packages/LevelUp.Bifrost.Durable.Redis) | 4.1.0 | Levelup Software | Opt-in StackExchange.Redis Pub/Sub advisory wake backplane for high-fanout Bifr… |
-| 2026-12-16 07:42:35 | [LevelUp.Bifrost.Inspector](https://www.nuget.org/packages/LevelUp.Bifrost.Inspector) | 4.1.0 | Levelup Software | Fluent v5 .NET Aspire-themed workflow state flow graph, keyed pool fairness mat… |
-| 2026-12-16 07:42:37 | [LevelUp.Bifrost.Knowledge.Embeddings](https://www.nuget.org/packages/LevelUp.Bifrost.Knowledge.Embeddings) | 4.1.0 | Levelup Software | OpenAI-compatible embedding provider for Bifrost.Ontology vector search. |
-| 2026-12-16 07:42:38 | [LevelUp.Bifrost.Knowledge.Npgsql](https://www.nuget.org/packages/LevelUp.Bifrost.Knowledge.Npgsql) | 4.1.0 | Levelup Software | PostgreSQL pgvector-backed object set provider for Bifrost.Ontology. |
-| 2026-12-16 07:42:45 | [LevelUp.Bifrost.Server](https://www.nuget.org/packages/LevelUp.Bifrost.Server) | 4.1.0 | Levelup Software | Stateless Bifrost Server host over PostgreSQL with HTTP/2 NDJSON step execution… |
-| 2026-12-16 07:42:46 | [LevelUp.Bifrost.Server.Sdk](https://www.nuget.org/packages/LevelUp.Bifrost.Server.Sdk) | 4.1.0 | Levelup Software | Apache-2.0 .NET Handler SDK for Bifrost Server over HTTP/2 NDJSON streaming, le… |
-| 2026-12-16 07:42:47 | [LevelUp.Bifrost.Templates](https://www.nuget.org/packages/LevelUp.Bifrost.Templates) | 4.1.0 | Levelup Software | Starter templates for Bifrost durable workflows: an Aspire service with a keyed… |
-| 2026-12-16 07:42:49 | [LevelUp.Bifrost.WorkerRunner.Docker](https://www.nuget.org/packages/LevelUp.Bifrost.WorkerRunner.Docker) | 4.1.0 | Levelup Software | A local Docker isolation backend for the Bifrost trusted worker runner, with la… |
-| 2026-12-16 07:42:50 | [LevelUp.Bifrost.WorkerRunner.Hosting](https://www.nuget.org/packages/LevelUp.Bifrost.WorkerRunner.Hosting) | 4.1.0 | Levelup Software | ASP.NET Core endpoints for the Bifrost trusted worker runner: idempotent launch… |
-| 2026-12-16 07:42:51 | [LevelUp.Bifrost.WorkerRunner.Testing](https://www.nuget.org/packages/LevelUp.Bifrost.WorkerRunner.Testing) | 4.1.0 | Levelup Software | A conformance kit that checks any Bifrost IWorkerIsolationBackend against the i… |
-| 2026-12-16 07:50:03 | [NativeCompressions.LZ4.Runtime.browser-wasm](https://www.nuget.org/packages/NativeCompressions.LZ4.Runtime.browser-wasm) | 1.3.5 | Cysharp | LZ4 static native runtime for browser WebAssembly (Blazor WebAssembly) on .NET… |
-| 2026-12-16 07:50:11 | [Hostwell](https://www.nuget.org/packages/Hostwell) | 0.2.0 | Parshwa | Direct C# P/Invoke bindings and native runtime for Hostwell, the C library: log… |
-| 2026-12-16 07:50:16 | [NativeCompressions.Zstandard.Runtime.browser-wasm](https://www.nuget.org/packages/NativeCompressions.Zstandard.Runtime.browser-wasm) | 1.3.5 | Cysharp | Zstandard static native runtime for browser WebAssembly (Blazor WebAssembly) on… |
+| 2026-12-16 08:21:56 | [Autopilot](https://www.nuget.org/packages/Autopilot) | 1.0.0 | Ihor Poliukhovych | Runs a Claude Code agent over a project's backlog behind a merge gate written i… |
+| 2026-12-16 08:23:45 | [Scry.Server.Commands.PostgreSql](https://www.nuget.org/packages/Scry.Server.Commands.PostgreSql) | 0.8.1 | https://github.com/Papyrine/S… | Keeps the Scry command mailbox in PostgreSQL: every node of a deployment reads… |
+| 2026-12-16 08:23:48 | [Scry.Server.Commands.SqlServer](https://www.nuget.org/packages/Scry.Server.Commands.SqlServer) | 0.8.1 | https://github.com/Papyrine/S… | Keeps the Scry command mailbox in SQL Server: every node of a deployment reads… |
+| 2026-12-16 08:24:05 | [Moonwell.Melee](https://www.nuget.org/packages/Moonwell.Melee) | 0.63.0 | mdlsvensson | A melee start and a melee victory for Moonwell maps: the game's own melee rules… |
+| 2026-12-16 08:25:07 | [SmartCore.Excel](https://www.nuget.org/packages/SmartCore.Excel) | 1.0.0 | SmartCore Contributors | Lightweight, cross-platform spreadsheet and reporting library with a dependency… |
+| 2026-12-16 08:29:32 | [Saitec.Pdf](https://www.nuget.org/packages/Saitec.Pdf) | 3.0.1 | Saitec.Pdf | Pdf is a small PDF writer for business documents It lets you generate PDF docum… |
+| 2026-12-16 08:30:58 | [RenderLabels.RenderScan](https://www.nuget.org/packages/RenderLabels.RenderScan) | 1.0.0 | RenderLabels.com | Industrial Offline 1D/2D Barcode Reader, 541-AI GS1 Validator, Digital Link 1.7… |
+| 2026-12-16 08:37:41 | [Eva.UI](https://www.nuget.org/packages/Eva.UI) | 1.0.0 | EVA-Software | UI library of the EVA platform: Fluent windows, controls and themes for Revit p… |
+| 2026-12-16 08:37:42 | [Eva.UI.Abstractions](https://www.nuget.org/packages/Eva.UI.Abstractions) | 1.0.0 | EVA-Software | Abstractions for Eva.UI. Based on WPF UI 4.3.0 (https://github.com/lepoco/wpfui… |
+| 2026-12-16 08:40:28 | [NepaliCalendar.SambatKit](https://www.nuget.org/packages/NepaliCalendar.SambatKit) | 1.0.0 | NepaliCalendar.SambatKit | Convert and validate Bikram Sambat and Gregorian dates in .NET. |
+| 2026-12-16 08:47:04 | [AF.FileStorage](https://www.nuget.org/packages/AF.FileStorage) | 1.0.1 | alessiofilippucci | Storage of uploaded files on disk for ASP.NET Core: blocks the types a browser… |
+| 2026-12-16 08:55:14 | [Roamify](https://www.nuget.org/packages/Roamify) | 0.1.0 | Roamify | Client library for the Roamify partner API: eSIM catalog and orders, eSIM profi… |
+| 2026-12-16 08:55:52 | [GigeVision.Avalonia](https://www.nuget.org/packages/GigeVision.Avalonia) | 1.0.0 | Touseef Elahi | Avalonia controls for GigE Vision cameras: image viewer with zoom, fit, pan and… |
+| 2026-12-16 09:07:15 | [BorrowedTorch.Quests](https://www.nuget.org/packages/BorrowedTorch.Quests) | 0.1.0 | Vladyslav Pysarenko | Quests as graphs of nodes: objectives given, counted, timed, done and failed, j… |
+| 2026-12-16 09:12:12 | [Relewise.Integrations.Umbraco.Commerce](https://www.nuget.org/packages/Relewise.Integrations.Umbraco.Commerce) | 17.2.0 | Relewise | Optional catalog mapping and behavioral tracking for Umbraco Commerce 17. |
 
 ## Data source
 
