@@ -12,29 +12,30 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 09:22 UTC
+## Latest list — 2026-12-16 10:21 UTC
 
-New packages created between 2026-12-16 08:19 UTC and 2026-12-16 09:22 UTC.
+New packages created between 2026-12-16 09:22 UTC and 2026-12-16 10:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-16T09-22-03-544035Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-16T10-21-06-549428Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-16 08:21:56 | [Autopilot](https://www.nuget.org/packages/Autopilot) | 1.0.0 | Ihor Poliukhovych | Runs a Claude Code agent over a project's backlog behind a merge gate written i… |
-| 2026-12-16 08:23:45 | [Scry.Server.Commands.PostgreSql](https://www.nuget.org/packages/Scry.Server.Commands.PostgreSql) | 0.8.1 | https://github.com/Papyrine/S… | Keeps the Scry command mailbox in PostgreSQL: every node of a deployment reads… |
-| 2026-12-16 08:23:48 | [Scry.Server.Commands.SqlServer](https://www.nuget.org/packages/Scry.Server.Commands.SqlServer) | 0.8.1 | https://github.com/Papyrine/S… | Keeps the Scry command mailbox in SQL Server: every node of a deployment reads… |
-| 2026-12-16 08:24:05 | [Moonwell.Melee](https://www.nuget.org/packages/Moonwell.Melee) | 0.63.0 | mdlsvensson | A melee start and a melee victory for Moonwell maps: the game's own melee rules… |
-| 2026-12-16 08:25:07 | [SmartCore.Excel](https://www.nuget.org/packages/SmartCore.Excel) | 1.0.0 | SmartCore Contributors | Lightweight, cross-platform spreadsheet and reporting library with a dependency… |
-| 2026-12-16 08:29:32 | [Saitec.Pdf](https://www.nuget.org/packages/Saitec.Pdf) | 3.0.1 | Saitec.Pdf | Pdf is a small PDF writer for business documents It lets you generate PDF docum… |
-| 2026-12-16 08:30:58 | [RenderLabels.RenderScan](https://www.nuget.org/packages/RenderLabels.RenderScan) | 1.0.0 | RenderLabels.com | Industrial Offline 1D/2D Barcode Reader, 541-AI GS1 Validator, Digital Link 1.7… |
-| 2026-12-16 08:37:41 | [Eva.UI](https://www.nuget.org/packages/Eva.UI) | 1.0.0 | EVA-Software | UI library of the EVA platform: Fluent windows, controls and themes for Revit p… |
-| 2026-12-16 08:37:42 | [Eva.UI.Abstractions](https://www.nuget.org/packages/Eva.UI.Abstractions) | 1.0.0 | EVA-Software | Abstractions for Eva.UI. Based on WPF UI 4.3.0 (https://github.com/lepoco/wpfui… |
-| 2026-12-16 08:40:28 | [NepaliCalendar.SambatKit](https://www.nuget.org/packages/NepaliCalendar.SambatKit) | 1.0.0 | NepaliCalendar.SambatKit | Convert and validate Bikram Sambat and Gregorian dates in .NET. |
-| 2026-12-16 08:47:04 | [AF.FileStorage](https://www.nuget.org/packages/AF.FileStorage) | 1.0.1 | alessiofilippucci | Storage of uploaded files on disk for ASP.NET Core: blocks the types a browser… |
-| 2026-12-16 08:55:14 | [Roamify](https://www.nuget.org/packages/Roamify) | 0.1.0 | Roamify | Client library for the Roamify partner API: eSIM catalog and orders, eSIM profi… |
-| 2026-12-16 08:55:52 | [GigeVision.Avalonia](https://www.nuget.org/packages/GigeVision.Avalonia) | 1.0.0 | Touseef Elahi | Avalonia controls for GigE Vision cameras: image viewer with zoom, fit, pan and… |
-| 2026-12-16 09:07:15 | [BorrowedTorch.Quests](https://www.nuget.org/packages/BorrowedTorch.Quests) | 0.1.0 | Vladyslav Pysarenko | Quests as graphs of nodes: objectives given, counted, timed, done and failed, j… |
-| 2026-12-16 09:12:12 | [Relewise.Integrations.Umbraco.Commerce](https://www.nuget.org/packages/Relewise.Integrations.Umbraco.Commerce) | 17.2.0 | Relewise | Optional catalog mapping and behavioral tracking for Umbraco Commerce 17. |
+| 2026-12-16 09:32:08 | [VL.JohnnyLee](https://www.nuget.org/packages/VL.JohnnyLee) | 1.0.2 | Simon Weckert | Transform your display into an interactive portal that responds seamlessly to y… |
+| 2026-12-16 09:36:48 | [Levee.ApiAccess](https://www.nuget.org/packages/Levee.ApiAccess) | 0.17.0 | rkingon | Built for agents. Governed by architecture: wrong code fails the build with the… |
+| 2026-12-16 09:36:49 | [Levee.ApiAccess.Host](https://www.nuget.org/packages/Levee.ApiAccess.Host) | 0.17.0 | rkingon | Built for agents. Governed by architecture: wrong code fails the build with the… |
+| 2026-12-16 09:36:55 | [Levee.Events](https://www.nuget.org/packages/Levee.Events) | 0.17.0 | rkingon | Built for agents. Governed by architecture: wrong code fails the build with the… |
+| 2026-12-16 09:36:58 | [Levee.Identity.Host](https://www.nuget.org/packages/Levee.Identity.Host) | 0.17.0 | rkingon | Built for agents. Governed by architecture: wrong code fails the build with the… |
+| 2026-12-16 09:36:59 | [Levee.Inbound](https://www.nuget.org/packages/Levee.Inbound) | 0.17.0 | rkingon | Built for agents. Governed by architecture: wrong code fails the build with the… |
+| 2026-12-16 09:37:00 | [Levee.Inbound.Host](https://www.nuget.org/packages/Levee.Inbound.Host) | 0.17.0 | rkingon | Built for agents. Governed by architecture: wrong code fails the build with the… |
+| 2026-12-16 09:37:01 | [Levee.Invitations](https://www.nuget.org/packages/Levee.Invitations) | 0.17.0 | rkingon | Built for agents. Governed by architecture: wrong code fails the build with the… |
+| 2026-12-16 09:37:04 | [Levee.Pages](https://www.nuget.org/packages/Levee.Pages) | 0.17.0 | rkingon | Built for agents. Governed by architecture: wrong code fails the build with the… |
+| 2026-12-16 09:37:05 | [Levee.Plans](https://www.nuget.org/packages/Levee.Plans) | 0.17.0 | rkingon | Built for agents. Governed by architecture: wrong code fails the build with the… |
+| 2026-12-16 09:37:09 | [Levee.Webhooks](https://www.nuget.org/packages/Levee.Webhooks) | 0.17.0 | rkingon | Built for agents. Governed by architecture: wrong code fails the build with the… |
+| 2026-12-16 09:44:39 | [TremvikPaymentsSDK](https://www.nuget.org/packages/TremvikPaymentsSDK) | 2.0.0 | Tremvik | The Tremvik Payments API covers accounts, payment methods, card and bank paymen… |
+| 2026-12-16 09:50:06 | [MunalThapa710NepaliCalendar.SambatKit](https://www.nuget.org/packages/MunalThapa710NepaliCalendar.SambatKit) | 1.0.0 | NepaliCalendar.SambatKit | Convert and validate Bikram Sambat and Gregorian dates in .NET. |
+| 2026-12-16 10:07:03 | [Biwwy.WebApi.Template](https://www.nuget.org/packages/Biwwy.WebApi.Template) | 1.0.0 | Abubakar Rafique | Multi-layer .NET Web API template supporting net8.0 to net10.0 |
+| 2026-12-16 10:12:23 | [BccCode.BusinessProcesses](https://www.nuget.org/packages/BccCode.BusinessProcesses) | 0.1.2 | BCC | Business processes as chapters of Wolverine's Event Model: each with an owner,… |
+| 2026-12-16 10:12:24 | [BccCode.BusinessProcesses.Testing](https://www.nuget.org/packages/BccCode.BusinessProcesses.Testing) | 0.1.2 | BCC | The rules of BccCode.BusinessProcesses, run from an app's integration tests: no… |
 
 ## Data source
 
