@@ -1,0 +1,14 @@
+created_at,package,version,authors,description
+2026-12-16T11:25:18.39Z,VSharp.Cli,1.0.0,vsharp,V# 命令行：文件执行 + REPL。
+2026-12-16T11:25:45.333Z,VSharp.Core,1.0.0,VSharp.Core,V# 语言核心：词法分析、语法分析、AST。
+2026-12-16T11:26:06.357Z,VSharp.Runtime,1.0.0,VSharp.Runtime,V# 运行时：解释器、作用域、内置函数、引擎门面。
+2026-12-16T11:34:50.243Z,Duxel.LiquidGlass,0.5.9,dimohy,"Optional Liquid Glass controls, optical effects and interaction for Duxel. Use Glass in C# or import Glass in a .duxel view."
+2026-12-16T11:41:59.067Z,Eikon.Preview,0.0.2,Eel2000,"The [Preview] attribute for Eikon, the live canvas previewer for .NET MAUI (like Compose @Preview and SwiftUI #Preview). Has no dependencies and adds nothing at runtime."
+2026-12-16T12:01:58.557Z,ComPDF_Generation.NetCore,2.0.0,"PDF Technologies, Inc.","Generate PDFs on Windows x64 and Linux x64 from HTML, JSON templates, EML and MSG messages, or C# layout elements. Includes native Generation libraries for both platforms. NuGet restores ComPDFKit.NetCore 3.4.0 or later for license verification and PDF post-processing. A PDF SDK license is required."
+2026-12-16T12:08:35.017Z,VatSysExtensions.Core,0.4.0,Eoin Motherway,A basic set of helpers and abstractions for vatSys plugins.
+2026-12-16T12:08:35.91Z,VatSysExtensions.Fallout,0.4.0,Eoin Motherway,Fallout build tasks that package and install vatSys extensions.
+2026-12-16T12:08:37.11Z,VatSysExtensions.Hosting,0.4.0,Eoin Motherway,Hosting framework for creating vatSys extensions.
+2026-12-16T12:08:38.137Z,VatSysExtensions.Messaging,0.4.0,Eoin Motherway,Inter-plugin messaging for vatSys plugins.
+2026-12-16T12:08:39.293Z,VatSysExtensions.Messaging.MediatR,0.4.0,Eoin Motherway,Handles the messages of the vatSys Extensions messenger with MediatR.
+2026-12-16T12:08:40.44Z,VatSysExtensions.Wpf,0.4.0,Eoin Motherway,Support for WPF views in vatSys windows.
+2026-12-16T12:08:57.76Z,ComPDF_Generation.NetFramework,2.0.0,"PDF Technologies, Inc.","Generate PDFs from HTML, JSON templates, EML and MSG email, or C# layout elements. Depends on ComPDFKit.NetFramework for PDF post-processing and provides Generation native binaries for Windows x86 and x64. Requires .NET Framework 4.5 or later and a PDF SDK license."
