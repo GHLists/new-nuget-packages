@@ -1,0 +1,2 @@
+created_at,package,version,authors,description
+2026-12-16T02:29:37.43Z,GenHTTP.Lambda.Capabilities,0.17.0,Andreas Nägeli,"The contracts the code of a GenHTTP Lambda compiles against: workspace, resources, secrets and database, the same on the platform and in an exported project."
