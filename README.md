@@ -12,27 +12,28 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 23:21 UTC
+## Latest list — 2026-12-16 01:21 UTC
 
-New packages created between 2026-12-15 22:21 UTC and 2026-12-15 23:21 UTC.
+New packages created between 2026-12-16 00:19 UTC and 2026-12-16 01:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-15T23-21-59-641371Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-16T01-21-55-008712Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-15 22:25:58 | [UnitTestEx.Azure.Functions.Durable](https://www.nuget.org/packages/UnitTestEx.Azure.Functions.Durable) | 7.1.0-preview | Avanade | Preview Functions entry points and attribute-based discovery over the host-neut… |
-| 2026-12-15 22:29:12 | [Inception](https://www.nuget.org/packages/Inception) | 1.0.0 | Joel Christner | Inception is a simple library to run C# source files from your application, com… |
-| 2026-12-15 22:34:14 | [BMD.NovaCore.AspNetCore](https://www.nuget.org/packages/BMD.NovaCore.AspNetCore) | 0.2.0 | Muhammed Ali AK | NovaCore web building blocks: modular host defaults, ProblemDetails, Result to… |
-| 2026-12-15 22:34:14 | [BMD.NovaCore.Scalar](https://www.nuget.org/packages/BMD.NovaCore.Scalar) | 0.2.0 | Muhammed Ali AK | NovaCore add-on: the Scalar API reference UI for the OpenAPI document, mapped i… |
-| 2026-12-15 22:34:15 | [BMD.NovaCore.OpenTelemetry](https://www.nuget.org/packages/BMD.NovaCore.OpenTelemetry) | 0.2.0 | Muhammed Ali AK | NovaCore add-on: OpenTelemetry logs, metrics and tracing for ASP.NET Core, Http… |
-| 2026-12-15 22:34:16 | [BMD.NovaCore.EntityFrameworkCore](https://www.nuget.org/packages/BMD.NovaCore.EntityFrameworkCore) | 0.2.0 | Muhammed Ali AK | NovaCore persistence building blocks: module-owned EF Core DbContexts, audit st… |
-| 2026-12-15 22:34:16 | [BMD.NovaCore.Abstractions](https://www.nuget.org/packages/BMD.NovaCore.Abstractions) | 0.2.0 | Muhammed Ali AK | NovaCore building blocks: Result, paging, base entities and messaging abstracti… |
-| 2026-12-15 22:34:17 | [BMD.NovaCore.MultiTenancy](https://www.nuget.org/packages/BMD.NovaCore.MultiTenancy) | 0.2.0 | Muhammed Ali AK | NovaCore add-on: tenants, memberships, the tenant life cycle and the per-reques… |
-| 2026-12-15 22:34:18 | [BMD.NovaCore.Identity.OpenIddict](https://www.nuget.org/packages/BMD.NovaCore.Identity.OpenIddict) | 0.2.0 | Muhammed Ali AK | NovaCore add-on: an OpenID Connect provider built on ASP.NET Core Identity and… |
-| 2026-12-15 22:34:18 | [BMD.NovaCore.Serilog](https://www.nuget.org/packages/BMD.NovaCore.Serilog) | 0.2.0 | Muhammed Ali AK | NovaCore add-on: Serilog structured logging for the host (console, plus Seq whe… |
-| 2026-12-15 22:46:32 | [LoroSharp](https://www.nuget.org/packages/LoroSharp) | 1.21.1 | lorosharp contributors | UniFFI C# bindings for Loro, a high-performance CRDT library for local-first ap… |
-| 2026-12-15 23:02:50 | [Elekto.XsltApply](https://www.nuget.org/packages/Elekto.XsltApply) | 1.0.0 | Elekto Produtos Financeiros | Applies XSLT transforms to XML configuration files in place, by naming conventi… |
-| 2026-12-15 23:05:28 | [CipherBird](https://www.nuget.org/packages/CipherBird) | 2.0.0 | Crdzbird | CipherBird for .NET: SHA-2, BLAKE2b, BLAKE3, HMAC, HKDF, Argon2id, XChaCha20-Po… |
+| 2026-12-16 00:27:44 | [Wolfe.Lab.Agent](https://www.nuget.org/packages/Wolfe.Lab.Agent) | 1.0.249 | Tom Wolfe | The lab's agent, on every node: its health, its status and its telemetry. |
+| 2026-12-16 00:33:51 | [FluentCMS.Plugins.Webhooks.Admin](https://www.nuget.org/packages/FluentCMS.Plugins.Webhooks.Admin) | 1.1.0 | FluentCMS | The admin half of the FluentCMS webhooks plugin: the webhooks of a site and the… |
+| 2026-12-16 00:33:51 | [FluentCMS.Plugins.Mcp.Admin](https://www.nuget.org/packages/FluentCMS.Plugins.Mcp.Admin) | 1.1.0 | FluentCMS | The admin half of the FluentCMS MCP plugin: the MCP clients, instructions and p… |
+| 2026-12-16 00:33:52 | [FluentCMS.Admin](https://www.nuget.org/packages/FluentCMS.Admin) | 1.1.0 | FluentCMS | The FluentCMS admin: the shell, sign-in, the Management API client, and the gen… |
+| 2026-12-16 00:33:53 | [FluentCMS.Admin.RichText](https://www.nuget.org/packages/FluentCMS.Admin.RichText) | 1.1.0 | FluentCMS | The rich text editor of the FluentCMS admin, loaded the first time a form has a… |
+| 2026-12-16 00:33:54 | [FluentCMS.Admin.Editor](https://www.nuget.org/packages/FluentCMS.Admin.Editor) | 1.1.0 | FluentCMS | The entry form of the FluentCMS admin, with its version history, preview, sched… |
+| 2026-12-16 00:33:56 | [FluentCMS.Admin.Administration](https://www.nuget.org/packages/FluentCMS.Admin.Administration) | 1.1.0 | FluentCMS | The administration pages of the FluentCMS admin: users, roles, keys, members, s… |
+| 2026-12-16 00:33:57 | [FluentCMS.Plugins.Media.Admin](https://www.nuget.org/packages/FluentCMS.Plugins.Media.Admin) | 1.1.0 | FluentCMS | The admin half of the FluentCMS media plugin: the media library of the admin. |
+| 2026-12-16 00:33:57 | [FluentCMS.Plugins.Search.Admin](https://www.nuget.org/packages/FluentCMS.Plugins.Search.Admin) | 1.1.0 | FluentCMS | The admin half of the FluentCMS search plugin: the rebuild of the search index… |
+| 2026-12-16 00:34:03 | [FluentCMS.Plugins.AiAssist.Admin](https://www.nuget.org/packages/FluentCMS.Plugins.AiAssist.Admin) | 1.1.0 | FluentCMS | The admin half of the FluentCMS AI assist plugin: the AI actions of the editor… |
+| 2026-12-16 00:34:04 | [FluentCMS.Plugins.MultiSite.Admin](https://www.nuget.org/packages/FluentCMS.Plugins.MultiSite.Admin) | 1.1.0 | FluentCMS | The admin half of the FluentCMS multi-site plugin: the sites of the instance an… |
+| 2026-12-16 00:34:56 | [TheHumanDev.Compy.CLI](https://www.nuget.org/packages/TheHumanDev.Compy.CLI) | 0.1.0-alpha | TheHumanDev | CLI library for Compy. Contains infrastructure for supporting commands and inte… |
+| 2026-12-16 00:34:58 | [TheHumanDev.Compy](https://www.nuget.org/packages/TheHumanDev.Compy) | 0.1.0-alpha | TheHumanDev | Compiler and Language Server Protocol SDK. |
+| 2026-12-16 00:37:40 | [Nefarius.Utilities.WinPerfAudit](https://www.nuget.org/packages/Nefarius.Utilities.WinPerfAudit) | 1.0.0 | Nefarius | Deterministic, zero-LLM Windows performance and idle-overhead triage CLI (Drive… |
 
 ## Data source
 

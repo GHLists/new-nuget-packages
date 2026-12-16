@@ -1,0 +1,15 @@
+created_at,package,version,authors,description
+2026-12-16T00:27:44.95Z,Wolfe.Lab.Agent,1.0.249,Tom Wolfe,"The lab's agent, on every node: its health, its status and its telemetry."
+2026-12-16T00:33:51.197Z,FluentCMS.Plugins.Webhooks.Admin,1.1.0,FluentCMS,The admin half of the FluentCMS webhooks plugin: the webhooks of a site and their deliveries in the admin.
+2026-12-16T00:33:51.933Z,FluentCMS.Plugins.Mcp.Admin,1.1.0,FluentCMS,"The admin half of the FluentCMS MCP plugin: the MCP clients, instructions and prompts in the admin."
+2026-12-16T00:33:52.593Z,FluentCMS.Admin,1.1.0,FluentCMS,"The FluentCMS admin: the shell, sign-in, the Management API client, and the generated lists and forms, for a Blazor WebAssembly app."
+2026-12-16T00:33:53.47Z,FluentCMS.Admin.RichText,1.1.0,FluentCMS,"The rich text editor of the FluentCMS admin, loaded the first time a form has a rich text field."
+2026-12-16T00:33:54.3Z,FluentCMS.Admin.Editor,1.1.0,FluentCMS,"The entry form of the FluentCMS admin, with its version history, preview, schedule and field actions, loaded the first time an entry is opened."
+2026-12-16T00:33:56.727Z,FluentCMS.Admin.Administration,1.1.0,FluentCMS,"The administration pages of the FluentCMS admin: users, roles, keys, members, sites, settings, plugins, jobs and diagnostics, with the account page, loaded on the first visit of one of them."
+2026-12-16T00:33:57.163Z,FluentCMS.Plugins.Media.Admin,1.1.0,FluentCMS,The admin half of the FluentCMS media plugin: the media library of the admin.
+2026-12-16T00:33:57.567Z,FluentCMS.Plugins.Search.Admin,1.1.0,FluentCMS,The admin half of the FluentCMS search plugin: the rebuild of the search index in the admin.
+2026-12-16T00:34:03.62Z,FluentCMS.Plugins.AiAssist.Admin,1.1.0,FluentCMS,The admin half of the FluentCMS AI assist plugin: the AI actions of the editor and their usage in the admin.
+2026-12-16T00:34:04.027Z,FluentCMS.Plugins.MultiSite.Admin,1.1.0,FluentCMS,The admin half of the FluentCMS multi-site plugin: the sites of the instance and their host names in the admin.
+2026-12-16T00:34:56.56Z,TheHumanDev.Compy.CLI,0.1.0-alpha,TheHumanDev,CLI library for Compy. Contains infrastructure for supporting commands and interactive shells for a compiler-centric console application.
+2026-12-16T00:34:58.023Z,TheHumanDev.Compy,0.1.0-alpha,TheHumanDev,Compiler and Language Server Protocol SDK.
+2026-12-16T00:37:40.163Z,Nefarius.Utilities.WinPerfAudit,1.0.0,Nefarius,"Deterministic, zero-LLM Windows performance and idle-overhead triage CLI (Driver Verifier, runaway ETW sessions, pagefile/OOM history, idle CPU/IO-other processes, hybrid CPU boost verification, and standalone HTML/JSON diff reports)."
