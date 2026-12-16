@@ -1,0 +1,40 @@
+created_at,package,version,authors,description
+2026-12-16T21:21:30.003Z,NSail.Telemetry.Sdk,0.1.2099,"Leonardo Porro,Emmanuel Arias","NSail.Telemetry.Sdk, part of NSail Stack: a .NET modular-monolith framework (messaging, data, security, Blazor and React clients)."
+2026-12-16T21:28:37.137Z,Limiter.Core,0.1.0,vinipux28,Bounded per-key rate limiting and a circuit breaker for .NET 10 with no runtime package dependencies.
+2026-12-16T21:33:23.28Z,Bookland,1.0.0,Hakan Ensari,"Immutable, offline ISBN-10 and ISBN-13 library"
+2026-12-16T21:34:16.063Z,BagusErp.Abstractions,0.1.0,Gravicode Studios,"Contracts of Bagus ERP: modules, entities, documents, events and metadata attributes. Reference this to write a plugin."
+2026-12-16T21:34:17.77Z,BagusErp.Ai,0.1.0,Gravicode Studios,"Assistant, demand forecast and anomaly detection for Bagus ERP. Works with OpenAI-compatible models and obeys user permissions."
+2026-12-16T21:34:19.437Z,BagusErp.Caching,0.1.0,Gravicode Studios,"Optional cache for Bagus ERP: HybridCache or FusionCache, with or without Redis."
+2026-12-16T21:34:21.297Z,BagusErp.Cli,0.1.0,Gravicode Studios,"Command line tool for Bagus ERP: list and change records, import and export files, download reports."
+2026-12-16T21:34:23Z,BagusErp.Client,0.1.0,Gravicode Studios,".NET client for the Bagus ERP API: records, documents, import/export, reports and dashboards."
+2026-12-16T21:34:24.7Z,BagusErp.Composition,0.1.0,Gravicode Studios,"Puts all Bagus ERP modules together, with reference and demo data."
+2026-12-16T21:34:26.377Z,BagusErp.Crm,0.1.0,Gravicode Studios,"Crm module of Bagus ERP: leads, projects, timesheets and tickets."
+2026-12-16T21:34:28.197Z,BagusErp.Crm.Contracts,0.1.0,Gravicode Studios,Contracts other modules use to talk to the Crm module of Bagus ERP.
+2026-12-16T21:34:29.983Z,BagusErp.Data.PostgreSql,0.1.0,Gravicode Studios,PostgreSQL provider for Bagus ERP.
+2026-12-16T21:34:31.897Z,BagusErp.Data.SqlServer,0.1.0,Gravicode Studios,SQL Server provider for Bagus ERP.
+2026-12-16T21:34:33.613Z,BagusErp.Data.Sqlite,0.1.0,Gravicode Studios,SQLite provider for Bagus ERP. For development and demos.
+2026-12-16T21:34:35.283Z,BagusErp.Finance,0.1.0,Gravicode Studios,"Finance module of Bagus ERP: general ledger, receivables, payables, tax, assets and budgets."
+2026-12-16T21:34:37.047Z,BagusErp.Finance.Contracts,0.1.0,Gravicode Studios,Contracts other modules use to talk to the Finance module of Bagus ERP.
+2026-12-16T21:34:38.743Z,BagusErp.Hosting,0.1.0,Gravicode Studios,One-line setup of Bagus ERP for ASP.NET Core and worker hosts.
+2026-12-16T21:34:40.41Z,BagusErp.Hr,0.1.0,Gravicode Studios,"Hr module of Bagus ERP: employees, attendance, leave and payroll."
+2026-12-16T21:34:42.057Z,BagusErp.Hr.Contracts,0.1.0,Gravicode Studios,Contracts other modules use to talk to the Hr module of Bagus ERP.
+2026-12-16T21:34:43.737Z,BagusErp.Inventory,0.1.0,Gravicode Studios,Inventory module of Bagus ERP: multi-warehouse stock with average and FIFO costing.
+2026-12-16T21:34:45.41Z,BagusErp.Inventory.Contracts,0.1.0,Gravicode Studios,Contracts other modules use to talk to the Inventory module of Bagus ERP.
+2026-12-16T21:34:47.03Z,BagusErp.Iot,0.1.0,Gravicode Studios,"Device telemetry over MQTT and HTTP for Bagus ERP, with alarms that open tickets."
+2026-12-16T21:34:48.797Z,BagusErp.Kernel,0.1.0,Gravicode Studios,"Core of Bagus ERP: document lifecycle, metadata-driven forms and API, permissions, audit, outbox, numbering, reports, import and export."
+2026-12-16T21:34:50.483Z,BagusErp.Localization.Indonesia,0.1.0,Gravicode Studios,"Indonesian tax and payroll for Bagus ERP: PPN, PPh 21, BPJS and e-Faktur XML."
+2026-12-16T21:34:52.137Z,BagusErp.Manufacturing,0.1.0,Gravicode Studios,"Manufacturing module of Bagus ERP: bills of materials, work orders, MRP and quality."
+2026-12-16T21:34:53.853Z,BagusErp.Manufacturing.Contracts,0.1.0,Gravicode Studios,Contracts other modules use to talk to the Manufacturing module of Bagus ERP.
+2026-12-16T21:34:55.613Z,BagusErp.Purchasing,0.1.0,Gravicode Studios,"Purchasing module of Bagus ERP: requisitions, orders, receipts and three-way match."
+2026-12-16T21:34:57.31Z,BagusErp.Purchasing.Contracts,0.1.0,Gravicode Studios,Contracts other modules use to talk to the Purchasing module of Bagus ERP.
+2026-12-16T21:34:59.05Z,BagusErp.Sales,0.1.0,Gravicode Studios,"Sales module of Bagus ERP: quotations, orders, deliveries, invoices and point of sale."
+2026-12-16T21:35:00.747Z,BagusErp.Sales.Contracts,0.1.0,Gravicode Studios,Contracts other modules use to talk to the Sales module of Bagus ERP.
+2026-12-16T21:35:02.477Z,BagusErp.Storage.AzureBlob,0.1.0,Gravicode Studios,Azure Blob file storage for Bagus ERP.
+2026-12-16T21:35:04.163Z,BagusErp.Storage.S3,0.1.0,Gravicode Studios,S3-compatible file storage for Bagus ERP.
+2026-12-16T21:35:05.867Z,BagusErp.Templates,0.1.0,Gravicode Studios,"dotnet new templates for Bagus ERP: API host, plugin, integration and webhook receiver."
+2026-12-16T21:35:07.49Z,BagusErp.Visual3D,0.1.0,Gravicode Studios,3D warehouse data for Bagus ERP.
+2026-12-16T21:39:49.957Z,XRechnung,0.1.1,usercode,.NET library for reading and writing XRechnung (UBL 2.1) files
+2026-12-16T21:44:49.91Z,Joist.AspNetCore.Idempotency.Redis,1.1.0,Joist contributors,"Redis store for Joist.AspNetCore.Idempotency. Claims each key atomically on the Redis server, so a request retried against several app instances at once runs exactly once."
+2026-12-16T21:44:52.077Z,Joist.AI.Budgets.Redis,1.1.0,Joist contributors,"Redis store for Joist.AI.Budgets. Budgets are shared by every app instance and reserved atomically on the Redis server, so concurrent AI calls on several servers can't overspend a tenant's or user's budget."
+2026-12-16T21:50:52.483Z,Uralstech.UAI.LiteRTLM,3.0.0,Udayshankar Ravikumar,Bindings for the cross-platform LiteRT-LM C API for .NET apps.
+2026-12-16T22:02:59.1Z,VFDO,0.2.1,alexSSB,Drag and drop or copy virtual files (content supplied on demand by streams) from a WPF app to File Explorer and other shell targets. Based on David Anson's VirtualFileDataObject sample (MIT).
