@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2026-12-16T15:26:41.64Z,Salable.SDK,1.0.0,Salable,Official .NET SDK for the Salable API.
+2026-12-16T15:31:02.077Z,ElbaniqueLabs.Mcp.OAuthProxy,1.0.0,ElbaniqueLabs,Stdio proxy for Streamable HTTP MCP servers using OAuth 2.0 client credentials.
+2026-12-16T15:36:23.99Z,Eva.Api,0.4.0,EVA-Software,API of the EVA platform for plugins.
+2026-12-16T15:36:24.57Z,Eva.Sdk,0.4.0,EVA-Software,MSBuild SDK for EVA plugins: one configuration per Revit version.
+2026-12-16T15:45:54.74Z,Vercuski.Factory.Mcp,1.1.0,Scott Vercuski,"A Model Context Protocol (MCP) server for the Vercuski Software Factory: lists the architecture styles, creates services from the pinned templates, builds and tests them with the architecture analyzers' findings in structured form, and explains each VBB rule. Every path is kept inside the workspace…"
+2026-12-16T15:51:47.357Z,Luna.Avalonia,0.2.1,Acanixz,"A Windows XP ""Luna"" visual theme for Avalonia UI, ported from XP.css."
+2026-12-16T16:05:18.787Z,ExponentialCMS.Client,0.0.1,7x (se7enx.com),"The .NET client of the Exponential content REST API (/api/content/v1), generated from the kernel's OpenAPI 3.1 contract: async HttpClient calls with CancellationToken, System.Text.Json source generation (trimming and Native AOT), typed RFC 9457 problem exceptions, API key and bearer token authentic…"
+2026-12-16T16:08:25.933Z,Ten99.D365.PluginRegistration,1.0.0,1099 Ventures,Attributes that declare Dataverse plugin steps and images on the plugin class. Source-only: compiles into your plugin assembly with no runtime dependency. Apply the registrations with Ten99.D365.PluginRegistration.Tool.
+2026-12-16T16:08:28.007Z,Ten99.D365.PluginRegistration.Tool,1.0.0,1099 Ventures,"Registers Dataverse plugin steps and images declared with Ten99.D365.PluginRegistration attributes. Plans and applies the registration from any OS, locally or in a pipeline."
+2026-12-16T16:08:30.64Z,SuccessMortgagePartners.TrustEngine.Client,0.1.0,Success Mortgage Partners,"A .NET client for the Trust Engine (formerly Sales Boomerang) API: leads (list with filters, every page as an async stream, update and bulk update by id with per-lead results), users, and fired alerts (with a date-window walk that narrows on the API's size limit and never reads a refusal as an empt…"
