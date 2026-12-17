@@ -1,0 +1,12 @@
+created_at,package,version,authors,description
+2026-12-17T20:22:33.353Z,Wappalyzer.Sdk,1.0.0,Wappalyzer,Official .NET client for Wappalyzer API v3
+2026-12-17T20:36:49.64Z,Udibo.OAuth2,0.1.0,Udibo,OAuth 2.0 and OpenID Connect for .NET.
+2026-12-17T20:36:50.773Z,Udibo.OAuth2.AspNetCore,0.1.0,Udibo,ASP.NET Core authentication and authorization for Udibo.OAuth2.
+2026-12-17T20:36:52.103Z,Udibo.OAuth2.Cli,0.1.0,Udibo,Package Description
+2026-12-17T20:36:53.267Z,Udibo.OAuth2.Identity,0.1.0,Udibo,Identity and sign-in helpers for Udibo.OAuth2.
+2026-12-17T20:36:54.473Z,Udibo.OAuth2.Testing,0.1.0,Udibo,OAuth 2.0 and OpenID Connect for .NET.
+2026-12-17T20:39:25.85Z,NAudio.Nam,3.4.0,Mark Heath,"Native C# inference for Neural Amp Modeler (NAM) guitar amp and pedal captures. Loads A2 (A2-Full and A2-Lite), A1 WaveNet and LSTM .nam models and plays them in real time as an NAudio effect, with no native dependencies."
+2026-12-17T20:54:45.83Z,GHIElectronics.Endpoint.Devices.Signals,0.5.8-preview,"GHI Electronics, LLC","Exact pin timing: DigitalSignal plays a list of durations (nanoseconds) on a pin and measures the durations between its edges, timed by the board's coprocessor, so the timing does not depend on what the program or Linux does meanwhile. The same classes as Python's and C++'s."
+2026-12-17T20:55:29.81Z,GHIElectronics.Endpoint.Drivers.Omnivision.OV9655,0.5.8-preview,"GHI Electronics, LLC",The OmniVision OV9655 camera driver for Endpoint's DCMI (parallel camera interface).
+2026-12-17T20:55:35.407Z,GHIElectronics.Endpoint.Drivers.Worldsemi.WS2812,0.5.8-preview,"GHI Electronics, LLC","The Worldsemi WS2812 (NeoPixel) LED driver for Endpoint: a strip or panel of any width and height, as a display."
+2026-12-17T21:08:41.68Z,SignalGate.Oss,0.1.0,SignalGate,Thin HTTP client for a SignalGate Open Source server: POST /v1/check and POST /v1/log.

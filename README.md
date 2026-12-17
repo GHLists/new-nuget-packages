@@ -12,19 +12,25 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 20:21 UTC
+## Latest list — 2026-12-17 21:21 UTC
 
-New packages created between 2026-12-17 19:19 UTC and 2026-12-17 20:21 UTC.
+New packages created between 2026-12-17 20:21 UTC and 2026-12-17 21:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-17T20-21-56-851322Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-17T21-21-55-415549Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-17 19:53:28 | [GetCookies.Kentico](https://www.nuget.org/packages/GetCookies.Kentico) | 1.0.0 | Getia AS | GDPR/CCPA-compliant cookie consent management and live cookie declaration for X… |
-| 2026-12-17 20:04:48 | [hu.laheller.Urho3D](https://www.nuget.org/packages/hu.laheller.Urho3D) | 1.0.1 | laheller | Urho3D engine native libraries & managed wrapper |
-| 2026-12-17 20:12:23 | [Udibo.HttpError](https://www.nuget.org/packages/Udibo.HttpError) | 0.1.0 | Udibo | HTTP exceptions and RFC 9457 Problem Details for .NET. |
-| 2026-12-17 20:12:24 | [Udibo.HttpError.AspNetCore](https://www.nuget.org/packages/Udibo.HttpError.AspNetCore) | 0.1.0 | Udibo | Write Udibo HTTP errors to ASP.NET Core responses. |
-| 2026-12-17 20:16:19 | [nuget-plugin-pass](https://www.nuget.org/packages/nuget-plugin-pass) | 0.1.0 | Martin Unzner | NuGet credential provider backed by pass (GPG) and other stores via Devlooped.C… |
+| 2026-12-17 20:22:33 | [Wappalyzer.Sdk](https://www.nuget.org/packages/Wappalyzer.Sdk) | 1.0.0 | Wappalyzer | Official .NET client for Wappalyzer API v3 |
+| 2026-12-17 20:36:49 | [Udibo.OAuth2](https://www.nuget.org/packages/Udibo.OAuth2) | 0.1.0 | Udibo | OAuth 2.0 and OpenID Connect for .NET. |
+| 2026-12-17 20:36:50 | [Udibo.OAuth2.AspNetCore](https://www.nuget.org/packages/Udibo.OAuth2.AspNetCore) | 0.1.0 | Udibo | ASP.NET Core authentication and authorization for Udibo.OAuth2. |
+| 2026-12-17 20:36:52 | [Udibo.OAuth2.Cli](https://www.nuget.org/packages/Udibo.OAuth2.Cli) | 0.1.0 | Udibo | Package Description |
+| 2026-12-17 20:36:53 | [Udibo.OAuth2.Identity](https://www.nuget.org/packages/Udibo.OAuth2.Identity) | 0.1.0 | Udibo | Identity and sign-in helpers for Udibo.OAuth2. |
+| 2026-12-17 20:36:54 | [Udibo.OAuth2.Testing](https://www.nuget.org/packages/Udibo.OAuth2.Testing) | 0.1.0 | Udibo | OAuth 2.0 and OpenID Connect for .NET. |
+| 2026-12-17 20:39:25 | [NAudio.Nam](https://www.nuget.org/packages/NAudio.Nam) | 3.4.0 | Mark Heath | Native C# inference for Neural Amp Modeler (NAM) guitar amp and pedal captures.… |
+| 2026-12-17 20:54:45 | [GHIElectronics.Endpoint.Devices.Signals](https://www.nuget.org/packages/GHIElectronics.Endpoint.Devices.Signals) | 0.5.8-preview | GHI Electronics, LLC | Exact pin timing: DigitalSignal plays a list of durations (nanoseconds) on a pi… |
+| 2026-12-17 20:55:29 | [GHIElectronics.Endpoint.Drivers.Omnivision.OV9655](https://www.nuget.org/packages/GHIElectronics.Endpoint.Drivers.Omnivision.OV9655) | 0.5.8-preview | GHI Electronics, LLC | The OmniVision OV9655 camera driver for Endpoint's DCMI (parallel camera interf… |
+| 2026-12-17 20:55:35 | [GHIElectronics.Endpoint.Drivers.Worldsemi.WS2812](https://www.nuget.org/packages/GHIElectronics.Endpoint.Drivers.Worldsemi.WS2812) | 0.5.8-preview | GHI Electronics, LLC | The Worldsemi WS2812 (NeoPixel) LED driver for Endpoint: a strip or panel of an… |
+| 2026-12-17 21:08:41 | [SignalGate.Oss](https://www.nuget.org/packages/SignalGate.Oss) | 0.1.0 | SignalGate | Thin HTTP client for a SignalGate Open Source server: POST /v1/check and POST /… |
 
 ## Data source
 
