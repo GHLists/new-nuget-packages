@@ -1,0 +1,140 @@
+created_at,package,version,authors,description
+2026-12-17T18:28:08.94Z,CarterO.GameTools,1.0.0,CarterO,Game utilities for instructional use.
+2026-12-17T18:29:08.743Z,Csla.Blazor.State.AzureTableStorage,11.0.0,Marimer LLC,Azure Table Storage implementation of the CSLA .NET ISessionStore for Blazor server/WASM state.
+2026-12-17T18:30:29.413Z,MASS4.Autoformers.Analyzer,7.6.0,Bruno Massa,Optional Roslyn analyzer that checks the member names given to MASS4.Attributes against the signatures the Autoformers runtime accepts. Warnings only by default.
+2026-12-17T18:34:58.043Z,E2E.SemVer1Stable.fdf189cdca374441bb8215e3c45dde60,1.0.0,EndToEndTests,Description of E2E.SemVer1Stable.fdf189cdca374441bb8215e3c45dde60
+2026-12-17T18:34:58.46Z,E2E.FullValidation.5ef40aa86ea349d2a53b19e198e70bd0,1.0.0,EndToEndTests,Description of E2E.FullValidation.5ef40aa86ea349d2a53b19e198e70bd0
+2026-12-17T18:34:58.47Z,E2E.LicenseFile.d4dc0f43e3a54bd6a041220d5caa003f,1.0.0,EndToEndTests,Description of E2E.LicenseFile.d4dc0f43e3a54bd6a041220d5caa003f
+2026-12-17T18:34:58.827Z,E2E.LicenseUrl.8d5ca2ddb9c84aa6b944180097e56287,1.0.0,EndToEndTests,Description of E2E.LicenseUrl.8d5ca2ddb9c84aa6b944180097e56287
+2026-12-17T18:34:58.837Z,E2E.LicenseExpression.50cfbb35d3b8461d94891a8896ead703,1.0.0,EndToEndTests,Description of E2E.LicenseExpression.50cfbb35d3b8461d94891a8896ead703
+2026-12-17T18:34:58.84Z,E2E.EmbeddedIconJpeg.1383fdeea4484eb2987b2be2c4894ea3,1.0.0,EndToEndTests,Description of E2E.EmbeddedIconJpeg.1383fdeea4484eb2987b2be2c4894ea3
+2026-12-17T18:34:58.867Z,E2E.EmbeddedReadmeFile.c7b49a9397814dadbc98b7e6357dfb68,1.0.0,EndToEndTests,Description of E2E.EmbeddedReadmeFile.c7b49a9397814dadbc98b7e6357dfb68
+2026-12-17T18:34:58.873Z,E2E.EmbeddedIconPng.8f6259c132f1449ba3a2c3d89cc76c94,1.0.0,EndToEndTests,Description of E2E.EmbeddedIconPng.8f6259c132f1449ba3a2c3d89cc76c94
+2026-12-17T18:34:59.06Z,E2E.Deprecated.dd73f8ef4ea642cfa5dead31f226d150,1.0.0,EndToEndTests,Description of E2E.Deprecated.dd73f8ef4ea642cfa5dead31f226d150
+2026-12-17T18:35:09.673Z,E2E.SymbolsPackage.9267d18f3cb04daa9b9d16f3fa273850,1.0.0,EndToEndTests,Description of E2E.SymbolsPackage.9267d18f3cb04daa9b9d16f3fa273850
+2026-12-17T18:35:10.633Z,E2E.DotnetTool.a0441c5743994c9c805a71bfb024a5e7,1.0.0,E2E.DotnetTool,Package Description
+2026-12-17T18:35:14.66Z,PyContainer.Aspire.Hosting,0.1.1,PyContainer.Aspire.Hosting,"Publishes Aspire Python resources as OCI images with pycontainer-build, without Docker or Podman."
+2026-12-17T18:36:44.85Z,E2E.FullValidation.5c98e3c35bb449d3bf25a9fa359d2ac3,1.0.0,EndToEndTests,Description of E2E.FullValidation.5c98e3c35bb449d3bf25a9fa359d2ac3
+2026-12-17T18:36:44.8Z,E2E.SemVer1Stable.1eb2df4b55474c5d9dab25cd49776a07,1.0.0,EndToEndTests,Description of E2E.SemVer1Stable.1eb2df4b55474c5d9dab25cd49776a07
+2026-12-17T18:36:45.033Z,E2E.EmbeddedReadmeFile.878ee1e291484159904b1b9bed02a9ee,1.0.0,EndToEndTests,Description of E2E.EmbeddedReadmeFile.878ee1e291484159904b1b9bed02a9ee
+2026-12-17T18:36:45.32Z,E2E.EmbeddedIconPng.7f30d94cf6214ea68fad6cd6d582fcf3,1.0.0,EndToEndTests,Description of E2E.EmbeddedIconPng.7f30d94cf6214ea68fad6cd6d582fcf3
+2026-12-17T18:36:45.66Z,E2E.LicenseFile.742aa902e3e44c90a8e7d72890b1e769,1.0.0,EndToEndTests,Description of E2E.LicenseFile.742aa902e3e44c90a8e7d72890b1e769
+2026-12-17T18:36:45.68Z,E2E.EmbeddedIconJpeg.5d27c8318ca9483db0c87e9c6accfac2,1.0.0,EndToEndTests,Description of E2E.EmbeddedIconJpeg.5d27c8318ca9483db0c87e9c6accfac2
+2026-12-17T18:36:45.837Z,E2E.LicenseExpression.4eaa9ba24b6f43d3908375d2746d51c4,1.0.0,EndToEndTests,Description of E2E.LicenseExpression.4eaa9ba24b6f43d3908375d2746d51c4
+2026-12-17T18:36:45.857Z,E2E.LicenseUrl.c215a9ac89254eda8b1bcff9311f812f,1.0.0,EndToEndTests,Description of E2E.LicenseUrl.c215a9ac89254eda8b1bcff9311f812f
+2026-12-17T18:36:45.85Z,E2E.Deprecated.d9041982f8614182957ad2d33b6bac20,1.0.0,EndToEndTests,Description of E2E.Deprecated.d9041982f8614182957ad2d33b6bac20
+2026-12-17T18:36:56.313Z,E2E.SymbolsPackage.5de7338d66244223a4ff5447c4213c47,1.0.0,EndToEndTests,Description of E2E.SymbolsPackage.5de7338d66244223a4ff5447c4213c47
+2026-12-17T18:36:57.56Z,E2E.DotnetTool.3e4197adab304312809626fef0d08dc0,1.0.0,E2E.DotnetTool,Package Description
+2026-12-17T18:37:11.98Z,PicoCalcNano.Psram,0.1.0,Stéphane Sibué,"Driver for the 8 MB PSRAM of the Clockwork PicoCalc on .NET nanoFramework (ESP32-S3-Pico), with a simple arena allocator. Pure C#, no native firmware support needed. Community project, not affiliated with Clockwork."
+2026-12-17T18:38:32.203Z,PrimeBrick.Core,1.0.0,Michael Sogos,"PrimeBrick fabric — core contracts, ext-json codec, crypto primitives. PRE-CONFORMANCE PLACEHOLDER: this release reserves the package ID; the implementation ships surface-per-surface measured against primebrick-v3-fabric-spec. Do not consume this version."
+2026-12-17T18:40:31.207Z,PrimeBrick.Dal.Pg,1.0.0,Michael Sogos,"PrimeBrick fabric — metadata, SQL generation, write/read path, migrations. PRE-CONFORMANCE PLACEHOLDER: this release reserves the package ID; the implementation ships surface-per-surface measured against primebrick-v3-fabric-spec. Do not consume this version."
+2026-12-17T18:40:39.8Z,PrimeBrick.Sdk,1.0.0,Michael Sogos,"PrimeBrick fabric — boot, closed HTTP pipeline, auth, NATS, lifecycle. PRE-CONFORMANCE PLACEHOLDER: this release reserves the package ID; the implementation ships surface-per-surface measured against primebrick-v3-fabric-spec. Do not consume this version."
+2026-12-17T18:43:21.69Z,Microsoft.iOS.Ref.net11.0_27.3,27.3.11109,Microsoft,Microsoft iOS reference assemblies. Please do not reference directly.
+2026-12-17T18:43:23.663Z,Microsoft.iOS.Ref.net11.0_27.3.Msi.arm64,27.3.11109,Microsoft,Microsoft iOS reference assemblies. Please do not reference directly.
+2026-12-17T18:43:25.317Z,Microsoft.iOS.Ref.net11.0_27.3.Msi.x64,27.3.11109,Microsoft,Microsoft iOS reference assemblies. Please do not reference directly.
+2026-12-17T18:43:27.243Z,Microsoft.iOS.Ref.net11.0_27.3.Msi.x86,27.3.11109,Microsoft,Microsoft iOS reference assemblies. Please do not reference directly.
+2026-12-17T18:43:28.927Z,Microsoft.iOS.Runtime.ios-arm64.net11.0_27.3,27.3.11109,Microsoft,Microsoft iOS runtime pack for ios-arm64. Please do not reference directly.
+2026-12-17T18:43:30.807Z,Microsoft.iOS.Runtime.ios-arm64.net11.0_27.3.Msi.arm64,27.3.11109,Microsoft,Microsoft iOS runtime pack for ios-arm64. Please do not reference directly.
+2026-12-17T18:43:32.48Z,Microsoft.iOS.Runtime.ios-arm64.net11.0_27.3.Msi.x64,27.3.11109,Microsoft,Microsoft iOS runtime pack for ios-arm64. Please do not reference directly.
+2026-12-17T18:43:34.297Z,Microsoft.iOS.Runtime.ios-arm64.net11.0_27.3.Msi.x86,27.3.11109,Microsoft,Microsoft iOS runtime pack for ios-arm64. Please do not reference directly.
+2026-12-17T18:43:37.957Z,Microsoft.iOS.Runtime.ios.net11.0_27.3,27.3.11109,Microsoft,Microsoft iOS managed runtime pack for ios. Please do not reference directly.
+2026-12-17T18:43:40.54Z,Microsoft.iOS.Runtime.ios.net11.0_27.3.Msi.arm64,27.3.11109,Microsoft,Microsoft iOS managed runtime pack for ios. Please do not reference directly.
+2026-12-17T18:43:43.62Z,Microsoft.iOS.Runtime.ios.net11.0_27.3.Msi.x64,27.3.11109,Microsoft,Microsoft iOS managed runtime pack for ios. Please do not reference directly.
+2026-12-17T18:43:45.95Z,Microsoft.iOS.Runtime.ios.net11.0_27.3.Msi.x86,27.3.11109,Microsoft,Microsoft iOS managed runtime pack for ios. Please do not reference directly.
+2026-12-17T18:43:47.71Z,Microsoft.iOS.Runtime.iossimulator-arm64.net11.0_27.3,27.3.11109,Microsoft,Microsoft iOS runtime pack for iossimulator-arm64. Please do not reference directly.
+2026-12-17T18:43:49.45Z,Microsoft.iOS.Runtime.iossimulator-arm64.net11.0_27.3.Msi.arm64,27.3.11109,Microsoft,Microsoft iOS runtime pack for iossimulator-arm64. Please do not reference directly.
+2026-12-17T18:43:51.473Z,Microsoft.iOS.Runtime.iossimulator-arm64.net11.0_27.3.Msi.x64,27.3.11109,Microsoft,Microsoft iOS runtime pack for iossimulator-arm64. Please do not reference directly.
+2026-12-17T18:43:53.04Z,Microsoft.iOS.Runtime.iossimulator-arm64.net11.0_27.3.Msi.x86,27.3.11109,Microsoft,Microsoft iOS runtime pack for iossimulator-arm64. Please do not reference directly.
+2026-12-17T18:43:54.6Z,Microsoft.iOS.Runtime.iossimulator-x64.net11.0_27.3,27.3.11109,Microsoft,Microsoft iOS runtime pack for iossimulator-x64. Please do not reference directly.
+2026-12-17T18:43:56.52Z,Microsoft.iOS.Runtime.iossimulator-x64.net11.0_27.3.Msi.arm64,27.3.11109,Microsoft,Microsoft iOS runtime pack for iossimulator-x64. Please do not reference directly.
+2026-12-17T18:43:58.197Z,Microsoft.iOS.Runtime.iossimulator-x64.net11.0_27.3.Msi.x64,27.3.11109,Microsoft,Microsoft iOS runtime pack for iossimulator-x64. Please do not reference directly.
+2026-12-17T18:43:59.99Z,Microsoft.iOS.Runtime.iossimulator-x64.net11.0_27.3.Msi.x86,27.3.11109,Microsoft,Microsoft iOS runtime pack for iossimulator-x64. Please do not reference directly.
+2026-12-17T18:44:05.077Z,Microsoft.iOS.Sdk.net11.0_27.3,27.3.11109,Microsoft,Managed Tools and Bindings for the iOS SDK
+2026-12-17T18:44:11.06Z,Microsoft.iOS.Sdk.net11.0_27.3.Msi.arm64,27.3.11109,Microsoft,Managed Tools and Bindings for the iOS SDK
+2026-12-17T18:44:15.003Z,Microsoft.iOS.Sdk.net11.0_27.3.Msi.x64,27.3.11109,Microsoft,Managed Tools and Bindings for the iOS SDK
+2026-12-17T18:44:19.257Z,Microsoft.iOS.Sdk.net11.0_27.3.Msi.x86,27.3.11109,Microsoft,Managed Tools and Bindings for the iOS SDK
+2026-12-17T18:44:26.62Z,Microsoft.iOS.Windows.Sdk.net11.0_27.3,27.3.11109,Microsoft,Managed Tools and Bindings for the iOS SDK
+2026-12-17T18:44:28.743Z,Microsoft.iOS.Windows.Sdk.net11.0_27.3.Msi.arm64,27.3.11109,Microsoft,Managed Tools and Bindings for the iOS SDK
+2026-12-17T18:44:30.797Z,Microsoft.iOS.Windows.Sdk.net11.0_27.3.Msi.x64,27.3.11109,Microsoft,Managed Tools and Bindings for the iOS SDK
+2026-12-17T18:44:32.543Z,Microsoft.iOS.Windows.Sdk.net11.0_27.3.Msi.x86,27.3.11109,Microsoft,Managed Tools and Bindings for the iOS SDK
+2026-12-17T18:44:34.507Z,Microsoft.MacCatalyst.Ref.net11.0_27.3,27.3.11109,Microsoft,Microsoft MacCatalyst reference assemblies. Please do not reference directly.
+2026-12-17T18:44:36.507Z,Microsoft.MacCatalyst.Ref.net11.0_27.3.Msi.arm64,27.3.11109,Microsoft,Microsoft MacCatalyst reference assemblies. Please do not reference directly.
+2026-12-17T18:44:38.003Z,Microsoft.MacCatalyst.Ref.net11.0_27.3.Msi.x64,27.3.11109,Microsoft,Microsoft MacCatalyst reference assemblies. Please do not reference directly.
+2026-12-17T18:44:39.593Z,Microsoft.MacCatalyst.Ref.net11.0_27.3.Msi.x86,27.3.11109,Microsoft,Microsoft MacCatalyst reference assemblies. Please do not reference directly.
+2026-12-17T18:44:41.323Z,Microsoft.MacCatalyst.Runtime.maccatalyst-arm64.net11.0_27.3,27.3.11109,Microsoft,Microsoft MacCatalyst runtime pack for maccatalyst-arm64. Please do not reference directly.
+2026-12-17T18:44:43.3Z,Microsoft.MacCatalyst.Runtime.maccatalyst-arm64.net11.0_27.3.Msi.arm64,27.3.11109,Microsoft,Microsoft MacCatalyst runtime pack for maccatalyst-arm64. Please do not reference directly.
+2026-12-17T18:44:45.03Z,Microsoft.MacCatalyst.Runtime.maccatalyst-arm64.net11.0_27.3.Msi.x64,27.3.11109,Microsoft,Microsoft MacCatalyst runtime pack for maccatalyst-arm64. Please do not reference directly.
+2026-12-17T18:44:47.013Z,Microsoft.MacCatalyst.Runtime.maccatalyst-arm64.net11.0_27.3.Msi.x86,27.3.11109,Microsoft,Microsoft MacCatalyst runtime pack for maccatalyst-arm64. Please do not reference directly.
+2026-12-17T18:44:48.667Z,Microsoft.MacCatalyst.Runtime.maccatalyst-x64.net11.0_27.3,27.3.11109,Microsoft,Microsoft MacCatalyst runtime pack for maccatalyst-x64. Please do not reference directly.
+2026-12-17T18:44:50.63Z,Microsoft.MacCatalyst.Runtime.maccatalyst-x64.net11.0_27.3.Msi.arm64,27.3.11109,Microsoft,Microsoft MacCatalyst runtime pack for maccatalyst-x64. Please do not reference directly.
+2026-12-17T18:44:52.323Z,Microsoft.MacCatalyst.Runtime.maccatalyst-x64.net11.0_27.3.Msi.x64,27.3.11109,Microsoft,Microsoft MacCatalyst runtime pack for maccatalyst-x64. Please do not reference directly.
+2026-12-17T18:44:54.21Z,Microsoft.MacCatalyst.Runtime.maccatalyst-x64.net11.0_27.3.Msi.x86,27.3.11109,Microsoft,Microsoft MacCatalyst runtime pack for maccatalyst-x64. Please do not reference directly.
+2026-12-17T18:44:56.607Z,Microsoft.MacCatalyst.Runtime.maccatalyst.net11.0_27.3,27.3.11109,Microsoft,Microsoft MacCatalyst managed runtime pack for maccatalyst. Please do not reference directly.
+2026-12-17T18:44:58.85Z,Microsoft.MacCatalyst.Runtime.maccatalyst.net11.0_27.3.Msi.arm64,27.3.11109,Microsoft,Microsoft MacCatalyst managed runtime pack for maccatalyst. Please do not reference directly.
+2026-12-17T18:45:01.837Z,Microsoft.MacCatalyst.Runtime.maccatalyst.net11.0_27.3.Msi.x64,27.3.11109,Microsoft,Microsoft MacCatalyst managed runtime pack for maccatalyst. Please do not reference directly.
+2026-12-17T18:45:04.37Z,Microsoft.MacCatalyst.Runtime.maccatalyst.net11.0_27.3.Msi.x86,27.3.11109,Microsoft,Microsoft MacCatalyst managed runtime pack for maccatalyst. Please do not reference directly.
+2026-12-17T18:45:06.177Z,Microsoft.MacCatalyst.Sdk.net11.0_27.3,27.3.11109,Microsoft,Managed Tools and Bindings for the MacCatalyst SDK
+2026-12-17T18:45:11.633Z,Microsoft.MacCatalyst.Sdk.net11.0_27.3.Msi.arm64,27.3.11109,Microsoft,Managed Tools and Bindings for the MacCatalyst SDK
+2026-12-17T18:45:13.713Z,Microsoft.MacCatalyst.Sdk.net11.0_27.3.Msi.x64,27.3.11109,Microsoft,Managed Tools and Bindings for the MacCatalyst SDK
+2026-12-17T18:45:15.53Z,Microsoft.MacCatalyst.Sdk.net11.0_27.3.Msi.x86,27.3.11109,Microsoft,Managed Tools and Bindings for the MacCatalyst SDK
+2026-12-17T18:45:22.093Z,Microsoft.macOS.Ref.net11.0_27.3,27.3.11109,Microsoft,Microsoft macOS reference assemblies. Please do not reference directly.
+2026-12-17T18:45:23.977Z,Microsoft.macOS.Ref.net11.0_27.3.Msi.arm64,27.3.11109,Microsoft,Microsoft macOS reference assemblies. Please do not reference directly.
+2026-12-17T18:45:25.553Z,Microsoft.macOS.Ref.net11.0_27.3.Msi.x64,27.3.11109,Microsoft,Microsoft macOS reference assemblies. Please do not reference directly.
+2026-12-17T18:45:27.347Z,Microsoft.macOS.Ref.net11.0_27.3.Msi.x86,27.3.11109,Microsoft,Microsoft macOS reference assemblies. Please do not reference directly.
+2026-12-17T18:45:29.03Z,Microsoft.macOS.Runtime.osx-arm64.net11.0_27.3,27.3.11109,Microsoft,Microsoft macOS runtime pack for osx-arm64. Please do not reference directly.
+2026-12-17T18:45:30.67Z,Microsoft.macOS.Runtime.osx-arm64.net11.0_27.3.Msi.arm64,27.3.11109,Microsoft,Microsoft macOS runtime pack for osx-arm64. Please do not reference directly.
+2026-12-17T18:45:32.287Z,Microsoft.macOS.Runtime.osx-arm64.net11.0_27.3.Msi.x64,27.3.11109,Microsoft,Microsoft macOS runtime pack for osx-arm64. Please do not reference directly.
+2026-12-17T18:45:33.927Z,Microsoft.macOS.Runtime.osx-arm64.net11.0_27.3.Msi.x86,27.3.11109,Microsoft,Microsoft macOS runtime pack for osx-arm64. Please do not reference directly.
+2026-12-17T18:45:35.717Z,Microsoft.macOS.Runtime.osx-x64.net11.0_27.3,27.3.11109,Microsoft,Microsoft macOS runtime pack for osx-x64. Please do not reference directly.
+2026-12-17T18:45:37.4Z,Microsoft.macOS.Runtime.osx-x64.net11.0_27.3.Msi.arm64,27.3.11109,Microsoft,Microsoft macOS runtime pack for osx-x64. Please do not reference directly.
+2026-12-17T18:45:38.987Z,Microsoft.macOS.Runtime.osx-x64.net11.0_27.3.Msi.x64,27.3.11109,Microsoft,Microsoft macOS runtime pack for osx-x64. Please do not reference directly.
+2026-12-17T18:45:40.383Z,Microsoft.macOS.Runtime.osx-x64.net11.0_27.3.Msi.x86,27.3.11109,Microsoft,Microsoft macOS runtime pack for osx-x64. Please do not reference directly.
+2026-12-17T18:45:42.833Z,Microsoft.macOS.Runtime.osx.net11.0_27.3,27.3.11109,Microsoft,Microsoft macOS managed runtime pack for osx. Please do not reference directly.
+2026-12-17T18:45:45.637Z,Microsoft.macOS.Runtime.osx.net11.0_27.3.Msi.arm64,27.3.11109,Microsoft,Microsoft macOS managed runtime pack for osx. Please do not reference directly.
+2026-12-17T18:45:47.913Z,Microsoft.macOS.Runtime.osx.net11.0_27.3.Msi.x64,27.3.11109,Microsoft,Microsoft macOS managed runtime pack for osx. Please do not reference directly.
+2026-12-17T18:45:50.387Z,Microsoft.macOS.Runtime.osx.net11.0_27.3.Msi.x86,27.3.11109,Microsoft,Microsoft macOS managed runtime pack for osx. Please do not reference directly.
+2026-12-17T18:45:52.483Z,Microsoft.macOS.Sdk.net11.0_27.3,27.3.11109,Microsoft,Managed Tools and Bindings for the macOS SDK
+2026-12-17T18:45:54.58Z,Microsoft.macOS.Sdk.net11.0_27.3.Msi.arm64,27.3.11109,Microsoft,Managed Tools and Bindings for the macOS SDK
+2026-12-17T18:45:56.42Z,Microsoft.macOS.Sdk.net11.0_27.3.Msi.x64,27.3.11109,Microsoft,Managed Tools and Bindings for the macOS SDK
+2026-12-17T18:45:58.733Z,Microsoft.macOS.Sdk.net11.0_27.3.Msi.x86,27.3.11109,Microsoft,Managed Tools and Bindings for the macOS SDK
+2026-12-17T18:46:29.17Z,Microsoft.tvOS.Ref.net11.0_27.3,27.3.11109,Microsoft,Microsoft tvOS reference assemblies. Please do not reference directly.
+2026-12-17T18:46:31.023Z,Microsoft.tvOS.Ref.net11.0_27.3.Msi.arm64,27.3.11109,Microsoft,Microsoft tvOS reference assemblies. Please do not reference directly.
+2026-12-17T18:46:32.82Z,Microsoft.tvOS.Ref.net11.0_27.3.Msi.x64,27.3.11109,Microsoft,Microsoft tvOS reference assemblies. Please do not reference directly.
+2026-12-17T18:46:34.46Z,Microsoft.tvOS.Ref.net11.0_27.3.Msi.x86,27.3.11109,Microsoft,Microsoft tvOS reference assemblies. Please do not reference directly.
+2026-12-17T18:46:36.323Z,Microsoft.tvOS.Runtime.tvos-arm64.net11.0_27.3,27.3.11109,Microsoft,Microsoft tvOS runtime pack for tvos-arm64. Please do not reference directly.
+2026-12-17T18:46:38.263Z,Microsoft.tvOS.Runtime.tvos-arm64.net11.0_27.3.Msi.arm64,27.3.11109,Microsoft,Microsoft tvOS runtime pack for tvos-arm64. Please do not reference directly.
+2026-12-17T18:46:40.03Z,Microsoft.tvOS.Runtime.tvos-arm64.net11.0_27.3.Msi.x64,27.3.11109,Microsoft,Microsoft tvOS runtime pack for tvos-arm64. Please do not reference directly.
+2026-12-17T18:46:41.973Z,Microsoft.tvOS.Runtime.tvos-arm64.net11.0_27.3.Msi.x86,27.3.11109,Microsoft,Microsoft tvOS runtime pack for tvos-arm64. Please do not reference directly.
+2026-12-17T18:46:44.38Z,Microsoft.tvOS.Runtime.tvos.net11.0_27.3,27.3.11109,Microsoft,Microsoft tvOS managed runtime pack for tvos. Please do not reference directly.
+2026-12-17T18:46:46.397Z,Microsoft.tvOS.Runtime.tvos.net11.0_27.3.Msi.arm64,27.3.11109,Microsoft,Microsoft tvOS managed runtime pack for tvos. Please do not reference directly.
+2026-12-17T18:46:48.993Z,Microsoft.tvOS.Runtime.tvos.net11.0_27.3.Msi.x64,27.3.11109,Microsoft,Microsoft tvOS managed runtime pack for tvos. Please do not reference directly.
+2026-12-17T18:46:51.367Z,Microsoft.tvOS.Runtime.tvos.net11.0_27.3.Msi.x86,27.3.11109,Microsoft,Microsoft tvOS managed runtime pack for tvos. Please do not reference directly.
+2026-12-17T18:46:53.023Z,Microsoft.tvOS.Runtime.tvossimulator-arm64.net11.0_27.3,27.3.11109,Microsoft,Microsoft tvOS runtime pack for tvossimulator-arm64. Please do not reference directly.
+2026-12-17T18:46:54.87Z,Microsoft.tvOS.Runtime.tvossimulator-arm64.net11.0_27.3.Msi.arm64,27.3.11109,Microsoft,Microsoft tvOS runtime pack for tvossimulator-arm64. Please do not reference directly.
+2026-12-17T18:46:56.42Z,Microsoft.tvOS.Runtime.tvossimulator-arm64.net11.0_27.3.Msi.x64,27.3.11109,Microsoft,Microsoft tvOS runtime pack for tvossimulator-arm64. Please do not reference directly.
+2026-12-17T18:46:58.35Z,Microsoft.tvOS.Runtime.tvossimulator-arm64.net11.0_27.3.Msi.x86,27.3.11109,Microsoft,Microsoft tvOS runtime pack for tvossimulator-arm64. Please do not reference directly.
+2026-12-17T18:47:00.283Z,Microsoft.tvOS.Runtime.tvossimulator-x64.net11.0_27.3,27.3.11109,Microsoft,Microsoft tvOS runtime pack for tvossimulator-x64. Please do not reference directly.
+2026-12-17T18:47:02.1Z,Microsoft.tvOS.Runtime.tvossimulator-x64.net11.0_27.3.Msi.arm64,27.3.11109,Microsoft,Microsoft tvOS runtime pack for tvossimulator-x64. Please do not reference directly.
+2026-12-17T18:47:03.703Z,Microsoft.tvOS.Runtime.tvossimulator-x64.net11.0_27.3.Msi.x64,27.3.11109,Microsoft,Microsoft tvOS runtime pack for tvossimulator-x64. Please do not reference directly.
+2026-12-17T18:47:05.62Z,Microsoft.tvOS.Runtime.tvossimulator-x64.net11.0_27.3.Msi.x86,27.3.11109,Microsoft,Microsoft tvOS runtime pack for tvossimulator-x64. Please do not reference directly.
+2026-12-17T18:47:09.717Z,Microsoft.tvOS.Sdk.net11.0_27.3,27.3.11109,Microsoft,Managed Tools and Bindings for the tvOS SDK
+2026-12-17T18:47:13.32Z,Microsoft.tvOS.Sdk.net11.0_27.3.Msi.arm64,27.3.11109,Microsoft,Managed Tools and Bindings for the tvOS SDK
+2026-12-17T18:47:17.93Z,Microsoft.tvOS.Sdk.net11.0_27.3.Msi.x64,27.3.11109,Microsoft,Managed Tools and Bindings for the tvOS SDK
+2026-12-17T18:47:21.763Z,Microsoft.tvOS.Sdk.net11.0_27.3.Msi.x86,27.3.11109,Microsoft,Managed Tools and Bindings for the tvOS SDK
+2026-12-17T18:54:11.817Z,PaymentProviders.Api.Dwolla,1.0.0,Roman Lytvyn,.NET client for the Dwolla API
+2026-12-17T18:56:02.417Z,Reproit.EfCore,0.1.0,Reproit.EfCore,Package Description
+2026-12-17T18:56:02.957Z,Reproit,0.1.0,Reproit,Package Description
+2026-12-17T18:56:41.01Z,IvyPdf.Core,1.71.0,IvyTools,"Ivy Pdf Parser enables searching and extracting information from complex PDF documents including the ones with inconsistent formatting, variable-length text columns and tables."
+2026-12-17T18:56:41.947Z,IvyPdf.IvyDataSet,1.71.0,IvyTools,Package to read Excel documents into IvyDataSet parser
+2026-12-17T18:56:43.487Z,IvyPdf.IvyDocumentReader,1.71.0,IvyTools,IvyDocumentReader is required to read PDF documents into IvyPdf parser
+2026-12-17T18:56:47.177Z,IvyPdf.IvyTemplateLib,1.71.0,IvyTools,Package to manage and execute Ivy library files and templates.
+2026-12-17T18:56:49.02Z,IvyPdf.IvyUIElements,1.71.0,IvyTools,A collection of Ivy UI forms and components
+2026-12-17T18:56:50.313Z,IvyPdf.Layout,1.71.0,IvyPdf,"Layout-aware document structure for PDFs: headings, paragraphs, tables and the section outline, from IvyPdf tokens. The default layout also runs small token-graph models for tables, rows and headings."
+2026-12-17T18:58:08.863Z,NucleusServiceBusOutboxPostgres,1.0.1,Nucleus,PostgreSQL store (EF Core relational) for the NucleusServiceBusOutbox delivery rule over the service's own outbox table.
+2026-12-17T19:02:53.503Z,Holos.Foundation.Mapping,0.6.0,Jesús Alejandro Molina Peñaherrera,Generador Rust de mapeos C# tipados y proyecciones LINQ. Requiere rustc al compilar.
+2026-12-17T19:02:54.517Z,Holos.Foundation.PostgreSql,0.6.0,Jesús Alejandro Molina Peñaherrera,Utilidades PostgreSQL para cargas masivas compatibles con EF Core.
+2026-12-17T19:04:21.807Z,Ecng.Compilation.Formatting,1.0.0,StockSharp Platform LLC https://stocksharp.com,Ecng system framework
+2026-12-17T19:06:00.23Z,Joist.AspNetCore.Analyzers,1.2.0,Joist contributors,"Build-time checks for ASP.NET Core apps that catch production mistakes: middleware that throws at startup because its services are missing, settings that silently do nothing (forwarded headers, rate limiting and CORS without their middleware), unsafe CORS and cookies, middleware in the wrong order,…"
+2026-12-17T19:06:00.747Z,Joist.AspNetCore.Webhooks,1.2.0,Joist contributors,"Receive webhooks safely in ASP.NET Core: signature verification for Stripe, GitHub, Shopify, Slack, Twilio, Standard Webhooks (Svix, Clerk, Resend) and any HMAC scheme, timestamp and replay checks, duplicate detection, background processing with retries and a dead-letter store, and per-tenant secre…"
+2026-12-17T19:06:01.69Z,Joist.EntityFrameworkCore.Migrations,1.2.0,Joist contributors,"Catch dangerous EF Core migrations before they reach production: dropped tables and columns, renames that break rolling deploys, columns made required over NULL data, lossy type changes, index builds that block writes, uniqueness added to existing data, and destructive raw SQL. Checks run as you ty…"
+2026-12-17T19:10:37.46Z,Youtube.Core,2.0.1,Polyhydra Games,Portable helper models and services for YouTube/YT-DLP channel tooling.
