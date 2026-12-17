@@ -1,0 +1,6 @@
+created_at,package,version,authors,description
+2026-12-17T19:53:28.63Z,GetCookies.Kentico,1.0.0,Getia AS,"GDPR/CCPA-compliant cookie consent management and live cookie declaration for Xperience by Kentico with Google Consent Mode v2, Microsoft UET Consent Mode, CSP nonce support, Page Builder edit-mode suppression, TagHelpers and ViewComponent."
+2026-12-17T20:04:48.773Z,hu.laheller.Urho3D,1.0.1,laheller,Urho3D engine native libraries & managed wrapper
+2026-12-17T20:12:23.58Z,Udibo.HttpError,0.1.0,Udibo,HTTP exceptions and RFC 9457 Problem Details for .NET.
+2026-12-17T20:12:24.617Z,Udibo.HttpError.AspNetCore,0.1.0,Udibo,Write Udibo HTTP errors to ASP.NET Core responses.
+2026-12-17T20:16:19.543Z,nuget-plugin-pass,0.1.0,Martin Unzner,NuGet credential provider backed by pass (GPG) and other stores via Devlooped.CredentialManager.
