@@ -1,0 +1,23 @@
+created_at,package,version,authors,description
+2026-12-17T13:20:14.09Z,JoeyAlias.GameTools,1.0.0,JoeyAlias,Game utilities for instructional use.
+2026-12-17T13:20:31.893Z,KmipKit,1.0.0,The KMIPKit contributors,"KMIP 2.0, 2.1 and 3.0 client library for .NET, over the KMIPKit C ABI."
+2026-12-17T13:20:34.017Z,KmipKit.Agility,1.0.0,The KMIPKit contributors,"Crypto-agility for KmipKit: policies kept outside the program, applied to every KMIP request."
+2026-12-17T13:21:27.917Z,DistributedVault.Providers.LocalFileSystem,0.4.0,LyuVV,Local file system storage provider for DistributedVault.
+2026-12-17T13:21:28.69Z,DistributedVault.Providers.InMemory,0.4.0,LyuVV,"In-memory storage provider for DistributedVault, with fault injection for tests."
+2026-12-17T13:21:29.317Z,DistributedVault.Providers.GoogleDrive,0.4.0,LyuVV,Google Drive storage provider for DistributedVault.
+2026-12-17T13:21:29.973Z,DistributedVault.Core,0.4.0,LyuVV,Core abstractions and models for DistributedVault.
+2026-12-17T13:21:30.587Z,DistributedVault.Engine,0.4.0,LyuVV,"Replication engine for DistributedVault: sync, reads, writes and self-repair."
+2026-12-17T13:21:31.207Z,DistributedVault.Providers.GitHub,0.4.0,LyuVV,GitHub repository storage provider for DistributedVault.
+2026-12-17T13:21:31.783Z,DistributedVault,0.4.0,LyuVV,"Meta-package for DistributedVault: engine, encryption and all production providers."
+2026-12-17T13:21:32.337Z,DistributedVault.Encryption,0.4.0,LyuVV,Envelope encryption provider for DistributedVault containers.
+2026-12-17T13:21:33.11Z,DistributedVault.Providers.Yandex,0.4.0,LyuVV,Yandex.Disk storage provider for DistributedVault.
+2026-12-17T13:23:29.57Z,SimpleUnit,1.0.0,Rene Wiersma,"A minimal .NET 10 library providing a common Unit struct for use across multiple projects. The Unit struct serves as a value type with no data, useful when void cannot be used directly."
+2026-12-17T13:29:36.703Z,Flap.CSharp,0.0.1-beta1,Devon Burriss,"Fluent C# API over Flap, a clap-inspired command line parser."
+2026-12-17T13:36:24.423Z,SuperNova.GameTools,1.0.0,SuperNova,Game utilities for instructional use.
+2026-12-17T13:42:48.243Z,GWallet.Backend,0.80.448,NBlockchain,The .NET Standard backend library for the geewallet cryptocurrency wallet.
+2026-12-17T13:42:49.067Z,gwallet,0.80.448,NBlockchain,A minimalistic cryptocurrency brainwallet.
+2026-12-17T13:49:43.01Z,SoftwareMadeSimple.SimpleUnit,1.0.0,Rene Wiersma,"A minimal .NET 10 library providing a common Unit struct for use across multiple projects. The Unit struct serves as a value type with no data, useful when void cannot be used directly."
+2026-12-17T13:52:03.057Z,VaultRef,1.0.0,Luciano Azevedo,"Resolve HashiCorp Vault / OpenBao secret references directly inside appsettings.json (""vault:path#key""), with AppRole and Kubernetes auth, safe reload, and optional low-load polling. Plain Microsoft.Extensions.Configuration - no code changes to your options classes."
+2026-12-17T13:54:26.25Z,BridgingIT.DevKit.Common.Secrets,10.0.138,BridgingIT GmbH,"bITdevKit: Empowering developers with modular components for modern application development, centered around Domain-Driven Design principles. Our goal is to empower developers by offering modular components that can be easily integrated into your projects. Whether you're working with repositories,…"
+2026-12-17T13:54:54.11Z,BridgingIT.DevKit.Infrastructure.Azure,10.0.138,BridgingIT GmbH,"bITdevKit: Empowering developers with modular components for modern application development, centered around Domain-Driven Design principles. Our goal is to empower developers by offering modular components that can be easily integrated into your projects. Whether you're working with repositories,…"
+2026-12-17T13:59:29.617Z,Wonkka,1.1.0,Wonkka,The official .NET SDK for the Wonkka API.
