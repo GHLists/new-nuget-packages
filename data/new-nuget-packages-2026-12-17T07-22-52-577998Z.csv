@@ -1,0 +1,16 @@
+created_at,package,version,authors,description
+2026-12-17T06:37:08.467Z,CSharp_Script,1.0.0,IT4 (@it4a),"A clean, concise, scripting-style C# utility framework."
+2026-12-17T06:38:46.113Z,CSharp_Script.Raylib,1.0.0,IT4 (@it4a),"Clean, concise, scripting-style C# wrapper for Raylib-cs with minimal overhead."
+2026-12-17T06:50:54.507Z,TCIS.Logging.Enrollment,1.6.5,TCIS Core Community and Contributors,Backend-only signed authorization tickets for TCIS device enrollment.
+2026-12-17T06:52:30.71Z,Milvasoft.Templates.Fulow,11.5.0,Milvasoft Corporation,Project templates for Fulow Workers
+2026-12-17T06:52:38.157Z,Milvasoft.Fulow.Sdk.Worker.Quartz,11.11.0,Milvasoft Corporation,Quartz.NET integration for Fulow Worker SDK.
+2026-12-17T06:52:38.17Z,Milvasoft.Fulow.Sdk,11.11.0,Milvasoft Corporation,Core SDK for Fulow Scheduler - Domain models and shared types.
+2026-12-17T06:52:41.87Z,Milvasoft.Fulow.Sdk.Worker,11.11.0,Milvasoft Corporation,Worker SDK for Fulow Scheduler.
+2026-12-17T06:53:01.657Z,Milvasoft.Fulow.Sdk.Worker.Hangfire,11.11.0,Milvasoft Corporation,Hangfire integration for Fulow Worker SDK.
+2026-12-17T06:54:42.283Z,CiplNew.BugTracking,1.0.0,ajithkumar.a,Report ASP.NET Core exceptions to the AppRadar ingest API.
+2026-12-17T06:55:45.017Z,Latiprimere.Documents.Designer,11.0.15-preview,Latiprimere contributors,"A visual designer for Latiprimere's documents and templates, as an Avalonia control: the pages as they print, the outline of a document's elements, a panel to edit their properties and a panel of the model's properties to place, opening and saving .lpdt templates, filled with sample data or not."
+2026-12-17T06:58:14.63Z,BBDownNext,2.3.3,BBDown,BBDown 是一个免费且便捷高效的哔哩哔哩下载/解析软件
+2026-12-17T06:58:15.29Z,BBDownNext.Core,2.3.3,KaiHuaDou,哔哩哔哩下载核心：解析、下载、混流、直播录制、登录、字幕与弹幕，可嵌入其他 .NET 项目
+2026-12-17T07:00:15.993Z,EarthRestored.MCEPatcher.Core,1.8.0,BitcoderCZ,Core APK and IPA patching library for Minecraft Earth.
+2026-12-17T07:00:17.493Z,EarthRestored.MCEPatcher.Blazor,1.8.0,BitcoderCZ,Headless client-side Blazor WebAssembly APK and IPA patcher for Minecraft Earth (zero server upload).
+2026-12-17T07:05:30.75Z,Resto.Front.Api.V10Preview4,9.8.2063-alpha,iiko,This library allows you to develop plugins to extend functionality and change behaviour of the iikoFront application.

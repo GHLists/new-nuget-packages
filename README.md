@@ -12,22 +12,29 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 06:19 UTC
+## Latest list — 2026-12-17 07:22 UTC
 
-New packages created between 2026-12-17 05:21 UTC and 2026-12-17 06:19 UTC.
+New packages created between 2026-12-17 06:19 UTC and 2026-12-17 07:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-17T06-19-13-953507Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-17T07-22-52-577998Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-17 05:33:16 | [PulseTrade.BuildInfo](https://www.nuget.org/packages/PulseTrade.BuildInfo) | 0.1.1 | PulseTrade.BuildInfo | Package Description |
-| 2026-12-17 05:37:19 | [IPC.Plc.Runtime](https://www.nuget.org/packages/IPC.Plc.Runtime) | 1.0.0 | IPC | PLC communication contracts, built-in drivers, polling and recovery engine. |
-| 2026-12-17 05:50:28 | [IPC.Plc.Drivers](https://www.nuget.org/packages/IPC.Plc.Drivers) | 1.0.0 | IPC | PLC, industrial network, equipment and telemetry drivers for IPC.Plc.Core. |
-| 2026-12-17 05:53:44 | [AlihAksaraJawa.Nama](https://www.nuget.org/packages/AlihAksaraJawa.Nama) | 1.0.0 | Alih Aksara Jawa | Ubah nama Latin menjadi Aksara Jawa menurut bunyinya, dengan opsi murda dan swa… |
-| 2026-12-17 05:55:49 | [Valgridhq.Valgrid](https://www.nuget.org/packages/Valgridhq.Valgrid) | 0.1.0 | Valgrid | A Pulumi package for managing Valgrid internal DNS: namespaces, zones, records,… |
-| 2026-12-17 05:59:46 | [IPC.Plc.Core](https://www.nuget.org/packages/IPC.Plc.Core) | 1.0.0 | IPC | IPC.Plc.Core 工业设备自动采集 SDK，支持 .NET 8 和 .NET 10。 |
-| 2026-12-17 06:05:11 | [LightWord](https://www.nuget.org/packages/LightWord) | 1.0.0 | Ily Yin | 零依赖的轻量 Word (.docx) 读写库，纯 BCL 实现 OOXML 打包与解析，无需安装 Microsoft Office。 |
-| 2026-12-17 06:06:46 | [WFValidators](https://www.nuget.org/packages/WFValidators) | 1.8.0 | Kalidash Palaniappan | WinForms validation controls modeled after ASP.NET validators (RequiredFieldVal… |
+| 2026-12-17 06:37:08 | [CSharp_Script](https://www.nuget.org/packages/CSharp_Script) | 1.0.0 | IT4 (@it4a) | A clean, concise, scripting-style C# utility framework. |
+| 2026-12-17 06:38:46 | [CSharp_Script.Raylib](https://www.nuget.org/packages/CSharp_Script.Raylib) | 1.0.0 | IT4 (@it4a) | Clean, concise, scripting-style C# wrapper for Raylib-cs with minimal overhead. |
+| 2026-12-17 06:50:54 | [TCIS.Logging.Enrollment](https://www.nuget.org/packages/TCIS.Logging.Enrollment) | 1.6.5 | TCIS Core Community and Contr… | Backend-only signed authorization tickets for TCIS device enrollment. |
+| 2026-12-17 06:52:30 | [Milvasoft.Templates.Fulow](https://www.nuget.org/packages/Milvasoft.Templates.Fulow) | 11.5.0 | Milvasoft Corporation | Project templates for Fulow Workers |
+| 2026-12-17 06:52:38 | [Milvasoft.Fulow.Sdk.Worker.Quartz](https://www.nuget.org/packages/Milvasoft.Fulow.Sdk.Worker.Quartz) | 11.11.0 | Milvasoft Corporation | Quartz.NET integration for Fulow Worker SDK. |
+| 2026-12-17 06:52:38 | [Milvasoft.Fulow.Sdk](https://www.nuget.org/packages/Milvasoft.Fulow.Sdk) | 11.11.0 | Milvasoft Corporation | Core SDK for Fulow Scheduler - Domain models and shared types. |
+| 2026-12-17 06:52:41 | [Milvasoft.Fulow.Sdk.Worker](https://www.nuget.org/packages/Milvasoft.Fulow.Sdk.Worker) | 11.11.0 | Milvasoft Corporation | Worker SDK for Fulow Scheduler. |
+| 2026-12-17 06:53:01 | [Milvasoft.Fulow.Sdk.Worker.Hangfire](https://www.nuget.org/packages/Milvasoft.Fulow.Sdk.Worker.Hangfire) | 11.11.0 | Milvasoft Corporation | Hangfire integration for Fulow Worker SDK. |
+| 2026-12-17 06:54:42 | [CiplNew.BugTracking](https://www.nuget.org/packages/CiplNew.BugTracking) | 1.0.0 | ajithkumar.a | Report ASP.NET Core exceptions to the AppRadar ingest API. |
+| 2026-12-17 06:55:45 | [Latiprimere.Documents.Designer](https://www.nuget.org/packages/Latiprimere.Documents.Designer) | 11.0.15-preview | Latiprimere contributors | A visual designer for Latiprimere's documents and templates, as an Avalonia con… |
+| 2026-12-17 06:58:14 | [BBDownNext](https://www.nuget.org/packages/BBDownNext) | 2.3.3 | BBDown | BBDown 是一个免费且便捷高效的哔哩哔哩下载/解析软件 |
+| 2026-12-17 06:58:15 | [BBDownNext.Core](https://www.nuget.org/packages/BBDownNext.Core) | 2.3.3 | KaiHuaDou | 哔哩哔哩下载核心：解析、下载、混流、直播录制、登录、字幕与弹幕，可嵌入其他 .NET 项目 |
+| 2026-12-17 07:00:15 | [EarthRestored.MCEPatcher.Core](https://www.nuget.org/packages/EarthRestored.MCEPatcher.Core) | 1.8.0 | BitcoderCZ | Core APK and IPA patching library for Minecraft Earth. |
+| 2026-12-17 07:00:17 | [EarthRestored.MCEPatcher.Blazor](https://www.nuget.org/packages/EarthRestored.MCEPatcher.Blazor) | 1.8.0 | BitcoderCZ | Headless client-side Blazor WebAssembly APK and IPA patcher for Minecraft Earth… |
+| 2026-12-17 07:05:30 | [Resto.Front.Api.V10Preview4](https://www.nuget.org/packages/Resto.Front.Api.V10Preview4) | 9.8.2063-alpha | iiko | This library allows you to develop plugins to extend functionality and change b… |
 
 ## Data source
 
