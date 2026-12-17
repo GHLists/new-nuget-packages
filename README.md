@@ -12,39 +12,35 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 15:19 UTC
+## Latest list — 2026-12-17 16:21 UTC
 
-New packages created between 2026-12-17 14:19 UTC and 2026-12-17 15:19 UTC.
+New packages created between 2026-12-17 15:19 UTC and 2026-12-17 16:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-17T15-19-46-030627Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-17T16-21-46-233857Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-17 14:35:54 | [PaymentProviders.Api.Braintree](https://www.nuget.org/packages/PaymentProviders.Api.Braintree) | 1.0.0 | Roman Lytvyn | .NET client for the Braintree GraphQL API |
-| 2026-12-17 14:36:08 | [Plex.GraphQL](https://www.nuget.org/packages/Plex.GraphQL) | 1.0.1 | Tom Lee | A small GraphQL query server for ASP.NET Core. A class with methods is the sche… |
-| 2026-12-17 14:36:11 | [Plex.GraphQL.Abstractions](https://www.nuget.org/packages/Plex.GraphQL.Abstractions) | 1.0.1 | Tom Lee | The attributes of Plex.GraphQL, without any dependency: mark a field as paged,… |
-| 2026-12-17 14:37:03 | [GetCookies.Umbraco](https://www.nuget.org/packages/GetCookies.Umbraco) | 1.3.0 | Getia AS | GDPR/CCPA-compliant cookie consent management for Umbraco CMS (10-16) with Goog… |
-| 2026-12-17 14:45:43 | [BlazorRamp.Notifications](https://www.nuget.org/packages/BlazorRamp.Notifications) | 1.0.0 | Paul Kent | Component and service for sending and displaying notification messages. |
-| 2026-12-17 14:45:50 | [NetProxy.Core](https://www.nuget.org/packages/NetProxy.Core) | 1.0.0 | Dsquar-gys | Core abstractions and infrastructure for NetProxy. Provides IProxyClient, IProx… |
-| 2026-12-17 14:45:51 | [NetProxy.Trojan](https://www.nuget.org/packages/NetProxy.Trojan) | 1.0.0 | Dsquar-gys | Trojan proxy support for NetProxy. |
-| 2026-12-17 14:45:52 | [NetProxy.Socks5](https://www.nuget.org/packages/NetProxy.Socks5) | 1.0.0 | Dsquar-gys | SOCKS5 proxy support for NetProxy (RFC 1928 / RFC 1929). |
-| 2026-12-17 14:49:27 | [JobOrbit.AspNetCore](https://www.nuget.org/packages/JobOrbit.AspNetCore) | 1.3.0 | JobOrbit Contributors | JobOrbit integration for ASP.NET Core 10 and 11 with automatic job discovery, c… |
-| 2026-12-17 14:50:04 | [Softly.XUnit.V3](https://www.nuget.org/packages/Softly.XUnit.V3) | 0.2.0 | o0lp | xUnit v3 adapter for Softly: per-test soft assertion logging, test output routi… |
-| 2026-12-17 14:51:41 | [SqlSugar.EntityFrameworkCore](https://www.nuget.org/packages/SqlSugar.EntityFrameworkCore) | 0.1.0 | nbaxp | 基于 SqlSugar 的 EF Core Provider：UseSqlSugar() 接管 LINQ 查询执行与 SaveChanges。 |
-| 2026-12-17 14:53:08 | [NetProxy.Socks4](https://www.nuget.org/packages/NetProxy.Socks4) | 1.0.0 | Dsquar-gys | SOCKS4/SOCKS4a proxy support for NetProxy. |
-| 2026-12-17 14:53:09 | [NetProxy.All](https://www.nuget.org/packages/NetProxy.All) | 1.0.0 | Dsquar-gys | Meta-package for NetProxy — HTTP, SOCKS5 and SOCKS4 proxy clients for .NET. |
-| 2026-12-17 14:53:09 | [NetProxy.Shadowsocks](https://www.nuget.org/packages/NetProxy.Shadowsocks) | 1.0.0 | Dsquar-gys | Shadowsocks proxy support for NetProxy. |
-| 2026-12-17 14:53:10 | [NetProxy.Http](https://www.nuget.org/packages/NetProxy.Http) | 1.0.0 | Dsquar-gys | HTTP CONNECT proxy support for NetProxy. |
-| 2026-12-17 14:54:44 | [Robbiblubber.Spellbook.Controls.Eto](https://www.nuget.org/packages/Robbiblubber.Spellbook.Controls.Eto) | 3.3.0 | Alexander Lang | The robbiblubber.org Spellbook Controls Library for Eto.Forms provides themes a… |
-| 2026-12-17 14:55:20 | [Robbiblubber.Spellbook.Controls.Eto.Gtk](https://www.nuget.org/packages/Robbiblubber.Spellbook.Controls.Eto.Gtk) | 3.3.0 | Alexander Lang | Themes the native GTK controls of Eto.Forms applications that use the robbiblub… |
-| 2026-12-17 14:55:27 | [Sharpite](https://www.nuget.org/packages/Sharpite) | 0.1.0 | Sharpite | Build native desktop apps with .NET 11, HTML, Vite or interactive Razor. Includ… |
-| 2026-12-17 14:55:29 | [Sharpite.Razor](https://www.nuget.org/packages/Sharpite.Razor) | 0.1.0 | Sharpite | Run interactive Razor components in Sharpite desktop windows. Host React, Vue a… |
-| 2026-12-17 14:55:30 | [Sharpite.Cli](https://www.nuget.org/packages/Sharpite.Cli) | 0.1.0 | Sharpite | Run a Sharpite desktop app with file watching and Vite HMR, generate TypeScript… |
-| 2026-12-17 14:55:32 | [Sharpite.Templates](https://www.nuget.org/packages/Sharpite.Templates) | 0.1.0 | Sharpite | Create a .NET 11 desktop project with C# and HTML, Vite, React, Vue, Svelte, in… |
-| 2026-12-17 14:55:43 | [Robbiblubber.Spellbook.Controls.Eto.Mac](https://www.nuget.org/packages/Robbiblubber.Spellbook.Controls.Eto.Mac) | 3.3.0 | Alexander Lang | Adapts the macOS controls of Eto.Forms applications that use the robbiblubber.o… |
-| 2026-12-17 14:56:18 | [Robbiblubber.Spellbook.Controls.Eto.Wpf](https://www.nuget.org/packages/Robbiblubber.Spellbook.Controls.Eto.Wpf) | 3.2.20 | Alexander Lang | Themes the native WPF controls of Eto.Forms applications that use the robbiblub… |
-| 2026-12-17 14:58:35 | [BackpackExchange.Net](https://www.nuget.org/packages/BackpackExchange.Net) | 1.0.0 | JKorf | A high-performance .NET client library for the Backpack REST and WebSocket APIs… |
-| 2026-12-17 15:03:05 | [Timtek.Patterns.DataAccess](https://www.nuget.org/packages/Timtek.Patterns.DataAccess) | 1.0.2 | Timtek.Patterns.DataAccess | Contains abstractions and base implementations for: IRepository<TEntity, TKey>,… |
+| 2026-12-17 15:19:58 | [Lumen.WebView](https://www.nuget.org/packages/Lumen.WebView) | 0.16.1 | TonhoStudios | Experimental Lumen WebView SDK |
+| 2026-12-17 15:45:10 | [Sharpite.Chromium.win-x64](https://www.nuget.org/packages/Sharpite.Chromium.win-x64) | 0.1.1 | Sharpite | Prebuilt Chromium browser, sandboxed helper, resources and notices for Sharpite… |
+| 2026-12-17 15:45:19 | [Sharpite.Chromium.linux-x64](https://www.nuget.org/packages/Sharpite.Chromium.linux-x64) | 0.1.1 | Sharpite | Prebuilt Chromium browser, sandboxed helper, resources and notices for Sharpite… |
+| 2026-12-17 15:47:02 | [Epahichan.LocalSigner](https://www.nuget.org/packages/Epahichan.LocalSigner) | 0.1.0 | Ninja Infosys | Verify PAdES signatures and record signing events in your own database. On .NET… |
+| 2026-12-17 15:47:07 | [Epahichan.LocalSigner.EntityFrameworkCore](https://www.nuget.org/packages/Epahichan.LocalSigner.EntityFrameworkCore) | 0.1.0 | Ninja Infosys | Compatibility package. The Entity Framework Core store now ships in Epahichan.L… |
+| 2026-12-17 15:47:13 | [Epahichan.LocalSigner.AdoNet](https://www.nuget.org/packages/Epahichan.LocalSigner.AdoNet) | 0.1.0 | Ninja Infosys | Signing records and audit for Epahichan.LocalSigner over plain ADO.NET: Postgre… |
+| 2026-12-17 15:47:14 | [JsoncMorph](https://www.nuget.org/packages/JsoncMorph) | 0.2.0 | David Sherret | A zero-dependency JSONC (JSON with comments and trailing commas) parser and com… |
+| 2026-12-17 16:02:08 | [SimpleReports.Core](https://www.nuget.org/packages/SimpleReports.Core) | 0.4.0 | SimpleReports contributors | SimpleReports engine core: report definition, formulas, data phase, layout and… |
+| 2026-12-17 16:02:09 | [SimpleReports.Data.InMemory](https://www.nuget.org/packages/SimpleReports.Data.InMemory) | 0.4.0 | SimpleReports contributors | In-memory and CSV data providers for SimpleReports: joins registered tables or… |
+| 2026-12-17 16:02:10 | [SimpleReports.Data.Sql](https://www.nuget.org/packages/SimpleReports.Data.Sql) | 0.4.0 | SimpleReports contributors | Shared SQL layer for SimpleReports data providers: join tree, SQL builder, sele… |
+| 2026-12-17 16:02:11 | [SimpleReports.Data.SqlServer](https://www.nuget.org/packages/SimpleReports.Data.SqlServer) | 0.4.0 | SimpleReports contributors | SQL Server data provider for SimpleReports (ReportConnection). |
+| 2026-12-17 16:02:13 | [GPSR.Llm](https://www.nuget.org/packages/GPSR.Llm) | 1.0.14-alpha | GPSR.Llm | Package Description |
+| 2026-12-17 16:02:13 | [SimpleReports.Engine](https://www.nuget.org/packages/SimpleReports.Engine) | 0.4.0 | SimpleReports contributors | SimpleReports host API (ReportEngine, Report): load a report, set parameters, r… |
+| 2026-12-17 16:02:14 | [SimpleReports.Pdf](https://www.nuget.org/packages/SimpleReports.Pdf) | 0.4.0 | SimpleReports contributors | PDF and PDF/A-3b output for SimpleReports (PDFsharp 6.2.4, deterministic, embed… |
+| 2026-12-17 16:02:15 | [SimpleReports.WinForms](https://www.nuget.org/packages/SimpleReports.WinForms) | 0.4.0 | SimpleReports contributors | Printing and print preview for SimpleReports: draws the Page Model with GDI tex… |
+| 2026-12-17 16:02:16 | [SimpleReports.ZugFerd](https://www.nuget.org/packages/SimpleReports.ZugFerd) | 0.4.0 | SimpleReports contributors | ZUGFeRD / Factur-X EN 16931 and XRechnung 3.0 CII XML generation for SimpleRepo… |
+| 2026-12-17 16:06:20 | [Zenze.Orm.SqlServer.MicrosoftDataSqlClient](https://www.nuget.org/packages/Zenze.Orm.SqlServer.MicrosoftDataSqlClient) | 0.10.0 | Luca Pasquini | The crudder extensions of Zenze for SQL Server that need the Microsoft.Data.Sql… |
+| 2026-12-17 16:06:24 | [Zenze.Migrations.SqlServer](https://www.nuget.org/packages/Zenze.Migrations.SqlServer) | 0.10.0 | Luca Pasquini | The migrations of Zenze on SQL Server: the history table, an application lock a… |
+| 2026-12-17 16:06:26 | [Zenze.Orm.SqlServer](https://www.nuget.org/packages/Zenze.Orm.SqlServer) | 0.10.0 | Luca Pasquini | The crudder extensions of Zenze for SQL Server: InsertIdentityAsync, which inse… |
+| 2026-12-17 16:06:26 | [Zenze.Providers.SqlServer.MicrosoftDataSqlClient](https://www.nuget.org/packages/Zenze.Providers.SqlServer.MicrosoftDataSqlClient) | 0.10.0 | Luca Pasquini | SQL Server for Zenze with the Microsoft.Data.SqlClient driver: the AddZenzeSqlS… |
+| 2026-12-17 16:06:27 | [Zenze.Providers.SqlServer](https://www.nuget.org/packages/Zenze.Providers.SqlServer) | 0.10.0 | Luca Pasquini | SQL Server support for Zenze: the SQL Server dialect with OUTPUT, MERGE and typ… |
 
 ## Data source
 

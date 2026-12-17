@@ -1,0 +1,22 @@
+created_at,package,version,authors,description
+2026-12-17T15:19:58.01Z,Lumen.WebView,0.16.1,TonhoStudios,Experimental Lumen WebView SDK
+2026-12-17T15:45:10.57Z,Sharpite.Chromium.win-x64,0.1.1,Sharpite,"Prebuilt Chromium browser, sandboxed helper, resources and notices for Sharpite desktop apps targeting win-x64."
+2026-12-17T15:45:19.13Z,Sharpite.Chromium.linux-x64,0.1.1,Sharpite,"Prebuilt Chromium browser, sandboxed helper, resources and notices for Sharpite desktop apps targeting linux-x64."
+2026-12-17T15:47:02.98Z,Epahichan.LocalSigner,0.1.0,Ninja Infosys,"Verify PAdES signatures and record signing events in your own database. On .NET 8: signing endpoints, the browser signing component and an EF Core store."
+2026-12-17T15:47:07.79Z,Epahichan.LocalSigner.EntityFrameworkCore,0.1.0,Ninja Infosys,Compatibility package. The Entity Framework Core store now ships in Epahichan.LocalSigner; its types are forwarded there.
+2026-12-17T15:47:13.05Z,Epahichan.LocalSigner.AdoNet,0.1.0,Ninja Infosys,"Signing records and audit for Epahichan.LocalSigner over plain ADO.NET: PostgreSQL, SQL Server and Oracle."
+2026-12-17T15:47:14.607Z,JsoncMorph,0.2.0,David Sherret,A zero-dependency JSONC (JSON with comments and trailing commas) parser and comment- and formatting-preserving Concrete Syntax Tree (CST) manipulation library.
+2026-12-17T16:02:08.59Z,SimpleReports.Core,0.4.0,SimpleReports contributors,"SimpleReports engine core: report definition, formulas, data phase, layout and the Page Model. No dependencies besides the BCL."
+2026-12-17T16:02:09.76Z,SimpleReports.Data.InMemory,0.4.0,SimpleReports contributors,In-memory and CSV data providers for SimpleReports: joins registered tables or a folder of CSV files as a database does.
+2026-12-17T16:02:10.897Z,SimpleReports.Data.Sql,0.4.0,SimpleReports contributors,"Shared SQL layer for SimpleReports data providers: join tree, SQL builder, selection translation."
+2026-12-17T16:02:11.953Z,SimpleReports.Data.SqlServer,0.4.0,SimpleReports contributors,SQL Server data provider for SimpleReports (ReportConnection).
+2026-12-17T16:02:13.057Z,GPSR.Llm,1.0.14-alpha,GPSR.Llm,Package Description
+2026-12-17T16:02:13.153Z,SimpleReports.Engine,0.4.0,SimpleReports contributors,"SimpleReports host API (ReportEngine, Report): load a report, set parameters, render PDF, print and preview."
+2026-12-17T16:02:14.297Z,SimpleReports.Pdf,0.4.0,SimpleReports contributors,"PDF and PDF/A-3b output for SimpleReports (PDFsharp 6.2.4, deterministic, embedded /AF files)."
+2026-12-17T16:02:15.447Z,SimpleReports.WinForms,0.4.0,SimpleReports contributors,"Printing and print preview for SimpleReports: draws the Page Model with GDI text at its exact glyph positions, using the Page Model's own font files."
+2026-12-17T16:02:16.563Z,SimpleReports.ZugFerd,0.4.0,SimpleReports contributors,"ZUGFeRD / Factur-X EN 16931 and XRechnung 3.0 CII XML generation for SimpleReports (deterministic, zero third-party dependencies)."
+2026-12-17T16:06:20.167Z,Zenze.Orm.SqlServer.MicrosoftDataSqlClient,0.10.0,Luca Pasquini,"The crudder extensions of Zenze for SQL Server that need the Microsoft.Data.SqlClient driver: BulkCopyAsync, which loads entities with SqlBulkCopy, on top of Zenze.Orm.SqlServer"
+2026-12-17T16:06:24.137Z,Zenze.Migrations.SqlServer,0.10.0,Luca Pasquini,"The migrations of Zenze on SQL Server: the history table, an application lock and the scripts divided on GO"
+2026-12-17T16:06:26.12Z,Zenze.Orm.SqlServer,0.10.0,Luca Pasquini,"The crudder extensions of Zenze for SQL Server: InsertIdentityAsync, which inserts an entity with the identity key set on it"
+2026-12-17T16:06:26.93Z,Zenze.Providers.SqlServer.MicrosoftDataSqlClient,0.10.0,Luca Pasquini,"SQL Server for Zenze with the Microsoft.Data.SqlClient driver: the AddZenzeSqlServer extension, which registers the data source and the session, on top of Zenze.Providers.SqlServer"
+2026-12-17T16:06:27.67Z,Zenze.Providers.SqlServer,0.10.0,Luca Pasquini,"SQL Server support for Zenze: the SQL Server dialect with OUTPUT, MERGE and typed parameters, table hints and STRING_AGG, on any ADO.NET driver"
