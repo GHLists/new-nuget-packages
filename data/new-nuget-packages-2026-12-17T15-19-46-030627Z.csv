@@ -1,0 +1,26 @@
+created_at,package,version,authors,description
+2026-12-17T14:35:54.35Z,PaymentProviders.Api.Braintree,1.0.0,Roman Lytvyn,.NET client for the Braintree GraphQL API
+2026-12-17T14:36:08.85Z,Plex.GraphQL,1.0.1,Tom Lee,"A small GraphQL query server for ASP.NET Core. A class with methods is the schema; list fields are paged, filtered, sorted and projected straight onto an IQueryable, so the database reads only what the request asks for. Queries, variables, fragments, introspection and ASP.NET Core authorization pol…"
+2026-12-17T14:36:11.537Z,Plex.GraphQL.Abstractions,1.0.1,Tom Lee,"The attributes of Plex.GraphQL, without any dependency: mark a field as paged, filtered, sorted or projected from a contract or DTO library that must not reference ASP.NET Core."
+2026-12-17T14:37:03.837Z,GetCookies.Umbraco,1.3.0,Getia AS,"GDPR/CCPA-compliant cookie consent management for Umbraco CMS (10-16) with Google Consent Mode v2, Microsoft UET Consent Mode, automatic tracker blocking and backoffice settings."
+2026-12-17T14:45:43.453Z,BlazorRamp.Notifications,1.0.0,Paul Kent,Component and service for sending and displaying notification messages.
+2026-12-17T14:45:50.887Z,NetProxy.Core,1.0.0,Dsquar-gys,"Core abstractions and infrastructure for NetProxy. Provides IProxyClient, IProxyConnector, factory, and DI infrastructure."
+2026-12-17T14:45:51.56Z,NetProxy.Trojan,1.0.0,Dsquar-gys,Trojan proxy support for NetProxy.
+2026-12-17T14:45:52.84Z,NetProxy.Socks5,1.0.0,Dsquar-gys,SOCKS5 proxy support for NetProxy (RFC 1928 / RFC 1929).
+2026-12-17T14:49:27.753Z,JobOrbit.AspNetCore,1.3.0,JobOrbit Contributors,"JobOrbit integration for ASP.NET Core 10 and 11 with automatic job discovery, configuration, MySQL storage and an embedded dashboard."
+2026-12-17T14:50:04.647Z,Softly.XUnit.V3,0.2.0,o0lp,"xUnit v3 adapter for Softly: per-test soft assertion logging, test output routing, and a single failure at test disposal."
+2026-12-17T14:51:41.603Z,SqlSugar.EntityFrameworkCore,0.1.0,nbaxp,基于 SqlSugar 的 EF Core Provider：UseSqlSugar() 接管 LINQ 查询执行与 SaveChanges。
+2026-12-17T14:53:08.377Z,NetProxy.Socks4,1.0.0,Dsquar-gys,SOCKS4/SOCKS4a proxy support for NetProxy.
+2026-12-17T14:53:09.02Z,NetProxy.All,1.0.0,Dsquar-gys,"Meta-package for NetProxy — HTTP, SOCKS5 and SOCKS4 proxy clients for .NET."
+2026-12-17T14:53:09.603Z,NetProxy.Shadowsocks,1.0.0,Dsquar-gys,Shadowsocks proxy support for NetProxy.
+2026-12-17T14:53:10.313Z,NetProxy.Http,1.0.0,Dsquar-gys,HTTP CONNECT proxy support for NetProxy.
+2026-12-17T14:54:44.48Z,Robbiblubber.Spellbook.Controls.Eto,3.3.0,Alexander Lang,The robbiblubber.org Spellbook Controls Library for Eto.Forms provides themes and themed controls for cross-platform user interface implementations.
+2026-12-17T14:55:20.247Z,Robbiblubber.Spellbook.Controls.Eto.Gtk,3.3.0,Alexander Lang,Themes the native GTK controls of Eto.Forms applications that use the robbiblubber.org Spellbook Controls Library for Eto.Forms.
+2026-12-17T14:55:27.3Z,Sharpite,0.1.0,Sharpite,"Build native desktop apps with .NET 11, HTML, Vite or interactive Razor. Includes generated JavaScript and TypeScript bindings, window management and permission-scoped desktop APIs."
+2026-12-17T14:55:29.083Z,Sharpite.Razor,0.1.0,Sharpite,"Run interactive Razor components in Sharpite desktop windows. Host React, Vue and Svelte in Razor or mount Razor components from JavaScript."
+2026-12-17T14:55:30.893Z,Sharpite.Cli,0.1.0,Sharpite,"Run a Sharpite desktop app with file watching and Vite HMR, generate TypeScript bindings and diagnose project prerequisites."
+2026-12-17T14:55:32.677Z,Sharpite.Templates,0.1.0,Sharpite,"Create a .NET 11 desktop project with C# and HTML, Vite, React, Vue, Svelte, interactive Razor or Razor Interop."
+2026-12-17T14:55:43.507Z,Robbiblubber.Spellbook.Controls.Eto.Mac,3.3.0,Alexander Lang,Adapts the macOS controls of Eto.Forms applications that use the robbiblubber.org Spellbook Controls Library for Eto.Forms.
+2026-12-17T14:56:18.297Z,Robbiblubber.Spellbook.Controls.Eto.Wpf,3.2.20,Alexander Lang,Themes the native WPF controls of Eto.Forms applications that use the robbiblubber.org Spellbook Controls Library for Eto.Forms.
+2026-12-17T14:58:35.39Z,BackpackExchange.Net,1.0.0,JKorf,"A high-performance .NET client library for the Backpack REST and WebSocket APIs, providing strongly typed models, automatic WebSocket reconnection, client-side rate limiting, local order book support, and seamless integration with other CryptoExchange.Net based clients."
+2026-12-17T15:03:05.51Z,Timtek.Patterns.DataAccess,1.0.2,Timtek.Patterns.DataAccess,"Contains abstractions and base implementations for: IRepository<TEntity, TKey>, IUnitOfWork IQuerySpecification<TEntity>"

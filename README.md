@@ -12,36 +12,39 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 14:19 UTC
+## Latest list — 2026-12-17 15:19 UTC
 
-New packages created between 2026-12-17 13:18 UTC and 2026-12-17 14:19 UTC.
+New packages created between 2026-12-17 14:19 UTC and 2026-12-17 15:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-17T14-19-03-047779Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-17T15-19-46-030627Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-17 13:20:14 | [JoeyAlias.GameTools](https://www.nuget.org/packages/JoeyAlias.GameTools) | 1.0.0 | JoeyAlias | Game utilities for instructional use. |
-| 2026-12-17 13:20:31 | [KmipKit](https://www.nuget.org/packages/KmipKit) | 1.0.0 | The KMIPKit contributors | KMIP 2.0, 2.1 and 3.0 client library for .NET, over the KMIPKit C ABI. |
-| 2026-12-17 13:20:34 | [KmipKit.Agility](https://www.nuget.org/packages/KmipKit.Agility) | 1.0.0 | The KMIPKit contributors | Crypto-agility for KmipKit: policies kept outside the program, applied to every… |
-| 2026-12-17 13:21:27 | [DistributedVault.Providers.LocalFileSystem](https://www.nuget.org/packages/DistributedVault.Providers.LocalFileSystem) | 0.4.0 | LyuVV | Local file system storage provider for DistributedVault. |
-| 2026-12-17 13:21:28 | [DistributedVault.Providers.InMemory](https://www.nuget.org/packages/DistributedVault.Providers.InMemory) | 0.4.0 | LyuVV | In-memory storage provider for DistributedVault, with fault injection for tests. |
-| 2026-12-17 13:21:29 | [DistributedVault.Providers.GoogleDrive](https://www.nuget.org/packages/DistributedVault.Providers.GoogleDrive) | 0.4.0 | LyuVV | Google Drive storage provider for DistributedVault. |
-| 2026-12-17 13:21:29 | [DistributedVault.Core](https://www.nuget.org/packages/DistributedVault.Core) | 0.4.0 | LyuVV | Core abstractions and models for DistributedVault. |
-| 2026-12-17 13:21:30 | [DistributedVault.Engine](https://www.nuget.org/packages/DistributedVault.Engine) | 0.4.0 | LyuVV | Replication engine for DistributedVault: sync, reads, writes and self-repair. |
-| 2026-12-17 13:21:31 | [DistributedVault.Providers.GitHub](https://www.nuget.org/packages/DistributedVault.Providers.GitHub) | 0.4.0 | LyuVV | GitHub repository storage provider for DistributedVault. |
-| 2026-12-17 13:21:31 | [DistributedVault](https://www.nuget.org/packages/DistributedVault) | 0.4.0 | LyuVV | Meta-package for DistributedVault: engine, encryption and all production provid… |
-| 2026-12-17 13:21:32 | [DistributedVault.Encryption](https://www.nuget.org/packages/DistributedVault.Encryption) | 0.4.0 | LyuVV | Envelope encryption provider for DistributedVault containers. |
-| 2026-12-17 13:21:33 | [DistributedVault.Providers.Yandex](https://www.nuget.org/packages/DistributedVault.Providers.Yandex) | 0.4.0 | LyuVV | Yandex.Disk storage provider for DistributedVault. |
-| 2026-12-17 13:23:29 | [SimpleUnit](https://www.nuget.org/packages/SimpleUnit) | 1.0.0 | Rene Wiersma | A minimal .NET 10 library providing a common Unit struct for use across multipl… |
-| 2026-12-17 13:29:36 | [Flap.CSharp](https://www.nuget.org/packages/Flap.CSharp) | 0.0.1-beta1 | Devon Burriss | Fluent C# API over Flap, a clap-inspired command line parser. |
-| 2026-12-17 13:36:24 | [SuperNova.GameTools](https://www.nuget.org/packages/SuperNova.GameTools) | 1.0.0 | SuperNova | Game utilities for instructional use. |
-| 2026-12-17 13:42:48 | [GWallet.Backend](https://www.nuget.org/packages/GWallet.Backend) | 0.80.448 | NBlockchain | The .NET Standard backend library for the geewallet cryptocurrency wallet. |
-| 2026-12-17 13:42:49 | [gwallet](https://www.nuget.org/packages/gwallet) | 0.80.448 | NBlockchain | A minimalistic cryptocurrency brainwallet. |
-| 2026-12-17 13:49:43 | [SoftwareMadeSimple.SimpleUnit](https://www.nuget.org/packages/SoftwareMadeSimple.SimpleUnit) | 1.0.0 | Rene Wiersma | A minimal .NET 10 library providing a common Unit struct for use across multipl… |
-| 2026-12-17 13:52:03 | [VaultRef](https://www.nuget.org/packages/VaultRef) | 1.0.0 | Luciano Azevedo | Resolve HashiCorp Vault / OpenBao secret references directly inside appsettings… |
-| 2026-12-17 13:54:26 | [BridgingIT.DevKit.Common.Secrets](https://www.nuget.org/packages/BridgingIT.DevKit.Common.Secrets) | 10.0.138 | BridgingIT GmbH | bITdevKit: Empowering developers with modular components for modern application… |
-| 2026-12-17 13:54:54 | [BridgingIT.DevKit.Infrastructure.Azure](https://www.nuget.org/packages/BridgingIT.DevKit.Infrastructure.Azure) | 10.0.138 | BridgingIT GmbH | bITdevKit: Empowering developers with modular components for modern application… |
-| 2026-12-17 13:59:29 | [Wonkka](https://www.nuget.org/packages/Wonkka) | 1.1.0 | Wonkka | The official .NET SDK for the Wonkka API. |
+| 2026-12-17 14:35:54 | [PaymentProviders.Api.Braintree](https://www.nuget.org/packages/PaymentProviders.Api.Braintree) | 1.0.0 | Roman Lytvyn | .NET client for the Braintree GraphQL API |
+| 2026-12-17 14:36:08 | [Plex.GraphQL](https://www.nuget.org/packages/Plex.GraphQL) | 1.0.1 | Tom Lee | A small GraphQL query server for ASP.NET Core. A class with methods is the sche… |
+| 2026-12-17 14:36:11 | [Plex.GraphQL.Abstractions](https://www.nuget.org/packages/Plex.GraphQL.Abstractions) | 1.0.1 | Tom Lee | The attributes of Plex.GraphQL, without any dependency: mark a field as paged,… |
+| 2026-12-17 14:37:03 | [GetCookies.Umbraco](https://www.nuget.org/packages/GetCookies.Umbraco) | 1.3.0 | Getia AS | GDPR/CCPA-compliant cookie consent management for Umbraco CMS (10-16) with Goog… |
+| 2026-12-17 14:45:43 | [BlazorRamp.Notifications](https://www.nuget.org/packages/BlazorRamp.Notifications) | 1.0.0 | Paul Kent | Component and service for sending and displaying notification messages. |
+| 2026-12-17 14:45:50 | [NetProxy.Core](https://www.nuget.org/packages/NetProxy.Core) | 1.0.0 | Dsquar-gys | Core abstractions and infrastructure for NetProxy. Provides IProxyClient, IProx… |
+| 2026-12-17 14:45:51 | [NetProxy.Trojan](https://www.nuget.org/packages/NetProxy.Trojan) | 1.0.0 | Dsquar-gys | Trojan proxy support for NetProxy. |
+| 2026-12-17 14:45:52 | [NetProxy.Socks5](https://www.nuget.org/packages/NetProxy.Socks5) | 1.0.0 | Dsquar-gys | SOCKS5 proxy support for NetProxy (RFC 1928 / RFC 1929). |
+| 2026-12-17 14:49:27 | [JobOrbit.AspNetCore](https://www.nuget.org/packages/JobOrbit.AspNetCore) | 1.3.0 | JobOrbit Contributors | JobOrbit integration for ASP.NET Core 10 and 11 with automatic job discovery, c… |
+| 2026-12-17 14:50:04 | [Softly.XUnit.V3](https://www.nuget.org/packages/Softly.XUnit.V3) | 0.2.0 | o0lp | xUnit v3 adapter for Softly: per-test soft assertion logging, test output routi… |
+| 2026-12-17 14:51:41 | [SqlSugar.EntityFrameworkCore](https://www.nuget.org/packages/SqlSugar.EntityFrameworkCore) | 0.1.0 | nbaxp | 基于 SqlSugar 的 EF Core Provider：UseSqlSugar() 接管 LINQ 查询执行与 SaveChanges。 |
+| 2026-12-17 14:53:08 | [NetProxy.Socks4](https://www.nuget.org/packages/NetProxy.Socks4) | 1.0.0 | Dsquar-gys | SOCKS4/SOCKS4a proxy support for NetProxy. |
+| 2026-12-17 14:53:09 | [NetProxy.All](https://www.nuget.org/packages/NetProxy.All) | 1.0.0 | Dsquar-gys | Meta-package for NetProxy — HTTP, SOCKS5 and SOCKS4 proxy clients for .NET. |
+| 2026-12-17 14:53:09 | [NetProxy.Shadowsocks](https://www.nuget.org/packages/NetProxy.Shadowsocks) | 1.0.0 | Dsquar-gys | Shadowsocks proxy support for NetProxy. |
+| 2026-12-17 14:53:10 | [NetProxy.Http](https://www.nuget.org/packages/NetProxy.Http) | 1.0.0 | Dsquar-gys | HTTP CONNECT proxy support for NetProxy. |
+| 2026-12-17 14:54:44 | [Robbiblubber.Spellbook.Controls.Eto](https://www.nuget.org/packages/Robbiblubber.Spellbook.Controls.Eto) | 3.3.0 | Alexander Lang | The robbiblubber.org Spellbook Controls Library for Eto.Forms provides themes a… |
+| 2026-12-17 14:55:20 | [Robbiblubber.Spellbook.Controls.Eto.Gtk](https://www.nuget.org/packages/Robbiblubber.Spellbook.Controls.Eto.Gtk) | 3.3.0 | Alexander Lang | Themes the native GTK controls of Eto.Forms applications that use the robbiblub… |
+| 2026-12-17 14:55:27 | [Sharpite](https://www.nuget.org/packages/Sharpite) | 0.1.0 | Sharpite | Build native desktop apps with .NET 11, HTML, Vite or interactive Razor. Includ… |
+| 2026-12-17 14:55:29 | [Sharpite.Razor](https://www.nuget.org/packages/Sharpite.Razor) | 0.1.0 | Sharpite | Run interactive Razor components in Sharpite desktop windows. Host React, Vue a… |
+| 2026-12-17 14:55:30 | [Sharpite.Cli](https://www.nuget.org/packages/Sharpite.Cli) | 0.1.0 | Sharpite | Run a Sharpite desktop app with file watching and Vite HMR, generate TypeScript… |
+| 2026-12-17 14:55:32 | [Sharpite.Templates](https://www.nuget.org/packages/Sharpite.Templates) | 0.1.0 | Sharpite | Create a .NET 11 desktop project with C# and HTML, Vite, React, Vue, Svelte, in… |
+| 2026-12-17 14:55:43 | [Robbiblubber.Spellbook.Controls.Eto.Mac](https://www.nuget.org/packages/Robbiblubber.Spellbook.Controls.Eto.Mac) | 3.3.0 | Alexander Lang | Adapts the macOS controls of Eto.Forms applications that use the robbiblubber.o… |
+| 2026-12-17 14:56:18 | [Robbiblubber.Spellbook.Controls.Eto.Wpf](https://www.nuget.org/packages/Robbiblubber.Spellbook.Controls.Eto.Wpf) | 3.2.20 | Alexander Lang | Themes the native WPF controls of Eto.Forms applications that use the robbiblub… |
+| 2026-12-17 14:58:35 | [BackpackExchange.Net](https://www.nuget.org/packages/BackpackExchange.Net) | 1.0.0 | JKorf | A high-performance .NET client library for the Backpack REST and WebSocket APIs… |
+| 2026-12-17 15:03:05 | [Timtek.Patterns.DataAccess](https://www.nuget.org/packages/Timtek.Patterns.DataAccess) | 1.0.2 | Timtek.Patterns.DataAccess | Contains abstractions and base implementations for: IRepository<TEntity, TKey>,… |
 
 ## Data source
 
