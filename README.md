@@ -12,29 +12,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 07:22 UTC
+## Latest list — 2026-12-17 08:19 UTC
 
-New packages created between 2026-12-17 06:19 UTC and 2026-12-17 07:22 UTC.
+New packages created between 2026-12-17 07:22 UTC and 2026-12-17 08:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-17T07-22-52-577998Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-17T08-19-57-993118Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-17 06:37:08 | [CSharp_Script](https://www.nuget.org/packages/CSharp_Script) | 1.0.0 | IT4 (@it4a) | A clean, concise, scripting-style C# utility framework. |
-| 2026-12-17 06:38:46 | [CSharp_Script.Raylib](https://www.nuget.org/packages/CSharp_Script.Raylib) | 1.0.0 | IT4 (@it4a) | Clean, concise, scripting-style C# wrapper for Raylib-cs with minimal overhead. |
-| 2026-12-17 06:50:54 | [TCIS.Logging.Enrollment](https://www.nuget.org/packages/TCIS.Logging.Enrollment) | 1.6.5 | TCIS Core Community and Contr… | Backend-only signed authorization tickets for TCIS device enrollment. |
-| 2026-12-17 06:52:30 | [Milvasoft.Templates.Fulow](https://www.nuget.org/packages/Milvasoft.Templates.Fulow) | 11.5.0 | Milvasoft Corporation | Project templates for Fulow Workers |
-| 2026-12-17 06:52:38 | [Milvasoft.Fulow.Sdk.Worker.Quartz](https://www.nuget.org/packages/Milvasoft.Fulow.Sdk.Worker.Quartz) | 11.11.0 | Milvasoft Corporation | Quartz.NET integration for Fulow Worker SDK. |
-| 2026-12-17 06:52:38 | [Milvasoft.Fulow.Sdk](https://www.nuget.org/packages/Milvasoft.Fulow.Sdk) | 11.11.0 | Milvasoft Corporation | Core SDK for Fulow Scheduler - Domain models and shared types. |
-| 2026-12-17 06:52:41 | [Milvasoft.Fulow.Sdk.Worker](https://www.nuget.org/packages/Milvasoft.Fulow.Sdk.Worker) | 11.11.0 | Milvasoft Corporation | Worker SDK for Fulow Scheduler. |
-| 2026-12-17 06:53:01 | [Milvasoft.Fulow.Sdk.Worker.Hangfire](https://www.nuget.org/packages/Milvasoft.Fulow.Sdk.Worker.Hangfire) | 11.11.0 | Milvasoft Corporation | Hangfire integration for Fulow Worker SDK. |
-| 2026-12-17 06:54:42 | [CiplNew.BugTracking](https://www.nuget.org/packages/CiplNew.BugTracking) | 1.0.0 | ajithkumar.a | Report ASP.NET Core exceptions to the AppRadar ingest API. |
-| 2026-12-17 06:55:45 | [Latiprimere.Documents.Designer](https://www.nuget.org/packages/Latiprimere.Documents.Designer) | 11.0.15-preview | Latiprimere contributors | A visual designer for Latiprimere's documents and templates, as an Avalonia con… |
-| 2026-12-17 06:58:14 | [BBDownNext](https://www.nuget.org/packages/BBDownNext) | 2.3.3 | BBDown | BBDown 是一个免费且便捷高效的哔哩哔哩下载/解析软件 |
-| 2026-12-17 06:58:15 | [BBDownNext.Core](https://www.nuget.org/packages/BBDownNext.Core) | 2.3.3 | KaiHuaDou | 哔哩哔哩下载核心：解析、下载、混流、直播录制、登录、字幕与弹幕，可嵌入其他 .NET 项目 |
-| 2026-12-17 07:00:15 | [EarthRestored.MCEPatcher.Core](https://www.nuget.org/packages/EarthRestored.MCEPatcher.Core) | 1.8.0 | BitcoderCZ | Core APK and IPA patching library for Minecraft Earth. |
-| 2026-12-17 07:00:17 | [EarthRestored.MCEPatcher.Blazor](https://www.nuget.org/packages/EarthRestored.MCEPatcher.Blazor) | 1.8.0 | BitcoderCZ | Headless client-side Blazor WebAssembly APK and IPA patcher for Minecraft Earth… |
-| 2026-12-17 07:05:30 | [Resto.Front.Api.V10Preview4](https://www.nuget.org/packages/Resto.Front.Api.V10Preview4) | 9.8.2063-alpha | iiko | This library allows you to develop plugins to extend functionality and change b… |
+| 2026-12-17 07:28:12 | [AntDesignWpf](https://www.nuget.org/packages/AntDesignWpf) | 1.0.1 | limin | WPF 版 Ant Design 组件库：114 个可运行控件，覆盖通用、布局、导航、数据录入、数据展示、反馈、其他、图表、仪表九大类，全部自绘渲染，无第三方… |
+| 2026-12-17 07:36:44 | [Lukdrasil.Outcome](https://www.nuget.org/packages/Lukdrasil.Outcome) | 0.0.1 | Lukáš Drábek | Result and Error types for .NET 11 as C# unions. Return a value or an error; a… |
+| 2026-12-17 07:53:04 | [SymFSM](https://www.nuget.org/packages/SymFSM) | 1.0.0 | Arkhipov Vladimir | Ultra-fast .NET library for analyzing finite automata and transition graphs: bi… |
+| 2026-12-17 08:03:53 | [Fos.TOPdesk](https://www.nuget.org/packages/Fos.TOPdesk) | 0.1.0 | Birk Føste | PowerShell cmdlets and a .NET client to work with your TOPdesk's data - inciden… |
+| 2026-12-17 08:07:50 | [Tedd.Commodore.Audio.NAudio](https://www.nuget.org/packages/Tedd.Commodore.Audio.NAudio) | 0.1.82 | Tedd Hansen | NAudio audio output sinks (WASAPI and WaveOutEvent) implementing IAudioSink for… |
+| 2026-12-17 08:07:51 | [Tedd.Commodore.Video.Sdl](https://www.nuget.org/packages/Tedd.Commodore.Video.Sdl) | 0.1.82 | Tedd Hansen | Cross-platform SDL2 (Silk.NET.SDL) streaming texture video sink (IVideoSink) fo… |
+| 2026-12-17 08:07:53 | [Tedd.Commodore.Video.Avalonia](https://www.nuget.org/packages/Tedd.Commodore.Video.Avalonia) | 0.1.82 | Tedd Hansen | Avalonia UI video sink (WriteableBitmap) and ready-to-use CommodoreView control… |
+| 2026-12-17 08:07:54 | [Tedd.Commodore.C128Compiler.Cli](https://www.nuget.org/packages/Tedd.Commodore.C128Compiler.Cli) | 0.1.82 | Tedd Hansen | Command-line Commodore 128 and Commodore 64 (MOS 8502/6510) C#/Java/C-like opti… |
 
 ## Data source
 
