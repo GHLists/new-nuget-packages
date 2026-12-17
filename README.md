@@ -12,35 +12,26 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 03:19 UTC
+## Latest list — 2026-12-17 04:21 UTC
 
-New packages created between 2026-12-17 02:19 UTC and 2026-12-17 03:19 UTC.
+New packages created between 2026-12-17 03:19 UTC and 2026-12-17 04:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-17T03-19-57-055901Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-17T04-21-16-593675Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-17 02:25:09 | [Universal.GenerativeAI.Decisions](https://www.nuget.org/packages/Universal.GenerativeAI.Decisions) | 1.0.0 | Andrew Ong | Portable schema-defined decision tasks, probability distributions, and intercha… |
-| 2026-12-17 02:25:20 | [Universal.GenerativeAI.Decisions.Cloudflare](https://www.nuget.org/packages/Universal.GenerativeAI.Decisions.Cloudflare) | 1.0.0 | Andrew Ong | Cloudflare Workers AI decision models through the portable Universal.Generative… |
-| 2026-12-17 02:25:31 | [Universal.GenerativeAI.Decisions.Google.Gemini](https://www.nuget.org/packages/Universal.GenerativeAI.Decisions.Google.Gemini) | 1.0.0 | Andrew Ong | Google Gemini decision models through the portable Universal.GenerativeAI.Decis… |
-| 2026-12-17 02:25:41 | [Universal.GenerativeAI.Decisions.Inference](https://www.nuget.org/packages/Universal.GenerativeAI.Decisions.Inference) | 1.0.0 | Andrew Ong | Local native inference through the portable Universal.GenerativeAI.Decisions co… |
-| 2026-12-17 02:25:53 | [Universal.GenerativeAI.Decisions.Microsoft.Foundry](https://www.nuget.org/packages/Universal.GenerativeAI.Decisions.Microsoft.Foundry) | 1.0.0 | Andrew Ong | Microsoft Foundry decision models through the portable Universal.GenerativeAI.D… |
-| 2026-12-17 02:26:03 | [Universal.GenerativeAI.Decisions.OpenAI](https://www.nuget.org/packages/Universal.GenerativeAI.Decisions.OpenAI) | 1.0.0 | Andrew Ong | OpenAI Decisions through the portable Universal.GenerativeAI.Decisions contract. |
-| 2026-12-17 02:44:34 | [Immutive.ValueCollections](https://www.nuget.org/packages/Immutive.ValueCollections) | 1.0.1 | Immutive | Immutable collections with explicit structural value equality. |
-| 2026-12-17 02:51:45 | [Patterns.Databases.Generators.Entities](https://www.nuget.org/packages/Patterns.Databases.Generators.Entities) | 0.1.2542.5145 | Matthew Hancock | What an [Entity] means to the Patterns source generators, so every generator th… |
-| 2026-12-17 02:51:53 | [Patterns.Repositories.Abstractions](https://www.nuget.org/packages/Patterns.Repositories.Abstractions) | 0.1.2542.5148 | Matthew Hancock | The repository contracts: IReadRepository and IWriteRepository, write results a… |
-| 2026-12-17 02:52:05 | [Patterns.Databases.Abstractions](https://www.nuget.org/packages/Patterns.Databases.Abstractions) | 0.1.2542.5153 | Matthew Hancock | The store-neutral database contracts every Patterns provider implements and eve… |
-| 2026-12-17 02:53:06 | [Patterns.Databases.Sql](https://www.nuget.org/packages/Patterns.Databases.Sql) | 0.1.2542.5179 | Matthew Hancock | The dialect-neutral relational provider for Patterns: entity stores over System… |
-| 2026-12-17 02:53:24 | [Patterns.Repositories](https://www.nuget.org/packages/Patterns.Repositories) | 0.1.2542.5191 | Matthew Hancock | The store-independent repository: it reads, applies an input, runs handlers, wo… |
-| 2026-12-17 02:54:01 | [Patterns.Databases.Generators](https://www.nuget.org/packages/Patterns.Databases.Generators) | 0.1.2542.5210 | Matthew Hancock | The entity-level Patterns source generator: for each [Entity] record its field… |
-| 2026-12-17 02:55:18 | [Patterns.Databases.Postgres](https://www.nuget.org/packages/Patterns.Databases.Postgres) | 0.1.2542.5250 | Matthew Hancock | The PostgreSQL provider for Patterns, over Npgsql. |
-| 2026-12-17 02:55:22 | [Patterns.Databases.Cosmos](https://www.nuget.org/packages/Patterns.Databases.Cosmos) | 0.1.2542.5250 | Matthew Hancock | The Azure Cosmos DB provider for Patterns. |
-| 2026-12-17 02:55:23 | [Patterns.Databases.InMemory](https://www.nuget.org/packages/Patterns.Databases.InMemory) | 0.1.2542.5253 | Matthew Hancock | An in-memory Patterns database: the reference implementation of the provider co… |
-| 2026-12-17 02:55:52 | [Patterns.Repositories.Generators](https://www.nuget.org/packages/Patterns.Repositories.Generators) | 0.1.2542.5266 | Matthew Hancock | The repository-level Patterns source generator and analyzer: for each [Reposito… |
-| 2026-12-17 02:56:24 | [AutomationCore.FormulaRule](https://www.nuget.org/packages/AutomationCore.FormulaRule) | 1.0.0 | dbs | Minimal formula rule parser: input x, output y (double) |
-| 2026-12-17 03:04:18 | [Universal.TypeSafe.Client](https://www.nuget.org/packages/Universal.TypeSafe.Client) | 1.0.0 | Andrew Ong | Typed client for TypeSafe's System One inference and model discovery APIs. |
-| 2026-12-17 03:10:39 | [AwAUI.Generators](https://www.nuget.org/packages/AwAUI.Generators) | 0.2.22 | AwAUI | Roslyn source generators and analyzers for AwAUI C# components (PropsEqual/Adop… |
-| 2026-12-17 03:12:29 | [BagusErp.Testing](https://www.nuget.org/packages/BagusErp.Testing) | 0.3.0 | Gravicode Studios | Runs Bagus ERP in a test with a throwaway SQLite database, to test plugins with… |
+| 2026-12-17 03:21:45 | [Xcalibur.Weather.Analysis](https://www.nuget.org/packages/Xcalibur.Weather.Analysis) | 1.0.0 | Joshua Arzt | A .NET weather analysis library that determines reliable current conditions fro… |
+| 2026-12-17 03:22:27 | [Patterns.Common.Types](https://www.nuget.org/packages/Patterns.Common.Types) | 1.0.2542.5125 | Matthew Hancock | Small types shared by every Patterns package, with no dependencies: OptionValue… |
+| 2026-12-17 03:22:38 | [Patterns.Common.Generators](https://www.nuget.org/packages/Patterns.Common.Generators) | 0.1.2542.5122 | Matthew Hancock | What any Patterns source generator needs and no generator owns: an indented cod… |
+| 2026-12-17 03:25:25 | [RoFMLogger](https://www.nuget.org/packages/RoFMLogger) | 1.0.0 | alarmclock-kisser | High-performance, thread-safe rolling file memory logger for .NET applications… |
+| 2026-12-17 03:51:51 | [Hoie.Database.Client](https://www.nuget.org/packages/Hoie.Database.Client) | 0.1.8 | hoiekim | The C# client for the database server |
+| 2026-12-17 03:51:53 | [Hoie.Database](https://www.nuget.org/packages/Hoie.Database) | 0.1.8 | hoiekim | The database held in the application's own process, through the C# client |
+| 2026-12-17 03:53:18 | [Patterns.Messaging.Sms](https://www.nuget.org/packages/Patterns.Messaging.Sms) | 0.1.2542.6989 | Matthew Hancock | The explicit, unopinionated SMS sender seam: ISmsSender (one message to one E.1… |
+| 2026-12-17 03:54:22 | [Patterns.Messaging.Sms.Twilio](https://www.nuget.org/packages/Patterns.Messaging.Sms.Twilio) | 0.1.2542.7023 | Matthew Hancock | The Twilio adapter for Patterns.Messaging.Sms: ISmsProvider "Twilio" over the T… |
+| 2026-12-17 03:54:27 | [Patterns.Messaging.Sms.Telnyx](https://www.nuget.org/packages/Patterns.Messaging.Sms.Telnyx) | 0.1.2542.7022 | Matthew Hancock | The Telnyx adapter for Patterns.Messaging.Sms: ISmsProvider "Telnyx" over the T… |
+| 2026-12-17 03:56:33 | [TlsClient](https://www.nuget.org/packages/TlsClient) | 1.0.0 | TlsClient contributors | Pure C# HTTPS client with browser-like TLS and HTTP/2 fingerprints (Firefox / C… |
+| 2026-12-17 04:01:42 | [JackdawEngine.FosterAudio](https://www.nuget.org/packages/JackdawEngine.FosterAudio) | 0.2.0 | Lyfeless | An extension for loading and playing sounds in Jackdaw games using the Foster.A… |
+| 2026-12-17 04:16:03 | [Nox.Addit](https://www.nuget.org/packages/Nox.Addit) | 1.0.0 | Nox | NoxAddit: custom-drawn WinForms UI controls that follow the NoxGrid color schem… |
 
 ## Data source
 
