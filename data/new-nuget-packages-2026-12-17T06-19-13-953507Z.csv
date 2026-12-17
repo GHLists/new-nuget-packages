@@ -1,0 +1,9 @@
+created_at,package,version,authors,description
+2026-12-17T05:33:16.52Z,PulseTrade.BuildInfo,0.1.1,PulseTrade.BuildInfo,Package Description
+2026-12-17T05:37:19.837Z,IPC.Plc.Runtime,1.0.0,IPC,"PLC communication contracts, built-in drivers, polling and recovery engine."
+2026-12-17T05:50:28.68Z,IPC.Plc.Drivers,1.0.0,IPC,"PLC, industrial network, equipment and telemetry drivers for IPC.Plc.Core."
+2026-12-17T05:53:44.853Z,AlihAksaraJawa.Nama,1.0.0,Alih Aksara Jawa,"Ubah nama Latin menjadi Aksara Jawa menurut bunyinya, dengan opsi murda dan swara, pemenggalan suku kata, dan catatan ejaan yang perlu diperiksa. Pustaka C# tanpa dependensi, jalan offline, memakai Unicode blok Javanese (U+A980–U+A9DF)."
+2026-12-17T05:55:49.037Z,Valgridhq.Valgrid,0.1.0,Valgrid,"A Pulumi package for managing Valgrid internal DNS: namespaces, zones, records, agents, teams, users and API tokens."
+2026-12-17T05:59:46.497Z,IPC.Plc.Core,1.0.0,IPC,IPC.Plc.Core 工业设备自动采集 SDK，支持 .NET 8 和 .NET 10。
+2026-12-17T06:05:11.337Z,LightWord,1.0.0,Ily Yin,零依赖的轻量 Word (.docx) 读写库，纯 BCL 实现 OOXML 打包与解析，无需安装 Microsoft Office。
+2026-12-17T06:06:46.73Z,WFValidators,1.8.0,Kalidash Palaniappan,"WinForms validation controls modeled after ASP.NET validators (RequiredFieldValidator, CompareValidator, RangeValidator, RegularExpressionValidator, CustomValidator) with ErrorProvider support, BackColor preservation, and ValidationGroup support."
