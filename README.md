@@ -12,16 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 01:19 UTC
+## Latest list — 2026-12-17 02:19 UTC
 
-New packages created between 2026-12-17 00:22 UTC and 2026-12-17 01:19 UTC.
+New packages created between 2026-12-17 01:19 UTC and 2026-12-17 02:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-17T01-19-18-86826Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-17T02-19-10-050548Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-17 00:24:53 | [Quilt4Net.Toolkit.Live](https://www.nuget.org/packages/Quilt4Net.Toolkit.Live) | 1.0.34 | Thargelion AB | Live feature toggles and remote configuration for ASP.NET Core hosts: Quilt4Net… |
-| 2026-12-17 00:28:53 | [Patina.Testing](https://www.nuget.org/packages/Patina.Testing) | 3.0.0 | Tom Laird-McConnell | Test helpers for Patina: AllocationAssert.None(warmUp, measured) fails when cod… |
+| 2026-12-17 01:28:44 | [Floorplan.Templates](https://www.nuget.org/packages/Floorplan.Templates) | 0.2.0 | Brad Westness | dotnet new templates for Floorplan VerifiedMark (*.cs.v.md -> *.g.cs) libraries… |
+| 2026-12-17 01:34:34 | [PolyhydraSoftware.Core.UDP](https://www.nuget.org/packages/PolyhydraSoftware.Core.UDP) | 1.0.0.30 | Polyhydra Games | UDP networking utilities for .NET applications |
+| 2026-12-17 01:36:20 | [StellarAdmin.Mcp](https://www.nuget.org/packages/StellarAdmin.Mcp) | 0.115.0 | Jerrie Pelser | StellarAdmin Model Context Protocol (MCP) server exposing registered resources… |
+| 2026-12-17 01:57:26 | [FluentMigrator_Coordinated](https://www.nuget.org/packages/FluentMigrator_Coordinated) | 8.1.26351.7 | aalex675 | Extends FluentMigrator to support coordination of database migrations (base + c… |
+| 2026-12-17 01:57:47 | [Zespy.Ndis.SupportCatalogue.Client.Extensions](https://www.nuget.org/packages/Zespy.Ndis.SupportCatalogue.Client.Extensions) | 1.81.0 | Michael Randall | Registers the Zespy NDIS Support Catalogue client with Microsoft dependency inj… |
 
 ## Data source
 

@@ -1,0 +1,6 @@
+created_at,package,version,authors,description
+2026-12-17T01:28:44.13Z,Floorplan.Templates,0.2.0,Brad Westness,"dotnet new templates for Floorplan VerifiedMark (*.cs.v.md -> *.g.cs) libraries, two-project Minimal API solutions, and spec pairs."
+2026-12-17T01:34:34.683Z,PolyhydraSoftware.Core.UDP,1.0.0.30,Polyhydra Games,UDP networking utilities for .NET applications
+2026-12-17T01:36:20.66Z,StellarAdmin.Mcp,0.115.0,Jerrie Pelser,StellarAdmin Model Context Protocol (MCP) server exposing registered resources to AI agents
+2026-12-17T01:57:26.11Z,FluentMigrator_Coordinated,8.1.26351.7,aalex675,Extends FluentMigrator to support coordination of database migrations (base + custom) for extensible/modular applications.
+2026-12-17T01:57:47.453Z,Zespy.Ndis.SupportCatalogue.Client.Extensions,1.81.0,Michael Randall,"Registers the Zespy NDIS Support Catalogue client with Microsoft dependency injection: settings from configuration, IHttpClientFactory and the standard resilience handler."
