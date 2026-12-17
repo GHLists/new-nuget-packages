@@ -1,0 +1,9 @@
+created_at,package,version,authors,description
+2026-12-16T23:20:16.273Z,Universal.GenerativeAI.Inference.Cuda,1.0.0,Andrew Ong,Optional NVIDIA CUDA matrix kernels for Universal.GenerativeAI.Inference.
+2026-12-16T23:20:27.813Z,Universal.GenerativeAI.Inference.Vulkan,1.0.0,Andrew Ong,Optional resident Vulkan matrix kernels for Universal.GenerativeAI.Inference.
+2026-12-16T23:23:18.24Z,ShelepovaLab5Package,1.0.0,Shelepova Varvara,Lab work 5: demonstration of public and internal access modifiers.
+2026-12-16T23:28:14.017Z,Dapplo.StripWolf.Barcodes,1.0.0,Dapplo,"Comic barcode reading of StripWolf: the EAN-13 (ISBN or UPC) on a comic's back cover, front cover or indicia page, with the 2- or 5-digit add-on that names a US comic's issue, small barcodes on low-resolution scans and sideways or upside-down codes included. Through ZXing.Net; AOT and trimming safe…"
+2026-12-16T23:34:22.62Z,ZoneTree.Sql.Mapper,1.0.0,Ahmed Yasin Koculu,"Source-generated, reflection-free SQL mapping for the native ZoneTree.Sql and ZoneTree.Sql.Client APIs."
+2026-12-16T23:35:48.003Z,IrisUI,0.3.0,LilNesquuik,"Lightweight UI framework for SCP: Secret Laboratory LabAPI plugins, built on DisplayKit: who sees which canvas, and when."
+2026-12-16T23:38:03.163Z,KokorAppLogger2026,1.0.1,koko,Package Description
+2026-12-17T00:07:42.327Z,Patchbay.Modbus,1.1.0,leberkas-org,Akka.Streams-based Modbus TCP client for Akka.NET
