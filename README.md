@@ -12,22 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 00:22 UTC
+## Latest list — 2026-12-17 01:19 UTC
 
-New packages created between 2026-12-16 23:19 UTC and 2026-12-17 00:22 UTC.
+New packages created between 2026-12-17 00:22 UTC and 2026-12-17 01:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-17T00-22-43-102363Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-17T01-19-18-86826Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-16 23:20:16 | [Universal.GenerativeAI.Inference.Cuda](https://www.nuget.org/packages/Universal.GenerativeAI.Inference.Cuda) | 1.0.0 | Andrew Ong | Optional NVIDIA CUDA matrix kernels for Universal.GenerativeAI.Inference. |
-| 2026-12-16 23:20:27 | [Universal.GenerativeAI.Inference.Vulkan](https://www.nuget.org/packages/Universal.GenerativeAI.Inference.Vulkan) | 1.0.0 | Andrew Ong | Optional resident Vulkan matrix kernels for Universal.GenerativeAI.Inference. |
-| 2026-12-16 23:23:18 | [ShelepovaLab5Package](https://www.nuget.org/packages/ShelepovaLab5Package) | 1.0.0 | Shelepova Varvara | Lab work 5: demonstration of public and internal access modifiers. |
-| 2026-12-16 23:28:14 | [Dapplo.StripWolf.Barcodes](https://www.nuget.org/packages/Dapplo.StripWolf.Barcodes) | 1.0.0 | Dapplo | Comic barcode reading of StripWolf: the EAN-13 (ISBN or UPC) on a comic's back… |
-| 2026-12-16 23:34:22 | [ZoneTree.Sql.Mapper](https://www.nuget.org/packages/ZoneTree.Sql.Mapper) | 1.0.0 | Ahmed Yasin Koculu | Source-generated, reflection-free SQL mapping for the native ZoneTree.Sql and Z… |
-| 2026-12-16 23:35:48 | [IrisUI](https://www.nuget.org/packages/IrisUI) | 0.3.0 | LilNesquuik | Lightweight UI framework for SCP: Secret Laboratory LabAPI plugins, built on Di… |
-| 2026-12-16 23:38:03 | [KokorAppLogger2026](https://www.nuget.org/packages/KokorAppLogger2026) | 1.0.1 | koko | Package Description |
-| 2026-12-17 00:07:42 | [Patchbay.Modbus](https://www.nuget.org/packages/Patchbay.Modbus) | 1.1.0 | leberkas-org | Akka.Streams-based Modbus TCP client for Akka.NET |
+| 2026-12-17 00:24:53 | [Quilt4Net.Toolkit.Live](https://www.nuget.org/packages/Quilt4Net.Toolkit.Live) | 1.0.34 | Thargelion AB | Live feature toggles and remote configuration for ASP.NET Core hosts: Quilt4Net… |
+| 2026-12-17 00:28:53 | [Patina.Testing](https://www.nuget.org/packages/Patina.Testing) | 3.0.0 | Tom Laird-McConnell | Test helpers for Patina: AllocationAssert.None(warmUp, measured) fails when cod… |
 
 ## Data source
 

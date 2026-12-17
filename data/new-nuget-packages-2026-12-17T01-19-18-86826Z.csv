@@ -1,0 +1,3 @@
+created_at,package,version,authors,description
+2026-12-17T00:24:53.207Z,Quilt4Net.Toolkit.Live,1.0.34,Thargelion AB,"Live feature toggles and remote configuration for ASP.NET Core hosts: Quilt4Net pushes every change over SignalR, with polling as the fallback."
+2026-12-17T00:28:53.033Z,Patina.Testing,3.0.0,Tom Laird-McConnell,"Test helpers for Patina: AllocationAssert.None(warmUp, measured) fails when code allocates on the GC heap once warmed up, the run-time check behind [NoGC]. Works with any test framework; for test projects only."
