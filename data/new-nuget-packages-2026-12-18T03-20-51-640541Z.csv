@@ -1,0 +1,13 @@
+created_at,package,version,authors,description
+2026-12-18T02:25:17.6Z,ArsWpfShell,1.3.1,zyr,燕软 WPF 通用壳层库：148 品牌主题系统（品牌族 × 明暗 × 风格 A/B/C，支持跟随系统）+ 通用转换器 + 壳层窗口（导航/状态栏/托盘/窗口位置记忆）+ 通用控件（走势图/位姿曲线）+ 后台任务注册表与总览页模板 + MVVM 基础件。宿主零配置接入。
+2026-12-18T02:26:41.15Z,ktsu.ImGui.Monsoon,4.0.0,ktsu.dev contributors,"A neon-noir theme and widget library for Dear ImGui: magenta, cyan and amber light on blue-black, translucent glass panels with rain running down them, glitching and flickering text, dense data readouts, a targeting grid, and katakana signs drawn as vector neon tubes so no CJK font is needed."
+2026-12-18T02:26:45.123Z,ktsu.ImGui.Sortie,4.0.0,ktsu.dev contributors,"A command-room look for Dear ImGui: orange and red on black, heavy condensed type, hazard-striped EMERGENCY banners, segmented countdowns, sync-ratio gauges, hex sector maps, status lamps and pattern monitors. Two conditions, standby and emergency, recolour every widget at once, and a semantic them…"
+2026-12-18T02:26:46.26Z,ktsu.ImGui.Phosphor,4.0.0,ktsu.dev contributors,"A retro CRT theme and widget set for Dear ImGui, inspired by the ship computers of late-70s science fiction: green or amber phosphor on black glass, glowing text, vector lines, blocky readouts and a terminal that types its output a character at a time. Ships two themes, a scoped tint switch, a CRT…"
+2026-12-18T02:26:47.67Z,ktsu.ImGui.Bulkhead,4.0.0,ktsu.dev contributors,"A starship-console look for Dear ImGui, inspired by LCARS-style interfaces: a black-backed theme with warm pastel accents, and widgets drawn from rounded end caps, elbows, pill buttons, segmented gauges and framed panels."
+2026-12-18T02:47:00.593Z,stutee,1.0.0,Stutee,A sample NuGet package created for learning purposes.
+2026-12-18T02:47:06.32Z,Shreeyalogger,1.0.0,Shreeya,A simple logger library developed using C# and .Net.
+2026-12-18T02:49:54.57Z,HyperCodecs.Mac,4.0.0,Glenn Watson and Contributors,"Audio Toolbox sound output, VideoToolbox hardware video decoding and Image I/O image codecs for HyperCodecs on macOS, from plain .NET: no macOS workload."
+2026-12-18T02:53:12.64Z,KarinaLogger,1.0.0,Karina Neupane,My first reusable C# logging library.
+2026-12-18T02:54:24.01Z,Immutive.StructuralView,0.4.0,P-tan,"Define once. View anywhere. Select, read, compare and display fields in immutable .NET objects using a typed schema. 型付きスキーマを使い、不変の .NET オブジェクトから項目を選んで取得・比較・表示します。"
+2026-12-18T02:54:53.337Z,YoonDb,0.4.0,JungHyunY,Single-file embedded Rust knowledge graph DBMS & deterministic context compiler for AI agents and local LLMs
+2026-12-18T02:58:33.32Z,Tubatools.ThermalCheck,1.0.1,kwink,排查 CPU 高温的常见软件原因：电源计划、最小处理器状态、睿频模式与高占用常驻程序，并支持一键修正。
