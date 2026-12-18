@@ -1,0 +1,12 @@
+created_at,package,version,authors,description
+2026-12-18T14:23:06.86Z,HotSearch.BigQuery,0.2.0,Lumbridge,Turns plain English or a FHIR search query into one BigQuery SQL statement for the ANALYTICS_V2 tables of the Google Cloud Healthcare API. It writes the SQL and has no dependencies except HotSearch.
+2026-12-18T14:26:47.503Z,ProfSend,0.1.0,ProfSend,Typed .NET 8 and .NET 10 client for submitting merchant emails through the ProfSend API.
+2026-12-18T14:29:15.077Z,Ekom.Payments.Teya.Hosted.Checkout,1.1.1,Vettvangur,Ekom Payments Teya Hosted Checkout - Vettvangur E-Commerce solution
+2026-12-18T14:35:58.94Z,OpenTypeSharp,1.0.0,OpenTypeSharp,Package Description
+2026-12-18T14:36:06.867Z,KUKA.Logging,3.4.2,KUKA Deutschland GmbH,KUKA.Logging provides a common logging abstraction and adapters for multiple logging frameworks used in KUKA .NET applications.
+2026-12-18T14:41:31.133Z,Nucleo.Mediator.Behaviors,2.0.0,RafaelCss,Ready-made pipeline behaviors for Nucleo.Mediator: request logging with timing and DataAnnotations validation.
+2026-12-18T14:41:31.827Z,Nucleo.Mediator.FluentValidation,2.0.0,RafaelCss,FluentValidation pipeline behavior for Nucleo.Mediator: runs every IValidator of the request before its handler.
+2026-12-18T14:45:58.893Z,Meziantou.Framework.Temporal,1.0.0,meziantou,"The date and time types of the JavaScript Temporal API for .NET: Instant, ZonedDateTime, PlainDate, PlainTime, PlainDateTime, PlainYearMonth, PlainMonthDay and Duration, with nanosecond precision, the calendars of ECMA-402 and the IANA time zone database. The result does not depend on ICU or on the…"
+2026-12-18T14:59:33.877Z,Soenneker.WebPush.Util,11.0.1,Jake Soenneker,A .NET utility for sending encrypted Web Push notifications with VAPID authentication.
+2026-12-18T15:00:26.32Z,KornSW.AbstractFileSystem.FtpConnector,2.4.0,KornSW,"AFS connectors for FTP, FTPS (explicit/implicit) and SFTP servers."
+2026-12-18T15:00:27.993Z,KornSW.AbstractFileSystem.GitConnector,2.2.0,KornSW,"AFS connector for Git repositories (any Git smart HTTP server like GitHub, Azure DevOps, GitLab or Gitea) - without a local clone and without platform specific dependencies."
