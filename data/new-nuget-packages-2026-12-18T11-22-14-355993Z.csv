@@ -1,0 +1,19 @@
+created_at,package,version,authors,description
+2026-12-18T10:22:47.89Z,Plan9.Umbraco.EditGuard,1.0.0,Plan 9,"Stops Umbraco editors, and AI assistants working through the Management API or MCP, from silently saving over each other's changes. Live banner shows who else has a page open and when it has been saved since you opened it; saves from an out-of-date copy are blocked on the server. No locking to reme…"
+2026-12-18T10:42:42.683Z,VocalStack,2.9.0,VocalStack,"VocalStack speech API SDK for .NET: one client grouped by resource, typed models generated from the API contract, realtime WebSocket streaming with reconnect and resume."
+2026-12-18T10:43:16.7Z,Soryon.LiveChat.Client,1.0.0,Appliman,Widget Blazor et client SignalR M2M pour le chat en direct Soryon (same-origin vers proxy Docker).
+2026-12-18T10:57:43.957Z,Molde,0.1.0,Hadagalberto Junior,Generate and validate JSON Schema from .NET serialization contracts.
+2026-12-18T10:57:44.79Z,Molde.Extensions.AI,0.1.0,Hadagalberto Junior,Typed structured chat responses and tool schemas for Microsoft.Extensions.AI.
+2026-12-18T10:57:45.55Z,Molde.Generator,0.1.0,Hadagalberto Junior,Generate Molde schemas and AOT-safe streaming readers at compile time.
+2026-12-18T10:57:46.293Z,Molde.Cli,0.1.0,Hadagalberto Junior,Print and lint Molde provider schemas.
+2026-12-18T10:58:25.24Z,Fatia,0.1.0,Fatia contributors,"Offset-exact chunking, Portuguese and English lexical retrieval, hybrid fusion and evaluation for .NET."
+2026-12-18T10:58:26.48Z,Fatia.Extensions.AI,0.1.0,Fatia contributors,"Semantic chunking, cached embeddings and in-memory vector storage for .NET."
+2026-12-18T10:58:27.71Z,Fatia.Vectors,0.1.0,Fatia contributors,Exact SIMD and approximate HNSW vector retrieval for .NET.
+2026-12-18T10:58:41.047Z,RepriseHttp,0.1.0,Hadagalberto Junior,Record and replay HTTP exchanges in .NET tests.
+2026-12-18T10:58:42.26Z,RepriseHttp.Cli,0.1.0,Hadagalberto Junior,Inspect and maintain Reprise cassettes.
+2026-12-18T10:58:43.31Z,RepriseHttp.Extensions.AI,0.1.0,Hadagalberto Junior,Record and replay Microsoft.Extensions.AI chat and embedding calls.
+2026-12-18T10:58:44.233Z,RepriseHttp.MSTest,0.1.0,Hadagalberto Junior,Test-scoped Reprise cassette fixtures for MSTest.
+2026-12-18T10:58:45.14Z,RepriseHttp.NUnit,0.1.0,Hadagalberto Junior,Test-scoped Reprise cassette fixtures for NUnit.
+2026-12-18T10:58:46.057Z,RepriseHttp.Xunit,0.1.0,Hadagalberto Junior,Test-scoped Reprise cassette fixtures for xUnit v3.
+2026-12-18T10:59:10.223Z,PC.Stripe.Plugins.PaymentSheet,2.0.0,Pirate Chicken,Stripe PaymentSheet for .NET MAUI on Android and iOS.
+2026-12-18T10:59:11.697Z,PC.Stripe.Plugins.TapToPay,2.0.0,Pirate Chicken,Stripe Terminal Tap to Pay (iPhone and Android) for .NET MAUI.
