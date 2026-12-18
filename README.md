@@ -12,25 +12,32 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 07:22 UTC
+## Latest list — 2026-12-18 08:21 UTC
 
-New packages created between 2026-12-18 06:19 UTC and 2026-12-18 07:22 UTC.
+New packages created between 2026-12-18 07:22 UTC and 2026-12-18 08:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-18T07-22-19-450326Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-18T08-21-49-311991Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-18 06:36:54 | [HyperCodecs.Managed](https://www.nuget.org/packages/HyperCodecs.Managed) | 5.0.0 | Glenn Watson and Contributors | Managed C# codecs for audio and video decoding, image reading and writing, and… |
-| 2026-12-18 06:36:55 | [HyperCodecs.Platform.Android](https://www.nuget.org/packages/HyperCodecs.Platform.Android) | 5.0.0 | Glenn Watson and Contributors | AudioTrack sound output, MediaCodec hardware video decoding and Android image c… |
-| 2026-12-18 06:36:56 | [HyperCodecs.Platform.Apple](https://www.nuget.org/packages/HyperCodecs.Platform.Apple) | 5.0.0 | Glenn Watson and Contributors | Audio Toolbox sound output, VideoToolbox hardware video decoding and Image I/O… |
-| 2026-12-18 06:36:58 | [HyperCodecs.Platform.Mac](https://www.nuget.org/packages/HyperCodecs.Platform.Mac) | 5.0.0 | Glenn Watson and Contributors | Sound output, VideoToolbox hardware video decoding and Image I/O image codecs f… |
-| 2026-12-18 06:36:59 | [HyperCodecs.Platform.MacCatalyst](https://www.nuget.org/packages/HyperCodecs.Platform.MacCatalyst) | 5.0.0 | Glenn Watson and Contributors | Sound output, VideoToolbox hardware video decoding and Image I/O image codecs f… |
-| 2026-12-18 06:37:01 | [HyperCodecs.Platform.Windows](https://www.nuget.org/packages/HyperCodecs.Platform.Windows) | 5.0.0 | Glenn Watson and Contributors | WASAPI sound output, Media Foundation hardware video decoding and Windows Imagi… |
-| 2026-12-18 06:37:02 | [HyperCodecs.Platform.iOS](https://www.nuget.org/packages/HyperCodecs.Platform.iOS) | 5.0.0 | Glenn Watson and Contributors | Sound output, VideoToolbox hardware video decoding and Image I/O image codecs f… |
-| 2026-12-18 06:37:03 | [HyperCodecs.Platform.tvOS](https://www.nuget.org/packages/HyperCodecs.Platform.tvOS) | 5.0.0 | Glenn Watson and Contributors | Sound output, VideoToolbox hardware video decoding and Image I/O image codecs f… |
-| 2026-12-18 06:54:44 | [Qsm.QTools.SqlServer](https://www.nuget.org/packages/Qsm.QTools.SqlServer) | 1.0.0 | Qassem Fard | QTools data access library for SQL Server and .NET Framework applications, with… |
-| 2026-12-18 07:09:34 | [SemanticCache.Extensions.AI](https://www.nuget.org/packages/SemanticCache.Extensions.AI) | 0.1.0 | Abhishek | Semantic response cache for Microsoft.Extensions.AI IChatClient. Returns a cach… |
-| 2026-12-18 07:09:55 | [OurOwn.Captcha](https://www.nuget.org/packages/OurOwn.Captcha) | 0.6.8 | CTNS | OurOwn Captcha - a self-hosted picture and audio captcha for ASP.NET Core on .N… |
+| 2026-12-18 07:25:33 | [EmailLines](https://www.nuget.org/packages/EmailLines) | 26.12.9527 | Curiosity GmbH | Line-level email segmentation (header / body / footer and their quoted counterp… |
+| 2026-12-18 07:26:15 | [rulic.win-arm64](https://www.nuget.org/packages/rulic.win-arm64) | 0.2.0 | Mayuki Sawatari | The rulic command: OCI (Docker) containers on Rulidot, each in a Linux micro-VM… |
+| 2026-12-18 07:26:17 | [rulic.win-x64](https://www.nuget.org/packages/rulic.win-x64) | 0.2.0 | Mayuki Sawatari | The rulic command: OCI (Docker) containers on Rulidot, each in a Linux micro-VM… |
+| 2026-12-18 07:26:19 | [Rulidot.Cli.win-arm64](https://www.nuget.org/packages/Rulidot.Cli.win-arm64) | 0.2.0 | Mayuki Sawatari | The rulidot command: boot Rulidot's Linux (aarch64 user space: Alpine, Debian o… |
+| 2026-12-18 07:26:20 | [rulic.any](https://www.nuget.org/packages/rulic.any) | 0.2.0 | Mayuki Sawatari | The rulic command: OCI (Docker) containers on Rulidot, each in a Linux micro-VM… |
+| 2026-12-18 07:26:22 | [Rulidot.Cli.linux-arm64](https://www.nuget.org/packages/Rulidot.Cli.linux-arm64) | 0.2.0 | Mayuki Sawatari | The rulidot command: boot Rulidot's Linux (aarch64 user space: Alpine, Debian o… |
+| 2026-12-18 07:26:23 | [Rulidot.Cli.osx-arm64](https://www.nuget.org/packages/Rulidot.Cli.osx-arm64) | 0.2.0 | Mayuki Sawatari | The rulidot command: boot Rulidot's Linux (aarch64 user space: Alpine, Debian o… |
+| 2026-12-18 07:26:26 | [rulic.osx-arm64](https://www.nuget.org/packages/rulic.osx-arm64) | 0.2.0 | Mayuki Sawatari | The rulic command: OCI (Docker) containers on Rulidot, each in a Linux micro-VM… |
+| 2026-12-18 07:26:27 | [rulic.linux-x64](https://www.nuget.org/packages/rulic.linux-x64) | 0.2.0 | Mayuki Sawatari | The rulic command: OCI (Docker) containers on Rulidot, each in a Linux micro-VM… |
+| 2026-12-18 07:26:28 | [Rulidot.Cli.any](https://www.nuget.org/packages/Rulidot.Cli.any) | 0.2.0 | Mayuki Sawatari | The rulidot command: boot Rulidot's Linux (aarch64 user space: Alpine, Debian o… |
+| 2026-12-18 07:26:30 | [rulic.linux-arm64](https://www.nuget.org/packages/rulic.linux-arm64) | 0.2.0 | Mayuki Sawatari | The rulic command: OCI (Docker) containers on Rulidot, each in a Linux micro-VM… |
+| 2026-12-18 07:26:31 | [Rulidot.Cli.win-x64](https://www.nuget.org/packages/Rulidot.Cli.win-x64) | 0.2.0 | Mayuki Sawatari | The rulidot command: boot Rulidot's Linux (aarch64 user space: Alpine, Debian o… |
+| 2026-12-18 07:26:34 | [Rulidot.Cli.linux-x64](https://www.nuget.org/packages/Rulidot.Cli.linux-x64) | 0.2.0 | Mayuki Sawatari | The rulidot command: boot Rulidot's Linux (aarch64 user space: Alpine, Debian o… |
+| 2026-12-18 07:27:56 | [SemanticCache.Extensions.AI.Redis](https://www.nuget.org/packages/SemanticCache.Extensions.AI.Redis) | 0.1.1 | Abhishek | Redis store for SemanticCache.Extensions.AI. Uses Redis vector search (KNN, cos… |
+| 2026-12-18 07:28:56 | [Clipper2Sharp-Cancellable](https://www.nuget.org/packages/Clipper2Sharp-Cancellable) | 2.1.0 | Angus Johnson,Clipper2Sharp c… | Polygon Clipping and Offsetting library with CancellationToken support - a from… |
+| 2026-12-18 07:30:54 | [Raitung.Documents](https://www.nuget.org/packages/Raitung.Documents) | 1.6.0 | Dariusz Parys | Open CII, UBL and hybrid PDF invoices, preserve the original XML and read the i… |
+| 2026-12-18 07:34:09 | [SnappyMailKit](https://www.nuget.org/packages/SnappyMailKit) | 1.0.1 | Manoj | Snappy, lightweight, Native AOT email kit for .NET - the modern FluentEmail alt… |
+| 2026-12-18 07:34:10 | [SnappyMailKit.MailKit](https://www.nuget.org/packages/SnappyMailKit.MailKit) | 1.0.1 | Manoj | MailKit 5.1+ SMTP transport adapter for SnappyMailKit - 1-line DI setup with ST… |
 
 ## Data source
 
