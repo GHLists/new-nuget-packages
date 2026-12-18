@@ -12,23 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 22:22 UTC
+## Latest list — 2026-12-18 23:20 UTC
 
-New packages created between 2026-12-18 21:21 UTC and 2026-12-18 22:22 UTC.
+New packages created between 2026-12-18 22:22 UTC and 2026-12-18 23:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-18T22-22-11-597924Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-18T23-20-48-792975Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-18 21:29:41 | [ROBdk97.ScLocalTelemetry](https://www.nuget.org/packages/ROBdk97.ScLocalTelemetry) | 1.0.0 | ROBdk97 | Experimental, unofficial .NET client for Star Citizen's local gRPC telemetry se… |
-| 2026-12-18 21:30:23 | [Rampsend](https://www.nuget.org/packages/Rampsend) | 0.1.0 | Rampsend | Official .NET client for the Rampsend email API: send email, manage profiles, l… |
-| 2026-12-18 21:40:54 | [C_NuGetLibrary](https://www.nuget.org/packages/C_NuGetLibrary) | 1.0.0 | Student | Библиотека для демонстрации public и internal |
-| 2026-12-18 21:44:05 | [KPI.Core](https://www.nuget.org/packages/KPI.Core) | 0.1.0 | Igor Sikorsky Kyiv Polytechni… | Core notions shared by the KPI services: the study group, transliteration, stud… |
-| 2026-12-18 21:48:51 | [BibleIO.References.Cli](https://www.nuget.org/packages/BibleIO.References.Cli) | 2.0.0 | BibleIO | Command-line parser for multilingual Bible references and passages: text, JSON,… |
-| 2026-12-18 21:48:51 | [BibleIO.References](https://www.nuget.org/packages/BibleIO.References) | 2.0.0 | BibleIO | Parse, format, serialize, and extract multilingual Bible references and rich pa… |
-| 2026-12-18 21:51:02 | [AppUp](https://www.nuget.org/packages/AppUp) | 2.0.0 | LyuVV | A .NET library for checking, downloading and installing application updates. |
-| 2026-12-18 22:01:06 | [LgSoundbarClient](https://www.nuget.org/packages/LgSoundbarClient) | 1.0.2 | Neil Colvin | Independent local network control library for compatible LG soundbars. |
-| 2026-12-18 22:01:20 | [LgWebOsClient](https://www.nuget.org/packages/LgWebOsClient) | 1.0.2 | Neil Colvin | Independent local network control library for LG webOS televisions. |
+| 2026-12-18 22:30:32 | [ATK.TypeForge](https://www.nuget.org/packages/ATK.TypeForge) | 2.0.0 | Alexander Tkacuk | Code generator for automatic generation of TypeScript, PHP, Python and Rust typ… |
+| 2026-12-18 22:57:33 | [Loomwork.Client](https://www.nuget.org/packages/Loomwork.Client) | 0.1.0 | Loomwork | Typed .NET client for the Loomwork headless CMS API, with SEO head-tag renderin… |
+| 2026-12-18 23:02:56 | [Chd.Scada.Historian](https://www.nuget.org/packages/Chd.Scada.Historian) | 10.0.0 | Mehmet Yoldaş, CHD Team | Bounded tag-history buffer, TimescaleDB binary COPY writer, and parameterized t… |
+| 2026-12-18 23:04:12 | [RESTworld.Templates](https://www.nuget.org/packages/RESTworld.Templates) | 1.0.0 | wertzui | Templates for dotnet new and Visual Studio to create a RESTworld solution (API,… |
+| 2026-12-18 23:09:10 | [Infrablack.Shebrat.LP](https://www.nuget.org/packages/Infrablack.Shebrat.LP) | 0.0.2 | Wortex17 | The Shebrat launchpad: a common host setup for getting new applications based o… |
+| 2026-12-18 23:09:11 | [Infrablack.Shebrat.Core](https://www.nuget.org/packages/Infrablack.Shebrat.Core) | 0.0.2 | Wortex17 | Core libraries of Shebrat for building applications on the .NET generic host: h… |
 
 ## Data source
 

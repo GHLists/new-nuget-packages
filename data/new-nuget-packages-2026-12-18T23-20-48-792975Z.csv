@@ -1,0 +1,7 @@
+created_at,package,version,authors,description
+2026-12-18T22:30:32.027Z,ATK.TypeForge,2.0.0,Alexander Tkacuk,"Code generator for automatic generation of TypeScript, PHP, Python and Rust types from C# types using .NET Reflection. Support generics and collections. Result can be stored as one file for all types, or separated in files per type."
+2026-12-18T22:57:33.507Z,Loomwork.Client,0.1.0,Loomwork,"Typed .NET client for the Loomwork headless CMS API, with SEO head-tag rendering."
+2026-12-18T23:02:56.503Z,Chd.Scada.Historian,10.0.0,"Mehmet Yoldaş, CHD Team","Bounded tag-history buffer, TimescaleDB binary COPY writer, and parameterized trend queries for .NET 10. The package does not know factory business rules."
+2026-12-18T23:04:12.597Z,RESTworld.Templates,1.0.0,wertzui,"Templates for dotnet new and Visual Studio to create a RESTworld solution (API, Angular frontend, Aspire AppHost, tests)."
+2026-12-18T23:09:10.343Z,Infrablack.Shebrat.LP,0.0.2,Wortex17,The Shebrat launchpad: a common host setup for getting new applications based on Shebrat.Core running.
+2026-12-18T23:09:11.063Z,Infrablack.Shebrat.Core,0.0.2,Wortex17,"Core libraries of Shebrat for building applications on the .NET generic host: host modules, sessions and profiles, layered settings with optional persistence."
