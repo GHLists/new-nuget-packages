@@ -1,0 +1,6 @@
+created_at,package,version,authors,description
+2026-12-18T20:20:04.923Z,Waiin.AIQ,1.0.3,Wai Technologies,Monitor LLM cost and usage from a .NET application with an AIQ access token.
+2026-12-18T20:21:04.71Z,CodaQue.Request,1.0.2,Sleddie,Package Description
+2026-12-18T20:40:15.22Z,Epahichan,0.1.0,Epahichan,"Ask a person to sign a PDF with their own certificate, from your server."
+2026-12-18T20:48:16.403Z,LibChatBackups,0.2.0,LibChatBackups contributors,".NET bindings for LibChatBackups, a cross-format parser, editor and converter for AI chat application backups."
+2026-12-18T21:06:29.11Z,HamzaBarrak.XrmToolBox.EventPipelineInspector,1.2026.12.18,Hamza BARRAK,"Everything Dataverse runs when a record of a table receives a message: plugin steps, real-time and background workflows, cloud flows, business rules, webhooks and Custom APIs on one ordered timeline. Field change simulation with domino effect, 15 alert rules (loops, unfiltered updates, duplicate ra…"
