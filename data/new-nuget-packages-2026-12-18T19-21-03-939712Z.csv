@@ -1,0 +1,10 @@
+created_at,package,version,authors,description
+2026-12-18T18:22:21.6Z,Soltes.LeanTesting.Xunit.V4,0.2.0,Wiesław Šoltés,"xUnit v4 integration for Lean 4 proof suites (built against the xunit.v3 4.x packages): [LeanVectors] theory data from Lean-exported conformance vectors (one test case per row), the [VerifiesLaw] trait linking tests to theorems, and LeanAssert for proof coverage, contracts, inventory freshness and…"
+2026-12-18T18:25:48.907Z,Bevel.Editor,0.15.0,Khalid Abuhakmeh,Local-only data editor add-on for Bevel: wrap Razor components in <Editable> to highlight editable regions from the dev bar and edit backing data files in a docked drawer.
+2026-12-18T18:35:34.527Z,Seedance3AI,0.1.0,seedance3ai.video,Unofficial reference package. It contains no code and does not generate video; it only points to the Seedance 3.0 web app at https://seedance3ai.video/ . Not affiliated with or endorsed by the Seedance model vendor.
+2026-12-18T18:47:33.923Z,AlibabaCloud.SDK.QwenB2BMed20261218,1.0.0,Alibaba Cloud,Alibaba Cloud QwenB2BMed (20261218) SDK Library for .NET
+2026-12-18T18:51:18.043Z,Niobium.Facebook.ScrapeCreators,5.0.102,Niobium,Read public Facebook Page publications and photos through ScrapeCreators.
+2026-12-18T18:55:05.827Z,BFC.Sprig.ZeroMQ,0.1.0-dev2,Bruno Cruz,"ZeroMQ transport for sprig servers and clients (NetMQ): ROUTER/DEALER for requests, XPUB/SUB for events."
+2026-12-18T19:08:18.84Z,TextDates,0.1.0,Abdul Moueed Alvi,"Find natural-language dates in text, with their positions: ""tomorrow at 5pm"", ""next Friday"", ""March 5-7"", ""in 2 hours"". Small, fast, no dependencies."
+2026-12-18T19:12:19.29Z,Pushq.S3,1.2.9,blissfulrays,Amazon S3 fallback store for the pushq .NET client: keeps tasks that couldn't be sent while pushq was unreachable in an S3 bucket (or any S3-compatible storage with conditional writes) until the client sends them.
+2026-12-18T19:14:32.16Z,QuantumTecnology.FalconDataHub,0.1.0,Gustavo Santarosa,"SDK C#/.NET oficial do Falcon DataHub — dados públicos do Brasil (placas, CNPJ, CEP, FIPE, ações, códigos fiscais e mais)."
