@@ -1,0 +1,18 @@
+created_at,package,version,authors,description
+2026-12-17T23:21:38.567Z,Holos.Foundation.Data,0.7.0,Jesús Alejandro Molina Peñaherrera,Seeds versionados y procesamiento por lotes en .NET.
+2026-12-17T23:21:39.07Z,Holos.Foundation.Data.EFCore,0.7.0,Jesús Alejandro Molina Peñaherrera,Seeds transaccionales y diagnóstico de comandos relacionales para EF Core.
+2026-12-17T23:21:40.193Z,Holos.Foundation.Data.PostgreSql,0.7.0,Jesús Alejandro Molina Peñaherrera,Cargas binarias para PostgreSQL con EF Core.
+2026-12-17T23:23:04.687Z,FluentPdf,1.0.0,FluentPdf contributors,"A small, dependency-free library for creating PDF documents such as invoices and transaction reports with a fluent C# API."
+2026-12-17T23:29:59.913Z,PdfOmnibus.Html,2.0.0,Hicham Chfiri,"HTML and CSS to PDF for PdfOmnibus: print templates (invoices, reports, letters) laid out with CSS 2.1 and CSS Paged Media, on PdfOmnibus's XSL-FO formatter, checked against WeasyPrint."
+2026-12-17T23:30:00.647Z,PdfOmnibus,2.0.0,Hicham Chfiri,"A PDF library written from ISO 32000: create and lay out documents, open and edit existing files, extract text, fill and create forms, sign and verify signatures, encrypt, and write PDF/A and PDF/UA. No native dependencies."
+2026-12-17T23:30:01.243Z,PdfOmnibus.Fo,2.0.0,Hicham Chfiri,"XSL-FO for PdfOmnibus: XML and an XSLT stylesheet in, PDF out. Formats the part of XSL-FO 1.1 that real stylesheets use, checked against Antenna House Formatter page by page."
+2026-12-17T23:30:01.98Z,PdfOmnibus.Shaping.HarfBuzz,2.0.0,Hicham Chfiri,"Text shaping for PdfOmnibus with HarfBuzz: ligatures, marks on letters, Arabic joining, Indic syllables. A separate package, so PdfOmnibus itself needs no native libraries."
+2026-12-17T23:38:19.953Z,Platform.Maui.Themes.Impeller,0.1.0-beta,"aritchie,redth","Platform.Maui.Themes on the Impeller-drawn .NET MAUI backend: the theme's colors, font, sizes and control shapes in the drawn controls (UseImpellerThemes)."
+2026-12-17T23:38:20.75Z,Platform.Maui.Themes.Skia,0.1.0-beta,"aritchie,redth","Platform.Maui.Themes on the Skia-drawn .NET MAUI backend: the theme's colors, font, sizes and control shapes in the drawn controls (UseSkiaThemes)."
+2026-12-17T23:38:21.74Z,Platform.Maui.Themes,0.1.0-beta,"aritchie,redth","Full themes for .NET MAUI apps, switchable at runtime: Cupertino, Material 3, Fluent 2, Adwaita, macOS and High Contrast. Color tokens, typography, shapes and implicit styles for every stock control, light and dark."
+2026-12-17T23:38:22.593Z,Platform.Maui.Themes.Graphics,0.1.0-beta,"aritchie,redth","Platform.Maui.Themes on the Microsoft.Maui.Graphics-drawn .NET MAUI backend: the theme's colors, font, sizes and control shapes in the drawn controls (UseGraphicsThemes)."
+2026-12-17T23:41:19.877Z,ArdeshirV.Forms,5.0.2,ArdeshirV,"Everyday Windows Forms components: gradient-fading FormBase, About box, error handler, input box, message box, splash screen and image combo box."
+2026-12-17T23:50:59.623Z,Mauve.Oci,0.1.0,mauve,"Digest-pinned OCI registry client primitives: reference parsing, authentication challenges, token exchange, bounded manifest resolution, blob redirects and an address-checked transport."
+2026-12-17T23:51:01.133Z,Mauve.Oci.Storage,0.1.0,mauve,Anonymous digest-pinned OCI image pulls that verify blobs and publish them into Mauve.Storage.
+2026-12-18T00:01:41.603Z,riri.arcframework.Interfaces,1.0.0,Rirurin,A tool for editing Arc asset files in Persona 3 Reload
+2026-12-18T00:14:37.703Z,Lip.Sdk,0.49.0,LeviMC,"C# SDK for the lip package format, catalogue, deep links, and workspace operations."
