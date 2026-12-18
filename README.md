@@ -12,35 +12,31 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 13:22 UTC
+## Latest list — 2026-12-18 14:19 UTC
 
-New packages created between 2026-12-18 12:22 UTC and 2026-12-18 13:22 UTC.
+New packages created between 2026-12-18 13:22 UTC and 2026-12-18 14:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-18T13-22-45-791182Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-18T14-19-36-915544Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-18 12:22:16 | [IFPEN.AllotropeConverters.AllotropeModels.Gc](https://www.nuget.org/packages/IFPEN.AllotropeConverters.AllotropeModels.Gc) | 2026.12.0 | Maxime Visconte | Gas Chromatography models for reading and writing Allotrope Simple Model (ASM)… |
-| 2026-12-18 12:22:16 | [IFPEN.AllotropeConverters.AllotropeModels.Hplc](https://www.nuget.org/packages/IFPEN.AllotropeConverters.AllotropeModels.Hplc) | 2026.12.0 | Maxime Visconte | Liquid Chromatography models for reading and writing Allotrope Simple Model (AS… |
-| 2026-12-18 12:22:18 | [IFPEN.AllotropeConverters.AllotropeModels.Dsc](https://www.nuget.org/packages/IFPEN.AllotropeConverters.AllotropeModels.Dsc) | 2026.12.0 | Maxime Visconte | Differential Scanning Calorimetry models for reading and writing Allotrope Simp… |
-| 2026-12-18 12:22:52 | [IFPEN.AllotropeConverters.AllotropeModels.Commons](https://www.nuget.org/packages/IFPEN.AllotropeConverters.AllotropeModels.Commons) | 2026.12.0 | Maxime Visconte | Shared Allotrope Simple Model (ASM) REC/2026/12 models for C#: quantity values,… |
-| 2026-12-18 12:25:22 | [Niobium.Messaging.Dapr](https://www.nuget.org/packages/Niobium.Messaging.Dapr) | 5.0.96 | Niobium | Typed Dapr HTTP publication and CloudEvent callbacks for a private queue. |
-| 2026-12-18 12:26:58 | [FastEbAfit.CromulentBisgetti](https://www.nuget.org/packages/FastEbAfit.CromulentBisgetti) | 1.0.0 | Kristian Tolleshaug Mørch, Ge… | Unofficial drop-in compatibility adapter allowing FastEbAfit to be used as an I… |
-| 2026-12-18 12:26:58 | [FastEbAfit](https://www.nuget.org/packages/FastEbAfit) | 1.0.0 | Kristian Tolleshaug Mørch, Ge… | High-performance, zero-allocation 3D EB-AFIT single-container and multi-contain… |
-| 2026-12-18 12:38:11 | [Niobium.WhatsApp.Waha](https://www.nuget.org/packages/Niobium.WhatsApp.Waha) | 5.0.98 | Niobium | Local WAHA NOWEB session, group message and media clients for .NET. |
-| 2026-12-18 12:38:25 | [NextIdp.Grpc](https://www.nuget.org/packages/NextIdp.Grpc) | 0.1.0 | sajanv88 | Call gRPC services with a Next-Identity Server service token or an exchanged to… |
-| 2026-12-18 12:38:26 | [NextIdp.AspNetCore](https://www.nuget.org/packages/NextIdp.AspNetCore) | 0.1.0 | sajanv88 | Sign people in to ASP.NET Core apps with Next-Identity Server, and protect APIs… |
-| 2026-12-18 12:38:27 | [NextIdp](https://www.nuget.org/packages/NextIdp) | 0.1.0 | sajanv88 | Check access tokens, get service tokens and exchange tokens against Next-Identi… |
-| 2026-12-18 12:42:46 | [Wlcm.Client](https://www.nuget.org/packages/Wlcm.Client) | 0.1.0 | sokhibjaynarov | .NET client for the WLCM payment API (wlcm.uz). |
-| 2026-12-18 12:42:46 | [Wlcm.Client.AspNetCore](https://www.nuget.org/packages/Wlcm.Client.AspNetCore) | 0.1.0 | sokhibjaynarov | ASP.NET Core webhook endpoint for the WLCM payment API (wlcm.uz). |
-| 2026-12-18 12:49:45 | [YotsubaShader.Extensions.Unity](https://www.nuget.org/packages/YotsubaShader.Extensions.Unity) | 1.1.0 | YotsubaShader contributors | YotsubaShader plugin: Unity (ShaderLab and compute) backend for the yotsuba CLI. |
-| 2026-12-18 12:51:48 | [SightPdf](https://www.nuget.org/packages/SightPdf) | 0.0.1-alpha | ALLINSIGHT IT-Services GmbH | Reserved package ID for SightPDF, a browser-free PDF library for .NET. This pla… |
-| 2026-12-18 13:01:49 | [JTDev.Firebase.AspNetCore](https://www.nuget.org/packages/JTDev.Firebase.AspNetCore) | 0.1.2-beta | JTDev | Firebase Authentication for ASP.NET Core servers: validates Firebase ID tokens… |
-| 2026-12-18 13:01:49 | [JTDev.Firebase.Auth](https://www.nuget.org/packages/JTDev.Firebase.Auth) | 0.1.2-beta | JTDev | Firebase Authentication for Blazor WebAssembly: email and password, anonymous,… |
-| 2026-12-18 13:05:26 | [Padam.Client](https://www.nuget.org/packages/Padam.Client) | 0.1.0 | Maksim Halatsin | C# client for the PADAM NOCTURNE local REST API |
-| 2026-12-18 13:06:30 | [dumpminer.linux-x64](https://www.nuget.org/packages/dumpminer.linux-x64) | 2.0.0 | Dudi Keleti and DumpMiner con… | Explains what went wrong in a .NET memory or crash dump, with the evidence from… |
-| 2026-12-18 13:06:34 | [dumpminer.osx-arm64](https://www.nuget.org/packages/dumpminer.osx-arm64) | 2.0.0 | Dudi Keleti and DumpMiner con… | Explains what went wrong in a .NET memory or crash dump, with the evidence from… |
-| 2026-12-18 13:12:28 | [Tiesky.Crypto.ML-DSA](https://www.nuget.org/packages/Tiesky.Crypto.ML-DSA) | 1.0.0 | Tiesky | Managed ML-DSA-65 signatures for .NET 8 with reusable public-key verification.… |
+| 2026-12-18 13:32:27 | [JSdotNet.Generators.C4](https://www.nuget.org/packages/JSdotNet.Generators.C4) | 1.0.22 | Job Schepers | Generates the container, component and code levels of a devbook C4 model from a… |
+| 2026-12-18 13:34:53 | [dumpminer](https://www.nuget.org/packages/dumpminer) | 2.0.0 | Dudi Keleti and DumpMiner con… | Explains what went wrong in a .NET memory or crash dump, with the evidence from… |
+| 2026-12-18 13:36:49 | [Soenneker.Dictionaries.SingletonKeys.AbsoluteExpiration](https://www.nuget.org/packages/Soenneker.Dictionaries.SingletonKeys.AbsoluteExpiration) | 11.0.1 | Jake Soenneker | A thread-safe keyed singleton dictionary with absolute expiration and bounded c… |
+| 2026-12-18 13:40:24 | [PiperLang.Runtime](https://www.nuget.org/packages/PiperLang.Runtime) | 0.1.0 | Mark Timmings | The runtime support for programs compiled from Piper: Option, Result and .NET i… |
+| 2026-12-18 13:40:26 | [PiperLang.Build](https://www.nuget.org/packages/PiperLang.Build) | 0.1.0 | Mark Timmings | Compiles a project's .piper files with its C#, so a .NET project can be written… |
+| 2026-12-18 13:40:26 | [PiperLang](https://www.nuget.org/packages/PiperLang) | 0.1.0 | Mark Timmings | The Piper compiler: a small, expression-oriented language that transpiles to C#… |
+| 2026-12-18 13:42:43 | [Authorisation.Helper](https://www.nuget.org/packages/Authorisation.Helper) | 1.0.1 | AuthorisationHelper | Authorisation Helper methods and services |
+| 2026-12-18 13:45:56 | [Nullean.Judy.Turbopuffer](https://www.nuget.org/packages/Nullean.Judy.Turbopuffer) | 0.18.0 | Nullean and contributors | Turbopuffer search targets for Nullean.Judy: rank_by request templates for BM25… |
+| 2026-12-18 13:47:55 | [PalDDD.Aot](https://www.nuget.org/packages/PalDDD.Aot) | 6.0.0 | PalDDD | Pal.DDD AOT 核心元包 — 路线 A（NativeAOT 并行验证）：CQRS + 事件日志 + 幂等 + 投影 + 事务 + 序列化 + 压缩抽象… |
+| 2026-12-18 13:51:21 | [Nucleo.Repository.EntityFrameworkCore](https://www.nuget.org/packages/Nucleo.Repository.EntityFrameworkCore) | 1.0.0 | RafaelCss | Implementação com Entity Framework Core de Nucleo.Repository (repositório genér… |
+| 2026-12-18 13:53:33 | [JwtToken.Authentication](https://www.nuget.org/packages/JwtToken.Authentication) | 1.0.0 | JwtTokenAuthentication | JWT Token Generation and Validation |
+| 2026-12-18 13:54:19 | [JwtToken.Configuration](https://www.nuget.org/packages/JwtToken.Configuration) | 1.0.0 | JwtTokenConfiguration | JWT Configuration framework that supports both environment variable and configu… |
+| 2026-12-18 13:55:46 | [Cosmospro.Net.NFCom](https://www.nuget.org/packages/Cosmospro.Net.NFCom) | 2026.12.18.1353 | Cosmospro | Biblioteca para emissão da NFCom - Nota Fiscal Fatura de Serviço de Comunicação… |
+| 2026-12-18 13:58:25 | [Planwright](https://www.nuget.org/packages/Planwright) | 0.1.0 | Meruto Labs | A planning and scheduling solver for .NET. Describe the rules of a rostering, t… |
+| 2026-12-18 14:01:41 | [api-maker-ee-client](https://www.nuget.org/packages/api-maker-ee-client) | 4.8.0 | SAVA Info Systems | Keep your Supabase client of .NET, and run your project on the API Maker engine… |
+| 2026-12-18 14:07:49 | [Webority.Email.Outreach.Abstractions](https://www.nuget.org/packages/Webority.Email.Outreach.Abstractions) | 0.120.0 | Webority Technologies | The email records a product's domain layer may link to, with no EF Core and no… |
+| 2026-12-18 14:07:53 | [Webority.Email.SendGrid.AspNetCore](https://www.nuget.org/packages/Webority.Email.SendGrid.AspNetCore) | 0.120.0 | Webority Technologies | ASP.NET Core endpoint for the signature-verified SendGrid event webhook (MapWeb… |
 
 ## Data source
 
