@@ -1,0 +1,20 @@
+created_at,package,version,authors,description
+2026-12-18T09:35:14.4Z,SkyCD.UI.Imaging,0.1.3,SkyCD contributors,SVG rendering and bitmap loading for Avalonia.
+2026-12-18T09:36:38.197Z,SSOJet,0.1.0,SSOJet,"Official SSOJet SDK for .NET: Management API client (users, tenants, members, invitations, roles, permissions, directories, admin portal, webhooks, events) and webhook signature verification."
+2026-12-18T09:36:38.92Z,SSOJet.AspNetCore,0.1.0,SSOJet,"SSOJet sign-in for ASP.NET Core: the built-in OpenID Connect handler configured for SSOJet (authorization code + PKCE, nonce, strict ID token validation, data-protected cookie session, POST logout with antiforgery, safe return URLs) and webhook verification for HttpRequest."
+2026-12-18T09:37:02.183Z,Casper.Network.SDK.Scripting,3.4.0,make-software,Load Casper network settings and PEM keys from environment variables or .env files and create RPC clients for .NET scripts.
+2026-12-18T09:38:01.947Z,SkyCD.Lookup.Twemoji,0.1.3,SkyCD contributors,Lookup of Twemoji artwork by Unicode sequence or Iconify name.
+2026-12-18T09:40:54.953Z,Sevencat.RuleCraft,1.0.0,sevencat,可嵌入 .NET 8 应用的轻量级规则引擎（面向 WMS/计费场景）：JSON 规则图、决策表 FIRST/COLLECT、表达式节点（decimal 运算）、规则参数模板（params.*）、静态校验与纯内存执行，仅依赖 BCL。
+2026-12-18T09:41:50.96Z,SkyCD.UI.Localization,0.1.0,SkyCD.UI.Localization,Localization services and Avalonia translation bindings.
+2026-12-18T09:43:34.77Z,SafeConverter,1.0.0,何镇汐,"高性能类型转换库,用于安全的转换类型"
+2026-12-18T09:49:31.057Z,SkyCD.UI.Components,0.1.0,SkyCD.UI.Components,"Reusable Avalonia controls, dialogs and theme for SkyCD."
+2026-12-18T09:54:29.237Z,MultiDns.Core,1.0.0,MultiDns.Core,SSL 证书 DNS 验证用的解析商抽象。不引用 ASP.NET Core。
+2026-12-18T09:54:51.42Z,MultiDns.Aliyun,1.0.0,MultiDns.Aliyun,阿里云 DNS，供 SSL DNS 验证查询、添加、删除 TXT 和 CNAME。
+2026-12-18T09:55:29.157Z,MultiDns.Cloudflare,1.0.0,MultiDns.Cloudflare,Cloudflare DNS，API Token 与 Global API Key 两种登录。
+2026-12-18T09:55:43.58Z,MultiDns.Com35,1.0.0,MultiDns.Com35,35互联 DNS。接口路径与参数同其域名文档，主机为 api.35.cn。
+2026-12-18T09:55:56.447Z,MultiDns.HuaweiCloud,1.0.0,MultiDns.HuaweiCloud,华为云 DNS，Access Key 与 IAM 用户名密码两种登录。
+2026-12-18T09:56:08.313Z,MultiDns.NameSilo,1.0.0,MultiDns.NameSilo,NameSilo DNS，一枚 API Key。
+2026-12-18T09:56:28.72Z,MultiDns.TencentDnsPod,1.0.0,MultiDns.TencentDnsPod,腾讯云 DNSPod 新接口与旧 login_token，供 SSL DNS 验证。
+2026-12-18T09:56:40.367Z,MultiDns.WestCn,1.0.0,MultiDns.WestCn,西部数码 DNS。API 密码与 API Key 分属两套官方接口。
+2026-12-18T10:01:20.137Z,JetLang.Runtime,0.4.0,Hans Binderup,"Jet runtime for .NET: load and evaluate readable, CEL-like rules written in JSON."
+2026-12-18T10:08:37.013Z,DTOMaker.MemBlox2.Runtime,1.0.0,DataFac Contributors,Runtime types for generated entities
