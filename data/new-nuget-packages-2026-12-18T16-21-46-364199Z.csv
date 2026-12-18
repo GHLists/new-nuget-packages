@@ -1,0 +1,5 @@
+created_at,package,version,authors,description
+2026-12-18T15:45:16.143Z,D365KnowledgeBase.Reports,1.0.0,D365KnowledgeBase.Reports,"Dynamics 365 Finance and Operations SSRS reports: the report definition (RDL) stored in a precision design, edited as XML the way the report designer writes it."
+2026-12-18T15:47:30.097Z,IsomerAce,0.1.7,Customation AS,"Compiled mappers: database rows to objects, objects to objects, and object mappings inside queries"
+2026-12-18T15:51:35.457Z,Tubatools.MoreCard,1.0.17,luolan,图吧工具箱 CE 原生卡片：天气、正在播放、电子木鱼、倒计日、倒计时、待办，以及图片、视频和桌面小猫。
+2026-12-18T16:06:25.9Z,LogTide.SDK.OpenTelemetry,0.10.0,LogTide,OpenTelemetry tracing preset for LogTide: one call configures the official OpenTelemetry SDK to export spans to LogTide.

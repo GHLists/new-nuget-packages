@@ -12,25 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 15:21 UTC
+## Latest list — 2026-12-18 16:21 UTC
 
-New packages created between 2026-12-18 14:19 UTC and 2026-12-18 15:21 UTC.
+New packages created between 2026-12-18 15:21 UTC and 2026-12-18 16:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-18T15-21-10-059807Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-18T16-21-46-364199Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-18 14:23:06 | [HotSearch.BigQuery](https://www.nuget.org/packages/HotSearch.BigQuery) | 0.2.0 | Lumbridge | Turns plain English or a FHIR search query into one BigQuery SQL statement for… |
-| 2026-12-18 14:26:47 | [ProfSend](https://www.nuget.org/packages/ProfSend) | 0.1.0 | ProfSend | Typed .NET 8 and .NET 10 client for submitting merchant emails through the Prof… |
-| 2026-12-18 14:29:15 | [Ekom.Payments.Teya.Hosted.Checkout](https://www.nuget.org/packages/Ekom.Payments.Teya.Hosted.Checkout) | 1.1.1 | Vettvangur | Ekom Payments Teya Hosted Checkout - Vettvangur E-Commerce solution |
-| 2026-12-18 14:35:58 | [OpenTypeSharp](https://www.nuget.org/packages/OpenTypeSharp) | 1.0.0 | OpenTypeSharp | Package Description |
-| 2026-12-18 14:36:06 | [KUKA.Logging](https://www.nuget.org/packages/KUKA.Logging) | 3.4.2 | KUKA Deutschland GmbH | KUKA.Logging provides a common logging abstraction and adapters for multiple lo… |
-| 2026-12-18 14:41:31 | [Nucleo.Mediator.Behaviors](https://www.nuget.org/packages/Nucleo.Mediator.Behaviors) | 2.0.0 | RafaelCss | Ready-made pipeline behaviors for Nucleo.Mediator: request logging with timing… |
-| 2026-12-18 14:41:31 | [Nucleo.Mediator.FluentValidation](https://www.nuget.org/packages/Nucleo.Mediator.FluentValidation) | 2.0.0 | RafaelCss | FluentValidation pipeline behavior for Nucleo.Mediator: runs every IValidator o… |
-| 2026-12-18 14:45:58 | [Meziantou.Framework.Temporal](https://www.nuget.org/packages/Meziantou.Framework.Temporal) | 1.0.0 | meziantou | The date and time types of the JavaScript Temporal API for .NET: Instant, Zoned… |
-| 2026-12-18 14:59:33 | [Soenneker.WebPush.Util](https://www.nuget.org/packages/Soenneker.WebPush.Util) | 11.0.1 | Jake Soenneker | A .NET utility for sending encrypted Web Push notifications with VAPID authenti… |
-| 2026-12-18 15:00:26 | [KornSW.AbstractFileSystem.FtpConnector](https://www.nuget.org/packages/KornSW.AbstractFileSystem.FtpConnector) | 2.4.0 | KornSW | AFS connectors for FTP, FTPS (explicit/implicit) and SFTP servers. |
-| 2026-12-18 15:00:27 | [KornSW.AbstractFileSystem.GitConnector](https://www.nuget.org/packages/KornSW.AbstractFileSystem.GitConnector) | 2.2.0 | KornSW | AFS connector for Git repositories (any Git smart HTTP server like GitHub, Azur… |
+| 2026-12-18 15:45:16 | [D365KnowledgeBase.Reports](https://www.nuget.org/packages/D365KnowledgeBase.Reports) | 1.0.0 | D365KnowledgeBase.Reports | Dynamics 365 Finance and Operations SSRS reports: the report definition (RDL) s… |
+| 2026-12-18 15:47:30 | [IsomerAce](https://www.nuget.org/packages/IsomerAce) | 0.1.7 | Customation AS | Compiled mappers: database rows to objects, objects to objects, and object mapp… |
+| 2026-12-18 15:51:35 | [Tubatools.MoreCard](https://www.nuget.org/packages/Tubatools.MoreCard) | 1.0.17 | luolan | 图吧工具箱 CE 原生卡片：天气、正在播放、电子木鱼、倒计日、倒计时、待办，以及图片、视频和桌面小猫。 |
+| 2026-12-18 16:06:25 | [LogTide.SDK.OpenTelemetry](https://www.nuget.org/packages/LogTide.SDK.OpenTelemetry) | 0.10.0 | LogTide | OpenTelemetry tracing preset for LogTide: one call configures the official Open… |
 
 ## Data source
 
