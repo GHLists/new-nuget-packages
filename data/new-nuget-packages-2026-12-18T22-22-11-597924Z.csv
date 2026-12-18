@@ -1,0 +1,10 @@
+created_at,package,version,authors,description
+2026-12-18T21:29:41.317Z,ROBdk97.ScLocalTelemetry,1.0.0,ROBdk97,"Experimental, unofficial .NET client for Star Citizen's local gRPC telemetry service: stream vehicle, actor, weapon and event telemetry as C# records, and discover and trigger in-game actions. Not affiliated with Cloud Imperium Games or RSI."
+2026-12-18T21:30:23.2Z,Rampsend,0.1.0,Rampsend,"Official .NET client for the Rampsend email API: send email, manage profiles, lists, segments, automations, inboxes, webhooks and domains, and verify webhook signatures."
+2026-12-18T21:40:54.75Z,C_NuGetLibrary,1.0.0,Student,Библиотека для демонстрации public и internal
+2026-12-18T21:44:05.653Z,KPI.Core,0.1.0,Igor Sikorsky Kyiv Polytechnic Institute,"Core notions shared by the KPI services: the study group, transliteration, student statuses and the KPI ID contract."
+2026-12-18T21:48:51.113Z,BibleIO.References.Cli,2.0.0,BibleIO,"Command-line parser for multilingual Bible references and passages: text, JSON, OSIS and USFM output, single or batch input."
+2026-12-18T21:48:51.677Z,BibleIO.References,2.0.0,BibleIO,"Parse, format, serialize, and extract multilingual Bible references and rich passage expressions with Unicode and OSIS/USFM support."
+2026-12-18T21:51:02.24Z,AppUp,2.0.0,LyuVV,"A .NET library for checking, downloading and installing application updates."
+2026-12-18T22:01:06.277Z,LgSoundbarClient,1.0.2,Neil Colvin,Independent local network control library for compatible LG soundbars.
+2026-12-18T22:01:20.87Z,LgWebOsClient,1.0.2,Neil Colvin,Independent local network control library for LG webOS televisions.

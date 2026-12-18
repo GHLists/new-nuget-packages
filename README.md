@@ -12,19 +12,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 21:21 UTC
+## Latest list — 2026-12-18 22:22 UTC
 
-New packages created between 2026-12-18 20:19 UTC and 2026-12-18 21:21 UTC.
+New packages created between 2026-12-18 21:21 UTC and 2026-12-18 22:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-18T21-21-24-065106Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-18T22-22-11-597924Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-18 20:20:04 | [Waiin.AIQ](https://www.nuget.org/packages/Waiin.AIQ) | 1.0.3 | Wai Technologies | Monitor LLM cost and usage from a .NET application with an AIQ access token. |
-| 2026-12-18 20:21:04 | [CodaQue.Request](https://www.nuget.org/packages/CodaQue.Request) | 1.0.2 | Sleddie | Package Description |
-| 2026-12-18 20:40:15 | [Epahichan](https://www.nuget.org/packages/Epahichan) | 0.1.0 | Epahichan | Ask a person to sign a PDF with their own certificate, from your server. |
-| 2026-12-18 20:48:16 | [LibChatBackups](https://www.nuget.org/packages/LibChatBackups) | 0.2.0 | LibChatBackups contributors | .NET bindings for LibChatBackups, a cross-format parser, editor and converter f… |
-| 2026-12-18 21:06:29 | [HamzaBarrak.XrmToolBox.EventPipelineInspector](https://www.nuget.org/packages/HamzaBarrak.XrmToolBox.EventPipelineInspector) | 1.2026.12.18 | Hamza BARRAK | Everything Dataverse runs when a record of a table receives a message: plugin s… |
+| 2026-12-18 21:29:41 | [ROBdk97.ScLocalTelemetry](https://www.nuget.org/packages/ROBdk97.ScLocalTelemetry) | 1.0.0 | ROBdk97 | Experimental, unofficial .NET client for Star Citizen's local gRPC telemetry se… |
+| 2026-12-18 21:30:23 | [Rampsend](https://www.nuget.org/packages/Rampsend) | 0.1.0 | Rampsend | Official .NET client for the Rampsend email API: send email, manage profiles, l… |
+| 2026-12-18 21:40:54 | [C_NuGetLibrary](https://www.nuget.org/packages/C_NuGetLibrary) | 1.0.0 | Student | Библиотека для демонстрации public и internal |
+| 2026-12-18 21:44:05 | [KPI.Core](https://www.nuget.org/packages/KPI.Core) | 0.1.0 | Igor Sikorsky Kyiv Polytechni… | Core notions shared by the KPI services: the study group, transliteration, stud… |
+| 2026-12-18 21:48:51 | [BibleIO.References.Cli](https://www.nuget.org/packages/BibleIO.References.Cli) | 2.0.0 | BibleIO | Command-line parser for multilingual Bible references and passages: text, JSON,… |
+| 2026-12-18 21:48:51 | [BibleIO.References](https://www.nuget.org/packages/BibleIO.References) | 2.0.0 | BibleIO | Parse, format, serialize, and extract multilingual Bible references and rich pa… |
+| 2026-12-18 21:51:02 | [AppUp](https://www.nuget.org/packages/AppUp) | 2.0.0 | LyuVV | A .NET library for checking, downloading and installing application updates. |
+| 2026-12-18 22:01:06 | [LgSoundbarClient](https://www.nuget.org/packages/LgSoundbarClient) | 1.0.2 | Neil Colvin | Independent local network control library for compatible LG soundbars. |
+| 2026-12-18 22:01:20 | [LgWebOsClient](https://www.nuget.org/packages/LgWebOsClient) | 1.0.2 | Neil Colvin | Independent local network control library for LG webOS televisions. |
 
 ## Data source
 
