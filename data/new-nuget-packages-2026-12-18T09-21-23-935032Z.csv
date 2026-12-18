@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2026-12-18T08:45:10.077Z,GDGL,0.0.0,NGUST-Project-Team,Godot Galgame Language
+2026-12-18T08:54:23.843Z,Mdturin.InvoiceLint,0.1.1,Md. Mujahedul Azad,"Validate German e-invoices (XRechnung 3.0, UBL and CII) in pure .NET. Runs KoSIT's own XRechnung rule files and gives the same verdicts and findings as the KoSIT validator."
+2026-12-18T08:54:24.747Z,Mdturin.InvoiceLint.Cli,0.1.1,Md. Mujahedul Azad,"Validate German e-invoices (XRechnung, UBL and CII) from the command line, with results that mirror the KoSIT validator."
+2026-12-18T08:55:05.05Z,PaymentProviders.Api.Polar,1.0.0,Roman Lytvyn,.NET client for the Polar API
+2026-12-18T08:56:53.55Z,EasyPeasy.Xml,3.0.0,Matt Channer,XML (DataContractSerializer) support for EasyPeasy clients.
+2026-12-18T08:56:54.29Z,EasyPeasy.Extensions.DependencyInjection,3.0.0,Matt Channer,"Registers EasyPeasy clients with IHttpClientFactory: services.AddEasyPeasyClient<T>(), with handler pooling, DelegatingHandlers and resilience."
+2026-12-18T08:56:54.967Z,EasyPeasy.SkiaSharp,3.0.0,Matt Channer,"Send and receive SkiaSharp images (SKBitmap, SKImage) with EasyPeasy clients."
+2026-12-18T08:57:58.863Z,Robbiblubber.Localization.Controls.Eto,2.5.0,Alexander Lang,The robbiblubber.org Localization Controls Library for Eto.Forms localizes cross-platform user interfaces.
+2026-12-18T09:06:47.33Z,ReactWeaver.Templates,0.1.0,Toma Rosa,Weaving the power of ASP.NET Core and React into one seamless experience. Full Stack SPA Template.
+2026-12-18T09:11:22.373Z,SimdMath,1.0.0,Sunny,SimdMath 是面向.NET10/11，支持 AOT 的纯托管 .NET SIMD 数学库。
