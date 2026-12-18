@@ -1,0 +1,10 @@
+created_at,package,version,authors,description
+2026-12-18T11:25:24.463Z,Statewalk.Seams,1.2.0,Standard Beagle,"Pause points for driving statewalk race models through real code: Seams.At(""point"") compiles to nothing unless STATEWALK_SEAMS is defined, a controller parks and releases threads by scenario actor, and a check proves a normal build carries none of it."
+2026-12-18T11:25:24.987Z,Statewalk.DriverKit,1.2.0,Standard Beagle,The statewalk driver protocol and a host loop for writing statewalk drivers in .NET.
+2026-12-18T11:25:25.497Z,Statewalk,1.2.0,Standard Beagle,"Model-based state testing: write a lifecycle model in KDL, explore every reachable state, export to TLA+ and run TLC, generate scenarios for every transition, pair and forbidden attempt, and run them against your real app through a driver. A mismatch comes back as the shortest path that reproduces…"
+2026-12-18T11:42:48.717Z,Goo.Wasm,0.34.0,Xaz,WebAssembly and WebGPU browser adapter for Goo's declarative .NET UI runtime.
+2026-12-18T12:01:06.417Z,Aiursoft.Dotlang.Analyzers,10.0.77,Aiursoft.Dotlang.Analyzers,Roslyn analyzer ensuring ASP.NET Core localization keys are static string literals extractable by Dotlang.
+2026-12-18T12:08:03.853Z,Testwalk,0.2.5,Standard Beagle,"A test runner for any language that runs the tests likeliest to fail first, reports each failure the moment it happens with the command that reproduces it, and checks your app against a lifecycle model to find state bugs ordinary tests miss. Drivers for .NET, Go, GoogleTest, CTest, Vitest and Playw…"
+2026-12-18T12:12:02.09Z,Dante19973.CaesarCipher,1.0.0,dante19973-cyber,Caesar cipher library for Latin and Ukrainian text.
+2026-12-18T12:13:42.617Z,NewBeeDoc.Filters,1.0.2,geblab,轻量级文件筛选与逐行文本过滤工具库，提供 FileFilter、LineFilter 与 Mock 模式。
+2026-12-18T12:14:13.28Z,z3l.FastHtmlParser.StructuredData,1.9.1,z3l,"Fast JSON-LD reader for .NET 9/10/11, built on z3l.FastHtmlParser: the schema.org structured data of a page (products, offers, prices, breadcrumbs, articles, organizations, reviews) as items with typed getters. Tolerant of the mistakes sites make: raw line breaks in strings, trailing commas, commen…"
