@@ -1,0 +1,13 @@
+created_at,package,version,authors,description
+2026-12-18T04:25:57.377Z,com.EBS.Common.Application.Legacy,1.6.8.101,EBS.Common.Application.Legacy,common application
+2026-12-18T04:34:21.3Z,Bitzsoft.Integrations.FileStorage.S3Compatible,1.0.5,Bitzsoft,S3 兼容对象存储实现 — 零 AWS SDK，基于 HttpClient 与 SigV4 签名
+2026-12-18T04:47:54.44Z,CMyPDF.MuPDFSharp.Native,1.26.1,MuPDF.NET contributors,"Cross-platform .NET 8 bindings for MuPDF with bundled native libraries for Windows x64 and Linux x64 (OCR, barcode, rendering and text extraction)."
+2026-12-18T04:56:00.173Z,BagusErp.Data.MySql,1.2.0,Gravicode Studios,MySQL and MariaDB provider for Bagus ERP.
+2026-12-18T05:09:44.493Z,Holos.Domain,0.8.1,Jesús Alejandro Molina Peñaherrera,"Contratos de dominio para ASP.NET Boilerplate: entidades con compañía, entradas que piden una compañía y excepciones de negocio localizables."
+2026-12-18T05:09:45.057Z,Holos.Architecture,0.8.1,Jesús Alejandro Molina Peñaherrera,"Guardas de arquitectura para proyectos de prueba: entidades con compañía sin DbSet, mensajes con texto fijo y paridad de diccionarios de localización. Devuelven la lista de infractores; no dependen de ningún framework de pruebas."
+2026-12-18T05:09:45.64Z,Holos.Data,0.8.1,Jesús Alejandro Molina Peñaherrera,Seeds versionados y procesamiento por lotes en .NET.
+2026-12-18T05:09:46.133Z,Holos.EFCore,0.8.1,Jesús Alejandro Molina Peñaherrera,Seeds transaccionales y diagnóstico de comandos relacionales para EF Core.
+2026-12-18T05:09:46.663Z,Holos.PostgreSql,0.8.1,Jesús Alejandro Molina Peñaherrera,Cargas binarias para PostgreSQL con EF Core.
+2026-12-18T05:09:47.187Z,Holos.Mapping,0.8.1,Jesús Alejandro Molina Peñaherrera,Generador Rust de mapeos C# tipados y proyecciones LINQ. Requiere rustc al compilar.
+2026-12-18T05:09:47.83Z,Holos.EntityFrameworkCore,0.8.1,Jesús Alejandro Molina Peñaherrera,Compañía activa implícita para ASP.NET Boilerplate (Abp.*): filtro global y asignación automática en inserciones.
+2026-12-18T05:09:48.42Z,Holos.Application,0.8.1,Jesús Alejandro Molina Peñaherrera,Clases base de servicios de aplicación para ASP.NET Boilerplate: CRUD con compañía activa implícita.
