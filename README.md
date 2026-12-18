@@ -12,23 +12,27 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 19:21 UTC
+## Latest list — 2026-12-18 20:19 UTC
 
-New packages created between 2026-12-18 18:19 UTC and 2026-12-18 19:21 UTC.
+New packages created between 2026-12-18 19:21 UTC and 2026-12-18 20:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-18T19-21-03-939712Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-18T20-19-53-894182Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-18 18:22:21 | [Soltes.LeanTesting.Xunit.V4](https://www.nuget.org/packages/Soltes.LeanTesting.Xunit.V4) | 0.2.0 | Wiesław Šoltés | xUnit v4 integration for Lean 4 proof suites (built against the xunit.v3 4.x pa… |
-| 2026-12-18 18:25:48 | [Bevel.Editor](https://www.nuget.org/packages/Bevel.Editor) | 0.15.0 | Khalid Abuhakmeh | Local-only data editor add-on for Bevel: wrap Razor components in <Editable> to… |
-| 2026-12-18 18:35:34 | [Seedance3AI](https://www.nuget.org/packages/Seedance3AI) | 0.1.0 | seedance3ai.video | Unofficial reference package. It contains no code and does not generate video;… |
-| 2026-12-18 18:47:33 | [AlibabaCloud.SDK.QwenB2BMed20261218](https://www.nuget.org/packages/AlibabaCloud.SDK.QwenB2BMed20261218) | 1.0.0 | Alibaba Cloud | Alibaba Cloud QwenB2BMed (20261218) SDK Library for .NET |
-| 2026-12-18 18:51:18 | [Niobium.Facebook.ScrapeCreators](https://www.nuget.org/packages/Niobium.Facebook.ScrapeCreators) | 5.0.102 | Niobium | Read public Facebook Page publications and photos through ScrapeCreators. |
-| 2026-12-18 18:55:05 | [BFC.Sprig.ZeroMQ](https://www.nuget.org/packages/BFC.Sprig.ZeroMQ) | 0.1.0-dev2 | Bruno Cruz | ZeroMQ transport for sprig servers and clients (NetMQ): ROUTER/DEALER for reque… |
-| 2026-12-18 19:08:18 | [TextDates](https://www.nuget.org/packages/TextDates) | 0.1.0 | Abdul Moueed Alvi | Find natural-language dates in text, with their positions: "tomorrow at 5pm", "… |
-| 2026-12-18 19:12:19 | [Pushq.S3](https://www.nuget.org/packages/Pushq.S3) | 1.2.9 | blissfulrays | Amazon S3 fallback store for the pushq .NET client: keeps tasks that couldn't b… |
-| 2026-12-18 19:14:32 | [QuantumTecnology.FalconDataHub](https://www.nuget.org/packages/QuantumTecnology.FalconDataHub) | 0.1.0 | Gustavo Santarosa | SDK C#/.NET oficial do Falcon DataHub — dados públicos do Brasil (placas, CNPJ,… |
+| 2026-12-18 19:31:30 | [RautingTech.FlowTrace](https://www.nuget.org/packages/RautingTech.FlowTrace) | 1.2026.12.2 | RautingTech Inc. | Paste a Dataverse record id or URL and Flow Trace shows everything that touched… |
+| 2026-12-18 19:32:53 | [OutboxKit.EntityFrameworkCore](https://www.nuget.org/packages/OutboxKit.EntityFrameworkCore) | 0.1.0 | Vasco Silva | EF Core support for OutboxKit: outbox messages mapped in your DbContext and sav… |
+| 2026-12-18 19:32:54 | [OutboxKit](https://www.nuget.org/packages/OutboxKit) | 0.1.0 | Vasco Silva | Transactional outbox and inbox for .NET: messages saved in the same transaction… |
+| 2026-12-18 19:32:55 | [OutboxKit.Kafka](https://www.nuget.org/packages/OutboxKit.Kafka) | 0.1.0 | Vasco Silva | Kafka transport for OutboxKit: an idempotent producer with acks from all in-syn… |
+| 2026-12-18 19:32:55 | [OutboxKit.RabbitMQ](https://www.nuget.org/packages/OutboxKit.RabbitMQ) | 0.1.0 | Vasco Silva | RabbitMQ transport for OutboxKit: every outbox message is published as persiste… |
+| 2026-12-18 19:32:56 | [OutboxKit.AzureServiceBus](https://www.nuget.org/packages/OutboxKit.AzureServiceBus) | 0.1.0 | Vasco Silva | Azure Service Bus transport for OutboxKit: every outbox message goes to a queue… |
+| 2026-12-18 19:32:56 | [OutboxKit.AspNetCore](https://www.nuget.org/packages/OutboxKit.AspNetCore) | 0.1.0 | Vasco Silva | ASP.NET Core endpoints for OutboxKit: list dead-lettered messages, send them ag… |
+| 2026-12-18 19:37:31 | [CData.Greenhouse.EntityFrameworkCore10](https://www.nuget.org/packages/CData.Greenhouse.EntityFrameworkCore10) | 26.0.9848 | CData Software, Inc. | Enables you to use standard drivers to connect to Greenhouse objects. Just spec… |
+| 2026-12-18 19:40:02 | [Epahichan.Sign](https://www.nuget.org/packages/Epahichan.Sign) | 0.1.0 | ePahichan | Sign a PDF from a .NET app with the certificate on the person's phone. |
+| 2026-12-18 19:40:07 | [Epahichan.Sign.Windows](https://www.nuget.org/packages/Epahichan.Sign.Windows) | 0.1.0 | ePahichan | Sign a PDF from a Windows app (WinUI, WPF, Windows Forms) with the certificate… |
+| 2026-12-18 19:41:18 | [SqlMigrationGuard](https://www.nuget.org/packages/SqlMigrationGuard) | 1.1.0 | Pratik C. Ghag | Static analyzer, CI gate (SARIF/Markdown), and MCP server that detects producti… |
+| 2026-12-18 19:57:39 | [Epahichan.Sign.Maui](https://www.nuget.org/packages/Epahichan.Sign.Maui) | 0.1.0 | ePahichan | Sign a PDF from a .NET MAUI app with the certificate on the person's phone. |
+| 2026-12-18 20:08:31 | [nmdbx.Orm](https://www.nuget.org/packages/nmdbx.Orm) | 0.15.0.5 | Anatoly Zhmur | Basic object mapping for nmdbx: stores entities marked with [NmdbxEntity] in li… |
 
 ## Data source
 

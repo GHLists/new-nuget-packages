@@ -1,0 +1,14 @@
+created_at,package,version,authors,description
+2026-12-18T19:31:30.677Z,RautingTech.FlowTrace,1.2026.12.2,RautingTech Inc.,"Paste a Dataverse record id or URL and Flow Trace shows everything that touched it on one timeline: cloud flow runs (optionally proven against Power Automate run history, with failed steps listed even when the run says Succeeded), plug-in trace logs with exceptions, classic workflows, system jobs w…"
+2026-12-18T19:32:53.863Z,OutboxKit.EntityFrameworkCore,0.1.0,Vasco Silva,EF Core support for OutboxKit: outbox messages mapped in your DbContext and saved by the same SaveChanges as your entities.
+2026-12-18T19:32:54.41Z,OutboxKit,0.1.0,Vasco Silva,"Transactional outbox and inbox for .NET: messages saved in the same transaction as your data, delivered at least once, handled once."
+2026-12-18T19:32:55.09Z,OutboxKit.Kafka,0.1.0,Vasco Silva,"Kafka transport for OutboxKit: an idempotent producer with acks from all in-sync replicas, keyed by the ordering key so one key stays on one partition."
+2026-12-18T19:32:55.677Z,OutboxKit.RabbitMQ,0.1.0,Vasco Silva,RabbitMQ transport for OutboxKit: every outbox message is published as persistent and only counts as sent once the broker confirms it.
+2026-12-18T19:32:56.34Z,OutboxKit.AzureServiceBus,0.1.0,Vasco Silva,"Azure Service Bus transport for OutboxKit: every outbox message goes to a queue or topic with its outbox id as the MessageId, so duplicate detection can drop a resend."
+2026-12-18T19:32:56.92Z,OutboxKit.AspNetCore,0.1.0,Vasco Silva,"ASP.NET Core endpoints for OutboxKit: list dead-lettered messages, send them again or discard them."
+2026-12-18T19:37:31.277Z,CData.Greenhouse.EntityFrameworkCore10,26.0.9848,"CData Software, Inc.","Enables you to use standard drivers to connect to Greenhouse objects. Just specify your credentials and access tables like Jobs, Offers, Candidates, etc."
+2026-12-18T19:40:02.927Z,Epahichan.Sign,0.1.0,ePahichan,Sign a PDF from a .NET app with the certificate on the person's phone.
+2026-12-18T19:40:07.177Z,Epahichan.Sign.Windows,0.1.0,ePahichan,"Sign a PDF from a Windows app (WinUI, WPF, Windows Forms) with the certificate on the person's phone."
+2026-12-18T19:41:18.113Z,SqlMigrationGuard,1.1.0,Pratik C. Ghag,"Static analyzer, CI gate (SARIF/Markdown), and MCP server that detects production SQL Server & EF Core migration hazards before deployment."
+2026-12-18T19:57:39.11Z,Epahichan.Sign.Maui,0.1.0,ePahichan,Sign a PDF from a .NET MAUI app with the certificate on the person's phone.
+2026-12-18T20:08:31.52Z,nmdbx.Orm,0.15.0.5,Anatoly Zhmur,"Basic object mapping for nmdbx: stores entities marked with [NmdbxEntity] in libmdbx maps, keyed by their [NmdbxPrimaryKey] member and serialized with MessagePack for C#. The mapping is made by a source generator, so it needs no reflection."
