@@ -1,0 +1,15 @@
+created_at,package,version,authors,description
+2026-12-18T03:34:07.01Z,NeoPRIME.GameTools,1.0.0,NeoPRIME,Game utilities for instructional use.
+2026-12-18T03:36:24.453Z,Biglup.TwdiwVerify,0.1.0,Biglup Labs,"Offline verifier for Taiwan Digital Identity Wallet (TWDIW) credentials, presentations and status lists. Unofficial. Carries the twdiw-verify C library as a native library."
+2026-12-18T03:55:49.767Z,PC.Stripe.iOS.TapToPay.Binding,2.0.0,Pirate Chicken,Stripe Tap to Pay on iPhone for .NET MAUI iOS apps: a .NET for iOS binding of Stripe Terminal.
+2026-12-18T03:55:51.937Z,PC.Stripe.iOS.PaymentSheet.Binding,2.0.0,Pirate Chicken,Stripe PaymentSheet for .NET MAUI iOS apps: a .NET for iOS binding of stripe-ios.
+2026-12-18T03:55:53.167Z,OpenRobot.Edge.Plugin.Abstractions,0.1.0,OpenRobot,边缘端应用插件纯契约：清单、插件入口、配置/记录/事件/控制/日志/决策等接口。不依赖 AppSdk。
+2026-12-18T03:56:16.473Z,OpenRobot.Edge.Plugin.AppSdk,0.1.0,OpenRobot,AppSdk 应用插件适配层：配置、记录、事件、控制、日志、指标等契约的 AppSdk 实现与 AddEdgePluginHost 注册入口。
+2026-12-18T03:56:40.603Z,OpenRobot.Edge.Plugin.Cli,0.1.0,OpenRobot,边缘端应用插件本地开发/部署工具：按 appsettings 的 GUID + 版本从 RemoteAPI 还原插件到应用 lib/ 并校验。
+2026-12-18T03:56:53.957Z,OpenRobot.Edge.Plugin.Host,0.1.0,OpenRobot,边缘端应用插件通用宿主：manifest 读取、GUID/版本锁定校验、AssemblyLoadContext 加载、目录与诊断。
+2026-12-18T04:00:57.02Z,PC.Stripe.Android.PaymentSheet.Binding,2.0.0,Pirate Chicken,A .NET for Android binding for presenting the Stripe PaymentSheet.
+2026-12-18T04:01:00.93Z,PC.Stripe.Android.TapToPay.Binding,2.0.0,Pirate Chicken,A .NET for Android binding for collecting Tap to Pay payments with Stripe Terminal.
+2026-12-18T04:06:34.607Z,KmipKit.AspNetCore,1.1.0,The KMIPKit contributors,"KmipKit in ASP.NET Core: the options from configuration, a pool of connections, the envelope, a health check, and the Data Protection key ring sealed with a KMS key."
+2026-12-18T04:10:34.7Z,Chd.Scada,0.1.0,"Mehmet Yoldaş, CHD Team","Industrial PLC and scale communications for .NET 10: OPC UA, Modbus TCP/RTU, Siemens S7, serial scales, and a deterministic mock driver. Connection supervision, batch reads, scaling, and byte-order conversion live here. The package does not know factory business rules."
+2026-12-18T04:10:35.983Z,Chd.Scada.Alerts,0.1.0,"Mehmet Yoldaş, CHD Team","ISA-18.2 alarm evaluation, hysteresis, on/off delay, and email or webhook notification for .NET 10. The package does not know factory business rules."
+2026-12-18T04:10:38.163Z,Chd.Scada.History,0.1.0,"Mehmet Yoldaş, CHD Team","Bounded tag-history buffer, TimescaleDB binary COPY writer, and parameterized trend queries for .NET 10. The package does not know factory business rules."
