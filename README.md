@@ -12,20 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 03:21 UTC
+## Latest list — 2026-12-19 04:18 UTC
 
-New packages created between 2026-12-19 02:23 UTC and 2026-12-19 03:21 UTC.
+New packages created between 2026-12-19 03:21 UTC and 2026-12-19 04:18 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-19T03-21-26-989885Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-19T04-18-59-339206Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-19 02:47:26 | [FastIOCS](https://www.nuget.org/packages/FastIOCS) | 0.1.0 | anthony-sv | Short, fast input and output for competitive programming in C#. |
-| 2026-12-19 02:50:01 | [Ovoni.Common](https://www.nuget.org/packages/Ovoni.Common) | 1.0.1 | tiouo | Shared mod entry point, logging and localization source for Oxygen Not Included… |
-| 2026-12-19 02:50:03 | [Ovoni.Options](https://www.nuget.org/packages/Ovoni.Options) | 1.0.1 | tiouo | JSON settings and main menu options UI source for Oxygen Not Included mods. |
-| 2026-12-19 03:01:12 | [AspireWorkspace.Core](https://www.nuget.org/packages/AspireWorkspace.Core) | 2026.11219.10258 | Ismail Hassani | Shared contract of AspireWorkspace: the local endpoint directory, workspace set… |
-| 2026-12-19 03:01:13 | [AspireWorkspace.Hosting](https://www.nuget.org/packages/AspireWorkspace.Hosting) | 2026.11219.10258 | Ismail Hassani | Aspire AppHost extensions that publish a resource's dynamic endpoints to the As… |
-| 2026-12-19 03:01:14 | [AspireWorkspace.Tool](https://www.nuget.org/packages/AspireWorkspace.Tool) | 2026.11219.10258 | Ismail Hassani | The aspire-workspace dotnet tool: a per-machine YARP gateway that serves every… |
+| 2026-12-19 03:23:30 | [LgSerialClient](https://www.nuget.org/packages/LgSerialClient) | 1.0.0 | Neil Colvin | Independent LG TV RS-232 command and response protocol library. |
+| 2026-12-19 03:27:04 | [FastIOCS.Bundler](https://www.nuget.org/packages/FastIOCS.Bundler) | 0.2.0 | anthony-sv | Builds the single file that a judge needs: your C# solution with the FastIOCS l… |
+| 2026-12-19 03:55:41 | [Tdl.Gen.CSharp](https://www.nuget.org/packages/Tdl.Gen.CSharp) | 0.6.5 | Erik Rasmussen | The csharp backend for TDL, the Type Description Language: tdl gen runs it from… |
+| 2026-12-19 04:03:05 | [Almsora.LlmKit](https://www.nuget.org/packages/Almsora.LlmKit) | 0.1.0 | Almsora | Reliable LLM toolkit for .NET on top of Microsoft.Extensions.AI: typed structur… |
+| 2026-12-19 04:03:33 | [Alex.Framework.Deploy](https://www.nuget.org/packages/Alex.Framework.Deploy) | 2.3.13 | Alex Lee | ctmdms@163.com |
 
 ## Data source
 

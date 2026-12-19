@@ -1,0 +1,6 @@
+created_at,package,version,authors,description
+2026-12-19T03:23:30.777Z,LgSerialClient,1.0.0,Neil Colvin,Independent LG TV RS-232 command and response protocol library.
+2026-12-19T03:27:04.75Z,FastIOCS.Bundler,0.2.0,anthony-sv,Builds the single file that a judge needs: your C# solution with the FastIOCS library pasted below it.
+2026-12-19T03:55:41.523Z,Tdl.Gen.CSharp,0.6.5,Erik Rasmussen,"The csharp backend for TDL, the Type Description Language: tdl gen runs it from PATH to write C# records, enums, and newtypes from a model."
+2026-12-19T04:03:05.777Z,Almsora.LlmKit,0.1.0,Almsora,"Reliable LLM toolkit for .NET on top of Microsoft.Extensions.AI: typed structured output with validation and self-correcting retries, plus token and cost tracking with budget limits."
+2026-12-19T04:03:33.443Z,Alex.Framework.Deploy,2.3.13,Alex Lee,ctmdms@163.com
