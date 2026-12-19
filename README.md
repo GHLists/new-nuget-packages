@@ -12,35 +12,37 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 19:22 UTC
+## Latest list — 2026-12-19 20:20 UTC
 
-New packages created between 2026-12-19 18:20 UTC and 2026-12-19 19:22 UTC.
+New packages created between 2026-12-19 19:22 UTC and 2026-12-19 20:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-19T19-22-09-39832Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-19T20-20-22-050561Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-19 18:25:06 | [ParityKit](https://www.nuget.org/packages/ParityKit) | 1.0.0 | Joel Christner | Reed-Solomon erasure coding and forward error correction for .NET. Recover lost… |
-| 2026-12-19 18:34:55 | [LargeFileDownloader.Core](https://www.nuget.org/packages/LargeFileDownloader.Core) | 1.0.0 | Shadab Shaikh | The cloud-neutral engine of LargeFileDownloader: downloads large files fast by… |
-| 2026-12-19 18:34:56 | [LargeFileDownloader](https://www.nuget.org/packages/LargeFileDownloader) | 1.0.0 | Shadab Shaikh | Serve large files for fast, resumable downloads from ASP.NET Core 3.1 to 11. Tw… |
-| 2026-12-19 18:34:57 | [LargeFileDownloader.Client](https://www.nuget.org/packages/LargeFileDownloader.Client) | 1.0.0 | Shadab Shaikh | .NET client for fast large file downloads from a LargeFileDownloader server or… |
-| 2026-12-19 18:34:58 | [LargeFileDownloader.Storage.Azure](https://www.nuget.org/packages/LargeFileDownloader.Storage.Azure) | 1.0.0 | Shadab Shaikh | Azure Blob Storage for LargeFileDownloader: install it and set "LargeFileDownlo… |
-| 2026-12-19 18:34:58 | [LargeFileDownloader.Storage.AwsS3](https://www.nuget.org/packages/LargeFileDownloader.Storage.AwsS3) | 1.0.0 | Shadab Shaikh | AWS S3 storage for LargeFileDownloader: install it and set "LargeFileDownloader… |
-| 2026-12-19 18:35:00 | [LargeFileDownloader.Storage.Dropbox](https://www.nuget.org/packages/LargeFileDownloader.Storage.Dropbox) | 1.0.0 | Shadab Shaikh | Dropbox storage for LargeFileDownloader: install it and set "LargeFileDownloade… |
-| 2026-12-19 18:35:00 | [LargeFileDownloader.Blazor](https://www.nuget.org/packages/LargeFileDownloader.Blazor) | 1.0.0 | Shadab Shaikh | Blazor download button for large files: <LargeFileDownloadButton FileId="..." /… |
-| 2026-12-19 18:35:01 | [LargeFileDownloader.Wpf](https://www.nuget.org/packages/LargeFileDownloader.Wpf) | 1.0.0 | Shadab Shaikh | Ready-made WPF download dialog and control for large files: LargeFileDownloader… |
-| 2026-12-19 18:35:02 | [LargeFileDownloader.WinForms](https://www.nuget.org/packages/LargeFileDownloader.WinForms) | 1.0.0 | Shadab Shaikh | Ready-made Windows Forms download dialog and control for large files: LargeFile… |
-| 2026-12-19 18:35:03 | [LargeFileDownloader.Maui](https://www.nuget.org/packages/LargeFileDownloader.Maui) | 1.0.0 | Shadab Shaikh | Ready-made .NET MAUI download page and control for large files on Android, iOS,… |
-| 2026-12-19 18:44:02 | [ShiftSoftware.ShiftIdentity.Auth.AspNetCore](https://www.nuget.org/packages/ShiftSoftware.ShiftIdentity.Auth.AspNetCore) | 2026.12.19.2 | aza.asim,Shift Software,Nahro | Package Description |
-| 2026-12-19 18:56:15 | [LyraEuropa.Mail](https://www.nuget.org/packages/LyraEuropa.Mail) | 1.0.0 | LyraEuropa contributors | SMTP sending for .NET applications: text and HTML messages, attachments, batche… |
-| 2026-12-19 18:56:16 | [LyraEuropa.Identity.Contracts](https://www.nuget.org/packages/LyraEuropa.Identity.Contracts) | 1.0.0 | LyraEuropa contributors | Request and response types shared by the LyraEuropa.Identity server and its Bla… |
-| 2026-12-19 18:56:18 | [LyraEuropa.Identity](https://www.nuget.org/packages/LyraEuropa.Identity) | 1.0.0 | LyraEuropa contributors | Accounts, sign-in, sessions, optional organizations, roles and resource permiss… |
-| 2026-12-19 18:56:20 | [LyraEuropa.Identity.Blazor](https://www.nuget.org/packages/LyraEuropa.Identity.Blazor) | 1.0.0 | LyraEuropa contributors | Blazor client of LyraEuropa.Identity: API client, authentication state with in-… |
-| 2026-12-19 18:56:31 | [LyraEuropa.Documents](https://www.nuget.org/packages/LyraEuropa.Documents) | 1.0.0 | LyraEuropa contributors | Create, edit, convert and read Word, Excel, PDF, Markdown and CSV documents, wi… |
-| 2026-12-19 18:59:12 | [LyraEuropa.Installer](https://www.nuget.org/packages/LyraEuropa.Installer) | 1.0.0 | LyraEuropa contributors | Builds Windows Installer packages (MSI) and setup executables for LyraEuropa de… |
-| 2026-12-19 18:59:13 | [LyraEuropa.Installer.Tool](https://www.nuget.org/packages/LyraEuropa.Installer.Tool) | 1.0.0 | LyraEuropa contributors | The lyra-installer command-line tool: builds an MSI and a setup executable for… |
-| 2026-12-19 19:01:56 | [NWPLC](https://www.nuget.org/packages/NWPLC) | 0.6.8 | Ismail Lowkey | Unified Industrial PLC & Modbus Communication Library for C# (.NET). Supports M… |
-| 2026-12-19 19:11:03 | [SafetyFirst.Analyzers](https://www.nuget.org/packages/SafetyFirst.Analyzers) | 0.1.0 | nathan wilson | F# analyzers that warn on partial functions, option .Value, collection indexing… |
+| 2026-12-19 19:41:12 | [Xtarwall.XDefend](https://www.nuget.org/packages/Xtarwall.XDefend) | 0.1.5 | Bhawesh Tibrewal | XDefend: an in-process request guard for ASP.NET Core (the same rules and answe… |
+| 2026-12-19 19:47:27 | [NoMercy.Strict](https://www.nuget.org/packages/NoMercy.Strict) | 0.1.0 | NoMercy Entertainment | The NoMercy strict C# rules as one import: the house analyzers and the build se… |
+| 2026-12-19 19:48:07 | [Montemdraco.Core.Specifications](https://www.nuget.org/packages/Montemdraco.Core.Specifications) | 2026.2.0-alpha0072 | Montemdraco | Package Description |
+| 2026-12-19 19:48:09 | [BorrowedTorch.Deformation](https://www.nuget.org/packages/BorrowedTorch.Deformation) | 0.1.0 | Vladyslav Pysarenko | Thin metal dented by blows, for games: how deep a plate - a breastplate, a helm… |
+| 2026-12-19 19:48:11 | [Montemdraco.Core.Specifications.EntityFrameworkCore](https://www.nuget.org/packages/Montemdraco.Core.Specifications.EntityFrameworkCore) | 2026.2.0-alpha0072 | Montemdraco | Package Description |
+| 2026-12-19 19:49:13 | [Iletops](https://www.nuget.org/packages/Iletops) | 0.1.0 | Makrops | İletops işlem e-postası API'si için .NET istemcisi |
+| 2026-12-19 19:51:48 | [Oppu.Cli](https://www.nuget.org/packages/Oppu.Cli) | 0.1.0 | OppuXrm contributors | oppu: capture masked Dataverse data, metadata and plugin registrations for Oppu… |
+| 2026-12-19 19:51:49 | [Oppu.Host](https://www.nuget.org/packages/Oppu.Host) | 0.1.0 | OppuXrm contributors | oppu-host: runs OppuXrm's in-memory Dataverse and plugin pipeline for JavaScrip… |
+| 2026-12-19 19:51:50 | [OppuXrm.Analyzers](https://www.nuget.org/packages/OppuXrm.Analyzers) | 0.1.0 | OppuXrm contributors | Roslyn analyzers for Dataverse plugin code (OPX1001-OPX1006) and a source gener… |
+| 2026-12-19 19:51:52 | [OppuXrm.Core](https://www.nuget.org/packages/OppuXrm.Core) | 0.1.0 | OppuXrm contributors | In-memory Dataverse for testing plugins, Custom APIs and end-to-end pipelines. |
+| 2026-12-19 19:51:53 | [OppuXrm.Data](https://www.nuget.org/packages/OppuXrm.Data) | 0.1.0 | OppuXrm contributors | Datasets, snapshots, masking, record builders and generators for OppuXrm. |
+| 2026-12-19 19:51:54 | [OppuXrm.PluginAttributes](https://www.nuget.org/packages/OppuXrm.PluginAttributes) | 0.1.0 | OppuXrm contributors | Attributes that declare Dataverse plugin step and image registrations in code,… |
+| 2026-12-19 19:51:56 | [OppuXrm.Registrations](https://www.nuget.org/packages/OppuXrm.Registrations) | 0.1.0 | OppuXrm contributors | Plugin step registrations for OppuXrm: [PluginStep] attributes, spkl, registrat… |
+| 2026-12-19 19:51:57 | [OppuXrm.Security](https://www.nuget.org/packages/OppuXrm.Security) | 0.1.0 | OppuXrm contributors | Dataverse security model for OppuXrm tests: business units, teams, users, roles… |
+| 2026-12-19 19:51:58 | [OppuXrm.Templates](https://www.nuget.org/packages/OppuXrm.Templates) | 0.1.0 | OppuXrm contributors | dotnet new oppu-tests: a test project for Dataverse plugins with OppuXrm (MSTes… |
+| 2026-12-19 19:51:59 | [OppuXrm.Testing](https://www.nuget.org/packages/OppuXrm.Testing) | 0.1.0 | OppuXrm contributors | Test helpers for OppuXrm: replay folders for production plugin failures (xrm.Re… |
+| 2026-12-19 19:52:00 | [OppuXrm.Testing.MSTest](https://www.nuget.org/packages/OppuXrm.Testing.MSTest) | 0.1.0 | OppuXrm contributors | MSTest integration for OppuXrm: attaches the HTML execution trace to the result… |
+| 2026-12-19 19:56:33 | [LyraEuropa.Diagnostics.Core](https://www.nuget.org/packages/LyraEuropa.Diagnostics.Core) | 1.0.0 | LyraEuropa contributors | The host-agnostic part of LyraEuropa.Diagnostics, without the ASP.NET Core shar… |
+| 2026-12-19 19:56:35 | [LyraEuropa.Diagnostics](https://www.nuget.org/packages/LyraEuropa.Diagnostics) | 1.0.0 | LyraEuropa contributors | Minimal, unstyled ASP.NET Core diagnostics pages for the site they are mounted… |
+| 2026-12-19 19:56:37 | [LyraEuropa.Diagnostics.Maui](https://www.nuget.org/packages/LyraEuropa.Diagnostics.Maui) | 1.0.0 | LyraEuropa contributors | The .NET MAUI Blazor Hybrid integration of LyraEuropa.Diagnostics (Windows): on… |
+| 2026-12-19 19:58:32 | [WpfKit.Core](https://www.nuget.org/packages/WpfKit.Core) | 1.0.0 | WpfKit.Core | The view-model side of WpfKit, with no WPF dependency: TreeSearch, the search o… |
+| 2026-12-19 20:00:37 | [z3l.PriceApiRu.Client](https://www.nuget.org/packages/z3l.PriceApiRu.Client) | 1.0.0 | z3l | Клиент PriceAPI (priceapi.ru): цена, наличие, название, фото и характеристики т… |
+| 2026-12-19 20:14:50 | [MacTypes](https://www.nuget.org/packages/MacTypes) | 1.0.0 | Hugh Bellamy | The classic Macintosh Toolbox's basic data types for .NET: Pascal strings (Str1… |
 
 ## Data source
 
