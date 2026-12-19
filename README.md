@@ -12,39 +12,48 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 22:22 UTC
+## Latest list — 2026-12-19 23:22 UTC
 
-New packages created between 2026-12-19 21:21 UTC and 2026-12-19 22:22 UTC.
+New packages created between 2026-12-19 22:22 UTC and 2026-12-19 23:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-19T22-22-21-405533Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-19T23-22-46-211517Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-19 21:22:28 | [Abderrelmsd.Bridge](https://www.nuget.org/packages/Abderrelmsd.Bridge) | 0.1.0 | Abderrahmane El Massaoudi | Dynamic, customer-defined connector framework on Wire: REST, GraphQL and gRPC c… |
-| 2026-12-19 21:22:34 | [Abderrelmsd.Chronicle](https://www.nuget.org/packages/Abderrelmsd.Chronicle) | 0.1.0 | Abderrahmane El Massaoudi | Immutable, tamper-evident audit and history layer: hash-chained entries, PII cr… |
-| 2026-12-19 21:22:38 | [Abderrelmsd.Cistern](https://www.nuget.org/packages/Abderrelmsd.Cistern) | 0.1.0 | Abderrahmane El Massaoudi | High-throughput buffered indexing pipeline with a swappable backing store (Post… |
-| 2026-12-19 21:22:45 | [Abderrelmsd.Keep](https://www.nuget.org/packages/Abderrelmsd.Keep) | 0.1.0 | Abderrahmane El Massaoudi | Secrets vault: encrypted storage, exact-match grants, on-demand rotation with v… |
-| 2026-12-19 21:22:46 | [Abderrelmsd.Keep.Testing](https://www.nuget.org/packages/Abderrelmsd.Keep.Testing) | 0.1.0 | Abderrahmane El Massaoudi | Contract tests for Keep secret-store implementations: prove your ISecretStore b… |
-| 2026-12-19 21:22:51 | [Abderrelmsd.Loom](https://www.nuget.org/packages/Abderrelmsd.Loom) | 0.1.0 | Abderrahmane El Massaoudi | Workflow/rule engine: versioned step graphs, triggers (Mesh events, Metronome s… |
-| 2026-12-19 21:22:55 | [Abderrelmsd.Passport](https://www.nuget.org/packages/Abderrelmsd.Passport) | 0.1.0 | Abderrahmane El Massaoudi | Embedded identity, tenancy and authorization: password/OIDC/SAML/LDAP/passkey a… |
-| 2026-12-19 21:23:39 | [DataStudio.Wolverine](https://www.nuget.org/packages/DataStudio.Wolverine) | 3.1.0 | Marko Lahma | The Wolverine pages of Data Studio: the message stores, dead letters, stuck and… |
-| 2026-12-19 21:36:51 | [Pmad.AI.OpenAI](https://www.nuget.org/packages/Pmad.AI.OpenAI) | 0.0.8 | Julien Etelain | OpenAI SDK companion extensions for Pmad.AI, providing non-standard reasoning m… |
-| 2026-12-19 21:50:06 | [Fuaran.Facts.Trust](https://www.nuget.org/packages/Fuaran.Facts.Trust) | 0.6.0 | Andrew J. Willshire | Fuaran.Facts.Trust - thin, Fable-clean companion projecting Fuaran.Facts Disclo… |
-| 2026-12-19 22:03:06 | [Solder.Drivers.Bmi160](https://www.nuget.org/packages/Solder.Drivers.Bmi160) | 1.0.20261219.1 | meruune | Zero-GC Bosch BMI160 6-axis IMU driver over System.Device.Spi.SpiDevice or Syst… |
-| 2026-12-19 22:03:08 | [Solder.Drivers.Mpu6050](https://www.nuget.org/packages/Solder.Drivers.Mpu6050) | 1.0.20261219.1 | meruune | Zero-GC MPU-6050 6-axis IMU driver over System.Device.I2c.I2cDevice. |
-| 2026-12-19 22:03:10 | [Solder.Drivers.Mt6701](https://www.nuget.org/packages/Solder.Drivers.Mt6701) | 1.0.20261219.1 | meruune | Zero-GC MT6701 14-bit magnetic encoder driver over System.Device.Spi.SpiDevice… |
-| 2026-12-19 22:03:11 | [Solder.ImuFusion](https://www.nuget.org/packages/Solder.ImuFusion) | 1.0.20261219.1 | meruune | Pure netstandard2.1 zero-GC IMU sensor abstractions, mount axis remapping, and… |
-| 2026-12-19 22:03:13 | [Solder.NanoCompat](https://www.nuget.org/packages/Solder.NanoCompat) | 1.0.20261219.1 | meruune | Source-compatibility package exposing nanoFramework.Hardware.Esp32 and nanoFram… |
-| 2026-12-19 22:03:15 | [Solder.Sdk](https://www.nuget.org/packages/Solder.Sdk) | 1.0.20261219.1 | meruune | Solder bare-metal C# SDK: zero-GC System.Device.* runtime, Roslyn PAC generator… |
-| 2026-12-19 22:03:18 | [Solder.Templates](https://www.nuget.org/packages/Solder.Templates) | 1.0.20261219.1 | meruune | Project templates (empty and blinky) for Solder native-compiled C# microcontrol… |
-| 2026-12-19 22:03:19 | [Solder.UnitsCompat](https://www.nuget.org/packages/Solder.UnitsCompat) | 1.0.20261219.1 | meruune | Zero-GC, float-backed UnitsNet-compatible physical quantity structs for bare-me… |
-| 2026-12-19 22:04:04 | [Meziantou.Framework.Pdf.TrustedLists](https://www.nuget.org/packages/Meziantou.Framework.Pdf.TrustedLists) | 1.0.0 | meziantou | Reads the trusted lists of the European Union (ETSI TS 119 612) for Meziantou.F… |
-| 2026-12-19 22:04:12 | [Meziantou.Framework.Unicode.Hyphenation](https://www.nuget.org/packages/Meziantou.Framework.Unicode.Hyphenation) | 1.0.0 | meziantou | Hyphenation dictionaries of 46 languages, compiled from the patterns of hyph-ut… |
-| 2026-12-19 22:07:36 | [CanDoItAll.FileTools.FileInteraction.Spreadsheet](https://www.nuget.org/packages/CanDoItAll.FileTools.FileInteraction.Spreadsheet) | 0.4.0 | CanDoItAll | Optional bounded XLSX preview renderer for FileInteraction. |
-| 2026-12-19 22:09:58 | [Mohr.Jonas.ObjMpr.Inversion](https://www.nuget.org/packages/Mohr.Jonas.ObjMpr.Inversion) | 0.1.1 | Jonas Mohr | Extension for ObjMpr that creates an inverse mapper, for example to map a view… |
-| 2026-12-19 22:09:59 | [Mohr.Jonas.ObjMpr](https://www.nuget.org/packages/Mohr.Jonas.ObjMpr) | 0.1.1 | Jonas Mohr | Lightweight object-to-object mapper for .NET. Bindings are configured once with… |
-| 2026-12-19 22:11:54 | [LegacyTeam.RuntimeGizmos](https://www.nuget.org/packages/LegacyTeam.RuntimeGizmos) | 1.0.0 | LegacyTeam | BepInEx/Unity IMGUI library for rendering in-game gizmos |
-| 2026-12-19 22:12:27 | [Asdamir.Data.Oracle](https://www.nuget.org/packages/Asdamir.Data.Oracle) | 0.9.0 | Asdamir | Oracle Database for Asdamir: a connection factory behind Asdamir.Core's IDbConn… |
+| 2026-12-19 22:23:58 | [EyeKit.Forms](https://www.nuget.org/packages/EyeKit.Forms) | 1.0.0 | Peter van de Pas | EyeKit.Forms: what DataEye and InfoEye share for form templates: the templates… |
+| 2026-12-19 22:24:48 | [EyeKit.Controls](https://www.nuget.org/packages/EyeKit.Controls) | 1.0.0 | Peter van de Pas | EyeKit.Controls: what DataEye and InfoEye share on screen, for Avalonia: an edi… |
+| 2026-12-19 22:27:23 | [Abderrelmsd.Passport.Server](https://www.nuget.org/packages/Abderrelmsd.Passport.Server) | 0.7.0 | Abderrahmane El Massaoudi | OAuth 2.0 / OpenID Connect server for Passport on OpenIddict: authorization cod… |
+| 2026-12-19 22:27:27 | [Abderrelmsd.Signal](https://www.nuget.org/packages/Abderrelmsd.Signal) | 0.4.0 | Abderrahmane El Massaoudi | Multi-channel notifications (email, SMS, push, in-app) on Relay: per-tenant tem… |
+| 2026-12-19 22:27:30 | [Abderrelmsd.Silo](https://www.nuget.org/packages/Abderrelmsd.Silo) | 0.2.1 | Abderrahmane El Massaoudi | Provider-agnostic, tenant-scoped immutable blob storage (S3, Azure Blob, local… |
+| 2026-12-19 22:27:34 | [Abderrelmsd.Verdict](https://www.nuget.org/packages/Abderrelmsd.Verdict) | 0.1.1 | Abderrahmane El Massaoudi | Rules as data on Microsoft RulesEngine: domains with fact and output schemas, v… |
+| 2026-12-19 22:33:08 | [Abderrelmsd.Atrium](https://www.nuget.org/packages/Abderrelmsd.Atrium) | 0.1.0 | Abderrahmane El Massaoudi | Back-office admin scaffolding (Blazor): modules contribute their own admin page… |
+| 2026-12-19 22:33:24 | [Abderrelmsd.Kiln](https://www.nuget.org/packages/Abderrelmsd.Kiln) | 0.5.0 | Abderrahmane El Massaoudi | Template + data rendering engine: HTML (Scriban), PDF (QuestPDF), XLSX (ClosedX… |
+| 2026-12-19 22:33:38 | [Abderrelmsd.Slate](https://www.nuget.org/packages/Abderrelmsd.Slate) | 0.1.0 | Abderrahmane El Massaoudi | Availability, calendar and slot management for booking: resources, recurring av… |
+| 2026-12-19 22:33:43 | [Abderrelmsd.Strata](https://www.nuget.org/packages/Abderrelmsd.Strata) | 0.1.0 | Abderrahmane El Massaoudi | Read/query layer over Cistern: a small query DSL translated for the backing sto… |
+| 2026-12-19 22:33:47 | [Masterly.Specification.EntityFrameworkCore](https://www.nuget.org/packages/Masterly.Specification.EntityFrameworkCore) | 3.0.0 | Ahmad Al-Freihat | Entity Framework Core support for Masterly.Specification: applies query specifi… |
+| 2026-12-19 22:33:49 | [Abderrelmsd.Tally](https://www.nuget.org/packages/Abderrelmsd.Tally) | 0.2.0 | Abderrahmane El Massaoudi | Usage-event ingestion and aggregation feeding billing: buffered writes, hourly/… |
+| 2026-12-19 22:33:55 | [Abderrelmsd.Weave](https://www.nuget.org/packages/Abderrelmsd.Weave) | 0.3.0 | Abderrahmane El Massaoudi | Field mapping, schema diffing and pluggable conflict resolution on top of Bridg… |
+| 2026-12-19 22:36:19 | [image-mcp](https://www.nuget.org/packages/image-mcp) | 1.0.0 | justinmstuart | MCP server that lets AI assistants search and fetch images from Unsplash. |
+| 2026-12-19 22:37:22 | [Abderrelmsd.Compass](https://www.nuget.org/packages/Abderrelmsd.Compass) | 0.1.0 | Abderrahmane El Massaoudi | Tenant-scoped business search on Cistern + Strata: relevance ranking, faceting… |
+| 2026-12-19 22:38:32 | [Abderrelmsd.Ferry](https://www.nuget.org/packages/Abderrelmsd.Ferry) | 0.2.1 | Abderrahmane El Massaoudi | Bulk data import/export: streamed CSV/JSON/JSONL, Weave field mapping, batched… |
+| 2026-12-19 22:38:39 | [Abderrelmsd.Gate](https://www.nuget.org/packages/Abderrelmsd.Gate) | 0.1.0 | Abderrahmane El Massaoudi | API rate limiting and per-tenant/per-plan quota enforcement tied to Tally, on A… |
+| 2026-12-19 22:38:46 | [Abderrelmsd.Lens](https://www.nuget.org/packages/Abderrelmsd.Lens) | 0.1.0 | Abderrahmane El Massaoudi | Cross-tenant, ops-only observability on Cistern + Strata: logs, traces, metrics… |
+| 2026-12-19 22:38:54 | [Abderrelmsd.Settle](https://www.nuget.org/packages/Abderrelmsd.Settle) | 0.2.0 | Abderrahmane El Massaoudi | Split settlement, payouts and a provider-agnostic double-entry ledger (Coin amo… |
+| 2026-12-19 22:38:57 | [Abderrelmsd.Settle.Testing](https://www.nuget.org/packages/Abderrelmsd.Settle.Testing) | 0.2.0 | Abderrahmane El Massaoudi | Contract tests for Settle payment-provider adapters: prove your ISettlementProv… |
+| 2026-12-19 22:39:03 | [Abderrelmsd.Tunnel](https://www.nuget.org/packages/Abderrelmsd.Tunnel) | 0.1.0 | Abderrahmane El Massaoudi | Reverse-tunnel gateway and agent: reach systems behind a customer firewall over… |
+| 2026-12-19 22:39:09 | [Abderrelmsd.Warden](https://www.nuget.org/packages/Abderrelmsd.Warden) | 0.2.0 | Abderrahmane El Massaoudi | Signed webhook delivery: HMAC (Standard Webhooks) signatures, Keep-held signing… |
+| 2026-12-19 22:47:20 | [FunctionInjection.AI](https://www.nuget.org/packages/FunctionInjection.AI) | 0.1.0 | Kevin Valmorbida | The functions of Function Injection as tools for a chat client of Microsoft.Ext… |
+| 2026-12-19 22:47:20 | [FunctionInjection.Mcp](https://www.nuget.org/packages/FunctionInjection.Mcp) | 0.1.0 | Kevin Valmorbida | The functions of Function Injection as tools of an MCP server, next to the tool… |
+| 2026-12-19 22:47:21 | [FunctionInjection](https://www.nuget.org/packages/FunctionInjection) | 0.1.0 | Kevin Valmorbida | Every operation of an application as an injected function: a delegate type made… |
+| 2026-12-19 22:58:37 | [Fuaran.AI.Structured](https://www.nuget.org/packages/Fuaran.AI.Structured) | 0.2.0 | Andrew J. Willshire | Fuaran.AI.Structured — fail-closed constrained-decoding capability negotiation,… |
+| 2026-12-19 23:03:59 | [Beskar.Pipelines](https://www.nuget.org/packages/Beskar.Pipelines) | 11.0.0 | Marvin Drude | Ultra-fast, NativeAOT-ready, compile-time struct-continuation command, query, s… |
+| 2026-12-19 23:04:00 | [Beskar.Pipelines.Audit](https://www.nuget.org/packages/Beskar.Pipelines.Audit) | 11.0.0 | Marvin Drude | Compile-time conditional Beskar.Audit compliance stage recording pipeline comma… |
+| 2026-12-19 23:04:00 | [Beskar.Pipelines.Contracts](https://www.nuget.org/packages/Beskar.Pipelines.Contracts) | 11.0.0 | Marvin Drude | Zero-reflection contracts, transport capabilities, attributes, enums, and model… |
+| 2026-12-19 23:04:01 | [Beskar.Pipelines.FeatureFlags](https://www.nuget.org/packages/Beskar.Pipelines.FeatureFlags) | 11.0.0 | Marvin Drude | Compile-time conditional Beskar.FeatureFlags gating stage enabling zero-allocat… |
+| 2026-12-19 23:04:02 | [Beskar.Pipelines.AspNetCore](https://www.nuget.org/packages/Beskar.Pipelines.AspNetCore) | 11.0.0 | Marvin Drude | Pooled zero-allocation ASP.NET Core transport adapter, PipeReader/PipeWriter st… |
+| 2026-12-19 23:04:02 | [Beskar.Pipelines.Mqtt](https://www.nuget.org/packages/Beskar.Pipelines.Mqtt) | 11.0.0 | Marvin Drude | MQTT v5.0 distributed event bridge and cluster-wide token revocation synchroniz… |
+| 2026-12-19 23:07:35 | [Fuaran.Facts.Claims](https://www.nuget.org/packages/Fuaran.Facts.Claims) | 0.7.0 | Andrew J. Willshire | Fuaran.Facts.Claims - Fable-clean reference implementation of FACT_WIRE.md Revi… |
+| 2026-12-19 23:10:58 | [VQF.NET](https://www.nuget.org/packages/VQF.NET) | 0.1.0 | Daniel Laidig,Roman Ondráček | A Versatile Quaternion-based Filter for IMU Orientation Estimation (pure C# por… |
 
 ## Data source
 
