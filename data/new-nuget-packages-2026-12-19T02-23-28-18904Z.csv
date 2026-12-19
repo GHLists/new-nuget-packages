@@ -1,0 +1,9 @@
+created_at,package,version,authors,description
+2026-12-19T01:24:40.15Z,Beskar.Audit.Sinks,11.0.0,Marvin Drude,"High-performance built-in audit sinks, sharded buffering, sampling, deduplication, and failover pipelines for Beskar.Audit."
+2026-12-19T01:24:40.977Z,Beskar.Audit.Contracts,11.0.0,Marvin Drude,"Core contracts, attributes, models, and abstractions for the Beskar.Audit framework."
+2026-12-19T01:24:41.77Z,Beskar.Audit.PostgreSql,11.0.0,Marvin Drude,Native high-throughput PostgreSQL audit sink (binary COPY) and query store adapter backed by Npgsql for Beskar.Audit.
+2026-12-19T01:24:42.52Z,Beskar.Audit.Mqtt,11.0.0,Marvin Drude,NativeAOT-compatible MQTT transport adapter for Beskar.Audit enabling publishing and ingesting audit records over Beskar.Mqtt clients and servers.
+2026-12-19T01:24:43.357Z,Beskar.Audit,11.0.0,Marvin Drude,"High-performance, zero-reflection, source-generated enterprise audit framework with cryptographic hash-chaining, localization, and pluggable sinks backed by Beskar.Memory."
+2026-12-19T01:24:44.177Z,Beskar.Audit.EntityFrameworkCore,11.0.0,Marvin Drude,"Entity Framework Core storage adapter, batch fast-path writer, and query store for Beskar.Audit."
+2026-12-19T01:53:25.007Z,Tellurian.Trains.Models.Diagrams,1.9.0,Stefan Fjällemark,"Draws the topology of a model railway layout: the interface for diagram styles, the print style (on white, in the colours of the timetable stretches), and the Blazor view that shows a drawn diagram as SVG. Used by the Timetable Planner and Tellurian Dispatch. Builds on Tellurian.Trains.Models.Timet…"
+2026-12-19T02:02:43.427Z,SharpNinja.Avalonia.RemoteControl.Client,0.8.1,Sharp Ninja,Typed gRPC and bridge client for Avalonia Remote Control.
