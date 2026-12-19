@@ -1,0 +1,5 @@
+created_at,package,version,authors,description
+2026-12-19T06:48:42.957Z,Duxel.Speech,0.5.11,dimohy,On-device Moonshine Tiny speech recognition for Duxel applications. Model weights are acquired separately.
+2026-12-19T06:59:31.65Z,MailTd,3.0.0,Mail.td,Official .NET client for Mail.td mailboxes and private email testing over HTTP API v2.
+2026-12-19T07:12:25.083Z,Tesserae.Themes.Indigo,26.12.75124,Curiosity GmbH,"A utility-first web app look as a Tesserae custom theme: Inter, cool gray neutrals, one indigo accent, inset 1px rings on inputs, a 2px indigo focus ring, rounded-md corners and soft layered shadows. Light and dark."
+2026-12-19T07:13:18.923Z,NotifyHub.Client,0.1.1,NotifyHub Authors,NotifyHub 多语言通知推送服务 - .NET / C# 客户端

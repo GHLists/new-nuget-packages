@@ -12,18 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 06:22 UTC
+## Latest list — 2026-12-19 07:20 UTC
 
-New packages created between 2026-12-19 05:19 UTC and 2026-12-19 06:22 UTC.
+New packages created between 2026-12-19 06:22 UTC and 2026-12-19 07:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-19T06-22-34-195576Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-19T07-20-47-87039Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-19 05:24:53 | [Cynosura.IdentityServer](https://www.nuget.org/packages/Cynosura.IdentityServer) | 0.6.0 | Vassily Ivanov | Cynosura IdentityServer helpers |
-| 2026-12-19 05:32:32 | [ValidadoresBR](https://www.nuget.org/packages/ValidadoresBR) | 1.0.0 | Williamson | Validadores brasileiros em C# sem dependências: CPF, CNPJ (inclusive o novo CNP… |
-| 2026-12-19 05:41:41 | [Litsea](https://www.nuget.org/packages/Litsea) | 0.18.0 | Minoru Osuka | .NET binding for Litsea, a compact word segmenter and part-of-speech tagger wit… |
-| 2026-12-19 05:45:42 | [Wenczeslaw.HelixToolkit.Avalonia.SharpDX](https://www.nuget.org/packages/Wenczeslaw.HelixToolkit.Avalonia.SharpDX) | 3.1.2 | JeremyAnsel, Lunci, objo, Wen… | Unofficial Avalonia 12 (12.0.0+) port of HelixToolkit.Avalonia.SharpDX based on… |
+| 2026-12-19 06:48:42 | [Duxel.Speech](https://www.nuget.org/packages/Duxel.Speech) | 0.5.11 | dimohy | On-device Moonshine Tiny speech recognition for Duxel applications. Model weigh… |
+| 2026-12-19 06:59:31 | [MailTd](https://www.nuget.org/packages/MailTd) | 3.0.0 | Mail.td | Official .NET client for Mail.td mailboxes and private email testing over HTTP… |
+| 2026-12-19 07:12:25 | [Tesserae.Themes.Indigo](https://www.nuget.org/packages/Tesserae.Themes.Indigo) | 26.12.75124 | Curiosity GmbH | A utility-first web app look as a Tesserae custom theme: Inter, cool gray neutr… |
+| 2026-12-19 07:13:18 | [NotifyHub.Client](https://www.nuget.org/packages/NotifyHub.Client) | 0.1.1 | NotifyHub Authors | NotifyHub 多语言通知推送服务 - .NET / C# 客户端 |
 
 ## Data source
 
