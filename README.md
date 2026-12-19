@@ -12,33 +12,33 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 13:23 UTC
+## Latest list — 2026-12-19 14:21 UTC
 
-New packages created between 2026-12-19 12:20 UTC and 2026-12-19 13:23 UTC.
+New packages created between 2026-12-19 13:23 UTC and 2026-12-19 14:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-19T13-23-09-549904Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-19T14-21-18-51096Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-19 12:27:01 | [NanoHttp.OpcUa](https://www.nuget.org/packages/NanoHttp.OpcUa) | 1.4.3 | cnefan31 | 基于 NanoHttp 传输层的 OPC UA 服务端库：UA-TCP 二进制协议、SecurityPolicy None、点位注册与数据更新、外部客户端读写… |
-| 2026-12-19 12:28:45 | [S1kdTools.Schemas](https://www.nuget.org/packages/S1kdTools.Schemas) | 26.12.9622 | S1kdTools contributors | The official flat XML schemas of every S1000D issue hosted at s1000d.org (2.3,… |
-| 2026-12-19 12:30:49 | [Codalus.Testing.Avalonia](https://www.nuget.org/packages/Codalus.Testing.Avalonia) | 1.0.0 | Codalus IDE contributors | Pictures of failed Avalonia.Headless tests (M74b): when an xUnit v3 test on Ava… |
-| 2026-12-19 12:34:54 | [Escendit.Orleans.Streaming.Nats](https://www.nuget.org/packages/Escendit.Orleans.Streaming.Nats) | 10.4.2 | Escendit | Orleans stream provider for NATS JetStream. |
-| 2026-12-19 12:48:58 | [GenericMcp.SqlServer](https://www.nuget.org/packages/GenericMcp.SqlServer) | 1.0.0 | Generic MCP Contributors | Generic read-only MCP server for SQL Server: AST-checked SELECT queries in roll… |
-| 2026-12-19 12:55:06 | [GenericMcp.Keycloak](https://www.nuget.org/packages/GenericMcp.Keycloak) | 1.0.0 | Generic MCP Contributors | Generic MCP server for Keycloak 21+: groups, attributes (with post-write verifi… |
-| 2026-12-19 12:55:20 | [GenericMcp.Elasticsearch](https://www.nuget.org/packages/GenericMcp.Elasticsearch) | 1.0.0 | Generic MCP Contributors | Generic read-only MCP server for Elasticsearch log search with strict target al… |
-| 2026-12-19 12:55:41 | [GenericMcp.Camunda](https://www.nuget.org/packages/GenericMcp.Camunda) | 1.0.0 | Generic MCP Contributors | Generic MCP server for Camunda 7 and Camunda 8: request investigation, instance… |
-| 2026-12-19 12:55:55 | [GenericMcp.ArcGis](https://www.nuget.org/packages/GenericMcp.ArcGis) | 1.0.0 | Generic MCP Contributors | Generic read-only MCP server for ArcGIS Server: service and layer inspection, a… |
-| 2026-12-19 12:58:24 | [SmartHopper.ProviderSdk](https://www.nuget.org/packages/SmartHopper.ProviderSdk) | 1.0.0 | Marc Roca Musach + SmartHoppe… | Stable, MIT-licensed SDK for building SmartHopper AI provider plugins (e.g. Sma… |
-| 2026-12-19 13:04:49 | [PolishInterest](https://www.nuget.org/packages/PolishInterest) | 1.0.0 | Michał Gołacki | Biblioteka do liczenia odsetek zgodnie z polskimi przepisami. |
-| 2026-12-19 13:06:16 | [LicenseKey.Client](https://www.nuget.org/packages/LicenseKey.Client) | 1.0.0 | LicenseKey | Client library for the LicenseKey licensing platform: online and offline activa… |
-| 2026-12-19 13:06:16 | [LicenseKey.Contracts](https://www.nuget.org/packages/LicenseKey.Contracts) | 1.0.0 | LicenseKey | Request/response contracts shared by the LicenseKey Web API and the LicenseKey… |
-| 2026-12-19 13:07:31 | [CADability.LegacyBinary](https://www.nuget.org/packages/CADability.LegacyBinary) | 2.0.0 | FriendsOfCADability | Reads project files (cdb) in the binary format of CADability 1.x, which used th… |
-| 2026-12-19 13:07:32 | [CADability.Printing.Gdi](https://www.nuget.org/packages/CADability.Printing.Gdi) | 2.0.0 | FriendsOfCADability | Prints the layouts of CADability with GDI+ (Windows only): GdiPrinting.Print(vi… |
-| 2026-12-19 13:12:31 | [ExpansionStore.Templates](https://www.nuget.org/packages/ExpansionStore.Templates) | 1.0.0 | Hj | dotnet new templates for Expansion Store mods (SPT 4.1): a server mod with a ta… |
-| 2026-12-19 13:12:53 | [ExpansionStore.Api](https://www.nuget.org/packages/ExpansionStore.Api) | 1.0.0 | Hj | Add tabs, cards, rules, sales, codes and tokens to the Expansion Store (SPT 4.1… |
-| 2026-12-19 13:13:35 | [ValenceWorks.Rivetline.Cli](https://www.nuget.org/packages/ValenceWorks.Rivetline.Cli) | 1.0.0 | Valence Works | Build locked OCI distributions with Rivetline. |
-| 2026-12-19 13:14:54 | [DylansTechStack.Pro.Tenancy.DataLoaders](https://www.nuget.org/packages/DylansTechStack.Pro.Tenancy.DataLoaders) | 0.35.0 | Dylan Snel | GreenDonut DataLoaders over Tenancy's services: seats, roles, units, invitation… |
+| 2026-12-19 13:24:10 | [PersianHolidays](https://www.nuget.org/packages/PersianHolidays) | 1.0.0 | Hamid Reza Ashkiyan | Bilingual holiday and observance data for the Jalali, Gregorian, and Hijri cale… |
+| 2026-12-19 13:26:44 | [Beskar.FeatureFlags.Contracts](https://www.nuget.org/packages/Beskar.FeatureFlags.Contracts) | 11.0.0 | Marvin Drude | Zero-reflection contracts, attributes, enums, models, and interfaces for Beskar… |
+| 2026-12-19 13:26:45 | [Beskar.FeatureFlags](https://www.nuget.org/packages/Beskar.FeatureFlags) | 11.0.0 | Marvin Drude | Ultra-fast, NativeAOT-ready, source-generated feature flags and live configurat… |
+| 2026-12-19 13:26:46 | [Beskar.FeatureFlags.Audit](https://www.nuget.org/packages/Beskar.FeatureFlags.Audit) | 11.0.0 | Marvin Drude | Automatic Beskar.Audit integration adapter for Beskar.FeatureFlags logging ever… |
+| 2026-12-19 13:26:46 | [Beskar.FeatureFlags.EntityFrameworkCore](https://www.nuget.org/packages/Beskar.FeatureFlags.EntityFrameworkCore) | 11.0.0 | Marvin Drude | Entity Framework Core persistence adapter for Beskar.FeatureFlags combining dur… |
+| 2026-12-19 13:26:47 | [Beskar.FeatureFlags.Mqtt](https://www.nuget.org/packages/Beskar.FeatureFlags.Mqtt) | 11.0.0 | Marvin Drude | Sub-millisecond cluster synchronization adapter for Beskar.FeatureFlags using r… |
+| 2026-12-19 13:32:00 | [EsUtil.Feature.ColorSelector.Core](https://www.nuget.org/packages/EsUtil.Feature.ColorSelector.Core) | 0.14.0 | tomokuni | 色選択コントロールの UI 非依存の計算層と提示層（タブ構成・表示テキスト・適用計画・レイアウト計算）。 |
+| 2026-12-19 13:41:24 | [PhoenixReadApi](https://www.nuget.org/packages/PhoenixReadApi) | 0.1.0 | LanZhan-Harmony | 红果免费短剧 API。 支持剧库浏览、搜索、分集播放、弹幕、评论、收藏与历史记录等功能。 兼容 NativeAOT。 |
+| 2026-12-19 13:53:29 | [LiteDB_Net](https://www.nuget.org/packages/LiteDB_Net) | 10.0.0 | Maurício David | LiteDB - A lightweight embedded .NET NoSQL document store in a single datafile |
+| 2026-12-19 13:54:04 | [Zellwo.Sdk](https://www.nuget.org/packages/Zellwo.Sdk) | 0.1.0 | Zellwo | Typed .NET client for the Zellwo Basic API, with async methods and ASP.NET Core… |
+| 2026-12-19 14:01:07 | [MacOSRoman](https://www.nuget.org/packages/MacOSRoman) | 1.0.0 | Hugh Bellamy | Fast conversion between Mac OS Roman, the character set of classic Macintosh te… |
+| 2026-12-19 14:05:49 | [FortytwoAIUniverse.App.Mcp](https://www.nuget.org/packages/FortytwoAIUniverse.App.Mcp) | 2026.12.0 | Fortytwo | The .NET tool a coding agent's editor starts in a Fortytwo AI Universe .NET app… |
+| 2026-12-19 14:05:51 | [FortytwoAIUniverse.App.Runtime](https://www.nuget.org/packages/FortytwoAIUniverse.App.Runtime) | 2026.12.0 | Fortytwo | The platform-owned server of a Fortytwo AI Universe .NET app: sign-in guards, t… |
+| 2026-12-19 14:05:52 | [FortytwoAIUniverse.DesignSystem](https://www.nuget.org/packages/FortytwoAIUniverse.DesignSystem) | 2026.12.0 | Fortytwo | Razor components, styles and design tokens for AI Universe apps built with ASP.… |
+| 2026-12-19 14:08:50 | [Fuaran.Trust.Room](https://www.nuget.org/packages/Fuaran.Trust.Room) | 0.2.0 | Andrew J. Willshire | Fuaran.Trust.Room: pure, Fact-free, Fable-clean RFC 9180 HPKE (DHKEM(P-256, HKD… |
+| 2026-12-19 14:10:49 | [DynamicDave.Umbraco.ListNavigator](https://www.nuget.org/packages/DynamicDave.Umbraco.ListNavigator) | 19.0.0 | DynamicDave | Better paging for Umbraco backoffice list views: count, go to page, page size,… |
+| 2026-12-19 14:11:06 | [FortytwoAIUniverse.Template.WebPortal](https://www.nuget.org/packages/FortytwoAIUniverse.Template.WebPortal) | 2026.12.0 | Fortytwo | The dotnet new template of a Fortytwo AI Universe app on ASP.NET Core: server-r… |
+| 2026-12-19 14:14:09 | [AlliedBits.LicenseKeyLib](https://www.nuget.org/packages/AlliedBits.LicenseKeyLib) | 1.0.0 | Allied Bits Ltd. | Validates signed licence keys offline: a compact, fully specified key format in… |
+| 2026-12-19 14:14:13 | [AlliedBits.LicenseKeyLib.Generation](https://www.nuget.org/packages/AlliedBits.LicenseKeyLib.Generation) | 1.0.0 | Allied Bits Ltd. | Generates signed licence keys for AlliedBits.LicenseKeyLib: signs with the priv… |
 
 ## Data source
 
