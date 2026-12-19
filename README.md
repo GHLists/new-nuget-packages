@@ -12,37 +12,34 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 20:20 UTC
+## Latest list — 2026-12-19 21:21 UTC
 
-New packages created between 2026-12-19 19:22 UTC and 2026-12-19 20:20 UTC.
+New packages created between 2026-12-19 20:20 UTC and 2026-12-19 21:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-19T20-20-22-050561Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-19T21-21-21-317294Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-19 19:41:12 | [Xtarwall.XDefend](https://www.nuget.org/packages/Xtarwall.XDefend) | 0.1.5 | Bhawesh Tibrewal | XDefend: an in-process request guard for ASP.NET Core (the same rules and answe… |
-| 2026-12-19 19:47:27 | [NoMercy.Strict](https://www.nuget.org/packages/NoMercy.Strict) | 0.1.0 | NoMercy Entertainment | The NoMercy strict C# rules as one import: the house analyzers and the build se… |
-| 2026-12-19 19:48:07 | [Montemdraco.Core.Specifications](https://www.nuget.org/packages/Montemdraco.Core.Specifications) | 2026.2.0-alpha0072 | Montemdraco | Package Description |
-| 2026-12-19 19:48:09 | [BorrowedTorch.Deformation](https://www.nuget.org/packages/BorrowedTorch.Deformation) | 0.1.0 | Vladyslav Pysarenko | Thin metal dented by blows, for games: how deep a plate - a breastplate, a helm… |
-| 2026-12-19 19:48:11 | [Montemdraco.Core.Specifications.EntityFrameworkCore](https://www.nuget.org/packages/Montemdraco.Core.Specifications.EntityFrameworkCore) | 2026.2.0-alpha0072 | Montemdraco | Package Description |
-| 2026-12-19 19:49:13 | [Iletops](https://www.nuget.org/packages/Iletops) | 0.1.0 | Makrops | İletops işlem e-postası API'si için .NET istemcisi |
-| 2026-12-19 19:51:48 | [Oppu.Cli](https://www.nuget.org/packages/Oppu.Cli) | 0.1.0 | OppuXrm contributors | oppu: capture masked Dataverse data, metadata and plugin registrations for Oppu… |
-| 2026-12-19 19:51:49 | [Oppu.Host](https://www.nuget.org/packages/Oppu.Host) | 0.1.0 | OppuXrm contributors | oppu-host: runs OppuXrm's in-memory Dataverse and plugin pipeline for JavaScrip… |
-| 2026-12-19 19:51:50 | [OppuXrm.Analyzers](https://www.nuget.org/packages/OppuXrm.Analyzers) | 0.1.0 | OppuXrm contributors | Roslyn analyzers for Dataverse plugin code (OPX1001-OPX1006) and a source gener… |
-| 2026-12-19 19:51:52 | [OppuXrm.Core](https://www.nuget.org/packages/OppuXrm.Core) | 0.1.0 | OppuXrm contributors | In-memory Dataverse for testing plugins, Custom APIs and end-to-end pipelines. |
-| 2026-12-19 19:51:53 | [OppuXrm.Data](https://www.nuget.org/packages/OppuXrm.Data) | 0.1.0 | OppuXrm contributors | Datasets, snapshots, masking, record builders and generators for OppuXrm. |
-| 2026-12-19 19:51:54 | [OppuXrm.PluginAttributes](https://www.nuget.org/packages/OppuXrm.PluginAttributes) | 0.1.0 | OppuXrm contributors | Attributes that declare Dataverse plugin step and image registrations in code,… |
-| 2026-12-19 19:51:56 | [OppuXrm.Registrations](https://www.nuget.org/packages/OppuXrm.Registrations) | 0.1.0 | OppuXrm contributors | Plugin step registrations for OppuXrm: [PluginStep] attributes, spkl, registrat… |
-| 2026-12-19 19:51:57 | [OppuXrm.Security](https://www.nuget.org/packages/OppuXrm.Security) | 0.1.0 | OppuXrm contributors | Dataverse security model for OppuXrm tests: business units, teams, users, roles… |
-| 2026-12-19 19:51:58 | [OppuXrm.Templates](https://www.nuget.org/packages/OppuXrm.Templates) | 0.1.0 | OppuXrm contributors | dotnet new oppu-tests: a test project for Dataverse plugins with OppuXrm (MSTes… |
-| 2026-12-19 19:51:59 | [OppuXrm.Testing](https://www.nuget.org/packages/OppuXrm.Testing) | 0.1.0 | OppuXrm contributors | Test helpers for OppuXrm: replay folders for production plugin failures (xrm.Re… |
-| 2026-12-19 19:52:00 | [OppuXrm.Testing.MSTest](https://www.nuget.org/packages/OppuXrm.Testing.MSTest) | 0.1.0 | OppuXrm contributors | MSTest integration for OppuXrm: attaches the HTML execution trace to the result… |
-| 2026-12-19 19:56:33 | [LyraEuropa.Diagnostics.Core](https://www.nuget.org/packages/LyraEuropa.Diagnostics.Core) | 1.0.0 | LyraEuropa contributors | The host-agnostic part of LyraEuropa.Diagnostics, without the ASP.NET Core shar… |
-| 2026-12-19 19:56:35 | [LyraEuropa.Diagnostics](https://www.nuget.org/packages/LyraEuropa.Diagnostics) | 1.0.0 | LyraEuropa contributors | Minimal, unstyled ASP.NET Core diagnostics pages for the site they are mounted… |
-| 2026-12-19 19:56:37 | [LyraEuropa.Diagnostics.Maui](https://www.nuget.org/packages/LyraEuropa.Diagnostics.Maui) | 1.0.0 | LyraEuropa contributors | The .NET MAUI Blazor Hybrid integration of LyraEuropa.Diagnostics (Windows): on… |
-| 2026-12-19 19:58:32 | [WpfKit.Core](https://www.nuget.org/packages/WpfKit.Core) | 1.0.0 | WpfKit.Core | The view-model side of WpfKit, with no WPF dependency: TreeSearch, the search o… |
-| 2026-12-19 20:00:37 | [z3l.PriceApiRu.Client](https://www.nuget.org/packages/z3l.PriceApiRu.Client) | 1.0.0 | z3l | Клиент PriceAPI (priceapi.ru): цена, наличие, название, фото и характеристики т… |
-| 2026-12-19 20:14:50 | [MacTypes](https://www.nuget.org/packages/MacTypes) | 1.0.0 | Hugh Bellamy | The classic Macintosh Toolbox's basic data types for .NET: Pascal strings (Str1… |
+| 2026-12-19 20:20:42 | [NoMercy.Strict.Count](https://www.nuget.org/packages/NoMercy.Strict.Count) | 0.1.0 | NoMercy Entertainment | Counts the NoMercy.Strict findings of a C# build, for all files, a file list or… |
+| 2026-12-19 20:22:40 | [ReactWeaver](https://www.nuget.org/packages/ReactWeaver) | 0.1.3 | Toma Rosa | Weaving the power of ASP.NET Core and React into one seamless experience. Full… |
+| 2026-12-19 20:22:44 | [Net.Code.Csv.Tool](https://www.nuget.org/packages/Net.Code.Csv.Tool) | 7.0.0 | Jeroen Haegebaert | The netcsv command: inspect an unknown CSV file (delimiter, header, encoding, s… |
+| 2026-12-19 20:25:11 | [ArachnoRete.LiveViz](https://www.nuget.org/packages/ArachnoRete.LiveViz) | 1.0.2 | Steven Orton | Real-time SignalR and Cytoscape.js network visualizer, causal path tracer, and… |
+| 2026-12-19 20:25:42 | [CodaQue.Connect.Collections](https://www.nuget.org/packages/CodaQue.Connect.Collections) | 1.0.2 | Sleddie | Package Description |
+| 2026-12-19 20:39:40 | [Jarvis.Sharp](https://www.nuget.org/packages/Jarvis.Sharp) | 1.0.0 | Manuel Saleta | Zero-trust Homelab MCP Server, Grafana Unified Alerting agentic triage harness,… |
+| 2026-12-19 20:44:54 | [Vellum.Json5](https://www.nuget.org/packages/Vellum.Json5) | 2.0.0 | Rathinosk(TM) Entertainment | A JSON5 reader, writer, document model and serializer for .NET 10, with System.… |
+| 2026-12-19 21:10:02 | [Abderrelmsd.Babel](https://www.nuget.org/packages/Abderrelmsd.Babel) | 0.2.0 | Abderrahmane El Massaoudi | Translations: catalogs per area and culture (code or JSON), culture fallback, p… |
+| 2026-12-19 21:12:52 | [Abderrelmsd.Bedrock](https://www.nuget.org/packages/Abderrelmsd.Bedrock) | 0.4.1 | Abderrahmane El Massaoudi | Tenant-scoped data-access toolkit: tenant context, Postgres row-level-security… |
+| 2026-12-19 21:15:26 | [Abderrelmsd.Canvas](https://www.nuget.org/packages/Abderrelmsd.Canvas) | 0.1.0 | Abderrahmane El Massaoudi | Shared Blazor UI: design tokens (themeable per brand and tenant, light and dark… |
+| 2026-12-19 21:15:33 | [Abderrelmsd.Cipher.Testing](https://www.nuget.org/packages/Abderrelmsd.Cipher.Testing) | 0.2.0 | Abderrahmane El Massaoudi | Contract tests for Cipher key-store implementations: prove your IKeyStore behav… |
+| 2026-12-19 21:15:37 | [Abderrelmsd.Coin](https://www.nuget.org/packages/Abderrelmsd.Coin) | 0.1.0 | Abderrahmane El Massaoudi | Multi-currency money: immutable Money value type, conversion via IExchangeRateP… |
+| 2026-12-19 21:15:41 | [Abderrelmsd.Cortex](https://www.nuget.org/packages/Abderrelmsd.Cortex) | 0.3.0 | Abderrahmane El Massaoudi | Provider-agnostic LLM chat with tool use: one model for messages, tools and too… |
+| 2026-12-19 21:15:45 | [Abderrelmsd.Keel](https://www.nuget.org/packages/Abderrelmsd.Keel) | 0.2.1 | Abderrahmane El Massaoudi | Infrastructure components on Pulumi (C#): network, PostgreSQL, container servic… |
+| 2026-12-19 21:15:49 | [Abderrelmsd.Lexicon](https://www.nuget.org/packages/Abderrelmsd.Lexicon) | 0.1.0 | Abderrahmane El Massaoudi | Semantic layer: one model of entities, attributes, relationships, metrics, dime… |
+| 2026-12-19 21:15:56 | [Abderrelmsd.Metronome](https://www.nuget.org/packages/Abderrelmsd.Metronome) | 0.1.0 | Abderrahmane El Massaoudi | Distributed job/cron scheduling: cron + time zones (Cronos), Postgres advisory… |
+| 2026-12-19 21:16:00 | [Abderrelmsd.Portal](https://www.nuget.org/packages/Abderrelmsd.Portal) | 0.1.0 | Abderrahmane El Massaoudi | Embedded API layer: version conventions, FluentValidation problem responses, st… |
+| 2026-12-19 21:16:01 | [Evariops.Formats.SimdJson](https://www.nuget.org/packages/Evariops.Formats.SimdJson) | 0.1.0 | Evariops | SIMD JSON parser for .NET 10 and 11 (port of the simdjson algorithms): Span-bas… |
+| 2026-12-19 21:16:04 | [Abderrelmsd.Prism](https://www.nuget.org/packages/Abderrelmsd.Prism) | 0.1.0 | Abderrahmane El Massaoudi | Feature flags and gates: flags for unfinished work, gates that keep a feature o… |
+| 2026-12-19 21:16:12 | [Abderrelmsd.Relay](https://www.nuget.org/packages/Abderrelmsd.Relay) | 0.3.0 | Abderrahmane El Massaoudi | Persistent outbox for reliable async delivery: Wolverine enqueue handoff, then… |
 
 ## Data source
 
