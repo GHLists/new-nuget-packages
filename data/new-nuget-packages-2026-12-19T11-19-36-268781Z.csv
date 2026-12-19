@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2026-12-19T10:23:47.28Z,Projections.Ast,0.1.0,AlexHedley,"Review C# AST changes with snapshots, reports, and visualizations."
+2026-12-19T10:34:29.66Z,Fuaran.Trust,0.1.0,Andrew J. Willshire,"Fuaran.Trust: pure, formally verified governance evaluators for disclosure, population folding, taint propagation with monotone ad-hoc scratch taint, pre-normalisation retrieval admission, PassageVerdict-guarded ModelInput over Fuaran.AI, and RFC 2104 HMAC-SHA256 session-log redaction over content-…"
+2026-12-19T10:50:00.11Z,ITSA.Caching,1.0.0,ITSA,In-memory caching library with version-based cache invalidation for .NET applications.
+2026-12-19T10:52:37.537Z,Synker.MudMotion.Generative,0.1.0-preview,Fazzani,"Validated, streaming declarative interfaces for MudMotion and Blazor."
+2026-12-19T10:53:36.543Z,Magicalizer.Templates,7.0.0,Dmitry Sikorsky,The template of a Magicalizer app (dotnet new magicalizer): a REST API web application with the categories and the products.
+2026-12-19T10:53:50.13Z,ITSA.Excel,1.0.0,ITSA,Excel export library for .NET applications using EPPlus.
+2026-12-19T10:54:07.407Z,BinHexReader,1.0.0,Hugh Bellamy,"A lightweight .NET library for reading BinHex 4.0 (.hqx) files: the file name, type, creator, Finder flags and both forks."
+2026-12-19T10:54:14.313Z,MacBinaryReader,1.0.0,Hugh Bellamy,"A lightweight .NET library for reading MacBinary I, II and III files: the header, the data and resource forks, and the Finder's Get Info comment."
+2026-12-19T10:54:39.057Z,AppleSingleReader,1.0.0,Hugh Bellamy,"A lightweight .NET library for reading AppleSingle and AppleDouble files: the forks, Finder information, dates, names and the extended attributes macOS stores in ._ files."
+2026-12-19T10:59:42.93Z,NuanceLabs.Api,1.0.10,Panoramic Data Limited,"An unofficial, typed .NET client for the Nuance Labs API (AI avatar conversations, nuancelabs.ai): a server client that mints session tokens, lists and ends conversations, reads transcripts and usage, a session client that creates, follows and abandons the conversation, and documented models for th…"
