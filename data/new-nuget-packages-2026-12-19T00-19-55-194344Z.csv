@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2026-12-18T23:24:05.163Z,Waher.Mcp.Contract,1.0.0,Peter Waher,Provides an MCP Server that allows agents build and upload new smart contracts that are not based on previous contract templates.
+2026-12-18T23:24:09.833Z,Waher.Mcp.Feedback,1.0.0,Peter Waher,"Provides an MCP Server for providing feedback to the operator of the gateway. Feedback may include comments, questions, requests, security reports, etc."
+2026-12-18T23:24:16.717Z,Waher.Mcp.Models,1.0.0,Peter Waher,"Generates MCP Servers based on XML model files containing tools, prompt and resource definitions, using script for processing."
+2026-12-18T23:24:21.267Z,Waher.Mcp.Publish,1.0.0,Peter Waher,Provides an MCP Server that allows agents to publish web content and web services.
+2026-12-18T23:24:23.633Z,Waher.Mcp.Script,1.0.0,Peter Waher,"Provides an MCP Server that allows agents to parse, validate, test and execute script, provided user has sufficient privileges."
+2026-12-18T23:27:24.66Z,Waher.Persistence.Remote,1.0.0,Peter Waher,Library that tunnels database requests to a remote server using the same library to receive incoming connections. Storage and retrieval is based solely on meta-data provided through the corresponding class definitions. Object serializers are created dynamically. Dynamic code is compiled.
+2026-12-18T23:27:27.103Z,Waher.Persistence.RemoteLW,1.0.0,Peter Waher,Library that tunnels database requests to a remote server using the same library to receive incoming connections. Storage and retrieval is based solely on meta-data provided through the corresponding class definitions. Object serializers are created dynamically.
+2026-12-18T23:27:27.497Z,Quickuse.GrpcSimplifier,3.0.2.10,Simon Cai,快速应用.gRpc简化器（Quickuse.GrpcSimplifier 是一个提供gRpc简化使用的组件） 在线文档：https://gitee.com/quickuse/Quickuse.Grpc
+2026-12-18T23:30:33.607Z,Waher.Things.Metering.UWP,2.3.2,Peter Waher,Contains a basic metering architecture.
+2026-12-18T23:41:34.233Z,BlazorCrypto,0.1.0,Joseph Thomas,"A close-to-1:1 wrapper of the browser Web Crypto API (crypto.getRandomValues, crypto.randomUUID and crypto.subtle) for Blazor WebAssembly, built on [JSImport] interop."

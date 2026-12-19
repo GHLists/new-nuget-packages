@@ -12,20 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 23:20 UTC
+## Latest list — 2026-12-19 00:19 UTC
 
-New packages created between 2026-12-18 22:22 UTC and 2026-12-18 23:20 UTC.
+New packages created between 2026-12-18 23:20 UTC and 2026-12-19 00:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-18T23-20-48-792975Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-19T00-19-55-194344Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-18 22:30:32 | [ATK.TypeForge](https://www.nuget.org/packages/ATK.TypeForge) | 2.0.0 | Alexander Tkacuk | Code generator for automatic generation of TypeScript, PHP, Python and Rust typ… |
-| 2026-12-18 22:57:33 | [Loomwork.Client](https://www.nuget.org/packages/Loomwork.Client) | 0.1.0 | Loomwork | Typed .NET client for the Loomwork headless CMS API, with SEO head-tag renderin… |
-| 2026-12-18 23:02:56 | [Chd.Scada.Historian](https://www.nuget.org/packages/Chd.Scada.Historian) | 10.0.0 | Mehmet Yoldaş, CHD Team | Bounded tag-history buffer, TimescaleDB binary COPY writer, and parameterized t… |
-| 2026-12-18 23:04:12 | [RESTworld.Templates](https://www.nuget.org/packages/RESTworld.Templates) | 1.0.0 | wertzui | Templates for dotnet new and Visual Studio to create a RESTworld solution (API,… |
-| 2026-12-18 23:09:10 | [Infrablack.Shebrat.LP](https://www.nuget.org/packages/Infrablack.Shebrat.LP) | 0.0.2 | Wortex17 | The Shebrat launchpad: a common host setup for getting new applications based o… |
-| 2026-12-18 23:09:11 | [Infrablack.Shebrat.Core](https://www.nuget.org/packages/Infrablack.Shebrat.Core) | 0.0.2 | Wortex17 | Core libraries of Shebrat for building applications on the .NET generic host: h… |
+| 2026-12-18 23:24:05 | [Waher.Mcp.Contract](https://www.nuget.org/packages/Waher.Mcp.Contract) | 1.0.0 | Peter Waher | Provides an MCP Server that allows agents build and upload new smart contracts… |
+| 2026-12-18 23:24:09 | [Waher.Mcp.Feedback](https://www.nuget.org/packages/Waher.Mcp.Feedback) | 1.0.0 | Peter Waher | Provides an MCP Server for providing feedback to the operator of the gateway. F… |
+| 2026-12-18 23:24:16 | [Waher.Mcp.Models](https://www.nuget.org/packages/Waher.Mcp.Models) | 1.0.0 | Peter Waher | Generates MCP Servers based on XML model files containing tools, prompt and res… |
+| 2026-12-18 23:24:21 | [Waher.Mcp.Publish](https://www.nuget.org/packages/Waher.Mcp.Publish) | 1.0.0 | Peter Waher | Provides an MCP Server that allows agents to publish web content and web servic… |
+| 2026-12-18 23:24:23 | [Waher.Mcp.Script](https://www.nuget.org/packages/Waher.Mcp.Script) | 1.0.0 | Peter Waher | Provides an MCP Server that allows agents to parse, validate, test and execute… |
+| 2026-12-18 23:27:24 | [Waher.Persistence.Remote](https://www.nuget.org/packages/Waher.Persistence.Remote) | 1.0.0 | Peter Waher | Library that tunnels database requests to a remote server using the same librar… |
+| 2026-12-18 23:27:27 | [Waher.Persistence.RemoteLW](https://www.nuget.org/packages/Waher.Persistence.RemoteLW) | 1.0.0 | Peter Waher | Library that tunnels database requests to a remote server using the same librar… |
+| 2026-12-18 23:27:27 | [Quickuse.GrpcSimplifier](https://www.nuget.org/packages/Quickuse.GrpcSimplifier) | 3.0.2.10 | Simon Cai | 快速应用.gRpc简化器（Quickuse.GrpcSimplifier 是一个提供gRpc简化使用的组件） 在线文档：https://gitee.com/q… |
+| 2026-12-18 23:30:33 | [Waher.Things.Metering.UWP](https://www.nuget.org/packages/Waher.Things.Metering.UWP) | 2.3.2 | Peter Waher | Contains a basic metering architecture. |
+| 2026-12-18 23:41:34 | [BlazorCrypto](https://www.nuget.org/packages/BlazorCrypto) | 0.1.0 | Joseph Thomas | A close-to-1:1 wrapper of the browser Web Crypto API (crypto.getRandomValues, c… |
 
 ## Data source
 
