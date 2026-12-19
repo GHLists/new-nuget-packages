@@ -12,33 +12,30 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 14:21 UTC
+## Latest list — 2026-12-19 15:21 UTC
 
-New packages created between 2026-12-19 13:23 UTC and 2026-12-19 14:21 UTC.
+New packages created between 2026-12-19 14:21 UTC and 2026-12-19 15:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-19T14-21-18-51096Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-19T15-21-42-926356Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-19 13:24:10 | [PersianHolidays](https://www.nuget.org/packages/PersianHolidays) | 1.0.0 | Hamid Reza Ashkiyan | Bilingual holiday and observance data for the Jalali, Gregorian, and Hijri cale… |
-| 2026-12-19 13:26:44 | [Beskar.FeatureFlags.Contracts](https://www.nuget.org/packages/Beskar.FeatureFlags.Contracts) | 11.0.0 | Marvin Drude | Zero-reflection contracts, attributes, enums, models, and interfaces for Beskar… |
-| 2026-12-19 13:26:45 | [Beskar.FeatureFlags](https://www.nuget.org/packages/Beskar.FeatureFlags) | 11.0.0 | Marvin Drude | Ultra-fast, NativeAOT-ready, source-generated feature flags and live configurat… |
-| 2026-12-19 13:26:46 | [Beskar.FeatureFlags.Audit](https://www.nuget.org/packages/Beskar.FeatureFlags.Audit) | 11.0.0 | Marvin Drude | Automatic Beskar.Audit integration adapter for Beskar.FeatureFlags logging ever… |
-| 2026-12-19 13:26:46 | [Beskar.FeatureFlags.EntityFrameworkCore](https://www.nuget.org/packages/Beskar.FeatureFlags.EntityFrameworkCore) | 11.0.0 | Marvin Drude | Entity Framework Core persistence adapter for Beskar.FeatureFlags combining dur… |
-| 2026-12-19 13:26:47 | [Beskar.FeatureFlags.Mqtt](https://www.nuget.org/packages/Beskar.FeatureFlags.Mqtt) | 11.0.0 | Marvin Drude | Sub-millisecond cluster synchronization adapter for Beskar.FeatureFlags using r… |
-| 2026-12-19 13:32:00 | [EsUtil.Feature.ColorSelector.Core](https://www.nuget.org/packages/EsUtil.Feature.ColorSelector.Core) | 0.14.0 | tomokuni | 色選択コントロールの UI 非依存の計算層と提示層（タブ構成・表示テキスト・適用計画・レイアウト計算）。 |
-| 2026-12-19 13:41:24 | [PhoenixReadApi](https://www.nuget.org/packages/PhoenixReadApi) | 0.1.0 | LanZhan-Harmony | 红果免费短剧 API。 支持剧库浏览、搜索、分集播放、弹幕、评论、收藏与历史记录等功能。 兼容 NativeAOT。 |
-| 2026-12-19 13:53:29 | [LiteDB_Net](https://www.nuget.org/packages/LiteDB_Net) | 10.0.0 | Maurício David | LiteDB - A lightweight embedded .NET NoSQL document store in a single datafile |
-| 2026-12-19 13:54:04 | [Zellwo.Sdk](https://www.nuget.org/packages/Zellwo.Sdk) | 0.1.0 | Zellwo | Typed .NET client for the Zellwo Basic API, with async methods and ASP.NET Core… |
-| 2026-12-19 14:01:07 | [MacOSRoman](https://www.nuget.org/packages/MacOSRoman) | 1.0.0 | Hugh Bellamy | Fast conversion between Mac OS Roman, the character set of classic Macintosh te… |
-| 2026-12-19 14:05:49 | [FortytwoAIUniverse.App.Mcp](https://www.nuget.org/packages/FortytwoAIUniverse.App.Mcp) | 2026.12.0 | Fortytwo | The .NET tool a coding agent's editor starts in a Fortytwo AI Universe .NET app… |
-| 2026-12-19 14:05:51 | [FortytwoAIUniverse.App.Runtime](https://www.nuget.org/packages/FortytwoAIUniverse.App.Runtime) | 2026.12.0 | Fortytwo | The platform-owned server of a Fortytwo AI Universe .NET app: sign-in guards, t… |
-| 2026-12-19 14:05:52 | [FortytwoAIUniverse.DesignSystem](https://www.nuget.org/packages/FortytwoAIUniverse.DesignSystem) | 2026.12.0 | Fortytwo | Razor components, styles and design tokens for AI Universe apps built with ASP.… |
-| 2026-12-19 14:08:50 | [Fuaran.Trust.Room](https://www.nuget.org/packages/Fuaran.Trust.Room) | 0.2.0 | Andrew J. Willshire | Fuaran.Trust.Room: pure, Fact-free, Fable-clean RFC 9180 HPKE (DHKEM(P-256, HKD… |
-| 2026-12-19 14:10:49 | [DynamicDave.Umbraco.ListNavigator](https://www.nuget.org/packages/DynamicDave.Umbraco.ListNavigator) | 19.0.0 | DynamicDave | Better paging for Umbraco backoffice list views: count, go to page, page size,… |
-| 2026-12-19 14:11:06 | [FortytwoAIUniverse.Template.WebPortal](https://www.nuget.org/packages/FortytwoAIUniverse.Template.WebPortal) | 2026.12.0 | Fortytwo | The dotnet new template of a Fortytwo AI Universe app on ASP.NET Core: server-r… |
-| 2026-12-19 14:14:09 | [AlliedBits.LicenseKeyLib](https://www.nuget.org/packages/AlliedBits.LicenseKeyLib) | 1.0.0 | Allied Bits Ltd. | Validates signed licence keys offline: a compact, fully specified key format in… |
-| 2026-12-19 14:14:13 | [AlliedBits.LicenseKeyLib.Generation](https://www.nuget.org/packages/AlliedBits.LicenseKeyLib.Generation) | 1.0.0 | Allied Bits Ltd. | Generates signed licence keys for AlliedBits.LicenseKeyLib: signs with the priv… |
+| 2026-12-19 14:29:40 | [NeoUIII.Blazor.Shared](https://www.nuget.org/packages/NeoUIII.Blazor.Shared) | 1.0.76 | NeoAdmin | NeoUIII.Blazor 前后端共享契约、DTO、枚举与纯辅助工具。 |
+| 2026-12-19 14:34:33 | [NeoUIII.Blazor.Client](https://www.nuget.org/packages/NeoUIII.Blazor.Client) | 1.0.76 | NeoAdmin | NeoUIII.Blazor 客户端 WebAssembly UI 组件库、页面与核心客户端服务。 |
+| 2026-12-19 14:35:31 | [NeoUIII.Blazor](https://www.nuget.org/packages/NeoUIII.Blazor) | 1.0.76 | NeoAdmin | NeoUIII.Blazor 的服务端框架核心（Web API、FreeSql 实体与服务）。 |
+| 2026-12-19 14:36:25 | [NeoUIII.Templates](https://www.nuget.org/packages/NeoUIII.Templates) | 1.0.76 | NeoAdmin | NeoUIII 的 dotnet new 项目模板，用于快速创建基于 Blazor WebAssembly + Web API、NeoUI 与 FreeSql… |
+| 2026-12-19 15:00:37 | [Newsman.Sdk](https://www.nuget.org/packages/Newsman.Sdk) | 1.0.0 | Newsman | SDK for the NewsMAN API V2: email marketing, SMS, transactional email, subscrib… |
+| 2026-12-19 15:00:38 | [Newsman.Cli](https://www.nuget.org/packages/Newsman.Cli) | 1.0.0 | Newsman | The NewsMAN command line tool: explore and call the NewsMAN API V2, import subs… |
+| 2026-12-19 15:09:35 | [ShrinkItReader](https://www.nuget.org/packages/ShrinkItReader) | 1.0.0 | Hugh Bellamy | A lightweight .NET library for reading ShrinkIt (NuFX) archive files (.shk, .sd… |
+| 2026-12-19 15:10:28 | [Newsman.Bridge.AspNetCore](https://www.nuget.org/packages/Newsman.Bridge.AspNetCore) | 1.0.0 | Newsman | NewsMAN for ASP.NET Core: the API client from your configuration, the services… |
+| 2026-12-19 15:10:29 | [Newsman.Bridge.MailKit](https://www.nuget.org/packages/Newsman.Bridge.MailKit) | 1.0.0 | Newsman | NewsMAN transport for MailKit: code that sends a MimeMessage through IMailTrans… |
+| 2026-12-19 15:10:30 | [Newsman.Bridge.FluentEmail](https://www.nuget.org/packages/Newsman.Bridge.FluentEmail) | 1.0.0 | Newsman | NewsMAN sender for FluentEmail: the emails an application writes with FluentEma… |
+| 2026-12-19 15:10:30 | [Newsman.Bridge.Hangfire](https://www.nuget.org/packages/Newsman.Bridge.Hangfire) | 1.0.0 | Newsman | NewsMAN for Hangfire: background jobs that subscribe, unsubscribe, import subsc… |
+| 2026-12-19 15:13:23 | [BFC.Bonsai.Sprig.Design](https://www.nuget.org/packages/BFC.Bonsai.Sprig.Design) | 0.2.0 | Bruno Cruz | An ImGui monitor for sprig protocol traffic in Bonsai: a filterable table of th… |
+| 2026-12-19 15:13:25 | [BFC.Sprig.Http](https://www.nuget.org/packages/BFC.Sprig.Http) | 0.2.0 | Bruno Cruz | HTTP transport for sprig servers (HttpListener) and clients (HttpClient): reque… |
+| 2026-12-19 15:13:34 | [Tellurian.Trains.Dispatch.Diagrams](https://www.nuget.org/packages/Tellurian.Trains.Dispatch.Diagrams) | 5.4.0 | Stefan Fjällemark, Tellurian… | The EBICOS 900 style for the topology diagram of a model railway layout: statio… |
+| 2026-12-19 15:15:42 | [AlibabaCloud.SDK.QwenB2BChat20261219](https://www.nuget.org/packages/AlibabaCloud.SDK.QwenB2BChat20261219) | 1.0.0 | Alibaba Cloud | Alibaba Cloud QwenB2BChat (20261219) SDK Library for .NET |
+| 2026-12-19 15:15:48 | [SlopIfc](https://www.nuget.org/packages/SlopIfc) | 0.2.2 | SlopIfc | Native IFC parsing and prepared geometry for .NET. |
 
 ## Data source
 

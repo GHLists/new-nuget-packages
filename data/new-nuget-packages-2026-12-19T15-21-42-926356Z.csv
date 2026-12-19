@@ -1,0 +1,17 @@
+created_at,package,version,authors,description
+2026-12-19T14:29:40.07Z,NeoUIII.Blazor.Shared,1.0.76,NeoAdmin,NeoUIII.Blazor 前后端共享契约、DTO、枚举与纯辅助工具。
+2026-12-19T14:34:33.69Z,NeoUIII.Blazor.Client,1.0.76,NeoAdmin,NeoUIII.Blazor 客户端 WebAssembly UI 组件库、页面与核心客户端服务。
+2026-12-19T14:35:31.023Z,NeoUIII.Blazor,1.0.76,NeoAdmin,NeoUIII.Blazor 的服务端框架核心（Web API、FreeSql 实体与服务）。
+2026-12-19T14:36:25.64Z,NeoUIII.Templates,1.0.76,NeoAdmin,NeoUIII 的 dotnet new 项目模板，用于快速创建基于 Blazor WebAssembly + Web API、NeoUI 与 FreeSql 的后台管理项目。
+2026-12-19T15:00:37.833Z,Newsman.Sdk,1.0.0,Newsman,"SDK for the NewsMAN API V2: email marketing, SMS, transactional email, subscribers, e-commerce remarketing."
+2026-12-19T15:00:38.52Z,Newsman.Cli,1.0.0,Newsman,"The NewsMAN command line tool: explore and call the NewsMAN API V2, import subscribers, run an MCP server for AI agents."
+2026-12-19T15:09:35.18Z,ShrinkItReader,1.0.0,Hugh Bellamy,"A lightweight .NET library for reading ShrinkIt (NuFX) archive files (.shk, .sdk, .bxy). Supports multiple compression formats (Dynamic LZW, Huffman Squeeze), extracting data forks, resource forks, and disk images, with metadata preservation across multiple Apple II file systems."
+2026-12-19T15:10:28.993Z,Newsman.Bridge.AspNetCore,1.0.0,Newsman,"NewsMAN for ASP.NET Core: the API client from your configuration, the services of the SDK in dependency injection, a webhook endpoint, a health check, an email sender for ASP.NET Core Identity, the remarketing tracking script."
+2026-12-19T15:10:29.653Z,Newsman.Bridge.MailKit,1.0.0,Newsman,NewsMAN transport for MailKit: code that sends a MimeMessage through IMailTransport goes through the NewsMAN transactional API in place of SMTP.
+2026-12-19T15:10:30.307Z,Newsman.Bridge.FluentEmail,1.0.0,Newsman,NewsMAN sender for FluentEmail: the emails an application writes with FluentEmail go through the NewsMAN transactional API.
+2026-12-19T15:10:30.947Z,Newsman.Bridge.Hangfire,1.0.0,Newsman,"NewsMAN for Hangfire: background jobs that subscribe, unsubscribe, import subscribers, save orders and send email through NewsMAN, tried again only when doing it twice is harmless."
+2026-12-19T15:13:23.907Z,BFC.Bonsai.Sprig.Design,0.2.0,Bruno Cruz,"An ImGui monitor for sprig protocol traffic in Bonsai: a filterable table of the messages a server or client sends and receives, with request-reply latency and the JSON of each message."
+2026-12-19T15:13:25.14Z,BFC.Sprig.Http,0.2.0,Bruno Cruz,"HTTP transport for sprig servers (HttpListener) and clients (HttpClient): requests as POST /rpc/{operation}, events as server-sent events. No dependencies beyond BFC.Sprig."
+2026-12-19T15:13:34.92Z,Tellurian.Trains.Dispatch.Diagrams,5.4.0,"Stefan Fjällemark, Tellurian Interactive","The EBICOS 900 style for the topology diagram of a model railway layout: stations as boxes with their tracks, sections in grey, green and red, and train numbers with their delay along the track."
+2026-12-19T15:15:42.347Z,AlibabaCloud.SDK.QwenB2BChat20261219,1.0.0,Alibaba Cloud,Alibaba Cloud QwenB2BChat (20261219) SDK Library for .NET
+2026-12-19T15:15:48.187Z,SlopIfc,0.2.2,SlopIfc,Native IFC parsing and prepared geometry for .NET.
