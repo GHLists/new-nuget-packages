@@ -12,22 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 02:23 UTC
+## Latest list — 2026-12-19 03:21 UTC
 
-New packages created between 2026-12-19 01:21 UTC and 2026-12-19 02:23 UTC.
+New packages created between 2026-12-19 02:23 UTC and 2026-12-19 03:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-19T02-23-28-18904Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-19T03-21-26-989885Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-19 01:24:40 | [Beskar.Audit.Sinks](https://www.nuget.org/packages/Beskar.Audit.Sinks) | 11.0.0 | Marvin Drude | High-performance built-in audit sinks, sharded buffering, sampling, deduplicati… |
-| 2026-12-19 01:24:40 | [Beskar.Audit.Contracts](https://www.nuget.org/packages/Beskar.Audit.Contracts) | 11.0.0 | Marvin Drude | Core contracts, attributes, models, and abstractions for the Beskar.Audit frame… |
-| 2026-12-19 01:24:41 | [Beskar.Audit.PostgreSql](https://www.nuget.org/packages/Beskar.Audit.PostgreSql) | 11.0.0 | Marvin Drude | Native high-throughput PostgreSQL audit sink (binary COPY) and query store adap… |
-| 2026-12-19 01:24:42 | [Beskar.Audit.Mqtt](https://www.nuget.org/packages/Beskar.Audit.Mqtt) | 11.0.0 | Marvin Drude | NativeAOT-compatible MQTT transport adapter for Beskar.Audit enabling publishin… |
-| 2026-12-19 01:24:43 | [Beskar.Audit](https://www.nuget.org/packages/Beskar.Audit) | 11.0.0 | Marvin Drude | High-performance, zero-reflection, source-generated enterprise audit framework… |
-| 2026-12-19 01:24:44 | [Beskar.Audit.EntityFrameworkCore](https://www.nuget.org/packages/Beskar.Audit.EntityFrameworkCore) | 11.0.0 | Marvin Drude | Entity Framework Core storage adapter, batch fast-path writer, and query store… |
-| 2026-12-19 01:53:25 | [Tellurian.Trains.Models.Diagrams](https://www.nuget.org/packages/Tellurian.Trains.Models.Diagrams) | 1.9.0 | Stefan Fjällemark | Draws the topology of a model railway layout: the interface for diagram styles,… |
-| 2026-12-19 02:02:43 | [SharpNinja.Avalonia.RemoteControl.Client](https://www.nuget.org/packages/SharpNinja.Avalonia.RemoteControl.Client) | 0.8.1 | Sharp Ninja | Typed gRPC and bridge client for Avalonia Remote Control. |
+| 2026-12-19 02:47:26 | [FastIOCS](https://www.nuget.org/packages/FastIOCS) | 0.1.0 | anthony-sv | Short, fast input and output for competitive programming in C#. |
+| 2026-12-19 02:50:01 | [Ovoni.Common](https://www.nuget.org/packages/Ovoni.Common) | 1.0.1 | tiouo | Shared mod entry point, logging and localization source for Oxygen Not Included… |
+| 2026-12-19 02:50:03 | [Ovoni.Options](https://www.nuget.org/packages/Ovoni.Options) | 1.0.1 | tiouo | JSON settings and main menu options UI source for Oxygen Not Included mods. |
+| 2026-12-19 03:01:12 | [AspireWorkspace.Core](https://www.nuget.org/packages/AspireWorkspace.Core) | 2026.11219.10258 | Ismail Hassani | Shared contract of AspireWorkspace: the local endpoint directory, workspace set… |
+| 2026-12-19 03:01:13 | [AspireWorkspace.Hosting](https://www.nuget.org/packages/AspireWorkspace.Hosting) | 2026.11219.10258 | Ismail Hassani | Aspire AppHost extensions that publish a resource's dynamic endpoints to the As… |
+| 2026-12-19 03:01:14 | [AspireWorkspace.Tool](https://www.nuget.org/packages/AspireWorkspace.Tool) | 2026.11219.10258 | Ismail Hassani | The aspire-workspace dotnet tool: a per-machine YARP gateway that serves every… |
 
 ## Data source
 

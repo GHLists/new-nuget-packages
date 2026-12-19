@@ -1,0 +1,7 @@
+created_at,package,version,authors,description
+2026-12-19T02:47:26.157Z,FastIOCS,0.1.0,anthony-sv,"Short, fast input and output for competitive programming in C#."
+2026-12-19T02:50:01.673Z,Ovoni.Common,1.0.1,tiouo,"Shared mod entry point, logging and localization source for Oxygen Not Included mods."
+2026-12-19T02:50:03.307Z,Ovoni.Options,1.0.1,tiouo,JSON settings and main menu options UI source for Oxygen Not Included mods.
+2026-12-19T03:01:12.997Z,AspireWorkspace.Core,2026.11219.10258,Ismail Hassani,"Shared contract of AspireWorkspace: the local endpoint directory, workspace settings, stable service URLs, development certificates and a CA-trusting HTTP handler."
+2026-12-19T03:01:13.983Z,AspireWorkspace.Hosting,2026.11219.10258,Ismail Hassani,Aspire AppHost extensions that publish a resource's dynamic endpoints to the AspireWorkspace endpoint directory and reference other AppHosts' services by stable name.
+2026-12-19T03:01:14.993Z,AspireWorkspace.Tool,2026.11219.10258,Ismail Hassani,"The aspire-workspace dotnet tool: a per-machine YARP gateway that serves every Aspire AppHost's services at stable https://<service>.dev.localhost names, plus init, trust, list and doctor commands."
