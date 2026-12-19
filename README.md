@@ -12,34 +12,39 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 21:21 UTC
+## Latest list — 2026-12-19 22:22 UTC
 
-New packages created between 2026-12-19 20:20 UTC and 2026-12-19 21:21 UTC.
+New packages created between 2026-12-19 21:21 UTC and 2026-12-19 22:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-19T21-21-21-317294Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-19T22-22-21-405533Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-19 20:20:42 | [NoMercy.Strict.Count](https://www.nuget.org/packages/NoMercy.Strict.Count) | 0.1.0 | NoMercy Entertainment | Counts the NoMercy.Strict findings of a C# build, for all files, a file list or… |
-| 2026-12-19 20:22:40 | [ReactWeaver](https://www.nuget.org/packages/ReactWeaver) | 0.1.3 | Toma Rosa | Weaving the power of ASP.NET Core and React into one seamless experience. Full… |
-| 2026-12-19 20:22:44 | [Net.Code.Csv.Tool](https://www.nuget.org/packages/Net.Code.Csv.Tool) | 7.0.0 | Jeroen Haegebaert | The netcsv command: inspect an unknown CSV file (delimiter, header, encoding, s… |
-| 2026-12-19 20:25:11 | [ArachnoRete.LiveViz](https://www.nuget.org/packages/ArachnoRete.LiveViz) | 1.0.2 | Steven Orton | Real-time SignalR and Cytoscape.js network visualizer, causal path tracer, and… |
-| 2026-12-19 20:25:42 | [CodaQue.Connect.Collections](https://www.nuget.org/packages/CodaQue.Connect.Collections) | 1.0.2 | Sleddie | Package Description |
-| 2026-12-19 20:39:40 | [Jarvis.Sharp](https://www.nuget.org/packages/Jarvis.Sharp) | 1.0.0 | Manuel Saleta | Zero-trust Homelab MCP Server, Grafana Unified Alerting agentic triage harness,… |
-| 2026-12-19 20:44:54 | [Vellum.Json5](https://www.nuget.org/packages/Vellum.Json5) | 2.0.0 | Rathinosk(TM) Entertainment | A JSON5 reader, writer, document model and serializer for .NET 10, with System.… |
-| 2026-12-19 21:10:02 | [Abderrelmsd.Babel](https://www.nuget.org/packages/Abderrelmsd.Babel) | 0.2.0 | Abderrahmane El Massaoudi | Translations: catalogs per area and culture (code or JSON), culture fallback, p… |
-| 2026-12-19 21:12:52 | [Abderrelmsd.Bedrock](https://www.nuget.org/packages/Abderrelmsd.Bedrock) | 0.4.1 | Abderrahmane El Massaoudi | Tenant-scoped data-access toolkit: tenant context, Postgres row-level-security… |
-| 2026-12-19 21:15:26 | [Abderrelmsd.Canvas](https://www.nuget.org/packages/Abderrelmsd.Canvas) | 0.1.0 | Abderrahmane El Massaoudi | Shared Blazor UI: design tokens (themeable per brand and tenant, light and dark… |
-| 2026-12-19 21:15:33 | [Abderrelmsd.Cipher.Testing](https://www.nuget.org/packages/Abderrelmsd.Cipher.Testing) | 0.2.0 | Abderrahmane El Massaoudi | Contract tests for Cipher key-store implementations: prove your IKeyStore behav… |
-| 2026-12-19 21:15:37 | [Abderrelmsd.Coin](https://www.nuget.org/packages/Abderrelmsd.Coin) | 0.1.0 | Abderrahmane El Massaoudi | Multi-currency money: immutable Money value type, conversion via IExchangeRateP… |
-| 2026-12-19 21:15:41 | [Abderrelmsd.Cortex](https://www.nuget.org/packages/Abderrelmsd.Cortex) | 0.3.0 | Abderrahmane El Massaoudi | Provider-agnostic LLM chat with tool use: one model for messages, tools and too… |
-| 2026-12-19 21:15:45 | [Abderrelmsd.Keel](https://www.nuget.org/packages/Abderrelmsd.Keel) | 0.2.1 | Abderrahmane El Massaoudi | Infrastructure components on Pulumi (C#): network, PostgreSQL, container servic… |
-| 2026-12-19 21:15:49 | [Abderrelmsd.Lexicon](https://www.nuget.org/packages/Abderrelmsd.Lexicon) | 0.1.0 | Abderrahmane El Massaoudi | Semantic layer: one model of entities, attributes, relationships, metrics, dime… |
-| 2026-12-19 21:15:56 | [Abderrelmsd.Metronome](https://www.nuget.org/packages/Abderrelmsd.Metronome) | 0.1.0 | Abderrahmane El Massaoudi | Distributed job/cron scheduling: cron + time zones (Cronos), Postgres advisory… |
-| 2026-12-19 21:16:00 | [Abderrelmsd.Portal](https://www.nuget.org/packages/Abderrelmsd.Portal) | 0.1.0 | Abderrahmane El Massaoudi | Embedded API layer: version conventions, FluentValidation problem responses, st… |
-| 2026-12-19 21:16:01 | [Evariops.Formats.SimdJson](https://www.nuget.org/packages/Evariops.Formats.SimdJson) | 0.1.0 | Evariops | SIMD JSON parser for .NET 10 and 11 (port of the simdjson algorithms): Span-bas… |
-| 2026-12-19 21:16:04 | [Abderrelmsd.Prism](https://www.nuget.org/packages/Abderrelmsd.Prism) | 0.1.0 | Abderrahmane El Massaoudi | Feature flags and gates: flags for unfinished work, gates that keep a feature o… |
-| 2026-12-19 21:16:12 | [Abderrelmsd.Relay](https://www.nuget.org/packages/Abderrelmsd.Relay) | 0.3.0 | Abderrahmane El Massaoudi | Persistent outbox for reliable async delivery: Wolverine enqueue handoff, then… |
+| 2026-12-19 21:22:28 | [Abderrelmsd.Bridge](https://www.nuget.org/packages/Abderrelmsd.Bridge) | 0.1.0 | Abderrahmane El Massaoudi | Dynamic, customer-defined connector framework on Wire: REST, GraphQL and gRPC c… |
+| 2026-12-19 21:22:34 | [Abderrelmsd.Chronicle](https://www.nuget.org/packages/Abderrelmsd.Chronicle) | 0.1.0 | Abderrahmane El Massaoudi | Immutable, tamper-evident audit and history layer: hash-chained entries, PII cr… |
+| 2026-12-19 21:22:38 | [Abderrelmsd.Cistern](https://www.nuget.org/packages/Abderrelmsd.Cistern) | 0.1.0 | Abderrahmane El Massaoudi | High-throughput buffered indexing pipeline with a swappable backing store (Post… |
+| 2026-12-19 21:22:45 | [Abderrelmsd.Keep](https://www.nuget.org/packages/Abderrelmsd.Keep) | 0.1.0 | Abderrahmane El Massaoudi | Secrets vault: encrypted storage, exact-match grants, on-demand rotation with v… |
+| 2026-12-19 21:22:46 | [Abderrelmsd.Keep.Testing](https://www.nuget.org/packages/Abderrelmsd.Keep.Testing) | 0.1.0 | Abderrahmane El Massaoudi | Contract tests for Keep secret-store implementations: prove your ISecretStore b… |
+| 2026-12-19 21:22:51 | [Abderrelmsd.Loom](https://www.nuget.org/packages/Abderrelmsd.Loom) | 0.1.0 | Abderrahmane El Massaoudi | Workflow/rule engine: versioned step graphs, triggers (Mesh events, Metronome s… |
+| 2026-12-19 21:22:55 | [Abderrelmsd.Passport](https://www.nuget.org/packages/Abderrelmsd.Passport) | 0.1.0 | Abderrahmane El Massaoudi | Embedded identity, tenancy and authorization: password/OIDC/SAML/LDAP/passkey a… |
+| 2026-12-19 21:23:39 | [DataStudio.Wolverine](https://www.nuget.org/packages/DataStudio.Wolverine) | 3.1.0 | Marko Lahma | The Wolverine pages of Data Studio: the message stores, dead letters, stuck and… |
+| 2026-12-19 21:36:51 | [Pmad.AI.OpenAI](https://www.nuget.org/packages/Pmad.AI.OpenAI) | 0.0.8 | Julien Etelain | OpenAI SDK companion extensions for Pmad.AI, providing non-standard reasoning m… |
+| 2026-12-19 21:50:06 | [Fuaran.Facts.Trust](https://www.nuget.org/packages/Fuaran.Facts.Trust) | 0.6.0 | Andrew J. Willshire | Fuaran.Facts.Trust - thin, Fable-clean companion projecting Fuaran.Facts Disclo… |
+| 2026-12-19 22:03:06 | [Solder.Drivers.Bmi160](https://www.nuget.org/packages/Solder.Drivers.Bmi160) | 1.0.20261219.1 | meruune | Zero-GC Bosch BMI160 6-axis IMU driver over System.Device.Spi.SpiDevice or Syst… |
+| 2026-12-19 22:03:08 | [Solder.Drivers.Mpu6050](https://www.nuget.org/packages/Solder.Drivers.Mpu6050) | 1.0.20261219.1 | meruune | Zero-GC MPU-6050 6-axis IMU driver over System.Device.I2c.I2cDevice. |
+| 2026-12-19 22:03:10 | [Solder.Drivers.Mt6701](https://www.nuget.org/packages/Solder.Drivers.Mt6701) | 1.0.20261219.1 | meruune | Zero-GC MT6701 14-bit magnetic encoder driver over System.Device.Spi.SpiDevice… |
+| 2026-12-19 22:03:11 | [Solder.ImuFusion](https://www.nuget.org/packages/Solder.ImuFusion) | 1.0.20261219.1 | meruune | Pure netstandard2.1 zero-GC IMU sensor abstractions, mount axis remapping, and… |
+| 2026-12-19 22:03:13 | [Solder.NanoCompat](https://www.nuget.org/packages/Solder.NanoCompat) | 1.0.20261219.1 | meruune | Source-compatibility package exposing nanoFramework.Hardware.Esp32 and nanoFram… |
+| 2026-12-19 22:03:15 | [Solder.Sdk](https://www.nuget.org/packages/Solder.Sdk) | 1.0.20261219.1 | meruune | Solder bare-metal C# SDK: zero-GC System.Device.* runtime, Roslyn PAC generator… |
+| 2026-12-19 22:03:18 | [Solder.Templates](https://www.nuget.org/packages/Solder.Templates) | 1.0.20261219.1 | meruune | Project templates (empty and blinky) for Solder native-compiled C# microcontrol… |
+| 2026-12-19 22:03:19 | [Solder.UnitsCompat](https://www.nuget.org/packages/Solder.UnitsCompat) | 1.0.20261219.1 | meruune | Zero-GC, float-backed UnitsNet-compatible physical quantity structs for bare-me… |
+| 2026-12-19 22:04:04 | [Meziantou.Framework.Pdf.TrustedLists](https://www.nuget.org/packages/Meziantou.Framework.Pdf.TrustedLists) | 1.0.0 | meziantou | Reads the trusted lists of the European Union (ETSI TS 119 612) for Meziantou.F… |
+| 2026-12-19 22:04:12 | [Meziantou.Framework.Unicode.Hyphenation](https://www.nuget.org/packages/Meziantou.Framework.Unicode.Hyphenation) | 1.0.0 | meziantou | Hyphenation dictionaries of 46 languages, compiled from the patterns of hyph-ut… |
+| 2026-12-19 22:07:36 | [CanDoItAll.FileTools.FileInteraction.Spreadsheet](https://www.nuget.org/packages/CanDoItAll.FileTools.FileInteraction.Spreadsheet) | 0.4.0 | CanDoItAll | Optional bounded XLSX preview renderer for FileInteraction. |
+| 2026-12-19 22:09:58 | [Mohr.Jonas.ObjMpr.Inversion](https://www.nuget.org/packages/Mohr.Jonas.ObjMpr.Inversion) | 0.1.1 | Jonas Mohr | Extension for ObjMpr that creates an inverse mapper, for example to map a view… |
+| 2026-12-19 22:09:59 | [Mohr.Jonas.ObjMpr](https://www.nuget.org/packages/Mohr.Jonas.ObjMpr) | 0.1.1 | Jonas Mohr | Lightweight object-to-object mapper for .NET. Bindings are configured once with… |
+| 2026-12-19 22:11:54 | [LegacyTeam.RuntimeGizmos](https://www.nuget.org/packages/LegacyTeam.RuntimeGizmos) | 1.0.0 | LegacyTeam | BepInEx/Unity IMGUI library for rendering in-game gizmos |
+| 2026-12-19 22:12:27 | [Asdamir.Data.Oracle](https://www.nuget.org/packages/Asdamir.Data.Oracle) | 0.9.0 | Asdamir | Oracle Database for Asdamir: a connection factory behind Asdamir.Core's IDbConn… |
 
 ## Data source
 
