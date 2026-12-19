@@ -1,0 +1,15 @@
+created_at,package,version,authors,description
+2026-12-19T11:19:39.31Z,Cormak.3D,1.0.0,Cormak,"Turn product photos or text into GLB models with the Cormak Image to 3D API for C#. Estimate credits, track jobs and refine assets in the free browser-based 3D editor."
+2026-12-19T11:23:25.35Z,ITSA.Extensions,1.0.0,ITSA,"A collection of extension methods for formatting, parsing, and converting DateTimeOffset values, including Persian calendar date conversions."
+2026-12-19T11:26:28.987Z,ITSA.Logging,1.0.0,ITSA,A simple ILogger provider that writes structured logs to SQL Server and daily rolling files.
+2026-12-19T11:31:27.163Z,ITSA.RateLimit,1.0.0,ITISA,A lightweight rate limiting library for ASP.NET Core MVC and Razor Pages applications.
+2026-12-19T11:34:57.553Z,WobblyLife.Interop,1.2.0,Wobbly-CWAN,"Compile references for Wobbly Life mods on PC Game Pass (IL2CPP): the game's interop assemblies as BepInEx 6 generates them, method bodies stripped. API only, no game code. Referenced by WobblyCWAN.Sdk."
+2026-12-19T11:35:22.293Z,WobblyCWAN.Sdk,0.2.0,Wobbly-CWAN,"MSBuild SDK for Wobbly Life BepInEx mods: one project builds the Steam (Mono, BepInEx 5) and PC Game Pass (IL2CPP, BepInEx 6) editions, with game references by name, the toolkit minimum in one place, deploy and CWAN release zips."
+2026-12-19T11:51:50.357Z,Kappie.Core.MVVM.Charts,1.5.0,Kamil Pietraszko,"Provides WinUI-free MVVM view models, observable chart series contracts, and chart configuration models for Kappie.Core chart controls. Part of the Kappie.Core suite."
+2026-12-19T11:51:55.043Z,Kappie.Core.WinUI.Charts,1.5.0,Kamil Pietraszko,"Provides native WinUI 3 data visualization and chart controls, starting with StreamGraph. Part of the Kappie.Core suite."
+2026-12-19T11:54:41.783Z,Bagojikop.Dss.Reporting.Kafka,0.1.53,Dss.Reporting.Kafka,Optional Kafka workers for DSS Reporting progressive sessions.
+2026-12-19T11:55:20.017Z,Bagojikop.Dss.Reporting.Redis,0.1.53,Dss.Reporting.Redis,Optional Redis dataset cache for DSS Reporting progressive previews.
+2026-12-19T11:56:51.38Z,Ritsu.Analyzers,0.1.0,ryuchan00,"Custom Roslyn analyzers that enforce team conventions, starting with rules that find hardcoded times which belong in master data or configuration. Messages in English and Japanese."
+2026-12-19T11:57:00.013Z,Bagojikop.Dss.Reporting.Worker,0.1.53,Dss.Reporting.Worker,"Standalone DSS Reporting worker for Kafka preview sessions, rendering and exports."
+2026-12-19T11:57:16.257Z,ToolUp.AIProviders.SelfHosted,0.40.12,Andrew J. Willshire,"IAIProvider for a chat-completions model server the deployment runs itself. Knows no address or model of its own, follows no redirect, claims no ability it is not told, checks structured answers against their schema, and puts no sent or returned text in an error."
+2026-12-19T12:01:11.003Z,NTgCalls,1.0.0,NTgCalls.Bindings,A Native Implementation of Telegram Calls in a seamless way (.NET bindings).

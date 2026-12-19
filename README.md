@@ -12,24 +12,28 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 11:19 UTC
+## Latest list — 2026-12-19 12:20 UTC
 
-New packages created between 2026-12-19 10:23 UTC and 2026-12-19 11:19 UTC.
+New packages created between 2026-12-19 11:19 UTC and 2026-12-19 12:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-19T11-19-36-268781Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-19T12-20-49-057248Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-19 10:23:47 | [Projections.Ast](https://www.nuget.org/packages/Projections.Ast) | 0.1.0 | AlexHedley | Review C# AST changes with snapshots, reports, and visualizations. |
-| 2026-12-19 10:34:29 | [Fuaran.Trust](https://www.nuget.org/packages/Fuaran.Trust) | 0.1.0 | Andrew J. Willshire | Fuaran.Trust: pure, formally verified governance evaluators for disclosure, pop… |
-| 2026-12-19 10:50:00 | [ITSA.Caching](https://www.nuget.org/packages/ITSA.Caching) | 1.0.0 | ITSA | In-memory caching library with version-based cache invalidation for .NET applic… |
-| 2026-12-19 10:52:37 | [Synker.MudMotion.Generative](https://www.nuget.org/packages/Synker.MudMotion.Generative) | 0.1.0-preview | Fazzani | Validated, streaming declarative interfaces for MudMotion and Blazor. |
-| 2026-12-19 10:53:36 | [Magicalizer.Templates](https://www.nuget.org/packages/Magicalizer.Templates) | 7.0.0 | Dmitry Sikorsky | The template of a Magicalizer app (dotnet new magicalizer): a REST API web appl… |
-| 2026-12-19 10:53:50 | [ITSA.Excel](https://www.nuget.org/packages/ITSA.Excel) | 1.0.0 | ITSA | Excel export library for .NET applications using EPPlus. |
-| 2026-12-19 10:54:07 | [BinHexReader](https://www.nuget.org/packages/BinHexReader) | 1.0.0 | Hugh Bellamy | A lightweight .NET library for reading BinHex 4.0 (.hqx) files: the file name,… |
-| 2026-12-19 10:54:14 | [MacBinaryReader](https://www.nuget.org/packages/MacBinaryReader) | 1.0.0 | Hugh Bellamy | A lightweight .NET library for reading MacBinary I, II and III files: the heade… |
-| 2026-12-19 10:54:39 | [AppleSingleReader](https://www.nuget.org/packages/AppleSingleReader) | 1.0.0 | Hugh Bellamy | A lightweight .NET library for reading AppleSingle and AppleDouble files: the f… |
-| 2026-12-19 10:59:42 | [NuanceLabs.Api](https://www.nuget.org/packages/NuanceLabs.Api) | 1.0.10 | Panoramic Data Limited | An unofficial, typed .NET client for the Nuance Labs API (AI avatar conversatio… |
+| 2026-12-19 11:19:39 | [Cormak.3D](https://www.nuget.org/packages/Cormak.3D) | 1.0.0 | Cormak | Turn product photos or text into GLB models with the Cormak Image to 3D API for… |
+| 2026-12-19 11:23:25 | [ITSA.Extensions](https://www.nuget.org/packages/ITSA.Extensions) | 1.0.0 | ITSA | A collection of extension methods for formatting, parsing, and converting DateT… |
+| 2026-12-19 11:26:28 | [ITSA.Logging](https://www.nuget.org/packages/ITSA.Logging) | 1.0.0 | ITSA | A simple ILogger provider that writes structured logs to SQL Server and daily r… |
+| 2026-12-19 11:31:27 | [ITSA.RateLimit](https://www.nuget.org/packages/ITSA.RateLimit) | 1.0.0 | ITISA | A lightweight rate limiting library for ASP.NET Core MVC and Razor Pages applic… |
+| 2026-12-19 11:34:57 | [WobblyLife.Interop](https://www.nuget.org/packages/WobblyLife.Interop) | 1.2.0 | Wobbly-CWAN | Compile references for Wobbly Life mods on PC Game Pass (IL2CPP): the game's in… |
+| 2026-12-19 11:35:22 | [WobblyCWAN.Sdk](https://www.nuget.org/packages/WobblyCWAN.Sdk) | 0.2.0 | Wobbly-CWAN | MSBuild SDK for Wobbly Life BepInEx mods: one project builds the Steam (Mono, B… |
+| 2026-12-19 11:51:50 | [Kappie.Core.MVVM.Charts](https://www.nuget.org/packages/Kappie.Core.MVVM.Charts) | 1.5.0 | Kamil Pietraszko | Provides WinUI-free MVVM view models, observable chart series contracts, and ch… |
+| 2026-12-19 11:51:55 | [Kappie.Core.WinUI.Charts](https://www.nuget.org/packages/Kappie.Core.WinUI.Charts) | 1.5.0 | Kamil Pietraszko | Provides native WinUI 3 data visualization and chart controls, starting with St… |
+| 2026-12-19 11:54:41 | [Bagojikop.Dss.Reporting.Kafka](https://www.nuget.org/packages/Bagojikop.Dss.Reporting.Kafka) | 0.1.53 | Dss.Reporting.Kafka | Optional Kafka workers for DSS Reporting progressive sessions. |
+| 2026-12-19 11:55:20 | [Bagojikop.Dss.Reporting.Redis](https://www.nuget.org/packages/Bagojikop.Dss.Reporting.Redis) | 0.1.53 | Dss.Reporting.Redis | Optional Redis dataset cache for DSS Reporting progressive previews. |
+| 2026-12-19 11:56:51 | [Ritsu.Analyzers](https://www.nuget.org/packages/Ritsu.Analyzers) | 0.1.0 | ryuchan00 | Custom Roslyn analyzers that enforce team conventions, starting with rules that… |
+| 2026-12-19 11:57:00 | [Bagojikop.Dss.Reporting.Worker](https://www.nuget.org/packages/Bagojikop.Dss.Reporting.Worker) | 0.1.53 | Dss.Reporting.Worker | Standalone DSS Reporting worker for Kafka preview sessions, rendering and expor… |
+| 2026-12-19 11:57:16 | [ToolUp.AIProviders.SelfHosted](https://www.nuget.org/packages/ToolUp.AIProviders.SelfHosted) | 0.40.12 | Andrew J. Willshire | IAIProvider for a chat-completions model server the deployment runs itself. Kno… |
+| 2026-12-19 12:01:11 | [NTgCalls](https://www.nuget.org/packages/NTgCalls) | 1.0.0 | NTgCalls.Bindings | A Native Implementation of Telegram Calls in a seamless way (.NET bindings). |
 
 ## Data source
 
