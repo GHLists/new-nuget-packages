@@ -12,19 +12,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 04:18 UTC
+## Latest list — 2026-12-19 05:19 UTC
 
-New packages created between 2026-12-19 03:21 UTC and 2026-12-19 04:18 UTC.
+New packages created between 2026-12-19 04:18 UTC and 2026-12-19 05:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-19T04-18-59-339206Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-19T05-19-05-634216Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-19 03:23:30 | [LgSerialClient](https://www.nuget.org/packages/LgSerialClient) | 1.0.0 | Neil Colvin | Independent LG TV RS-232 command and response protocol library. |
-| 2026-12-19 03:27:04 | [FastIOCS.Bundler](https://www.nuget.org/packages/FastIOCS.Bundler) | 0.2.0 | anthony-sv | Builds the single file that a judge needs: your C# solution with the FastIOCS l… |
-| 2026-12-19 03:55:41 | [Tdl.Gen.CSharp](https://www.nuget.org/packages/Tdl.Gen.CSharp) | 0.6.5 | Erik Rasmussen | The csharp backend for TDL, the Type Description Language: tdl gen runs it from… |
-| 2026-12-19 04:03:05 | [Almsora.LlmKit](https://www.nuget.org/packages/Almsora.LlmKit) | 0.1.0 | Almsora | Reliable LLM toolkit for .NET on top of Microsoft.Extensions.AI: typed structur… |
-| 2026-12-19 04:03:33 | [Alex.Framework.Deploy](https://www.nuget.org/packages/Alex.Framework.Deploy) | 2.3.13 | Alex Lee | ctmdms@163.com |
+| 2026-12-19 04:30:53 | [Nucleus.Wiki.Api](https://www.nuget.org/packages/Nucleus.Wiki.Api) | 0.0.1-prerelease | Greg Stefanowich | A library for interacting with the MediaWiki API |
+| 2026-12-19 04:31:38 | [Sidub.Platform.Payments.PayPal](https://www.nuget.org/packages/Sidub.Platform.Payments.PayPal) | 2.3.0 | Sidub Inc. | Package Description |
+| 2026-12-19 04:41:07 | [Stringlets](https://www.nuget.org/packages/Stringlets) | 0.1.0 | Sir Phillip Tubell | A zero-copy string view: a readonly struct over a string + start + length with… |
+| 2026-12-19 04:41:08 | [Stringlets.Embedded](https://www.nuget.org/packages/Stringlets.Embedded) | 0.1.0 | Sir Phillip Tubell | Compiles Stringlet (a zero-copy string view with the System.String API) into yo… |
+| 2026-12-19 04:41:55 | [MediaPipeTasksDecision.iOS](https://www.nuget.org/packages/MediaPipeTasksDecision.iOS) | 1.3.0 | Howard Good | .NET iOS bindings for MediaPipe Tasks Decision Library. |
+| 2026-12-19 04:55:02 | [Fable.Wgsl.Backend](https://www.nuget.org/packages/Fable.Wgsl.Backend) | 0.1.0 | fradav | WGSL assembler for the Fable.Wgsl DSL: ports the FShade.WGSL backend (types, la… |
+| 2026-12-19 04:55:02 | [Fable.Wgsl](https://www.nuget.org/packages/Fable.Wgsl) | 0.1.0 | fradav | 100%-Fable WGSL shader expression DSL (Ast, Emit, Dsl): the eager builder that… |
+| 2026-12-19 04:55:03 | [Fable.Browser.WebGPU](https://www.nuget.org/packages/Fable.Browser.WebGPU) | 0.1.0 | fradav | Fable bindings for the WebGPU browser API. |
 
 ## Data source
 

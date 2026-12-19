@@ -1,0 +1,9 @@
+created_at,package,version,authors,description
+2026-12-19T04:30:53.813Z,Nucleus.Wiki.Api,0.0.1-prerelease,Greg Stefanowich,A library for interacting with the MediaWiki API
+2026-12-19T04:31:38.4Z,Sidub.Platform.Payments.PayPal,2.3.0,Sidub Inc.,Package Description
+2026-12-19T04:41:07.48Z,Stringlets,0.1.0,Sir Phillip Tubell,"A zero-copy string view: a readonly struct over a string + start + length with the System.String API. Substring, Split, Trim and friends slice without allocating, so switching `string` to `Stringlet` mostly compiles and allocates far less."
+2026-12-19T04:41:08.6Z,Stringlets.Embedded,0.1.0,Sir Phillip Tubell,"Compiles Stringlet (a zero-copy string view with the System.String API) into your own library as internal types, so your users get no extra package dependency and never see Stringlet in your public API."
+2026-12-19T04:41:55.287Z,MediaPipeTasksDecision.iOS,1.3.0,Howard Good,.NET iOS bindings for MediaPipe Tasks Decision Library.
+2026-12-19T04:55:02.173Z,Fable.Wgsl.Backend,0.1.0,fradav,"WGSL assembler for the Fable.Wgsl DSL: ports the FShade.WGSL backend (types, layout, intrinsics, assembly) so shader modules can be assembled to WGSL entirely in Fable."
+2026-12-19T04:55:02.593Z,Fable.Wgsl,0.1.0,fradav,"100%-Fable WGSL shader expression DSL (Ast, Emit, Dsl): the eager builder that turns F# code into the shader IR, published so Fable consumers compile it from sources."
+2026-12-19T04:55:03.12Z,Fable.Browser.WebGPU,0.1.0,fradav,Fable bindings for the WebGPU browser API.
