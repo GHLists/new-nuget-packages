@@ -1,0 +1,14 @@
+created_at,package,version,authors,description
+2026-12-19T16:19:59.767Z,TSharpVision.DialogDesigner,1.5.0,Lubomir Klimes,"TSharpVision DialogDesigner (svdlgdsn): a text-mode visual designer for .trc resource scripts (dialogs, menus, status lines, string tables) that saves the script losslessly and compiles it to .tvr resource files."
+2026-12-19T16:31:48.61Z,Mihosoft.Vmf.Generation,0.6.0,Michael Hoffer,MSBuild integration for C# model libraries generated from VMF Java declarations.
+2026-12-19T16:32:26.813Z,Paymenta.Common.ContactGuard,1.0.0,Paymenta,Service-to-service client for Paymenta ContactGuard email and phone validation.
+2026-12-19T16:39:09.867Z,Mihosoft.Vmf.Sync,0.6.0,Michael Hoffer,Preview API for local model synchronization and journal sessions in VMF. Pin the matching runtime version.
+2026-12-19T16:39:12.533Z,NMyVision.Signals.Controls,0.8.1-pre,NMyVision,Reactive LINQPad UI controls (Row/Stack/Grid/El/Button/inputs/svg) and the top-level Factory helpers (Ref/Computed/Effect/Watch) for NMyVision.Signals.
+2026-12-19T16:39:12.86Z,NMyVision.Controls,0.8.1-pre,NMyVision,"LINQPad control factories (HTML, SVG, table, layout), attributes and mixed content."
+2026-12-19T16:39:13.11Z,NMyVision.Signals,0.8.1-pre,NMyVision,Reactive signal primitives and collections for LINQPad and general .NET usage.
+2026-12-19T16:39:39.257Z,LadybugDB.Native.win-arm64,0.23.1,LadybugDB,Native Ladybug engine library for win-arm64. Companion runtime payload for the managed LadybugDB package; reference it (or the LadybugDB.Native meta-package) alongside LadybugDB.
+2026-12-19T16:56:13.95Z,C-Sharp-V.AdptPattern-Debug,1.0.0,David Le Bansais,Pattern Library of the C#V Assembly Documentation Parser Tool.
+2026-12-19T16:56:15.053Z,C-Sharp-V.AdptPattern,1.0.0,David Le Bansais,Pattern Library of the C#V Assembly Documentation Parser Tool.
+2026-12-19T16:57:47.48Z,Oakrey.Microchip.Mcp2210.Device,4.0.0,Oakrey,Object-oriented access to SPI peripherals through a Microchip MCP2210 USB bridge.
+2026-12-19T16:57:56.667Z,Oakrey.Microchip.Mcp2221.Device,4.0.0,Oakrey,Object-oriented access to I2C peripherals through a Microchip MCP2221 USB bridge.
+2026-12-19T17:02:15.633Z,Scrubkit.Exporters.ShreePdf,2.8.0,jjopensoftworks-blip,"Exports Scrubkit FileRecord tables, single documents, and RAG Chunks directly into themed, PDF/UA-accessible, RAG-indexed vector PDFs via ShreePdf in a single line (.SaveAsRedactedPdf(...)). Zero headless browser dependencies."

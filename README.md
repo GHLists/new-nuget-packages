@@ -12,28 +12,27 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 16:19 UTC
+## Latest list — 2026-12-19 17:20 UTC
 
-New packages created between 2026-12-19 15:21 UTC and 2026-12-19 16:19 UTC.
+New packages created between 2026-12-19 16:19 UTC and 2026-12-19 17:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-19T16-19-33-06751Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-19T17-20-27-036598Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-19 15:22:56 | [JSdotNet.Results](https://www.nuget.org/packages/JSdotNet.Results) | 1.0.23 | Job Schepers | Result and Result<T> as C# unions of Ok and Failure: the outcome of an operatio… |
-| 2026-12-19 15:22:57 | [JSdotNet.Domain](https://www.nuget.org/packages/JSdotNet.Domain) | 1.0.23 | Job Schepers | Entity and aggregate bases, and named domain rules whose violations come back a… |
-| 2026-12-19 15:22:58 | [JSdotNet.Domain.Testing](https://www.nuget.org/packages/JSdotNet.Domain.Testing) | 1.0.23 | Job Schepers | Proves JSdotNet.Domain rules in xUnit v3: a [ProofFact] test runs with its rule… |
-| 2026-12-19 15:22:59 | [JSdotNet.Validation](https://www.nuget.org/packages/JSdotNet.Validation) | 1.0.23 | Job Schepers | Surfaces JSdotNet.Domain rules as Microsoft.Extensions.Validation attributes ke… |
-| 2026-12-19 15:23:00 | [JSdotNet.Validation.Blazor](https://www.nuget.org/packages/JSdotNet.Validation.Blazor) | 1.0.23 | Job Schepers | Puts a JSdotNet.Domain rule's Error on a Blazor EditContext as the message of t… |
-| 2026-12-19 15:35:42 | [Zaer](https://www.nuget.org/packages/Zaer) | 0.1.0 | Zaer | Zaer's API for .NET: test a website with Zaer-simulated visitors and read the r… |
-| 2026-12-19 15:36:49 | [Plugin.Maui.NTokenizers](https://www.nuget.org/packages/Plugin.Maui.NTokenizers) | 1.0.0 | crwsolutions | Streaming Markdown renderer for .NET MAUI: paints AI chat answers while the tok… |
-| 2026-12-19 15:43:19 | [BorrowedTorch.ConvexDecomposition](https://www.nuget.org/packages/BorrowedTorch.ConvexDecomposition) | 0.1.0 | Vladyslav Pysarenko | Concave shapes split into convex pieces, for physics engines that collide conve… |
-| 2026-12-19 15:46:01 | [sparreio.Orleans.TypedGrainKeys](https://www.nuget.org/packages/sparreio.Orleans.TypedGrainKeys) | 0.1.3-alpha | Christian Sparre | Strongly typed, composite string grain keys for Microsoft Orleans. Declare a ke… |
-| 2026-12-19 15:47:09 | [DotCraft.AppServer](https://www.nuget.org/packages/DotCraft.AppServer) | 0.21.0 | DotHarness | Reusable AppServer JSON-RPC transport, protocol projection, and WebSocket host… |
-| 2026-12-19 15:49:58 | [Chaos.Mongo.GridFS](https://www.nuget.org/packages/Chaos.Mongo.GridFS) | 1.0.0 | Christian Flessa | GridFS extension for Chaos.Mongo with typed metadata, generic file IDs and full… |
-| 2026-12-19 15:53:19 | [FakeMail](https://www.nuget.org/packages/FakeMail) | 0.1.0-alpha | niccololepri | A local mail service for testing: named addresses, each with an inbox and an ou… |
-| 2026-12-19 15:59:10 | [sports-mcp](https://www.nuget.org/packages/sports-mcp) | 1.0.1 | justinmstuart | MCP server that lets AI assistants fetch live sports scores, schedules, and res… |
-| 2026-12-19 16:11:10 | [Uia.Xpath](https://www.nuget.org/packages/Uia.Xpath) | 2026.12.17.1 | G4™ API Community | Query live Windows UI Automation trees with XPath 3.1. Find native UIA elements… |
+| 2026-12-19 16:19:59 | [TSharpVision.DialogDesigner](https://www.nuget.org/packages/TSharpVision.DialogDesigner) | 1.5.0 | Lubomir Klimes | TSharpVision DialogDesigner (svdlgdsn): a text-mode visual designer for .trc re… |
+| 2026-12-19 16:31:48 | [Mihosoft.Vmf.Generation](https://www.nuget.org/packages/Mihosoft.Vmf.Generation) | 0.6.0 | Michael Hoffer | MSBuild integration for C# model libraries generated from VMF Java declarations. |
+| 2026-12-19 16:32:26 | [Paymenta.Common.ContactGuard](https://www.nuget.org/packages/Paymenta.Common.ContactGuard) | 1.0.0 | Paymenta | Service-to-service client for Paymenta ContactGuard email and phone validation. |
+| 2026-12-19 16:39:09 | [Mihosoft.Vmf.Sync](https://www.nuget.org/packages/Mihosoft.Vmf.Sync) | 0.6.0 | Michael Hoffer | Preview API for local model synchronization and journal sessions in VMF. Pin th… |
+| 2026-12-19 16:39:12 | [NMyVision.Signals.Controls](https://www.nuget.org/packages/NMyVision.Signals.Controls) | 0.8.1-pre | NMyVision | Reactive LINQPad UI controls (Row/Stack/Grid/El/Button/inputs/svg) and the top-… |
+| 2026-12-19 16:39:12 | [NMyVision.Controls](https://www.nuget.org/packages/NMyVision.Controls) | 0.8.1-pre | NMyVision | LINQPad control factories (HTML, SVG, table, layout), attributes and mixed cont… |
+| 2026-12-19 16:39:13 | [NMyVision.Signals](https://www.nuget.org/packages/NMyVision.Signals) | 0.8.1-pre | NMyVision | Reactive signal primitives and collections for LINQPad and general .NET usage. |
+| 2026-12-19 16:39:39 | [LadybugDB.Native.win-arm64](https://www.nuget.org/packages/LadybugDB.Native.win-arm64) | 0.23.1 | LadybugDB | Native Ladybug engine library for win-arm64. Companion runtime payload for the… |
+| 2026-12-19 16:56:13 | [C-Sharp-V.AdptPattern-Debug](https://www.nuget.org/packages/C-Sharp-V.AdptPattern-Debug) | 1.0.0 | David Le Bansais | Pattern Library of the C#V Assembly Documentation Parser Tool. |
+| 2026-12-19 16:56:15 | [C-Sharp-V.AdptPattern](https://www.nuget.org/packages/C-Sharp-V.AdptPattern) | 1.0.0 | David Le Bansais | Pattern Library of the C#V Assembly Documentation Parser Tool. |
+| 2026-12-19 16:57:47 | [Oakrey.Microchip.Mcp2210.Device](https://www.nuget.org/packages/Oakrey.Microchip.Mcp2210.Device) | 4.0.0 | Oakrey | Object-oriented access to SPI peripherals through a Microchip MCP2210 USB bridg… |
+| 2026-12-19 16:57:56 | [Oakrey.Microchip.Mcp2221.Device](https://www.nuget.org/packages/Oakrey.Microchip.Mcp2221.Device) | 4.0.0 | Oakrey | Object-oriented access to I2C peripherals through a Microchip MCP2221 USB bridg… |
+| 2026-12-19 17:02:15 | [Scrubkit.Exporters.ShreePdf](https://www.nuget.org/packages/Scrubkit.Exporters.ShreePdf) | 2.8.0 | jjopensoftworks-blip | Exports Scrubkit FileRecord tables, single documents, and RAG Chunks directly i… |
 
 ## Data source
 
