@@ -1,0 +1,104 @@
+created_at,package,version,authors,description
+2026-12-19T09:20:55.11Z,Fuaran.Policy,0.1.0,Andrew J. Willshire,"Fuaran.Policy: effect policy as data, canonical content-addressed wire format (fuaran-policy-sha256-v1), pure three-way evaluator (Allow, NeedsApproval, Deny) with fail-closed parse and type refusal, pure fixed-window counters, single-use digest-bound approval grants, and Fuaran.Core PolicyGate int…"
+2026-12-19T09:21:31.673Z,Fuaran.Identity,0.1.0,Andrew J. Willshire,"Fuaran.Identity: pure session and subject decision kernel over explicit clock readings, injective subject and anonymous session string forms, pure record transition acts, and a witness-record store seam with an in-memory store. FSharp.Core only; Fable-clean."
+2026-12-19T09:21:32.42Z,Fuaran.Identity.AspNetCore,0.1.0,Andrew J. Willshire,"Fuaran.Identity.AspNetCore: ASP.NET Core cookie session adapter for Fuaran.Identity — classified fail-closed configuration, single-lookup per-request session decisions, anonymous visitor sessions, sign-in and sign-out transitions, deterministic live-connection termination and active-use sweeps, cro…"
+2026-12-19T09:22:14.683Z,Fuaran.AI,0.1.0,Andrew J. Willshire,"Fuaran.AI — unified ordered-block model-provider contract, static per-model capability metadata, streaming and embeddings types, lossless JDoc codecs, and checked Fuaran.Core.Idl contract vocabulary. Fable-clean; FSharp.Core and Fuaran.Core.* only."
+2026-12-19T09:22:15.523Z,Fuaran.AI.Client,0.1.0,Andrew J. Willshire,"Fuaran.AI.Client — unified model and embeddings client over Fuaran.AI and Fuaran.Transport, with incremental UTF-8 SSE line framing, Retry-After preserving HTTP/body error classification, and cancellation propagation. Fable-clean."
+2026-12-19T09:22:16.413Z,Fuaran.AI.MVU,0.1.0,Andrew J. Willshire,"Fuaran.AI.MVU — keyed, diff-cancellable, deterministic-replay streaming model-call resource under Principal.Agent attribution and schema-gated reference placement loop for Fuaran.MVU. Fable-clean."
+2026-12-19T09:22:32.47Z,CalendarUI.Avalonia,1.4.3,calendar-ui-dotnet4 contributors,"Event calendar (scheduler) control for Avalonia 11.3 on .NET Framework 4.8. Month, week, day, list, timeline and resource views; drag, resize and select events; themes; English and Japanese built in."
+2026-12-19T09:22:33.107Z,CalendarUI.Wpf,1.4.3,calendar-ui-dotnet4 contributors,"Event calendar (scheduler) control for WPF on .NET Framework 4.8. Month, week, day, list, timeline and resource views; drag, resize and select events; themes; English and Japanese built in. With Visual Studio designer support."
+2026-12-19T09:22:33.76Z,CalendarUI.Core,1.4.3,calendar-ui-dotnet4 contributors,"The UI-independent part of the CalendarUI event calendar controls: options, events, layout and interaction. Installed automatically with CalendarUI.Avalonia, CalendarUI.WinForms or CalendarUI.Wpf."
+2026-12-19T09:22:34.36Z,CalendarUI.WinForms,1.4.4,calendar-ui-dotnet4 contributors,"Event calendar (scheduler) control for Windows Forms on .NET Framework 4.8. Month, week, day, list, timeline and resource views; drag, resize and select events; themes; English and Japanese built in. With Visual Studio designer support."
+2026-12-19T09:23:09.117Z,ChalkQL.EntityFrameworkCore,0.9.0,Mark Hammond,"A read-only EF Core provider for ChalkQL: LINQ across every source ChalkQL federates, under its access policy, with HotChocolate's filtering, sorting and Relay keyset paging."
+2026-12-19T09:28:59.377Z,AvioBrain.APIHF,1.1.32418,Davide Gironi,API Helper Framework for .NET
+2026-12-19T09:29:00.79Z,AvioBrain.DataCacheMongo,1.1.32418.1,Davide Gironi,Data Cache over MongoDB utilities
+2026-12-19T09:29:01.963Z,AvioBrain.DataCacheSQL,1.1.32418.1,Davide Gironi,Data Cache over SQL utilities
+2026-12-19T09:29:03.06Z,AvioBrain.DataConcurrencyHelper,1.2.32418.1,Davide Gironi,Helper library for data concurrency checks on .NET
+2026-12-19T09:29:04.133Z,AvioBrain.DataLoggedModel,1.2.32418.1,Davide Gironi,Generic data access layer built on top of the .NET Entity Framework with logs
+2026-12-19T09:29:05.227Z,AvioBrain.DataModel,1.2.32418.1,Davide Gironi,Generic data access layer built on top of the .NET Entity Framework with logs
+2026-12-19T09:29:06.277Z,AvioBrain.License,1.2.32418.1,Davide Gironi,Licensing software helper library
+2026-12-19T09:29:07.42Z,AvioBrain.LinqDataModel,1.2.32418.1,Davide Gironi,Generic data access layer for LINQ
+2026-12-19T09:29:08.5Z,AvioBrain.LoggerEvents,1.2.32418.3,Davide Gironi,Logger Events library
+2026-12-19T09:29:09.623Z,AvioBrain.LoggerSQL,1.2.32418.3,Davide Gironi,Logger SQL library
+2026-12-19T09:29:10.72Z,AvioBrain.LoggerSQLEntity,1.2.32418.3,Davide Gironi,Logger SQL Entity Framework library
+2026-12-19T09:29:11.817Z,AvioBrain.LoggerSQLEntityUI,1.2.32418.3,Davide Gironi,Logger SQL Entity Framework UI library
+2026-12-19T09:29:12.893Z,AvioBrain.ModelMiniSettings,1.1.32418.2,Davide Gironi,Mini settings data model
+2026-12-19T09:29:14.013Z,AvioBrain.ModelMiniUGP,1.1.32418.2,Davide Gironi,Mini user group permission data model
+2026-12-19T09:29:15.12Z,AvioBrain.MongoDataModel,1.2.32418,Davide Gironi,Generic data access layer built for .NET that works over MongoDb
+2026-12-19T09:29:16.237Z,AvioBrain.PermissionsClient,1.3.32418.1,Davide Gironi,Permission helper library over SQL
+2026-12-19T09:29:17.333Z,AvioBrain.PermissionsJSON,1.0.0,Davide Gironi,Permission helper library over JSON
+2026-12-19T09:29:18.427Z,AvioBrain.PermissionsModel,1.3.32418.1,Davide Gironi,Permissions data model
+2026-12-19T09:29:19.513Z,AvioBrain.PermissionsUI,1.3.32418.1,Davide Gironi,Users Permssions UI
+2026-12-19T09:29:20.627Z,AvioBrain.Service,1.2.32418.1,Davide Gironi,Service Application helper
+2026-12-19T09:29:21.747Z,AvioBrain.SettingsClient,1.2.32418.1,Davide Gironi,Permission helper library over SQL
+2026-12-19T09:29:22.86Z,AvioBrain.SettingsModel,1.2.32418,Davide Gironi,Settings data model
+2026-12-19T09:29:23.98Z,AvioBrain.TimeZoneDateTime,1.2.32418.1,Davide Gironi,Datetime TimeZone helper library
+2026-12-19T09:29:25.07Z,AvioBrain.TimeZoneGeoZones,1.2.32418.1,Davide Gironi,Geographical Timezone helper library
+2026-12-19T09:29:26.24Z,AvioBrain.UIGHF,1.3.32418.1,Davide Gironi,UI GUI Helper Framework built for .NET WinForms
+2026-12-19T09:29:27.44Z,AvioBrain.UserLoginFaker,1.3.32418.1,Davide Gironi,User Login library Faker
+2026-12-19T09:29:28.76Z,AvioBrain.UserLoginInterface,1.3.32418.1,Davide Gironi,User Login library Interface
+2026-12-19T09:29:29.863Z,AvioBrain.UserLoginLDAP,1.3.32418,Davide Gironi,User Login library LDAP
+2026-12-19T09:29:31.087Z,AvioBrain.UserLoginLDAPAPIPlus,1.3.32418,Davide Gironi,User Login library LDAPAPIPlus
+2026-12-19T09:29:32.253Z,AvioBrain.UserLoginLDAPPlus,1.3.32418,Davide Gironi,User Login library LDAPPlus
+2026-12-19T09:29:33.427Z,AvioBrain.UserLoginPass,1.2.32418.1,Davide Gironi,User Login library Pass
+2026-12-19T09:29:34.497Z,AvioBrain.UserLoginPassAPI,1.2.32418.1,Davide Gironi,User Login library PassAPI
+2026-12-19T09:29:35.593Z,AvioBrain.UsersGroupsModel,1.3.32418.1,Davide Gironi,UsersGroups data model
+2026-12-19T09:29:36.713Z,AvioBrain.UsersGroupsModelExtCall_PM1,1.2.32418.1,Davide Gironi,UsersGroups data model extcall PM1
+2026-12-19T09:29:37.837Z,AvioBrain.UsersGroupsModelExtCall_SM1,1.2.32418.1,Davide Gironi,UsersGroups data model extcall SM1
+2026-12-19T09:29:39.023Z,AvioBrain.UsersGroupsModelExtCall_UPLDAPM1,1.2.32418.1,Davide Gironi,UsersGroups data model extcall UPLDAPM1
+2026-12-19T09:29:40.17Z,AvioBrain.UsersGroupsModelExtCall_UPM1,1.2.32418.1,Davide Gironi,UsersGroups data model extcall UPM1
+2026-12-19T09:29:41.333Z,AvioBrain.UsersPassModel,1.2.32418.1,Davide Gironi,UsersPass data model
+2026-12-19T09:29:42.493Z,AvioBrain.UsersPermissionsLDAPModel,1.3.32418,Davide Gironi,UsersPermissionsLDAP data model
+2026-12-19T09:29:43.637Z,AvioBrain.UtilsArchiver,1.1.32418.1,Davide Gironi,Set of utilities for .NET - archiving
+2026-12-19T09:29:44.74Z,AvioBrain.UtilsConfiguration,1.1.32418.1,Davide Gironi,Set of utilities for .NET - configuration
+2026-12-19T09:29:45.893Z,AvioBrain.UtilsCrypto,1.1.32418.1,Davide Gironi,Set of utilities for .NET - cryptography
+2026-12-19T09:29:46.957Z,AvioBrain.UtilsData,1.1.32418.1,Davide Gironi,Set of utilities for .NET - database
+2026-12-19T09:29:48.057Z,AvioBrain.UtilsEntityFramework,1.1.32418.1,Davide Gironi,Set of utilities for .NET - entity framework
+2026-12-19T09:29:49.177Z,AvioBrain.UtilsInstaller,1.1.32418.1,Davide Gironi,Set of utilities for .NET - installing
+2026-12-19T09:29:50.277Z,AvioBrain.UtilsLDAP,1.1.32418.1,Davide Gironi,Set of utilities for .NET - ldap
+2026-12-19T09:29:51.5Z,AvioBrain.UtilsMiniReport,1.1.32418.1,Davide Gironi,Set of utilities for .NET - reporting
+2026-12-19T09:29:52.707Z,AvioBrain.UtilsUI,1.1.32418.1,Davide Gironi,Set of utilities for .NET - UI
+2026-12-19T09:32:51.493Z,Kayo.Umbraco.NotificationsBanner,17.1.0,Kayo Digital,"Site-wide notification banner for Umbraco 17. Editors manage any number of notifications in the backoffice; visitors see the first one they haven't dismissed, and the next one on their next page load."
+2026-12-19T09:35:41.427Z,x402.Client.Solana,0.0.1,Michiel Post,x402 Payment Required Client implementation for the Solana network
+2026-12-19T09:35:42.757Z,x402.Facilitator,2.6.0,Michiel Post,x402 Payment Required Facilitator implementation for .net
+2026-12-19T09:35:44.23Z,x402.Facilitator.Solana,0.0.1,Michiel Post,x402 Payment Required Facilitator implementation for the Solana network
+2026-12-19T10:06:26.37Z,PdfNet.Tui,0.1.0,alexhedley,"An interactive terminal tool for selecting, reordering, and merging PDF documents."
+2026-12-19T10:06:28.233Z,pdfNET-AH,0.1.0,alexhedley,A dependency-free .NET library for merging PDF documents.
+2026-12-19T10:14:15.91Z,Maomi.LLM.Models,0.1.0,whuanle,"Versioned model catalog and resumable, SHA-256 verified downloads for Maomi.LLM."
+2026-12-19T10:14:18.563Z,Maomi.LLM.Runtime,0.1.0,whuanle,"Business-neutral GGUF and safetensors, bounded CPU execution and memory runtime."
+2026-12-19T10:14:22.263Z,Maomi.LLM.Runtime.Onnx,0.1.0,whuanle,Bounded ONNX inference on Maomi.LLM.Runtime CPU kernels.
+2026-12-19T10:14:24.21Z,Maomi.LLM.Runtime.Decision.Common,0.1.0,whuanle,"Shared decision requests, scores and result contracts for Maomi.LLM.Runtime."
+2026-12-19T10:14:26.34Z,Maomi.LLM.Runtime.Jev.JevOS.V5,0.1.0,whuanle,Pure C# CPU decision runtime for the closed JevOS v5 Q8_0 profile.
+2026-12-19T10:14:28.047Z,Maomi.LLM.Runtime.Decision.VerdictSmall,0.1.0,whuanle,Pure C# CPU inference for Verdict Small classification and scoring with GGUF or Safetensors.
+2026-12-19T10:14:29.77Z,Maomi.LLM.Runtime.Decision.WattFlash,0.1.0,whuanle,Pure C# CPU inference for Watt Flash 0.1 decision tasks with GGUF or Safetensors.
+2026-12-19T10:14:31.737Z,Maomi.LLM.Runtime.Jev,0.1.0,whuanle,Pure C# CPU Jev module for Maomi.LLM.Runtime.
+2026-12-19T10:14:33.933Z,Maomi.LLM.Runtime.Jev.JevOS,0.1.0,whuanle,Pure C# CPU runtime for the validated JevOS v4 Q8_0 and Q4_K_M binary decision profiles.
+2026-12-19T10:14:35.403Z,Maomi.LLM.Runtime.Embedding,0.1.0,whuanle,BCL-only embedding session and result contracts.
+2026-12-19T10:14:37.33Z,Maomi.LLM.Runtime.Embedding.MiniLM,0.1.0,whuanle,Pure C# CPU MiniLM embedding implementation for Maomi.LLM.Runtime.
+2026-12-19T10:14:39.257Z,Maomi.LLM.Runtime.Embedding.Bert,0.1.0,whuanle,Shared native BERT encoder implementation for explicitly registered Maomi embedding families.
+2026-12-19T10:14:40.76Z,Maomi.LLM.Runtime.Embedding.Bge,0.1.0,whuanle,Pure C# CPU Bge embedding family for Maomi Core tasks.
+2026-12-19T10:14:43.74Z,Maomi.LLM.Runtime.Embedding.E5,0.1.0,whuanle,Pure C# CPU E5 embedding family for Maomi Core tasks.
+2026-12-19T10:14:45.21Z,Maomi.LLM.Runtime.Embedding.Gte,0.1.0,whuanle,Pure C# CPU Gte embedding family for Maomi Core tasks.
+2026-12-19T10:14:47.47Z,Maomi.LLM.Runtime.Embedding.Encoders,0.1.0,whuanle,Bounded native CPU encoder primitives for explicitly registered embedding checkpoints.
+2026-12-19T10:14:49.24Z,Maomi.LLM.Runtime.Embedding.MultilingualMiniLM,0.1.0,whuanle,Native CPU MultilingualMiniLM embedding compatibility with Core sessions and tasks.
+2026-12-19T10:14:51.173Z,Maomi.LLM.Runtime.Embedding.MpNet,0.1.0,whuanle,Native CPU MpNet embedding compatibility with Core sessions and tasks.
+2026-12-19T10:14:52.64Z,Maomi.LLM.Runtime.Embedding.MultilingualE5,0.1.0,whuanle,Native CPU MultilingualE5 embedding compatibility with Core sessions and tasks.
+2026-12-19T10:14:54.09Z,Maomi.LLM.Runtime.Embedding.Nomic,0.1.0,whuanle,Native CPU Nomic embedding compatibility with Core sessions and tasks.
+2026-12-19T10:14:55.54Z,Maomi.LLM.Runtime.Embedding.Granite,0.1.0,whuanle,Native CPU Granite embedding compatibility with Core sessions and tasks.
+2026-12-19T10:14:57.54Z,Maomi.LLM.Runtime.Embedding.JevEmbed,0.1.0,whuanle,Pure C# CPU JevEmbed Qwen2/Qwen3 frozen-profile embedding implementation.
+2026-12-19T10:14:59.03Z,Maomi.LLM.Runtime.Ocr,0.1.0,whuanle,Shared raw-image and immutable-result contracts for Maomi OCR family modules.
+2026-12-19T10:15:00.583Z,Maomi.LLM.Runtime.Ocr.StbImageSharp,0.1.0,whuanle,Recognize text lines from image files or encoded bytes with StbImageSharp and Maomi OCR sessions.
+2026-12-19T10:15:02.78Z,Maomi.LLM.Runtime.Ocr.PaddleCtc,0.1.0,whuanle,"Shared PaddleOCR line recognition kernels, image preprocessing and CTC decoding for Maomi.LLM.Runtime."
+2026-12-19T10:15:05.72Z,Maomi.LLM.Runtime.Ocr.PpOcrV3,0.1.0,whuanle,CPU text line recognition for the English and Chinese PP-OCRv3 GGUF profiles.
+2026-12-19T10:15:08.43Z,Maomi.LLM.Runtime.Ocr.PpOcrV4,0.1.0,whuanle,Pure C# CPU frozen PP-OCRv4 family implementation for Maomi.LLM.Runtime.
+2026-12-19T10:15:10.67Z,Maomi.LLM.Runtime.Ocr.PpOcrV5,0.1.0,whuanle,CPU text line recognition with the PP-OCRv5 Mobile Safetensors and GGUF profiles.
+2026-12-19T10:15:13.2Z,Maomi.LLM.Runtime.Ocr.PpOcrV6,0.1.0,whuanle,"CPU text line recognition with the PP-OCRv6 Tiny, Small and Medium profiles and horizontal text detection."
+2026-12-19T10:15:16.25Z,Maomi.LLM.Runtime.Ocr.Indra,0.1.0,whuanle,Managed CPU text detection and line recognition for the pinned Indra OCR ONNX models.
+2026-12-19T10:15:18.45Z,Maomi.LLM.Runtime.Translation.Hunyuan,0.1.0,whuanle,Pure C# CPU Hunyuan BF16 translation using Core tasks and transactional F32 KV.
+2026-12-19T10:15:20.353Z,Maomi.LLM.Runtime.Translation.M2M100,0.1.0,whuanle,Pure C# CPU M2M100 translation family module for Maomi.LLM.Runtime.
+2026-12-19T10:15:22.787Z,Maomi.LLM.Runtime.Translation.IndexTranslate,0.1.0,whuanle,Closed BF16 IndexTranslate native C# CPU translation through Core inference.
+2026-12-19T10:15:25.043Z,Maomi.LLM.Runtime.Translation.Plamo,0.1.0,whuanle,Pure C# CPU translation for PLaMo 3 Translate 0.8B with BF16 or quantized GGUF weights.
+2026-12-19T10:15:27.07Z,Maomi.LLM.Runtime.Translation.QingYi,0.1.0,whuanle,QingYi-MT-140M Chinese and English translation on the CPU in managed C#.
+2026-12-19T10:15:30.503Z,Maomi.LLM.Runtime.Translation.Marian,0.1.0,whuanle,Pure C# CPU Marian translation family module for Maomi.LLM.Runtime.
+2026-12-19T10:15:30.847Z,Fuaran.Compute.DataFrame.Describe,0.55.0,Andrew J. Willshire,"Fuaran.Compute.DataFrame.Describe — a method card for every member of the dataframe's pipeline (Phase 623): each Transform step, aggregate function, window function, scalar function, fit family and fit link. Each card's identity, exactness and signature are derived from this repository's own source…"
+2026-12-19T10:15:34.757Z,Maomi.LLM.Runtime.BM25,0.1.0,whuanle,Pure C# CPU BM25 module for Maomi.LLM.Runtime.
