@@ -1,0 +1,15 @@
+created_at,package,version,authors,description
+2026-12-19T15:22:56.11Z,JSdotNet.Results,1.0.23,Job Schepers,"Result and Result<T> as C# unions of Ok and Failure: the outcome of an operation that can fail for a reason the caller handles, carrying one coded Error or more."
+2026-12-19T15:22:57.477Z,JSdotNet.Domain,1.0.23,Job Schepers,"Entity and aggregate bases, and named domain rules whose violations come back as a JSdotNet.Results Result coded by the rule id."
+2026-12-19T15:22:58.677Z,JSdotNet.Domain.Testing,1.0.23,Job Schepers,"Proves JSdotNet.Domain rules in xUnit v3: a [ProofFact] test runs with its rule on and knocked out, and a coverage gate fails a rule without a proof."
+2026-12-19T15:22:59.727Z,JSdotNet.Validation,1.0.23,Job Schepers,"Surfaces JSdotNet.Domain rules as Microsoft.Extensions.Validation attributes keyed by the rule id, and maps a rule's Error onto a ValidationResult or a validation problem."
+2026-12-19T15:23:00.92Z,JSdotNet.Validation.Blazor,1.0.23,Job Schepers,Puts a JSdotNet.Domain rule's Error on a Blazor EditContext as the message of the field whose [Rule] names the rule.
+2026-12-19T15:35:42.38Z,Zaer,0.1.0,Zaer,Zaer's API for .NET: test a website with Zaer-simulated visitors and read the report.
+2026-12-19T15:36:49.96Z,Plugin.Maui.NTokenizers,1.0.0,crwsolutions,"Streaming Markdown renderer for .NET MAUI: paints AI chat answers while the tokens stream in — tables grow, code highlights, links click — via NTokenizers. No WebView."
+2026-12-19T15:43:19.093Z,BorrowedTorch.ConvexDecomposition,0.1.0,Vladyslav Pysarenko,"Concave shapes split into convex pieces, for physics engines that collide convex shapes only: a triangle mesh - a mug, a chair, a crate with a hole - into convex hulls that fit its surface exactly where it bulges, and a flat outline - a mesh seen from the front, or where a sprite is solid - into co…"
+2026-12-19T15:46:01.317Z,sparreio.Orleans.TypedGrainKeys,0.1.3-alpha,Christian Sparre,"Strongly typed, composite string grain keys for Microsoft Orleans. Declare a key as a partial record with [GrainKey(""name"")], and a source generator writes the encoding, a cached Key property on partial grains and type-safe GetGrain extensions."
+2026-12-19T15:47:09.23Z,DotCraft.AppServer,0.21.0,DotHarness,"Reusable AppServer JSON-RPC transport, protocol projection, and WebSocket host for DotCraft."
+2026-12-19T15:49:58.897Z,Chaos.Mongo.GridFS,1.0.0,Christian Flessa,"GridFS extension for Chaos.Mongo with typed metadata, generic file IDs and full session and transaction support."
+2026-12-19T15:53:19.853Z,FakeMail,0.1.0-alpha,niccololepri,"A local mail service for testing: named addresses, each with an inbox and an outbox folder, and a Send that moves folders between them. No server, no network."
+2026-12-19T15:59:10.117Z,sports-mcp,1.0.1,justinmstuart,"MCP server that lets AI assistants fetch live sports scores, schedules, and results from ESPN."
+2026-12-19T16:11:10.453Z,Uia.Xpath,2026.12.17.1,G4™ API Community,"Query live Windows UI Automation trees with XPath 3.1. Find native UIA elements, evaluate expressions and inspect query plans from .NET."
