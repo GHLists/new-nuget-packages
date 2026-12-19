@@ -12,33 +12,35 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 18:20 UTC
+## Latest list — 2026-12-19 19:22 UTC
 
-New packages created between 2026-12-19 17:20 UTC and 2026-12-19 18:20 UTC.
+New packages created between 2026-12-19 18:20 UTC and 2026-12-19 19:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-19T18-20-42-293166Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-19T19-22-09-39832Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-19 17:23:48 | [SchemaQuill](https://www.nuget.org/packages/SchemaQuill) | 0.1.0 | Kristian Hennings | Generate XSD, JSON Schema and reference documentation from annotated C# models… |
-| 2026-12-19 17:33:20 | [HoneyDrunk.AI.Providers.OpenAI](https://www.nuget.org/packages/HoneyDrunk.AI.Providers.OpenAI) | 0.4.0 | HoneyDrunk Studios | OpenAI chat, streaming and embedding provider for HoneyDrunk.AI. |
-| 2026-12-19 17:36:09 | [AgenticArchitect.Guardrails](https://www.nuget.org/packages/AgenticArchitect.Guardrails) | 1.0.1 | Agentic Standard | Agentic Architect Guardrails (Free): curated async analyzers VSTHRD100, VSTHRD1… |
-| 2026-12-19 17:42:24 | [Atc.Aspire.Testing](https://www.nuget.org/packages/Atc.Aspire.Testing) | 1.1.0 | atc-net | Helpers for testing Aspire AppHosts and resources with xunit.v3: an AppHost fix… |
-| 2026-12-19 17:54:17 | [Oxigen.Auth](https://www.nuget.org/packages/Oxigen.Auth) | 0.1.2 | Oxigen | Oxigen Auth for .NET servers: sign-in, token validation, machine tokens and the… |
-| 2026-12-19 17:57:29 | [NanoOCR.Models](https://www.nuget.org/packages/NanoOCR.Models) | 26.12.9638 | Curiosity GmbH and the Myna O… | The Myna OCR model folder (greasebird/myna-ocr: detector, recognizers, layout,… |
-| 2026-12-19 17:57:37 | [PicoOCR](https://www.nuget.org/packages/PicoOCR) | 26.12.9638 | Curiosity GmbH and the Indra… | PicoOCR: a pure C# port of the Indra OCR pipeline (line detection, CTC recognit… |
-| 2026-12-19 17:57:46 | [PicoOCR.Cli.linux-arm64](https://www.nuget.org/packages/PicoOCR.Cli.linux-arm64) | 26.12.9638 | Curiosity GmbH and the Indra… | PicoOCR: a pure C# port of the Indra OCR pipeline (line detection, CTC recognit… |
-| 2026-12-19 17:57:55 | [PicoOCR.Cli.linux-musl-arm64](https://www.nuget.org/packages/PicoOCR.Cli.linux-musl-arm64) | 26.12.9638 | Curiosity GmbH and the Indra… | PicoOCR: a pure C# port of the Indra OCR pipeline (line detection, CTC recognit… |
-| 2026-12-19 17:58:07 | [PicoOCR.Cli.linux-musl-x64](https://www.nuget.org/packages/PicoOCR.Cli.linux-musl-x64) | 26.12.9638 | Curiosity GmbH and the Indra… | PicoOCR: a pure C# port of the Indra OCR pipeline (line detection, CTC recognit… |
-| 2026-12-19 17:58:14 | [PicoOCR.Cli.linux-x64](https://www.nuget.org/packages/PicoOCR.Cli.linux-x64) | 26.12.9638 | Curiosity GmbH and the Indra… | PicoOCR: a pure C# port of the Indra OCR pipeline (line detection, CTC recognit… |
-| 2026-12-19 17:58:19 | [PicoOCR.Cli.osx-arm64](https://www.nuget.org/packages/PicoOCR.Cli.osx-arm64) | 26.12.9638 | Curiosity GmbH and the Indra… | PicoOCR: a pure C# port of the Indra OCR pipeline (line detection, CTC recognit… |
-| 2026-12-19 17:58:23 | [PicoOCR.Cli.osx-x64](https://www.nuget.org/packages/PicoOCR.Cli.osx-x64) | 26.12.9638 | Curiosity GmbH and the Indra… | PicoOCR: a pure C# port of the Indra OCR pipeline (line detection, CTC recognit… |
-| 2026-12-19 17:58:30 | [PicoOCR.Cli.win-arm64](https://www.nuget.org/packages/PicoOCR.Cli.win-arm64) | 26.12.9637 | Curiosity GmbH and the Indra… | PicoOCR: a pure C# port of the Indra OCR pipeline (line detection, CTC recognit… |
-| 2026-12-19 17:58:37 | [PicoOCR.Cli.win-x64](https://www.nuget.org/packages/PicoOCR.Cli.win-x64) | 26.12.9638 | Curiosity GmbH and the Indra… | PicoOCR: a pure C# port of the Indra OCR pipeline (line detection, CTC recognit… |
-| 2026-12-19 17:58:43 | [PicoOCR.Cli](https://www.nuget.org/packages/PicoOCR.Cli) | 26.12.9638 | Curiosity GmbH and the Indra… | PicoOCR: a pure C# port of the Indra OCR pipeline (line detection, CTC recognit… |
-| 2026-12-19 18:05:03 | [Packata.Measurements](https://www.nuget.org/packages/Packata.Measurements) | 1.63.0 | Cédric L. Charlier | UCUM and QUDT measurement interpretation for Packata. |
-| 2026-12-19 18:11:36 | [Istarnova.Avalonia](https://www.nuget.org/packages/Istarnova.Avalonia) | 1.2.28 | The Istarnova Contributors | Avalonia 12 building blocks shared by the desktop applications, mirroring Istar… |
-| 2026-12-19 18:11:37 | [Istarnova.Avalonia.EfCore](https://www.nuget.org/packages/Istarnova.Avalonia.EfCore) | 1.2.28 | The Istarnova Contributors | The Istarnova.Avalonia building blocks over Istarnova.EfCore repositories, mirr… |
+| 2026-12-19 18:25:06 | [ParityKit](https://www.nuget.org/packages/ParityKit) | 1.0.0 | Joel Christner | Reed-Solomon erasure coding and forward error correction for .NET. Recover lost… |
+| 2026-12-19 18:34:55 | [LargeFileDownloader.Core](https://www.nuget.org/packages/LargeFileDownloader.Core) | 1.0.0 | Shadab Shaikh | The cloud-neutral engine of LargeFileDownloader: downloads large files fast by… |
+| 2026-12-19 18:34:56 | [LargeFileDownloader](https://www.nuget.org/packages/LargeFileDownloader) | 1.0.0 | Shadab Shaikh | Serve large files for fast, resumable downloads from ASP.NET Core 3.1 to 11. Tw… |
+| 2026-12-19 18:34:57 | [LargeFileDownloader.Client](https://www.nuget.org/packages/LargeFileDownloader.Client) | 1.0.0 | Shadab Shaikh | .NET client for fast large file downloads from a LargeFileDownloader server or… |
+| 2026-12-19 18:34:58 | [LargeFileDownloader.Storage.Azure](https://www.nuget.org/packages/LargeFileDownloader.Storage.Azure) | 1.0.0 | Shadab Shaikh | Azure Blob Storage for LargeFileDownloader: install it and set "LargeFileDownlo… |
+| 2026-12-19 18:34:58 | [LargeFileDownloader.Storage.AwsS3](https://www.nuget.org/packages/LargeFileDownloader.Storage.AwsS3) | 1.0.0 | Shadab Shaikh | AWS S3 storage for LargeFileDownloader: install it and set "LargeFileDownloader… |
+| 2026-12-19 18:35:00 | [LargeFileDownloader.Storage.Dropbox](https://www.nuget.org/packages/LargeFileDownloader.Storage.Dropbox) | 1.0.0 | Shadab Shaikh | Dropbox storage for LargeFileDownloader: install it and set "LargeFileDownloade… |
+| 2026-12-19 18:35:00 | [LargeFileDownloader.Blazor](https://www.nuget.org/packages/LargeFileDownloader.Blazor) | 1.0.0 | Shadab Shaikh | Blazor download button for large files: <LargeFileDownloadButton FileId="..." /… |
+| 2026-12-19 18:35:01 | [LargeFileDownloader.Wpf](https://www.nuget.org/packages/LargeFileDownloader.Wpf) | 1.0.0 | Shadab Shaikh | Ready-made WPF download dialog and control for large files: LargeFileDownloader… |
+| 2026-12-19 18:35:02 | [LargeFileDownloader.WinForms](https://www.nuget.org/packages/LargeFileDownloader.WinForms) | 1.0.0 | Shadab Shaikh | Ready-made Windows Forms download dialog and control for large files: LargeFile… |
+| 2026-12-19 18:35:03 | [LargeFileDownloader.Maui](https://www.nuget.org/packages/LargeFileDownloader.Maui) | 1.0.0 | Shadab Shaikh | Ready-made .NET MAUI download page and control for large files on Android, iOS,… |
+| 2026-12-19 18:44:02 | [ShiftSoftware.ShiftIdentity.Auth.AspNetCore](https://www.nuget.org/packages/ShiftSoftware.ShiftIdentity.Auth.AspNetCore) | 2026.12.19.2 | aza.asim,Shift Software,Nahro | Package Description |
+| 2026-12-19 18:56:15 | [LyraEuropa.Mail](https://www.nuget.org/packages/LyraEuropa.Mail) | 1.0.0 | LyraEuropa contributors | SMTP sending for .NET applications: text and HTML messages, attachments, batche… |
+| 2026-12-19 18:56:16 | [LyraEuropa.Identity.Contracts](https://www.nuget.org/packages/LyraEuropa.Identity.Contracts) | 1.0.0 | LyraEuropa contributors | Request and response types shared by the LyraEuropa.Identity server and its Bla… |
+| 2026-12-19 18:56:18 | [LyraEuropa.Identity](https://www.nuget.org/packages/LyraEuropa.Identity) | 1.0.0 | LyraEuropa contributors | Accounts, sign-in, sessions, optional organizations, roles and resource permiss… |
+| 2026-12-19 18:56:20 | [LyraEuropa.Identity.Blazor](https://www.nuget.org/packages/LyraEuropa.Identity.Blazor) | 1.0.0 | LyraEuropa contributors | Blazor client of LyraEuropa.Identity: API client, authentication state with in-… |
+| 2026-12-19 18:56:31 | [LyraEuropa.Documents](https://www.nuget.org/packages/LyraEuropa.Documents) | 1.0.0 | LyraEuropa contributors | Create, edit, convert and read Word, Excel, PDF, Markdown and CSV documents, wi… |
+| 2026-12-19 18:59:12 | [LyraEuropa.Installer](https://www.nuget.org/packages/LyraEuropa.Installer) | 1.0.0 | LyraEuropa contributors | Builds Windows Installer packages (MSI) and setup executables for LyraEuropa de… |
+| 2026-12-19 18:59:13 | [LyraEuropa.Installer.Tool](https://www.nuget.org/packages/LyraEuropa.Installer.Tool) | 1.0.0 | LyraEuropa contributors | The lyra-installer command-line tool: builds an MSI and a setup executable for… |
+| 2026-12-19 19:01:56 | [NWPLC](https://www.nuget.org/packages/NWPLC) | 0.6.8 | Ismail Lowkey | Unified Industrial PLC & Modbus Communication Library for C# (.NET). Supports M… |
+| 2026-12-19 19:11:03 | [SafetyFirst.Analyzers](https://www.nuget.org/packages/SafetyFirst.Analyzers) | 0.1.0 | nathan wilson | F# analyzers that warn on partial functions, option .Value, collection indexing… |
 
 ## Data source
 
