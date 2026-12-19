@@ -12,22 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 05:19 UTC
+## Latest list — 2026-12-19 06:22 UTC
 
-New packages created between 2026-12-19 04:18 UTC and 2026-12-19 05:19 UTC.
+New packages created between 2026-12-19 05:19 UTC and 2026-12-19 06:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-19T05-19-05-634216Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-19T06-22-34-195576Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-19 04:30:53 | [Nucleus.Wiki.Api](https://www.nuget.org/packages/Nucleus.Wiki.Api) | 0.0.1-prerelease | Greg Stefanowich | A library for interacting with the MediaWiki API |
-| 2026-12-19 04:31:38 | [Sidub.Platform.Payments.PayPal](https://www.nuget.org/packages/Sidub.Platform.Payments.PayPal) | 2.3.0 | Sidub Inc. | Package Description |
-| 2026-12-19 04:41:07 | [Stringlets](https://www.nuget.org/packages/Stringlets) | 0.1.0 | Sir Phillip Tubell | A zero-copy string view: a readonly struct over a string + start + length with… |
-| 2026-12-19 04:41:08 | [Stringlets.Embedded](https://www.nuget.org/packages/Stringlets.Embedded) | 0.1.0 | Sir Phillip Tubell | Compiles Stringlet (a zero-copy string view with the System.String API) into yo… |
-| 2026-12-19 04:41:55 | [MediaPipeTasksDecision.iOS](https://www.nuget.org/packages/MediaPipeTasksDecision.iOS) | 1.3.0 | Howard Good | .NET iOS bindings for MediaPipe Tasks Decision Library. |
-| 2026-12-19 04:55:02 | [Fable.Wgsl.Backend](https://www.nuget.org/packages/Fable.Wgsl.Backend) | 0.1.0 | fradav | WGSL assembler for the Fable.Wgsl DSL: ports the FShade.WGSL backend (types, la… |
-| 2026-12-19 04:55:02 | [Fable.Wgsl](https://www.nuget.org/packages/Fable.Wgsl) | 0.1.0 | fradav | 100%-Fable WGSL shader expression DSL (Ast, Emit, Dsl): the eager builder that… |
-| 2026-12-19 04:55:03 | [Fable.Browser.WebGPU](https://www.nuget.org/packages/Fable.Browser.WebGPU) | 0.1.0 | fradav | Fable bindings for the WebGPU browser API. |
+| 2026-12-19 05:24:53 | [Cynosura.IdentityServer](https://www.nuget.org/packages/Cynosura.IdentityServer) | 0.6.0 | Vassily Ivanov | Cynosura IdentityServer helpers |
+| 2026-12-19 05:32:32 | [ValidadoresBR](https://www.nuget.org/packages/ValidadoresBR) | 1.0.0 | Williamson | Validadores brasileiros em C# sem dependências: CPF, CNPJ (inclusive o novo CNP… |
+| 2026-12-19 05:41:41 | [Litsea](https://www.nuget.org/packages/Litsea) | 0.18.0 | Minoru Osuka | .NET binding for Litsea, a compact word segmenter and part-of-speech tagger wit… |
+| 2026-12-19 05:45:42 | [Wenczeslaw.HelixToolkit.Avalonia.SharpDX](https://www.nuget.org/packages/Wenczeslaw.HelixToolkit.Avalonia.SharpDX) | 3.1.2 | JeremyAnsel, Lunci, objo, Wen… | Unofficial Avalonia 12 (12.0.0+) port of HelixToolkit.Avalonia.SharpDX based on… |
 
 ## Data source
 

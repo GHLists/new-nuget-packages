@@ -1,0 +1,5 @@
+created_at,package,version,authors,description
+2026-12-19T05:24:53.203Z,Cynosura.IdentityServer,0.6.0,Vassily Ivanov,Cynosura IdentityServer helpers
+2026-12-19T05:32:32.853Z,ValidadoresBR,1.0.0,Williamson,"Validadores brasileiros em C# sem dependências: CPF, CNPJ (inclusive o novo CNPJ alfanumérico) e formato de CEP. Para dados fictícios de testes e desenvolvimento — confere dígitos verificadores e formato, nunca a existência real do documento."
+2026-12-19T05:41:41.553Z,Litsea,0.18.0,Minoru Osuka,".NET binding for Litsea, a compact word segmenter and part-of-speech tagger with the training of its models, over its C API. The package carries the native library for Linux, macOS and Windows on x64 and arm64."
+2026-12-19T05:45:42.203Z,Wenczeslaw.HelixToolkit.Avalonia.SharpDX,3.1.2,"JeremyAnsel, Lunci, objo, Wenczeslaw","Unofficial Avalonia 12 (12.0.0+) port of HelixToolkit.Avalonia.SharpDX based on helix-toolkit/helix-toolkit, targeting Windows Direct3D 11. Depends on official HelixToolkit.SharpDX 3.1.2 and includes triple-buffered swapchain, wheel zoom, middle-button pan, pointer release/capture-lost, and Viewpor…"
