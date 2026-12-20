@@ -12,24 +12,36 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 12:20 UTC
+## Latest list — 2026-12-20 13:20 UTC
 
-New packages created between 2026-12-20 11:20 UTC and 2026-12-20 12:20 UTC.
+New packages created between 2026-12-20 12:20 UTC and 2026-12-20 13:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-20T12-20-27-183947Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-20T13-20-40-795731Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-20 11:23:26 | [GodotProfiler](https://www.nuget.org/packages/GodotProfiler) | 1.0.0 | Milan Steinbach | Measures what a Godot 4 project spends its frame on, per render pass and per dr… |
-| 2026-12-20 11:28:38 | [Arc56.Generated.CosmicMorpheus.cozmc](https://www.nuget.org/packages/Arc56.Generated.CosmicMorpheus.cozmc) | 1.0.1.2026122011 | CosmicMorpheus | Generated ARC-56 Algorand smart-contract clients for CosmicMorpheus/cozmc. |
-| 2026-12-20 11:38:59 | [KitStack.Audit.Sinks.File](https://www.nuget.org/packages/KitStack.Audit.Sinks.File) | 0.2.0 | ghaith100994 | Rolling JSON-Lines file sink for KitStack.Audit. Writes audit trails and activi… |
-| 2026-12-20 11:54:13 | [NoMercy.Rune](https://www.nuget.org/packages/NoMercy.Rune) | 0.1.1 | NoMercy Entertainment | A server-driven UI engine for .NET. Pages are described as data and the engine… |
-| 2026-12-20 11:54:30 | [DubUrl.MicroOrm](https://www.nuget.org/packages/DubUrl.MicroOrm) | 0.89.0 | Cédric L. Charlier | Package Description |
-| 2026-12-20 11:54:33 | [DubUrl.Querying](https://www.nuget.org/packages/DubUrl.Querying) | 0.89.0 | Cédric L. Charlier | Package Description |
-| 2026-12-20 11:59:19 | [Fuaran.RPC.Program](https://www.nuget.org/packages/Fuaran.RPC.Program) | 0.3.0 | Andrew J. Willshire | Fuaran.RPC.Program: deterministic Fuaran.RPC contract-to-Program effect-witness… |
-| 2026-12-20 12:03:27 | [Motils.MonoGame.Gltf.Core](https://www.nuget.org/packages/Motils.MonoGame.Gltf.Core) | 1.0.0 | Will Motil | Core glTF GLB file parsing and scene data library for Motils.MonoGame.Gltf. |
-| 2026-12-20 12:06:13 | [Motils.MonoGame.Gltf.Runtime](https://www.nuget.org/packages/Motils.MonoGame.Gltf.Runtime) | 1.0.0 | Will Motil | MonoGame model runtime for Motils.MonoGame.Gltf.Core: GLB loading into GPU reso… |
-| 2026-12-20 12:08:10 | [EyeKit.Shell](https://www.nuget.org/packages/EyeKit.Shell) | 1.0.0 | Peter van de Pas | EyeKit.Shell: the parts of a window DataEye and InfoEye share, for Avalonia: th… |
+| 2026-12-20 12:35:14 | [Istarnova.Avalonia.Controls](https://www.nuget.org/packages/Istarnova.Avalonia.Controls) | 1.2.35 | The Istarnova Contributors | Avalonia 12 controls without a platform backend, for desktop and Avalonia.Andro… |
+| 2026-12-20 12:41:53 | [SharpAudit.EntityFrameworkCore](https://www.nuget.org/packages/SharpAudit.EntityFrameworkCore) | 1.0.1 | Ahmed Mansour | Package Description |
+| 2026-12-20 12:41:53 | [SharpAudit.Abstractions](https://www.nuget.org/packages/SharpAudit.Abstractions) | 1.0.1 | Ahmed Mansour | Package Description |
+| 2026-12-20 12:41:54 | [SharpAudit.Interception](https://www.nuget.org/packages/SharpAudit.Interception) | 1.0.1 | Ahmed Mansour | Package Description |
+| 2026-12-20 12:41:54 | [SharpAudit.Core](https://www.nuget.org/packages/SharpAudit.Core) | 1.0.1 | Ahmed Mansour | Package Description |
+| 2026-12-20 12:41:55 | [SharpAudit.AspNetCore](https://www.nuget.org/packages/SharpAudit.AspNetCore) | 1.0.1 | Ahmed Mansour | Package Description |
+| 2026-12-20 12:47:03 | [Fake4Dataverse](https://www.nuget.org/packages/Fake4Dataverse) | 0.1.0 | Fake4Dataverse Contributors | An in-memory fake IOrganizationService and IOrganizationServiceAsync2 for testi… |
+| 2026-12-20 12:56:48 | [OpenMBEE.OpenSysML.Service.linux-x64](https://www.nuget.org/packages/OpenMBEE.OpenSysML.Service.linux-x64) | 0.14.0 | OpenMBEE | The OpenSysML sysml-grpc service binary for linux-x64, which the OpenMBEE.OpenS… |
+| 2026-12-20 12:56:50 | [OpenMBEE.OpenSysML.Service.linux-arm64](https://www.nuget.org/packages/OpenMBEE.OpenSysML.Service.linux-arm64) | 0.14.0 | OpenMBEE | The OpenSysML sysml-grpc service binary for linux-arm64, which the OpenMBEE.Ope… |
+| 2026-12-20 12:56:51 | [OpenMBEE.OpenSysML.Service.osx-x64](https://www.nuget.org/packages/OpenMBEE.OpenSysML.Service.osx-x64) | 0.14.0 | OpenMBEE | The OpenSysML sysml-grpc service binary for osx-x64, which the OpenMBEE.OpenSys… |
+| 2026-12-20 12:56:53 | [OpenMBEE.OpenSysML.Service.osx-arm64](https://www.nuget.org/packages/OpenMBEE.OpenSysML.Service.osx-arm64) | 0.14.0 | OpenMBEE | The OpenSysML sysml-grpc service binary for osx-arm64, which the OpenMBEE.OpenS… |
+| 2026-12-20 12:56:54 | [OpenMBEE.OpenSysML.Service.win-x64](https://www.nuget.org/packages/OpenMBEE.OpenSysML.Service.win-x64) | 0.14.0 | OpenMBEE | The OpenSysML sysml-grpc service binary for win-x64, which the OpenMBEE.OpenSys… |
+| 2026-12-20 12:56:55 | [OpenMBEE.OpenSysML.Service](https://www.nuget.org/packages/OpenMBEE.OpenSysML.Service) | 0.14.0 | OpenMBEE | The OpenSysML sysml-grpc service binary for every platform a release is built f… |
+| 2026-12-20 12:56:55 | [OpenMBEE.OpenSysML.Metamodel](https://www.nuget.org/packages/OpenMBEE.OpenSysML.Metamodel) | 0.14.0 | OpenMBEE | The SysML v2 metamodel's metaclasses, properties and enumerations as C# interfa… |
+| 2026-12-20 12:56:56 | [OpenMBEE.OpenSysML](https://www.nuget.org/packages/OpenMBEE.OpenSysML) | 0.14.0 | OpenMBEE | C# client for the OpenSysML sysml-grpc service. |
+| 2026-12-20 12:56:57 | [OpenMBEE.OpenSysML.Generate](https://www.nuget.org/packages/OpenMBEE.OpenSysML.Generate) | 0.14.0 | OpenMBEE | Generates typed C# interfaces and classes over a SysML model's definitions, rea… |
+| 2026-12-20 12:58:13 | [MyComplexLibStudent2024](https://www.nuget.org/packages/MyComplexLibStudent2024) | 1.0.0 | Student | Библиотека для работы с комплексными числами |
+| 2026-12-20 13:02:15 | [AtlasPay.Observability](https://www.nuget.org/packages/AtlasPay.Observability) | 1.0.0 | AtlasPay | Shared observability components for AtlasPay microservices. |
+| 2026-12-20 13:14:08 | [BeardVis.Iconify.Sets.Fluent](https://www.nuget.org/packages/BeardVis.Iconify.Sets.Fluent) | 1.2.63 | BeardVis | Fluent UI System Icons by Microsoft (MIT) as an Iconify set for BeardVis.Iconif… |
+| 2026-12-20 13:14:08 | [BeardVis.Iconify.Avalonia](https://www.nuget.org/packages/BeardVis.Iconify.Avalonia) | 0.1.0 | BeardVis | Draws Iconify icons in Avalonia: IconifyIcon and IconifyPathIcon controls and a… |
+| 2026-12-20 13:14:08 | [BeardVis.Iconify.Core](https://www.nuget.org/packages/BeardVis.Iconify.Core) | 0.1.0 | BeardVis | Runtime lookup for Iconify icons compiled into an assembly by BeardVis.Iconify.… |
+| 2026-12-20 13:14:09 | [BeardVis.Iconify.Generator](https://www.nuget.org/packages/BeardVis.Iconify.Generator) | 0.1.0 | BeardVis | Source generator that compiles chosen Iconify icons into an assembly: a constan… |
 
 ## Data source
 

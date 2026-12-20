@@ -1,0 +1,23 @@
+created_at,package,version,authors,description
+2026-12-20T12:35:14.197Z,Istarnova.Avalonia.Controls,1.2.35,The Istarnova Contributors,"Avalonia 12 controls without a platform backend, for desktop and Avalonia.Android alike: the About page. Istarnova.Avalonia builds on it."
+2026-12-20T12:41:53.267Z,SharpAudit.EntityFrameworkCore,1.0.1,Ahmed Mansour,Package Description
+2026-12-20T12:41:53.77Z,SharpAudit.Abstractions,1.0.1,Ahmed Mansour,Package Description
+2026-12-20T12:41:54.317Z,SharpAudit.Interception,1.0.1,Ahmed Mansour,Package Description
+2026-12-20T12:41:54.777Z,SharpAudit.Core,1.0.1,Ahmed Mansour,Package Description
+2026-12-20T12:41:55.267Z,SharpAudit.AspNetCore,1.0.1,Ahmed Mansour,Package Description
+2026-12-20T12:47:03.28Z,Fake4Dataverse,0.1.0,Fake4Dataverse Contributors,"An in-memory fake IOrganizationService and IOrganizationServiceAsync2 for testing Dataverse applications without a live connection. Supports CRUD, QueryExpression, FetchXml, pipeline hooks, metadata validation, security roles, and more."
+2026-12-20T12:56:48.71Z,OpenMBEE.OpenSysML.Service.linux-x64,0.14.0,OpenMBEE,"The OpenSysML sysml-grpc service binary for linux-x64, which the OpenMBEE.OpenSysML client starts as its private service."
+2026-12-20T12:56:50.107Z,OpenMBEE.OpenSysML.Service.linux-arm64,0.14.0,OpenMBEE,"The OpenSysML sysml-grpc service binary for linux-arm64, which the OpenMBEE.OpenSysML client starts as its private service."
+2026-12-20T12:56:51.467Z,OpenMBEE.OpenSysML.Service.osx-x64,0.14.0,OpenMBEE,"The OpenSysML sysml-grpc service binary for osx-x64, which the OpenMBEE.OpenSysML client starts as its private service."
+2026-12-20T12:56:53.043Z,OpenMBEE.OpenSysML.Service.osx-arm64,0.14.0,OpenMBEE,"The OpenSysML sysml-grpc service binary for osx-arm64, which the OpenMBEE.OpenSysML client starts as its private service."
+2026-12-20T12:56:54.49Z,OpenMBEE.OpenSysML.Service.win-x64,0.14.0,OpenMBEE,"The OpenSysML sysml-grpc service binary for win-x64, which the OpenMBEE.OpenSysML client starts as its private service."
+2026-12-20T12:56:55.12Z,OpenMBEE.OpenSysML.Service,0.14.0,OpenMBEE,"The OpenSysML sysml-grpc service binary for every platform a release is built for, which the OpenMBEE.OpenSysML client starts as its private service."
+2026-12-20T12:56:55.783Z,OpenMBEE.OpenSysML.Metamodel,0.14.0,OpenMBEE,"The SysML v2 metamodel's metaclasses, properties and enumerations as C# interfaces, classes and enums."
+2026-12-20T12:56:56.587Z,OpenMBEE.OpenSysML,0.14.0,OpenMBEE,C# client for the OpenSysML sysml-grpc service.
+2026-12-20T12:56:57.35Z,OpenMBEE.OpenSysML.Generate,0.14.0,OpenMBEE,"Generates typed C# interfaces and classes over a SysML model's definitions, read through a sysml-grpc service."
+2026-12-20T12:58:13.893Z,MyComplexLibStudent2024,1.0.0,Student,Библиотека для работы с комплексными числами
+2026-12-20T13:02:15.67Z,AtlasPay.Observability,1.0.0,AtlasPay,Shared observability components for AtlasPay microservices.
+2026-12-20T13:14:08.377Z,BeardVis.Iconify.Sets.Fluent,1.2.63,BeardVis,"Fluent UI System Icons by Microsoft (MIT) as an Iconify set for BeardVis.Iconify. Choose icons with the IconifyIcons property, such as fluent:*-20-regular."
+2026-12-20T13:14:08.597Z,BeardVis.Iconify.Avalonia,0.1.0,BeardVis,Draws Iconify icons in Avalonia: IconifyIcon and IconifyPathIcon controls and an IconifyGeometry markup extension. Add a BeardVis.Iconify.Sets.* package and choose icons with the IconifyIcons property.
+2026-12-20T13:14:08.8Z,BeardVis.Iconify.Core,0.1.0,BeardVis,Runtime lookup for Iconify icons compiled into an assembly by BeardVis.Iconify.Generator. Framework-neutral; see BeardVis.Iconify.Avalonia to draw them.
+2026-12-20T13:14:09.003Z,BeardVis.Iconify.Generator,0.1.0,BeardVis,"Source generator that compiles chosen Iconify icons into an assembly: a constant per icon for autocomplete, and the icon data for BeardVis.Iconify.Core."
