@@ -1,0 +1,59 @@
+created_at,package,version,authors,description
+2026-12-20T15:22:39.733Z,NkkinSoft.AdMob,11.0.20.2,NkkinSoft,"Google AdMob for .NET MAUI 11 on Android and iOS. Includes banner, interstitial, rewarded, rewarded interstitial, app open, and native ads, plus Google User Messaging Platform consent, dependency injection, pooling, and diagnostics. Windows and Mac Catalyst targets support shared MAUI projects."
+2026-12-20T15:22:41.21Z,NkkinSoft.AdMob.Abstractions,11.0.20.2,NkkinSoft,"Platform-independent types for NkkinSoft.AdMob, the Google AdMob library for .NET MAUI: ad interfaces, requests, options, error codes, paid-event revenue values, load retry policy, frequency caps and the revenue tracker. Reference it from shared or test projects that should not depend on MAUI."
+2026-12-20T15:22:42.51Z,NkkinSoft.AdMob.Analyzers,11.0.20.2,NkkinSoft,"Roslyn analyzers for NkkinSoft.AdMob - catches common mistakes like missing AdUnitId, not disposing ads, incorrect event subscriptions, etc."
+2026-12-20T15:22:43.623Z,NkkinSoft.AdMob.Controls,11.0.20.2,NkkinSoft,"XAML controls for NkkinSoft.AdMob - BannerAd, NativeAdView, MediaView, AdPlaceholder, and native ad templates."
+2026-12-20T15:22:44.93Z,NkkinSoft.AdMob.DesignTime,11.0.20.2,NkkinSoft,Design-time mock ads for XAML preview in Visual Studio and VS Code. Provides mock implementations of ad controls for design-time rendering.
+2026-12-20T15:22:46.283Z,NkkinSoft.AdMob.Migration,11.0.20.2,NkkinSoft,"Migration helpers for upgrading from Plugin.AdMob to NkkinSoft.AdMob. Provides type forwarders, extension methods, and obsolete APIs with migration hints."
+2026-12-20T15:23:56.027Z,NCode.Coordination.Etcd,0.20.0,NCode Group,"The etcd provider of NCode.Coordination: coordination over etcd 3.5 or later through requests of its own to etcd's JSON gateway, with a profile per deployment that the startup probe checks against the server."
+2026-12-20T15:25:24.097Z,Unio.Extensions.Validations,4.0.4,BenjaminAbt,Evaluate independent rules and collect validation errors in declaration order with Unio.
+2026-12-20T15:25:25.52Z,Unio.Persistence.EntityFrameworkCore,4.0.4,BenjaminAbt,Persist Unio values as JSON in Entity Framework Core with conversions and deep change tracking.
+2026-12-20T15:25:26.87Z,Unio.Serialization.MemoryPack,4.0.4,BenjaminAbt,Serialize two-case Unio values with MemoryPack while preserving the selected slot.
+2026-12-20T15:25:28.267Z,Unio.Serialization.SystemTextJson,4.0.4,BenjaminAbt,Serialize Unio values with explicit System.Text.Json discriminators and source-generated JSON metadata.
+2026-12-20T15:25:30.717Z,Unio.Telemetry.Metrics,4.0.4,BenjaminAbt,Count Unio outcomes and measure operation durations with System.Diagnostics.Metrics on .NET.
+2026-12-20T15:25:32.197Z,Unio.Telemetry.OpenTelemetry,4.0.4,BenjaminAbt,Trace Unio pipelines and record outcome metrics with ActivitySource and Meter for OpenTelemetry.
+2026-12-20T15:25:35.787Z,Unio.Web.OpenApi,4.0.4,BenjaminAbt,Describe Unio JSON discriminators and HTTP response schemas in OpenAPI 3 documents.
+2026-12-20T15:30:31.787Z,Nanisoft.Prism.Blazor,0.1.1,NaniSoft,"Prism design system for Blazor: tokens, components, Blocks and Pages."
+2026-12-20T15:30:45.633Z,Nanisoft.Prism.Gates,0.1.1,NaniSoft,"Prism cross-repository gates as a dotnet tool: authored JS budget, stylesheet budget and one-sheet law, raw hex, motion literals, and a Markdown dash gate."
+2026-12-20T16:01:23.57Z,HamzaBarrak.XrmToolBox.LivePluginDebugger,1.2026.12.20,Hamza BARRAK,"Debug Dataverse plugins live in Visual Studio, as the operation happens: users, cloud flows, integrations and imports. A temporary webhook and twin steps send the real execution context to your machine; everything is removed when you stop."
+2026-12-20T16:16:19.92Z,DotBlaze.Recurring,1.5.0,Moh Ali,Calendar recurrence with anchored monthly dates.
+2026-12-20T16:16:21.003Z,DotBlaze.Health,1.5.0,Moh Ali,DotBlaze Health integration.
+2026-12-20T16:16:22.067Z,DotBlaze.Webhook,1.5.0,Moh Ali,DotBlaze Webhook integration.
+2026-12-20T16:16:23.07Z,DotBlaze.Pennant,1.5.0,Moh Ali,DotBlaze Pennant integration.
+2026-12-20T16:16:23.807Z,DotBlaze.Panel.Operations,1.5.0,Moh Ali,DotBlaze Panel.Operations integration.
+2026-12-20T16:16:24.87Z,DotBlaze.Document,1.5.0,Moh Ali,DotBlaze Document integration.
+2026-12-20T16:16:25.62Z,DotBlaze.FormBuilder,1.5.0,Moh Ali,DotBlaze FormBuilder integration.
+2026-12-20T16:16:26.263Z,DotBlaze.Automation,1.5.0,Moh Ali,DotBlaze Automation integration.
+2026-12-20T16:16:26.94Z,DotBlaze.SEO,1.5.0,Moh Ali,DotBlaze SEO integration.
+2026-12-20T16:16:28.33Z,DotBlaze.Backup,1.5.0,Moh Ali,DotBlaze Backup integration.
+2026-12-20T16:16:30.473Z,DotBlaze.Permission,1.5.0,Moh Ali,DotBlaze Permission integration.
+2026-12-20T16:16:31.18Z,DotBlaze.LocalizationManager,1.5.0,Moh Ali,DotBlaze LocalizationManager integration.
+2026-12-20T16:16:32.607Z,DotBlaze.Panel.ActivityLog,1.5.0,Moh Ali,DotBlaze Panel.ActivityLog integration.
+2026-12-20T16:16:34.74Z,DotBlaze.Sitemap,1.5.0,Moh Ali,DotBlaze Sitemap integration.
+2026-12-20T16:16:35.373Z,DotBlaze.Scout,1.5.0,Moh Ali,DotBlaze Scout integration.
+2026-12-20T16:16:36.133Z,DotBlaze.Panel.Teams,1.5.0,Moh Ali,DotBlaze Panel.Teams integration.
+2026-12-20T16:16:36.777Z,DotBlaze.MediaLibrary,1.5.0,Moh Ali,DotBlaze MediaLibrary integration.
+2026-12-20T16:16:38.35Z,DotBlaze.Excel,1.5.0,Moh Ali,DotBlaze Excel integration.
+2026-12-20T16:16:39.027Z,DotBlaze.AI.Panel,1.5.0,Moh Ali,DotBlaze AI.Panel integration.
+2026-12-20T16:16:39.73Z,DotBlaze.Notice,1.5.0,Moh Ali,Revision-specific acknowledgements for team announcements.
+2026-12-20T16:16:41.207Z,DotBlaze.Barcode,1.5.0,Moh Ali,Cross-platform QR code PNG rendering.
+2026-12-20T16:16:41.84Z,DotBlaze.Passport,1.5.0,Moh Ali,DotBlaze Passport integration.
+2026-12-20T16:16:42.82Z,DotBlaze.Panel.Permission,1.5.0,Moh Ali,DotBlaze Panel.Permission integration.
+2026-12-20T16:16:44.57Z,DotBlaze.OpenApi,1.5.0,Moh Ali,DotBlaze OpenApi integration.
+2026-12-20T16:16:45.163Z,DotBlaze.Tenancy,1.5.0,Moh Ali,DotBlaze Tenancy integration.
+2026-12-20T16:16:45.843Z,DotBlaze.Panel.SavedFilters,1.5.0,Moh Ali,Store private Panel table views with DotBlaze.Settings.
+2026-12-20T16:16:46.907Z,DotBlaze.Settings,1.5.0,Moh Ali,DotBlaze Settings integration.
+2026-12-20T16:16:47.563Z,DotBlaze.Invoice,1.5.0,Moh Ali,Invoice lines and tax calculations.
+2026-12-20T16:16:48.67Z,DotBlaze.Report,1.5.0,Moh Ali,DotBlaze Report integration.
+2026-12-20T16:16:49.703Z,DotBlaze.ActivityLog,1.5.0,Moh Ali,DotBlaze ActivityLog integration.
+2026-12-20T16:16:50.697Z,DotBlaze.DataGrid,1.5.0,Moh Ali,DotBlaze DataGrid integration.
+2026-12-20T16:16:51.313Z,DotBlaze.Geography,1.5.0,Moh Ali,"Geographic coordinates, distances and geocoding contract."
+2026-12-20T16:16:51.963Z,DotBlaze.Impersonate,1.5.0,Moh Ali,DotBlaze Impersonate integration.
+2026-12-20T16:16:53.023Z,DotBlaze.Comments,1.5.0,Moh Ali,Scoped discussions with authorized mentions.
+2026-12-20T16:16:53.653Z,DotBlaze.Revision,1.5.0,Moh Ali,Revision histories with optimistic concurrency and restore.
+2026-12-20T16:16:54.367Z,DotBlaze.Money,1.5.0,Moh Ali,Currency amounts with explicit decimal precision.
+2026-12-20T16:16:55.007Z,DotBlaze.Pdf,1.5.0,Moh Ali,DotBlaze Pdf integration.
+2026-12-20T16:16:55.62Z,DotBlaze.Cashier,1.5.0,Moh Ali,DotBlaze Cashier integration.
+2026-12-20T16:16:56.653Z,DotBlaze.Workflow,1.5.0,Moh Ali,DotBlaze Workflow integration.
+2026-12-20T16:25:58.797Z,Ob1.AgentMemory.Mcp,0.1.0,lucas-cueff.com,"MCP server (stdio) for OB1 / Open Brain Agent Memory: recall, write-back, usage reporting, inspection, recall traces and opt-in human review over the agent-memory-api REST contract. Keeps the OB1 trust model: agent-written memories always await human review."
+2026-12-20T16:28:17.583Z,AISpecCompiler,0.1.0,Hassan Shaddad,"Compile a BRD and user stories (YAML, in English or Arabic) into a compact, checked specification for AI coding agents, in memory. Deterministic, no language model. Finds conflicts and gaps in business rules with the Z3 SMT solver."
