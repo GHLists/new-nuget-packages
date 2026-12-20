@@ -1,0 +1,20 @@
+created_at,package,version,authors,description
+2026-12-20T13:23:24.323Z,Apache.Luovell,0.0.1-reservation,Luovell contributors,Temporary package ID reservation only. Contains no public API. Do not use in applications.
+2026-12-20T13:37:26.947Z,CredentialProvider.Pass,0.2.0,CredentialProvider.Pass,Package Description
+2026-12-20T13:39:17.533Z,MediaDepot.Client,0.1.0,Hisham Abdalla,"Typed client for Media Depot, the shared media service (upload, confirm, get and delete images and PDFs)."
+2026-12-20T13:41:28.603Z,NetEvolve.Schemas.Schematron,0.662.6,"NetEvolve, samtrion","Format-agnostic, span-based .NET libraries for reading, validating, and querying XML-based schema formats such as XSD and Schematron."
+2026-12-20T13:41:29.407Z,NetEvolve.Schemas.XPath,0.662.6,"NetEvolve, samtrion","Format-agnostic, span-based .NET libraries for reading, validating, and querying XML-based schema formats such as XSD and Schematron."
+2026-12-20T13:41:30.52Z,NetEvolve.Schemas.Xml,0.662.6,"NetEvolve, samtrion","Format-agnostic, span-based .NET libraries for reading, validating, and querying XML-based schema formats such as XSD and Schematron."
+2026-12-20T13:41:31.047Z,NetEvolve.Schemas.DependencyInjection,0.662.6,"NetEvolve, samtrion","Format-agnostic, span-based .NET libraries for reading, validating, and querying XML-based schema formats such as XSD and Schematron."
+2026-12-20T13:41:31.52Z,NetEvolve.Schemas.Xsd,0.662.6,"NetEvolve, samtrion","Format-agnostic, span-based .NET libraries for reading, validating, and querying XML-based schema formats such as XSD and Schematron."
+2026-12-20T13:42:42.96Z,Seqodometer,1.0.0,Seqodometer Contributors,"High-concurrency, stateless mixed-radix odometer dispenser and sequence code generator for .NET 10 with zero ORM or container lock-in."
+2026-12-20T13:42:43.723Z,Seqodometer.Abstractions,1.0.0,Seqodometer Contributors,"High-concurrency, stateless mixed-radix odometer dispenser and sequence code generator for .NET 10 with zero ORM or container lock-in."
+2026-12-20T13:42:44.613Z,Seqodometer.EntityFrameworkCore,1.0.0,Seqodometer Contributors,"High-concurrency, stateless mixed-radix odometer dispenser and sequence code generator for .NET 10 with zero ORM or container lock-in."
+2026-12-20T13:42:45.417Z,Seqodometer.Extensions.DependencyInjection,1.0.0,Seqodometer Contributors,"High-concurrency, stateless mixed-radix odometer dispenser and sequence code generator for .NET 10 with zero ORM or container lock-in."
+2026-12-20T13:47:14.647Z,ThePlaytestersCollective,0.2.1,Solurum Games,Upload and download private game builds and licensed shared assets for The Playtesters Collective.
+2026-12-20T14:03:00.087Z,OpenCvSharp5.runtime.android,5.1.0.20261220-beta,shimat,CPU-only OpenCvSharp5 runtime for Android arm64-v8a and x86_64
+2026-12-20T14:04:56.453Z,Inlay.WPF,2.0.3-preview,"Lain_, TearLa",Provides converting with WPF geometries for Inlay library.
+2026-12-20T14:05:19.99Z,Inlay.IO.DXF,2.0.3-preview,"TearLa, Lain_",Provides I/O of DXF drawings for Inlay library.
+2026-12-20T14:07:16.333Z,TcDogrula,1.0.1,omerfatihozdemir3866-cyber,TC Kimlik numarası doğrulama
+2026-12-20T14:09:31.73Z,MTC.Microsoft.SqlHandler,1.0.0,Microsoft.SqlHandler,Package Description
+2026-12-20T14:17:06.683Z,Orkeon.Forge,1.6.0,Orkeon Contributors,"Experimental (ORKEXP011): the Orkeon forge and use-case gallery as a library - design a team from a need (brief, composition, trial on a test bench, verdict, promotion) and browse the example use cases, in-process, on the host's own LLM providers and services."

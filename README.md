@@ -12,36 +12,33 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 13:20 UTC
+## Latest list — 2026-12-20 14:22 UTC
 
-New packages created between 2026-12-20 12:20 UTC and 2026-12-20 13:20 UTC.
+New packages created between 2026-12-20 13:20 UTC and 2026-12-20 14:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-20T13-20-40-795731Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-20T14-22-52-195355Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-20 12:35:14 | [Istarnova.Avalonia.Controls](https://www.nuget.org/packages/Istarnova.Avalonia.Controls) | 1.2.35 | The Istarnova Contributors | Avalonia 12 controls without a platform backend, for desktop and Avalonia.Andro… |
-| 2026-12-20 12:41:53 | [SharpAudit.EntityFrameworkCore](https://www.nuget.org/packages/SharpAudit.EntityFrameworkCore) | 1.0.1 | Ahmed Mansour | Package Description |
-| 2026-12-20 12:41:53 | [SharpAudit.Abstractions](https://www.nuget.org/packages/SharpAudit.Abstractions) | 1.0.1 | Ahmed Mansour | Package Description |
-| 2026-12-20 12:41:54 | [SharpAudit.Interception](https://www.nuget.org/packages/SharpAudit.Interception) | 1.0.1 | Ahmed Mansour | Package Description |
-| 2026-12-20 12:41:54 | [SharpAudit.Core](https://www.nuget.org/packages/SharpAudit.Core) | 1.0.1 | Ahmed Mansour | Package Description |
-| 2026-12-20 12:41:55 | [SharpAudit.AspNetCore](https://www.nuget.org/packages/SharpAudit.AspNetCore) | 1.0.1 | Ahmed Mansour | Package Description |
-| 2026-12-20 12:47:03 | [Fake4Dataverse](https://www.nuget.org/packages/Fake4Dataverse) | 0.1.0 | Fake4Dataverse Contributors | An in-memory fake IOrganizationService and IOrganizationServiceAsync2 for testi… |
-| 2026-12-20 12:56:48 | [OpenMBEE.OpenSysML.Service.linux-x64](https://www.nuget.org/packages/OpenMBEE.OpenSysML.Service.linux-x64) | 0.14.0 | OpenMBEE | The OpenSysML sysml-grpc service binary for linux-x64, which the OpenMBEE.OpenS… |
-| 2026-12-20 12:56:50 | [OpenMBEE.OpenSysML.Service.linux-arm64](https://www.nuget.org/packages/OpenMBEE.OpenSysML.Service.linux-arm64) | 0.14.0 | OpenMBEE | The OpenSysML sysml-grpc service binary for linux-arm64, which the OpenMBEE.Ope… |
-| 2026-12-20 12:56:51 | [OpenMBEE.OpenSysML.Service.osx-x64](https://www.nuget.org/packages/OpenMBEE.OpenSysML.Service.osx-x64) | 0.14.0 | OpenMBEE | The OpenSysML sysml-grpc service binary for osx-x64, which the OpenMBEE.OpenSys… |
-| 2026-12-20 12:56:53 | [OpenMBEE.OpenSysML.Service.osx-arm64](https://www.nuget.org/packages/OpenMBEE.OpenSysML.Service.osx-arm64) | 0.14.0 | OpenMBEE | The OpenSysML sysml-grpc service binary for osx-arm64, which the OpenMBEE.OpenS… |
-| 2026-12-20 12:56:54 | [OpenMBEE.OpenSysML.Service.win-x64](https://www.nuget.org/packages/OpenMBEE.OpenSysML.Service.win-x64) | 0.14.0 | OpenMBEE | The OpenSysML sysml-grpc service binary for win-x64, which the OpenMBEE.OpenSys… |
-| 2026-12-20 12:56:55 | [OpenMBEE.OpenSysML.Service](https://www.nuget.org/packages/OpenMBEE.OpenSysML.Service) | 0.14.0 | OpenMBEE | The OpenSysML sysml-grpc service binary for every platform a release is built f… |
-| 2026-12-20 12:56:55 | [OpenMBEE.OpenSysML.Metamodel](https://www.nuget.org/packages/OpenMBEE.OpenSysML.Metamodel) | 0.14.0 | OpenMBEE | The SysML v2 metamodel's metaclasses, properties and enumerations as C# interfa… |
-| 2026-12-20 12:56:56 | [OpenMBEE.OpenSysML](https://www.nuget.org/packages/OpenMBEE.OpenSysML) | 0.14.0 | OpenMBEE | C# client for the OpenSysML sysml-grpc service. |
-| 2026-12-20 12:56:57 | [OpenMBEE.OpenSysML.Generate](https://www.nuget.org/packages/OpenMBEE.OpenSysML.Generate) | 0.14.0 | OpenMBEE | Generates typed C# interfaces and classes over a SysML model's definitions, rea… |
-| 2026-12-20 12:58:13 | [MyComplexLibStudent2024](https://www.nuget.org/packages/MyComplexLibStudent2024) | 1.0.0 | Student | Библиотека для работы с комплексными числами |
-| 2026-12-20 13:02:15 | [AtlasPay.Observability](https://www.nuget.org/packages/AtlasPay.Observability) | 1.0.0 | AtlasPay | Shared observability components for AtlasPay microservices. |
-| 2026-12-20 13:14:08 | [BeardVis.Iconify.Sets.Fluent](https://www.nuget.org/packages/BeardVis.Iconify.Sets.Fluent) | 1.2.63 | BeardVis | Fluent UI System Icons by Microsoft (MIT) as an Iconify set for BeardVis.Iconif… |
-| 2026-12-20 13:14:08 | [BeardVis.Iconify.Avalonia](https://www.nuget.org/packages/BeardVis.Iconify.Avalonia) | 0.1.0 | BeardVis | Draws Iconify icons in Avalonia: IconifyIcon and IconifyPathIcon controls and a… |
-| 2026-12-20 13:14:08 | [BeardVis.Iconify.Core](https://www.nuget.org/packages/BeardVis.Iconify.Core) | 0.1.0 | BeardVis | Runtime lookup for Iconify icons compiled into an assembly by BeardVis.Iconify.… |
-| 2026-12-20 13:14:09 | [BeardVis.Iconify.Generator](https://www.nuget.org/packages/BeardVis.Iconify.Generator) | 0.1.0 | BeardVis | Source generator that compiles chosen Iconify icons into an assembly: a constan… |
+| 2026-12-20 13:23:24 | [Apache.Luovell](https://www.nuget.org/packages/Apache.Luovell) | 0.0.1-reservation | Luovell contributors | Temporary package ID reservation only. Contains no public API. Do not use in ap… |
+| 2026-12-20 13:37:26 | [CredentialProvider.Pass](https://www.nuget.org/packages/CredentialProvider.Pass) | 0.2.0 | CredentialProvider.Pass | Package Description |
+| 2026-12-20 13:39:17 | [MediaDepot.Client](https://www.nuget.org/packages/MediaDepot.Client) | 0.1.0 | Hisham Abdalla | Typed client for Media Depot, the shared media service (upload, confirm, get an… |
+| 2026-12-20 13:41:28 | [NetEvolve.Schemas.Schematron](https://www.nuget.org/packages/NetEvolve.Schemas.Schematron) | 0.662.6 | NetEvolve, samtrion | Format-agnostic, span-based .NET libraries for reading, validating, and queryin… |
+| 2026-12-20 13:41:29 | [NetEvolve.Schemas.XPath](https://www.nuget.org/packages/NetEvolve.Schemas.XPath) | 0.662.6 | NetEvolve, samtrion | Format-agnostic, span-based .NET libraries for reading, validating, and queryin… |
+| 2026-12-20 13:41:30 | [NetEvolve.Schemas.Xml](https://www.nuget.org/packages/NetEvolve.Schemas.Xml) | 0.662.6 | NetEvolve, samtrion | Format-agnostic, span-based .NET libraries for reading, validating, and queryin… |
+| 2026-12-20 13:41:31 | [NetEvolve.Schemas.DependencyInjection](https://www.nuget.org/packages/NetEvolve.Schemas.DependencyInjection) | 0.662.6 | NetEvolve, samtrion | Format-agnostic, span-based .NET libraries for reading, validating, and queryin… |
+| 2026-12-20 13:41:31 | [NetEvolve.Schemas.Xsd](https://www.nuget.org/packages/NetEvolve.Schemas.Xsd) | 0.662.6 | NetEvolve, samtrion | Format-agnostic, span-based .NET libraries for reading, validating, and queryin… |
+| 2026-12-20 13:42:42 | [Seqodometer](https://www.nuget.org/packages/Seqodometer) | 1.0.0 | Seqodometer Contributors | High-concurrency, stateless mixed-radix odometer dispenser and sequence code ge… |
+| 2026-12-20 13:42:43 | [Seqodometer.Abstractions](https://www.nuget.org/packages/Seqodometer.Abstractions) | 1.0.0 | Seqodometer Contributors | High-concurrency, stateless mixed-radix odometer dispenser and sequence code ge… |
+| 2026-12-20 13:42:44 | [Seqodometer.EntityFrameworkCore](https://www.nuget.org/packages/Seqodometer.EntityFrameworkCore) | 1.0.0 | Seqodometer Contributors | High-concurrency, stateless mixed-radix odometer dispenser and sequence code ge… |
+| 2026-12-20 13:42:45 | [Seqodometer.Extensions.DependencyInjection](https://www.nuget.org/packages/Seqodometer.Extensions.DependencyInjection) | 1.0.0 | Seqodometer Contributors | High-concurrency, stateless mixed-radix odometer dispenser and sequence code ge… |
+| 2026-12-20 13:47:14 | [ThePlaytestersCollective](https://www.nuget.org/packages/ThePlaytestersCollective) | 0.2.1 | Solurum Games | Upload and download private game builds and licensed shared assets for The Play… |
+| 2026-12-20 14:03:00 | [OpenCvSharp5.runtime.android](https://www.nuget.org/packages/OpenCvSharp5.runtime.android) | 5.1.0.20261220-beta | shimat | CPU-only OpenCvSharp5 runtime for Android arm64-v8a and x86_64 |
+| 2026-12-20 14:04:56 | [Inlay.WPF](https://www.nuget.org/packages/Inlay.WPF) | 2.0.3-preview | Lain_, TearLa | Provides converting with WPF geometries for Inlay library. |
+| 2026-12-20 14:05:19 | [Inlay.IO.DXF](https://www.nuget.org/packages/Inlay.IO.DXF) | 2.0.3-preview | TearLa, Lain_ | Provides I/O of DXF drawings for Inlay library. |
+| 2026-12-20 14:07:16 | [TcDogrula](https://www.nuget.org/packages/TcDogrula) | 1.0.1 | omerfatihozdemir3866-cyber | TC Kimlik numarası doğrulama |
+| 2026-12-20 14:09:31 | [MTC.Microsoft.SqlHandler](https://www.nuget.org/packages/MTC.Microsoft.SqlHandler) | 1.0.0 | Microsoft.SqlHandler | Package Description |
+| 2026-12-20 14:17:06 | [Orkeon.Forge](https://www.nuget.org/packages/Orkeon.Forge) | 1.6.0 | Orkeon Contributors | Experimental (ORKEXP011): the Orkeon forge and use-case gallery as a library -… |
 
 ## Data source
 
