@@ -12,26 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 08:22 UTC
+## Latest list — 2026-12-20 09:21 UTC
 
-New packages created between 2026-12-20 07:20 UTC and 2026-12-20 08:22 UTC.
+New packages created between 2026-12-20 08:22 UTC and 2026-12-20 09:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-20T08-22-43-911813Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-20T09-21-28-942464Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-20 07:22:10 | [Placebo.Analyzers](https://www.nuget.org/packages/Placebo.Analyzers) | 0.2.1 | Anıl Düz | Roslyn analyzers that catch placebo tests: tests that pass no matter what the c… |
-| 2026-12-20 07:22:13 | [Contractual](https://www.nuget.org/packages/Contractual) | 0.1.1 | Anıl Düz | Contract tests for IChatClient and IEmbeddingGenerator implementations (Microso… |
-| 2026-12-20 07:22:32 | [Parlance](https://www.nuget.org/packages/Parlance) | 0.1.1 | Anıl Düz | Checks that LLM output actually fits the locale you asked for: catches formal/i… |
-| 2026-12-20 07:22:32 | [Parlance.Cli](https://www.nuget.org/packages/Parlance.Cli) | 0.1.1 | Anıl Düz | Command line checker for translated and LLM-generated text: formal/informal add… |
-| 2026-12-20 07:43:38 | [CommServices.Helper](https://www.nuget.org/packages/CommServices.Helper) | 1.0.0 | Communication.Helper | Helper functions for communication tasks |
-| 2026-12-20 07:45:17 | [Weilan.AIStudio](https://www.nuget.org/packages/Weilan.AIStudio) | 1.0.0 | Weilan | 面向 ASP.NET Core 的中文 AI 内容与网页工作台，支持独立使用、现有站点集成和纯 API 模式。 |
-| 2026-12-20 07:48:39 | [VpmListingGenerator](https://www.nuget.org/packages/VpmListingGenerator) | 0.1.0 | Misaka-L | CLI tool that aggregates VPM/UPM package ZIPs into a deterministic VPM reposito… |
-| 2026-12-20 07:49:14 | [PostmanRunner.Tool](https://www.nuget.org/packages/PostmanRunner.Tool) | 0.3.0 | Stef Heyenrath | A command-line tool for running APIs from Postman collections. |
-| 2026-12-20 07:58:58 | [Mafesoft.Logging.Ostrakon.Http](https://www.nuget.org/packages/Mafesoft.Logging.Ostrakon.Http) | 1.1.0 | Federico Mazzanti | HTTP target for Ostrakon: POSTs the logs, one gzip-compressed JSON array per ba… |
-| 2026-12-20 07:58:59 | [Mafesoft.Logging.Ostrakon.Maui](https://www.nuget.org/packages/Mafesoft.Logging.Ostrakon.Maui) | 1.1.0 | Federico Mazzanti | .NET MAUI support for Ostrakon: UseMauiDefaults() writes to the app data folder… |
-| 2026-12-20 08:00:49 | [Rumbu.Build](https://www.nuget.org/packages/Rumbu.Build) | 0.1.0 | rumbu13 | Shared build settings (nullable, analyzers, CI strictness, package metadata). |
-| 2026-12-20 08:11:30 | [Avatcado](https://www.nuget.org/packages/Avatcado) | 0.1.0 | Remco de Jongh | Official async .NET client for Avatcado VAT, GST, EORI, rates, batches and sign… |
+| 2026-12-20 09:01:25 | [Deedwork.Ui](https://www.nuget.org/packages/Deedwork.Ui) | 0.102.0 | Deedwork | The UI-independent screen decisions of Deedwork: screens, user flows, task step… |
+| 2026-12-20 09:01:27 | [Deedwork.Ui.Testing](https://www.nuget.org/packages/Deedwork.Ui.Testing) | 0.102.0 | Deedwork | The renderer test kit of Deedwork: renderer-independent checks, a driver interf… |
+| 2026-12-20 09:03:21 | [TestPulse.Reqnroll.Reporting](https://www.nuget.org/packages/TestPulse.Reqnroll.Reporting) | 1.0.0 | TestPulse | Interactive HTML and JSON reporting for Reqnroll BDD test runs. |
+| 2026-12-20 09:06:31 | [Gench.McpServer.Swagger](https://www.nuget.org/packages/Gench.McpServer.Swagger) | 1.0.0 | Gench.McpServer.Swagger | Optional Swashbuckle 10 integration for Gench.McpServer. |
+| 2026-12-20 09:07:08 | [Gench.McpServer](https://www.nuget.org/packages/Gench.McpServer) | 1.0.0 | Gench.McpServer | Expose authenticated FAP personal APIs as ZeroMCP tools. |
 
 ## Data source
 
