@@ -1,0 +1,42 @@
+created_at,package,version,authors,description
+2026-12-20T22:22:45.417Z,MasonLab.Vault.Database.MongoDB.EntityFrameworkCore,0.2.0,MasonLab,"EF Core integration for MasonLab.Vault.Database.MongoDB: UseVaultMongoDB points the MongoDB EF Core provider at the MongoClient of the current login from the HashiCorp Vault database secrets engine, read each time context options are built, and shares one EF Core internal service provider per Vault…"
+2026-12-20T22:22:47.717Z,MasonLab.Vault.Database.MongoDB,0.2.0,MasonLab,"MongoDB provider for MasonLab.Vault.Database: rotating MongoDB credentials from the HashiCorp Vault database secrets engine (mongodb-database-plugin, static and dynamic roles). The MongoDB driver fixes a client's credential when it is built, so VaultMongoClient holds one MongoClient per login, buil…"
+2026-12-20T22:28:23.28Z,EndPointBlank,0.1.0,EndPointBlank,".NET SDK for EndPointBlank: authorize service-to-service API calls, report endpoint versions, and see which clients still call deprecated API versions. Includes the organization management API client."
+2026-12-20T22:28:23.98Z,EndPointBlank.AspNetCore,0.1.0,EndPointBlank,"ASP.NET Core integration for EndPointBlank: request/response/error reporting middleware, Deprecation and Sunset headers, endpoint authorization filters, endpoint registration and an ILoggerProvider."
+2026-12-20T22:33:00.257Z,2dog.gdscript.double,4.8.0.249,Moritz Voss,Typed C# contracts and experimental GDScript-to-C#/IL compilation for 2dog Godot projects.
+2026-12-20T22:33:15.263Z,2dog.gdscript,4.8.0.249,Moritz Voss,Typed C# contracts and experimental GDScript-to-C#/IL compilation for 2dog Godot projects.
+2026-12-20T22:39:43.607Z,Patchbay.HomeConnect,1.1.0,leberkas-org,"Channel-based streaming client for the Home Connect API, built on Akka.Streams"
+2026-12-20T22:43:59.82Z,Csharpc.Sdk,0.2.0-alpha,csharpc contributors,"Build .NET projects to native executables with csharpc, a C# front-end for LLVM."
+2026-12-20T22:44:13.15Z,DuplicatePushesAreRejectedAndNotDeleted.2ca39d0efd53413e970c14ff50a7cced,1.0.9,cloudtest,This is a test package created by the NuGet team.
+2026-12-20T22:45:50.743Z,NuGetFunctionalTest_377808596eef4e05b30ca0bcc1ae1e3f,2.0.0,cloudtest,This is a test package created by the NuGet team.
+2026-12-20T22:46:26.263Z,NuGetFunctionalTest_cc1fc4653b76400696c2ab7eb5dea257,2.0.0,cloudtest,This is a test package created by the NuGet team.
+2026-12-20T22:46:54.067Z,E2E.EmbeddedIconPng.8ff3b4b7b14b483090bf31e08d46b4a2,1.0.0,EndToEndTests,Description of E2E.EmbeddedIconPng.8ff3b4b7b14b483090bf31e08d46b4a2
+2026-12-20T22:46:54.073Z,E2E.LicenseUrl.e12bd73e135644cabbf2075f6505c05e,1.0.0,EndToEndTests,Description of E2E.LicenseUrl.e12bd73e135644cabbf2075f6505c05e
+2026-12-20T22:46:54.103Z,E2E.LicenseFile.98d2a210a6e54580aa5c075ad29dd7f1,1.0.0,EndToEndTests,Description of E2E.LicenseFile.98d2a210a6e54580aa5c075ad29dd7f1
+2026-12-20T22:46:54.53Z,E2E.FullValidation.0692fd95895a473f8acb97a494c8d637,1.0.0,EndToEndTests,Description of E2E.FullValidation.0692fd95895a473f8acb97a494c8d637
+2026-12-20T22:46:55.067Z,E2E.EmbeddedIconJpeg.a153689b600d400e8a9dd5cb9af1e397,1.0.0,EndToEndTests,Description of E2E.EmbeddedIconJpeg.a153689b600d400e8a9dd5cb9af1e397
+2026-12-20T22:46:55.067Z,E2E.EmbeddedReadmeFile.bda574243ff942fc9969555a6bb35dd5,1.0.0,EndToEndTests,Description of E2E.EmbeddedReadmeFile.bda574243ff942fc9969555a6bb35dd5
+2026-12-20T22:46:56.57Z,E2E.LicenseExpression.b896b40e3d104a768f93c3799ee454d4,1.0.0,EndToEndTests,Description of E2E.LicenseExpression.b896b40e3d104a768f93c3799ee454d4
+2026-12-20T22:46:56.587Z,E2E.SemVer1Stable.1ba7a10181f644e892b2a16ac3e630dd,1.0.0,EndToEndTests,Description of E2E.SemVer1Stable.1ba7a10181f644e892b2a16ac3e630dd
+2026-12-20T22:46:56.66Z,E2E.Deprecated.59f9db9130ad42c582d9058484bfc675,1.0.0,EndToEndTests,Description of E2E.Deprecated.59f9db9130ad42c582d9058484bfc675
+2026-12-20T22:46:58.963Z,E2E.DotnetTool.33d20cabf5134f93937ad3eb6d183d4d,1.0.0,E2E.DotnetTool,Package Description
+2026-12-20T22:47:00.117Z,E2E.SymbolsPackage.f28d7fd13f2a49af95ccdc80dd6f64eb,1.0.0,EndToEndTests,Description of E2E.SymbolsPackage.f28d7fd13f2a49af95ccdc80dd6f64eb
+2026-12-20T22:47:03.513Z,NuGetFunctionalTest_da34a2044ab44c80910d3d40878fc7a3,1.0.0,cloudtest,This is a test package created by the NuGet team.
+2026-12-20T22:47:25.993Z,NuGetFunctionalTest_9792930184c4484793de49ae6d2a0976,1.0.0,cloudtest,This is a test package created by the NuGet team.
+2026-12-20T22:47:32.797Z,ValidProtocolVersion105b3b5870604e029ab010b9e9253b8a,1.0.0,cloudtest,This is a test package created by the NuGet team.
+2026-12-20T22:47:42.573Z,InvalidScopeForVerify94e1bc74aca447c7a341d516be65f99e,1.0.0,cloudtest,This is a test package created by the NuGet team.
+2026-12-20T22:47:42.573Z,NuGetFunctionalTest_b2afa198ecdb49f98f75b6fd9526b23b,1.0.0,cloudtest,This is a test package created by the NuGet team.
+2026-12-20T22:47:50.957Z,ValidScopeForVerifyc1d52055ac89417dafef5c237c3b8be8,1.0.0,cloudtest,This is a test package created by the NuGet team.
+2026-12-20T22:48:06.11Z,NuGetFunctionalTest_a7679f9733ad44e5bfb664afc2463db1,1.0.0-v639334041869…,cloudtest,This is a test package created by the NuGet team.
+2026-12-20T22:48:07.82Z,NuGetFunctionalTest_ce07eae20f3f447293b93955536bb908,2.0.0,cloudtest,This is a test package created by the NuGet team.
+2026-12-20T22:48:54.023Z,JSdotNet.Handlers,1.0.27,Job Schepers,"Command and query handlers without a mediator: ICommandHandler and IQueryHandler, AddHandlers with tracing, validation and error decorators, the unit of work and domain event handler contracts, and an outbox dispatcher for durable event handlers."
+2026-12-20T22:50:19.867Z,C-Sharp-V.LoopInvariant-Debug,1.0.0,David Le Bansais,Provides support for C#V loop invariants.
+2026-12-20T22:50:21.03Z,C-Sharp-V.LoopInvariant,1.0.0,David Le Bansais,Provides support for C#V loop invariants.
+2026-12-20T22:52:27.517Z,NuGetFunctionalTest_559bb6fa4e7d4766b3173f4511320d18,1.0.0-v639334042641…,cloudtest,This is a test package created by the NuGet team.
+2026-12-20T22:53:16.523Z,ClientVersionTooLow74e74df68edc45b3832f5d5f35282575,1.0.0,cloudtest,This is a test package created by the NuGet team.
+2026-12-20T22:53:22.323Z,ClientVersionTooLow20d46538fae9407491a64c6b7e451fd0,1.0.0,cloudtest,This is a test package created by the NuGet team.
+2026-12-20T22:53:31.607Z,GetUpdates1199RegressionTest.4ad00c51df9e4f40bf5fa08697221d4e,6393341.40030.126885,cloudtest,This is a test package created by the NuGet team.
+2026-12-20T22:55:17.377Z,NuGetFunctionalTest_ba10b330b38248758623dd652ab40a5a,1.0.0-v639334043073…,cloudtest,This is a test package created by the NuGet team.
+2026-12-20T23:02:34.14Z,Patchbay.HomeConnect.AspNetCore,1.1.0,leberkas-org,Maps the Home Connect OAuth callback as an ASP.NET Core endpoint for Patchbay.HomeConnect
+2026-12-20T23:05:02.43Z,90ad3d26ebdd4e9789d586b0a66014b6PackageWithDotCsNames.Cs,1.0.0,cloudtest,This is a test package created by the NuGet team.
+2026-12-20T23:13:46.117Z,MathMotif,2.0.0,Vocaro Technologies LLC,Native LaTeX and MathML layout and rendering for Windows applications.
