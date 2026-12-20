@@ -1,0 +1,9 @@
+created_at,package,version,authors,description
+2026-12-20T18:44:02.397Z,Loqman.BuildingBlocks,1.0.0,loqman1400,"Complete Loqman BuildingBlocks toolkit: Domain, Application, and Infrastructure in a single NuGet package."
+2026-12-20T19:07:32.66Z,FACommands,1.9.0,"MineBartekSA, Hiarni, Zaicon",Fun and Admin Commands for TShock 6.2.1 for Terraria 1.4.5.8
+2026-12-20T19:07:33.25Z,NkkinSoft.Sqlite,2.0.0,NkkinSoft,"A modernized, faster, lighter fork of sqlite-net targeting .NET 10 and .NET 11 (C# 15). Features: source generators for AOT/trimming, cached delegates, Span-based SQL building, zero-reflection hot path, nullable reference types fully enabled."
+2026-12-20T19:07:34.36Z,NkkinSoft.Sqlite.Async,2.0.0,NkkinSoft,Modern async API for NkkinSqlite with true async support where available. Uses ValueTask and IAsyncEnumerable for minimal allocations.
+2026-12-20T19:07:36.433Z,NkkinSoft.Sqlite.RawProvider,2.0.0,NkkinSoft,NkkinSoft SQLite ORM using the NkkinSoft.Sqlite.Raw native interop fork.
+2026-12-20T19:07:37.317Z,NkkinSoft.Sqlite.SourceGenerators,2.0.0,NkkinSoft,"Source generators for NkkinSqlite: compile-time ISQLiteTableMapping implementations for zero-reflection, AOT-safe, trimmable database operations, and interceptors that cache the SQL translation of inline LINQ queries per call site."
+2026-12-20T19:09:31.963Z,PanoramicData.Screenplay,1.0.413,Panoramic Data Limited,"Screenplay and stage-play model for Fountain: an element model with stable block ids, a parser and writer, text changes that apply and invert, and version comparison. No UI and no storage."
+2026-12-20T19:10:43.217Z,Boberry.DataAccess.Json,4.0.0,Larry Warrington,Lightweight data layer that stores each table as a JSON file in a local folder. Safe read-modify-write updates for low-traffic apps. Base library for Boberry.DataAccess.Json.AzureBlob.
