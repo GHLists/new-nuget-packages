@@ -1,0 +1,4 @@
+created_at,package,version,authors,description
+2026-12-20T06:30:56.877Z,QuickLook.Exiv2,1.0.0,Exiv2 authors and QL-Win contributors,"Native Exiv2 for Windows x64 with QuickLook exports for EXIF metadata, orientation and embedded image previews."
+2026-12-20T06:40:29.12Z,Chordly,0.1.0,Kinetic Software,"An MCP server for Discord: read and send messages, manage channels, roles and members, with every tool declaring the exact Discord permissions it needs."
+2026-12-20T06:50:38Z,SipeSistemas.Fiscal.Postgres,1.16.0,Sipe Sistemas,"Numeração de documentos fiscais (NF-e, NFC-e e NFS-e) persistida no PostgreSQL: implementação Npgsql do IEmissaoRepository do SipeSistemas.Fiscal, com migrador próprio embutido e schema configurável. Compatível com Native AOT."

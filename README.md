@@ -12,22 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 06:19 UTC
+## Latest list — 2026-12-20 07:20 UTC
 
-New packages created between 2026-12-20 05:18 UTC and 2026-12-20 06:19 UTC.
+New packages created between 2026-12-20 06:19 UTC and 2026-12-20 07:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-20T06-19-10-359373Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-20T07-20-51-561048Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-20 05:21:54 | [Hmz.Core.Postgres](https://www.nuget.org/packages/Hmz.Core.Postgres) | 0.1.0 | Hmz | PostgreSQL EF Core 10 / Npgsql 10 extensions for Hmz backends: declarative PART… |
-| 2026-12-20 05:36:38 | [LiveSet](https://www.nuget.org/packages/LiveSet) | 0.0.1 | Slava Knyazev | Reactive, query-driven client tables for .NET in the spirit of TanStack DB: syn… |
-| 2026-12-20 05:36:39 | [LiveSet.Blazor](https://www.nuget.org/packages/LiveSet.Blazor) | 0.0.1 | Slava Knyazev | Blazor integration for LiveSet: UseLiveQuery/UseLiveValue hooks, glitch-free re… |
-| 2026-12-20 05:36:40 | [LiveSet.Fetch](https://www.nuget.org/packages/LiveSet.Fetch) | 0.0.1 | Slava Knyazev | Pull connector for LiveSet: snapshots from an async delegate, polling, and refe… |
-| 2026-12-20 05:36:40 | [ElectricSql.AspNetCore](https://www.nuget.org/packages/ElectricSql.AspNetCore) | 0.0.1 | Slava Knyazev | ASP.NET Core shape proxy for ElectricSQL: serves an allow-list of server-define… |
-| 2026-12-20 05:36:41 | [ElectricSql](https://www.nuget.org/packages/ElectricSql) | 0.0.1 | Slava Knyazev | .NET client for the ElectricSQL HTTP sync API: shape streams, materialized shap… |
-| 2026-12-20 05:36:42 | [LiveSet.BrowserStorage](https://www.nuget.org/packages/LiveSet.BrowserStorage) | 0.0.1 | Slava Knyazev | Browser-storage connector for LiveSet: local tables persisted to localStorage,… |
-| 2026-12-20 05:36:43 | [LiveSet.ElectricSql](https://www.nuget.org/packages/LiveSet.ElectricSql) | 0.0.1 | Slava Knyazev | ElectricSQL connector for LiveSet: shapes as synced collections, txid fences fo… |
+| 2026-12-20 06:30:56 | [QuickLook.Exiv2](https://www.nuget.org/packages/QuickLook.Exiv2) | 1.0.0 | Exiv2 authors and QL-Win cont… | Native Exiv2 for Windows x64 with QuickLook exports for EXIF metadata, orientat… |
+| 2026-12-20 06:40:29 | [Chordly](https://www.nuget.org/packages/Chordly) | 0.1.0 | Kinetic Software | An MCP server for Discord: read and send messages, manage channels, roles and m… |
+| 2026-12-20 06:50:38 | [SipeSistemas.Fiscal.Postgres](https://www.nuget.org/packages/SipeSistemas.Fiscal.Postgres) | 1.16.0 | Sipe Sistemas | Numeração de documentos fiscais (NF-e, NFC-e e NFS-e) persistida no PostgreSQL:… |
 
 ## Data source
 
