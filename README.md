@@ -12,17 +12,25 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 01:20 UTC
+## Latest list — 2026-12-20 02:19 UTC
 
-New packages created between 2026-12-20 00:20 UTC and 2026-12-20 01:20 UTC.
+New packages created between 2026-12-20 01:20 UTC and 2026-12-20 02:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-20T01-20-28-665923Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-20T02-19-22-437735Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-20 00:21:01 | [SMAWKSharp](https://www.nuget.org/packages/SMAWKSharp) | 0.1.0 | Jeffeek | SMAWK row-minima search for totally monotone matrices in O(rows + cols). Depend… |
-| 2026-12-20 00:28:26 | [Evariops.Formats.SimdJson.AspNetCore](https://www.nuget.org/packages/Evariops.Formats.SimdJson.AspNetCore) | 0.2.0 | Evariops | ASP.NET Core with Evariops.Formats.SimdJson: request bodies bound and responses… |
-| 2026-12-20 01:11:43 | [JakePerry.UniSandbox](https://www.nuget.org/packages/JakePerry.UniSandbox) | 0.1.0 | Jake Perry | Checks that Unity packages compile in every Unity editor version they support. |
+| 2026-12-20 01:58:00 | [Mofta7.Core](https://www.nuget.org/packages/Mofta7.Core) | 0.1.0 | Moaid Hathot | Provider-neutral token acquisition, account binding and optional caching for .N… |
+| 2026-12-20 01:58:02 | [Mofta7.Entra](https://www.nuget.org/packages/Mofta7.Entra) | 0.1.0 | Moaid Hathot | Delegated Entra sign-in and protected token persistence for Mofta7, powered by… |
+| 2026-12-20 01:58:03 | [Mofta7.OAuth](https://www.nuget.org/packages/Mofta7.OAuth) | 0.1.0 | Moaid Hathot | OAuth 2.0 client credentials provider for Mofta7, powered by Duende IdentityMod… |
+| 2026-12-20 01:58:04 | [Mofta7.Http](https://www.nuget.org/packages/Mofta7.Http) | 0.1.0 | Moaid Hathot | Endpoint-bound HTTP bearer transport for Mofta7 token sources and scoped leases. |
+| 2026-12-20 01:58:06 | [Mofta7.Policies](https://www.nuget.org/packages/Mofta7.Policies) | 0.1.0 | Moaid Hathot | Composable approval policies, lifetimes, scopes, reviews and revocable grants f… |
+| 2026-12-20 01:58:07 | [Mofta7.Coordination](https://www.nuget.org/packages/Mofta7.Coordination) | 0.1.0 | Moaid Hathot | Coordinate explicit sign-ins, admission, audit and scoped execution leases with… |
+| 2026-12-20 01:58:08 | [Mofta7.Inbox](https://www.nuget.org/packages/Mofta7.Inbox) | 0.1.0 | Moaid Hathot | Host-independent operator inbox for pending sign-ins and approvals, audit, noti… |
+| 2026-12-20 01:58:10 | [Mofta7.Sqlite](https://www.nuget.org/packages/Mofta7.Sqlite) | 0.1.0 | Moaid Hathot | Single-owner SQLite approval store, opt-in automatic review settings and audit… |
+| 2026-12-20 01:58:11 | [Mofta7.AspNetCore](https://www.nuget.org/packages/Mofta7.AspNetCore) | 0.1.0 | Moaid Hathot | Authenticated ASP.NET Core endpoints and an embeddable operator dashboard for t… |
+| 2026-12-20 01:58:12 | [Mofta7.Mcp](https://www.nuget.org/packages/Mofta7.Mcp) | 0.1.0 | Moaid Hathot | Verified, exactly allowlisted Streamable HTTP tool access for agents with the o… |
+| 2026-12-20 01:58:13 | [Mofta7](https://www.nuget.org/packages/Mofta7) | 0.1.0 | Moaid Hathot | Composable authentication for .NET agents. Fluent DI for Entra, OAuth, caching,… |
 
 ## Data source
 

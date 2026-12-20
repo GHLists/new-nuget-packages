@@ -1,0 +1,12 @@
+created_at,package,version,authors,description
+2026-12-20T01:58:00.84Z,Mofta7.Core,0.1.0,Moaid Hathot,"Provider-neutral token acquisition, account binding and optional caching for .NET applications and agents."
+2026-12-20T01:58:02.117Z,Mofta7.Entra,0.1.0,Moaid Hathot,"Delegated Entra sign-in and protected token persistence for Mofta7, powered by Azure.Identity."
+2026-12-20T01:58:03.487Z,Mofta7.OAuth,0.1.0,Moaid Hathot,"OAuth 2.0 client credentials provider for Mofta7, powered by Duende IdentityModel."
+2026-12-20T01:58:04.803Z,Mofta7.Http,0.1.0,Moaid Hathot,Endpoint-bound HTTP bearer transport for Mofta7 token sources and scoped leases.
+2026-12-20T01:58:06.07Z,Mofta7.Policies,0.1.0,Moaid Hathot,"Composable approval policies, lifetimes, scopes, reviews and revocable grants for Mofta7."
+2026-12-20T01:58:07.43Z,Mofta7.Coordination,0.1.0,Moaid Hathot,"Coordinate explicit sign-ins, admission, audit and scoped execution leases with Mofta7."
+2026-12-20T01:58:08.83Z,Mofta7.Inbox,0.1.0,Moaid Hathot,"Host-independent operator inbox for pending sign-ins and approvals, audit, notifications and grant management."
+2026-12-20T01:58:10.093Z,Mofta7.Sqlite,0.1.0,Moaid Hathot,"Single-owner SQLite approval store, opt-in automatic review settings and audit journal for Mofta7."
+2026-12-20T01:58:11.373Z,Mofta7.AspNetCore,0.1.0,Moaid Hathot,Authenticated ASP.NET Core endpoints and an embeddable operator dashboard for the Mofta7 inbox.
+2026-12-20T01:58:12.673Z,Mofta7.Mcp,0.1.0,Moaid Hathot,"Verified, exactly allowlisted Streamable HTTP tool access for agents with the official MCP C# SDK and Mofta7."
+2026-12-20T01:58:13.867Z,Mofta7,0.1.0,Moaid Hathot,"Composable authentication for .NET agents. Fluent DI for Entra, OAuth, caching, optional approvals, coordination, inbox and SQLite."
