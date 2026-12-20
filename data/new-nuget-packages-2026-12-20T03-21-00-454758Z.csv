@@ -1,0 +1,5 @@
+created_at,package,version,authors,description
+2026-12-20T02:44:22.163Z,Linthing.NxSlen.Core,4.1.2026.1220,Linthing.Net,NetCore 基础组件（仅 BCL 核心，适用于控制台/Worker/Web 等任意宿主）
+2026-12-20T02:44:32.17Z,Linthing.NxSlen.AspNetCore,4.1.2026.1220,Linthing.Net,NetCore 基础组件 ASP.NET Core 适配层（中间件、限流、RealIp 等）
+2026-12-20T02:44:54.257Z,Linthing.NxSlen.Dict,1.0.2026.1220,Linthing.Net,Linthing 离线词典数据资源包（PinYin 类别），供 Linthing.NxSlen 拼音方案按需引用；词典数据基于 CC-CEDICT（CC-BY-SA 4.0）整理。
+2026-12-20T03:09:54.5Z,I-Synergy.Framework.MasterData,2026.11220.10243,Ismail Hassani,"I-Synergy Framework master data: countries, currencies, continents and cultures, keyed by their ISO codes"
