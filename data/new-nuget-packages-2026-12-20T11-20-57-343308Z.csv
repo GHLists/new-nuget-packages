@@ -1,0 +1,38 @@
+created_at,package,version,authors,description
+2026-12-20T10:24:35.41Z,Whisper.net.Runtime.Parakeet.Cuda12.Linux.Part1,1.9.6,Sandro Hanea,Binary fragment for Whisper.net.Runtime.Parakeet.Cuda12.Linux. Reference Whisper.net.Runtime.Parakeet.Cuda12.Linux to restore both parts and assemble the CUDA 12 library at build time.
+2026-12-20T10:25:05.95Z,Whisper.net.Runtime.Cuda12.Linux.Part1,1.9.6,Sandro Hanea,Binary fragment for Whisper.net.Runtime.Cuda12.Linux. Reference Whisper.net.Runtime.Cuda12.Linux to restore both parts and assemble the CUDA 12 library at build time.
+2026-12-20T10:25:15.493Z,ZMxy.DreamFaith.InMemoryRepository,1.0.0,xingyang,基于内存集合模拟数据库的通用仓储，外部传入集合，提供增删改查。
+2026-12-20T10:25:46.887Z,Whisper.net.Runtime.Cuda12.Linux.Part2,1.9.6,Sandro Hanea,Binary fragment for Whisper.net.Runtime.Cuda12.Linux. Reference Whisper.net.Runtime.Cuda12.Linux to restore both parts and assemble the CUDA 12 library at build time.
+2026-12-20T10:26:14.93Z,Whisper.net.Runtime.Parakeet.Cuda12.Linux.Part2,1.9.6,Sandro Hanea,Binary fragment for Whisper.net.Runtime.Parakeet.Cuda12.Linux. Reference Whisper.net.Runtime.Parakeet.Cuda12.Linux to restore both parts and assemble the CUDA 12 library at build time.
+2026-12-20T10:26:25.337Z,SlimBridge.Core,0.5.0,Project Flora,"The SlimBridge protocol core: the protocol handling, the origin checks, the size limits, and the JS shim. No dependencies."
+2026-12-20T10:26:25.953Z,SlimBridge.WebView2,0.5.0,Project Flora,"The SlimBridge WebView2 adapter: the protocol transport on the Microsoft.Web.WebView2 CoreWebView2, for WPF and WinForms."
+2026-12-20T10:26:45.9Z,Whisper.net.Runtime.Cuda12.Windows.Part2,1.9.6,Sandro Hanea,Binary fragment for Whisper.net.Runtime.Cuda12.Windows. Reference Whisper.net.Runtime.Cuda12.Windows to restore both parts and assemble the CUDA 12 library at build time.
+2026-12-20T10:27:14.23Z,Whisper.net.Runtime.Parakeet.Cuda12.Windows.Part1,1.9.6,Sandro Hanea,Binary fragment for Whisper.net.Runtime.Parakeet.Cuda12.Windows. Reference Whisper.net.Runtime.Parakeet.Cuda12.Windows to restore both parts and assemble the CUDA 12 library at build time.
+2026-12-20T10:27:22.467Z,sqlcity1,1.0.0,magamed123,City WPF project archive.
+2026-12-20T10:27:58.903Z,Whisper.net.Runtime.Parakeet.Cuda12.Windows.Part2,1.9.6,Sandro Hanea,Binary fragment for Whisper.net.Runtime.Parakeet.Cuda12.Windows. Reference Whisper.net.Runtime.Parakeet.Cuda12.Windows to restore both parts and assemble the CUDA 12 library at build time.
+2026-12-20T10:28:24.69Z,Whisper.net.Runtime.Cuda12.Windows.Part1,1.9.6,Sandro Hanea,Binary fragment for Whisper.net.Runtime.Cuda12.Windows. Reference Whisper.net.Runtime.Cuda12.Windows to restore both parts and assemble the CUDA 12 library at build time.
+2026-12-20T10:28:38.617Z,Whisper.net.Runtime.Parakeet.Cuda12.Linux,1.9.6,Sandro Hanea,Whisper.net.Runtime.Parakeet.Cuda12.Linux enables Parakeet GPU processing with CUDA 12 on Linux.
+2026-12-20T10:29:09.623Z,Whisper.net.Runtime.Parakeet.Cuda12.Windows,1.9.6,Sandro Hanea,Whisper.net.Runtime.Parakeet.Cuda12.Windows enables Parakeet GPU processing with CUDA 12 on Windows.
+2026-12-20T10:30:19.29Z,Yamachu.iFacialMocap.Client,0.1.0,yamachu,iFacialMocap の UDP/TCP 受信とプロトコル解析を提供するクライアントライブラリ。.NET / Unity 双方から利用可能。
+2026-12-20T10:31:13.277Z,OSLC4Net.CodeGen,0.7.10,Andrii Berezovskyi and OSLC4Net contributors,Package Description
+2026-12-20T10:31:19.643Z,OSLC4Net.Domains.ArchitectureManagement,0.7.10,Andrii Berezovskyi and OSLC4Net contributors,Package Description
+2026-12-20T10:31:21.26Z,OSLC4Net.Domains.Automation,0.7.10,Andrii Berezovskyi and OSLC4Net contributors,Package Description
+2026-12-20T10:31:22.88Z,OSLC4Net.Domains.ChangeManagement,0.7.10,Andrii Berezovskyi and OSLC4Net contributors,Package Description
+2026-12-20T10:31:24.393Z,OSLC4Net.Domains.ConfigurationManagement,0.7.10,Andrii Berezovskyi and OSLC4Net contributors,Package Description
+2026-12-20T10:31:26.25Z,OSLC4Net.Domains.KerML,0.7.10,Andrii Berezovskyi and OSLC4Net contributors,Package Description
+2026-12-20T10:31:27.803Z,OSLC4Net.Domains.QualityManagement,0.7.10,Andrii Berezovskyi and OSLC4Net contributors,Package Description
+2026-12-20T10:31:30.947Z,OSLC4Net.Domains.SPDX,0.7.10,Andrii Berezovskyi and OSLC4Net contributors,Package Description
+2026-12-20T10:31:32.59Z,OSLC4Net.Domains.SysMLV2,0.7.10,Andrii Berezovskyi and OSLC4Net contributors,Package Description
+2026-12-20T10:31:34.293Z,OSLC4Net.Domains.TrackedResourceSet,0.7.10,Andrii Berezovskyi and OSLC4Net contributors,Package Description
+2026-12-20T10:32:31.057Z,VL.TextInterpolation,0.1.0-alpha,ravazquez,"Lerp text the way you lerp colors: from one text to another through meaning, sound, spelling, look or characters, passing through real words on the way, element by element, in real time. For vvvv gamma 8 and newer. The meaning and sound spaces read data packs for seven languages, which are not in t…"
+2026-12-20T10:43:29.747Z,AmiIptv.Core,0.1.0,David Amian,"Shared core of the AmiIptv apps: saved playlists, EPG guide and matching, favourites, history, settings, configuration export/import and internal notifications, over AmiIptvParser. Platform-free net10.0; each app plugs in its own storage paths, HttpClient and player."
+2026-12-20T10:47:29.957Z,Docent.Files,0.1.0,iyulab,"Lets docent read files: PDF, Word (DOCX, DOC), Hangul (HWPX, HWP), Markdown and plain text, one by one or as a folder that is kept in step. Nothing leaves your process."
+2026-12-20T10:47:31.553Z,Docent.Embedding.Local,0.1.0,iyulab,"Runs docent's embedding model inside your process, without a server or a network: add it and write Embedding=local in the connection string."
+2026-12-20T10:47:32.877Z,Docent,0.1.0,iyulab,"Document knowledge layer for .NET: records with stable identity, declared attributes and anchors that point back into the source, found again together with their grounds."
+2026-12-20T11:02:10.63Z,Fuaran.Core.Column.Arrow,0.49.1,Andrew J. Willshire,"Fuaran.Core.Column.Arrow — total, zero-copy Apache Arrow IPC stream and record-batch codec over Fuaran.Core.Column: 64-byte-aligned primitive, LSB-first validity-bitmap, Decimal128, Date32, UTC Timestamp, Utf8 and dictionary-encoded Utf8 buffers with bijective Field metadata, zero-copy ReadOnlyMemo…"
+2026-12-20T11:14:26.153Z,Bytex.Adapters.Binance,1.0.1,BYTEX,Binance exchange adapter (spot and USD-margined futures) for the BYTEX trading engine.
+2026-12-20T11:14:28.55Z,Bytex.Adapters.Bitget,1.0.1,BYTEX,"Bitget exchange adapter (spot, USDT-margined and USDC-margined perpetuals) for the BYTEX trading engine."
+2026-12-20T11:14:30.867Z,Bytex.Adapters.Bybit,1.0.1,BYTEX,Bybit exchange adapter (spot and linear perpetuals) for the BYTEX trading engine.
+2026-12-20T11:14:32.48Z,Bytex.Adapters.Databento,1.0.1,BYTEX,Databento historical market data adapter for the BYTEX trading engine.
+2026-12-20T11:14:37.317Z,Bytex.Adapters.Kraken,1.0.1,BYTEX,Kraken exchange adapter (spot and futures) for the BYTEX trading engine.
+2026-12-20T11:14:50.69Z,Bytex.Documents,1.0.1,BYTEX,Strategy documents for the BYTEX trading engine: the file format that describes a strategy as data.
