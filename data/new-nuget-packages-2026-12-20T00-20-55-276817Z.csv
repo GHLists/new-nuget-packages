@@ -1,0 +1,15 @@
+created_at,package,version,authors,description
+2026-12-19T23:26:25.597Z,TgBotFrame.Transmitter.Shared,3.3.1,TgBotFrame.Transmitter.Shared,Package Description
+2026-12-19T23:38:58.7Z,Agentics.Extensions.Aspire.Scaleway,0.7.2,Poul Kjeldager Sørensen,"Aspire hosting and emulator for Scaleway Generative APIs: AddScaleway(...) is the real service (api.scaleway.ai, Paris) with an IAM API key's access key and secret key as secret parameters and an optional Project id, and RunAsEmulator() runs a local stand-in under aspire start: Chat Completions, Re…"
+2026-12-19T23:41:53.26Z,Mauve.Rpc,0.1.0,mauve,Bidirectional request and response runtime with session management for Mauve.Rpc.
+2026-12-19T23:41:54.723Z,Mauve.Rpc.Protocol,0.1.0,mauve,NativeAOT-compatible binary message framing and parsing for Mauve.Rpc.
+2026-12-19T23:41:56.423Z,Mauve.Rpc.Transport,0.1.0,mauve,Transport abstractions and framed connections for Mauve.Rpc.
+2026-12-19T23:41:57.837Z,Mauve.Rpc.Transport.Tcp,0.1.0,mauve,TCP socket transport implementation for Mauve.Rpc.
+2026-12-19T23:41:59.317Z,Mauve.Rpc.Transport.Unix,0.1.0,mauve,Unix-domain socket transport implementation for Mauve.Rpc.
+2026-12-19T23:42:00.593Z,Mauve.Rpc.Bindings,0.1.0,mauve,NativeAOT-compatible generated interface bindings for Mauve.Rpc.
+2026-12-19T23:50:05.76Z,FluentCMS.Rendering,1.2.0,FluentCMS,"Renders FluentCMS content in an ASP.NET Core frontend that reads the Delivery API through FluentCMS.Client: the site's origin, locales and the routes of its content types."
+2026-12-19T23:51:04.273Z,OpenScamDefense.Sdk,1.0.0,OpenScamDefense Contributors,Official .NET SDK and OpenScamGuard agent integration client for OpenScamDefense.
+2026-12-19T23:54:47.043Z,BlazorCrypto.Messaging,0.2.0,Joseph Thomas,"End-to-end encrypted messages between two parties for Blazor WebAssembly on .NET 10 and .NET 11, built on BlazorCrypto and the browser Web Crypto API."
+2026-12-19T23:56:28.273Z,AllyKZam.DotNet.Analyzers,0.0.1,Alison Perez,Code analyzers for use with Visual Studio and the .NET build tools.
+2026-12-20T00:05:17.22Z,Cosmos.Executable.ELF,0.1.0,SGCoder1,An ELF loader for the COSMOS toolkit.
+2026-12-20T00:11:26.3Z,Laolaolulu.SerialPort,0.1.1,laolaolulu,Unified Windows x64 SDK for serial-port monitoring and virtual serial ports.
