@@ -1,0 +1,38 @@
+created_at,package,version,authors,description
+2026-12-20T19:41:18.067Z,Pd4mlNet,4.2.0,PD4ML,"PD4ML for .NET, native: HTML to PDF, PDF/A, PDF/UA, DOCX, RTF and image conversion with PD4ML's v42 layout engine, in .NET - no Java. The same Pd4mlNet API as the Pd4ml.Net package (the Java bridge): either can replace the other."
+2026-12-20T19:42:04.787Z,Larasharp.Filesystem,0.1.0,John Michael Manlupig,"Local, memory, and Azure Blob storage disks with signed downloads for Larasharp."
+2026-12-20T19:42:05.46Z,Larasharp.Installer,0.1.0,John Michael Manlupig,Laravel-style CLI installer for bootstrapping new Larasharp .NET applications.
+2026-12-20T19:42:06.05Z,Larasharp.OpenApi,0.1.0,John Michael Manlupig,"OpenAPI 3.1 contract generation, validation schema transformation, bounds checking, and compatibility verification for Larasharp."
+2026-12-20T19:42:06.717Z,Larasharp.Testing,0.1.0,John Michael Manlupig,"Thread-safe test fakes for cache, database, events, filesystem, mail, notifications, and queues in Larasharp."
+2026-12-20T19:42:07.44Z,Larasharp.Framework,0.1.0,John Michael Manlupig,"The complete Larasharp web and console framework for .NET, bundling all runtime modules and service bootstrap."
+2026-12-20T19:42:08.207Z,Larasharp.Foundation,0.1.0,John Michael Manlupig,"Service provider lifecycle, module contracts, and driver initialization primitives for Larasharp."
+2026-12-20T19:42:08.873Z,Larasharp.Pagination,0.1.0,John Michael Manlupig,Cursor-based pagination primitives and ASP.NET Core query binding for Larasharp.
+2026-12-20T19:42:09.64Z,Larasharp.Cache,0.1.0,John Michael Manlupig,"Array, PostgreSQL, and Redis cache drivers with distributed locks for Larasharp."
+2026-12-20T19:42:10.36Z,Larasharp.Http,0.1.0,John Michael Manlupig,"Controller-first HTTP kernel, error rendering, rate limiting, idempotency, and preflight checks for Larasharp."
+2026-12-20T19:42:11.017Z,Larasharp.Support,0.1.0,John Michael Manlupig,"Core primitives, clock, money, entity IDs, secrets, and HTTP delivery client for Larasharp."
+2026-12-20T19:42:11.803Z,Larasharp.Notifications,0.1.0,John Michael Manlupig,"Multi-channel notification dispatch, eligibility checks, and delivery transports for Larasharp."
+2026-12-20T19:42:12.497Z,Larasharp.Telemetry,0.1.0,John Michael Manlupig,"OpenTelemetry traces, metrics, and lazy OTLP log exporting for Larasharp."
+2026-12-20T19:42:13.123Z,Larasharp.Redis,0.1.0,John Michael Manlupig,"Redis connection multiplexer, scoped key-prefixed databases, and health checks for Larasharp."
+2026-12-20T19:42:13.78Z,Larasharp.Authorization,0.1.0,John Michael Manlupig,Permission grants and resource policy authorization for Larasharp.
+2026-12-20T19:42:14.443Z,Larasharp.Logging,0.1.0,John Michael Manlupig,"Extensible structured logging drivers (stack, single, daily, stdout, stderr, Slack, OTLP, null) and log tailing for Larasharp."
+2026-12-20T19:42:15.12Z,Larasharp.Console,0.1.0,John Michael Manlupig,"Laravel-style Artisan command parser, registry, runtime commands, and code generators for Larasharp."
+2026-12-20T19:42:15.79Z,Larasharp.Queue,0.1.0,John Michael Manlupig,"PostgreSQL, Redis, sync, and null job queues with workers, retries, unique locks, chains, and batches for Larasharp."
+2026-12-20T19:42:16.56Z,Larasharp.Database,0.1.0,John Michael Manlupig,"Transactional PostgreSQL sessions, audit context, migrations, and seeding for Larasharp."
+2026-12-20T19:42:17.373Z,Larasharp.Scheduling,0.1.0,John Michael Manlupig,UTC cron scheduling with single-server and overlap locks for Larasharp.
+2026-12-20T19:42:18.137Z,Larasharp.Validation,0.1.0,John Michael Manlupig,"FluentValidation integration, PatchField<T> partial updates, and snake_case error mapping for Larasharp."
+2026-12-20T19:42:18.857Z,Larasharp.Mail,0.1.0,John Michael Manlupig,"Log, array, SMTP, and SendGrid email transports with sending/sent events for Larasharp."
+2026-12-20T19:42:19.607Z,Larasharp.Events,0.1.0,John Michael Manlupig,"Inline, queued, deferred, and after-commit event dispatching for Larasharp."
+2026-12-20T19:42:20.343Z,Larasharp.Configuration,0.1.0,John Michael Manlupig,"Environment loading, secret-masked options, and strict configuration validation for Larasharp."
+2026-12-20T19:42:46.163Z,RayNetLib.Native,6.0.0,RayNetLib contributors,"Desktop shared libraries for raylib 6.0, packaged for RayNetLib."
+2026-12-20T19:42:47.897Z,RayNetLib,1.0.0,jassanw,"C# bindings for raylib with scoped drawing, span-based geometry and System.Numerics vectors."
+2026-12-20T19:48:44.913Z,PlainBytes.Ui.Avalonia,0.4.0,PlainBytes,"PlainBytes design tokens, fonts and control themes for Avalonia."
+2026-12-20T19:53:38.73Z,Pd4mlNet.Cmd,4.2.0,PD4ML,"pd4cmd: the PD4ML command line on PD4ML for .NET (Pd4mlNet), native - no Java. Converts HTML to PDF, PDF/A, PDF/UA, DOCX, RTF and images, merges, overlays and encrypts PDFs, with the options of PD4ML's Java Pd4Cmd."
+2026-12-20T19:54:14.33Z,AngelSix.Themes.Pencil,1.0.0,AngelSix,"A paper-and-ink Avalonia 12 theme derived from AngelSix.Themes.Default, bundling DM Sans and Fraunces fonts and hand-drawn icons. Replace <DefaultTheme /> with <PencilTheme /> in App.axaml, or subclass PencilTheme to customise any token."
+2026-12-20T19:55:04.573Z,Laranet.Web,0.4.7,TheJavaZ,"Optional Laravel-style route declarations for ASP.NET Core, built on native endpoint routing."
+2026-12-20T19:58:32.86Z,SkyCD.Text.Formatting,1.1.1,SkyCD,Reusable byte-size parsing and export value formatting for .NET.
+2026-12-20T19:58:37.06Z,SkyCD.Text.Encodings,1.1.1,SkyCD contributors,Legacy text encoding detection and decoding shared by SkyCD and its plugins.
+2026-12-20T19:59:07.353Z,SkyCD.Logging,0.1.0,SkyCD contributors,Platform-native logging providers for Microsoft.Extensions.Logging.
+2026-12-20T19:59:17.78Z,SkyCD.Database.CouchbaseLite,0.1.2,SkyCD.Database.CouchbaseLite,Typed document mapping and repositories for embedded Couchbase Lite databases.
+2026-12-20T20:01:16.337Z,Waher.Persistence.Serialization.UWP,2.0.1,Peter Waher,Library that serializes objects to binary form using meta-data provided through the corresponding class definitions. Object serializers are created dynamically. Compatible with Waher.Persistence.Serialization.Compiled.
+2026-12-20T20:01:16.74Z,Waher.Persistence.FilesLW.UWP,3.0.1,Peter Waher,"Library that provides an object database that stores objects in local AES-256 encrypted files. Storage, indices, searching and retrieval is based solely on meta-data provided through the corresponding class definitions. Object serializers are created dynamically."
+2026-12-20T20:05:34.193Z,SkyCD.IO.IconResolver,0.1.3,SkyCD,Desktop file-type icons and native Windows executable icon extraction.
