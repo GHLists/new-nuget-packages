@@ -12,51 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 11:20 UTC
+## Latest list — 2026-12-20 12:20 UTC
 
-New packages created between 2026-12-20 10:23 UTC and 2026-12-20 11:20 UTC.
+New packages created between 2026-12-20 11:20 UTC and 2026-12-20 12:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-20T11-20-57-343308Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-20T12-20-27-183947Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-20 10:24:35 | [Whisper.net.Runtime.Parakeet.Cuda12.Linux.Part1](https://www.nuget.org/packages/Whisper.net.Runtime.Parakeet.Cuda12.Linux.Part1) | 1.9.6 | Sandro Hanea | Binary fragment for Whisper.net.Runtime.Parakeet.Cuda12.Linux. Reference Whispe… |
-| 2026-12-20 10:25:05 | [Whisper.net.Runtime.Cuda12.Linux.Part1](https://www.nuget.org/packages/Whisper.net.Runtime.Cuda12.Linux.Part1) | 1.9.6 | Sandro Hanea | Binary fragment for Whisper.net.Runtime.Cuda12.Linux. Reference Whisper.net.Run… |
-| 2026-12-20 10:25:15 | [ZMxy.DreamFaith.InMemoryRepository](https://www.nuget.org/packages/ZMxy.DreamFaith.InMemoryRepository) | 1.0.0 | xingyang | 基于内存集合模拟数据库的通用仓储，外部传入集合，提供增删改查。 |
-| 2026-12-20 10:25:46 | [Whisper.net.Runtime.Cuda12.Linux.Part2](https://www.nuget.org/packages/Whisper.net.Runtime.Cuda12.Linux.Part2) | 1.9.6 | Sandro Hanea | Binary fragment for Whisper.net.Runtime.Cuda12.Linux. Reference Whisper.net.Run… |
-| 2026-12-20 10:26:14 | [Whisper.net.Runtime.Parakeet.Cuda12.Linux.Part2](https://www.nuget.org/packages/Whisper.net.Runtime.Parakeet.Cuda12.Linux.Part2) | 1.9.6 | Sandro Hanea | Binary fragment for Whisper.net.Runtime.Parakeet.Cuda12.Linux. Reference Whispe… |
-| 2026-12-20 10:26:25 | [SlimBridge.Core](https://www.nuget.org/packages/SlimBridge.Core) | 0.5.0 | Project Flora | The SlimBridge protocol core: the protocol handling, the origin checks, the siz… |
-| 2026-12-20 10:26:25 | [SlimBridge.WebView2](https://www.nuget.org/packages/SlimBridge.WebView2) | 0.5.0 | Project Flora | The SlimBridge WebView2 adapter: the protocol transport on the Microsoft.Web.We… |
-| 2026-12-20 10:26:45 | [Whisper.net.Runtime.Cuda12.Windows.Part2](https://www.nuget.org/packages/Whisper.net.Runtime.Cuda12.Windows.Part2) | 1.9.6 | Sandro Hanea | Binary fragment for Whisper.net.Runtime.Cuda12.Windows. Reference Whisper.net.R… |
-| 2026-12-20 10:27:14 | [Whisper.net.Runtime.Parakeet.Cuda12.Windows.Part1](https://www.nuget.org/packages/Whisper.net.Runtime.Parakeet.Cuda12.Windows.Part1) | 1.9.6 | Sandro Hanea | Binary fragment for Whisper.net.Runtime.Parakeet.Cuda12.Windows. Reference Whis… |
-| 2026-12-20 10:27:22 | [sqlcity1](https://www.nuget.org/packages/sqlcity1) | 1.0.0 | magamed123 | City WPF project archive. |
-| 2026-12-20 10:27:58 | [Whisper.net.Runtime.Parakeet.Cuda12.Windows.Part2](https://www.nuget.org/packages/Whisper.net.Runtime.Parakeet.Cuda12.Windows.Part2) | 1.9.6 | Sandro Hanea | Binary fragment for Whisper.net.Runtime.Parakeet.Cuda12.Windows. Reference Whis… |
-| 2026-12-20 10:28:24 | [Whisper.net.Runtime.Cuda12.Windows.Part1](https://www.nuget.org/packages/Whisper.net.Runtime.Cuda12.Windows.Part1) | 1.9.6 | Sandro Hanea | Binary fragment for Whisper.net.Runtime.Cuda12.Windows. Reference Whisper.net.R… |
-| 2026-12-20 10:28:38 | [Whisper.net.Runtime.Parakeet.Cuda12.Linux](https://www.nuget.org/packages/Whisper.net.Runtime.Parakeet.Cuda12.Linux) | 1.9.6 | Sandro Hanea | Whisper.net.Runtime.Parakeet.Cuda12.Linux enables Parakeet GPU processing with… |
-| 2026-12-20 10:29:09 | [Whisper.net.Runtime.Parakeet.Cuda12.Windows](https://www.nuget.org/packages/Whisper.net.Runtime.Parakeet.Cuda12.Windows) | 1.9.6 | Sandro Hanea | Whisper.net.Runtime.Parakeet.Cuda12.Windows enables Parakeet GPU processing wit… |
-| 2026-12-20 10:30:19 | [Yamachu.iFacialMocap.Client](https://www.nuget.org/packages/Yamachu.iFacialMocap.Client) | 0.1.0 | yamachu | iFacialMocap の UDP/TCP 受信とプロトコル解析を提供するクライアントライブラリ。.NET / Unity 双方から利用可能。 |
-| 2026-12-20 10:31:13 | [OSLC4Net.CodeGen](https://www.nuget.org/packages/OSLC4Net.CodeGen) | 0.7.10 | Andrii Berezovskyi and OSLC4N… | Package Description |
-| 2026-12-20 10:31:19 | [OSLC4Net.Domains.ArchitectureManagement](https://www.nuget.org/packages/OSLC4Net.Domains.ArchitectureManagement) | 0.7.10 | Andrii Berezovskyi and OSLC4N… | Package Description |
-| 2026-12-20 10:31:21 | [OSLC4Net.Domains.Automation](https://www.nuget.org/packages/OSLC4Net.Domains.Automation) | 0.7.10 | Andrii Berezovskyi and OSLC4N… | Package Description |
-| 2026-12-20 10:31:22 | [OSLC4Net.Domains.ChangeManagement](https://www.nuget.org/packages/OSLC4Net.Domains.ChangeManagement) | 0.7.10 | Andrii Berezovskyi and OSLC4N… | Package Description |
-| 2026-12-20 10:31:24 | [OSLC4Net.Domains.ConfigurationManagement](https://www.nuget.org/packages/OSLC4Net.Domains.ConfigurationManagement) | 0.7.10 | Andrii Berezovskyi and OSLC4N… | Package Description |
-| 2026-12-20 10:31:26 | [OSLC4Net.Domains.KerML](https://www.nuget.org/packages/OSLC4Net.Domains.KerML) | 0.7.10 | Andrii Berezovskyi and OSLC4N… | Package Description |
-| 2026-12-20 10:31:27 | [OSLC4Net.Domains.QualityManagement](https://www.nuget.org/packages/OSLC4Net.Domains.QualityManagement) | 0.7.10 | Andrii Berezovskyi and OSLC4N… | Package Description |
-| 2026-12-20 10:31:30 | [OSLC4Net.Domains.SPDX](https://www.nuget.org/packages/OSLC4Net.Domains.SPDX) | 0.7.10 | Andrii Berezovskyi and OSLC4N… | Package Description |
-| 2026-12-20 10:31:32 | [OSLC4Net.Domains.SysMLV2](https://www.nuget.org/packages/OSLC4Net.Domains.SysMLV2) | 0.7.10 | Andrii Berezovskyi and OSLC4N… | Package Description |
-| 2026-12-20 10:31:34 | [OSLC4Net.Domains.TrackedResourceSet](https://www.nuget.org/packages/OSLC4Net.Domains.TrackedResourceSet) | 0.7.10 | Andrii Berezovskyi and OSLC4N… | Package Description |
-| 2026-12-20 10:32:31 | [VL.TextInterpolation](https://www.nuget.org/packages/VL.TextInterpolation) | 0.1.0-alpha | ravazquez | Lerp text the way you lerp colors: from one text to another through meaning, so… |
-| 2026-12-20 10:43:29 | [AmiIptv.Core](https://www.nuget.org/packages/AmiIptv.Core) | 0.1.0 | David Amian | Shared core of the AmiIptv apps: saved playlists, EPG guide and matching, favou… |
-| 2026-12-20 10:47:29 | [Docent.Files](https://www.nuget.org/packages/Docent.Files) | 0.1.0 | iyulab | Lets docent read files: PDF, Word (DOCX, DOC), Hangul (HWPX, HWP), Markdown and… |
-| 2026-12-20 10:47:31 | [Docent.Embedding.Local](https://www.nuget.org/packages/Docent.Embedding.Local) | 0.1.0 | iyulab | Runs docent's embedding model inside your process, without a server or a networ… |
-| 2026-12-20 10:47:32 | [Docent](https://www.nuget.org/packages/Docent) | 0.1.0 | iyulab | Document knowledge layer for .NET: records with stable identity, declared attri… |
-| 2026-12-20 11:02:10 | [Fuaran.Core.Column.Arrow](https://www.nuget.org/packages/Fuaran.Core.Column.Arrow) | 0.49.1 | Andrew J. Willshire | Fuaran.Core.Column.Arrow — total, zero-copy Apache Arrow IPC stream and record-… |
-| 2026-12-20 11:14:26 | [Bytex.Adapters.Binance](https://www.nuget.org/packages/Bytex.Adapters.Binance) | 1.0.1 | BYTEX | Binance exchange adapter (spot and USD-margined futures) for the BYTEX trading… |
-| 2026-12-20 11:14:28 | [Bytex.Adapters.Bitget](https://www.nuget.org/packages/Bytex.Adapters.Bitget) | 1.0.1 | BYTEX | Bitget exchange adapter (spot, USDT-margined and USDC-margined perpetuals) for… |
-| 2026-12-20 11:14:30 | [Bytex.Adapters.Bybit](https://www.nuget.org/packages/Bytex.Adapters.Bybit) | 1.0.1 | BYTEX | Bybit exchange adapter (spot and linear perpetuals) for the BYTEX trading engin… |
-| 2026-12-20 11:14:32 | [Bytex.Adapters.Databento](https://www.nuget.org/packages/Bytex.Adapters.Databento) | 1.0.1 | BYTEX | Databento historical market data adapter for the BYTEX trading engine. |
-| 2026-12-20 11:14:37 | [Bytex.Adapters.Kraken](https://www.nuget.org/packages/Bytex.Adapters.Kraken) | 1.0.1 | BYTEX | Kraken exchange adapter (spot and futures) for the BYTEX trading engine. |
-| 2026-12-20 11:14:50 | [Bytex.Documents](https://www.nuget.org/packages/Bytex.Documents) | 1.0.1 | BYTEX | Strategy documents for the BYTEX trading engine: the file format that describes… |
+| 2026-12-20 11:23:26 | [GodotProfiler](https://www.nuget.org/packages/GodotProfiler) | 1.0.0 | Milan Steinbach | Measures what a Godot 4 project spends its frame on, per render pass and per dr… |
+| 2026-12-20 11:28:38 | [Arc56.Generated.CosmicMorpheus.cozmc](https://www.nuget.org/packages/Arc56.Generated.CosmicMorpheus.cozmc) | 1.0.1.2026122011 | CosmicMorpheus | Generated ARC-56 Algorand smart-contract clients for CosmicMorpheus/cozmc. |
+| 2026-12-20 11:38:59 | [KitStack.Audit.Sinks.File](https://www.nuget.org/packages/KitStack.Audit.Sinks.File) | 0.2.0 | ghaith100994 | Rolling JSON-Lines file sink for KitStack.Audit. Writes audit trails and activi… |
+| 2026-12-20 11:54:13 | [NoMercy.Rune](https://www.nuget.org/packages/NoMercy.Rune) | 0.1.1 | NoMercy Entertainment | A server-driven UI engine for .NET. Pages are described as data and the engine… |
+| 2026-12-20 11:54:30 | [DubUrl.MicroOrm](https://www.nuget.org/packages/DubUrl.MicroOrm) | 0.89.0 | Cédric L. Charlier | Package Description |
+| 2026-12-20 11:54:33 | [DubUrl.Querying](https://www.nuget.org/packages/DubUrl.Querying) | 0.89.0 | Cédric L. Charlier | Package Description |
+| 2026-12-20 11:59:19 | [Fuaran.RPC.Program](https://www.nuget.org/packages/Fuaran.RPC.Program) | 0.3.0 | Andrew J. Willshire | Fuaran.RPC.Program: deterministic Fuaran.RPC contract-to-Program effect-witness… |
+| 2026-12-20 12:03:27 | [Motils.MonoGame.Gltf.Core](https://www.nuget.org/packages/Motils.MonoGame.Gltf.Core) | 1.0.0 | Will Motil | Core glTF GLB file parsing and scene data library for Motils.MonoGame.Gltf. |
+| 2026-12-20 12:06:13 | [Motils.MonoGame.Gltf.Runtime](https://www.nuget.org/packages/Motils.MonoGame.Gltf.Runtime) | 1.0.0 | Will Motil | MonoGame model runtime for Motils.MonoGame.Gltf.Core: GLB loading into GPU reso… |
+| 2026-12-20 12:08:10 | [EyeKit.Shell](https://www.nuget.org/packages/EyeKit.Shell) | 1.0.0 | Peter van de Pas | EyeKit.Shell: the parts of a window DataEye and InfoEye share, for Avalonia: th… |
 
 ## Data source
 

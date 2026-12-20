@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2026-12-20T11:23:26.047Z,GodotProfiler,1.0.0,Milan Steinbach,"Measures what a Godot 4 project spends its frame on, per render pass and per draw call, and tells whether a change made it faster. Windows only."
+2026-12-20T11:28:38.1Z,Arc56.Generated.CosmicMorpheus.cozmc,1.0.1.2026122011,CosmicMorpheus,Generated ARC-56 Algorand smart-contract clients for CosmicMorpheus/cozmc.
+2026-12-20T11:38:59.603Z,KitStack.Audit.Sinks.File,0.2.0,ghaith100994,Rolling JSON-Lines file sink for KitStack.Audit. Writes audit trails and activity events to append-only .jsonl files with daily/monthly rolling.
+2026-12-20T11:54:13.507Z,NoMercy.Rune,0.1.1,NoMercy Entertainment,A server-driven UI engine for .NET. Pages are described as data and the engine renders them for any client.
+2026-12-20T11:54:30.443Z,DubUrl.MicroOrm,0.89.0,Cédric L. Charlier,Package Description
+2026-12-20T11:54:33.24Z,DubUrl.Querying,0.89.0,Cédric L. Charlier,Package Description
+2026-12-20T11:59:19.423Z,Fuaran.RPC.Program,0.3.0,Andrew J. Willshire,"Fuaran.RPC.Program: deterministic Fuaran.RPC contract-to-Program effect-witness and Fuaran.Core.Idl plan-vocabulary projector with typed dataflow holes, pre-execution worst-case Budget and Fuaran.Policy evaluation, single atomic Fuaran.Policy.ApprovalGrant co-signing, bounded parallel read fan-out,…"
+2026-12-20T12:03:27.01Z,Motils.MonoGame.Gltf.Core,1.0.0,Will Motil,Core glTF GLB file parsing and scene data library for Motils.MonoGame.Gltf.
+2026-12-20T12:06:13.843Z,Motils.MonoGame.Gltf.Runtime,1.0.0,Will Motil,"MonoGame model runtime for Motils.MonoGame.Gltf.Core: GLB loading into GPU resources, material setup, animation playback and model rendering."
+2026-12-20T12:08:10.597Z,EyeKit.Shell,1.0.0,Peter van de Pas,"EyeKit.Shell: the parts of a window DataEye and InfoEye share, for Avalonia: the looks (light, dark and well-known editor themes), splitters, slide-outs and sidebars that remember where they were dragged, dialogs, labelled rows, settings cards, toasts, a colour field, a floating bar and a splash sc…"
