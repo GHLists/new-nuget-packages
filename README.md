@@ -12,34 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 04:21 UTC
+## Latest list — 2026-12-20 05:18 UTC
 
-New packages created between 2026-12-20 03:21 UTC and 2026-12-20 04:21 UTC.
+New packages created between 2026-12-20 04:21 UTC and 2026-12-20 05:18 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-20T04-21-59-263511Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-20T05-18-57-130721Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-20 03:26:25 | [AppMare.Mauneo.Controls](https://www.nuget.org/packages/AppMare.Mauneo.Controls) | 1.1.0 | AppMare | Mauneo for your shared .NET MAUI code: page addresses (AddWebPage, AddWebSectio… |
-| 2026-12-20 03:26:28 | [AppMare.Mauneo](https://www.nuget.org/packages/AppMare.Mauneo) | 1.1.0 | AppMare | Run a .NET MAUI app in the browser as a website. Your XAML, C# and view models… |
-| 2026-12-20 03:26:31 | [AppMare.Mauneo.Toolkit](https://www.nuget.org/packages/AppMare.Mauneo.Toolkit) | 1.1.0 | AppMare | .NET MAUI Community Toolkit support for Mauneo (behaviors, Snackbar, Toast, Med… |
-| 2026-12-20 03:26:32 | [AppMare.Mauneo.SkiaSharp](https://www.nuget.org/packages/AppMare.Mauneo.SkiaSharp) | 1.1.0 | AppMare | SkiaSharp support for Mauneo: SKCanvasView and custom drawing rendered on the s… |
-| 2026-12-20 03:26:35 | [AppMare.Mauneo.FFImageLoading](https://www.nuget.org/packages/AppMare.Mauneo.FFImageLoading) | 1.1.0 | AppMare | Web support for FFImageLoading.Maui, not a new image library: your existing Cac… |
-| 2026-12-20 03:26:37 | [AppMare.Mauneo.Mopups](https://www.nuget.org/packages/AppMare.Mauneo.Mopups) | 1.1.0 | AppMare | Web support for Mopups, not a new popup library: your existing Mopups code (Pop… |
-| 2026-12-20 03:26:40 | [AppMare.Mauneo.Audio](https://www.nuget.org/packages/AppMare.Mauneo.Audio) | 1.1.0 | AppMare | Web support for Plugin.Maui.Audio, not a new audio library: your existing Plugi… |
-| 2026-12-20 03:26:42 | [AppMare.Mauneo.Maps](https://www.nuget.org/packages/AppMare.Mauneo.Maps) | 1.1.0 | AppMare | Microsoft.Maui.Controls.Maps support for Mauneo, rendered with Leaflet (OpenStr… |
-| 2026-12-20 03:26:45 | [AppMare.Mauneo.Templates](https://www.nuget.org/packages/AppMare.Mauneo.Templates) | 1.1.0 | AppMare | dotnet new mauneo: a .NET MAUI app that also runs as a website with Mauneo. Two… |
-| 2026-12-20 03:28:38 | [NetCalc](https://www.nuget.org/packages/NetCalc) | 0.1.0 | Sebastien Ros | A culture-invariant, NativeAOT-compatible mathematical and business-rule expres… |
-| 2026-12-20 03:30:42 | [TekiumDB.Tool.any](https://www.nuget.org/packages/TekiumDB.Tool.any) | 0.1.9 | Tekium | TekiumDB: the tkdb command-line tool to inspect, check, compact and repair .tkd… |
-| 2026-12-20 03:30:43 | [TekiumDB.Tool.linux-arm64](https://www.nuget.org/packages/TekiumDB.Tool.linux-arm64) | 0.1.9 | Tekium | TekiumDB: the tkdb command-line tool to inspect, check, compact and repair .tkd… |
-| 2026-12-20 03:30:44 | [TekiumDB.Tool.linux-musl-arm64](https://www.nuget.org/packages/TekiumDB.Tool.linux-musl-arm64) | 0.1.9 | Tekium | TekiumDB: the tkdb command-line tool to inspect, check, compact and repair .tkd… |
-| 2026-12-20 03:30:45 | [TekiumDB.Tool.linux-musl-x64](https://www.nuget.org/packages/TekiumDB.Tool.linux-musl-x64) | 0.1.9 | Tekium | TekiumDB: the tkdb command-line tool to inspect, check, compact and repair .tkd… |
-| 2026-12-20 03:30:46 | [TekiumDB.Tool.linux-x64](https://www.nuget.org/packages/TekiumDB.Tool.linux-x64) | 0.1.9 | Tekium | TekiumDB: the tkdb command-line tool to inspect, check, compact and repair .tkd… |
-| 2026-12-20 03:30:47 | [TekiumDB.Tool.osx-arm64](https://www.nuget.org/packages/TekiumDB.Tool.osx-arm64) | 0.1.9 | Tekium | TekiumDB: the tkdb command-line tool to inspect, check, compact and repair .tkd… |
-| 2026-12-20 03:30:48 | [TekiumDB.Tool.osx-x64](https://www.nuget.org/packages/TekiumDB.Tool.osx-x64) | 0.1.9 | Tekium | TekiumDB: the tkdb command-line tool to inspect, check, compact and repair .tkd… |
-| 2026-12-20 03:30:50 | [TekiumDB.Tool.win-arm64](https://www.nuget.org/packages/TekiumDB.Tool.win-arm64) | 0.1.9 | Tekium | TekiumDB: the tkdb command-line tool to inspect, check, compact and repair .tkd… |
-| 2026-12-20 03:30:51 | [TekiumDB.Tool.win-x64](https://www.nuget.org/packages/TekiumDB.Tool.win-x64) | 0.1.9 | Tekium | TekiumDB: the tkdb command-line tool to inspect, check, compact and repair .tkd… |
-| 2026-12-20 03:46:18 | [AvantiPoint.Aspire.Hosting.Cloudflare.Azure](https://www.nuget.org/packages/AvantiPoint.Aspire.Hosting.Cloudflare.Azure) | 17.0.30 | AvantiPoint | Connect Azure Container Apps to a Cloudflare-hosted Aspire Dashboard with prote… |
+| 2026-12-20 04:41:12 | [Mdturin.InvoiceLint.Pdf.PdfPig](https://www.nuget.org/packages/Mdturin.InvoiceLint.Pdf.PdfPig) | 0.2.0 | Md. Mujahedul Azad | ZUGFeRD / Factur-X PDF input for InvoiceLint: reads the embedded invoice XML wi… |
+| 2026-12-20 05:03:42 | [DemaConsulting.PdfKit.CJK](https://www.nuget.org/packages/DemaConsulting.PdfKit.CJK) | 0.1.0 | DEMA Consulting | Predefined CJK CMaps for DemaConsulting.PdfKit: the Adobe CMap resources of the… |
+| 2026-12-20 05:03:43 | [DemaConsulting.PdfKit.Core](https://www.nuget.org/packages/DemaConsulting.PdfKit.Core) | 0.1.0 | DEMA Consulting | PDF reading, writing, and signing library for .NET (reads, creates, edits, merg… |
+| 2026-12-20 05:03:45 | [DemaConsulting.PdfKit.Layout](https://www.nuget.org/packages/DemaConsulting.PdfKit.Layout) | 0.1.0 | DEMA Consulting | Layout analysis for DemaConsulting.PdfKit: groups extracted letters into words,… |
+| 2026-12-20 05:03:45 | [DemaConsulting.PdfKit.Signing](https://www.nuget.org/packages/DemaConsulting.PdfKit.Signing) | 0.1.0 | DEMA Consulting | Digital signatures for DemaConsulting.PdfKit: signs PDF documents by incrementa… |
+| 2026-12-20 05:03:46 | [DemaConsulting.PdfKit.Tool](https://www.nuget.org/packages/DemaConsulting.PdfKit.Tool) | 0.1.0 | DEMA Consulting | Command-line companion tool for the DemaConsulting.PdfKit PDF library: inspect,… |
 
 ## Data source
 
