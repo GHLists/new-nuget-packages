@@ -1,0 +1,21 @@
+created_at,package,version,authors,description
+2026-12-20T03:26:25.19Z,AppMare.Mauneo.Controls,1.1.0,AppMare,"Mauneo for your shared .NET MAUI code: page addresses (AddWebPage, AddWebSection), search-engine tags (Seo.Description, Seo.Title, Seo.Link, Seo.NotFound) and the website navbar in seven styles. Builds for every MAUI platform, where it does nothing. Part of Mauneo."
+2026-12-20T03:26:28.233Z,AppMare.Mauneo,1.1.0,AppMare,"Run a .NET MAUI app in the browser as a website. Your XAML, C# and view models run on your ASP.NET Core server and visitors get finished HTML, with no WebAssembly download. Free for local development; a live domain needs a license. See https://mauneo.appmare.com."
+2026-12-20T03:26:31.02Z,AppMare.Mauneo.Toolkit,1.1.0,AppMare,".NET MAUI Community Toolkit support for Mauneo (behaviors, Snackbar, Toast, MediaElement and more). Part of Mauneo."
+2026-12-20T03:26:32.927Z,AppMare.Mauneo.SkiaSharp,1.1.0,AppMare,SkiaSharp support for Mauneo: SKCanvasView and custom drawing rendered on the server. Part of Mauneo.
+2026-12-20T03:26:35.083Z,AppMare.Mauneo.FFImageLoading,1.1.0,AppMare,"Web support for FFImageLoading.Maui, not a new image library: your existing CachedImage code (placeholders, retries, events and transformations) runs in the browser when your .NET MAUI app runs as a website with Mauneo."
+2026-12-20T03:26:37.053Z,AppMare.Mauneo.Mopups,1.1.0,AppMare,"Web support for Mopups, not a new popup library: your existing Mopups code (PopupPage, MopupService and its animations) runs in the browser when your .NET MAUI app runs as a website with Mauneo."
+2026-12-20T03:26:40.14Z,AppMare.Mauneo.Audio,1.1.0,AppMare,"Web support for Plugin.Maui.Audio, not a new audio library: your existing Plugin.Maui.Audio code (AudioManager, IAudioPlayer, IAudioRecorder, IAudioStreamer) runs in the browser when your .NET MAUI app runs as a website with Mauneo. Players, microphone recording (WAV) and PCM streaming."
+2026-12-20T03:26:42.077Z,AppMare.Mauneo.Maps,1.1.0,AppMare,"Microsoft.Maui.Controls.Maps support for Mauneo, rendered with Leaflet (OpenStreetMap) or the Google Maps JavaScript API in the browser. Part of Mauneo."
+2026-12-20T03:26:45.813Z,AppMare.Mauneo.Templates,1.1.0,AppMare,"dotnet new mauneo: a .NET MAUI app that also runs as a website with Mauneo. Two projects by default, or one with --single-project."
+2026-12-20T03:28:38.91Z,NetCalc,0.1.0,Sebastien Ros,"A culture-invariant, NativeAOT-compatible mathematical and business-rule expression evaluator for .NET powered by source-generated Parlot parsers and MicroJit native code generation."
+2026-12-20T03:30:42.513Z,TekiumDB.Tool.any,0.1.9,Tekium,"TekiumDB: the tkdb command-line tool to inspect, check, compact and repair .tkdb files."
+2026-12-20T03:30:43.567Z,TekiumDB.Tool.linux-arm64,0.1.9,Tekium,"TekiumDB: the tkdb command-line tool to inspect, check, compact and repair .tkdb files."
+2026-12-20T03:30:44.68Z,TekiumDB.Tool.linux-musl-arm64,0.1.9,Tekium,"TekiumDB: the tkdb command-line tool to inspect, check, compact and repair .tkdb files."
+2026-12-20T03:30:45.717Z,TekiumDB.Tool.linux-musl-x64,0.1.9,Tekium,"TekiumDB: the tkdb command-line tool to inspect, check, compact and repair .tkdb files."
+2026-12-20T03:30:46.94Z,TekiumDB.Tool.linux-x64,0.1.9,Tekium,"TekiumDB: the tkdb command-line tool to inspect, check, compact and repair .tkdb files."
+2026-12-20T03:30:47.977Z,TekiumDB.Tool.osx-arm64,0.1.9,Tekium,"TekiumDB: the tkdb command-line tool to inspect, check, compact and repair .tkdb files."
+2026-12-20T03:30:48.96Z,TekiumDB.Tool.osx-x64,0.1.9,Tekium,"TekiumDB: the tkdb command-line tool to inspect, check, compact and repair .tkdb files."
+2026-12-20T03:30:50.1Z,TekiumDB.Tool.win-arm64,0.1.9,Tekium,"TekiumDB: the tkdb command-line tool to inspect, check, compact and repair .tkdb files."
+2026-12-20T03:30:51.16Z,TekiumDB.Tool.win-x64,0.1.9,Tekium,"TekiumDB: the tkdb command-line tool to inspect, check, compact and repair .tkdb files."
+2026-12-20T03:46:18.817Z,AvantiPoint.Aspire.Hosting.Cloudflare.Azure,17.0.30,AvantiPoint,Connect Azure Container Apps to a Cloudflare-hosted Aspire Dashboard with protected OpenTelemetry export and live HTTPS health checks.
