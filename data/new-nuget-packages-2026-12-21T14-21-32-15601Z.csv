@@ -1,0 +1,30 @@
+created_at,package,version,authors,description
+2026-12-21T13:26:44.113Z,Active.Abp.TestBase,1.0.0,Abp.TestBase,Abp.TestBase
+2026-12-21T13:27:31.037Z,DubUrl.Provider.Quixote,0.79.0,Cédric L. Charlier,Quixote SQL dialect and embedded ADBC URL mapping for DubUrl.
+2026-12-21T13:27:32.417Z,DubUrl.Provider.Quixote.Adbc,0.79.0,Cédric L. Charlier,Quixote ADBC provider factory with installed native-driver discovery.
+2026-12-21T13:29:41.863Z,ResulTus.Contracts.SourceGenerators,0.1.0,ResulTus Contributors,ResulTus - High-performance Result Pattern library for .NET
+2026-12-21T13:31:20.297Z,DataFiller,1.0.0,Ivan Yakimov,This package simplifies filling of database with data for tests.
+2026-12-21T13:33:06.063Z,Umbraco.Community.Merchello.Search,4.12.0,Lee Messenger,"Native Umbraco Search (Umbraco.Cms.Search.Core) provider for Merchello ecommerce on Umbraco v17+. Indexes products in store currency with multi-store isolation, localization, merchandising sorts, incremental notification updates, and Umbraco Settings > Search dashboard rebuild support across Examin…"
+2026-12-21T13:34:30.98Z,ResulTus.Contracts,0.1.0,ResulTus Contributors,ResulTus - High-performance Result Pattern library for .NET
+2026-12-21T13:35:39.503Z,Active.Abp.Zero.Common,1.0.0,Abp.Zero.Common,Abp.Zero.Common
+2026-12-21T13:37:43.613Z,BbQ.ChatWidgets.Reporting.Live,1.4.0,Jean Marc Mbouma,Dispatch scoped reporting queries to application-owned dataset handlers.
+2026-12-21T13:38:29.58Z,ResulTus.Contracts.Mediator,0.1.0,ResulTus Contributors,ResulTus - High-performance Result Pattern library for .NET
+2026-12-21T13:38:40.23Z,Active.Abp.ZeroCore,1.0.0,Abp.ZeroCore,Abp.ZeroCore
+2026-12-21T13:42:30.693Z,Active.Abp.EntityFramework.Common,1.0.0,Abp.EntityFramework.Common,Abp.EntityFramework.Common
+2026-12-21T13:44:48.89Z,VariableInteractionNetworks,0.0.1-alpha,Jan Zenisek,Package Description
+2026-12-21T13:46:18.217Z,Beskar.Leases.PostgreSql,11.0.0,Marvin Drude,"PostgreSQL cluster adapter for Beskar.Leases featuring single-roundtrip atomic CTE durable/UNLOGGED tables, session-bound advisory locks, and zero-polling LISTEN/NOTIFY release wakeups."
+2026-12-21T13:46:18.887Z,Beskar.Leases,11.0.0,Marvin Drude,"Zero-allocation, NativeAOT-ready distributed locking, monotonic fencing tokens, writer-fair reader-writer leases with upgrade/downgrade, counting semaphores, async-flow re-entrancy, deadlock-free multi-locks, cluster barriers, leader election, and bundled Roslyn source generator."
+2026-12-21T13:46:19.593Z,Beskar.Leases.Audit,11.0.0,Marvin Drude,"Automatic Beskar.Audit integration adapter for Beskar.Leases recording lease revocations, leader transitions, lock upgrades/downgrades, losses, and lifecycle events into tamper-evident SHA-256 hash-chained audit trails."
+2026-12-21T13:46:20.32Z,Beskar.Leases.SqlServer,11.0.0,Marvin Drude,SQL Server cluster adapter for Beskar.Leases featuring single-roundtrip atomic T-SQL batches serialized via transaction-scoped sp_getapplock and native session-scoped application locks.
+2026-12-21T13:46:20.98Z,Beskar.Leases.Raft,11.0.0,Marvin Drude,Linearizable Raft consensus state machine and replicated lease store adapter for Beskar.Leases built on Beskar.Networking.Raft.
+2026-12-21T13:46:21.64Z,Beskar.Leases.Sqlite,11.0.0,Marvin Drude,"Single-binary WAL-mode SQLite (WITHOUT ROWID, BEGIN IMMEDIATE) distributed lease store adapter for Beskar.Leases with crash-persistent monotonic fencing tokens."
+2026-12-21T13:46:22.357Z,Beskar.Leases.Mqtt,11.0.0,Marvin Drude,"Beskar.Mqtt v5.0 distributed lease coordinator, remote lease store, and zero-polling cross-node release wakeup notification bus for Beskar.Leases."
+2026-12-21T13:46:23.087Z,Beskar.Leases.Contracts,11.0.0,Marvin Drude,"Zero-reflection contracts, allocation-free resource identifiers, monotonic fencing tokens, enums, attributes, models, and interfaces for Beskar.Leases."
+2026-12-21T13:47:24.447Z,SkiaGameRendering.Sdl3.OGL,0.28.0,SkiaGameRendering.Sdl3.OGL,"GPU SkiaSharp rendering into OpenGL textures or the back buffer for SDL3 apps (SDL_GL_CreateContext, OpenGL 3.3+), with no CPU readback."
+2026-12-21T13:47:25.537Z,SkiaGameRendering.Sdl3.Renderer,0.28.0,SkiaGameRendering.Sdl3.Renderer,"GPU SkiaSharp rendering into SDL_Texture targets for SDL3 apps that draw with SDL_Renderer (direct3d11 and opengl renderers), with no CPU readback."
+2026-12-21T13:59:26.967Z,Polite,0.0.1,Polite,Package Description
+2026-12-21T13:59:39.84Z,Polite.Wpf,0.0.1,Polite.Wpf,"wpf popup , dialog , converter"
+2026-12-21T14:04:16.68Z,Twinpage,1.2.1,Vort Software LLC,"Word, PowerPoint and Excel to PDF for .NET: PDF/A, PDF/UA, PDF/X, Factur-X / ZUGFeRD, PAdES signatures, PNG / JPEG / TIFF / BMP / GIF, EMF, SVG. Managed code, no Office needed. Trial mode without a license key (trial mark)."
+2026-12-21T14:05:32.117Z,Ukad.Freestore.AzureBlob,1.0.0,UKAD,Adds Azure Blob Storage as a photo provider to Freestore for Umbraco (Ukad.Freestore): product editors can browse a blob container and upload product photos to it. Install it next to Ukad.Freestore; sites that keep photos in the media library don't need it.
+2026-12-21T14:05:53.57Z,Ukad.Freestore,1.0.0,UKAD,"Freestore - free eCommerce plugin for Umbraco. Run your shop from Umbraco 17 on top of the Freestore API. Adds a Freestore section (orders, carts, discounts, store options), product and category pickers, a product editing tab, product URL routing and a typed API client for your storefront."
+2026-12-21T14:06:59.387Z,Gyscence.Tools.Charting,1.0.0,Gyscence,"Line and scatter charts for Avalonia 12 apps, on desktop and mobile: several series overlaid, each Y axis with its own unit, number or date and time X axes, a legend that shows and hides series, and a tooltip on hover or tap. No dependencies besides Avalonia."

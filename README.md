@@ -12,42 +12,43 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 13:22 UTC
+## Latest list — 2026-12-21 14:21 UTC
 
-New packages created between 2026-12-21 12:22 UTC and 2026-12-21 13:22 UTC.
+New packages created between 2026-12-21 13:22 UTC and 2026-12-21 14:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-21T13-22-04-47741Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-21T14-21-32-15601Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-21 12:24:35 | [Wrench.Api](https://www.nuget.org/packages/Wrench.Api) | 0.1.1 | LambdaSix | Core .NET mod API and MSBuild packaging targets for Project Zomboid with Wrench. |
-| 2026-12-21 12:25:32 | [Active.Abp.AspNetCore](https://www.nuget.org/packages/Active.Abp.AspNetCore) | 1.0.0 | Abp.AspNetCore | Abp.AspNetCore |
-| 2026-12-21 12:25:52 | [easy2cut.Nesting](https://www.nuget.org/packages/easy2cut.Nesting) | 0.1.1 | schreinerservice24 | Nesting for CNC routing on panels: rectangular nesting without through cuts and… |
-| 2026-12-21 12:25:53 | [easy2cut.Core](https://www.nuget.org/packages/easy2cut.Core) | 0.1.1 | schreinerservice24 | Cutting optimization for rectangular parts on panels (2D cutting stock with gui… |
-| 2026-12-21 12:27:18 | [CleanArchPro.Core](https://www.nuget.org/packages/CleanArchPro.Core) | 0.1.0 | imabdul-dev | CleanArch Pro framework — an opinionated, contract-first foundation for buildin… |
-| 2026-12-21 12:27:18 | [CleanArchPro.Generators](https://www.nuget.org/packages/CleanArchPro.Generators) | 0.1.0 | imabdul-dev | CleanArch Pro framework — an opinionated, contract-first foundation for buildin… |
-| 2026-12-21 12:27:19 | [CleanArchPro.Modules.PlatformUI.Presentation](https://www.nuget.org/packages/CleanArchPro.Modules.PlatformUI.Presentation) | 0.1.0 | imabdul-dev | MudBlazor-native platform design system: tokens, theme, shell, nav, icons. Sing… |
-| 2026-12-21 12:27:20 | [CleanArchPro.SharedKernel](https://www.nuget.org/packages/CleanArchPro.SharedKernel) | 0.1.0 | imabdul-dev | CleanArch Pro framework — an opinionated, contract-first foundation for buildin… |
-| 2026-12-21 12:29:18 | [Arcmantle.ProjectDashboard](https://www.nuget.org/packages/Arcmantle.ProjectDashboard) | 0.1.4 | arcmantle | Standalone PWA dashboard to organize local folders, workspace files, and SSH ta… |
-| 2026-12-21 12:33:09 | [FeatherUI-CodeHub](https://www.nuget.org/packages/FeatherUI-CodeHub) | 0.1.0 | Xlord-Heliukum | FeatherUI：圆角 + 柔和阴影的现代化 Avalonia 控件库。Button / IconButton / ToggleSwitch / Card… |
-| 2026-12-21 12:36:58 | [Wrench.Game.Java](https://www.nuget.org/packages/Wrench.Game.Java) | 42.23.0 | LambdaSix | Typed .NET wrappers for Java classes exposed to Lua in Project Zomboid. |
-| 2026-12-21 12:41:52 | [Active.Abp.AspNetCore.SignalR](https://www.nuget.org/packages/Active.Abp.AspNetCore.SignalR) | 1.0.0 | Abp.AspNetCore.SignalR | Abp.AspNetCore.SignalR |
-| 2026-12-21 12:43:46 | [Wrench.Game.Lua](https://www.nuget.org/packages/Wrench.Game.Lua) | 42.23.0 | LambdaSix | Typed .NET wrappers for Project Zomboid Lua classes, globals and UI controls. |
-| 2026-12-21 12:45:57 | [Beep.DAL.I](https://www.nuget.org/packages/Beep.DAL.I) | 1.1.4 | Beep | Package Description |
-| 2026-12-21 12:53:20 | [Arcmantle.ThemeStudio.Sqlite](https://www.nuget.org/packages/Arcmantle.ThemeStudio.Sqlite) | 0.2.0 | Arcmantle | SQLite storage provider (SqliteThemeStore and SqliteThemeSchema) for Arcmantle.… |
-| 2026-12-21 12:53:23 | [libxgboost-3.5.0-linux-x64](https://www.nuget.org/packages/libxgboost-3.5.0-linux-x64) | 1.0.4 | mdabros | XGBoost native library for Linux x64. This package contains the libxgboost.so n… |
-| 2026-12-21 12:53:35 | [libxgboost-3.5.0-osx-arm64](https://www.nuget.org/packages/libxgboost-3.5.0-osx-arm64) | 1.0.4 | mdabros | XGBoost native library for macOS ARM64. This package contains the libxgboost.dy… |
-| 2026-12-21 12:53:39 | [SpanBlame](https://www.nuget.org/packages/SpanBlame) | 0.1.0 | Jeffeek | In-process cost-attribution ledger for .NET. Charges CPU, allocation, and laten… |
-| 2026-12-21 12:53:46 | [libxgboost-3.5.0-osx-x64](https://www.nuget.org/packages/libxgboost-3.5.0-osx-x64) | 1.0.4 | mdabros | XGBoost native library for macOS x64. This package contains the libxgboost.dyli… |
-| 2026-12-21 12:54:57 | [libxgboost-3.5.0-win-x64](https://www.nuget.org/packages/libxgboost-3.5.0-win-x64) | 1.0.4 | mdabros | XGBoost native library for Windows x64. This package contains the xgboost.dll n… |
-| 2026-12-21 12:55:56 | [Active.Abp.AutoMapper](https://www.nuget.org/packages/Active.Abp.AutoMapper) | 1.0.0 | Abp.AutoMapper | Abp.AutoMapper |
-| 2026-12-21 12:59:22 | [Active.Abp.Castle.Log4Net](https://www.nuget.org/packages/Active.Abp.Castle.Log4Net) | 1.0.0 | Abp.Castle.Log4Net | Abp.Castle.Log4Net |
-| 2026-12-21 13:03:38 | [BBTRulesEngine.Connectors.WebApi](https://www.nuget.org/packages/BBTRulesEngine.Connectors.WebApi) | 6.3.0 | BBT | Il sistema WebApi dei connettori di BBT Rules Engine: connessioni a Web API RES… |
-| 2026-12-21 13:05:13 | [Wrench.Templates](https://www.nuget.org/packages/Wrench.Templates) | 1.0.0 | LambdaSix | C# mod project for Project Zomboid Build 42.23 with Wrench. |
-| 2026-12-21 13:05:35 | [yard-sdk](https://www.nuget.org/packages/yard-sdk) | 0.3.0 | YARD | YARD SDK for .NET. Contact team@yard.global. |
-| 2026-12-21 13:09:39 | [VL.Stride.VideoProjector](https://www.nuget.org/packages/VL.Stride.VideoProjector) | 0.1.0-alpha | Matthias Husinsky, Claude Opu… | Simulates video projectors in VL.Stride: a light that projects an image into an… |
-| 2026-12-21 13:17:03 | [Active.Abp.MailKit](https://www.nuget.org/packages/Active.Abp.MailKit) | 1.0.0 | Abp.MailKit | Abp.MailKit |
-| 2026-12-21 13:17:15 | [DemaConsulting.PrintMark](https://www.nuget.org/packages/DemaConsulting.PrintMark) | 0.1.0 | DEMA Consulting | PrintMark compiles Markdown files into print-ready, tagged PDF documents in pur… |
+| 2026-12-21 13:26:44 | [Active.Abp.TestBase](https://www.nuget.org/packages/Active.Abp.TestBase) | 1.0.0 | Abp.TestBase | Abp.TestBase |
+| 2026-12-21 13:27:31 | [DubUrl.Provider.Quixote](https://www.nuget.org/packages/DubUrl.Provider.Quixote) | 0.79.0 | Cédric L. Charlier | Quixote SQL dialect and embedded ADBC URL mapping for DubUrl. |
+| 2026-12-21 13:27:32 | [DubUrl.Provider.Quixote.Adbc](https://www.nuget.org/packages/DubUrl.Provider.Quixote.Adbc) | 0.79.0 | Cédric L. Charlier | Quixote ADBC provider factory with installed native-driver discovery. |
+| 2026-12-21 13:29:41 | [ResulTus.Contracts.SourceGenerators](https://www.nuget.org/packages/ResulTus.Contracts.SourceGenerators) | 0.1.0 | ResulTus Contributors | ResulTus - High-performance Result Pattern library for .NET |
+| 2026-12-21 13:31:20 | [DataFiller](https://www.nuget.org/packages/DataFiller) | 1.0.0 | Ivan Yakimov | This package simplifies filling of database with data for tests. |
+| 2026-12-21 13:33:06 | [Umbraco.Community.Merchello.Search](https://www.nuget.org/packages/Umbraco.Community.Merchello.Search) | 4.12.0 | Lee Messenger | Native Umbraco Search (Umbraco.Cms.Search.Core) provider for Merchello ecommerc… |
+| 2026-12-21 13:34:30 | [ResulTus.Contracts](https://www.nuget.org/packages/ResulTus.Contracts) | 0.1.0 | ResulTus Contributors | ResulTus - High-performance Result Pattern library for .NET |
+| 2026-12-21 13:35:39 | [Active.Abp.Zero.Common](https://www.nuget.org/packages/Active.Abp.Zero.Common) | 1.0.0 | Abp.Zero.Common | Abp.Zero.Common |
+| 2026-12-21 13:37:43 | [BbQ.ChatWidgets.Reporting.Live](https://www.nuget.org/packages/BbQ.ChatWidgets.Reporting.Live) | 1.4.0 | Jean Marc Mbouma | Dispatch scoped reporting queries to application-owned dataset handlers. |
+| 2026-12-21 13:38:29 | [ResulTus.Contracts.Mediator](https://www.nuget.org/packages/ResulTus.Contracts.Mediator) | 0.1.0 | ResulTus Contributors | ResulTus - High-performance Result Pattern library for .NET |
+| 2026-12-21 13:38:40 | [Active.Abp.ZeroCore](https://www.nuget.org/packages/Active.Abp.ZeroCore) | 1.0.0 | Abp.ZeroCore | Abp.ZeroCore |
+| 2026-12-21 13:42:30 | [Active.Abp.EntityFramework.Common](https://www.nuget.org/packages/Active.Abp.EntityFramework.Common) | 1.0.0 | Abp.EntityFramework.Common | Abp.EntityFramework.Common |
+| 2026-12-21 13:44:48 | [VariableInteractionNetworks](https://www.nuget.org/packages/VariableInteractionNetworks) | 0.0.1-alpha | Jan Zenisek | Package Description |
+| 2026-12-21 13:46:18 | [Beskar.Leases.PostgreSql](https://www.nuget.org/packages/Beskar.Leases.PostgreSql) | 11.0.0 | Marvin Drude | PostgreSQL cluster adapter for Beskar.Leases featuring single-roundtrip atomic… |
+| 2026-12-21 13:46:18 | [Beskar.Leases](https://www.nuget.org/packages/Beskar.Leases) | 11.0.0 | Marvin Drude | Zero-allocation, NativeAOT-ready distributed locking, monotonic fencing tokens,… |
+| 2026-12-21 13:46:19 | [Beskar.Leases.Audit](https://www.nuget.org/packages/Beskar.Leases.Audit) | 11.0.0 | Marvin Drude | Automatic Beskar.Audit integration adapter for Beskar.Leases recording lease re… |
+| 2026-12-21 13:46:20 | [Beskar.Leases.SqlServer](https://www.nuget.org/packages/Beskar.Leases.SqlServer) | 11.0.0 | Marvin Drude | SQL Server cluster adapter for Beskar.Leases featuring single-roundtrip atomic… |
+| 2026-12-21 13:46:20 | [Beskar.Leases.Raft](https://www.nuget.org/packages/Beskar.Leases.Raft) | 11.0.0 | Marvin Drude | Linearizable Raft consensus state machine and replicated lease store adapter fo… |
+| 2026-12-21 13:46:21 | [Beskar.Leases.Sqlite](https://www.nuget.org/packages/Beskar.Leases.Sqlite) | 11.0.0 | Marvin Drude | Single-binary WAL-mode SQLite (WITHOUT ROWID, BEGIN IMMEDIATE) distributed leas… |
+| 2026-12-21 13:46:22 | [Beskar.Leases.Mqtt](https://www.nuget.org/packages/Beskar.Leases.Mqtt) | 11.0.0 | Marvin Drude | Beskar.Mqtt v5.0 distributed lease coordinator, remote lease store, and zero-po… |
+| 2026-12-21 13:46:23 | [Beskar.Leases.Contracts](https://www.nuget.org/packages/Beskar.Leases.Contracts) | 11.0.0 | Marvin Drude | Zero-reflection contracts, allocation-free resource identifiers, monotonic fenc… |
+| 2026-12-21 13:47:24 | [SkiaGameRendering.Sdl3.OGL](https://www.nuget.org/packages/SkiaGameRendering.Sdl3.OGL) | 0.28.0 | SkiaGameRendering.Sdl3.OGL | GPU SkiaSharp rendering into OpenGL textures or the back buffer for SDL3 apps (… |
+| 2026-12-21 13:47:25 | [SkiaGameRendering.Sdl3.Renderer](https://www.nuget.org/packages/SkiaGameRendering.Sdl3.Renderer) | 0.28.0 | SkiaGameRendering.Sdl3.Render… | GPU SkiaSharp rendering into SDL_Texture targets for SDL3 apps that draw with S… |
+| 2026-12-21 13:59:26 | [Polite](https://www.nuget.org/packages/Polite) | 0.0.1 | Polite | Package Description |
+| 2026-12-21 13:59:39 | [Polite.Wpf](https://www.nuget.org/packages/Polite.Wpf) | 0.0.1 | Polite.Wpf | wpf popup , dialog , converter |
+| 2026-12-21 14:04:16 | [Twinpage](https://www.nuget.org/packages/Twinpage) | 1.2.1 | Vort Software LLC | Word, PowerPoint and Excel to PDF for .NET: PDF/A, PDF/UA, PDF/X, Factur-X / ZU… |
+| 2026-12-21 14:05:32 | [Ukad.Freestore.AzureBlob](https://www.nuget.org/packages/Ukad.Freestore.AzureBlob) | 1.0.0 | UKAD | Adds Azure Blob Storage as a photo provider to Freestore for Umbraco (Ukad.Free… |
+| 2026-12-21 14:05:53 | [Ukad.Freestore](https://www.nuget.org/packages/Ukad.Freestore) | 1.0.0 | UKAD | Freestore - free eCommerce plugin for Umbraco. Run your shop from Umbraco 17 on… |
+| 2026-12-21 14:06:59 | [Gyscence.Tools.Charting](https://www.nuget.org/packages/Gyscence.Tools.Charting) | 1.0.0 | Gyscence | Line and scatter charts for Avalonia 12 apps, on desktop and mobile: several se… |
 
 ## Data source
 
