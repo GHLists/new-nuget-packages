@@ -1,0 +1,15 @@
+created_at,package,version,authors,description
+2026-12-21T02:19:03.633Z,M.Simple.Excel,1.0.0.1,Mr.Sunny,Streaming XLSX import and export using only .NET libraries.
+2026-12-21T02:21:09.89Z,ElBruno.MAF.Swarm,0.1.0,Bruno Capuano,In-process collaboration for Microsoft Agent Framework agents using a shared Blackboard.
+2026-12-21T02:21:11.997Z,ElBruno.MAF.Swarm.Dashboard,0.1.0,Bruno Capuano,Reusable Blazor components that visualize ElBruno.MAF.Swarm executions in real time.
+2026-12-21T02:27:40.067Z,Keel,1.0.0,CleanArchitectureTemplate,"Reusable Clean Architecture building blocks: base entity and enumeration, repository contracts, pagination, application exception, unified response envelope, and common utilities. No dependency on ASP.NET Core or any specific database provider."
+2026-12-21T02:36:56.177Z,Kaybyshev.TextTools,1.0.0,Кайбышев,Package Description
+2026-12-21T02:37:55.977Z,CDCD.Charging.Mqtt,1.3.16,CDCD.Charging.Mqtt,Package Description
+2026-12-21T02:53:08.383Z,Pons.Omdb,1.4.0,novama,Read-only OMDb client for title search and IMDb identity lookup.
+2026-12-21T02:54:12.467Z,Unnamed.Security.SignedRequests,0.1.0,Unnamed Software LLC,Package Description
+2026-12-21T02:54:13.5Z,Unnamed.Security.SignedRequests.Client,0.1.0,Unnamed Software LLC,Package Description
+2026-12-21T02:54:14.82Z,Unnamed.Security.SignedRequests.Server,0.1.0,Unnamed Software LLC,Package Description
+2026-12-21T03:00:35.283Z,Csfmt.Tool,0.1.2,csfmt contributors,"Native pure-Rust C# formatter, linter, metadata reader, and LSP server (drop-in replacement for dotnet format)."
+2026-12-21T03:11:04.213Z,Kanject.Core.Api.OpenApi,1.0.0,Akinsanya Omogbolahan,"Kanject Core API OpenAPI conventions, proxy-safe server configuration, envelope transformers, and stateless docs authentication."
+2026-12-21T03:12:29.687Z,WASU.Plugin.Camera,26.1221.11,WASU.Plugin.Camera,Package Description
+2026-12-21T03:17:59.12Z,Zpc.SOA.Models,1.0.0,Zpc.SOA.Models,Package Description
