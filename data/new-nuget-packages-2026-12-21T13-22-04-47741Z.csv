@@ -1,0 +1,29 @@
+created_at,package,version,authors,description
+2026-12-21T12:24:35.67Z,Wrench.Api,0.1.1,LambdaSix,Core .NET mod API and MSBuild packaging targets for Project Zomboid with Wrench.
+2026-12-21T12:25:32.873Z,Active.Abp.AspNetCore,1.0.0,Abp.AspNetCore,Abp.AspNetCore
+2026-12-21T12:25:52.913Z,easy2cut.Nesting,0.1.1,schreinerservice24,"Nesting for CNC routing on panels: rectangular nesting without through cuts and true-shape nesting of free contours (arcs, cutouts, parts inside cutouts), with tool gap, edge margin, rotation steps, grain direction and rectangular remnants. Includes a DXF contour reader. No dependencies besides eas…"
+2026-12-21T12:25:53.583Z,easy2cut.Core,0.1.1,schreinerservice24,"Cutting optimization for rectangular parts on panels (2D cutting stock with guillotine cuts): strip cutting with 2 or 3 stages or free guillotine layouts, kerf, trim, grain direction, defects, remnants and cut sequence. No dependencies."
+2026-12-21T12:27:18.373Z,CleanArchPro.Core,0.1.0,imabdul-dev,"CleanArch Pro framework — an opinionated, contract-first foundation for building enterprise-grade .NET applications."
+2026-12-21T12:27:18.953Z,CleanArchPro.Generators,0.1.0,imabdul-dev,"CleanArch Pro framework — an opinionated, contract-first foundation for building enterprise-grade .NET applications."
+2026-12-21T12:27:19.553Z,CleanArchPro.Modules.PlatformUI.Presentation,0.1.0,imabdul-dev,"MudBlazor-native platform design system: tokens, theme, shell, nav, icons. Single token source generates both MudTheme palettes and CSS variables."
+2026-12-21T12:27:20.15Z,CleanArchPro.SharedKernel,0.1.0,imabdul-dev,"CleanArch Pro framework — an opinionated, contract-first foundation for building enterprise-grade .NET applications."
+2026-12-21T12:29:18.97Z,Arcmantle.ProjectDashboard,0.1.4,arcmantle,"Standalone PWA dashboard to organize local folders, workspace files, and SSH targets and open them in your editor."
+2026-12-21T12:33:09.423Z,FeatherUI-CodeHub,0.1.0,Xlord-Heliukum,FeatherUI：圆角 + 柔和阴影的现代化 Avalonia 控件库。Button / IconButton / ToggleSwitch / Card / NavItem / Toast，模板全部自绘，是 InfinityUI 直角体系的圆角替代方案。
+2026-12-21T12:36:58.26Z,Wrench.Game.Java,42.23.0,LambdaSix,Typed .NET wrappers for Java classes exposed to Lua in Project Zomboid.
+2026-12-21T12:41:52.15Z,Active.Abp.AspNetCore.SignalR,1.0.0,Abp.AspNetCore.SignalR,Abp.AspNetCore.SignalR
+2026-12-21T12:43:46.33Z,Wrench.Game.Lua,42.23.0,LambdaSix,"Typed .NET wrappers for Project Zomboid Lua classes, globals and UI controls."
+2026-12-21T12:45:57.663Z,Beep.DAL.I,1.1.4,Beep,Package Description
+2026-12-21T12:53:20.917Z,Arcmantle.ThemeStudio.Sqlite,0.2.0,Arcmantle,SQLite storage provider (SqliteThemeStore and SqliteThemeSchema) for Arcmantle.ThemeStudio.
+2026-12-21T12:53:23.933Z,libxgboost-3.5.0-linux-x64,1.0.4,mdabros,XGBoost native library for Linux x64. This package contains the libxgboost.so native library built for Linux x64 platforms.
+2026-12-21T12:53:35.597Z,libxgboost-3.5.0-osx-arm64,1.0.4,mdabros,XGBoost native library for macOS ARM64. This package contains the libxgboost.dylib native library built for macOS ARM64 (Apple Silicon) platforms.
+2026-12-21T12:53:39.05Z,SpanBlame,0.1.0,Jeffeek,"In-process cost-attribution ledger for .NET. Charges CPU, allocation, and latency to Activity spans across async thread hops, queryable at runtime and diffable between runs."
+2026-12-21T12:53:46.52Z,libxgboost-3.5.0-osx-x64,1.0.4,mdabros,XGBoost native library for macOS x64. This package contains the libxgboost.dylib native library built for macOS x64 platforms.
+2026-12-21T12:54:57.913Z,libxgboost-3.5.0-win-x64,1.0.4,mdabros,XGBoost native library for Windows x64. This package contains the xgboost.dll native library built for Windows x64 platforms.
+2026-12-21T12:55:56.23Z,Active.Abp.AutoMapper,1.0.0,Abp.AutoMapper,Abp.AutoMapper
+2026-12-21T12:59:22.897Z,Active.Abp.Castle.Log4Net,1.0.0,Abp.Castle.Log4Net,Abp.Castle.Log4Net
+2026-12-21T13:03:38.227Z,BBTRulesEngine.Connectors.WebApi,6.3.0,BBT,Il sistema WebApi dei connettori di BBT Rules Engine: connessioni a Web API REST/JSON per il nodo connettore (lettura) e la Chiamata Web API.
+2026-12-21T13:05:13.263Z,Wrench.Templates,1.0.0,LambdaSix,C# mod project for Project Zomboid Build 42.23 with Wrench.
+2026-12-21T13:05:35.207Z,yard-sdk,0.3.0,YARD,YARD SDK for .NET. Contact team@yard.global.
+2026-12-21T13:09:39.55Z,VL.Stride.VideoProjector,0.1.0-alpha,"Matthias Husinsky, Claude Opus 5.5","Simulates video projectors in VL.Stride: a light that projects an image into an off-center perspective frustum, with no light outside the image, shadows, and a projection calculator for projector datasheets. For vvvv gamma 7.4 and 8.0."
+2026-12-21T13:17:03.39Z,Active.Abp.MailKit,1.0.0,Abp.MailKit,Abp.MailKit
+2026-12-21T13:17:15.99Z,DemaConsulting.PrintMark,0.1.0,DEMA Consulting,"PrintMark compiles Markdown files into print-ready, tagged PDF documents in pure C#"

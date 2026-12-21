@@ -12,51 +12,42 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 12:22 UTC
+## Latest list — 2026-12-21 13:22 UTC
 
-New packages created between 2026-12-21 11:23 UTC and 2026-12-21 12:22 UTC.
+New packages created between 2026-12-21 12:22 UTC and 2026-12-21 13:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-21T12-22-11-50072Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-21T13-22-04-47741Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-21 11:32:25 | [Varshith.MathLibrary](https://www.nuget.org/packages/Varshith.MathLibrary) | 1.0.0 | Varshith Reddy | A simple C# mathematical library for addition, subtraction, multiplication and… |
-| 2026-12-21 11:34:51 | [TedToolkit.Annotations.Lifetime](https://www.nuget.org/packages/TedToolkit.Annotations.Lifetime) | 2026.12.21 | TedToolkit | Rust-inspired affine ownership, borrowing, and release lifetime annotations for… |
-| 2026-12-21 11:37:19 | [McpIt.Tool](https://www.nuget.org/packages/McpIt.Tool) | 2.2.0 | Tornike Matiashvili | Diagnose McpIt project setup, source generator registration and live MCP tool d… |
-| 2026-12-21 11:48:43 | [Beskar.Secrets](https://www.nuget.org/packages/Beskar.Secrets) | 11.0.0 | Marvin Drude | Zero-allocation, NativeAOT-ready secret management, HKDF-hardened AEAD envelope… |
-| 2026-12-21 11:48:44 | [Beskar.Secrets.Synced](https://www.nuget.org/packages/Beskar.Secrets.Synced) | 11.0.0 | Marvin Drude | Stateless database-synced cluster vault and key ring for Beskar.Secrets with AE… |
-| 2026-12-21 11:48:44 | [Beskar.Secrets.Audit](https://www.nuget.org/packages/Beskar.Secrets.Audit) | 11.0.0 | Marvin Drude | Automatic Beskar.Audit integration adapter for Beskar.Secrets recording secret… |
-| 2026-12-21 11:48:45 | [Beskar.Secrets.Contracts](https://www.nuget.org/packages/Beskar.Secrets.Contracts) | 11.0.0 | Marvin Drude | Zero-reflection contracts, memory-safe secret leases, enums, attributes, models… |
-| 2026-12-21 11:48:46 | [Beskar.Secrets.AspNetCore](https://www.nuget.org/packages/Beskar.Secrets.AspNetCore) | 11.0.0 | Marvin Drude | ASP.NET Core dependency injection, hosted lifecycle, health checks, and live-re… |
-| 2026-12-21 11:48:47 | [Beskar.Secrets.Mqtt](https://www.nuget.org/packages/Beskar.Secrets.Mqtt) | 11.0.0 | Marvin Drude | Beskar.Mqtt v5.0 push invalidation and reconnect watermark catch-up adapter for… |
-| 2026-12-21 11:48:48 | [Beskar.Secrets.KeyProviders](https://www.nuget.org/packages/Beskar.Secrets.KeyProviders) | 11.0.0 | Marvin Drude | Auto-unseal root-of-trust key wrapping providers for Beskar.Secrets including W… |
-| 2026-12-21 11:49:33 | [Azunt.Editor](https://www.nuget.org/packages/Azunt.Editor) | 0.8.17 | Azunt | Lightweight editor for ASP.NET Core MVC, Razor Pages, and Blazor Server. |
-| 2026-12-21 11:49:58 | [Azunt.Editor.Export](https://www.nuget.org/packages/Azunt.Editor.Export) | 0.8.17 | Azunt | Optional PDF, DOCX and XLSX document exports for ASP.NET Core applications. |
-| 2026-12-21 11:53:25 | [Genbox.Sdk.Test](https://www.nuget.org/packages/Genbox.Sdk.Test) | 0.1.0 | Ian Qvist | xUnit and Microsoft Testing Platform conventions for Genbox projects. |
-| 2026-12-21 11:53:25 | [Genbox.Sdk.SourceGenerator](https://www.nuget.org/packages/Genbox.Sdk.SourceGenerator) | 0.1.0 | Ian Qvist | Build and package C# Roslyn source generators for Genbox projects. |
-| 2026-12-21 11:53:25 | [Genbox.Sdk.Build](https://www.nuget.org/packages/Genbox.Sdk.Build) | 0.1.0 | Ian Qvist | The MSBuild SDK of a repository's Build.cs. It references the Genbox.Sdk.Builde… |
-| 2026-12-21 11:53:25 | [Genbox.Sdk.Example](https://www.nuget.org/packages/Genbox.Sdk.Example) | 0.1.0 | Ian Qvist | Example project conventions for Genbox projects. |
-| 2026-12-21 11:53:26 | [Genbox.Sdk.Console](https://www.nuget.org/packages/Genbox.Sdk.Console) | 0.1.0 | Ian Qvist | Console executable and .NET tool conventions for Genbox projects. |
-| 2026-12-21 11:53:26 | [Genbox.Sdk.Library](https://www.nuget.org/packages/Genbox.Sdk.Library) | 0.1.0 | Ian Qvist | Library build, dependency, and NuGet packaging conventions for Genbox projects. |
-| 2026-12-21 11:53:26 | [Genbox.Sdk.Benchmark](https://www.nuget.org/packages/Genbox.Sdk.Benchmark) | 0.1.0 | Ian Qvist | BenchmarkDotNet build conventions for Genbox projects. |
-| 2026-12-21 11:53:27 | [Genbox.Sdk.Web](https://www.nuget.org/packages/Genbox.Sdk.Web) | 0.1.0 | Ian Qvist | ASP.NET Core build and analyzer conventions for Genbox projects. |
-| 2026-12-21 11:53:27 | [Genbox.Sdk.Builder](https://www.nuget.org/packages/Genbox.Sdk.Builder) | 0.1.0 | Ian Qvist | Builds, tests, packs, benchmarks, and updates repositories that use Genbox.Sdk.… |
-| 2026-12-21 11:53:28 | [Genbox.Sdk.Templates](https://www.nuget.org/packages/Genbox.Sdk.Templates) | 0.1.0 | Ian Qvist | Starter repositories for Genbox.Sdk libraries, C# source generators, console ap… |
-| 2026-12-21 12:11:01 | [Roxy.Entities](https://www.nuget.org/packages/Roxy.Entities) | 1.0.0 | Bruno Sales | Data-oriented ECS runtime for .NET 10, NativeAOT- and WebAssembly-compatible, w… |
-| 2026-12-21 12:14:13 | [Cueline](https://www.nuget.org/packages/Cueline) | 2.0.0 | Cueline contributors | The core of Cueline: stories, steps, narration cues and the camera, shared by t… |
-| 2026-12-21 12:14:15 | [Cueline.Desktop](https://www.nuget.org/packages/Cueline.Desktop) | 2.0.0 | Cueline contributors | Records tests of Windows desktop applications, driven through UI Automation, as… |
-| 2026-12-21 12:14:16 | [Cueline.Desktop.MSTest](https://www.nuget.org/packages/Cueline.Desktop.MSTest) | 2.0.0 | Cueline contributors | MSTest base class that runs a Cueline story as a test with Cueline.Desktop. |
-| 2026-12-21 12:14:17 | [Cueline.Desktop.NUnit](https://www.nuget.org/packages/Cueline.Desktop.NUnit) | 2.0.0 | Cueline contributors | NUnit base class that runs a Cueline story as a test with Cueline.Desktop. |
-| 2026-12-21 12:14:18 | [Cueline.Desktop.XUnit](https://www.nuget.org/packages/Cueline.Desktop.XUnit) | 2.0.0 | Cueline contributors | xUnit base class that runs a Cueline story as a test with Cueline.Desktop. |
-| 2026-12-21 12:14:19 | [Cueline.Playwright](https://www.nuget.org/packages/Cueline.Playwright) | 2.0.0 | Cueline contributors | Records Playwright for .NET tests as narrated tutorial videos with Cueline. |
-| 2026-12-21 12:14:20 | [Cueline.Playwright.MSTest](https://www.nuget.org/packages/Cueline.Playwright.MSTest) | 2.0.0 | Cueline contributors | MSTest base class that runs a Cueline story as a test with Cueline.Playwright. |
-| 2026-12-21 12:14:21 | [Cueline.Playwright.NUnit](https://www.nuget.org/packages/Cueline.Playwright.NUnit) | 2.0.0 | Cueline contributors | NUnit base class that runs a Cueline story as a test with Cueline.Playwright. |
-| 2026-12-21 12:14:22 | [Cueline.Playwright.XUnit](https://www.nuget.org/packages/Cueline.Playwright.XUnit) | 2.0.0 | Cueline contributors | xUnit base class that runs a Cueline story as a test with Cueline.Playwright. |
-| 2026-12-21 12:14:23 | [Cueline.Selenium](https://www.nuget.org/packages/Cueline.Selenium) | 2.0.0 | Cueline contributors | Records Selenium WebDriver tests in Chromium as narrated tutorial videos with C… |
-| 2026-12-21 12:14:24 | [Cueline.Selenium.MSTest](https://www.nuget.org/packages/Cueline.Selenium.MSTest) | 2.0.0 | Cueline contributors | MSTest base class that runs a Cueline story as a test with Cueline.Selenium. |
-| 2026-12-21 12:14:25 | [Cueline.Selenium.NUnit](https://www.nuget.org/packages/Cueline.Selenium.NUnit) | 2.0.0 | Cueline contributors | NUnit base class that runs a Cueline story as a test with Cueline.Selenium. |
-| 2026-12-21 12:14:26 | [Cueline.Selenium.XUnit](https://www.nuget.org/packages/Cueline.Selenium.XUnit) | 2.0.0 | Cueline contributors | xUnit base class that runs a Cueline story as a test with Cueline.Selenium. |
-| 2026-12-21 12:15:00 | [HamzaBarrak.Xrm.Workflow.Core](https://www.nuget.org/packages/HamzaBarrak.Xrm.Workflow.Core) | 1.2026.12.21 | Hamza BARRAK | Reads the XAML of classic Dataverse (Dynamics 365) workflows into a neutral, ty… |
+| 2026-12-21 12:24:35 | [Wrench.Api](https://www.nuget.org/packages/Wrench.Api) | 0.1.1 | LambdaSix | Core .NET mod API and MSBuild packaging targets for Project Zomboid with Wrench. |
+| 2026-12-21 12:25:32 | [Active.Abp.AspNetCore](https://www.nuget.org/packages/Active.Abp.AspNetCore) | 1.0.0 | Abp.AspNetCore | Abp.AspNetCore |
+| 2026-12-21 12:25:52 | [easy2cut.Nesting](https://www.nuget.org/packages/easy2cut.Nesting) | 0.1.1 | schreinerservice24 | Nesting for CNC routing on panels: rectangular nesting without through cuts and… |
+| 2026-12-21 12:25:53 | [easy2cut.Core](https://www.nuget.org/packages/easy2cut.Core) | 0.1.1 | schreinerservice24 | Cutting optimization for rectangular parts on panels (2D cutting stock with gui… |
+| 2026-12-21 12:27:18 | [CleanArchPro.Core](https://www.nuget.org/packages/CleanArchPro.Core) | 0.1.0 | imabdul-dev | CleanArch Pro framework — an opinionated, contract-first foundation for buildin… |
+| 2026-12-21 12:27:18 | [CleanArchPro.Generators](https://www.nuget.org/packages/CleanArchPro.Generators) | 0.1.0 | imabdul-dev | CleanArch Pro framework — an opinionated, contract-first foundation for buildin… |
+| 2026-12-21 12:27:19 | [CleanArchPro.Modules.PlatformUI.Presentation](https://www.nuget.org/packages/CleanArchPro.Modules.PlatformUI.Presentation) | 0.1.0 | imabdul-dev | MudBlazor-native platform design system: tokens, theme, shell, nav, icons. Sing… |
+| 2026-12-21 12:27:20 | [CleanArchPro.SharedKernel](https://www.nuget.org/packages/CleanArchPro.SharedKernel) | 0.1.0 | imabdul-dev | CleanArch Pro framework — an opinionated, contract-first foundation for buildin… |
+| 2026-12-21 12:29:18 | [Arcmantle.ProjectDashboard](https://www.nuget.org/packages/Arcmantle.ProjectDashboard) | 0.1.4 | arcmantle | Standalone PWA dashboard to organize local folders, workspace files, and SSH ta… |
+| 2026-12-21 12:33:09 | [FeatherUI-CodeHub](https://www.nuget.org/packages/FeatherUI-CodeHub) | 0.1.0 | Xlord-Heliukum | FeatherUI：圆角 + 柔和阴影的现代化 Avalonia 控件库。Button / IconButton / ToggleSwitch / Card… |
+| 2026-12-21 12:36:58 | [Wrench.Game.Java](https://www.nuget.org/packages/Wrench.Game.Java) | 42.23.0 | LambdaSix | Typed .NET wrappers for Java classes exposed to Lua in Project Zomboid. |
+| 2026-12-21 12:41:52 | [Active.Abp.AspNetCore.SignalR](https://www.nuget.org/packages/Active.Abp.AspNetCore.SignalR) | 1.0.0 | Abp.AspNetCore.SignalR | Abp.AspNetCore.SignalR |
+| 2026-12-21 12:43:46 | [Wrench.Game.Lua](https://www.nuget.org/packages/Wrench.Game.Lua) | 42.23.0 | LambdaSix | Typed .NET wrappers for Project Zomboid Lua classes, globals and UI controls. |
+| 2026-12-21 12:45:57 | [Beep.DAL.I](https://www.nuget.org/packages/Beep.DAL.I) | 1.1.4 | Beep | Package Description |
+| 2026-12-21 12:53:20 | [Arcmantle.ThemeStudio.Sqlite](https://www.nuget.org/packages/Arcmantle.ThemeStudio.Sqlite) | 0.2.0 | Arcmantle | SQLite storage provider (SqliteThemeStore and SqliteThemeSchema) for Arcmantle.… |
+| 2026-12-21 12:53:23 | [libxgboost-3.5.0-linux-x64](https://www.nuget.org/packages/libxgboost-3.5.0-linux-x64) | 1.0.4 | mdabros | XGBoost native library for Linux x64. This package contains the libxgboost.so n… |
+| 2026-12-21 12:53:35 | [libxgboost-3.5.0-osx-arm64](https://www.nuget.org/packages/libxgboost-3.5.0-osx-arm64) | 1.0.4 | mdabros | XGBoost native library for macOS ARM64. This package contains the libxgboost.dy… |
+| 2026-12-21 12:53:39 | [SpanBlame](https://www.nuget.org/packages/SpanBlame) | 0.1.0 | Jeffeek | In-process cost-attribution ledger for .NET. Charges CPU, allocation, and laten… |
+| 2026-12-21 12:53:46 | [libxgboost-3.5.0-osx-x64](https://www.nuget.org/packages/libxgboost-3.5.0-osx-x64) | 1.0.4 | mdabros | XGBoost native library for macOS x64. This package contains the libxgboost.dyli… |
+| 2026-12-21 12:54:57 | [libxgboost-3.5.0-win-x64](https://www.nuget.org/packages/libxgboost-3.5.0-win-x64) | 1.0.4 | mdabros | XGBoost native library for Windows x64. This package contains the xgboost.dll n… |
+| 2026-12-21 12:55:56 | [Active.Abp.AutoMapper](https://www.nuget.org/packages/Active.Abp.AutoMapper) | 1.0.0 | Abp.AutoMapper | Abp.AutoMapper |
+| 2026-12-21 12:59:22 | [Active.Abp.Castle.Log4Net](https://www.nuget.org/packages/Active.Abp.Castle.Log4Net) | 1.0.0 | Abp.Castle.Log4Net | Abp.Castle.Log4Net |
+| 2026-12-21 13:03:38 | [BBTRulesEngine.Connectors.WebApi](https://www.nuget.org/packages/BBTRulesEngine.Connectors.WebApi) | 6.3.0 | BBT | Il sistema WebApi dei connettori di BBT Rules Engine: connessioni a Web API RES… |
+| 2026-12-21 13:05:13 | [Wrench.Templates](https://www.nuget.org/packages/Wrench.Templates) | 1.0.0 | LambdaSix | C# mod project for Project Zomboid Build 42.23 with Wrench. |
+| 2026-12-21 13:05:35 | [yard-sdk](https://www.nuget.org/packages/yard-sdk) | 0.3.0 | YARD | YARD SDK for .NET. Contact team@yard.global. |
+| 2026-12-21 13:09:39 | [VL.Stride.VideoProjector](https://www.nuget.org/packages/VL.Stride.VideoProjector) | 0.1.0-alpha | Matthias Husinsky, Claude Opu… | Simulates video projectors in VL.Stride: a light that projects an image into an… |
+| 2026-12-21 13:17:03 | [Active.Abp.MailKit](https://www.nuget.org/packages/Active.Abp.MailKit) | 1.0.0 | Abp.MailKit | Abp.MailKit |
+| 2026-12-21 13:17:15 | [DemaConsulting.PrintMark](https://www.nuget.org/packages/DemaConsulting.PrintMark) | 0.1.0 | DEMA Consulting | PrintMark compiles Markdown files into print-ready, tagged PDF documents in pur… |
 
 ## Data source
 
