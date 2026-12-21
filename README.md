@@ -12,29 +12,39 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 22:19 UTC
+## Latest list — 2026-12-21 23:21 UTC
 
-New packages created between 2026-12-21 21:21 UTC and 2026-12-21 22:19 UTC.
+New packages created between 2026-12-21 22:19 UTC and 2026-12-21 23:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-21T22-19-49-18153Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-21T23-21-32-383942Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-21 21:23:49 | [DubUrl.Provider.FlightSql](https://www.nuget.org/packages/DubUrl.Provider.FlightSql) | 0.79.1 | Cédric L. Charlier | Apache Arrow Flight SQL URL mapping and ANSI SQL dialect for DubUrl. |
-| 2026-12-21 21:23:51 | [DubUrl.Provider.FlightSql.Adbc](https://www.nuget.org/packages/DubUrl.Provider.FlightSql.Adbc) | 0.79.1 | Cédric L. Charlier | Apache Go ADBC driver factory for remote Flight SQL endpoints. |
-| 2026-12-21 21:26:36 | [Filin.EventStore.Postgres](https://www.nuget.org/packages/Filin.EventStore.Postgres) | 0.1.0 | Pavel Petukhov | PostgreSQL-based IEventStore implementation with Dynamic Consistency Boundary (… |
-| 2026-12-21 21:31:35 | [Nerdiq.Templates](https://www.nuget.org/packages/Nerdiq.Templates) | 0.1.0 | nerdiq - Joachim Bühler | Opinionated, production-oriented .NET application templates with async-first ex… |
-| 2026-12-21 21:31:54 | [CodeBrix.Imaging.Drawing.GraphicsCore.ApacheLicenseForever](https://www.nuget.org/packages/CodeBrix.Imaging.Drawing.GraphicsCore.ApacheLicenseForever) | 1.0.355.1290 | Jeremy Ellis | The CodeBrix.Imaging.Drawing stroke-based drawing, painting, and highlighting l… |
-| 2026-12-21 21:34:18 | [Lumen.Compiler.CLI](https://www.nuget.org/packages/Lumen.Compiler.CLI) | 0.0.3 | Lumen.Compiler.CLI | Lumen compiler and IR interpreter. |
-| 2026-12-21 21:35:43 | [b4n1-regex](https://www.nuget.org/packages/b4n1-regex) | 0.1.0 | Bani Montoya | A regular-expression engine that cannot hang: thin .NET wrapper around the b4n1… |
-| 2026-12-21 21:41:48 | [CodeBrix.Plotter.GraphicsCore.MitLicenseForever](https://www.nuget.org/packages/CodeBrix.Plotter.GraphicsCore.MitLicenseForever) | 1.0.355.1300 | Jeremy Ellis | The CodeBrix.Plotter plotting library - the same API - drawing charts and graph… |
-| 2026-12-21 21:44:27 | [PocketCsvReader.Csvy](https://www.nuget.org/packages/PocketCsvReader.Csvy) | 2.115.0 | Cédric L. Charlier | Streams CSVY files with Frictionless YAML front matter using PocketCsvReader. |
-| 2026-12-21 21:44:30 | [PocketCsvReader.Frictionless](https://www.nuget.org/packages/PocketCsvReader.Frictionless) | 2.115.0 | Cédric L. Charlier | Maps native Frictionless Data Package v2 table descriptors to PocketCsvReader c… |
-| 2026-12-21 21:46:13 | [Kern.Compiler](https://www.nuget.org/packages/Kern.Compiler) | 0.1.5 | Kern.Compiler | Package Description |
-| 2026-12-21 21:46:14 | [Kern.Sdk](https://www.nuget.org/packages/Kern.Sdk) | 0.1.5 | Kern.Sdk | Package Description |
-| 2026-12-21 21:49:25 | [Adk360.Preview](https://www.nuget.org/packages/Adk360.Preview) | 1.1.0 | Digiex | Docs: https://digiex.github.io/Xbox360ADK/preview/ — adk360-preview: draws the… |
-| 2026-12-21 21:50:05 | [BlazorHtmlEditor.RazorLight](https://www.nuget.org/packages/BlazorHtmlEditor.RazorLight) | 2.0.1 | Martin Zahálka | RazorLight integration for BlazorHtmlEditor: Razor template preview rendering,… |
-| 2026-12-21 21:51:03 | [TradersPost](https://www.nuget.org/packages/TradersPost) | 0.3.1 | TradersPost | The TradersPost API client for C#. |
+| 2026-12-21 22:33:16 | [Shmuelie.MSBuild.Compression](https://www.nuget.org/packages/Shmuelie.MSBuild.Compression) | 1.0.0 | Shmueli Englard | MSBuild tasks for creating archives and extracting files from archives. |
+| 2026-12-21 22:33:16 | [Shmuelie.MSBuild.Publish](https://www.nuget.org/packages/Shmuelie.MSBuild.Publish) | 1.0.0 | Shmueli Englard | MSBuild tasks for publishing NuGet packages. |
+| 2026-12-21 22:33:16 | [Shmuelie.MSBuild.MsixPackaging](https://www.nuget.org/packages/Shmuelie.MSBuild.MsixPackaging) | 1.0.0 | Shmueli Englard | MSBuild SDK for packaging multiple .NET projects into a single sideloadable MSI… |
+| 2026-12-21 22:35:01 | [Shmuelie.Dsc.SchemaGen](https://www.nuget.org/packages/Shmuelie.Dsc.SchemaGen) | 1.2.0 | Shmueli Englard | Roslyn incremental source generator emitting compile-time DSC v3 JSON Schema (d… |
+| 2026-12-21 22:48:20 | [FloatFrame.Render](https://www.nuget.org/packages/FloatFrame.Render) | 0.2.2 | FloatFrame | Await CS2 skin renders with typed views, automatic polling, retries, and public… |
+| 2026-12-21 22:53:27 | [Kawa.Aspire](https://www.nuget.org/packages/Kawa.Aspire) | 0.5.0 | Kawa contributors | Aspire service defaults for Kawa telemetry, health checks, and service discover… |
+| 2026-12-21 22:53:28 | [Kawa.Aspire.Hosting](https://www.nuget.org/packages/Kawa.Aspire.Hosting) | 0.5.0 | Kawa contributors | Aspire AppHost resource extensions for Kawa services and CLI projects. |
+| 2026-12-21 22:53:29 | [Kawa.Cli](https://www.nuget.org/packages/Kawa.Cli) | 0.5.0 | Kawa contributors | System.CommandLine adapter for Kawa use cases. |
+| 2026-12-21 22:53:32 | [Kawa.Grpc](https://www.nuget.org/packages/Kawa.Grpc) | 0.5.0 | Kawa contributors | Standard protobuf gRPC adapter for Kawa use cases. |
+| 2026-12-21 22:53:33 | [Kawa.Grpc.Generators](https://www.nuget.org/packages/Kawa.Grpc.Generators) | 0.5.0 | Kawa contributors | Build-time protobuf schema generation for Kawa use cases. |
+| 2026-12-21 22:53:34 | [Kawa.Grpc.ProtoAdapter](https://www.nuget.org/packages/Kawa.Grpc.ProtoAdapter) | 0.5.0 | Kawa contributors | Explicit adapters between existing protobuf types and Kawa contracts. |
+| 2026-12-21 22:53:35 | [Kawa.MagicOnion](https://www.nuget.org/packages/Kawa.MagicOnion) | 0.5.0 | Kawa contributors | MagicOnion gRPC adapter for Kawa use cases. |
+| 2026-12-21 22:53:36 | [Kawa.MagicOnion.Generators](https://www.nuget.org/packages/Kawa.MagicOnion.Generators) | 0.5.0 | Kawa contributors | Package Description |
+| 2026-12-21 22:53:37 | [Kawa.Templates](https://www.nuget.org/packages/Kawa.Templates) | 0.5.0 | Kawa contributors | CLI, MagicOnion, protobuf gRPC and Aspire project templates for Kawa. |
+| 2026-12-21 22:53:38 | [Kawa.Tool](https://www.nuget.org/packages/Kawa.Tool) | 0.5.0 | Kawa contributors | Explicit protobuf schema export for Kawa applications. |
+| 2026-12-21 22:55:37 | [WindowsAppClassifier.Online](https://www.nuget.org/packages/WindowsAppClassifier.Online) | 1.2.1 | WindowsAppClassifier | C#/.NET SDK for Windows running process classification, application and game de… |
+| 2026-12-21 22:55:39 | [MdTest.Cli](https://www.nuget.org/packages/MdTest.Cli) | 1.0.1 | mdtest contributors | Test opt-in shell examples in Markdown locally and in GitHub Actions. |
+| 2026-12-21 22:56:28 | [WindowsAppClassifier](https://www.nuget.org/packages/WindowsAppClassifier) | 1.2.1 | WindowsAppClassifier | Offline C#/.NET SDK for Windows running process classification, application and… |
+| 2026-12-21 22:59:39 | [ZxcvbnRsCs](https://www.nuget.org/packages/ZxcvbnRsCs) | 0.1.0 | btbutts | High-performance, Native AOT-compatible .NET wrapper around the Rust zxcvbn pas… |
+| 2026-12-21 23:01:34 | [GM.Platform.Client](https://www.nuget.org/packages/GM.Platform.Client) | 1.0.0 | Giorgi Metskhvarishvili | Typed, fail-safe client for the GM.Platform service: cached app-wide config (ve… |
+| 2026-12-21 23:01:34 | [GM.Platform.Domain](https://www.nuget.org/packages/GM.Platform.Domain) | 1.0.0 | Giorgi Metskhvarishvili | GM.Platform domain model — app versions per platform, languages, platform setti… |
+| 2026-12-21 23:01:35 | [GM.Platform.Persistence](https://www.nuget.org/packages/GM.Platform.Persistence) | 1.0.0 | Giorgi Metskhvarishvili | EF Core persistence for GM.Platform — entity type configurations mapping app ve… |
+| 2026-12-21 23:01:36 | [GM.Platform](https://www.nuget.org/packages/GM.Platform) | 1.0.0 | Giorgi Metskhvarishvili | App-wide runtime configuration primitives for GM-based apps: semantic app-versi… |
+| 2026-12-21 23:02:40 | [Shmuelie.Zio.Windows](https://www.nuget.org/packages/Shmuelie.Zio.Windows) | 1.0.0 | Shmueli Englard | Windows-specific implementations of IFileSystem for Zio. |
+| 2026-12-21 23:13:19 | [Core.DeveloperIntelligencePlatform](https://www.nuget.org/packages/Core.DeveloperIntelligencePlatform) | 1.0.0.26356 | DeveloperIntelligencePlatform… | Package Description |
 
 ## Data source
 

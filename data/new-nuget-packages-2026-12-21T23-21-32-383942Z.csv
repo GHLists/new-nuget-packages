@@ -1,0 +1,26 @@
+created_at,package,version,authors,description
+2026-12-21T22:33:16.007Z,Shmuelie.MSBuild.Compression,1.0.0,Shmueli Englard,MSBuild tasks for creating archives and extracting files from archives.
+2026-12-21T22:33:16.337Z,Shmuelie.MSBuild.Publish,1.0.0,Shmueli Englard,MSBuild tasks for publishing NuGet packages.
+2026-12-21T22:33:16.607Z,Shmuelie.MSBuild.MsixPackaging,1.0.0,Shmueli Englard,MSBuild SDK for packaging multiple .NET projects into a single sideloadable MSIX using per-project AppxFragment manifest merging.
+2026-12-21T22:35:01.693Z,Shmuelie.Dsc.SchemaGen,1.2.0,Shmueli Englard,Roslyn incremental source generator emitting compile-time DSC v3 JSON Schema (draft/2020-12) documents from strongly-typed C# resource models with zero runtime reflection.
+2026-12-21T22:48:20.8Z,FloatFrame.Render,0.2.2,FloatFrame,"Await CS2 skin renders with typed views, automatic polling, retries, and public image URLs."
+2026-12-21T22:53:27.627Z,Kawa.Aspire,0.5.0,Kawa contributors,"Aspire service defaults for Kawa telemetry, health checks, and service discovery."
+2026-12-21T22:53:28.67Z,Kawa.Aspire.Hosting,0.5.0,Kawa contributors,Aspire AppHost resource extensions for Kawa services and CLI projects.
+2026-12-21T22:53:29.653Z,Kawa.Cli,0.5.0,Kawa contributors,System.CommandLine adapter for Kawa use cases.
+2026-12-21T22:53:32.117Z,Kawa.Grpc,0.5.0,Kawa contributors,Standard protobuf gRPC adapter for Kawa use cases.
+2026-12-21T22:53:33.6Z,Kawa.Grpc.Generators,0.5.0,Kawa contributors,Build-time protobuf schema generation for Kawa use cases.
+2026-12-21T22:53:34.717Z,Kawa.Grpc.ProtoAdapter,0.5.0,Kawa contributors,Explicit adapters between existing protobuf types and Kawa contracts.
+2026-12-21T22:53:35.7Z,Kawa.MagicOnion,0.5.0,Kawa contributors,MagicOnion gRPC adapter for Kawa use cases.
+2026-12-21T22:53:36.757Z,Kawa.MagicOnion.Generators,0.5.0,Kawa contributors,Package Description
+2026-12-21T22:53:37.587Z,Kawa.Templates,0.5.0,Kawa contributors,"CLI, MagicOnion, protobuf gRPC and Aspire project templates for Kawa."
+2026-12-21T22:53:38.577Z,Kawa.Tool,0.5.0,Kawa contributors,Explicit protobuf schema export for Kawa applications.
+2026-12-21T22:55:37.767Z,WindowsAppClassifier.Online,1.2.1,WindowsAppClassifier,"C#/.NET SDK for Windows running process classification, application and game detection, live snapshots, and change events. Supports explicit loading of the reviewed executable catalog from GitHub."
+2026-12-21T22:55:39.16Z,MdTest.Cli,1.0.1,mdtest contributors,Test opt-in shell examples in Markdown locally and in GitHub Actions.
+2026-12-21T22:56:28.487Z,WindowsAppClassifier,1.2.1,WindowsAppClassifier,"Offline C#/.NET SDK for Windows running process classification, application and game detection, live snapshots, and change events. Includes the reviewed executable catalog."
+2026-12-21T22:59:39.5Z,ZxcvbnRsCs,0.1.0,btbutts,"High-performance, Native AOT-compatible .NET wrapper around the Rust zxcvbn password strength estimator."
+2026-12-21T23:01:34.12Z,GM.Platform.Client,1.0.0,Giorgi Metskhvarishvili,"Typed, fail-safe client for the GM.Platform service: cached app-wide config (versions, languages, maintenance, feature flags) with ETag revalidation, last-known-good and configuration fallbacks so a GM.Platform outage never fails a request, ISupportedLanguagesProvider, and the UseMinAppVersion midd…"
+2026-12-21T23:01:34.743Z,GM.Platform.Domain,1.0.0,Giorgi Metskhvarishvili,"GM.Platform domain model — app versions per platform, languages, platform settings (maintenance) and feature flags — as auditable EF Core entities that raise a domain event on every change."
+2026-12-21T23:01:35.51Z,GM.Platform.Persistence,1.0.0,Giorgi Metskhvarishvili,"EF Core persistence for GM.Platform — entity type configurations mapping app versions, languages, platform settings and feature flags to a PostgreSQL gm_platform schema, including the single-default-language constraint."
+2026-12-21T23:01:36.16Z,GM.Platform,1.0.0,Giorgi Metskhvarishvili,"App-wide runtime configuration primitives for GM-based apps: semantic app-version parsing and comparison, force/soft update policy, supported-platform and language rules, feature-flag platform filtering, and the public GM.Platform response contracts shared by the service and its clients."
+2026-12-21T23:02:40.79Z,Shmuelie.Zio.Windows,1.0.0,Shmueli Englard,Windows-specific implementations of IFileSystem for Zio.
+2026-12-21T23:13:19.09Z,Core.DeveloperIntelligencePlatform,1.0.0.26356,DeveloperIntelligencePlatform.Logic,Package Description
