@@ -1,0 +1,35 @@
+created_at,package,version,authors,description
+2026-12-21T00:30:58.6Z,YamPdf,0.2.9,YamPdf,.NET client for the YamPdf native PDF worker
+2026-12-21T00:34:31.99Z,TrixDB,0.1.2,TrixDB,Embedded TrixDB ADO.NET provider
+2026-12-21T00:34:32.92Z,TrixDB.EntityFrameworkCore,0.1.1,TrixDB,EF Core relational provider for embedded TrixDB
+2026-12-21T00:50:14.45Z,EmSys.Api.Core,1.0.0,Matrix Code,Core API services and data access for Em System.
+2026-12-21T00:50:15.467Z,EmSys.Libs,1.0.0,Matrix Code,Shared types and utilities for Em System.
+2026-12-21T00:50:16.27Z,EmSys.Ui.Core,1.0.0,Matrix Code,Shared UI models and services for Em System clients.
+2026-12-21T00:50:17.127Z,EmSys.Ui.Maui.Core,1.0.0,Matrix Code,.NET MAUI UI components for Em System Android clients.
+2026-12-21T00:50:18.06Z,EmSys.Ui.Wpf.Controls,1.0.0,Matrix Code,"WPF controls for Em System: the MatrixGrid data grid, the MatrixSheet spreadsheet editor, the MatrixWriter word-processing editor, value editors and print preview."
+2026-12-21T00:50:19.07Z,EmSys.Ui.Wpf.Core,1.0.0,Matrix Code,WPF UI components for Em System desktop clients.
+2026-12-21T00:54:46.787Z,AxiomSharp.Sets,0.1.0-alpha,Robin Parker,"Set theory: finite and symbolic sets, relations, functions, set operations and identities."
+2026-12-21T00:54:47.743Z,AxiomSharp.FunctionalAnalysis,0.1.0-alpha,Robin Parker,"Normed, Banach and Hilbert spaces, linear functionals and operators for the AxiomSharp framework."
+2026-12-21T00:54:48.55Z,AxiomSharp.Visualization,0.1.0-alpha,Robin Parker,"Plotting of functions, graphs and statistical data to SVG and bitmaps (SkiaSharp)."
+2026-12-21T00:54:49.303Z,AxiomSharp.Statistics,0.1.0-alpha,Robin Parker,"Descriptive statistics, probability distributions, hypothesis tests and regression."
+2026-12-21T00:54:50.08Z,AxiomSharp.Geometry,0.1.0-alpha,Robin Parker,"Elementary and analytic geometry: points, lines, planes, polygons, conics, solids and transformations with exact arithmetic."
+2026-12-21T00:54:51.003Z,AxiomSharp.Core,0.1.0-alpha,Robin Parker,"Core of AxiomSharp: exact Rational and Complex numbers, immutable expression trees, simplification, evaluation and worked-solution steps."
+2026-12-21T00:54:51.81Z,AxiomSharp.Logic,0.1.0-alpha,Robin Parker,"Propositional and predicate logic: Boolean expressions, truth tables, normal forms and satisfiability."
+2026-12-21T00:54:52.587Z,AxiomSharp.Algorithms,0.1.0-alpha,Robin Parker,"Fast general algorithms on spans: vectorised sorting networks for numbers (AVX-512, AVX2, ARM and portable), comparison sorts from merge sort to driftsort, radix, bucket and fractal sort, sorting permutations and top-k."
+2026-12-21T00:54:53.413Z,AxiomSharp.NumberTheory,0.1.0-alpha,Robin Parker,"Primes, modular arithmetic, gcd, Diophantine equations and number-theoretic functions on big integers."
+2026-12-21T00:54:54.12Z,AxiomSharp.Optimization,0.1.0-alpha,Robin Parker,Unconstrained and constrained optimization and linear programming for the AxiomSharp framework.
+2026-12-21T00:54:54.893Z,AxiomSharp.AdvancedFunctions,0.1.0-alpha,Robin Parker,"Special functions (gamma, beta, Bessel, elliptic, hypergeometric) and orthogonal polynomials with exact or bounded-error evaluation."
+2026-12-21T00:54:55.587Z,AxiomSharp.Quantum,0.1.0-alpha,Robin Parker,"Exact quantum computing: qubit states, gates, density matrices, entanglement measures and small quantum algorithms."
+2026-12-21T00:54:56.27Z,AxiomSharp.Physics,0.1.0-alpha,Robin Parker,"Classical physics formulas, constants and vector quantities with dimension-checked units."
+2026-12-21T00:54:57.15Z,AxiomSharp.AlgebraicStructures,0.1.0-alpha,Robin Parker,"Groups, rings, fields, vector spaces, modules, Lie algebras and categories with axiom checking and exact computation."
+2026-12-21T00:54:57.937Z,AxiomSharp.Topology,0.1.0-alpha,Robin Parker,"Topology and geometry of spaces: finite topological spaces, metric spaces, simplicial homology and Riemannian curvature."
+2026-12-21T00:54:58.667Z,AxiomSharp.GraphTheory,0.1.0-alpha,Robin Parker,"Graph data structures and algorithms: traversal, shortest paths, spanning trees, flows, matchings and colouring."
+2026-12-21T00:54:59.547Z,AxiomSharp.Calculus,0.1.0-alpha,Robin Parker,"Symbolic differentiation and integration, limits, series, Taylor expansions, ODEs, Fourier and Laplace transforms."
+2026-12-21T00:55:00.347Z,AxiomSharp.NumericalAnalysis,0.1.0-alpha,Robin Parker,"Root finding, interpolation, numerical integration and differentiation with error bounds."
+2026-12-21T00:55:01.03Z,AxiomSharp.Formulas,0.1.0-alpha,Robin Parker,Library of named engineering and science formulas built on the AxiomSharp expression system.
+2026-12-21T00:55:01.77Z,AxiomSharp.Combinatorics,0.1.0-alpha,Robin Parker,"Permutations, combinations, factorials, binomial coefficients and counting formulas with exact big-integer results."
+2026-12-21T00:55:02.453Z,AxiomSharp,0.1.0-alpha,Robin Parker,"Meta-package: installs every AxiomSharp module (core, algebra, calculus, statistics, geometry, physics and more) with a single reference."
+2026-12-21T00:55:03.3Z,AxiomSharp.Units,0.1.0-alpha,Robin Parker,"Dimensional analysis and unit-safe quantities, including absolute temperatures, with exact conversion."
+2026-12-21T00:55:04.14Z,AxiomSharp.NumberSystems.Conversion,0.1.0-alpha,Robin Parker,"Conversion between number systems and representations: radix, fixed-point, rational and continued fractions."
+2026-12-21T00:55:05.007Z,AxiomSharp.LinearAlgebra,0.1.0-alpha,Robin Parker,"Exact vectors and matrices: determinants, inverses, decompositions, eigenvalues, linear systems and vector geometry."
+2026-12-21T01:15:43.66Z,DotTray.Direct,4.0.0,BlyZe,Highly customizable Windows notification icon popups powered by Direct2D
