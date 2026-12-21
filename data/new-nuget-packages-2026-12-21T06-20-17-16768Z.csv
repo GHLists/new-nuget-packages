@@ -1,0 +1,60 @@
+created_at,package,version,authors,description
+2026-12-21T05:37:54.78Z,OpenRobot.Edge.DcProvider.Client,0.1.0,OpenRobot,DcProvider 类型化控制客户端：读写 PMC 点位、写数字量输出、地址校验与返回解析。
+2026-12-21T05:38:27.923Z,OpenRobot.Edge.Plc,0.1.0,OpenRobot,通用 PLC 桥接运行时：点位映射、单队列优先级命令调度、心跳 / 波形、屏蔽与写缓存。
+2026-12-21T05:39:37.7Z,Supabase.AspNetCore.Authentication,8.19.0,Supabase,"Official Supabase Auth token validation for ASP.NET Core APIs: JWT bearer authentication, claim helpers, authorization policies, and a client that calls Supabase as the request's user."
+2026-12-21T05:51:08.053Z,SlavRim.SdkTool,0.5.0,SlavRim,Maintainer tooling for the SlavRim.ModSdk repository: local package testing and releases.
+2026-12-21T05:51:54.963Z,OpenGaussConnector,0.1.0,The OpenGaussConnector Development Team,OpenGaussConnector is the managed .NET data provider for openGauss.
+2026-12-21T05:51:56.573Z,OpenGaussConnector.DependencyInjection,0.1.0,The OpenGaussConnector Development Team,Dependency injection integration for the OpenGaussConnector ADO.NET provider.
+2026-12-21T05:51:58.157Z,OpenGaussConnector.GeoJSON,0.1.0,The OpenGaussConnector Development Team,"GeoJSON plugin for OpenGaussConnector, allowing mapping of PostGIS geometry types to GeoJSON types."
+2026-12-21T05:51:59.627Z,OpenGaussConnector.Json.NET,0.1.0,The OpenGaussConnector Development Team,"Json.NET plugin for OpenGaussConnector, allowing transparent serialization and deserialization of JSON objects directly to and from the database."
+2026-12-21T05:52:01.163Z,OpenGaussConnector.NetTopologySuite,0.1.0,The OpenGaussConnector Development Team,"NetTopologySuite plugin for OpenGaussConnector, allowing mapping of PostGIS geometry types to NetTopologySuite types."
+2026-12-21T05:52:02.62Z,OpenGaussConnector.NodaTime,0.1.0,The OpenGaussConnector Development Team,"NodaTime plugin for OpenGaussConnector, allowing mapping of date and time types to NodaTime types."
+2026-12-21T05:52:04.13Z,OpenGaussConnector.OpenTelemetry,0.1.0,The OpenGaussConnector Development Team,OpenTelemetry tracing plugin for OpenGaussConnector.
+2026-12-21T05:53:04.61Z,Musoq.DataSources.DotNetDiagnostics,0.1.0,Jakub Puchaa,Query .NET EventPipe traces and managed heap dumps with Musoq SQL.
+2026-12-21T05:54:06.463Z,SharpAI.Client,4.0.1,Joel Christner,Provider-neutral SharpAI HTTP transport without inference or database dependencies.
+2026-12-21T05:54:42.68Z,SharpAI.Serve,4.0.1,Joel Christner,"Serve one local GGUF model with Ollama and OpenAI compatible inference APIs. No database, dashboard, or authentication."
+2026-12-21T05:56:07.46Z,Zpc.SOA.Common,1.0.0,Zpc.SOA.Common,Package Description
+2026-12-21T05:56:44.25Z,LingFan.Media.Backends.OpenHarmony,0.3.0,MoFeng-02,Package Description
+2026-12-21T05:57:05.193Z,LingFan.Media.Outputs.OHAudio,0.3.0,MoFeng-02,Package Description
+2026-12-21T05:57:11.73Z,LingFan.Media.Platforms.Android,0.3.0,MoFeng-02,Package Description
+2026-12-21T05:57:12.983Z,LingFan.Media.Platforms.IOS,0.3.0,MoFeng-02,Package Description
+2026-12-21T05:57:14.39Z,LingFan.Media.Platforms.Linux,0.3.0,MoFeng-02,Package Description
+2026-12-21T05:57:15.78Z,LingFan.Media.Platforms.MacOS,0.3.0,MoFeng-02,Package Description
+2026-12-21T05:57:17.113Z,LingFan.Media.Platforms.OpenHarmony,0.3.0,MoFeng-02,Package Description
+2026-12-21T05:57:18.553Z,LingFan.Media.Platforms.Windows,0.3.0,MoFeng-02,Package Description
+2026-12-21T05:57:20.87Z,LingFan.Media.Presenters.D3D11,0.3.0,MoFeng-02,Package Description
+2026-12-21T05:57:23.467Z,LingFan.Media.Presenters.OpenGL,0.3.0,MoFeng-02,Package Description
+2026-12-21T05:57:24.817Z,LingFan.Media.Presenters.Shared,0.3.0,MoFeng-02,Package Description
+2026-12-21T05:57:26.227Z,LingFan.Media.Presenters.Vulkan,0.3.0,MoFeng-02,Package Description
+2026-12-21T05:57:31.24Z,Kilohinta,1.0.0,Kahvi Tarjous,"Price-per-kilo (kilohinta) calculator library: compare grocery offers of different pack sizes by EUR/kg. Built by Kahvi Tarjous, the Finnish coffee-deals comparison site."
+2026-12-21T06:05:08.557Z,FragNet,1.0.0,LumineProject,FragNet SDK networking component.
+2026-12-21T06:05:10.42Z,FragNet.Abstractions,1.0.0,LumineProject,FragNet Abstractions networking component.
+2026-12-21T06:05:12.277Z,FragNet.Attributes,1.0.0,LumineProject,FragNet Attributes networking component.
+2026-12-21T06:05:14.037Z,FragNet.Core,1.0.0,LumineProject,FragNet Core networking component.
+2026-12-21T06:05:15.873Z,FragNet.Diagnostics,1.0.0,LumineProject,FragNet Diagnostics networking component.
+2026-12-21T06:05:17.81Z,FragNet.Events,1.0.0,LumineProject,FragNet Events networking component.
+2026-12-21T06:05:19.723Z,FragNet.Generators,1.0.0,LumineProject,FragNet Generators networking component.
+2026-12-21T06:05:21.327Z,FragNet.Hosting,1.0.0,LumineProject,FragNet Hosting networking component.
+2026-12-21T06:05:23.123Z,FragNet.Lobby,1.0.0,LumineProject,FragNet Lobby networking component.
+2026-12-21T06:05:25.023Z,FragNet.Matchmaking,1.0.0,LumineProject,FragNet Matchmaking networking component.
+2026-12-21T06:05:26.85Z,FragNet.Persistence,1.0.0,LumineProject,"Optional SQLite persistence for FragNet sessions, state and idempotency."
+2026-12-21T06:05:28.82Z,FragNet.Protocol,1.0.0,LumineProject,FragNet Protocol networking component.
+2026-12-21T06:05:30.62Z,FragNet.Relay,1.0.0,LumineProject,FragNet Relay networking component.
+2026-12-21T06:05:32.513Z,FragNet.Replication,1.0.0,LumineProject,FragNet Replication networking component.
+2026-12-21T06:05:34.47Z,FragNet.Rpc,1.0.0,LumineProject,FragNet Rpc networking component.
+2026-12-21T06:05:36.747Z,FragNet.Security,1.0.0,LumineProject,FragNet Security networking component.
+2026-12-21T06:05:38.557Z,FragNet.Serialization,1.0.0,LumineProject,FragNet Serialization networking component.
+2026-12-21T06:05:40.59Z,FragNet.Sessions,1.0.0,LumineProject,FragNet Sessions networking component.
+2026-12-21T06:05:42.063Z,WPF.Shell,4.0.0,WPF.Shell,WPF + WebView2 桌面应用外壳组件
+2026-12-21T06:05:42.547Z,FragNet.Social,1.0.0,LumineProject,FragNet Social networking component.
+2026-12-21T06:05:44.32Z,FragNet.Streaming,1.0.0,LumineProject,Bounded pull-based byte streaming over FragNet RPC.
+2026-12-21T06:05:46.07Z,FragNet.Testing,1.0.0,LumineProject,FragNet Testing networking component.
+2026-12-21T06:05:47.903Z,FragNet.Transport.Quic,1.0.0,LumineProject,FragNet Transport.Quic networking component.
+2026-12-21T06:05:49.777Z,FragNet.Transport.Tcp,1.0.0,LumineProject,FragNet Transport.Tcp networking component.
+2026-12-21T06:05:51.693Z,FragNet.Transport.Udp,1.0.0,LumineProject,FragNet Transport.Udp networking component.
+2026-12-21T06:05:53.46Z,FragNet.Transport.WebSocket,1.0.0,LumineProject,FragNet Transport.WebSocket networking component.
+2026-12-21T06:06:11.35Z,SharpTick.Core,1.0.0,SharpTick,锋刃调度器核心库：秒级精度 Cron 引擎、并发与超时治理、重试退避、内存与文件存储、分布式租约。完全不依赖 ASP.NET，控制台、WinForms、WPF、Worker、Web 均可直接引用。兼容 netstandard2.0，可在 net5 / net6 / net7 / net8 / net9 / net10 / net11 上使用。
+2026-12-21T06:06:38.493Z,SharpTick.Persistence.MySql,1.0.0,SharpTick,锋刃调度器 MySQL 存储实现，基于 MySqlConnector，支持分布式租约与节点心跳。
+2026-12-21T06:06:41.277Z,SharpTick.Persistence.PostgreSql,1.0.0,SharpTick,锋刃调度器 PostgreSQL 存储实现，基于 Npgsql，支持分布式租约与节点心跳。
+2026-12-21T06:06:43.85Z,SharpTick.Persistence.Redis,1.0.0,SharpTick,锋刃调度器 Redis 存储实现，基于 StackExchange.Redis，使用 SET NX 原子租约。
+2026-12-21T06:09:55.29Z,Zpc.SOA.Server,1.0.0,Zpc.SOA.Server,Package Description
