@@ -1,0 +1,15 @@
+created_at,package,version,authors,description
+2026-12-20T23:24:59.393Z,B4n1.Server,0.1.0,B4N1,b4n1-server SDK: HTTP client and process control for an application served by b4n1-server. Zero dependencies.
+2026-12-20T23:29:20.473Z,Aml.Editor.Plugin.Viewer3D,0.3.0,Hamied Nabizada,AutomationML Editor plugin that shows the open document with its COLLADA geometry and kinematics in 3D (IEC 62714-3). Selection follows the editor's tree and back; machine joints can be moved.
+2026-12-20T23:29:43.717Z,NoP77svk.Linq.Analytics,2026.12.3,Peter Hraško,Package Description
+2026-12-20T23:37:07.373Z,Franz.Common.DynamoDB,3.1.0,Bernardo Estacio Abreu,Shared utility library for the Franz Framework.
+2026-12-20T23:37:08.693Z,Franz.Common.DynamoDB.Generators,3.1.0,Bernardo Estacio Abreu,"Roslyn incremental source generator for compile-time, strongly typed DynamoDB document serializers in Franz.Common."
+2026-12-20T23:37:35.167Z,Franz.Common.Messaging.AzureCosmosDB,3.1.0,Bernardo Estacio Abreu,Shared utility library for the Franz Framework.
+2026-12-20T23:37:47.727Z,Franz.Common.Messaging.MongoDB,3.1.0,Bernardo Estacio Abreu,Shared utility library for the Franz Framework.
+2026-12-20T23:46:07.427Z,Tasselli.Webhooks.AspNetCore,0.37.0,fabricators,"Optional ASP.NET Core routes for tenants to manage their outbound webhook subscriptions, and the inbound webhook receiver that verifies signatures before binding."
+2026-12-20T23:46:09.387Z,Tasselli.Search.AspNetCore,0.37.0,fabricators,Optional ASP.NET Core routes for Tasselli search and usage memory.
+2026-12-20T23:46:13.76Z,Tasselli.Webhooks.EntityFrameworkCore,0.37.0,fabricators,"EF Core storage for outbound webhooks: outbox tables, writer and publisher, fan-out and delivery dispatcher, subscription management, retention and subject erasure, and the inbound webhook receipt store."
+2026-12-20T23:46:17.043Z,Tasselli.Webhooks,0.37.0,fabricators,"Outbound webhooks: event types, options, subscription management, access and observer contracts, and the guarded delivery sender. Inbound webhooks: verification schemes and the receipt store contract."
+2026-12-20T23:52:58.9Z,KnOwl.WebUI.Shell,2.5.0,Elysium Coding,Shared Zoorce presentation integration for KnOwl UI hosts.
+2026-12-20T23:59:15.487Z,Spork.Run,0.3.0,Spork,"Official .NET SDK for the Spork API (spork.run): screenshots, HTML to PDF, URL to Markdown/JSON, background removal, image transforms, Whisper transcription and FLUX image generation behind one API key. Pay-as-you-go credits."
+2026-12-21T00:00:58.743Z,EQXMedia.System.Drawing.Skia,1.0.0,Jarno Kamminga,"A fast, cross-platform, binary-compatible drop-in replacement for System.Drawing.Common powered purely by SkiaSharp. Run existing System.Drawing 2D graphics, imaging, typography, and print-preview code unmodified across Windows, Linux, macOS, Android, iOS, and WebAssembly / Browser without libgdipl…"
