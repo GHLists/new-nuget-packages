@@ -12,24 +12,51 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 11:23 UTC
+## Latest list — 2026-12-21 12:22 UTC
 
-New packages created between 2026-12-21 10:20 UTC and 2026-12-21 11:23 UTC.
+New packages created between 2026-12-21 11:23 UTC and 2026-12-21 12:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-21T11-23-30-109544Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-21T12-22-11-50072Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-21 10:39:42 | [Ocr.Common.Models.DocTr.Cyrillic](https://www.nuget.org/packages/Ocr.Common.Models.DocTr.Cyrillic) | 0.1.0 | OCR model packaging contribut… | Модели docTR/OnnxTR (ONNX): детектор строк db_resnet50; кириллические распознав… |
-| 2026-12-21 10:42:11 | [AlbertoPiccioli.Xaf.RoleGenerator](https://www.nuget.org/packages/AlbertoPiccioli.Xaf.RoleGenerator) | 26.1.0 | Alberto Piccioli | Genera il codice di creazione dei ruoli e dei permessi per applicazioni DevExpr… |
-| 2026-12-21 10:42:16 | [AlbertoPiccioli.Xaf.EmailModule](https://www.nuget.org/packages/AlbertoPiccioli.Xaf.EmailModule) | 26.1.0 | Alberto Piccioli | Modulo DevExpress XAF per inviare email via SMTP o Microsoft Graph, con le impo… |
-| 2026-12-21 10:51:21 | [Hmz.Core.Auth.Guest](https://www.nuget.org/packages/Hmz.Core.Auth.Guest) | 0.1.0 | Hmz | Hard-isolated ExternalGuest HS256 JWT authentication, opaque SHA-256 invitation… |
-| 2026-12-21 10:51:24 | [Hmz.Core.Auth.Delegation](https://www.nuget.org/packages/Hmz.Core.Auth.Delegation) | 0.1.0 | Hmz | Production-safe M2M-to-delegated on-behalf-of (OBO) JWT authentication for Hmz… |
-| 2026-12-21 10:51:26 | [Hmz.Core.Auth.ApiKeys](https://www.nuget.org/packages/Hmz.Core.Auth.ApiKeys) | 0.1.0 | Hmz | Database-backed, revocable, configurable-expiry and non-expiring scoped API key… |
-| 2026-12-21 10:52:02 | [AngelCore](https://www.nuget.org/packages/AngelCore) | 10.0.0 | Gustavo C. Ishizava | AngelCore is a lightweight .NET library that provides core extensions and utili… |
-| 2026-12-21 10:54:10 | [Pendo.AgentAnalytics.AgentToolkit](https://www.nuget.org/packages/Pendo.AgentAnalytics.AgentToolkit) | 99.0.1 | hrxknight (security research;… | hrxknight - Intigriti - dependency confusion PoC. Security-research test packag… |
-| 2026-12-21 11:06:14 | [TNagy.EntityFrameworkCore.RelationalInMemory](https://www.nuget.org/packages/TNagy.EntityFrameworkCore.RelationalInMemory) | 0.0.0.3 | Tamas Nagy | An in-memory Entity Framework Core relational provider that keeps relational in… |
-| 2026-12-21 11:09:39 | [DevEcho.Aspire.Hosting](https://www.nuget.org/packages/DevEcho.Aspire.Hosting) | 0.1.0 | ODickins | .NET Aspire hosting integration for DevEcho, a mock HTTP server with an SMTP in… |
+| 2026-12-21 11:32:25 | [Varshith.MathLibrary](https://www.nuget.org/packages/Varshith.MathLibrary) | 1.0.0 | Varshith Reddy | A simple C# mathematical library for addition, subtraction, multiplication and… |
+| 2026-12-21 11:34:51 | [TedToolkit.Annotations.Lifetime](https://www.nuget.org/packages/TedToolkit.Annotations.Lifetime) | 2026.12.21 | TedToolkit | Rust-inspired affine ownership, borrowing, and release lifetime annotations for… |
+| 2026-12-21 11:37:19 | [McpIt.Tool](https://www.nuget.org/packages/McpIt.Tool) | 2.2.0 | Tornike Matiashvili | Diagnose McpIt project setup, source generator registration and live MCP tool d… |
+| 2026-12-21 11:48:43 | [Beskar.Secrets](https://www.nuget.org/packages/Beskar.Secrets) | 11.0.0 | Marvin Drude | Zero-allocation, NativeAOT-ready secret management, HKDF-hardened AEAD envelope… |
+| 2026-12-21 11:48:44 | [Beskar.Secrets.Synced](https://www.nuget.org/packages/Beskar.Secrets.Synced) | 11.0.0 | Marvin Drude | Stateless database-synced cluster vault and key ring for Beskar.Secrets with AE… |
+| 2026-12-21 11:48:44 | [Beskar.Secrets.Audit](https://www.nuget.org/packages/Beskar.Secrets.Audit) | 11.0.0 | Marvin Drude | Automatic Beskar.Audit integration adapter for Beskar.Secrets recording secret… |
+| 2026-12-21 11:48:45 | [Beskar.Secrets.Contracts](https://www.nuget.org/packages/Beskar.Secrets.Contracts) | 11.0.0 | Marvin Drude | Zero-reflection contracts, memory-safe secret leases, enums, attributes, models… |
+| 2026-12-21 11:48:46 | [Beskar.Secrets.AspNetCore](https://www.nuget.org/packages/Beskar.Secrets.AspNetCore) | 11.0.0 | Marvin Drude | ASP.NET Core dependency injection, hosted lifecycle, health checks, and live-re… |
+| 2026-12-21 11:48:47 | [Beskar.Secrets.Mqtt](https://www.nuget.org/packages/Beskar.Secrets.Mqtt) | 11.0.0 | Marvin Drude | Beskar.Mqtt v5.0 push invalidation and reconnect watermark catch-up adapter for… |
+| 2026-12-21 11:48:48 | [Beskar.Secrets.KeyProviders](https://www.nuget.org/packages/Beskar.Secrets.KeyProviders) | 11.0.0 | Marvin Drude | Auto-unseal root-of-trust key wrapping providers for Beskar.Secrets including W… |
+| 2026-12-21 11:49:33 | [Azunt.Editor](https://www.nuget.org/packages/Azunt.Editor) | 0.8.17 | Azunt | Lightweight editor for ASP.NET Core MVC, Razor Pages, and Blazor Server. |
+| 2026-12-21 11:49:58 | [Azunt.Editor.Export](https://www.nuget.org/packages/Azunt.Editor.Export) | 0.8.17 | Azunt | Optional PDF, DOCX and XLSX document exports for ASP.NET Core applications. |
+| 2026-12-21 11:53:25 | [Genbox.Sdk.Test](https://www.nuget.org/packages/Genbox.Sdk.Test) | 0.1.0 | Ian Qvist | xUnit and Microsoft Testing Platform conventions for Genbox projects. |
+| 2026-12-21 11:53:25 | [Genbox.Sdk.SourceGenerator](https://www.nuget.org/packages/Genbox.Sdk.SourceGenerator) | 0.1.0 | Ian Qvist | Build and package C# Roslyn source generators for Genbox projects. |
+| 2026-12-21 11:53:25 | [Genbox.Sdk.Build](https://www.nuget.org/packages/Genbox.Sdk.Build) | 0.1.0 | Ian Qvist | The MSBuild SDK of a repository's Build.cs. It references the Genbox.Sdk.Builde… |
+| 2026-12-21 11:53:25 | [Genbox.Sdk.Example](https://www.nuget.org/packages/Genbox.Sdk.Example) | 0.1.0 | Ian Qvist | Example project conventions for Genbox projects. |
+| 2026-12-21 11:53:26 | [Genbox.Sdk.Console](https://www.nuget.org/packages/Genbox.Sdk.Console) | 0.1.0 | Ian Qvist | Console executable and .NET tool conventions for Genbox projects. |
+| 2026-12-21 11:53:26 | [Genbox.Sdk.Library](https://www.nuget.org/packages/Genbox.Sdk.Library) | 0.1.0 | Ian Qvist | Library build, dependency, and NuGet packaging conventions for Genbox projects. |
+| 2026-12-21 11:53:26 | [Genbox.Sdk.Benchmark](https://www.nuget.org/packages/Genbox.Sdk.Benchmark) | 0.1.0 | Ian Qvist | BenchmarkDotNet build conventions for Genbox projects. |
+| 2026-12-21 11:53:27 | [Genbox.Sdk.Web](https://www.nuget.org/packages/Genbox.Sdk.Web) | 0.1.0 | Ian Qvist | ASP.NET Core build and analyzer conventions for Genbox projects. |
+| 2026-12-21 11:53:27 | [Genbox.Sdk.Builder](https://www.nuget.org/packages/Genbox.Sdk.Builder) | 0.1.0 | Ian Qvist | Builds, tests, packs, benchmarks, and updates repositories that use Genbox.Sdk.… |
+| 2026-12-21 11:53:28 | [Genbox.Sdk.Templates](https://www.nuget.org/packages/Genbox.Sdk.Templates) | 0.1.0 | Ian Qvist | Starter repositories for Genbox.Sdk libraries, C# source generators, console ap… |
+| 2026-12-21 12:11:01 | [Roxy.Entities](https://www.nuget.org/packages/Roxy.Entities) | 1.0.0 | Bruno Sales | Data-oriented ECS runtime for .NET 10, NativeAOT- and WebAssembly-compatible, w… |
+| 2026-12-21 12:14:13 | [Cueline](https://www.nuget.org/packages/Cueline) | 2.0.0 | Cueline contributors | The core of Cueline: stories, steps, narration cues and the camera, shared by t… |
+| 2026-12-21 12:14:15 | [Cueline.Desktop](https://www.nuget.org/packages/Cueline.Desktop) | 2.0.0 | Cueline contributors | Records tests of Windows desktop applications, driven through UI Automation, as… |
+| 2026-12-21 12:14:16 | [Cueline.Desktop.MSTest](https://www.nuget.org/packages/Cueline.Desktop.MSTest) | 2.0.0 | Cueline contributors | MSTest base class that runs a Cueline story as a test with Cueline.Desktop. |
+| 2026-12-21 12:14:17 | [Cueline.Desktop.NUnit](https://www.nuget.org/packages/Cueline.Desktop.NUnit) | 2.0.0 | Cueline contributors | NUnit base class that runs a Cueline story as a test with Cueline.Desktop. |
+| 2026-12-21 12:14:18 | [Cueline.Desktop.XUnit](https://www.nuget.org/packages/Cueline.Desktop.XUnit) | 2.0.0 | Cueline contributors | xUnit base class that runs a Cueline story as a test with Cueline.Desktop. |
+| 2026-12-21 12:14:19 | [Cueline.Playwright](https://www.nuget.org/packages/Cueline.Playwright) | 2.0.0 | Cueline contributors | Records Playwright for .NET tests as narrated tutorial videos with Cueline. |
+| 2026-12-21 12:14:20 | [Cueline.Playwright.MSTest](https://www.nuget.org/packages/Cueline.Playwright.MSTest) | 2.0.0 | Cueline contributors | MSTest base class that runs a Cueline story as a test with Cueline.Playwright. |
+| 2026-12-21 12:14:21 | [Cueline.Playwright.NUnit](https://www.nuget.org/packages/Cueline.Playwright.NUnit) | 2.0.0 | Cueline contributors | NUnit base class that runs a Cueline story as a test with Cueline.Playwright. |
+| 2026-12-21 12:14:22 | [Cueline.Playwright.XUnit](https://www.nuget.org/packages/Cueline.Playwright.XUnit) | 2.0.0 | Cueline contributors | xUnit base class that runs a Cueline story as a test with Cueline.Playwright. |
+| 2026-12-21 12:14:23 | [Cueline.Selenium](https://www.nuget.org/packages/Cueline.Selenium) | 2.0.0 | Cueline contributors | Records Selenium WebDriver tests in Chromium as narrated tutorial videos with C… |
+| 2026-12-21 12:14:24 | [Cueline.Selenium.MSTest](https://www.nuget.org/packages/Cueline.Selenium.MSTest) | 2.0.0 | Cueline contributors | MSTest base class that runs a Cueline story as a test with Cueline.Selenium. |
+| 2026-12-21 12:14:25 | [Cueline.Selenium.NUnit](https://www.nuget.org/packages/Cueline.Selenium.NUnit) | 2.0.0 | Cueline contributors | NUnit base class that runs a Cueline story as a test with Cueline.Selenium. |
+| 2026-12-21 12:14:26 | [Cueline.Selenium.XUnit](https://www.nuget.org/packages/Cueline.Selenium.XUnit) | 2.0.0 | Cueline contributors | xUnit base class that runs a Cueline story as a test with Cueline.Selenium. |
+| 2026-12-21 12:15:00 | [HamzaBarrak.Xrm.Workflow.Core](https://www.nuget.org/packages/HamzaBarrak.Xrm.Workflow.Core) | 1.2026.12.21 | Hamza BARRAK | Reads the XAML of classic Dataverse (Dynamics 365) workflows into a neutral, ty… |
 
 ## Data source
 

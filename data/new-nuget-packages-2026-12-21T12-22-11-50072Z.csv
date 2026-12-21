@@ -1,0 +1,38 @@
+created_at,package,version,authors,description
+2026-12-21T11:32:25.35Z,Varshith.MathLibrary,1.0.0,Varshith Reddy,"A simple C# mathematical library for addition, subtraction, multiplication and division."
+2026-12-21T11:34:51.647Z,TedToolkit.Annotations.Lifetime,2026.12.21,TedToolkit,"Rust-inspired affine ownership, borrowing, and release lifetime annotations for .NET resources."
+2026-12-21T11:37:19.123Z,McpIt.Tool,2.2.0,Tornike Matiashvili,"Diagnose McpIt project setup, source generator registration and live MCP tool discovery with mcpit doctor."
+2026-12-21T11:48:43.063Z,Beskar.Secrets,11.0.0,Marvin Drude,"Zero-allocation, NativeAOT-ready secret management, HKDF-hardened AEAD envelope and stream encryption, versioned symmetric/asymmetric key rings, Shamir-sealed single-exe vaults, least-privilege ACLs, and bundled Roslyn source generator."
+2026-12-21T11:48:44.057Z,Beskar.Secrets.Synced,11.0.0,Marvin Drude,"Stateless database-synced cluster vault and key ring for Beskar.Secrets with AEAD row-AAD-bound logs (SQLite WAL and PostgreSQL), warm L1 RAM cache, encrypted snapshot compaction, and 2-phase sealing epoch rotation."
+2026-12-21T11:48:44.963Z,Beskar.Secrets.Audit,11.0.0,Marvin Drude,"Automatic Beskar.Audit integration adapter for Beskar.Secrets recording secret accesses, rotations, denials, unseals, and revocations into tamper-evident SHA-256 hash-chained audit trails."
+2026-12-21T11:48:45.82Z,Beskar.Secrets.Contracts,11.0.0,Marvin Drude,"Zero-reflection contracts, memory-safe secret leases, enums, attributes, models, and interfaces for Beskar.Secrets."
+2026-12-21T11:48:46.63Z,Beskar.Secrets.AspNetCore,11.0.0,Marvin Drude,"ASP.NET Core dependency injection, hosted lifecycle, health checks, and live-reloading IConfiguration integration for Beskar.Secrets."
+2026-12-21T11:48:47.37Z,Beskar.Secrets.Mqtt,11.0.0,Marvin Drude,Beskar.Mqtt v5.0 push invalidation and reconnect watermark catch-up adapter for Beskar.Secrets.Synced clusters.
+2026-12-21T11:48:48.27Z,Beskar.Secrets.KeyProviders,11.0.0,Marvin Drude,"Auto-unseal root-of-trust key wrapping providers for Beskar.Secrets including Windows DPAPI, HashiCorp Vault Transit, Azure Key Vault, AWS KMS, and passphrase wrapping."
+2026-12-21T11:49:33.383Z,Azunt.Editor,0.8.17,Azunt,"Lightweight editor for ASP.NET Core MVC, Razor Pages, and Blazor Server."
+2026-12-21T11:49:58.7Z,Azunt.Editor.Export,0.8.17,Azunt,"Optional PDF, DOCX and XLSX document exports for ASP.NET Core applications."
+2026-12-21T11:53:25.06Z,Genbox.Sdk.Test,0.1.0,Ian Qvist,xUnit and Microsoft Testing Platform conventions for Genbox projects.
+2026-12-21T11:53:25.403Z,Genbox.Sdk.SourceGenerator,0.1.0,Ian Qvist,Build and package C# Roslyn source generators for Genbox projects.
+2026-12-21T11:53:25.687Z,Genbox.Sdk.Build,0.1.0,Ian Qvist,The MSBuild SDK of a repository's Build.cs. It references the Genbox.Sdk.Builder of the same version and keeps the repository's build settings out of Build.cs.
+2026-12-21T11:53:25.993Z,Genbox.Sdk.Example,0.1.0,Ian Qvist,Example project conventions for Genbox projects.
+2026-12-21T11:53:26.31Z,Genbox.Sdk.Console,0.1.0,Ian Qvist,Console executable and .NET tool conventions for Genbox projects.
+2026-12-21T11:53:26.63Z,Genbox.Sdk.Library,0.1.0,Ian Qvist,"Library build, dependency, and NuGet packaging conventions for Genbox projects."
+2026-12-21T11:53:26.96Z,Genbox.Sdk.Benchmark,0.1.0,Ian Qvist,BenchmarkDotNet build conventions for Genbox projects.
+2026-12-21T11:53:27.273Z,Genbox.Sdk.Web,0.1.0,Ian Qvist,ASP.NET Core build and analyzer conventions for Genbox projects.
+2026-12-21T11:53:27.67Z,Genbox.Sdk.Builder,0.1.0,Ian Qvist,"Builds, tests, packs, benchmarks, and updates repositories that use Genbox.Sdk. A repository runs it from Build.cs through Genbox.Sdk.Build."
+2026-12-21T11:53:28.077Z,Genbox.Sdk.Templates,0.1.0,Ian Qvist,"Starter repositories for Genbox.Sdk libraries, C# source generators, console apps and web apps."
+2026-12-21T12:11:01.713Z,Roxy.Entities,1.0.0,Bruno Sales,"Data-oriented ECS runtime for .NET 10, NativeAOT- and WebAssembly-compatible, with archetype SoA chunk storage, zero-reflection queries, command buffers, parallel schedules, jobs, native allocators, world snapshots, and bundled Roslyn source generators and analyzers."
+2026-12-21T12:14:13.203Z,Cueline,2.0.0,Cueline contributors,"The core of Cueline: stories, steps, narration cues and the camera, shared by the Playwright, Selenium and Desktop packages."
+2026-12-21T12:14:15.18Z,Cueline.Desktop,2.0.0,Cueline contributors,"Records tests of Windows desktop applications, driven through UI Automation, as narrated tutorial videos with Cueline."
+2026-12-21T12:14:16.21Z,Cueline.Desktop.MSTest,2.0.0,Cueline contributors,MSTest base class that runs a Cueline story as a test with Cueline.Desktop.
+2026-12-21T12:14:17.27Z,Cueline.Desktop.NUnit,2.0.0,Cueline contributors,NUnit base class that runs a Cueline story as a test with Cueline.Desktop.
+2026-12-21T12:14:18.32Z,Cueline.Desktop.XUnit,2.0.0,Cueline contributors,xUnit base class that runs a Cueline story as a test with Cueline.Desktop.
+2026-12-21T12:14:19.37Z,Cueline.Playwright,2.0.0,Cueline contributors,Records Playwright for .NET tests as narrated tutorial videos with Cueline.
+2026-12-21T12:14:20.513Z,Cueline.Playwright.MSTest,2.0.0,Cueline contributors,MSTest base class that runs a Cueline story as a test with Cueline.Playwright.
+2026-12-21T12:14:21.58Z,Cueline.Playwright.NUnit,2.0.0,Cueline contributors,NUnit base class that runs a Cueline story as a test with Cueline.Playwright.
+2026-12-21T12:14:22.69Z,Cueline.Playwright.XUnit,2.0.0,Cueline contributors,xUnit base class that runs a Cueline story as a test with Cueline.Playwright.
+2026-12-21T12:14:23.75Z,Cueline.Selenium,2.0.0,Cueline contributors,Records Selenium WebDriver tests in Chromium as narrated tutorial videos with Cueline.
+2026-12-21T12:14:24.783Z,Cueline.Selenium.MSTest,2.0.0,Cueline contributors,MSTest base class that runs a Cueline story as a test with Cueline.Selenium.
+2026-12-21T12:14:25.803Z,Cueline.Selenium.NUnit,2.0.0,Cueline contributors,NUnit base class that runs a Cueline story as a test with Cueline.Selenium.
+2026-12-21T12:14:26.817Z,Cueline.Selenium.XUnit,2.0.0,Cueline contributors,xUnit base class that runs a Cueline story as a test with Cueline.Selenium.
+2026-12-21T12:15:00.067Z,HamzaBarrak.Xrm.Workflow.Core,1.2026.12.21,Hamza BARRAK,"Reads the XAML of classic Dataverse (Dynamics 365) workflows into a neutral, typed model: trigger, steps, conditions, values, waits, e-mails, child workflows, actions and custom workflow activities. The XAML is read as XML and never executed; unknown activities become unknown steps, the parser neve…"
