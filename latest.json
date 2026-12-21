@@ -1,10 +1,10 @@
 {
   "list": {
-    "count": 59,
-    "from": "2026-12-21T05:21:27.28976Z",
-    "path": "data/new-nuget-packages-2026-12-21T06-20-17-16768Z.csv",
-    "to": "2026-12-21T06:20:17.16768Z"
+    "count": 69,
+    "from": "2026-12-21T06:20:17.16768Z",
+    "path": "data/new-nuget-packages-2026-12-21T07-22-06-21419Z.csv",
+    "to": "2026-12-21T07:22:06.21419Z"
   },
   "source_truncated": false,
-  "window": "2026-12-21T06:20:17.16768Z"
+  "window": "2026-12-21T07:22:06.21419Z"
 }
