@@ -1,0 +1,45 @@
+created_at,package,version,authors,description
+2026-12-21T14:24:45.21Z,MasonLab.Json.TaggedUnions.OpenApi,0.2.0,MasonLab,"OpenAPI schemas for MasonLab.Json.TaggedUnions with Microsoft.AspNetCore.OpenApi: options.AddTaggedUnions() describes each tagged C# union as oneOf its cases, gives every object case its tag property as a required constant, and adds a discriminator with a mapping when every case is an object."
+2026-12-21T14:25:39.07Z,Plus.Logger,1.0.0,Plus Inovações,Host-composed structured logging with explicit field authorization and sanitization.
+2026-12-21T14:27:19.483Z,StoreCanvas.Hooks,0.7.1,Datapad,Sends StoreCanvas shop events to CampaignCanvas and Vouch.
+2026-12-21T14:27:20.15Z,StoreCanvas.Notifications.Email,0.7.1,Datapad,"Order emails for StoreCanvas, sent over SMTP or saved as files."
+2026-12-21T14:27:20.75Z,StoreCanvas.Automate,0.7.1,Datapad,"Gives Umbraco Automate a trigger for each StoreCanvas shop event: an order paid, shipped, cancelled or refunded, a failed payment, an abandoned cart, a stock change and an offer at checkout."
+2026-12-21T14:27:21.37Z,StoreCanvas.Notifications.CampaignCanvas,0.7.1,Datapad,"Gives StoreCanvas's emails the look of a CampaignCanvas email theme, and sends them through CampaignCanvas when StoreCanvas has no SMTP server."
+2026-12-21T14:27:21.99Z,StoreCanvas.Mcp,0.7.1,Datapad,"An MCP server in the Umbraco site, at /storecanvas/mcp, so the shop owner's AI agent can work with the shop. Each agent signs in with an API key the backoffice gives out, and the key's scopes decide which tools it gets."
+2026-12-21T14:27:22.597Z,StoreCanvas.Fulfillment.Gelato,0.7.1,Datapad,Sends paid StoreCanvas orders to Gelato to print and ship.
+2026-12-21T14:27:23.22Z,StoreCanvas.Shipping.FlatRate,0.7.1,Datapad,"Shipping for StoreCanvas: one rate, free above an order total."
+2026-12-21T14:27:23.883Z,StoreCanvas.Payments.PayPal,0.7.1,Datapad,Payments through PayPal Checkout for StoreCanvas.
+2026-12-21T14:27:24.543Z,StoreCanvas.Shipping.Sendcloud,0.7.1,Datapad,Carrier rates at checkout and shipping labels through Sendcloud for StoreCanvas.
+2026-12-21T14:27:25.147Z,StoreCanvas.Tax.EuropeanUnion,0.7.1,Datapad,"EU VAT for StoreCanvas: the shop's own rates, or the buyer's country's rate under OSS, and reverse charge for businesses with a VAT number checked in VIES."
+2026-12-21T14:27:25.807Z,StoreCanvas.Tax.Custom,0.7.1,Datapad,"A tax for StoreCanvas with your own name, rates and countries."
+2026-12-21T14:27:26.463Z,StoreCanvas.Tax.Canada,0.7.1,Datapad,"Canadian GST/HST for StoreCanvas, by the province in the postal code, with PST or QST where you collect it."
+2026-12-21T14:27:27.28Z,StoreCanvas.Umbraco,0.7.1,Datapad,"An online shop in Umbraco 17. Products and categories live in Content, and the backoffice gets a StoreCanvas section for products, orders and offers. It takes payments through Mollie, Stripe or PayPal, or by bank transfer, adds the tax for the Netherlands, the EU, the US or Canada, or a tax of your…"
+2026-12-21T14:27:27.973Z,StoreCanvas.Tax.Netherlands,0.7.1,Datapad,"Dutch BTW for StoreCanvas: 21%, 9% and 0%."
+2026-12-21T14:27:28.527Z,StoreCanvas.Inventory.Simple,0.7.1,Datapad,"Stock per SKU for StoreCanvas, taken when an order is paid."
+2026-12-21T14:27:29.18Z,StoreCanvas.Core,0.7.1,Datapad,"The core of StoreCanvas: catalog, cart, checkout, orders, money and totals, and the contracts that providers implement. It names no vendor."
+2026-12-21T14:27:29.76Z,StoreCanvas.Fulfillment.Printify,0.7.1,Datapad,Sends paid StoreCanvas orders to Printify to print and ship.
+2026-12-21T14:27:30.383Z,StoreCanvas.Payments.Mollie,0.7.1,Datapad,"Payments through Mollie, like iDEAL | Wero, for StoreCanvas."
+2026-12-21T14:27:31.017Z,StoreCanvas.Fulfillment.Printful,0.7.1,Datapad,Sends paid StoreCanvas orders to Printful to print and ship.
+2026-12-21T14:27:31.703Z,StoreCanvas.Payments.BankTransfer,0.7.1,Datapad,"Payment by bank transfer for StoreCanvas: the shopper transfers the money, and the merchant marks the order paid."
+2026-12-21T14:27:32.307Z,StoreCanvas.Offers,0.7.1,Datapad,"Offers for StoreCanvas: an amount or percentage off, 3 for 2, combinations, gifts and codes."
+2026-12-21T14:27:32.877Z,StoreCanvas.Shipping.Shippo,0.7.1,Datapad,"Carrier rates at checkout, shipping labels and address checks through Shippo for StoreCanvas."
+2026-12-21T14:27:33.533Z,StoreCanvas.Storefront,0.7.1,Datapad,"The shop's pages for StoreCanvas on Umbraco 17: the Block Grid blocks, catalog, cart, checkout and customer accounts, with their CSS and script. A headless shop leaves it out."
+2026-12-21T14:27:34.133Z,StoreCanvas.Tax.UnitedStates,0.7.1,Datapad,"US sales tax for StoreCanvas: the state's rate by ZIP code, with your own rate per state for local taxes."
+2026-12-21T14:27:34.72Z,StoreCanvas.Payments.Stripe,0.7.1,Datapad,"Payments through Stripe Checkout for StoreCanvas, with the shop or Link as the seller."
+2026-12-21T14:27:35.363Z,StoreCanvas.Catalog.Shopify,0.7.1,Datapad,Imports products from a Shopify store into StoreCanvas.
+2026-12-21T14:31:35.817Z,MasonLab.Vault.RabbitMQ,0.3.0,MasonLab,"Dynamic RabbitMQ users from the HashiCorp Vault or OpenBao RabbitMQ secrets engine for RabbitMQ.Client 7. VaultRabbitMQConnection holds one connection per vault user: the lease is renewed in the background, and when the vault issues a new user (max TTL reached, lease lost, ACCESS_REFUSED) a new con…"
+2026-12-21T14:31:37.223Z,MasonLab.Vault.Redis,0.3.0,MasonLab,"Rotating Redis ACL credentials from the HashiCorp Vault or OpenBao database secrets engine (redis-database-plugin, static and dynamic roles) for StackExchange.Redis. VaultRedisConnection keeps one ConnectionMultiplexer for its whole life: a rotated password or a new dynamic user is written into the…"
+2026-12-21T14:34:03.687Z,RanScheduler.Job,0.2.2,RanScheduler contributors,RanScheduler 的任务契约库（IJob、IJobExecuteContext 与执行结果类型），编写自定义任务只需引用它。
+2026-12-21T14:34:07.16Z,RanScheduler.Core,0.2.2,RanScheduler contributors,RanScheduler 分布式任务调度引擎核心库（调度、执行、集群与日志契约）。
+2026-12-21T14:34:09.7Z,RanScheduler.SerilogProvider,0.2.2,RanScheduler contributors,RanScheduler 的 Serilog 日志提供程序（控制台 / 文件 / MySQL sink）。
+2026-12-21T14:35:08.203Z,Active.Abp.EntityFrameworkCore,1.0.0,Abp.EntityFrameworkCore,Abp.EntityFrameworkCore
+2026-12-21T14:38:23.193Z,Active.Abp.ZeroCore.EntityFrameworkCore,1.0.0,Abp.ZeroCore.EntityFrameworkCore,Abp.ZeroCore.EntityFrameworkCore
+2026-12-21T14:38:44.737Z,Skyline.DataMiner.Tools.QActionHelperGenerator,1.0.4,SkylineCommunications,CLI tool that generates QAction_Helper.cs from a DataMiner protocol.xml file.
+2026-12-21T14:47:25.29Z,Hipcall.Sdk,1.0.8,"Abdulvahap Fansa, Hipcall",Hipcall API'leri ile entegrasyon sağlamak için resmi C# .NET 8 SDK'si. OAuth2 desteği ve tüm REST API endpointlerini içerir.
+2026-12-21T14:52:40.183Z,BlazorSugar,1.0.0,Edwin Abreu & BlazorSugar Contributors,"Modern, accessible, compound Blazor component library styled with Tailwind CSS v4 and OKLCH design tokens."
+2026-12-21T14:52:50.487Z,Qorkv.Client,1.7.0,QorKV Contributors,Zero-dependency async RESP2/3 .NET client for QorKV (Core Key-Value Engine).
+2026-12-21T14:54:54.827Z,Duckpanel,0.1.0,duckpanel,Duckpanel analytics and error reporting for .NET and Unity.
+2026-12-21T14:56:41.79Z,JT808.Protocol.Extensions.GBT28787,0.7.0,算神,基于JT808协议的GB/T 28787-2023城市公共汽电车车载智能终端与调度中心间数据通信协议(公交业务)扩展
+2026-12-21T15:03:23.383Z,ResulTus.Resilience,0.1.0,ResulTus Contributors,ResulTus - High-performance Result Pattern library for .NET
+2026-12-21T15:07:39.84Z,ResulTus.Resilience.DependencyInjection,0.1.0,ResulTus Contributors,ResulTus - High-performance Result Pattern library for .NET
+2026-12-21T15:10:34.423Z,NoesisVision.TechToolkit.Persistence,0.3.0,NoesisVision,"Persistence patterns that Noesis skills write .NET code with: a unit of work bound to a DI scope, Dapper repositories of root entities with optimistic locking on PostgreSQL, and decorators that make a use case, a command handler or an event handler a unit of work."
