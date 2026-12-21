@@ -1,0 +1,71 @@
+created_at,package,version,authors,description
+2026-12-21T17:22:34.143Z,BuildPulse.Sandbox,0.1.0,BuildPulse,".NET SDK for BuildPulse agent sandboxes: private Linux microVMs for AI agents, created in under a second."
+2026-12-21T17:26:17.3Z,Melanchall.DryWetMidi.Cli,9.0.0,melanchall,"Command-line tool built on top of the DryWetMIDI library. Provides commands to check DryWetMIDI functions on the current system (check-api), send data to an output MIDI endpoint (send), receive data from an input MIDI endpoint (receive) and list MIDI endpoints grouped by devices (list-endpoints)."
+2026-12-21T17:32:06.37Z,Shmuelie.Dsc.Cli,1.0.0,Shmueli Englard,"Portable, trim-safe, NativeAOT-compatible .NET 10 client wrapper for invoking the DSC v3 CLI with strongly-typed Shmuelie.Dsc.Json models."
+2026-12-21T17:32:06.88Z,Shmuelie.Dsc.ExportMatcher,1.0.0,Shmueli Englard,"Portable, NativeAOT-compatible in-memory matcher that ranks candidate DSC v3 exported configurations against a resolved configuration using resource alignment and property similarity."
+2026-12-21T17:32:07.437Z,Shmuelie.Dsc.Resources.PSResourceGet,1.0.0,Shmueli Englard,"Strongly-typed, NativeAOT-compatible .NET 10 DSC v3 resource models and System.Text.Json serializer context for Microsoft.PowerShell.PSResourceGet/PSResourceList."
+2026-12-21T17:32:07.96Z,Shmuelie.Dsc.Resources.Git,1.0.0,Shmueli Englard,"Strongly-typed, NativeAOT-compatible .NET 10 DSC v3 resource models and System.Text.Json serializer context for Microsoft.Git/Clone."
+2026-12-21T17:32:08.487Z,Shmuelie.Dsc.ResourceGen.Build,1.0.0,Shmueli Englard,MSBuild task and build targets for Shmuelie.Dsc.ResourceGen that generate strongly-typed DSC v3 resource models before CoreCompile so System.Text.Json source generation can consume emitted types.
+2026-12-21T17:32:08.763Z,Shmuelie.Dsc.Resources,1.0.0,Shmueli Englard,"Strongly-typed, NativeAOT-compatible .NET 10 resource models and System.Text.Json serializer context for the 14 concrete-schema DSC 3.0 built-in resources."
+2026-12-21T17:32:09.45Z,Shmuelie.Dsc.Resources.WindowsDeveloper,1.0.0,Shmueli Englard,"Strongly-typed, NativeAOT-compatible .NET 10 DSC v3 resource models and System.Text.Json serializer context for Microsoft.Windows.Developer resources (DeveloperMode, EnableDarkMode, ShowSecondsInClock, WindowsExplorer)."
+2026-12-21T17:32:09.92Z,Shmuelie.Dsc.Json,1.0.0,Shmueli Englard,"Strongly-typed, NativeAOT-compatible .NET 10 models and System.Text.Json source-generated serializer context for Microsoft DSC v3 configuration documents and operation results."
+2026-12-21T17:32:10.423Z,Shmuelie.Dsc.Yaml,1.0.0,Shmueli Englard,"Portable, trim-safe, NativeAOT-compatible YAML 1.2 serialization library for .dsc.yaml configuration documents and DSC v3 models using System.Text.Json source generation."
+2026-12-21T17:32:10.907Z,Shmuelie.Dsc.JsonRpc.Client,1.0.0,Shmueli Englard,"Portable, trim-safe, NativeAOT-compatible DSC v3 JSON-RPC 2.0 client library for communicating with DSC resource hosts and tools over stdio or streams."
+2026-12-21T17:32:11.393Z,Shmuelie.Dsc.Resources.FileSystem,1.0.0,Shmueli Englard,"Strongly-typed, NativeAOT-compatible .NET 10 DSC v3 resource models and System.Text.Json serializer context for Microsoft.Filesystem.File/Content."
+2026-12-21T17:32:11.903Z,Shmuelie.Dsc.ResourceGen,1.0.0,Shmueli Englard,"Generates NativeAOT-compatible, strongly-typed C# DSC v3 resource models and optional System.Text.Json serializer contexts from JSON Schemas or local dsc discovery."
+2026-12-21T17:32:12.27Z,Shmuelie.Dsc.Resources.WindowsUpdate,1.0.0,Shmueli Englard,"Strongly-typed, NativeAOT-compatible .NET 10 DSC v3 resource models and System.Text.Json serializer context for Microsoft.Windows/UpdateList."
+2026-12-21T17:32:12.737Z,Shmuelie.Dsc.Resources.Appx,1.0.0,Shmueli Englard,"Strongly-typed, NativeAOT-compatible .NET 10 DSC v3 resource models and System.Text.Json serializer context for Microsoft.Appx/Package."
+2026-12-21T17:32:13.207Z,Shmuelie.Dsc.JsonRpc.Server,1.0.0,Shmueli Englard,"Portable, trim-safe, NativeAOT-compatible DSC v3 JSON-RPC 2.0 server library for hosting strongly-typed .NET DSC resources over stdio or streams."
+2026-12-21T17:32:13.693Z,Shmuelie.Dsc.Resources.WinGet,1.0.0,Shmueli Englard,"Strongly-typed, NativeAOT-compatible .NET 10 DSC v3 resource models and System.Text.Json serializer context for Microsoft.WinGet/Package and WinGet resource metadata."
+2026-12-21T17:32:14.217Z,Shmuelie.Dsc.Resources.VisualStudio,1.0.0,Shmueli Englard,"Strongly-typed, NativeAOT-compatible .NET 10 DSC v3 resource models and System.Text.Json serializer context for Microsoft.VisualStudio.DSC/VSComponents."
+2026-12-21T17:41:03.46Z,PARO.HydroMan.PluginSDK,0.1.0,PARO Software B.V.,"SDK for native HydroMan plugins in C# (NativeAOT, win-x86): integrate hydraulic manifold designs with ERP, PDM and other enterprise systems."
+2026-12-21T17:41:30.527Z,QuantConnect.Brokerages.Etoro,2.5.18356,QuantConnect.Brokerages.Etoro,QuantConnect LEAN eToro Brokerage: eToro brokerage plugin for Lean
+2026-12-21T17:41:34.207Z,PARO.HydroSym.PluginSDK,0.1.0,PARO Software B.V.,"SDK for native HydroSym plugins in C# (NativeAOT, win-x86): integrate hydraulic schematics with ERP, PDM and other enterprise systems."
+2026-12-21T17:41:58.31Z,PARO.HydroPlugin.Templates,0.1.0,PARO Software B.V.,"dotnet new project templates for native HydroSym and HydroMan plugins (C#, NativeAOT, win-x86)."
+2026-12-21T17:42:44.557Z,OfficeIMO.Tool.linux-x64,4.0.0,Przemyslaw Klys,"Unified command-line interface for OfficeIMO document conversion, extraction, markup, provenance, output, intake, and capability discovery."
+2026-12-21T17:42:45.143Z,OfficeIMO.Tool.osx-x64,4.0.0,Przemyslaw Klys,"Unified command-line interface for OfficeIMO document conversion, extraction, markup, provenance, output, intake, and capability discovery."
+2026-12-21T17:42:47.2Z,OfficeIMO.Tool.linux-musl-x64,4.0.0,Przemyslaw Klys,"Unified command-line interface for OfficeIMO document conversion, extraction, markup, provenance, output, intake, and capability discovery."
+2026-12-21T17:43:02.827Z,OfficeIMO.Tool.win-x64,4.0.0,Przemyslaw Klys,"Unified command-line interface for OfficeIMO document conversion, extraction, markup, provenance, output, intake, and capability discovery."
+2026-12-21T17:44:53.577Z,OfficeIMO.Tool.win-arm64,4.0.0,Przemyslaw Klys,"Unified command-line interface for OfficeIMO document conversion, extraction, markup, provenance, output, intake, and capability discovery."
+2026-12-21T17:44:55.247Z,OfficeIMO.Tool.linux-musl-arm64,4.0.0,Przemyslaw Klys,"Unified command-line interface for OfficeIMO document conversion, extraction, markup, provenance, output, intake, and capability discovery."
+2026-12-21T17:44:56.19Z,OfficeIMO.Tool.osx-arm64,4.0.0,Przemyslaw Klys,"Unified command-line interface for OfficeIMO document conversion, extraction, markup, provenance, output, intake, and capability discovery."
+2026-12-21T17:45:10.337Z,OfficeIMO.Tool.linux-arm64,4.0.0,Przemyslaw Klys,"Unified command-line interface for OfficeIMO document conversion, extraction, markup, provenance, output, intake, and capability discovery."
+2026-12-21T17:45:34.447Z,OfficeIMO.Reporting,4.0.0,Przemyslaw Klys,"Shared data binding, execution and pagination for OfficeIMO reports."
+2026-12-21T17:45:36.38Z,OfficeIMO.Reporting.Crystal,4.0.0,Przemyslaw Klys,Native Crystal report input for OfficeIMO reporting.
+2026-12-21T17:45:38.247Z,OfficeIMO.Reporting.Rdl,4.0.0,Przemyslaw Klys,First-party import and export of RDL and RDLC report definitions.
+2026-12-21T17:45:47.41Z,OfficeIMO.Printing,4.0.0,Przemyslaw Klys,"Print PDF, XPS and image files to Windows printers, CUPS queues and IPP network printers from .NET."
+2026-12-21T17:45:50.44Z,OfficeIMO.Data.Parquet,4.0.0,Przemyslaw Klys,Managed Apache Parquet reading and writing through the OfficeIMO tabular data stack.
+2026-12-21T17:45:59.42Z,OfficeIMO.Tool.any,4.0.0,Przemyslaw Klys,"Unified command-line interface for OfficeIMO document conversion, extraction, markup, provenance, output, intake, and capability discovery."
+2026-12-21T17:45:59.807Z,OfficeIMO.Jupyter,4.0.0,Przemyslaw Klys,"Managed Jupyter Notebook document model, reader, and writer."
+2026-12-21T17:46:04.34Z,OfficeIMO.Reporting.Excel,4.0.0,Przemyslaw Klys,Tabular and paginated workbook export for prepared OfficeIMO reports.
+2026-12-21T17:46:05.767Z,OfficeIMO.Jupyter.PowerShell,4.0.0,Przemyslaw Klys,Run PowerShell cells in an explicitly started Jupyter notebook session.
+2026-12-21T17:46:07.55Z,OfficeIMO.Reader.Archives,4.0.0,Przemyslaw Klys,"Archive adapter for OfficeIMO.Reader modular ingestion: ZIP, 7z, RAR5, CAB, ar, cpio, plain or compressed TAR, single compressed files and optional MSI packages, with nested archives."
+2026-12-21T17:46:13.027Z,OfficeIMO.Visio.ChartForgeX,4.0.0,Przemyslaw Klys,"Converts ChartForgeX diagrams, topologies and other visual artifacts to editable Visio pages built with OfficeIMO.Visio."
+2026-12-21T17:46:13.733Z,OfficeIMO.Reporting.Html,4.0.0,Przemyslaw Klys,Fixed-page and responsive HTML export for prepared OfficeIMO reports.
+2026-12-21T17:46:22.067Z,OfficeIMO.Mobi,4.0.0,Przemyslaw Klys,"Read unencrypted PalmDOC, Mobipocket and Kindle Format 8 ebooks and write standalone AZW3 from EPUB."
+2026-12-21T17:46:23.637Z,OfficeIMO.Jupyter.Markdown,4.0.0,Przemyslaw Klys,Projects Jupyter notebooks into typed OfficeIMO Markdown documents.
+2026-12-21T17:46:26.58Z,OfficeIMO.Jupyter.Import,4.0.0,Przemyslaw Klys,"Bounded offline import of notebook scripts, publishing formats, Deepnote and Zeppelin into OfficeIMO.Jupyter."
+2026-12-21T17:46:28.36Z,OfficeIMO.Jupyter.Html,4.0.0,Przemyslaw Klys,Offline HTML export for Jupyter notebooks.
+2026-12-21T17:46:29.403Z,OfficeIMO.Comic,4.0.0,Przemyslaw Klys,"Read CBZ, CBT, CB7 and RAR5 CBR comics as fixed-layout publications or export them to CBZ."
+2026-12-21T17:46:29.77Z,OfficeIMO.Email.Pdf,4.0.0,Przemyslaw Klys,HTML-backed image and PDF rendering for OfficeIMO email documents.
+2026-12-21T17:46:30.747Z,OfficeIMO.Fb2,4.0.0,Przemyslaw Klys,Read FictionBook 2 XML and FB2.ZIP with bounded EPUB conversion.
+2026-12-21T17:46:37.727Z,OfficeIMO.Reader.Jupyter,4.0.0,Przemyslaw Klys,Bounded Jupyter Notebook adapter for OfficeIMO.Reader.
+2026-12-21T17:46:39.12Z,OfficeIMO.CodeGlyphX,4.0.0,Przemyslaw Klys,"Optional CodeGlyphX bridge: QR code and barcode rendering shared by the OfficeIMO Word, Excel, PowerPoint and PDF adapters, and typed conversion of CodeGlyphX symbols to OfficeIMO.Drawing scenes."
+2026-12-21T17:46:40.007Z,OfficeIMO.Reader.Access,4.0.0,Przemyslaw Klys,Access table and catalog adapter for OfficeIMO.Reader modular ingestion.
+2026-12-21T17:46:40.333Z,OfficeIMO.Jupyter.Pdf,4.0.0,Przemyslaw Klys,Offline PDF export for Jupyter notebooks.
+2026-12-21T17:46:41.527Z,OfficeIMO.Project.Pdf,4.0.0,Przemyslaw Klys,"Gantt, usage, network and timeline report export to PDF for Microsoft Project documents."
+2026-12-21T17:46:41.753Z,OfficeIMO.Reporting.Pdf,4.0.0,Przemyslaw Klys,PDF and page image export for paginated OfficeIMO reports.
+2026-12-21T17:46:43.053Z,OfficeIMO.Jupyter.Word,4.0.0,OfficeIMO.Jupyter.Word,Editable Word reports from saved Jupyter notebooks.
+2026-12-21T17:46:43.81Z,OfficeIMO.Reporting.Word,4.0.0,Przemyslaw Klys,Editable document export for prepared OfficeIMO reports.
+2026-12-21T17:46:44.79Z,OfficeIMO.Reporting.Rtf,4.0.0,Przemyslaw Klys,Editable RTF export for prepared OfficeIMO reports.
+2026-12-21T17:46:46.123Z,OfficeIMO.Reader.Project,4.0.0,Przemyslaw Klys,"Read task, resource and assignment tables from Microsoft Project files with OfficeIMO.Reader."
+2026-12-21T17:46:46.14Z,OfficeIMO.Reporting.Csv,4.0.0,Przemyslaw Klys,CSV export for prepared OfficeIMO report datasets.
+2026-12-21T17:46:46.803Z,OfficeIMO.Jupyter.Excel,4.0.0,OfficeIMO.Jupyter.Excel,CSV and Excel export of structured Jupyter notebook output.
+2026-12-21T17:46:47.733Z,OfficeIMO.Pdf.ChartForgeX,4.0.0,Przemyslaw Klys,"Places ChartForgeX charts, diagrams and other visual artifacts in PDF documents built with OfficeIMO.Pdf."
+2026-12-21T17:46:48.13Z,OfficeIMO.Word.ChartForgeX,4.0.0,Przemyslaw Klys,"Places ChartForgeX charts, diagrams and other visual artifacts in Word documents built with OfficeIMO.Word."
+2026-12-21T17:46:49.043Z,OfficeIMO.Excel.ChartForgeX,4.0.0,Przemyslaw Klys,"Places ChartForgeX charts, diagrams and other visual artifacts in Excel worksheets built with OfficeIMO.Excel."
+2026-12-21T17:46:49.437Z,OfficeIMO.PowerPoint.ChartForgeX,4.0.0,Przemyslaw Klys,"Places ChartForgeX charts, diagrams and other visual artifacts in PowerPoint slides built with OfficeIMO.PowerPoint."
+2026-12-21T17:51:05.38Z,Cratis.Showrunner.ControlRoom.Host,5.5.0,Cratis,"The control plane's end of the Showrunner control room tunnel: an ASP.NET Core gRPC endpoint that environments open an outbound, mutually authenticated connection to, the sessions it keeps, and the typed requests a control plane sends down them with a signed grant. No environment is ever called int…"
+2026-12-21T17:51:10.45Z,Cratis.Showrunner.ControlRoom,5.5.0,Cratis,"The Showrunner control room tunnel: the protocol of the outbound, mutually authenticated connection an environment opens to its control plane, the signed grants the control plane sends with a request, and the client that enrolls with the control plane's certificate authority. The control plane host…"
+2026-12-21T18:00:57.117Z,LibHaruSharp,1.0.0,herbat73,"A pure managed .NET port of the Haru Free PDF Library (libHaru). Create PDF documents from code with text, graphics, images, TrueType/Type1 fonts, CJK encodings, outlines, annotations, encryption and PDF/A metadata. No native dependencies."
+2026-12-21T18:08:58.847Z,MavLink.Net.CodeGen,0.0.2-alpha003,"jasells, MavLink.Net contributors",MSBuild task that generates split-layout MavLink.Net C# from MAVLink dialect XML at build time. Generated code is committed and regenerated only when its inputs change. Requires Python 3 on machines that regenerate.
