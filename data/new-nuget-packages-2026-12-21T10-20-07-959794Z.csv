@@ -1,0 +1,31 @@
+created_at,package,version,authors,description
+2026-12-21T09:19:45.633Z,FlyleafLib.Plugins.Whisper,1.0.0,SuRGeoNix,Generate Flyleaf subtitles locally with Whisper
+2026-12-21T09:19:48.16Z,Active.Abp,1.0.0,Abp,Abp
+2026-12-21T09:20:47.873Z,ContitApi.Mcp,1.0.0,Overbi,"Server MCP delle app Contit: collegamento OAuth dei client MCP (Claude, ChatGPT) con il login dell'IdP Contit"
+2026-12-21T09:20:54.363Z,AutopilotApi.Contracts,1.6.1,Overbi,Rappresentazione dei dati di scambio con le API pubbliche di Contit Autopilot (autopilotapi.contit.cloud)
+2026-12-21T09:20:56.257Z,AutopilotApi,1.6.1,Overbi,Client per la comunicazione con le API pubbliche di Contit Autopilot (autopilotapi.contit.cloud)
+2026-12-21T09:21:39.767Z,FlyleafLib.Plugins.M2M100,1.0.0,SuRGeoNix,Translate Flyleaf subtitles offline with M2M100
+2026-12-21T09:26:56.173Z,BlazorBoot,1.0.1,https://github.com/SimonCropp/BlazorBoot/graphs/contributors,"Starts a Blazor WebAssembly app reliably: retries a framework download that fails, keeps a large runtime in Cache Storage, and shows the app's version and why it could not start on its loading screen."
+2026-12-21T09:28:12.713Z,Saraff.DockPanelSuite,4.0.0,"Weifen Luo, Saraff and other contributors",The docking library for .Net Windows Forms development which mimics Visual Studio .Net.
+2026-12-21T09:33:15.987Z,VPet.TravelPet.Interface,1.0.0,LorisYounger,虚拟桌宠模拟器《旅行桌宠》DLC 的开源跨插件接口契约库（无 WPF 依赖）。用于第三方 MOD 接入旅行手机「其他软件」、旅行状态与控制、小屋与技能、更好旅行商店及零版银行。
+2026-12-21T09:34:24.423Z,Envisia.JsonLogic,7.0.0,Greg Dennis,"Unofficial build of JsonLogic from the MIT-licensed json-everything source, not affiliated with the json-everything project. JsonLogic built on the System.Text.Json namespace"
+2026-12-21T09:34:25.41Z,Envisia.JsonSchema.Net,9.7.3,Greg Dennis,"Unofficial build of JsonSchema.Net from the MIT-licensed json-everything source, not affiliated with the json-everything project. JSON Schema built on the System.Text.Json namespace"
+2026-12-21T09:34:26.257Z,Envisia.Json.More.Net,3.1.1,Greg Dennis,"Unofficial build of Json.More.Net from the MIT-licensed json-everything source, not affiliated with the json-everything project. Provides extended functionality for the System.Text.Json namespace."
+2026-12-21T09:34:27.033Z,Envisia.JsonPointer.Net,7.1.1,Greg Dennis,"Unofficial build of JsonPointer.Net from the MIT-licensed json-everything source, not affiliated with the json-everything project. JSON Pointer built on the System.Text.Json namespace"
+2026-12-21T09:36:29.507Z,Aspose.Diagram.FOSS,26.12.0,Aspose,"Aspose.Diagram FOSS for .NET is an MIT-licensed Microsoft Visio library for .NET. It provides an Aspose.Diagram-style API for creating, loading, editing, and saving Visio .vsdx formats. Developers can create diagrams from scratch as well as easily load existing files and manipulate the elements of…"
+2026-12-21T09:36:31.413Z,EdgePDF.Viewer.AspNet.Preview,12.6.0,RasterEdge,"RasterEdge EdgePDF ASP.NET Preview PDF Viewer: Read, preview PDF pages in ASP.NET Core web app: This package includes C# sample source code to read, load, preview Adobe PDF pages content in ASP.NET Core, MVC web app. EdgePDF - Online PDF Viewer, Reader for ASP.NET Core web app : * Generate PDFs fro…"
+2026-12-21T09:36:36.67Z,EdgePDF.Viewer.AspNet.Show,12.6.0,RasterEdge,"RasterEdge EdgePDF ASP.NET PDF Viewer: Read, show, navigate PDF contents online in web browser in ASP.NET Core web app: This package includes C# sample source code to read, load, show, nagivate PDF page content in web browser in ASP.NET Core, MVC web app. EdgePDF - Online PDF Viewer, Reader for ASP…"
+2026-12-21T09:38:45.993Z,Active.Abp.Web.Common,1.0.0,Abp.Web.Common,Abp.Web.Common
+2026-12-21T09:45:55.907Z,EasyCrudCore,1.0.0,EasyCrudProject,Package Description
+2026-12-21T09:45:59.09Z,Kemenkeu.HRIS.Authorization,1.0.2,Pusintek,Provides centralized Role-Based Access Control (RBAC) authorization for Kemenkeu HRIS applications through integration with the Kemenkeu IAM service.
+2026-12-21T09:46:41.303Z,Saraff.DockPanelSuite.ThemeVS2003,4.0.0,"Weifen Luo, Saraff and other contributors",Visual Studio 2003 theme for DockPanel Suite.
+2026-12-21T09:46:42.43Z,Saraff.DockPanelSuite.ThemeVS2005,4.0.0,"Weifen Luo, Saraff and other contributors",Visual Studio 2005 theme for DockPanel Suite.
+2026-12-21T09:46:43.88Z,Saraff.DockPanelSuite.ThemeVS2005Multithreading,4.0.0,"Weifen Luo, Saraff and other contributors",Visual Studio 2005 theme for DockPanel Suite with multiple UI thread support. (Not recommended)
+2026-12-21T09:46:45.293Z,Saraff.DockPanelSuite.ThemeVS2012,4.0.0,"Weifen Luo, Saraff and other contributors",Visual Studio 2012 themes for DockPanel Suite.
+2026-12-21T09:46:46.757Z,Saraff.DockPanelSuite.ThemeVS2013,4.0.0,"Weifen Luo, Saraff and other contributors",Visual Studio 2013 themes for DockPanel Suite.
+2026-12-21T09:46:48.17Z,Saraff.DockPanelSuite.ThemeVS2015,4.0.0,"Weifen Luo, Saraff and other contributors",Visual Studio 2015 themes for DockPanel Suite.
+2026-12-21T09:46:49.44Z,Saraff.DockPanelSuite.ThemeVS2022,4.0.0,"Weifen Luo, Saraff and other contributors",Visual Studio 2022 themes for DockPanel Suite.
+2026-12-21T09:46:50.657Z,Saraff.DockPanelSuite.ThemeVS2026,4.0.0,"Weifen Luo, Saraff and other contributors",Visual Studio 2026 themes for DockPanel Suite.
+2026-12-21T10:10:33.14Z,SharpTick.MySql,1.0.4,SharpTick,锋刃调度器 MySQL 存储实现，基于 MySqlConnector，支持分布式租约与节点心跳。
+2026-12-21T10:10:36.47Z,SharpTick.PostgreSql,1.0.4,SharpTick,锋刃调度器 PostgreSQL 存储实现，基于 Npgsql，支持分布式租约与节点心跳。
+2026-12-21T10:10:47.987Z,SharpTick.Redis,1.0.4,SharpTick,锋刃调度器 Redis 存储实现，基于 StackExchange.Redis，使用 SET NX 原子租约。

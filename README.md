@@ -12,39 +12,44 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 09:19 UTC
+## Latest list — 2026-12-21 10:20 UTC
 
-New packages created between 2026-12-21 08:19 UTC and 2026-12-21 09:19 UTC.
+New packages created between 2026-12-21 09:19 UTC and 2026-12-21 10:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-21T09-19-21-546232Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-21T10-20-07-959794Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-21 08:29:50 | [Egov.Integrations.Appointment](https://www.nuget.org/packages/Egov.Integrations.Appointment) | 10.0.1 | egov.md | A C# library for easy integration with the e-appointment.be appointment schedul… |
-| 2026-12-21 08:34:36 | [AwAUI.Arc.Planning](https://www.nuget.org/packages/AwAUI.Arc.Planning) | 0.3.0 | AwA.Arc | Reusable, controlled, AOT-safe planning and data visualization controls (GanttC… |
-| 2026-12-21 08:34:41 | [AwAUI.Arc.Reporting](https://www.nuget.org/packages/AwAUI.Arc.Reporting) | 0.3.0 | AwA.Arc | Zero-dependency band-based reporting engine, reflection-free expression evaluat… |
-| 2026-12-21 08:34:58 | [AwAUI.Arc.Spreadsheet](https://www.nuget.org/packages/AwAUI.Arc.Spreadsheet) | 0.3.0 | AwA.Arc | Calculable multi-sheet Spreadsheet control for AwAUI (sparse cell model, merged… |
-| 2026-12-21 08:41:50 | [Boardgammon.ChessTurn](https://www.nuget.org/packages/Boardgammon.ChessTurn) | 0.2.0 | poyeshsoftware | Convert chess move numbers and colors to half-move indices, parse PGN move labe… |
-| 2026-12-21 08:41:54 | [aliyun-net-sdk-promotion](https://www.nuget.org/packages/aliyun-net-sdk-promotion) | 1.0.0 | Alibaba Cloud | Alibaba Cloud SDK for .NET |
-| 2026-12-21 08:44:42 | [XDoc.TIFF.Compression](https://www.nuget.org/packages/XDoc.TIFF.Compression) | 12.6.0 | RasterEdge | RasterEdge XDoc.TIFF Compression library. Compress TIFF image C# Guide: This pa… |
-| 2026-12-21 08:44:46 | [XDoc.TIFF.Convert.JPG](https://www.nuget.org/packages/XDoc.TIFF.Convert.JPG) | 12.6.0 | RasterEdge | RasterEdge XDoc.TIFF library. Convert TIFF to JPG image C# Guide: This package… |
-| 2026-12-21 08:44:51 | [XDoc.TIFF.Convert.PDF](https://www.nuget.org/packages/XDoc.TIFF.Convert.PDF) | 12.6.0 | RasterEdge | RasterEdge XDoc.TIFF library. Convert TIFF to Adobe PDF file C# Guide: This pac… |
-| 2026-12-21 08:44:55 | [XDoc.TIFF.Convert.PDF2TIFF](https://www.nuget.org/packages/XDoc.TIFF.Convert.PDF2TIFF) | 12.6.0 | RasterEdge | RasterEdge XDoc.TIFF library. Convert PDF document to multi-page TIFF file C# G… |
-| 2026-12-21 08:44:58 | [XDoc.TIFF.Convert.PNG](https://www.nuget.org/packages/XDoc.TIFF.Convert.PNG) | 12.6.0 | RasterEdge | RasterEdge XDoc.TIFF library. Convert TIFF to PNG image C# Guide: This package… |
-| 2026-12-21 08:45:02 | [XDoc.TIFF.Metadata](https://www.nuget.org/packages/XDoc.TIFF.Metadata) | 12.6.0 | RasterEdge | RasterEdge XDoc.TIFF Metadata library. Read, update, edit TIFF image metadata (… |
-| 2026-12-21 08:45:06 | [XDoc.TIFF.Read](https://www.nuget.org/packages/XDoc.TIFF.Read) | 12.6.0 | RasterEdge | RasterEdge XDoc.TIFF library. Read, load multi-page TIFF file images C# Guide:… |
-| 2026-12-21 08:45:26 | [Poyesh.Tabular.DailyWindows](https://www.nuget.org/packages/Poyesh.Tabular.DailyWindows) | 0.1.0 | poyeshsoftware | Group date-sorted records by calendar day, fill gaps and calculate rolling tota… |
-| 2026-12-21 09:02:48 | [TNagy.Blazor.BrowserAI](https://www.nuget.org/packages/TNagy.Blazor.BrowserAI) | 0.0.0.3 | Tamas Nagy | Razor components and services that list, load and chat with small language mode… |
-| 2026-12-21 09:02:57 | [CanKit.Pro.CANopen.Cia406](https://www.nuget.org/packages/CanKit.Pro.CANopen.Cia406) | 1.8.0 | Dietmar Borgards | CiA 406 encoders for CANopen and J1939. Device simulation, parameter access and… |
-| 2026-12-21 09:02:59 | [CanKit.Pro.J1939.Diagnostics](https://www.nuget.org/packages/CanKit.Pro.J1939.Diagnostics) | 1.8.0 | Dietmar Borgards | SAE J1939-73 DM1 and DM2 decoding for CanKit.Pro. Read active and previously ac… |
-| 2026-12-21 09:03:01 | [CanKit.Pro.CANopen.Cia404](https://www.nuget.org/packages/CanKit.Pro.CANopen.Cia404) | 1.8.0 | Dietmar Borgards | CiA 404 measuring devices and closed-loop controllers for CANopen. Device simul… |
-| 2026-12-21 09:03:03 | [CanKit.Pro.J1939.Generator](https://www.nuget.org/packages/CanKit.Pro.J1939.Generator) | 1.8.0 | Dietmar Borgards | Incremental C# generator for J1939 messages and signals from explicitly selecte… |
-| 2026-12-21 09:03:04 | [CanKit.Pro.CANopen.Cia402](https://www.nuget.org/packages/CanKit.Pro.CANopen.Cia402) | 1.8.0 | Dietmar Borgards | Drives and motion control for CANopen (CiA 402 v5.0.0). Object catalogue, simul… |
-| 2026-12-21 09:03:07 | [CanKit.Pro.CANopen.Generator](https://www.nuget.org/packages/CanKit.Pro.CANopen.Generator) | 1.8.0 | Dietmar Borgards | Incremental C# generator for CANopen object dictionaries, SDO peers and fixed P… |
-| 2026-12-21 09:04:18 | [Jpcl.jpcli](https://www.nuget.org/packages/Jpcl.jpcli) | 2.4.0 | Clove Twilight | Command-line tools for checking, formatting, and converting JPCL configuration… |
-| 2026-12-21 09:04:19 | [Jpcl.jptui](https://www.nuget.org/packages/Jpcl.jptui) | 2.4.0 | Clove Twilight | Command-line tools for checking, formatting, and converting JPCL configuration… |
-| 2026-12-21 09:12:38 | [XDoc.PDF.Byte.Array](https://www.nuget.org/packages/XDoc.PDF.Byte.Array) | 12.6.0 | RasterEdge | RastereEdge XDoc.PDF C# PDF to byte array sdk supports C# developers to convert… |
-| 2026-12-21 09:12:49 | [XDoc.PDF.Draw](https://www.nuget.org/packages/XDoc.PDF.Draw) | 12.6.0 | RasterEdge | RastereEdge XDoc.PDF C# PDF Drawing and Graphics Library supports C# developers… |
+| 2026-12-21 09:19:45 | [FlyleafLib.Plugins.Whisper](https://www.nuget.org/packages/FlyleafLib.Plugins.Whisper) | 1.0.0 | SuRGeoNix | Generate Flyleaf subtitles locally with Whisper |
+| 2026-12-21 09:19:48 | [Active.Abp](https://www.nuget.org/packages/Active.Abp) | 1.0.0 | Abp | Abp |
+| 2026-12-21 09:20:47 | [ContitApi.Mcp](https://www.nuget.org/packages/ContitApi.Mcp) | 1.0.0 | Overbi | Server MCP delle app Contit: collegamento OAuth dei client MCP (Claude, ChatGPT… |
+| 2026-12-21 09:20:54 | [AutopilotApi.Contracts](https://www.nuget.org/packages/AutopilotApi.Contracts) | 1.6.1 | Overbi | Rappresentazione dei dati di scambio con le API pubbliche di Contit Autopilot (… |
+| 2026-12-21 09:20:56 | [AutopilotApi](https://www.nuget.org/packages/AutopilotApi) | 1.6.1 | Overbi | Client per la comunicazione con le API pubbliche di Contit Autopilot (autopilot… |
+| 2026-12-21 09:21:39 | [FlyleafLib.Plugins.M2M100](https://www.nuget.org/packages/FlyleafLib.Plugins.M2M100) | 1.0.0 | SuRGeoNix | Translate Flyleaf subtitles offline with M2M100 |
+| 2026-12-21 09:26:56 | [BlazorBoot](https://www.nuget.org/packages/BlazorBoot) | 1.0.1 | https://github.com/SimonCropp… | Starts a Blazor WebAssembly app reliably: retries a framework download that fai… |
+| 2026-12-21 09:28:12 | [Saraff.DockPanelSuite](https://www.nuget.org/packages/Saraff.DockPanelSuite) | 4.0.0 | Weifen Luo, Saraff and other… | The docking library for .Net Windows Forms development which mimics Visual Stud… |
+| 2026-12-21 09:33:15 | [VPet.TravelPet.Interface](https://www.nuget.org/packages/VPet.TravelPet.Interface) | 1.0.0 | LorisYounger | 虚拟桌宠模拟器《旅行桌宠》DLC 的开源跨插件接口契约库（无 WPF 依赖）。用于第三方 MOD 接入旅行手机「其他软件」、旅行状态与控制、小屋与技能、更好旅… |
+| 2026-12-21 09:34:24 | [Envisia.JsonLogic](https://www.nuget.org/packages/Envisia.JsonLogic) | 7.0.0 | Greg Dennis | Unofficial build of JsonLogic from the MIT-licensed json-everything source, not… |
+| 2026-12-21 09:34:25 | [Envisia.JsonSchema.Net](https://www.nuget.org/packages/Envisia.JsonSchema.Net) | 9.7.3 | Greg Dennis | Unofficial build of JsonSchema.Net from the MIT-licensed json-everything source… |
+| 2026-12-21 09:34:26 | [Envisia.Json.More.Net](https://www.nuget.org/packages/Envisia.Json.More.Net) | 3.1.1 | Greg Dennis | Unofficial build of Json.More.Net from the MIT-licensed json-everything source,… |
+| 2026-12-21 09:34:27 | [Envisia.JsonPointer.Net](https://www.nuget.org/packages/Envisia.JsonPointer.Net) | 7.1.1 | Greg Dennis | Unofficial build of JsonPointer.Net from the MIT-licensed json-everything sourc… |
+| 2026-12-21 09:36:29 | [Aspose.Diagram.FOSS](https://www.nuget.org/packages/Aspose.Diagram.FOSS) | 26.12.0 | Aspose | Aspose.Diagram FOSS for .NET is an MIT-licensed Microsoft Visio library for .NE… |
+| 2026-12-21 09:36:31 | [EdgePDF.Viewer.AspNet.Preview](https://www.nuget.org/packages/EdgePDF.Viewer.AspNet.Preview) | 12.6.0 | RasterEdge | RasterEdge EdgePDF ASP.NET Preview PDF Viewer: Read, preview PDF pages in ASP.N… |
+| 2026-12-21 09:36:36 | [EdgePDF.Viewer.AspNet.Show](https://www.nuget.org/packages/EdgePDF.Viewer.AspNet.Show) | 12.6.0 | RasterEdge | RasterEdge EdgePDF ASP.NET PDF Viewer: Read, show, navigate PDF contents online… |
+| 2026-12-21 09:38:45 | [Active.Abp.Web.Common](https://www.nuget.org/packages/Active.Abp.Web.Common) | 1.0.0 | Abp.Web.Common | Abp.Web.Common |
+| 2026-12-21 09:45:55 | [EasyCrudCore](https://www.nuget.org/packages/EasyCrudCore) | 1.0.0 | EasyCrudProject | Package Description |
+| 2026-12-21 09:45:59 | [Kemenkeu.HRIS.Authorization](https://www.nuget.org/packages/Kemenkeu.HRIS.Authorization) | 1.0.2 | Pusintek | Provides centralized Role-Based Access Control (RBAC) authorization for Kemenke… |
+| 2026-12-21 09:46:41 | [Saraff.DockPanelSuite.ThemeVS2003](https://www.nuget.org/packages/Saraff.DockPanelSuite.ThemeVS2003) | 4.0.0 | Weifen Luo, Saraff and other… | Visual Studio 2003 theme for DockPanel Suite. |
+| 2026-12-21 09:46:42 | [Saraff.DockPanelSuite.ThemeVS2005](https://www.nuget.org/packages/Saraff.DockPanelSuite.ThemeVS2005) | 4.0.0 | Weifen Luo, Saraff and other… | Visual Studio 2005 theme for DockPanel Suite. |
+| 2026-12-21 09:46:43 | [Saraff.DockPanelSuite.ThemeVS2005Multithreading](https://www.nuget.org/packages/Saraff.DockPanelSuite.ThemeVS2005Multithreading) | 4.0.0 | Weifen Luo, Saraff and other… | Visual Studio 2005 theme for DockPanel Suite with multiple UI thread support. (… |
+| 2026-12-21 09:46:45 | [Saraff.DockPanelSuite.ThemeVS2012](https://www.nuget.org/packages/Saraff.DockPanelSuite.ThemeVS2012) | 4.0.0 | Weifen Luo, Saraff and other… | Visual Studio 2012 themes for DockPanel Suite. |
+| 2026-12-21 09:46:46 | [Saraff.DockPanelSuite.ThemeVS2013](https://www.nuget.org/packages/Saraff.DockPanelSuite.ThemeVS2013) | 4.0.0 | Weifen Luo, Saraff and other… | Visual Studio 2013 themes for DockPanel Suite. |
+| 2026-12-21 09:46:48 | [Saraff.DockPanelSuite.ThemeVS2015](https://www.nuget.org/packages/Saraff.DockPanelSuite.ThemeVS2015) | 4.0.0 | Weifen Luo, Saraff and other… | Visual Studio 2015 themes for DockPanel Suite. |
+| 2026-12-21 09:46:49 | [Saraff.DockPanelSuite.ThemeVS2022](https://www.nuget.org/packages/Saraff.DockPanelSuite.ThemeVS2022) | 4.0.0 | Weifen Luo, Saraff and other… | Visual Studio 2022 themes for DockPanel Suite. |
+| 2026-12-21 09:46:50 | [Saraff.DockPanelSuite.ThemeVS2026](https://www.nuget.org/packages/Saraff.DockPanelSuite.ThemeVS2026) | 4.0.0 | Weifen Luo, Saraff and other… | Visual Studio 2026 themes for DockPanel Suite. |
+| 2026-12-21 10:10:33 | [SharpTick.MySql](https://www.nuget.org/packages/SharpTick.MySql) | 1.0.4 | SharpTick | 锋刃调度器 MySQL 存储实现，基于 MySqlConnector，支持分布式租约与节点心跳。 |
+| 2026-12-21 10:10:36 | [SharpTick.PostgreSql](https://www.nuget.org/packages/SharpTick.PostgreSql) | 1.0.4 | SharpTick | 锋刃调度器 PostgreSQL 存储实现，基于 Npgsql，支持分布式租约与节点心跳。 |
+| 2026-12-21 10:10:47 | [SharpTick.Redis](https://www.nuget.org/packages/SharpTick.Redis) | 1.0.4 | SharpTick | 锋刃调度器 Redis 存储实现，基于 StackExchange.Redis，使用 SET NX 原子租约。 |
 
 ## Data source
 
