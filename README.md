@@ -12,24 +12,36 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 16:20 UTC
+## Latest list — 2026-12-21 17:20 UTC
 
-New packages created between 2026-12-21 15:20 UTC and 2026-12-21 16:20 UTC.
+New packages created between 2026-12-21 16:20 UTC and 2026-12-21 17:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-21T16-20-17-231557Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-21T17-20-17-360608Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-21 15:24:14 | [Crumpled.UmbracoHostedMcp.ExternalLogin](https://www.nuget.org/packages/Crumpled.UmbracoHostedMcp.ExternalLogin) | 1.0.0 | Crumpled Dog | Lets people choose their backoffice sign-in provider (Umbraco ID, Entra, Okta a… |
-| 2026-12-21 15:31:34 | [Syndex.Firetail.NET](https://www.nuget.org/packages/Syndex.Firetail.NET) | 1.0.0 | SYNDEX | SYNDEX Firetail .NET SDK |
-| 2026-12-21 15:33:29 | [SqlMigrationGuard.Analyzers](https://www.nuget.org/packages/SqlMigrationGuard.Analyzers) | 4.0.0 | Pratik C. Ghag | Real-time Roslyn Analyzer and CodeFix provider for EF Core C# migrations (SMG00… |
-| 2026-12-21 15:39:40 | [HarfBuzz.Net](https://www.nuget.org/packages/HarfBuzz.Net) | 26.12.9695 | Curiosity GmbH | A pure C# port of the HarfBuzz text shaping engine: OpenType font parsing, shap… |
-| 2026-12-21 15:45:49 | [Packata.Provisioners.Arrow](https://www.nuget.org/packages/Packata.Provisioners.Arrow) | 1.66.0 | Cédric L. Charlier | Optional Arrow-native database transfer negotiation for Packata provisioning. |
-| 2026-12-21 15:46:19 | [TabbedWindow.WinForms.Scintilla](https://www.nuget.org/packages/TabbedWindow.WinForms.Scintilla) | 1.5.0 | Wouter Saaltink | The dark and light colours of TabbedWindow.WinForms for the Scintilla editor (S… |
-| 2026-12-21 15:47:55 | [Cosmospro.Net.NF3e](https://www.nuget.org/packages/Cosmospro.Net.NF3e) | 2026.12.21.1545 | Cosmospro | Biblioteca para emissão da NF3e - Nota Fiscal de Energia Elétrica Eletrônica (m… |
-| 2026-12-21 15:48:52 | [Parlam.TMS.ContentHub.Optimizely](https://www.nuget.org/packages/Parlam.TMS.ContentHub.Optimizely) | 1.0.2 | Parlam | Add-on that opens the Parlam TMS Content Hub translation app from Optimizely CM… |
-| 2026-12-21 15:48:53 | [Parlam.TMS.ContentHub.Umbraco](https://www.nuget.org/packages/Parlam.TMS.ContentHub.Umbraco) | 1.0.8 | Parlam | Backoffice extension that opens the Parlam TMS Content Hub translation app from… |
-| 2026-12-21 15:49:57 | [Jhanmn.PdfView](https://www.nuget.org/packages/Jhanmn.PdfView) | 0.1.0 | Jhanmn, PdfViewer.Avalonia co… | Avalonia UI PDF viewer controls (PdfView, PdfViewer) rendered with Avalonia's S… |
+| 2026-12-21 16:30:31 | [Togglemint.Cli](https://www.nuget.org/packages/Togglemint.Cli) | 0.1.0 | Togglemint | The togglemint command-line tool: save an environment's flag rules to a file (o… |
+| 2026-12-21 16:30:31 | [Togglemint.OpenFeature](https://www.nuget.org/packages/Togglemint.OpenFeature) | 0.1.0 | Togglemint | OpenFeature provider for Togglemint: in-process evaluation through the .NET SDK… |
+| 2026-12-21 16:30:32 | [Togglemint.Client](https://www.nuget.org/packages/Togglemint.Client) | 0.1.0 | Togglemint | .NET SDK for Togglemint: local flag evaluation with live updates for servers, r… |
+| 2026-12-21 16:40:05 | [Acta](https://www.nuget.org/packages/Acta) | 1.0.0 | Marko Voncina | Durable execution for .NET: workflows and jobs as plain C# handlers, with recor… |
+| 2026-12-21 16:40:05 | [Acta.SqlServer](https://www.nuget.org/packages/Acta.SqlServer) | 1.0.0 | Marko Voncina | Acta on SQL Server: durable workflows and jobs for .NET, stored as rows in the… |
+| 2026-12-21 16:40:05 | [Acta.Sqlite](https://www.nuget.org/packages/Acta.Sqlite) | 1.0.0 | Marko Voncina | Acta on SQLite: durable workflows and jobs for .NET in one embedded database fi… |
+| 2026-12-21 16:40:06 | [Acta.Dashboard](https://www.nuget.org/packages/Acta.Dashboard) | 1.0.0 | Marko Voncina | Acta.Dashboard is the embedded web dashboard for Acta, a Svelte app the host se… |
+| 2026-12-21 16:40:06 | [Acta.Postgres](https://www.nuget.org/packages/Acta.Postgres) | 1.0.0 | Marko Voncina | Acta on PostgreSQL: durable workflows and jobs for .NET, stored as rows in the… |
+| 2026-12-21 16:40:06 | [Acta.AspNetCore](https://www.nuget.org/packages/Acta.AspNetCore) | 1.0.0 | Marko Voncina | Acta.AspNetCore maps the Acta HTTP API: query endpoints over IJobs, optional jo… |
+| 2026-12-21 16:40:07 | [Acta.EntityFrameworkCore](https://www.nuget.org/packages/Acta.EntityFrameworkCore) | 1.0.0 | Marko Voncina | Acta.EntityFrameworkCore stages an Acta job on a DbContext, and the context's S… |
+| 2026-12-21 16:40:07 | [Acta.Testing](https://www.nuget.org/packages/Acta.Testing) | 1.0.0 | Marko Voncina | Acta.Testing provides ActaTestHost, a test-framework-agnostic harness (xUnit, N… |
+| 2026-12-21 16:41:12 | [RealtimeRegister](https://www.nuget.org/packages/RealtimeRegister) | 0.1.0 | Realtime Register BV | The .NET client for the Realtime Register API: domains, contacts, DNS, SSL cert… |
+| 2026-12-21 16:47:28 | [CloudyWing.DesktopKit.Core](https://www.nuget.org/packages/CloudyWing.DesktopKit.Core) | 0.1.0 | 周尚緯 | 桌面 App 的核心共用套件，提供原子檔案儲存、泛型 JSON 設定儲存（含設定檔版本遷移與出廠範本）、使用者資料目錄、輪替檔案記錄、忙碌狀態協調（含作業鍵觀… |
+| 2026-12-21 16:47:29 | [CloudyWing.DesktopKit.Hosting](https://www.nuget.org/packages/CloudyWing.DesktopKit.Hosting) | 0.1.0 | 周尚緯 | DesktopKit 的 WPF Blazor Hybrid 啟動流程組裝：以 Generic Host 建立服務容器，依固定順序執行 Velopack、We… |
+| 2026-12-21 16:47:30 | [CloudyWing.DesktopKit.MudBlazor](https://www.nuget.org/packages/CloudyWing.DesktopKit.MudBlazor) | 0.1.0 | 周尚緯 | 桌面 App 的 MudBlazor 共用套件，提供共用調色盤、主題模式偏好與切換選單、基底 CSS、版面骨架與頁面標題、設定頁共用區塊（外觀、關閉行為、開機… |
+| 2026-12-21 16:47:31 | [CloudyWing.DesktopKit.Security](https://www.nuget.org/packages/CloudyWing.DesktopKit.Security) | 0.1.0 | 周尚緯 | 桌面 App 的機密保護套件，提供以 Windows DPAPI 保護位元組與字串的介面與實作。只支援 Windows。 |
+| 2026-12-21 16:47:33 | [CloudyWing.DesktopKit.Testing.Components](https://www.nuget.org/packages/CloudyWing.DesktopKit.Testing.Components) | 0.1.0 | 周尚緯 | DesktopKit 的 bUnit 元件測試支援：寬鬆 JSInterop 與 MudBlazor 服務的測試基底、對話框與彈出層容器、依文字與標籤查詢元素… |
+| 2026-12-21 16:47:34 | [CloudyWing.DesktopKit.Testing.Desktop](https://www.nuget.org/packages/CloudyWing.DesktopKit.Testing.Desktop) | 0.1.0 | 周尚緯 | DesktopKit 的 FlaUI 桌面 UI 測試支援：以暫存資料目錄啟動 App、等待啟動完成標記、依名稱與型別等待元素、讀取 WebView 內對話框… |
+| 2026-12-21 16:47:35 | [CloudyWing.DesktopKit.Updates](https://www.nuget.org/packages/CloudyWing.DesktopKit.Updates) | 0.1.0 | 周尚緯 | 桌面 App 的更新套件，包裝 Velopack 並提供更新狀態機、套用前檢查與 Hook、啟動與定時檢查，以及以忙碌協調器判定的更新閘門。不依賴 Blazo… |
+| 2026-12-21 16:47:36 | [CloudyWing.DesktopKit.Updates.MudBlazor](https://www.nuget.org/packages/CloudyWing.DesktopKit.Updates.MudBlazor) | 0.1.0 | 周尚緯 | 桌面 App 的更新設定元件，提供更新設定面板、AppBar「可套用」更新提示與啟動觸發元件。 |
+| 2026-12-21 16:47:38 | [CloudyWing.DesktopKit.Wpf](https://www.nuget.org/packages/CloudyWing.DesktopKit.Wpf) | 0.1.0 | 周尚緯 | 桌面 App 的 WPF 宿主共用套件，提供 BlazorWebView 宿主、WebView 權限預設拒絕、WebView 重建、單一執行個體與啟動參數傳遞… |
+| 2026-12-21 17:02:39 | [CloudyWing.DesktopKit.Templates](https://www.nuget.org/packages/CloudyWing.DesktopKit.Templates) | 0.1.0 | 周尚緯 | DesktopKit 的 dotnet new 專案範本：產生以 DesktopKit.Hosting 啟動、介面採用 MudBlazor 的 WPF Bla… |
 
 ## Data source
 
