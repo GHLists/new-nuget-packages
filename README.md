@@ -12,31 +12,27 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 20:19 UTC
+## Latest list — 2026-12-21 21:21 UTC
 
-New packages created between 2026-12-21 19:20 UTC and 2026-12-21 20:19 UTC.
+New packages created between 2026-12-21 20:19 UTC and 2026-12-21 21:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-21T20-19-14-840849Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-21T21-21-48-099827Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-21 19:24:04 | [Fedor.Vasiliev.MathKit](https://www.nuget.org/packages/Fedor.Vasiliev.MathKit) | 1.0.0 | Федор Васильев | Библиотека для лабораторной работы №5. Публичный класс Calculator выполняет чет… |
-| 2026-12-21 19:24:17 | [OpenId.AppAuth.Android](https://www.nuget.org/packages/OpenId.AppAuth.Android) | 0.11.1 | Howard Good | Android .NET bindings for OpenId.AppAuth Library. |
-| 2026-12-21 19:31:25 | [MsalAngularTester.AspNetCore](https://www.nuget.org/packages/MsalAngularTester.AspNetCore) | 1.0.0 | ranouf | Test JWT support for Playwright scenarios using msal-angular-tester and a real… |
-| 2026-12-21 19:31:57 | [TalosStep.Gherkin](https://www.nuget.org/packages/TalosStep.Gherkin) | 0.1.0 | TalosStep | TalosStep Windows application testing. Gherkin |
-| 2026-12-21 19:31:58 | [TalosStep](https://www.nuget.org/packages/TalosStep) | 0.1.0 | TalosStep | TalosStep application testing. Fluent scenarios, settings and evidence. Runs on… |
-| 2026-12-21 19:31:59 | [TalosStep.Lifecycle](https://www.nuget.org/packages/TalosStep.Lifecycle) | 0.1.0 | TalosStep | TalosStep cross-platform application lifecycle management |
-| 2026-12-21 19:32:00 | [TalosStep.Core](https://www.nuget.org/packages/TalosStep.Core) | 0.1.0 | TalosStep | TalosStep Windows application testing. Core |
-| 2026-12-21 19:32:01 | [TalosStep.Windows](https://www.nuget.org/packages/TalosStep.Windows) | 0.1.0 | TalosStep | TalosStep desktop backend for Windows. UI Automation, window capture and video… |
-| 2026-12-21 19:39:10 | [Company.GeneralNotifications.Orchestrator](https://www.nuget.org/packages/Company.GeneralNotifications.Orchestrator) | 1.0.0 | Edrees Dbwon | Notification orchestrator library for processing and routing SMS/OTP messages. |
-| 2026-12-21 19:48:07 | [Klab.Toolkit.Messaging.PostgreSql](https://www.nuget.org/packages/Klab.Toolkit.Messaging.PostgreSql) | 4.3.0 | Burak Kizilkaya | Package Description |
-| 2026-12-21 19:52:52 | [TCProgramIntegration.WebResourcesAsCode](https://www.nuget.org/packages/TCProgramIntegration.WebResourcesAsCode) | 1.0.0 | Mohammed Elhasnaoui, MscrmToo… | Work on Dataverse web resources in your editor. Watch linked files, compare loc… |
-| 2026-12-21 19:55:30 | [DustyPig.VFDO](https://www.nuget.org/packages/DustyPig.VFDO) | 1.0.0.4 | DustyPig.tv | DustyPig VirtualFileDataObject |
-| 2026-12-21 19:55:38 | [b4n1-enc](https://www.nuget.org/packages/b4n1-enc) | 0.2.0 | Bani Montoya | Seal a file with a passphrase and open it anywhere: thin .NET wrapper around th… |
-| 2026-12-21 20:04:01 | [Fetchly](https://www.nuget.org/packages/Fetchly) | 0.2.0 | o0lp | HTTP request and response helpers for API testing. |
-| 2026-12-21 20:10:28 | [Waitr.Playwright](https://www.nuget.org/packages/Waitr.Playwright) | 0.1.0 | o0lp | Reusable Playwright locator and page readiness waits. |
-| 2026-12-21 20:10:29 | [Waitr](https://www.nuget.org/packages/Waitr) | 0.1.0 | o0lp | Framework-neutral asynchronous condition and value polling. |
-| 2026-12-21 20:10:29 | [Waitr.Selenium](https://www.nuget.org/packages/Waitr.Selenium) | 0.1.0 | o0lp | Selenium-specific explicit waits and implicit-wait scopes. |
+| 2026-12-21 20:32:54 | [Shmuelie.Dsc.Tools.DevTools](https://www.nuget.org/packages/Shmuelie.Dsc.Tools.DevTools) | 1.1.0 | Shmueli Englard | Cross-platform DSC v3 CLI and JSON-RPC 2.0 resource tool hosting Shmuelie.Dsc.D… |
+| 2026-12-21 20:32:55 | [Shmuelie.Dsc.Tools.FileSystem](https://www.nuget.org/packages/Shmuelie.Dsc.Tools.FileSystem) | 1.1.0 | Shmueli Englard | Cross-platform, NativeAOT-compatible .NET tool hosting Shmuelie.Dsc.FileSystem… |
+| 2026-12-21 20:32:56 | [Shmuelie.Dsc.Resources.Shmuelie.DevTools](https://www.nuget.org/packages/Shmuelie.Dsc.Resources.Shmuelie.DevTools) | 1.1.0 | Shmueli Englard | Strongly-typed, NativeAOT-compatible .NET 10 DSC v3 resource models and System.… |
+| 2026-12-21 20:32:57 | [Shmuelie.Dsc.Hosting](https://www.nuget.org/packages/Shmuelie.Dsc.Hosting) | 1.1.0 | Shmueli Englard | NativeAOT-compatible .NET 10 hosting library for building dual-transport (CLI a… |
+| 2026-12-21 20:32:58 | [Shmuelie.Dsc.Resources.Shmuelie.FileSystem](https://www.nuget.org/packages/Shmuelie.Dsc.Resources.Shmuelie.FileSystem) | 1.1.0 | Shmueli Englard | Strongly-typed, NativeAOT-compatible .NET 10 DSC v3 resource models and System.… |
+| 2026-12-21 20:32:59 | [Shmuelie.Dsc.Tools.Windows](https://www.nuget.org/packages/Shmuelie.Dsc.Tools.Windows) | 1.1.0 | Shmueli Englard | Windows DSC v3 CLI and JSON-RPC 2.0 resource tool hosting Shmuelie.Dsc.Windows… |
+| 2026-12-21 20:33:00 | [Shmuelie.Dsc.Resources.Shmuelie.Windows](https://www.nuget.org/packages/Shmuelie.Dsc.Resources.Shmuelie.Windows) | 1.1.0 | Shmueli Englard | Strongly-typed, NativeAOT-compatible .NET 10 DSC v3 resource models and System.… |
+| 2026-12-21 20:39:31 | [Plus.Results](https://www.nuget.org/packages/Plus.Results) | 1.0.0 | Plus Inovações | Immutable operation results, business errors and explicit composition without r… |
+| 2026-12-21 20:40:04 | [Plus.Results.FluentValidation](https://www.nuget.org/packages/Plus.Results.FluentValidation) | 1.0.0 | Plus Inovações | Explicit FluentValidation result conversion for Plus.Results. |
+| 2026-12-21 20:58:47 | [WoofWare.CorrectlyRoundedMath](https://www.nuget.org/packages/WoofWare.CorrectlyRoundedMath) | 0.1.1 | PatrickStevens | Correctly rounded elementary functions (the System.Math and System.MathF libm s… |
+| 2026-12-21 21:02:57 | [Shazmodan.SecretServer.Configuration](https://www.nuget.org/packages/Shazmodan.SecretServer.Configuration) | 0.1.0 | shazmodan | Unofficial Microsoft.Extensions.Configuration provider that resolves secrets fr… |
+| 2026-12-21 21:04:38 | [DrawnUi.Audio](https://www.nuget.org/packages/DrawnUi.Audio) | 1.11.0.10-pre2 | DrawnUi.Audio | Sound for .NET apps and games: a real-time mixer with up to 1024 channels (volu… |
+| 2026-12-21 21:10:41 | [PaymentProviders.Api.LiqPay](https://www.nuget.org/packages/PaymentProviders.Api.LiqPay) | 1.0.0 | Roman Lytvyn | .NET client for the LiqPay API |
 
 ## Data source
 
