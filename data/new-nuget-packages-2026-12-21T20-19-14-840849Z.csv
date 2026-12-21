@@ -1,0 +1,18 @@
+created_at,package,version,authors,description
+2026-12-21T19:24:04.24Z,Fedor.Vasiliev.MathKit,1.0.0,Федор Васильев,Библиотека для лабораторной работы №5. Публичный класс Calculator выполняет четыре арифметические операции.
+2026-12-21T19:24:17.17Z,OpenId.AppAuth.Android,0.11.1,Howard Good,Android .NET bindings for OpenId.AppAuth Library.
+2026-12-21T19:31:25.743Z,MsalAngularTester.AspNetCore,1.0.0,ranouf,Test JWT support for Playwright scenarios using msal-angular-tester and a real ASP.NET Core JwtBearer API.
+2026-12-21T19:31:57.643Z,TalosStep.Gherkin,0.1.0,TalosStep,TalosStep Windows application testing. Gherkin
+2026-12-21T19:31:58.487Z,TalosStep,0.1.0,TalosStep,"TalosStep application testing. Fluent scenarios, settings and evidence. Runs on Windows, Linux and macOS; desktop automation comes from a backend package such as TalosStep.Windows."
+2026-12-21T19:31:59.307Z,TalosStep.Lifecycle,0.1.0,TalosStep,TalosStep cross-platform application lifecycle management
+2026-12-21T19:32:00.183Z,TalosStep.Core,0.1.0,TalosStep,TalosStep Windows application testing. Core
+2026-12-21T19:32:01.02Z,TalosStep.Windows,0.1.0,TalosStep,"TalosStep desktop backend for Windows. UI Automation, window capture and video evidence."
+2026-12-21T19:39:10.083Z,Company.GeneralNotifications.Orchestrator,1.0.0,Edrees Dbwon,Notification orchestrator library for processing and routing SMS/OTP messages.
+2026-12-21T19:48:07.3Z,Klab.Toolkit.Messaging.PostgreSql,4.3.0,Burak Kizilkaya,Package Description
+2026-12-21T19:52:52.99Z,TCProgramIntegration.WebResourcesAsCode,1.0.0,"Mohammed Elhasnaoui, MscrmTools, TC-Program-Integration contributors","Work on Dataverse web resources in your editor. Watch linked files, compare local and remote changes, run builds and review updates before pushing. An independent fork of MscrmTools WebResources Manager."
+2026-12-21T19:55:30.653Z,DustyPig.VFDO,1.0.0.4,DustyPig.tv,DustyPig VirtualFileDataObject
+2026-12-21T19:55:38.077Z,b4n1-enc,0.2.0,Bani Montoya,Seal a file with a passphrase and open it anywhere: thin .NET wrapper around the b4n1-enc binary.
+2026-12-21T20:04:01.783Z,Fetchly,0.2.0,o0lp,HTTP request and response helpers for API testing.
+2026-12-21T20:10:28.567Z,Waitr.Playwright,0.1.0,o0lp,Reusable Playwright locator and page readiness waits.
+2026-12-21T20:10:29.14Z,Waitr,0.1.0,o0lp,Framework-neutral asynchronous condition and value polling.
+2026-12-21T20:10:29.77Z,Waitr.Selenium,0.1.0,o0lp,Selenium-specific explicit waits and implicit-wait scopes.
