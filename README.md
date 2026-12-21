@@ -12,27 +12,29 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 21:21 UTC
+## Latest list — 2026-12-21 22:19 UTC
 
-New packages created between 2026-12-21 20:19 UTC and 2026-12-21 21:21 UTC.
+New packages created between 2026-12-21 21:21 UTC and 2026-12-21 22:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-21T21-21-48-099827Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-21T22-19-49-18153Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-21 20:32:54 | [Shmuelie.Dsc.Tools.DevTools](https://www.nuget.org/packages/Shmuelie.Dsc.Tools.DevTools) | 1.1.0 | Shmueli Englard | Cross-platform DSC v3 CLI and JSON-RPC 2.0 resource tool hosting Shmuelie.Dsc.D… |
-| 2026-12-21 20:32:55 | [Shmuelie.Dsc.Tools.FileSystem](https://www.nuget.org/packages/Shmuelie.Dsc.Tools.FileSystem) | 1.1.0 | Shmueli Englard | Cross-platform, NativeAOT-compatible .NET tool hosting Shmuelie.Dsc.FileSystem… |
-| 2026-12-21 20:32:56 | [Shmuelie.Dsc.Resources.Shmuelie.DevTools](https://www.nuget.org/packages/Shmuelie.Dsc.Resources.Shmuelie.DevTools) | 1.1.0 | Shmueli Englard | Strongly-typed, NativeAOT-compatible .NET 10 DSC v3 resource models and System.… |
-| 2026-12-21 20:32:57 | [Shmuelie.Dsc.Hosting](https://www.nuget.org/packages/Shmuelie.Dsc.Hosting) | 1.1.0 | Shmueli Englard | NativeAOT-compatible .NET 10 hosting library for building dual-transport (CLI a… |
-| 2026-12-21 20:32:58 | [Shmuelie.Dsc.Resources.Shmuelie.FileSystem](https://www.nuget.org/packages/Shmuelie.Dsc.Resources.Shmuelie.FileSystem) | 1.1.0 | Shmueli Englard | Strongly-typed, NativeAOT-compatible .NET 10 DSC v3 resource models and System.… |
-| 2026-12-21 20:32:59 | [Shmuelie.Dsc.Tools.Windows](https://www.nuget.org/packages/Shmuelie.Dsc.Tools.Windows) | 1.1.0 | Shmueli Englard | Windows DSC v3 CLI and JSON-RPC 2.0 resource tool hosting Shmuelie.Dsc.Windows… |
-| 2026-12-21 20:33:00 | [Shmuelie.Dsc.Resources.Shmuelie.Windows](https://www.nuget.org/packages/Shmuelie.Dsc.Resources.Shmuelie.Windows) | 1.1.0 | Shmueli Englard | Strongly-typed, NativeAOT-compatible .NET 10 DSC v3 resource models and System.… |
-| 2026-12-21 20:39:31 | [Plus.Results](https://www.nuget.org/packages/Plus.Results) | 1.0.0 | Plus Inovações | Immutable operation results, business errors and explicit composition without r… |
-| 2026-12-21 20:40:04 | [Plus.Results.FluentValidation](https://www.nuget.org/packages/Plus.Results.FluentValidation) | 1.0.0 | Plus Inovações | Explicit FluentValidation result conversion for Plus.Results. |
-| 2026-12-21 20:58:47 | [WoofWare.CorrectlyRoundedMath](https://www.nuget.org/packages/WoofWare.CorrectlyRoundedMath) | 0.1.1 | PatrickStevens | Correctly rounded elementary functions (the System.Math and System.MathF libm s… |
-| 2026-12-21 21:02:57 | [Shazmodan.SecretServer.Configuration](https://www.nuget.org/packages/Shazmodan.SecretServer.Configuration) | 0.1.0 | shazmodan | Unofficial Microsoft.Extensions.Configuration provider that resolves secrets fr… |
-| 2026-12-21 21:04:38 | [DrawnUi.Audio](https://www.nuget.org/packages/DrawnUi.Audio) | 1.11.0.10-pre2 | DrawnUi.Audio | Sound for .NET apps and games: a real-time mixer with up to 1024 channels (volu… |
-| 2026-12-21 21:10:41 | [PaymentProviders.Api.LiqPay](https://www.nuget.org/packages/PaymentProviders.Api.LiqPay) | 1.0.0 | Roman Lytvyn | .NET client for the LiqPay API |
+| 2026-12-21 21:23:49 | [DubUrl.Provider.FlightSql](https://www.nuget.org/packages/DubUrl.Provider.FlightSql) | 0.79.1 | Cédric L. Charlier | Apache Arrow Flight SQL URL mapping and ANSI SQL dialect for DubUrl. |
+| 2026-12-21 21:23:51 | [DubUrl.Provider.FlightSql.Adbc](https://www.nuget.org/packages/DubUrl.Provider.FlightSql.Adbc) | 0.79.1 | Cédric L. Charlier | Apache Go ADBC driver factory for remote Flight SQL endpoints. |
+| 2026-12-21 21:26:36 | [Filin.EventStore.Postgres](https://www.nuget.org/packages/Filin.EventStore.Postgres) | 0.1.0 | Pavel Petukhov | PostgreSQL-based IEventStore implementation with Dynamic Consistency Boundary (… |
+| 2026-12-21 21:31:35 | [Nerdiq.Templates](https://www.nuget.org/packages/Nerdiq.Templates) | 0.1.0 | nerdiq - Joachim Bühler | Opinionated, production-oriented .NET application templates with async-first ex… |
+| 2026-12-21 21:31:54 | [CodeBrix.Imaging.Drawing.GraphicsCore.ApacheLicenseForever](https://www.nuget.org/packages/CodeBrix.Imaging.Drawing.GraphicsCore.ApacheLicenseForever) | 1.0.355.1290 | Jeremy Ellis | The CodeBrix.Imaging.Drawing stroke-based drawing, painting, and highlighting l… |
+| 2026-12-21 21:34:18 | [Lumen.Compiler.CLI](https://www.nuget.org/packages/Lumen.Compiler.CLI) | 0.0.3 | Lumen.Compiler.CLI | Lumen compiler and IR interpreter. |
+| 2026-12-21 21:35:43 | [b4n1-regex](https://www.nuget.org/packages/b4n1-regex) | 0.1.0 | Bani Montoya | A regular-expression engine that cannot hang: thin .NET wrapper around the b4n1… |
+| 2026-12-21 21:41:48 | [CodeBrix.Plotter.GraphicsCore.MitLicenseForever](https://www.nuget.org/packages/CodeBrix.Plotter.GraphicsCore.MitLicenseForever) | 1.0.355.1300 | Jeremy Ellis | The CodeBrix.Plotter plotting library - the same API - drawing charts and graph… |
+| 2026-12-21 21:44:27 | [PocketCsvReader.Csvy](https://www.nuget.org/packages/PocketCsvReader.Csvy) | 2.115.0 | Cédric L. Charlier | Streams CSVY files with Frictionless YAML front matter using PocketCsvReader. |
+| 2026-12-21 21:44:30 | [PocketCsvReader.Frictionless](https://www.nuget.org/packages/PocketCsvReader.Frictionless) | 2.115.0 | Cédric L. Charlier | Maps native Frictionless Data Package v2 table descriptors to PocketCsvReader c… |
+| 2026-12-21 21:46:13 | [Kern.Compiler](https://www.nuget.org/packages/Kern.Compiler) | 0.1.5 | Kern.Compiler | Package Description |
+| 2026-12-21 21:46:14 | [Kern.Sdk](https://www.nuget.org/packages/Kern.Sdk) | 0.1.5 | Kern.Sdk | Package Description |
+| 2026-12-21 21:49:25 | [Adk360.Preview](https://www.nuget.org/packages/Adk360.Preview) | 1.1.0 | Digiex | Docs: https://digiex.github.io/Xbox360ADK/preview/ — adk360-preview: draws the… |
+| 2026-12-21 21:50:05 | [BlazorHtmlEditor.RazorLight](https://www.nuget.org/packages/BlazorHtmlEditor.RazorLight) | 2.0.1 | Martin Zahálka | RazorLight integration for BlazorHtmlEditor: Razor template preview rendering,… |
+| 2026-12-21 21:51:03 | [TradersPost](https://www.nuget.org/packages/TradersPost) | 0.3.1 | TradersPost | The TradersPost API client for C#. |
 
 ## Data source
 
