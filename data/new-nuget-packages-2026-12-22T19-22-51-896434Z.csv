@@ -1,0 +1,13 @@
+created_at,package,version,authors,description
+2026-12-22T18:22:01.15Z,DailyMesh.Templates,1.0.0,Pavel Kravchenko,"Configurable .NET 10 microservice template with Vertical Slice Architecture, FastEndpoints, PostgreSQL, Kafka, Redis and OpenTelemetry."
+2026-12-22T18:25:11.85Z,Supprocom.UnnecessaryGuardGuard,0.1.0,Supprocom,"Commercial or AGPL-3.0. A Roslyn analyzer for C# that reports checks that never fire, narrowings that leave no trace, literal limits that should be configuration, and gaps in type and null safety."
+2026-12-22T18:25:15.717Z,Supprocom.UnnecessaryGuardGuard.Tool,0.1.0,Supprocom,"Commercial or AGPL-3.0. The ugg command: builds a solution with UnnecessaryGuardGuard and prints how many findings there are, by ID and by project, with UnnecessaryGuardGuard's share of compile time."
+2026-12-22T18:29:05Z,TYoshimura.DoubleDouble.ComplexIntegrate,1.0.0,T.Yoshimura,Double-double complex contour integration using Gauss–Kronrod quadrature.
+2026-12-22T18:29:40.403Z,Shiny.Aspire.Hosting.Tunnel,2.0.0,"aritchie,ShinyLib",Public addresses for Aspire resources. A pluggable tunnel resource with the Shiny relay built in - host the relay in the app model and publish any project or container endpoint through it.
+2026-12-22T18:29:40.84Z,Shiny.Aspire.Hosting.Gluetun,2.0.0,"aritchie,ShinyLib",Package Description
+2026-12-22T18:29:41.283Z,Shiny.Aspire.Hosting.Tunnel.AzureRelay,2.0.0,"aritchie,ShinyLib",Azure Relay Hybrid Connections tunnelling for Aspire. Gives a project or container endpoint a stable public HTTPS address with no inbound connectivity and no port forwarding.
+2026-12-22T18:29:44.02Z,Shiny.Aspire.Hosting.Tunnel.Ssh,2.0.0,"aritchie,ShinyLib",SSH tunnelling for Aspire. Publishes a project or container endpoint through any SSH endpoint you can log in to - including zero-account quick tunnels - and reaches services on the other side of a bastion.
+2026-12-22T18:36:27.81Z,ofprt,1.0.0,magamed123,OFPRT reference text files for .NET projects.
+2026-12-22T18:40:37.79Z,Helio.Core,0.1.0,txrbo_raccoon,"Lightweight, NativeAOT-compatible UI library for .NET built on SDL2. Reference this package to get the runtime, controls, rendering and the XML layout generator."
+2026-12-22T18:40:57.607Z,Helio.Diagnostics,0.1.0,txrbo_raccoon,"Debug tools for Helio: a live control tree and property inspector window, opened with F12."
+2026-12-22T18:41:08.18Z,Helio.Rendering,0.1.0,txrbo_raccoon,"SDL2 rendering backend for Helio: native windows, render actions and SDL2_ttf text. Bundles SDL2, SDL2_ttf and SDL2_image for win-x64, linux-x64 and osx-arm64."
