@@ -1,0 +1,14 @@
+created_at,package,version,authors,description
+2026-12-22T13:25:14.673Z,Affine.Earth,1.0.0,"Richard Gillespie, Affine.Earth","Affine.Earth Zero-Float M8 = S4 x C4 VQbit and BigRat SDK with bit-frozen 168,987 B WebAssembly courts (FLOAT_OPCODES == 0)."
+2026-12-22T13:27:41.797Z,TabTabGo.WebStream.AMQP,8.0.0,TabTabGo,Package Description
+2026-12-22T13:28:48.48Z,Novolis.Astro.Tool,2027.0.2.134,Novolis,"dotnet tool novolis-astro — stellar catalog inspection, cartography, route planning, and configurable FTL transit calculations."
+2026-12-22T13:33:21.74Z,xyz.repoficialx.deneOS.dosu.System,0.5.1,repoficialx,"System configuration extension for dosu, deneOS System Utilities library for deneOS app development"
+2026-12-22T13:33:46.537Z,xyz.repoficialx.deneOS.DPKCore,0.5.1,repoficialx,deneOS Package format for deneOS app development
+2026-12-22T13:39:15.81Z,Lanthra.AspNetCore,0.1.2,The Lanthra Authors,"Lanthra for ASP.NET Core: see what broke in your app, fix it with your agent. One line records requests, outgoing calls and errors."
+2026-12-22T13:40:45.44Z,DPKCore,0.5.1,repoficialx,deneOS Package format for deneOS app development
+2026-12-22T13:41:26.3Z,dosu.AI,1.0.0,dosu.AI,Package Description
+2026-12-22T13:41:41.11Z,dosu.UI,0.5.1,repoficialx,"User Interface extension for dosu, deneOS System Utilities library for deneOS app development"
+2026-12-22T13:41:54.837Z,dosu,0.5.1,repoficialx,deneOS System Utilities library for deneOS app development
+2026-12-22T13:43:49.747Z,Pagemere,1.0.0,jaredalexanderhill,"A PDF viewer component for Blazor (MAUI Hybrid, Server and WebAssembly): documents of any size (thousands of pages, hundreds of MB), zoom and pinch, search, thumbnails and table of contents, form filling, highlights, save, download, print and tap to read full screen, for any screen size, light or d…"
+2026-12-22T13:47:12.28Z,TechnicalUnits.Maui,1.5.0.356,Thilo Viereck,"TechnicalUnits is a library for SI units and engineering notation, supporting formatting, parsing, and unit conversion."
+2026-12-22T13:55:38.97Z,dosu.System,1.0.0,dosu.System,Package Description
