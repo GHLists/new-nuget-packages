@@ -12,30 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 03:22 UTC
+## Latest list — 2026-12-22 04:19 UTC
 
-New packages created between 2026-12-22 02:20 UTC and 2026-12-22 03:22 UTC.
+New packages created between 2026-12-22 03:22 UTC and 2026-12-22 04:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-22T03-22-13-463633Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-22T04-19-59-77105Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-22 02:27:07 | [BizFlow.Schedules.Interval](https://www.nuget.org/packages/BizFlow.Schedules.Interval) | 1.0.3-beta | Denis R. (RDA83) | Task pipeline management system for .NET |
-| 2026-12-22 02:27:17 | [BizFlow.Schedules.Cron](https://www.nuget.org/packages/BizFlow.Schedules.Cron) | 1.0.3-beta | Denis R. (RDA83) | Task pipeline management system for .NET |
-| 2026-12-22 02:29:24 | [BetterRulesEngine](https://www.nuget.org/packages/BetterRulesEngine) | 0.1.0 | BetterRulesEngine contributors | A fast, developer-friendly rules engine that runs existing microsoft/RulesEngin… |
-| 2026-12-22 02:38:06 | [ExPivot.Xlsx](https://www.nuget.org/packages/ExPivot.Xlsx) | 0.6.0 | AkiraMisawa | ExPivot's .xlsx output: the report a Pivot Layout makes of a report source's da… |
-| 2026-12-22 02:43:01 | [SipeSistemas.Fiscal.Hosting](https://www.nuget.org/packages/SipeSistemas.Fiscal.Hosting) | 1.17.0 | Sipe Sistemas | Rotinas periódicas do SipeSistemas.Fiscal como hosted services: distribuição DF… |
-| 2026-12-22 02:47:24 | [Kerberos.FEClient](https://www.nuget.org/packages/Kerberos.FEClient) | 4.0.0 | Kerberos S.A. | Cliente .NET de la API V1 de FE4 (facturación electrónica ARCA): los tipos del… |
-| 2026-12-22 02:52:45 | [McpTasks.Durable](https://www.nuget.org/packages/McpTasks.Durable) | 1.0.0 | McpTasks contributors | Durable, multi-instance MCP Tasks for .NET: a database-backed queue with fenced… |
-| 2026-12-22 02:52:46 | [McpTasks.Durable.PostgreSql](https://www.nuget.org/packages/McpTasks.Durable.PostgreSql) | 1.0.0 | McpTasks contributors | PostgreSQL 14+ provider for McpTasks.Durable: dialect and schema scripts, appli… |
-| 2026-12-22 02:52:47 | [McpTasks.Durable.SqlServer](https://www.nuget.org/packages/McpTasks.Durable.SqlServer) | 1.0.0 | McpTasks contributors | SQL Server 2019+ and Azure SQL provider for McpTasks.Durable: dialect and schem… |
-| 2026-12-22 02:52:48 | [McpTasks.Durable.AzureServiceBus](https://www.nuget.org/packages/McpTasks.Durable.AzureServiceBus) | 1.0.0 | McpTasks contributors | Azure Service Bus signal broker for McpTasks.Durable: replaces the polling betw… |
-| 2026-12-22 02:52:49 | [McpTasks.Conformance](https://www.nuget.org/packages/McpTasks.Conformance) | 1.0.0 | McpTasks contributors | xUnit conformance suite for any MCP IMcpTaskStore, including cross-instance tes… |
-| 2026-12-22 03:02:25 | [PolyhydraGames.Core.Anagram](https://www.nuget.org/packages/PolyhydraGames.Core.Anagram) | 1.0.1 | Polyhydra Games | String extension methods for checking complete and partial anagrams. |
-| 2026-12-22 03:02:56 | [Core.ChatBot](https://www.nuget.org/packages/Core.ChatBot) | 1.6.0 | Polyhydra Games | Reusable chatbot library with AI integration, context aggregation, and memory r… |
-| 2026-12-22 03:11:25 | [Manjalabs.Core.Ado.MsSql](https://www.nuget.org/packages/Manjalabs.Core.Ado.MsSql) | 1.0.5-pre-release | Manjalabs | Raw SQL (ADO.NET) access to Microsoft SQL Server for Manjalabs.Core: IDBProvide… |
-| 2026-12-22 03:11:36 | [Manjalabs.Core.Ado.MySql](https://www.nuget.org/packages/Manjalabs.Core.Ado.MySql) | 1.0.5-pre-release | Manjalabs | Raw SQL (ADO.NET) access to MySQL for Manjalabs.Core: IDBProvider implementatio… |
-| 2026-12-22 03:16:49 | [DngSharp.Dng.Sdk](https://www.nuget.org/packages/DngSharp.Dng.Sdk) | 0.2.0 | dng-net contributors | Managed .NET port of the Adobe DNG SDK: core primitives, TIFF/IFD container par… |
+| 2026-12-22 03:32:04 | [NCode.Coordination.Consul](https://www.nuget.org/packages/NCode.Coordination.Consul) | 0.25.0 | NCode Group | The Consul provider of NCode.Coordination: coordination over Consul 2.0 or late… |
+| 2026-12-22 03:57:11 | [IoNepal.NepaliDate](https://www.nuget.org/packages/IoNepal.NepaliDate) | 1.0.0 | Jyotis Patro | Official Bikram Sambat (Nepali) date library by Jyotis Patro (ionepal.com): BS/… |
+| 2026-12-22 03:58:24 | [Modelwright.Markdown](https://www.nuget.org/packages/Modelwright.Markdown) | 1.2.0 | Ahsan Ullah | Markdown contract reference emitter for Modelwright. |
+| 2026-12-22 03:58:25 | [Modelwright.JsonSchema](https://www.nuget.org/packages/Modelwright.JsonSchema) | 1.2.0 | Ahsan Ullah | JSON Schema (2020-12) emitter for Modelwright. |
+| 2026-12-22 03:58:26 | [Modelwright.TypeScript](https://www.nuget.org/packages/Modelwright.TypeScript) | 1.2.0 | Ahsan Ullah | TypeScript emitter for Modelwright: interfaces and enums for contract models. |
+| 2026-12-22 03:58:27 | [Modelwright.Mapster](https://www.nuget.org/packages/Modelwright.Mapster) | 1.2.0 | Ahsan Ullah | Mapster configuration emitter for Modelwright (generated IRegister with partial… |
+| 2026-12-22 04:01:21 | [EngineeredWood.DeltaLake.UniForm.Iceberg](https://www.nuget.org/packages/EngineeredWood.DeltaLake.UniForm.Iceberg) | 0.5.0 | clast-project | Delta Lake UniForm for Iceberg: generates Apache Iceberg metadata for a Delta t… |
+| 2026-12-22 04:01:27 | [EngineeredWood.Iceberg.Rest](https://www.nuget.org/packages/EngineeredWood.Iceberg.Rest) | 0.5.0 | clast-project | An Apache Iceberg REST catalog client for EngineeredWood: namespaces, tables an… |
+| 2026-12-22 04:01:29 | [EngineeredWood.Iceberg.Table](https://www.nuget.org/packages/EngineeredWood.Iceberg.Table) | 0.5.0 | clast-project | Apache Iceberg table data for .NET: reads Parquet, ORC and Avro data files as A… |
+| 2026-12-22 04:01:35 | [EngineeredWood.TableFormat](https://www.nuget.org/packages/EngineeredWood.TableFormat) | 0.5.0 | clast-project | Table-format code that EngineeredWood's Delta Lake and Iceberg packages share a… |
 
 ## Data source
 
