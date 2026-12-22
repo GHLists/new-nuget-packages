@@ -12,22 +12,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 11:21 UTC
+## Latest list — 2026-12-22 12:20 UTC
 
-New packages created between 2026-12-22 10:22 UTC and 2026-12-22 11:21 UTC.
+New packages created between 2026-12-22 11:21 UTC and 2026-12-22 12:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-22T11-21-31-388305Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-22T12-20-17-814051Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-22 10:23:32 | [Ic.NugetFlow](https://www.nuget.org/packages/Ic.NugetFlow) | 0.0.1-beta01 | icalvo | CLI and library helpers for SemVer NuGet publishing with Keep a Changelog. |
-| 2026-12-22 10:25:38 | [SignSecure](https://www.nuget.org/packages/SignSecure) | 1.0.0 | SignSecure | Official .NET client library for the SignSecure e-signature REST API. Create en… |
-| 2026-12-22 10:31:32 | [XtermSharp.Net.Fonts.Universal](https://www.nuget.org/packages/XtermSharp.Net.Fonts.Universal) | 0.2.16 | Michał Sokołowski,Miguel de I… | Default embedded universal terminal font packs (bytes/manifests, no IO) for Xte… |
-| 2026-12-22 10:31:33 | [XtermSharp.Net.Skia](https://www.nuget.org/packages/XtermSharp.Net.Skia) | 0.2.16 | Michał Sokołowski,Miguel de I… | Framework-neutral SkiaSharp renderer, font fallback, and cell-metric engine for… |
-| 2026-12-22 10:38:47 | [Cadmus.Tes.Services](https://www.nuget.org/packages/Cadmus.Tes.Services) | 1.4.2 | Daniele Fusi | Services specific to the Cadmus TES Project. |
-| 2026-12-22 10:55:04 | [Hvoynitsa.Lab5.TextTools](https://www.nuget.org/packages/Hvoynitsa.Lab5.TextTools) | 1.0.0 | Hvoynitsa | Text-processing utilities created for laboratory work 5. |
-| 2026-12-22 10:58:02 | [Eternet.Invoices.Out.Contracts](https://www.nuget.org/packages/Eternet.Invoices.Out.Contracts) | 1.0.0 | Eternet | Read-only previews for delivery of issued invoices. |
-| 2026-12-22 11:01:42 | [Mailgunner.AspNetCore](https://www.nuget.org/packages/Mailgunner.AspNetCore) | 0.3.0 | Gany Berikov | ASP.NET Core endpoint for Mailgun event webhooks: reads the body, verifies the… |
+| 2026-12-22 11:21:48 | [Jxls.Extensions.DependencyInjection](https://www.nuget.org/packages/Jxls.Extensions.DependencyInjection) | 3.1.0 | Jxls.Net Contributors | Microsoft.Extensions.DependencyInjection integration for Jxls.Net (Jxls.Npoi). |
+| 2026-12-22 11:27:14 | [JunitXml.TestLogger.GitFlic](https://www.nuget.org/packages/JunitXml.TestLogger.GitFlic) | 1.0.0 | EXAMS | VSTest JUnit XML logger that emits a single "testsuite" root element for GitFli… |
+| 2026-12-22 11:29:36 | [Sphere10.Framework.Communications.Protocols](https://www.nuget.org/packages/Sphere10.Framework.Communications.Protocols) | 3.2.8 | Herman Schoenfeld | Network protocol implementations for Sphere10 Framework, built on the Communica… |
+| 2026-12-22 11:29:45 | [Sphere10.Framework.Forms](https://www.nuget.org/packages/Sphere10.Framework.Forms) | 3.2.8 | Herman Schoenfeld | Bind, check, validate, prepare and store forms written in the Visual Renderer's… |
+| 2026-12-22 11:33:19 | [ResulTus.Workflow](https://www.nuget.org/packages/ResulTus.Workflow) | 0.1.0 | ResulTus Contributors | ResulTus - High-performance Result Pattern library for .NET |
+| 2026-12-22 11:34:31 | [Cratis.Showrunner.ControlRoom.Plane](https://www.nuget.org/packages/Cratis.Showrunner.ControlRoom.Plane) | 5.14.0 | Cratis | The control room control plane as a product part: the certificate authority and… |
+| 2026-12-22 11:40:15 | [Qasimha.Sdk](https://www.nuget.org/packages/Qasimha.Sdk) | 0.1.0 | Qasimha | Server-side .NET SDK for the Qasimha merchant API: checkout sessions, orders, p… |
+| 2026-12-22 11:43:58 | [Bergdahl.NewsbinPro.Client](https://www.nuget.org/packages/Bergdahl.NewsbinPro.Client) | 4.0.0 | Jonny Bergdahl | A .NET client for the Newsbin Pro remote control interface: search Usenet, load… |
+| 2026-12-22 11:52:12 | [EccentricWare.Web3.RPC](https://www.nuget.org/packages/EccentricWare.Web3.RPC) | 0.1.0 | EccentricBlock | Allocation-free JSON-RPC 2.0 request codec for EVM nodes: fail-closed parsing o… |
 
 ## Data source
 

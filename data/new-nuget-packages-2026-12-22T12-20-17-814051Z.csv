@@ -1,0 +1,10 @@
+created_at,package,version,authors,description
+2026-12-22T11:21:48.33Z,Jxls.Extensions.DependencyInjection,3.1.0,Jxls.Net Contributors,Microsoft.Extensions.DependencyInjection integration for Jxls.Net (Jxls.Npoi).
+2026-12-22T11:27:14.357Z,JunitXml.TestLogger.GitFlic,1.0.0,EXAMS,"VSTest JUnit XML logger that emits a single ""testsuite"" root element for GitFlic CI. Thin wrapper over JunitXml.TestLogger."
+2026-12-22T11:29:36.243Z,Sphere10.Framework.Communications.Protocols,3.2.8,Herman Schoenfeld,"Network protocol implementations for Sphere10 Framework, built on the Communications protocol library. Includes a Kademlia distributed hash table over UDP with k-buckets, iterative lookups, replication, republishing and caching."
+2026-12-22T11:29:45.533Z,Sphere10.Framework.Forms,3.2.8,Herman Schoenfeld,"Bind, check, validate, prepare and store forms written in the Visual Renderer's markup or JSON, with data sources, validation rules, repeaters and submission stores."
+2026-12-22T11:33:19.94Z,ResulTus.Workflow,0.1.0,ResulTus Contributors,ResulTus - High-performance Result Pattern library for .NET
+2026-12-22T11:34:31.913Z,Cratis.Showrunner.ControlRoom.Plane,5.14.0,Cratis,"The control room control plane as a product part: the certificate authority and its custody, enrollments, environments, liveness and the audited restart of a workload, as Chronicle events, read models and Arc commands and queries on top of the control room tunnel. A host such as Cratis Direct adds…"
+2026-12-22T11:40:15.797Z,Qasimha.Sdk,0.1.0,Qasimha,"Server-side .NET SDK for the Qasimha merchant API: checkout sessions, orders, payment links and QR, settlements, and webhook signature verification."
+2026-12-22T11:43:58.793Z,Bergdahl.NewsbinPro.Client,4.0.0,Jonny Bergdahl,"A .NET client for the Newsbin Pro remote control interface: search Usenet, load groups, queue and manage downloads, browse the wish list and upload NZB files."
+2026-12-22T11:52:12.243Z,EccentricWare.Web3.RPC,0.1.0,EccentricBlock,"Allocation-free JSON-RPC 2.0 request codec for EVM nodes: fail-closed parsing of untrusted input, limits, error writers and an event hub."
