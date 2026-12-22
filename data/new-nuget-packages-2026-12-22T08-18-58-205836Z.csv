@@ -1,0 +1,8 @@
+created_at,package,version,authors,description
+2026-12-22T07:36:13.85Z,miniOrange.Umbraco.SCIM.Client,18.0.0,miniOrange Inc.,"miniOrange Umbraco SCIM Client enables automated SCIM 2.0 user provisioning and synchronization between Umbraco CMS and external Identity Providers. Supports Backoffice Users, Members, groups, memberships, attribute mapping, deprovisioning, and real-time, scheduled, and bulk synchronization."
+2026-12-22T07:37:59.287Z,X-Ray.Cgm,26.12.9777,Curiosity GmbH,"Dependency-free .NET library for Computer Graphics Metafiles (.cgm, ISO/IEC 8632 versions 1 to 4, WebCGM, S1000D and ATA illustrations): reads the binary and clear-text encodings, converts pictures to SVG, and extracts text, layers and hotspots. Part of the X-Ray family."
+2026-12-22T07:49:24.423Z,Sandy.Logger.Test,1.0.0,SandyLogger,Package Description
+2026-12-22T07:55:37.633Z,VanillaComponentsExpanded.ReferenceAssemblies,2.1.6,NotAlwaysTrue,"Barotrauma compile-time references for Vanilla Components Expanded (VCE) on Windows, Linux and macOS. Install the runtime mod separately."
+2026-12-22T07:56:00.51Z,Synvro.Modulus.Cryptography,3.4.0,synvro,"Post-quantum cryptography for Modulus: ML-KEM and ECDH hybrid key wrapping, ML-DSA signatures, a rotating data-key ring and a personal-data protector."
+2026-12-22T08:04:34.813Z,Bfs.Seed.Storage.Ftps,0.12.0,Black Forest Sentinel,Backups of the stores of Bfs.Seed.Storage on a file server over explicit FTPS.
+2026-12-22T08:04:36.557Z,Bfs.Seed.Storage.Testing,0.12.0,Black Forest Sentinel,"In-memory tables, blobs and queues for tests of apps that use the stores of Bfs.Seed.Storage: the semantics and limits of Azure Storage, a controllable clock, fault injection and a deterministic job host. No Azurite needed."
