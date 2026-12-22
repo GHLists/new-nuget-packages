@@ -12,19 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 20:22 UTC
+## Latest list — 2026-12-22 21:19 UTC
 
-New packages created between 2026-12-22 19:22 UTC and 2026-12-22 20:22 UTC.
+New packages created between 2026-12-22 20:22 UTC and 2026-12-22 21:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-22T20-22-50-525998Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-22T21-19-44-479874Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-22 19:28:05 | [ldy985.EseNT.Core](https://www.nuget.org/packages/ldy985.EseNT.Core) | 0.1.0-preview | Lasse Dyrsted | Read-only reader for ESE (esent.dll) database files: tables, rows, indexes, lon… |
-| 2026-12-22 19:28:49 | [Defement.Controls.Wpf](https://www.nuget.org/packages/Defement.Controls.Wpf) | 0.1.0 | Sleddie | Provides sets of controls and windows for WPF projects. |
-| 2026-12-22 19:37:02 | [SungakoPay](https://www.nuget.org/packages/SungakoPay) | 0.2.0 | Sungako Technologies | Official SungakoPay .NET SDK, generated from the Partner API OpenAPI contract. |
-| 2026-12-22 19:46:02 | [OBaseSms](https://www.nuget.org/packages/OBaseSms) | 27.0.25 | Oesam Technology | OBase Framework |
-| 2026-12-22 19:47:31 | [API.Defontana.InterfazAPI.DAL](https://www.nuget.org/packages/API.Defontana.InterfazAPI.DAL) | 10.0.7.1 | Ingeniería Defontana | Package Description |
+| 2026-12-22 20:29:36 | [HakimMouchquelita.BusinessRuleConflictFinder](https://www.nuget.org/packages/HakimMouchquelita.BusinessRuleConflictFinder) | 1.0.0 | Hakim MOUCHQUELITA | Find potential conflicts and duplicate actions in active Dataverse business rul… |
+| 2026-12-22 20:41:37 | [SqlTools.QueryBreakdown.Query](https://www.nuget.org/packages/SqlTools.QueryBreakdown.Query) | 0.5.0 | Lambda Associates | Dialect-agnostic query configuration model (QueryConfig, filters, values, rows)… |
 
 ## Data source
 
