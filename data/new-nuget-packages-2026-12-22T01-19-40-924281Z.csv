@@ -1,0 +1,5 @@
+created_at,package,version,authors,description
+2026-12-22T00:34:09.463Z,EgonsoftHU.Extensions.DependencyInjection.Autofac.MEL,11.9.0,Gabor Csizmadia,A dependency module (derived from Autofac.Module) that enables injecting the same contextual Microsoft logger as ILogger instead of ILogger<TCategoryName>
+2026-12-22T00:42:28.07Z,JasperFx.Events.ComplianceTests.DotNet,3.35.0,"Jeremy D. Miller,Jaedyn Tonee","Shared compliance suites for the .NET integrations of Critter Stack stores: ASP.NET Core streaming results, EF Core projections and vector projections. Ships as C# source, not a compiled assembly."
+2026-12-22T01:07:02.213Z,NServiceBus.Community.Attachments.AzureBlob,19.8.0,https://github.com/NServiceBusCommunity/NServiceBus.Community.Attachments/graphs/contributors,Package Description
+2026-12-22T01:07:03.23Z,NServiceBus.Community.Attachments.AzureBlob.Raw,19.8.0,https://github.com/NServiceBusCommunity/NServiceBus.Community.Attachments/graphs/contributors,Package Description
