@@ -1,0 +1,14 @@
+created_at,package,version,authors,description
+2026-12-22T01:20:05.21Z,TenonAdmin.Mcp,0.9.0,huguodong,TenonAdmin 可选 MCP 服务端。按用户授权 AI 客户端，提供只读诊断工具、业务查询扩展与逐调用审计。
+2026-12-22T01:21:39.333Z,SharpNinja.Uno.RemoteControl.Protocol,0.8.1,Sharp Ninja,Versioned gRPC and bridge protocol contracts for Uno Remote Control.
+2026-12-22T01:21:39.98Z,SharpNinja.Uno.RemoteControl.Runtime,0.8.1,Sharp Ninja,Host-independent Uno Platform remote inspection and control runtime services.
+2026-12-22T01:21:40.573Z,SharpNinja.Uno.RemoteControl.Server,0.8.1,Sharp Ninja,Embeddable remote inspection and control server for Uno Platform applications.
+2026-12-22T01:21:41.263Z,SharpNinja.Uno.RemoteControl.Client,0.8.1,Sharp Ninja,Typed gRPC and bridge client for Uno Remote Control.
+2026-12-22T01:22:42.933Z,Supprocom.Secrets.AzureKeyVault,0.2.0,Supprocom,Commercial or AGPL-3.0. Reads the settings of Supprocom.Secrets from Azure Key Vault.
+2026-12-22T01:39:00.523Z,NCode.Secrets.KeyRing,1.10.0,NCode Group,"Keep NCode.Secrets keys in a TPM or a hardware security module through the operating system's key stores, Windows CNG key storage providers and OpenSSL providers, and sign, decrypt and agree keys with them while each private half stays in the device."
+2026-12-22T01:55:12.33Z,Metis.Net,0.1.0,Ondrej Svitek,"Unofficial .NET bindings for METIS, the serial graph partitioning and fill-reducing matrix ordering library from the Karypis Lab. Ships native METIS builds with 32-bit and 64-bit integers for Windows (x64), Linux and macOS (x64 and arm64), and a friendly API that builds CSR graphs from adjacency li…"
+2026-12-22T01:56:35.963Z,RaptorQ,0.1.0-preview,Steven Cheatham,"RaptorQ (RFC 6330) forward error correction for .NET. Pure C# with no dependencies. A fountain code: the encoder produces as many repair symbols as needed, and the decoder rebuilds the data from any sufficient set of received symbols. Checked against Qualcomm's published test vectors."
+2026-12-22T02:01:56.54Z,PhoenixLmdb,0.1.0,Endpoint Systems,"Managed MVCC key-value storage engine: one writer, snapshot readers across threads and processes, fully durable."
+2026-12-22T02:01:58.173Z,PhoenixLmdb.PhoenixmlDb,0.1.0,Endpoint Systems,PhoenixmlDb IStorageEngine implementation over the managed PhoenixLmdb engine.
+2026-12-22T02:01:59.647Z,PhoenixLmdb.Raft,0.1.0,Endpoint Systems,"Durable, managed Raft log and persistent-state store."
+2026-12-22T02:04:34.537Z,Manjalabs.Core.MsSql,1.0.4-pre-release,Manjalabs,"Microsoft SQL Server (EF Core) data store for Manjalabs.Core: IRepoClient implementation, DBContextBase with change auditing, bulk upsert, health check."
