@@ -1,0 +1,17 @@
+created_at,package,version,authors,description
+2026-12-22T02:27:07.783Z,BizFlow.Schedules.Interval,1.0.3-beta,Denis R. (RDA83),Task pipeline management system for .NET
+2026-12-22T02:27:17.123Z,BizFlow.Schedules.Cron,1.0.3-beta,Denis R. (RDA83),Task pipeline management system for .NET
+2026-12-22T02:29:24.02Z,BetterRulesEngine,0.1.0,BetterRulesEngine contributors,"A fast, developer-friendly rules engine that runs existing microsoft/RulesEngine workflow configurations."
+2026-12-22T02:38:06.45Z,ExPivot.Xlsx,0.6.0,AkiraMisawa,"ExPivot's .xlsx output: the report a Pivot Layout makes of a report source's data, written to a file as the cells it shows. Report filters above, one row per header tier, labels as text and values as numbers in the Excel format code of each Value Field's number format, the header rows and label col…"
+2026-12-22T02:43:01.17Z,SipeSistemas.Fiscal.Hosting,1.17.0,Sipe Sistemas,"Rotinas periódicas do SipeSistemas.Fiscal como hosted services: distribuição DF-e dos interessados cadastrados, Ciência da Operação automática e retomada das emissões e inutilizações pendentes. Uma réplica por ciclo. Compatível com Native AOT."
+2026-12-22T02:47:24.1Z,Kerberos.FEClient,4.0.0,Kerberos S.A.,"Cliente .NET de la API V1 de FE4 (facturación electrónica ARCA): los tipos del contrato, la emisión de comprobantes con la clave de idempotencia que evita la factura duplicada, y los emisores y el trámite del certificado."
+2026-12-22T02:52:45.03Z,McpTasks.Durable,1.0.0,McpTasks contributors,"Durable, multi-instance MCP Tasks for .NET: a database-backed queue with fenced claims, crash detection and cross-instance cancellation. No database driver; add a provider package."
+2026-12-22T02:52:46.29Z,McpTasks.Durable.PostgreSql,1.0.0,McpTasks contributors,"PostgreSQL 14+ provider for McpTasks.Durable: dialect and schema scripts, applied by the server's migrate command."
+2026-12-22T02:52:47.457Z,McpTasks.Durable.SqlServer,1.0.0,McpTasks contributors,"SQL Server 2019+ and Azure SQL provider for McpTasks.Durable: dialect and schema scripts, applied by the server's migrate command."
+2026-12-22T02:52:48.64Z,McpTasks.Durable.AzureServiceBus,1.0.0,McpTasks contributors,Azure Service Bus signal broker for McpTasks.Durable: replaces the polling between instances with work wake-ups and targeted signals.
+2026-12-22T02:52:49.867Z,McpTasks.Conformance,1.0.0,McpTasks contributors,"xUnit conformance suite for any MCP IMcpTaskStore, including cross-instance tests and Testcontainers fixtures for PostgreSQL and SQL Server."
+2026-12-22T03:02:25.793Z,PolyhydraGames.Core.Anagram,1.0.1,Polyhydra Games,String extension methods for checking complete and partial anagrams.
+2026-12-22T03:02:56.22Z,Core.ChatBot,1.6.0,Polyhydra Games,"Reusable chatbot library with AI integration, context aggregation, and memory retrieval interfaces"
+2026-12-22T03:11:25.573Z,Manjalabs.Core.Ado.MsSql,1.0.5-pre-release,Manjalabs,"Raw SQL (ADO.NET) access to Microsoft SQL Server for Manjalabs.Core: IDBProvider implementation, without EF Core."
+2026-12-22T03:11:36.333Z,Manjalabs.Core.Ado.MySql,1.0.5-pre-release,Manjalabs,"Raw SQL (ADO.NET) access to MySQL for Manjalabs.Core: IDBProvider implementation, without EF Core."
+2026-12-22T03:16:49.44Z,DngSharp.Dng.Sdk,0.2.0,dng-net contributors,"Managed .NET port of the Adobe DNG SDK: core primitives, TIFF/IFD container parsing, pixel pipeline, JPEG/JPEG XL codec adapters, XMP metadata, and SkiaSharp-based preview rendering, bundled as a single package."

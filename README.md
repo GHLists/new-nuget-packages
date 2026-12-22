@@ -12,27 +12,30 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 02:20 UTC
+## Latest list — 2026-12-22 03:22 UTC
 
-New packages created between 2026-12-22 01:19 UTC and 2026-12-22 02:20 UTC.
+New packages created between 2026-12-22 02:20 UTC and 2026-12-22 03:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-22T02-20-26-968985Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-22T03-22-13-463633Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-22 01:20:05 | [TenonAdmin.Mcp](https://www.nuget.org/packages/TenonAdmin.Mcp) | 0.9.0 | huguodong | TenonAdmin 可选 MCP 服务端。按用户授权 AI 客户端，提供只读诊断工具、业务查询扩展与逐调用审计。 |
-| 2026-12-22 01:21:39 | [SharpNinja.Uno.RemoteControl.Protocol](https://www.nuget.org/packages/SharpNinja.Uno.RemoteControl.Protocol) | 0.8.1 | Sharp Ninja | Versioned gRPC and bridge protocol contracts for Uno Remote Control. |
-| 2026-12-22 01:21:39 | [SharpNinja.Uno.RemoteControl.Runtime](https://www.nuget.org/packages/SharpNinja.Uno.RemoteControl.Runtime) | 0.8.1 | Sharp Ninja | Host-independent Uno Platform remote inspection and control runtime services. |
-| 2026-12-22 01:21:40 | [SharpNinja.Uno.RemoteControl.Server](https://www.nuget.org/packages/SharpNinja.Uno.RemoteControl.Server) | 0.8.1 | Sharp Ninja | Embeddable remote inspection and control server for Uno Platform applications. |
-| 2026-12-22 01:21:41 | [SharpNinja.Uno.RemoteControl.Client](https://www.nuget.org/packages/SharpNinja.Uno.RemoteControl.Client) | 0.8.1 | Sharp Ninja | Typed gRPC and bridge client for Uno Remote Control. |
-| 2026-12-22 01:22:42 | [Supprocom.Secrets.AzureKeyVault](https://www.nuget.org/packages/Supprocom.Secrets.AzureKeyVault) | 0.2.0 | Supprocom | Commercial or AGPL-3.0. Reads the settings of Supprocom.Secrets from Azure Key… |
-| 2026-12-22 01:39:00 | [NCode.Secrets.KeyRing](https://www.nuget.org/packages/NCode.Secrets.KeyRing) | 1.10.0 | NCode Group | Keep NCode.Secrets keys in a TPM or a hardware security module through the oper… |
-| 2026-12-22 01:55:12 | [Metis.Net](https://www.nuget.org/packages/Metis.Net) | 0.1.0 | Ondrej Svitek | Unofficial .NET bindings for METIS, the serial graph partitioning and fill-redu… |
-| 2026-12-22 01:56:35 | [RaptorQ](https://www.nuget.org/packages/RaptorQ) | 0.1.0-preview | Steven Cheatham | RaptorQ (RFC 6330) forward error correction for .NET. Pure C# with no dependenc… |
-| 2026-12-22 02:01:56 | [PhoenixLmdb](https://www.nuget.org/packages/PhoenixLmdb) | 0.1.0 | Endpoint Systems | Managed MVCC key-value storage engine: one writer, snapshot readers across thre… |
-| 2026-12-22 02:01:58 | [PhoenixLmdb.PhoenixmlDb](https://www.nuget.org/packages/PhoenixLmdb.PhoenixmlDb) | 0.1.0 | Endpoint Systems | PhoenixmlDb IStorageEngine implementation over the managed PhoenixLmdb engine. |
-| 2026-12-22 02:01:59 | [PhoenixLmdb.Raft](https://www.nuget.org/packages/PhoenixLmdb.Raft) | 0.1.0 | Endpoint Systems | Durable, managed Raft log and persistent-state store. |
-| 2026-12-22 02:04:34 | [Manjalabs.Core.MsSql](https://www.nuget.org/packages/Manjalabs.Core.MsSql) | 1.0.4-pre-release | Manjalabs | Microsoft SQL Server (EF Core) data store for Manjalabs.Core: IRepoClient imple… |
+| 2026-12-22 02:27:07 | [BizFlow.Schedules.Interval](https://www.nuget.org/packages/BizFlow.Schedules.Interval) | 1.0.3-beta | Denis R. (RDA83) | Task pipeline management system for .NET |
+| 2026-12-22 02:27:17 | [BizFlow.Schedules.Cron](https://www.nuget.org/packages/BizFlow.Schedules.Cron) | 1.0.3-beta | Denis R. (RDA83) | Task pipeline management system for .NET |
+| 2026-12-22 02:29:24 | [BetterRulesEngine](https://www.nuget.org/packages/BetterRulesEngine) | 0.1.0 | BetterRulesEngine contributors | A fast, developer-friendly rules engine that runs existing microsoft/RulesEngin… |
+| 2026-12-22 02:38:06 | [ExPivot.Xlsx](https://www.nuget.org/packages/ExPivot.Xlsx) | 0.6.0 | AkiraMisawa | ExPivot's .xlsx output: the report a Pivot Layout makes of a report source's da… |
+| 2026-12-22 02:43:01 | [SipeSistemas.Fiscal.Hosting](https://www.nuget.org/packages/SipeSistemas.Fiscal.Hosting) | 1.17.0 | Sipe Sistemas | Rotinas periódicas do SipeSistemas.Fiscal como hosted services: distribuição DF… |
+| 2026-12-22 02:47:24 | [Kerberos.FEClient](https://www.nuget.org/packages/Kerberos.FEClient) | 4.0.0 | Kerberos S.A. | Cliente .NET de la API V1 de FE4 (facturación electrónica ARCA): los tipos del… |
+| 2026-12-22 02:52:45 | [McpTasks.Durable](https://www.nuget.org/packages/McpTasks.Durable) | 1.0.0 | McpTasks contributors | Durable, multi-instance MCP Tasks for .NET: a database-backed queue with fenced… |
+| 2026-12-22 02:52:46 | [McpTasks.Durable.PostgreSql](https://www.nuget.org/packages/McpTasks.Durable.PostgreSql) | 1.0.0 | McpTasks contributors | PostgreSQL 14+ provider for McpTasks.Durable: dialect and schema scripts, appli… |
+| 2026-12-22 02:52:47 | [McpTasks.Durable.SqlServer](https://www.nuget.org/packages/McpTasks.Durable.SqlServer) | 1.0.0 | McpTasks contributors | SQL Server 2019+ and Azure SQL provider for McpTasks.Durable: dialect and schem… |
+| 2026-12-22 02:52:48 | [McpTasks.Durable.AzureServiceBus](https://www.nuget.org/packages/McpTasks.Durable.AzureServiceBus) | 1.0.0 | McpTasks contributors | Azure Service Bus signal broker for McpTasks.Durable: replaces the polling betw… |
+| 2026-12-22 02:52:49 | [McpTasks.Conformance](https://www.nuget.org/packages/McpTasks.Conformance) | 1.0.0 | McpTasks contributors | xUnit conformance suite for any MCP IMcpTaskStore, including cross-instance tes… |
+| 2026-12-22 03:02:25 | [PolyhydraGames.Core.Anagram](https://www.nuget.org/packages/PolyhydraGames.Core.Anagram) | 1.0.1 | Polyhydra Games | String extension methods for checking complete and partial anagrams. |
+| 2026-12-22 03:02:56 | [Core.ChatBot](https://www.nuget.org/packages/Core.ChatBot) | 1.6.0 | Polyhydra Games | Reusable chatbot library with AI integration, context aggregation, and memory r… |
+| 2026-12-22 03:11:25 | [Manjalabs.Core.Ado.MsSql](https://www.nuget.org/packages/Manjalabs.Core.Ado.MsSql) | 1.0.5-pre-release | Manjalabs | Raw SQL (ADO.NET) access to Microsoft SQL Server for Manjalabs.Core: IDBProvide… |
+| 2026-12-22 03:11:36 | [Manjalabs.Core.Ado.MySql](https://www.nuget.org/packages/Manjalabs.Core.Ado.MySql) | 1.0.5-pre-release | Manjalabs | Raw SQL (ADO.NET) access to MySQL for Manjalabs.Core: IDBProvider implementatio… |
+| 2026-12-22 03:16:49 | [DngSharp.Dng.Sdk](https://www.nuget.org/packages/DngSharp.Dng.Sdk) | 0.2.0 | dng-net contributors | Managed .NET port of the Adobe DNG SDK: core primitives, TIFF/IFD container par… |
 
 ## Data source
 
