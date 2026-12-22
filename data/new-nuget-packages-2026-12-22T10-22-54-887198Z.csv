@@ -1,0 +1,3 @@
+created_at,package,version,authors,description
+2026-12-22T09:21:45.15Z,Shared_KafkaOutbox,1.0.0,Plexaar,"Transactional outbox for Kafka producers (SQL Server): events are written to dbo.tbl_KafkaOutbox and a background publisher sends them with retries, per-key ordering and multi-pod leasing, so a Kafka outage never blocks requests or loses events."
+2026-12-22T09:53:20.94Z,Assertive.Mocking,0.2.0,Assertive.Mocking,"Source-generated, AOT-safe mocks with Assertive-grade failure messages."
