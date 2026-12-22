@@ -12,18 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 16:19 UTC
+## Latest list — 2026-12-22 17:22 UTC
 
-New packages created between 2026-12-22 15:21 UTC and 2026-12-22 16:19 UTC.
+New packages created between 2026-12-22 16:19 UTC and 2026-12-22 17:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-22T16-19-58-959755Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-22T17-22-45-86875Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-22 15:24:48 | [Dapplo.StripWolf.Ocr](https://www.nuget.org/packages/Dapplo.StripWolf.Ocr) | 1.0.0 | Dapplo | Text recognition for comic pages as StripWolf reads the ISBN on an imprint page… |
-| 2026-12-22 15:30:53 | [DotnetPilot.Pro](https://www.nuget.org/packages/DotnetPilot.Pro) | 0.1.0 | Nick Zdanovych | Local EF Core query and dependency injection lifetime reviews for DotnetPilot P… |
-| 2026-12-22 15:38:56 | [OpenUISharp.Avalonia.Shader](https://www.nuget.org/packages/OpenUISharp.Avalonia.Shader) | 0.2.0 | OpenUISharp Contributors | Optional native GPU SkSL fragment shader extension for OpenUISharp.Avalonia pro… |
-| 2026-12-22 15:38:57 | [OpenUISharp.Avalonia.Media.LibVLC](https://www.nuget.org/packages/OpenUISharp.Avalonia.Media.LibVLC) | 0.2.0 | OpenUISharp Contributors | LibVLCSharp playback engine backend for OpenUISharp.Avalonia.Media with airspac… |
+| 2026-12-22 16:28:51 | [Larasharp.Authentication](https://www.nuget.org/packages/Larasharp.Authentication) | 0.2.0 | John Michael Manlupig | Driver-based authentication guards, user providers, token revocation, HTTP midd… |
 
 ## Data source
 

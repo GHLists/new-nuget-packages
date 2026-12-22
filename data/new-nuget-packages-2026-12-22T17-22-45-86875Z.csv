@@ -1,0 +1,2 @@
+created_at,package,version,authors,description
+2026-12-22T16:28:51.5Z,Larasharp.Authentication,0.2.0,John Michael Manlupig,"Driver-based authentication guards, user providers, token revocation, HTTP middleware, and authorization bridge for Larasharp."
