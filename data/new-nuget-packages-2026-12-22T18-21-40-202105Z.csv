@@ -1,0 +1,5 @@
+created_at,package,version,authors,description
+2026-12-22T17:24:20.92Z,TerraScale.Apps.UIKit,0.2.0,TerraScale,"Portable reactive UI primitives for TerraScale apps on NetWasm.UI: keyed reactive lists, live collections with optimistic mutations, drafts, navigation and components."
+2026-12-22T17:24:25.183Z,TerraScale.Cli,0.2.0,TerraScale,"Use ts on .NET 11 to build and deploy C# WebAssembly apps, manage schemas, generate types and import Firebase, Supabase and Turso data."
+2026-12-22T17:35:57.163Z,Ab3d.DXEngine.IfcLite,8.1.9851,AB4D,Ab3d.DXEngine.IfcLite library can import BIM 3D objects from ifc files and use them in Ab3d.DXEngine library.
+2026-12-22T17:45:43.4Z,PaymentProviders.Api.BitPay,1.0.0,Roman Lytvyn,.NET client for the BitPay API
