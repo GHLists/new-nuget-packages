@@ -12,16 +12,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 10:22 UTC
+## Latest list — 2026-12-22 11:21 UTC
 
-New packages created between 2026-12-22 09:20 UTC and 2026-12-22 10:22 UTC.
+New packages created between 2026-12-22 10:22 UTC and 2026-12-22 11:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-22T10-22-54-887198Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-22T11-21-31-388305Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-22 09:21:45 | [Shared_KafkaOutbox](https://www.nuget.org/packages/Shared_KafkaOutbox) | 1.0.0 | Plexaar | Transactional outbox for Kafka producers (SQL Server): events are written to db… |
-| 2026-12-22 09:53:20 | [Assertive.Mocking](https://www.nuget.org/packages/Assertive.Mocking) | 0.2.0 | Assertive.Mocking | Source-generated, AOT-safe mocks with Assertive-grade failure messages. |
+| 2026-12-22 10:23:32 | [Ic.NugetFlow](https://www.nuget.org/packages/Ic.NugetFlow) | 0.0.1-beta01 | icalvo | CLI and library helpers for SemVer NuGet publishing with Keep a Changelog. |
+| 2026-12-22 10:25:38 | [SignSecure](https://www.nuget.org/packages/SignSecure) | 1.0.0 | SignSecure | Official .NET client library for the SignSecure e-signature REST API. Create en… |
+| 2026-12-22 10:31:32 | [XtermSharp.Net.Fonts.Universal](https://www.nuget.org/packages/XtermSharp.Net.Fonts.Universal) | 0.2.16 | Michał Sokołowski,Miguel de I… | Default embedded universal terminal font packs (bytes/manifests, no IO) for Xte… |
+| 2026-12-22 10:31:33 | [XtermSharp.Net.Skia](https://www.nuget.org/packages/XtermSharp.Net.Skia) | 0.2.16 | Michał Sokołowski,Miguel de I… | Framework-neutral SkiaSharp renderer, font fallback, and cell-metric engine for… |
+| 2026-12-22 10:38:47 | [Cadmus.Tes.Services](https://www.nuget.org/packages/Cadmus.Tes.Services) | 1.4.2 | Daniele Fusi | Services specific to the Cadmus TES Project. |
+| 2026-12-22 10:55:04 | [Hvoynitsa.Lab5.TextTools](https://www.nuget.org/packages/Hvoynitsa.Lab5.TextTools) | 1.0.0 | Hvoynitsa | Text-processing utilities created for laboratory work 5. |
+| 2026-12-22 10:58:02 | [Eternet.Invoices.Out.Contracts](https://www.nuget.org/packages/Eternet.Invoices.Out.Contracts) | 1.0.0 | Eternet | Read-only previews for delivery of issued invoices. |
+| 2026-12-22 11:01:42 | [Mailgunner.AspNetCore](https://www.nuget.org/packages/Mailgunner.AspNetCore) | 0.3.0 | Gany Berikov | ASP.NET Core endpoint for Mailgun event webhooks: reads the body, verifies the… |
 
 ## Data source
 

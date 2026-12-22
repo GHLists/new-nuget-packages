@@ -1,0 +1,9 @@
+created_at,package,version,authors,description
+2026-12-22T10:23:32.827Z,Ic.NugetFlow,0.0.1-beta01,icalvo,CLI and library helpers for SemVer NuGet publishing with Keep a Changelog.
+2026-12-22T10:25:38.62Z,SignSecure,1.0.0,SignSecure,"Official .NET client library for the SignSecure e-signature REST API. Create envelopes, upload PDFs, add recipients and form fields, send for signing, manage templates, and track credits — with typed models, a typed error hierarchy, automatic retries, and auto-pagination. Zero external dependencies."
+2026-12-22T10:31:32.593Z,XtermSharp.Net.Fonts.Universal,0.2.16,"Michał Sokołowski,Miguel de Icaza","Default embedded universal terminal font packs (bytes/manifests, no IO) for XtermSharp.Net."
+2026-12-22T10:31:33.61Z,XtermSharp.Net.Skia,0.2.16,"Michał Sokołowski,Miguel de Icaza","Framework-neutral SkiaSharp renderer, font fallback, and cell-metric engine for XtermSharp.Net."
+2026-12-22T10:38:47.923Z,Cadmus.Tes.Services,1.4.2,Daniele Fusi,Services specific to the Cadmus TES Project.
+2026-12-22T10:55:04.937Z,Hvoynitsa.Lab5.TextTools,1.0.0,Hvoynitsa,Text-processing utilities created for laboratory work 5.
+2026-12-22T10:58:02.277Z,Eternet.Invoices.Out.Contracts,1.0.0,Eternet,Read-only previews for delivery of issued invoices.
+2026-12-22T11:01:42.157Z,Mailgunner.AspNetCore,0.3.0,Gany Berikov,"ASP.NET Core endpoint for Mailgun event webhooks: reads the body, verifies the signature, and hands your code a typed event. Companion of the Mailgunner package."
