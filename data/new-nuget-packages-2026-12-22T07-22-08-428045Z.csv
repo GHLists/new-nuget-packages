@@ -1,0 +1,4 @@
+created_at,package,version,authors,description
+2026-12-22T06:31:39.86Z,HamsterWheel.HLinq.EntityFrameworkCore,0.16.0,HamsterWheel.HLinq.EntityFrameworkCore,enables EF specific optimizations in HLinq
+2026-12-22T06:44:00.627Z,OuraPayment,0.1.0,OuraPayment,".NET SDK for OuraPayment: take eSewa, Khalti and Fonepay payments in Nepal."
+2026-12-22T06:48:36.033Z,ZkTeco.Net,1.0.0,ZkTeco.Net contributors,Async .NET client for the ZKTeco standalone terminal TCP protocol.
