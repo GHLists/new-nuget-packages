@@ -12,22 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 22:21 UTC
+## Latest list — 2026-12-22 23:22 UTC
 
-New packages created between 2026-12-22 21:19 UTC and 2026-12-22 22:21 UTC.
+New packages created between 2026-12-22 22:21 UTC and 2026-12-22 23:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-22T22-21-50-048548Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-22T23-22-25-069735Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-22 21:24:00 | [MasonLab.DataPort.Csv](https://www.nuget.org/packages/MasonLab.DataPort.Csv) | 0.1.0 | MasonLab | CSV for MasonLab DataPort: read uploads into text rows with their line numbers… |
-| 2026-12-22 21:24:00 | [MasonLab.DataPort](https://www.nuget.org/packages/MasonLab.DataPort) | 0.1.0 | MasonLab | The format-free core of MasonLab DataPort: one model for importing and exportin… |
-| 2026-12-22 21:24:01 | [MasonLab.DataPort.Excel.Templates](https://www.nuget.org/packages/MasonLab.DataPort.Excel.Templates) | 0.1.0 | MasonLab | Excel import templates for MasonLab DataPort: the workbook users download, fill… |
-| 2026-12-22 21:32:41 | [Selvage.Build](https://www.nuget.org/packages/Selvage.Build) | 1.0.0 | Simon AI Labs | Proves the rules of C# methods in dotnet build with Lean 4, against the compile… |
-| 2026-12-22 21:32:44 | [Selvage.Sdk](https://www.nuget.org/packages/Selvage.Sdk) | 1.0.0 | Simon AI Labs | MSBuild SDK for C# projects whose rules are proven in the build with Lean 4 aga… |
-| 2026-12-22 21:36:51 | [QualDeptLogger2026](https://www.nuget.org/packages/QualDeptLogger2026) | 1.0.0 | your_name | Package Description |
-| 2026-12-22 21:38:19 | [IcedTasks.Analyzers](https://www.nuget.org/packages/IcedTasks.Analyzers) | 0.12.0-beta004 | TheAngryByrd | F# analyzers for IcedTasks. ICED001 finds recursive calls that tailCallCancella… |
-| 2026-12-22 21:42:50 | [ClientCommand.CustomEnvironmentConfig.Validation](https://www.nuget.org/packages/ClientCommand.CustomEnvironmentConfig.Validation) | 1.0.0 | Client Command | Adds a --validate-env argument to applications that load settings with CustomEn… |
+| 2026-12-22 22:33:05 | [N0.IrohNet.Safe](https://www.nuget.org/packages/N0.IrohNet.Safe) | 0.101.14 | N0.IrohNet.Safe | Safe, idiomatic connection layer over the raw N0.IrohNet FFI bindings for the i… |
+| 2026-12-22 22:41:37 | [SoftwareThingies.AutoInjector](https://www.nuget.org/packages/SoftwareThingies.AutoInjector) | 1.0.2 | Software Thingies | Attribute-based registration of services and options for Microsoft.Extensions.D… |
+| 2026-12-22 22:49:45 | [NextDotnet.ServerActions](https://www.nuget.org/packages/NextDotnet.ServerActions) | 0.1.2 | NextDotnet.ServerActions | Next.js Server Actions implemented in .NET: write C# methods, call them from Re… |
+| 2026-12-22 22:58:16 | [ChunkProcessing.Hdf5](https://www.nuget.org/packages/ChunkProcessing.Hdf5) | 0.1.0 | Jon Sporring | HDF5 dataset region reading and writing. |
+| 2026-12-22 22:58:18 | [ChunkProcessing.Tiff](https://www.nuget.org/packages/ChunkProcessing.Tiff) | 0.1.0 | Jon Sporring | TIFF and BigTIFF page reading and writing. |
+| 2026-12-22 22:58:19 | [ChunkProcessing.Zarr](https://www.nuget.org/packages/ChunkProcessing.Zarr) | 0.1.0 | Jon Sporring | Local Zarr v3 storage blocks and resident arrays. |
 
 ## Data source
 

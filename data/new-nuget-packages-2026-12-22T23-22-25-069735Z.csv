@@ -1,0 +1,7 @@
+created_at,package,version,authors,description
+2026-12-22T22:33:05.277Z,N0.IrohNet.Safe,0.101.14,N0.IrohNet.Safe,"Safe, idiomatic connection layer over the raw N0.IrohNet FFI bindings for the iroh library"
+2026-12-22T22:41:37.537Z,SoftwareThingies.AutoInjector,1.0.2,Software Thingies,"Attribute-based registration of services and options for Microsoft.Extensions.DependencyInjection, with DataAnnotations validation, JSON-source options and Func<T> factories."
+2026-12-22T22:49:45.28Z,NextDotnet.ServerActions,0.1.2,NextDotnet.ServerActions,"Next.js Server Actions implemented in .NET: write C# methods, call them from React as typed 'use server' functions."
+2026-12-22T22:58:16.767Z,ChunkProcessing.Hdf5,0.1.0,Jon Sporring,HDF5 dataset region reading and writing.
+2026-12-22T22:58:18.15Z,ChunkProcessing.Tiff,0.1.0,Jon Sporring,TIFF and BigTIFF page reading and writing.
+2026-12-22T22:58:19.92Z,ChunkProcessing.Zarr,0.1.0,Jon Sporring,Local Zarr v3 storage blocks and resident arrays.
