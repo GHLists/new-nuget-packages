@@ -1,0 +1,13 @@
+created_at,package,version,authors,description
+2026-12-22T05:25:18.98Z,AccelByte.Sdk.Api.Dshub,1.0.0,AccelByte,AccelByte SDK V2 — Dshub service client.
+2026-12-22T05:25:47.383Z,AccelByte.Sdk.Api.LoginQueue,1.0.0,AccelByte,AccelByte SDK V2 — LoginQueue service client.
+2026-12-22T05:26:16.24Z,AccelByte.Sdk.Api.Watchdog,1.0.0,AccelByte,AccelByte SDK V2 — Watchdog service client.
+2026-12-22T05:26:20.5Z,AccelByte.Sdk.Wrappers,1.0.0,AccelByte,AccelByte SDK V2 — convenience wrapper layer. Orchestrates Core + the Iam and Loginqueue services.
+2026-12-22T05:33:37.4Z,Bitzsoft.Dlp.Primitives,1.0.0,Bitzsoft,Bitz 生态 Layer 0 零依赖敏感数据识别与脱敏原语：O(N) NonBacktracking 正则与影子折叠扫描、GB 11643/五星卡/GB 32100/GB 11714/GS15/GB 16735 VIN/GA 36 号牌/ICAO MRZ/IBAN/LEI/E.164/Email/Luhn 校验与结构化解析、Rune 安全脱敏与 JSON/URL/Query/Form 敏感守卫。
+2026-12-22T05:33:40.797Z,Bitzsoft.Expressions.Ast,1.0.0,Bitzsoft,Bitz 生态 Layer 0 零反射迭代栈表达式 AST 引擎：支持 2VL Truthy、Kleene 4VL 授权逻辑、部分求值、下推资格检查与安全中缀前端。
+2026-12-22T05:33:44.483Z,Bitzsoft.Runtime.Primitives,1.0.0,Bitzsoft,Bitz 生态 Layer 0 零依赖运行时原语：防符号链接原子写盘与双层文件锁、按键异步锁与 SingleFlight、有界流、路径与文件名守卫、安全 ZIP、图像头与魔数探针、ULID/Sqids/短雪花 ID、Base58/Base62/Base64Url/Crockford Base32、CRC32/xxHash64/一致性哈希环、SSE/W3C TraceContext/HTTP Range/Accept-Language/User-Agent/QueryString/MIME/DataUri、五域 Cron/DateOnlyRange/SemVer、退避重试与令牌桶、有界 LRU…
+2026-12-22T05:33:47.99Z,Bitzsoft.Runtime.Primitives.Sources,1.0.0,Bitzsoft,Bitzsoft.Runtime.Primitives 的同源编译期内联源包（默认 internal、零运行时传递依赖），服务公开客户端 SDK 与 Roslyn Analyzer 等零依赖宿主。
+2026-12-22T05:33:51.167Z,Bitzsoft.Security.Primitives,1.0.0,Bitzsoft,Bitz 生态 Layer 0 零依赖安全与密码学原语：常量时间内存、SSRF/CIDR/可信代理/开放重定向守卫、定长 Limb 恒时 Ed25519 签名与验签、PBKDF2 密码哈希、OWASP 口令策略、RFC 7636 PKCE、无偏随机令牌、防碰撞审计链、纯托管国密 SM3/SM4、HMAC/防重放、INonceStore、HKDF-SHA256、AES-256-GCM 信封加密、纯 BCL TOTP/HOTP 与 Aho-Corasick 密文脱敏。
+2026-12-22T05:33:54.353Z,Bitzsoft.Security.Primitives.Sources,1.0.0,Bitzsoft,Bitzsoft.Security.Primitives 的同源编译期内联源包（默认 internal、零运行时传递依赖），服务公开客户端 SDK 与 Roslyn Analyzer 等零依赖宿主。
+2026-12-22T05:50:25.953Z,Hmz.Core.Webhooks,0.1.0,Hmz,"Scope-parameterized inbound and outbound webhooks engine for Hmz backends on EF Core and PostgreSQL: encrypted per-scope HMAC secrets and custom headers, atomic TTL inbound deduplication, rate limiting, SSRF-safe signed outbound delivery with retry/dead-letter state machine, and lease-guarded reten…"
+2026-12-22T05:56:28.427Z,FurmanAO.OfficeExpenses,1.0.0,Furman Artem,"Расчёт остатка месячного норматива отдела и проверка лимитов внутриофисных расходов (учебный пакет, ИСРПО ЛР5)."

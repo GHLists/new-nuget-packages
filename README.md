@@ -12,26 +12,26 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 05:20 UTC
+## Latest list — 2026-12-22 06:20 UTC
 
-New packages created between 2026-12-22 04:19 UTC and 2026-12-22 05:20 UTC.
+New packages created between 2026-12-22 05:20 UTC and 2026-12-22 06:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-22T05-20-46-293589Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-22T06-20-42-145708Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-22 04:20:28 | [Meadowlark.Foundation.Http](https://www.nuget.org/packages/Meadowlark.Foundation.Http) | 0.21.0 | Meadowlark Software | Typed HTTP clients for third-party sources, with a User-Agent that names a cont… |
-| 2026-12-22 04:44:42 | [Modelwright.Tool](https://www.nuget.org/packages/Modelwright.Tool) | 1.3.0 | Ahsan Ullah | dotnet tool for Modelwright: builds a project, finds its IModelwrightSetup and… |
-| 2026-12-22 04:46:33 | [DngSharp.Dng.Sdk.Gpu](https://www.nuget.org/packages/DngSharp.Dng.Sdk.Gpu) | 0.2.2 | dng-net contributors | ILGPU (CUDA / OpenCL / CPU) back-end for the DngSharp.Dng.Sdk render pipeline:… |
-| 2026-12-22 04:55:51 | [dotrack-plugin-mirror](https://www.nuget.org/packages/dotrack-plugin-mirror) | 0.2.4 | Dotrack | Cross-network CLI command mirroring plugin for Dotrack (mirror up, join, hosts,… |
-| 2026-12-22 04:59:54 | [RecaptchaWrapper.Swift.iOS](https://www.nuget.org/packages/RecaptchaWrapper.Swift.iOS) | 1.0.0 | Jinang Shah | .NET for iOS and .NET MAUI bindings for the Google reCAPTCHA Enterprise iOS SDK… |
-| 2026-12-22 05:00:06 | [IoNepal.NepaliDate.WinForms](https://www.nuget.org/packages/IoNepal.NepaliDate.WinForms) | 1.0.0 | Jyotis Patro | Bikram Sambat (Nepali) date pickers for Windows Forms by Jyotis Patro (ionepal.… |
-| 2026-12-22 05:00:07 | [IoNepal.NepaliDate.Wpf](https://www.nuget.org/packages/IoNepal.NepaliDate.Wpf) | 1.0.0 | Jyotis Patro | Bikram Sambat (Nepali) date pickers for WPF by Jyotis Patro (ionepal.com): Nepa… |
-| 2026-12-22 05:00:09 | [IoNepal.NepaliDate.Blazor](https://www.nuget.org/packages/IoNepal.NepaliDate.Blazor) | 1.0.0 | Jyotis Patro | Bikram Sambat (Nepali) date pickers for Blazor by Jyotis Patro (ionepal.com): N… |
-| 2026-12-22 05:00:10 | [IoNepal.NepaliDate.Maui](https://www.nuget.org/packages/IoNepal.NepaliDate.Maui) | 1.0.0 | Jyotis Patro | Bikram Sambat (Nepali) date pickers for .NET MAUI (Android, iOS, Mac Catalyst,… |
-| 2026-12-22 05:01:02 | [CreateTanks](https://www.nuget.org/packages/CreateTanks) | 0.0.1 | Grakovich | This is just a practice session for sending libraries. |
-| 2026-12-22 05:02:16 | [Ivyware.Msgcore](https://www.nuget.org/packages/Ivyware.Msgcore) | 4.2.1 | Ivyware Pty Ltd | Structured message store for native Windows projects: headers, import library a… |
-| 2026-12-22 05:02:29 | [Ivyware.TargetCore](https://www.nuget.org/packages/Ivyware.TargetCore) | 3.18.0 | Ivyware Pty Ltd | Message-routing kernel for native Windows projects: hubs, routing and transport… |
+| 2026-12-22 05:25:18 | [AccelByte.Sdk.Api.Dshub](https://www.nuget.org/packages/AccelByte.Sdk.Api.Dshub) | 1.0.0 | AccelByte | AccelByte SDK V2 — Dshub service client. |
+| 2026-12-22 05:25:47 | [AccelByte.Sdk.Api.LoginQueue](https://www.nuget.org/packages/AccelByte.Sdk.Api.LoginQueue) | 1.0.0 | AccelByte | AccelByte SDK V2 — LoginQueue service client. |
+| 2026-12-22 05:26:16 | [AccelByte.Sdk.Api.Watchdog](https://www.nuget.org/packages/AccelByte.Sdk.Api.Watchdog) | 1.0.0 | AccelByte | AccelByte SDK V2 — Watchdog service client. |
+| 2026-12-22 05:26:20 | [AccelByte.Sdk.Wrappers](https://www.nuget.org/packages/AccelByte.Sdk.Wrappers) | 1.0.0 | AccelByte | AccelByte SDK V2 — convenience wrapper layer. Orchestrates Core + the Iam and L… |
+| 2026-12-22 05:33:37 | [Bitzsoft.Dlp.Primitives](https://www.nuget.org/packages/Bitzsoft.Dlp.Primitives) | 1.0.0 | Bitzsoft | Bitz 生态 Layer 0 零依赖敏感数据识别与脱敏原语：O(N) NonBacktracking 正则与影子折叠扫描、GB 11643/五星卡/GB 3… |
+| 2026-12-22 05:33:40 | [Bitzsoft.Expressions.Ast](https://www.nuget.org/packages/Bitzsoft.Expressions.Ast) | 1.0.0 | Bitzsoft | Bitz 生态 Layer 0 零反射迭代栈表达式 AST 引擎：支持 2VL Truthy、Kleene 4VL 授权逻辑、部分求值、下推资格检查与安全中缀… |
+| 2026-12-22 05:33:44 | [Bitzsoft.Runtime.Primitives](https://www.nuget.org/packages/Bitzsoft.Runtime.Primitives) | 1.0.0 | Bitzsoft | Bitz 生态 Layer 0 零依赖运行时原语：防符号链接原子写盘与双层文件锁、按键异步锁与 SingleFlight、有界流、路径与文件名守卫、安全 ZI… |
+| 2026-12-22 05:33:47 | [Bitzsoft.Runtime.Primitives.Sources](https://www.nuget.org/packages/Bitzsoft.Runtime.Primitives.Sources) | 1.0.0 | Bitzsoft | Bitzsoft.Runtime.Primitives 的同源编译期内联源包（默认 internal、零运行时传递依赖），服务公开客户端 SDK 与 Rosl… |
+| 2026-12-22 05:33:51 | [Bitzsoft.Security.Primitives](https://www.nuget.org/packages/Bitzsoft.Security.Primitives) | 1.0.0 | Bitzsoft | Bitz 生态 Layer 0 零依赖安全与密码学原语：常量时间内存、SSRF/CIDR/可信代理/开放重定向守卫、定长 Limb 恒时 Ed25519 签名… |
+| 2026-12-22 05:33:54 | [Bitzsoft.Security.Primitives.Sources](https://www.nuget.org/packages/Bitzsoft.Security.Primitives.Sources) | 1.0.0 | Bitzsoft | Bitzsoft.Security.Primitives 的同源编译期内联源包（默认 internal、零运行时传递依赖），服务公开客户端 SDK 与 Ros… |
+| 2026-12-22 05:50:25 | [Hmz.Core.Webhooks](https://www.nuget.org/packages/Hmz.Core.Webhooks) | 0.1.0 | Hmz | Scope-parameterized inbound and outbound webhooks engine for Hmz backends on EF… |
+| 2026-12-22 05:56:28 | [FurmanAO.OfficeExpenses](https://www.nuget.org/packages/FurmanAO.OfficeExpenses) | 1.0.0 | Furman Artem | Расчёт остатка месячного норматива отдела и проверка лимитов внутриофисных расх… |
 
 ## Data source
 
