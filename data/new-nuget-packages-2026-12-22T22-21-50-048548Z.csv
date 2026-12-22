@@ -1,0 +1,9 @@
+created_at,package,version,authors,description
+2026-12-22T21:24:00.417Z,MasonLab.DataPort.Csv,0.1.0,MasonLab,"CSV for MasonLab DataPort: read uploads into text rows with their line numbers (separator detected, blank lines skipped, row and size limits), write exports as UTF-8 with a BOM so Excel opens them correctly, escape cells that a spreadsheet would run as formulas (CSV injection, CWE-1236) while negat…"
+2026-12-22T21:24:00.827Z,MasonLab.DataPort,0.1.0,MasonLab,"The format-free core of MasonLab DataPort: one model for importing and exporting tables as files. An export document with typed columns and totals, an import table with row numbers and text cells, row errors, required-cell, type and choice checks, size and row limits, import templates, and the read…"
+2026-12-22T21:24:01.3Z,MasonLab.DataPort.Excel.Templates,0.1.0,MasonLab,"Excel import templates for MasonLab DataPort: the workbook users download, fill in and upload. Highlighted required headers with notes, dropdowns for allowed values (long lists kept on a hidden sheet), number, date and yes/no checks as they type, text columns that keep leading zeros, calculated col…"
+2026-12-22T21:32:41.88Z,Selvage.Build,1.0.0,Simon AI Labs,"Proves the rules of C# methods in dotnet build with Lean 4, against the compiled DLL. Needs the .NET SDK 11; Lean is fetched by the first Release build."
+2026-12-22T21:32:44.02Z,Selvage.Sdk,1.0.0,Simon AI Labs,MSBuild SDK for C# projects whose rules are proven in the build with Lean 4 against the compiled DLL.
+2026-12-22T21:36:51.237Z,QualDeptLogger2026,1.0.0,your_name,Package Description
+2026-12-22T21:38:19.27Z,IcedTasks.Analyzers,0.12.0-beta004,TheAngryByrd,F# analyzers for IcedTasks. ICED001 finds recursive calls that tailCallCancellableTask cannot hand over.
+2026-12-22T21:42:50.26Z,ClientCommand.CustomEnvironmentConfig.Validation,1.0.0,Client Command,Adds a --validate-env argument to applications that load settings with CustomEnvironmentConfig.

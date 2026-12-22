@@ -12,16 +12,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 21:19 UTC
+## Latest list — 2026-12-22 22:21 UTC
 
-New packages created between 2026-12-22 20:22 UTC and 2026-12-22 21:19 UTC.
+New packages created between 2026-12-22 21:19 UTC and 2026-12-22 22:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-22T21-19-44-479874Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-22T22-21-50-048548Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-22 20:29:36 | [HakimMouchquelita.BusinessRuleConflictFinder](https://www.nuget.org/packages/HakimMouchquelita.BusinessRuleConflictFinder) | 1.0.0 | Hakim MOUCHQUELITA | Find potential conflicts and duplicate actions in active Dataverse business rul… |
-| 2026-12-22 20:41:37 | [SqlTools.QueryBreakdown.Query](https://www.nuget.org/packages/SqlTools.QueryBreakdown.Query) | 0.5.0 | Lambda Associates | Dialect-agnostic query configuration model (QueryConfig, filters, values, rows)… |
+| 2026-12-22 21:24:00 | [MasonLab.DataPort.Csv](https://www.nuget.org/packages/MasonLab.DataPort.Csv) | 0.1.0 | MasonLab | CSV for MasonLab DataPort: read uploads into text rows with their line numbers… |
+| 2026-12-22 21:24:00 | [MasonLab.DataPort](https://www.nuget.org/packages/MasonLab.DataPort) | 0.1.0 | MasonLab | The format-free core of MasonLab DataPort: one model for importing and exportin… |
+| 2026-12-22 21:24:01 | [MasonLab.DataPort.Excel.Templates](https://www.nuget.org/packages/MasonLab.DataPort.Excel.Templates) | 0.1.0 | MasonLab | Excel import templates for MasonLab DataPort: the workbook users download, fill… |
+| 2026-12-22 21:32:41 | [Selvage.Build](https://www.nuget.org/packages/Selvage.Build) | 1.0.0 | Simon AI Labs | Proves the rules of C# methods in dotnet build with Lean 4, against the compile… |
+| 2026-12-22 21:32:44 | [Selvage.Sdk](https://www.nuget.org/packages/Selvage.Sdk) | 1.0.0 | Simon AI Labs | MSBuild SDK for C# projects whose rules are proven in the build with Lean 4 aga… |
+| 2026-12-22 21:36:51 | [QualDeptLogger2026](https://www.nuget.org/packages/QualDeptLogger2026) | 1.0.0 | your_name | Package Description |
+| 2026-12-22 21:38:19 | [IcedTasks.Analyzers](https://www.nuget.org/packages/IcedTasks.Analyzers) | 0.12.0-beta004 | TheAngryByrd | F# analyzers for IcedTasks. ICED001 finds recursive calls that tailCallCancella… |
+| 2026-12-22 21:42:50 | [ClientCommand.CustomEnvironmentConfig.Validation](https://www.nuget.org/packages/ClientCommand.CustomEnvironmentConfig.Validation) | 1.0.0 | Client Command | Adds a --validate-env argument to applications that load settings with CustomEn… |
 
 ## Data source
 
