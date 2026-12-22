@@ -12,20 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 15:21 UTC
+## Latest list — 2026-12-22 16:19 UTC
 
-New packages created between 2026-12-22 14:20 UTC and 2026-12-22 15:21 UTC.
+New packages created between 2026-12-22 15:21 UTC and 2026-12-22 16:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-22T15-21-48-172508Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-22T16-19-58-959755Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-22 14:26:49 | [Pondhawk.Phone](https://www.nuget.org/packages/Pondhawk.Phone) | 0.4.0 | Pond Hawk Technologies Inc. | A two-line business phone for Blazor apps: calls over WebRTC to a PBX, the call… |
-| 2026-12-22 14:26:49 | [Pondhawk.Phone.Provisioning](https://www.nuget.org/packages/Pondhawk.Phone.Provisioning) | 0.4.0 | Pond Hawk Technologies Inc. | The web phone's server side, for the app's ASP.NET Core server: gives each agen… |
-| 2026-12-22 14:26:50 | [Pondhawk.Phone.Blazor](https://www.nuget.org/packages/Pondhawk.Phone.Blazor) | 0.4.0 | Pond Hawk Technologies Inc. | The web phone's user interface for Blazor: dial pad, calls, transfers, devices,… |
-| 2026-12-22 14:33:19 | [Kentico.Xperience.Labs.NewsFeed.Admin](https://www.nuget.org/packages/Kentico.Xperience.Labs.NewsFeed.Admin) | 3.0.0-prerelease-1 | Kentico Software | Adds the News Feed page to the Xperience by Kentico administration. It shows on… |
-| 2026-12-22 14:33:21 | [Kentico.Xperience.Labs.NewsFeed](https://www.nuget.org/packages/Kentico.Xperience.Labs.NewsFeed) | 3.0.0-prerelease-1 | Kentico Software | Core services and registration for Xperience by Kentico Labs: News Feed, which… |
-| 2026-12-22 14:45:23 | [Neo.Cryptography.PostQuantum](https://www.nuget.org/packages/Neo.Cryptography.PostQuantum) | 3.11.6 | The Neo Project | Package Description |
+| 2026-12-22 15:24:48 | [Dapplo.StripWolf.Ocr](https://www.nuget.org/packages/Dapplo.StripWolf.Ocr) | 1.0.0 | Dapplo | Text recognition for comic pages as StripWolf reads the ISBN on an imprint page… |
+| 2026-12-22 15:30:53 | [DotnetPilot.Pro](https://www.nuget.org/packages/DotnetPilot.Pro) | 0.1.0 | Nick Zdanovych | Local EF Core query and dependency injection lifetime reviews for DotnetPilot P… |
+| 2026-12-22 15:38:56 | [OpenUISharp.Avalonia.Shader](https://www.nuget.org/packages/OpenUISharp.Avalonia.Shader) | 0.2.0 | OpenUISharp Contributors | Optional native GPU SkSL fragment shader extension for OpenUISharp.Avalonia pro… |
+| 2026-12-22 15:38:57 | [OpenUISharp.Avalonia.Media.LibVLC](https://www.nuget.org/packages/OpenUISharp.Avalonia.Media.LibVLC) | 0.2.0 | OpenUISharp Contributors | LibVLCSharp playback engine backend for OpenUISharp.Avalonia.Media with airspac… |
 
 ## Data source
 

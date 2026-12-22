@@ -1,0 +1,5 @@
+created_at,package,version,authors,description
+2026-12-22T15:24:48.26Z,Dapplo.StripWolf.Ocr,1.0.0,Dapplo,"Text recognition for comic pages as StripWolf reads the ISBN on an imprint page: the PP-OCR models of RapidOCR on ONNX Runtime, greyscale in, lines of text out, with bounded memory. Without the native library and the models, which the application brings. AOT and trimming safe."
+2026-12-22T15:30:53.783Z,DotnetPilot.Pro,0.1.0,Nick Zdanovych,Local EF Core query and dependency injection lifetime reviews for DotnetPilot Pro.
+2026-12-22T15:38:56.423Z,OpenUISharp.Avalonia.Shader,0.2.0,OpenUISharp Contributors,"Optional native GPU SkSL fragment shader extension for OpenUISharp.Avalonia providing ShaderView and standalone SkslShaderControl with reactive $state uniforms, iMouse, iPreviousFrame feedback, and streaming shimmer placeholder."
+2026-12-22T15:38:57.433Z,OpenUISharp.Avalonia.Media.LibVLC,0.2.0,OpenUISharp Contributors,LibVLCSharp playback engine backend for OpenUISharp.Avalonia.Media with airspace-free BGRA32 video frame decoding.
