@@ -1,0 +1,28 @@
+created_at,package,version,authors,description
+2026-12-23T10:21:04.2Z,Monkeymoto.SafeFunctionPointers.Generator,1.0.1,monkey0506,C# incremental generator to provide safe function pointer wrappers around unsafe function pointers. Generates unmanaged function pointer wrappers which do not require the `/unsafe` compiler switch.
+2026-12-23T10:26:34.313Z,X-Ray.Publisher,26.12.9850,Curiosity GmbH,"Reads Microsoft Publisher files (.pub, Publisher 97 and later) and converts every page to SVG and PDF: text frames with columns and linked stories, tables, pictures, shapes, WordArt and master pages, with the text in reading order and the document properties. No native code. Part of the X-Ray famil…"
+2026-12-23T10:30:25.783Z,CrmGuys.Dataverse.Cli,0.1.1,crm-guys,"Command-line tool for Microsoft Dataverse: work with solutions, tables, columns, choices, plugins and records, from a workstation or a pipeline. Deployment of web resources is planned."
+2026-12-23T10:36:18.45Z,Bitwarden.Server.Sdk.MessageBroker,0.1.0,Bitwarden Inc.,Package Description
+2026-12-23T10:48:08.753Z,StdUnit.AceZero.Shared,0.3.0,StdUnit,StdUnit.AceZero 的共享基础封装，仅依赖 BCL 的 ADO.NET 抽象，面向 NativeAOT。
+2026-12-23T10:49:58.917Z,SkyCD.Media.Imaging,0.2.1,SkyCD,Shared cover image and document thumbnail rendering for SkyCD plugins.
+2026-12-23T11:02:30.947Z,Parlam.TMS.ContentHub.SDK,1.0.0,Parlam,".NET client SDK for the Parlam TMS Content Hub public API: create translation projects from files or items, follow their progress and download the translations. Authenticates with the Content Hub token alone: the zone inside the token resolves the address, so there is nothing else to configure."
+2026-12-23T11:03:00.493Z,ParfenovIS.LibraryRental.Lab05.23290907,1.0.0,Иван Парфенов,Расчёт стоимости библиотечного проката.
+2026-12-23T11:04:00.757Z,PulseTrade.ServiceHost.Configuration,0.1.1,PulseTrade.ServiceHost.Configuration,Canonical PulseTrade service configuration layout and strict binary-bound reader for hosts and installers.
+2026-12-23T11:04:17.8Z,Arazor.Testing,0.9.0,fanglin,"What the tests of an Arazor application were copying from project to project: the headless application, finding controls, clicking, typing, waiting for the interface. Reference it from the test project; dotnet new arazor-tests starts one."
+2026-12-23T11:04:20.073Z,Arazor.LanguageClient,0.9.0,fanglin,"The Arazor language service from another process: starts the language server, speaks the protocol to it, and answers in plain objects — for an editor of one's own (an Avalonia text box, a tool, anything that has documents)."
+2026-12-23T11:08:42.58Z,Rx.Net.StateMachine,2.10.1,Boris Sotsky (esolCrusador),"Persistent workflow/state-machine engine: composable flow operators (Persist, StopAndWait, WhenAny/WhenAll, Loop), event awaiters and replay-safe sessions. Extracted from the Wisk production system."
+2026-12-23T11:09:09.643Z,Rx.Spectre.Console,3.1.0,Chris Pulman,Reactive extensions for Spectre.Console.
+2026-12-23T11:09:11.437Z,Rx.Spectre.Console.Ansi,3.1.0,Chris Pulman,Reactive extensions for Spectre.Console.
+2026-12-23T11:09:12.947Z,Rx.Spectre.Console.Image,3.1.0,Chris Pulman,Render images in Spectre.Console using Magick.NET.
+2026-12-23T11:09:14.46Z,Rx.Spectre.Console.Image.Reactive,3.1.0,Chris Pulman,Render images in Spectre.Console using Magick.NET.
+2026-12-23T11:09:15.943Z,Rx.Spectre.Console.Json,3.1.0,Chris Pulman,A library that extends Spectre.Console with JSON superpowers.
+2026-12-23T11:09:17.537Z,Rx.Spectre.Console.Json.Reactive,3.1.0,Chris Pulman,A library that extends Spectre.Console with JSON superpowers.
+2026-12-23T11:09:19.173Z,Rx.Spectre.Console.Reactive,3.1.0,Chris Pulman,Reactive extensions for Spectre.Console.
+2026-12-23T11:09:20.687Z,Rx.Spectre.Console.ReactiveUI,3.1.0,Chris Pulman,ReactiveUI integration for Spectre.Console.Rx.
+2026-12-23T11:09:22.223Z,Rx.Spectre.Console.ReactiveUI.Reactive,3.1.0,Chris Pulman,ReactiveUI integration for Spectre.Console.Rx.
+2026-12-23T11:09:23.81Z,Rx.Spectre.Console.SourceGenerator,3.1.0,Chris Pulman,Reactive extensions for Spectre.Console.
+2026-12-23T11:09:25.497Z,Rx.Spectre.Console.Testing,3.1.0,Chris Pulman,Contains testing utilities for Spectre.Console.
+2026-12-23T11:09:27.09Z,Rx.Spectre.Console.Testing.Reactive,3.1.0,Chris Pulman,Contains testing utilities for Spectre.Console.
+2026-12-23T11:10:32.137Z,Heroicsoft.NetForge.Data.MySql,1.3.3,Matt Gordon,MySQL and MariaDB server-version helpers for Entity Framework Core. Hosts read Database:ServerVersion and fall back to the latest version this provider supports.
+2026-12-23T11:10:41.41Z,Rx.Net.StateMachine.Persistance,2.10.1,Boris Sotsky (esolCrusador),"Session persistence abstractions and WorkflowManager for Rx.Net.StateMachine: start/resume workflows, deliver events, read results with retry-aware EF unit of work."
+2026-12-23T11:10:42.157Z,Rx.Net.StateMachine.EntityFramework,2.10.1,Boris Sotsky (esolCrusador),"Entity Framework Core persistence for Rx.Net.StateMachine sessions: DbContext configuration for SQL Server and PostgreSQL (xmin optimistic concurrency), awaiter indexes and the EF unit of work."
