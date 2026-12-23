@@ -1,0 +1,44 @@
+created_at,package,version,authors,description
+2026-12-23T14:19:59.18Z,minecode.win-x64,0.11.0,RoyChen,The Windows x64 application payload for minecode. This package is selected by the minecode tool package on win-x64 hosts; install minecode instead.
+2026-12-23T14:20:00.47Z,minecode,0.11.0,RoyChen,VSCode editor in terminal. Windows x64 .NET tool containing the complete Minecode application; install with dotnet tool install -g minecode.
+2026-12-23T14:24:11.823Z,LM-Kit.NET.Backend.OpenVINO,2026.12.2,LM-Kit Authors,Optional OpenVINO runtime for Intel NPU inference in LM-Kit.NET on Windows and Linux x64.
+2026-12-23T14:27:00.55Z,LogTide.SDK.Anthropic,0.11.0,LogTide,"Record the calls of the official Anthropic .NET client in LogTide: conversations, tokens and errors, as spans."
+2026-12-23T14:27:01.15Z,LogTide.SDK.Extensions.AI,0.11.0,LogTide,"Record the calls of any Microsoft.Extensions.AI IChatClient in LogTide: conversations, tokens and errors, as spans."
+2026-12-23T14:27:01.7Z,LogTide.SDK.OpenAI,0.11.0,LogTide,"Record the calls of the official OpenAI .NET client in LogTide: conversations, tokens and errors, as spans."
+2026-12-23T14:27:53.813Z,CloudL.Application,0.8.0,ByCyanCloud,CloudL 应用层基础设施：领域事件分发与失败策略、容器级对象映射（ICloudLMapper）。
+2026-12-23T14:27:54.81Z,CloudL.Application.Contracts,0.8.0,ByCyanCloud,CloudL 应用层契约：分页 DTO、当前用户/令牌/密码哈希/Refresh Token/登录保护等端口接口。
+2026-12-23T14:27:56.637Z,CloudL.AspNetCore.HttpClients,0.8.0,ByCyanCloud,CloudL 第三方 HTTP 客户端封装：基于 IHttpClientFactory 的具名客户端、配置绑定与 IHttpClientService 默认实现。
+2026-12-23T14:27:57.677Z,CloudL.AspNetCore.Logging,0.8.0,ByCyanCloud,CloudL 请求日志与敏感数据脱敏：ISensitiveDataLogPolicy、SensitiveDataLogPolicy、SensitiveDataRedactor、请求日志中间件与注册入口。
+2026-12-23T14:27:58.72Z,CloudL.AspNetCore.Security,0.8.0,ByCyanCloud,CloudL 安全实现：JWT 令牌服务、当前用户、PBKDF2 密码哈希、Refresh Token 存储、登录失败保护及账户安全注册入口。
+2026-12-23T14:27:59.903Z,CloudL.AspNetCore.Web,0.8.0,ByCyanCloud,CloudL Web 交付约定：统一 ApiResponse、异常映射中间件、验证过滤器、JSON 约定、MVC 注册、CORS、限流与 Swagger。
+2026-12-23T14:28:01.907Z,CloudL.Domain,0.8.0,ByCyanCloud,CloudL 领域层：实体与值对象基类、领域事件契约、通用仓储与工作单元契约。
+2026-12-23T14:28:03.08Z,CloudL.Domain.Shared,0.8.0,ByCyanCloud,CloudL 共享内核：常量、业务异常、时间口径（ICloudLClock）、持久化标记与密码工具。
+2026-12-23T14:28:08.6Z,CloudL.Time,0.8.0,ByCyanCloud,CloudL 时间口径的 DI 注册入口：读取并校验 Time:Clock，向容器注册 ICloudLClock 与 TimeProvider（不依赖 ASP.NET Core）。
+2026-12-23T14:29:32.407Z,Tols.Storage,0.1.2,Tols.Storage,Package Description
+2026-12-23T14:29:32.987Z,Tols.Storage.Azure,0.1.2,Tols.Storage.Azure,Package Description
+2026-12-23T14:29:33.593Z,Tols.Storage.FileSystem,0.1.2,Tols.Storage.FileSystem,Package Description
+2026-12-23T14:29:34.183Z,Tols.StorageDb,0.1.3,Tols.StorageDb,Package Description
+2026-12-23T14:33:16.403Z,Soenneker.Hashing.Blake3.Files,11.0.17,Jake Soenneker,Asynchronous BLAKE3 hashing for files and directories
+2026-12-23T14:34:57.193Z,RevitIntelligentChat.Contracts,0.7.0,mahach666,"Give the tools of your Revit add-in to the RevitIntelligentChat AI chat: implement IChatToolSource, declare tools with ReadRevit and WriteRevit and call ChatToolSources.Register. The chat runs them in a valid Revit API context, one call is one Undo. The package adds a few C# source files (C# 7.3 or…"
+2026-12-23T14:35:33.157Z,Zendiator.AspNetCore,2.0.0,tkym,Generate ASP.NET Core Minimal API POST endpoints for Zendiator requests. Map typed results to HTTP responses and Problem Details with System.Text.Json and Native AOT.
+2026-12-23T14:35:34.607Z,Zendiator.Testing,2.0.0,tkym,Unit test Zendiator handlers with generated middleware. Record calls and replace nested requests with ZendiatorSpy without building a DI container.
+2026-12-23T14:36:04.28Z,CyBtldrHost,1.0.0,Tran Van Khoa,"Pure managed C# implementation of the Cypress/Infineon PSoC Bootloader Host protocol (cybtldr_utils, cybtldr_parse, cybtldr_command, cybtldr_api, cybtldr_api2) supporting both .cyacd (v0) and .cyacd2 (v1) firmware images with zero native C++ DLL dependencies. Targets .NET Standard 2.0, .NET Framewo…"
+2026-12-23T14:49:15.49Z,LoomRunner.Tasks.Azure,0.7.0,Loom contributors,"Loom tasks for Azure, run through the Azure CLI: azure-login, which signs in as a service principal, acr-login, which logs Docker in to Azure Container Registry with a short-lived token, and azure-keyvault-secret, which reads a Key Vault secret into a redacted variable."
+2026-12-23T14:49:46.943Z,MustaphaAmrani.XrmToolBox.DataverseAgentReadiness,1.0.0,Mustapha Amrani,"XrmToolBox tool that checks whether a Dataverse environment is ready for AI agents. Can agents find the data? It checks Dataverse search, change tracking, and the columns searched by Quick Find views. Is anything sensitive exposed? It lists potentially sensitive columns that are in the search index…"
+2026-12-23T14:50:29.253Z,Reflag.RuntimeSDK.AzureBlob,0.5.0,Reflag,Azure Blob Storage fallback provider for the Reflag .NET SDK.
+2026-12-23T14:50:30.477Z,Reflag.RuntimeSDK.Gcs,0.5.0,Reflag,Google Cloud Storage fallback provider for the Reflag .NET SDK.
+2026-12-23T14:50:31.61Z,Reflag.RuntimeSDK.Redis,0.5.0,Reflag,Redis fallback provider for the Reflag .NET SDK.
+2026-12-23T14:50:32.9Z,Reflag.RuntimeSDK.S3,0.5.0,Reflag,Amazon S3 fallback provider for the Reflag .NET SDK.
+2026-12-23T14:55:32.773Z,Glyphplace.Core,1.0.0,Glyphplace,"Find, extract and replace text and images, or add new content, in PDFs by position. Define a template once (where each field is on the page), then read or fill any PDF with the same layout, keeping the original fonts and layout. Works with rotated text, nested form XObjects and multi-line areas."
+2026-12-23T14:55:33.757Z,Glyphplace.Export,1.0.0,Glyphplace,"Compiles a Glyphplace template into a ready-to-use .NET assembly with a typed Fill method (one parameter per template field), for a selectable target framework."
+2026-12-23T14:55:34.59Z,Glyphplace.Licensing,1.0.0,Glyphplace,The signed license key format used by Glyphplace. Installed automatically with the Glyphplace.Core package; you do not need to reference it yourself.
+2026-12-23T14:56:49.28Z,Pteri.Sdk,0.1.0,Joseph,"Local-first Ed25519 message signing, verification and replay-protected envelopes for humans and AI agents. Byte-compatible with the Pteri JavaScript and Dart SDKs."
+2026-12-23T15:00:25.12Z,Soenneker.QuiverQuantitative.OpenApiClient,11.0.1,Jake Soenneker,A generated OpenAPI client for the Quiver Quantitative alternative data API.
+2026-12-23T15:00:26.62Z,Soenneker.QuiverQuantitative.HttpClients,11.0.1,Jake Soenneker,A thread-safe singleton HttpClient for QuiverQuantitative's OpenAPI integration.
+2026-12-23T15:03:27.873Z,Fuaran.UI.Charts3D,0.125.0,Andrew J. Willshire,"Data with three real axes, drawn as a Fuaran.UI Drawing: a surface over a grid of readings, a cloud of points and a slice of a signed-distance grid, each in a labelled axis box that a reader can turn. Scales, number formats and colour ramps are the 2D charts' own. There is no 3D bar, pie or ribbon…"
+2026-12-23T15:05:01.52Z,NetMessageQueue.RabbitMQ,2.2.1,Boris Sotsky (esolCrusador),"RabbitMQ provider for NetMessageQueue (includes the Abstractions and core assemblies): topology management, consumer loops with reconnection, sender channel pooling and dead-letter/retry handling."
+2026-12-23T15:05:02.337Z,NetMessageQueue.Testing,2.2.1,Boris Sotsky (esolCrusador),"In-memory test doubles for NetMessageQueue (fake message queue, consumer and initializer) for testing consumer code without a broker."
+2026-12-23T15:08:35.003Z,Soenneker.QuiverQuantitative.OpenApiClientUtil,11.0.1,Jake Soenneker,A thread-safe utility for obtaining QuiverQuantitative's OpenApiClient singleton.
+2026-12-23T15:08:54.463Z,TeamMajdata.MajdataNet.Client,1.0.0,TeamMajdata,"Typed HTTP client for the MajdataNET API, including game, organizer and administrator operations."
+2026-12-23T15:12:15.907Z,Net.Dispatcher.RabbitMQ,0.5.0,Net.Dispatcher contributors,"Publishes the events of Net.Dispatcher from its outbox to a RabbitMQ exchange, and brings the events of that exchange to the app's own event handlers, each through a queue of its own."
+2026-12-23T15:13:18.37Z,PaymentProviders.Api.WayForPay,1.0.0,Roman Lytvyn,.NET client for the WayForPay API
