@@ -1,0 +1,24 @@
+created_at,package,version,authors,description
+2026-12-23T11:38:21.277Z,Cake.Paymos,1.0.0,Paymos Labs,"Cake Build addin for the Paymos Merchant API v1: signed HMAC-SHA256 invoice and sandbox checkout verification, payment channels, refunds, balances, payouts, constant-time X-Webhook-Signature verification, Hosted Checkout URL allowlisting, RFC 9457 ProblemDetails handling, and O(N) secret redaction."
+2026-12-23T11:38:31.88Z,Paymos.Reqnroll,1.0.0,Paymos Labs,"Reqnroll BDD runtime plugin for Paymos payment flows: deterministic sandbox fixtures, signed HMAC-SHA256 webhook assertions, invoice lifecycle steps, and automatic secret redaction"
+2026-12-23T11:43:22.87Z,GroupDocs.Comparison.Net48,26.12.0,Aspose,"GroupDocs.Comparison for .NET is a powerful document comparison API that supports more than 50 file formats and allows .NET developers to easily compare different types of documents such as PDF, Word, Excel, PowerPoint, HTML, images, CAD drawings, email messages and more. Use it to detect and highl…"
+2026-12-23T11:45:03.44Z,gAPI.Core.Backplane.RabbitMQ,0.1.0-beta,Willem Beltman,Transient RabbitMQ realtime backplane for gAPI AutoWSS and AutoAPI SSE.
+2026-12-23T11:45:03.463Z,gAPI.Core.Backplane.AzureServiceBus,0.1.0-beta,Willem Beltman,Transient AzureServiceBus realtime backplane for gAPI AutoWSS and AutoAPI SSE.
+2026-12-23T11:45:03.723Z,gAPI.Core.Backplane.Redis,0.1.0-beta,Willem Beltman,Transient Redis realtime backplane for gAPI AutoWSS and AutoAPI SSE.
+2026-12-23T11:45:06.47Z,gAPI.Core.ServiceBus.Redis,0.1.0-beta,Willem Beltman,Redis messaging and transport connection provider for gAPI.AutoBus and distributed microservices.
+2026-12-23T11:45:24.067Z,Novolis.Cad.Rendering,2027.0.1.92,Novolis,Headless Cycles scheduling and physically based rendering for CAD scenes.
+2026-12-23T11:49:05.627Z,Socordia.Analyzers.Api,1.0.76,"Furesoft, Socordia-Org",Analyzer and code fix contract for Socordia.
+2026-12-23T11:49:17.073Z,Socordia.Analyzers.BuiltIn,1.0.76,"Furesoft, Socordia-Org",The built-in diagnostics of Socordia.
+2026-12-23T11:49:25.493Z,Socordia.CodeAnalysis,1.0.76,"Furesoft, Socordia-Org",The Socordia Compiler Chain
+2026-12-23T11:49:35.02Z,Socordia.Formatting,1.0.76,"Furesoft, Socordia-Org",The Socordia Compiler Chain
+2026-12-23T11:49:43.977Z,Socordia.Runtime,1.0.76,"Furesoft, Socordia-Org",The Socordia Compiler Chain
+2026-12-23T11:50:04.047Z,Socordia.Semantics,1.0.76,"Furesoft, Socordia-Org",The Shared Semantic Model Of The Socordia Compiler And Language Server
+2026-12-23T11:50:25.77Z,SocordiaC,1.0.76,"Furesoft, Socordia-Org",The Socordia Compiler Chain
+2026-12-23T11:56:28.58Z,Infometeos.NLog.Zidium,2.0.0,"Zidium, Infometeos",Zidium (v2) target for NLog
+2026-12-23T11:56:58.75Z,ReceiptEdit,1.0.0,ReceiptEdit,"Official .NET client for the free ReceiptEdit API: invoice and receipt PDFs, document totals, EU e-invoices (Factur-X, ZUGFeRD, XRechnung, Peppol), e-invoice validation and US sales tax rates by state and ZIP code."
+2026-12-23T12:09:46.26Z,DylansTechStack.Pro.Tenancy.HotChocolate,0.62.0,Dylan Snel,"The GraphQL types of the Created and Changed properties that [RecordsWhoChanged] writes: when a row was written, and which seat, operator, system work, token or integration wrote it. The seat is a reference by its key, so Fusion reads the name from the module that has the seats."
+2026-12-23T12:12:07.903Z,PaymentProviders.Api.Payone,1.0.0,Roman Lytvyn,.NET client for the PAYONE Payment API and Commerce Platform API
+2026-12-23T12:12:11.35Z,Net.Dispatcher.Dapper,0.3.0,Net.Dispatcher contributors,"Runs every Net.Dispatcher Command in an ADO.NET transaction on a connection of its own, for Dapper or plain ADO.NET. No package dependencies, not even Dapper."
+2026-12-23T12:12:12.147Z,Net.Dispatcher.EntityFrameworkCore,0.3.0,Net.Dispatcher contributors,Runs every Net.Dispatcher Command in an EF Core transaction that the Dispatcher saves and commits; a Request that only reads gets a DbContext that does not track changes.
+2026-12-23T12:12:12.863Z,Net.Dispatcher.NHibernate,0.3.0,Net.Dispatcher contributors,Runs every Net.Dispatcher Command in a transaction of the NHibernate session that the Dispatcher flushes and commits; a Request that only reads never flushes.
+2026-12-23T12:12:13.917Z,Net.Dispatcher.FluentValidation,0.3.0,Net.Dispatcher contributors,"Runs the FluentValidation Validators of every Net.Dispatcher Request, such as a Validator nested in its Feature."
