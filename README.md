@@ -12,35 +12,35 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 03:21 UTC
+## Latest list — 2026-12-23 04:20 UTC
 
-New packages created between 2026-12-23 02:22 UTC and 2026-12-23 03:21 UTC.
+New packages created between 2026-12-23 03:21 UTC and 2026-12-23 04:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-23T03-21-08-080047Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-23T04-20-02-064029Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-23 02:23:25 | [Rapu](https://www.nuget.org/packages/Rapu) | 1.0.0 | Richard | Rapid search for your own catalogue, inside your own .NET app. Index documents,… |
-| 2026-12-23 02:26:01 | [LangRX.Avalonia](https://www.nuget.org/packages/LangRX.Avalonia) | 1.0.0 | BracoZS | Dynamic .resx localization for Avalonia applications with runtime language swit… |
-| 2026-12-23 02:29:50 | [Sagaro.Rules](https://www.nuget.org/packages/Sagaro.Rules) | 0.2.0 | Khai Stimpson | Your team's coding rules as Roslyn analyzers and code fixes, written as small Y… |
-| 2026-12-23 02:29:52 | [Sagaro.Rules.Essentials](https://www.nuget.org/packages/Sagaro.Rules.Essentials) | 0.2.0 | Khai Stimpson | A rule pack for Sagaro Rules: no direct system clock reads, no blocking on task… |
-| 2026-12-23 02:29:53 | [Sagaro.Rules.Cli](https://www.nuget.org/packages/Sagaro.Rules.Cli) | 0.2.0 | Khai Stimpson | The sagaro-rules .NET tool: check a solution against your Sagaro Rules, baselin… |
-| 2026-12-23 02:34:46 | [Extensions.Clickhouse](https://www.nuget.org/packages/Extensions.Clickhouse) | 1.0.0 | NhatNL | Staxi.ClickHouse – thư viện truy cập ClickHouse dùng chung (query builder, ghi… |
-| 2026-12-23 02:38:54 | [CodeBrix.GraphicsCore.Shader.ApacheLicenseForever](https://www.nuget.org/packages/CodeBrix.GraphicsCore.Shader.ApacheLicenseForever) | 1.0.357.158 | Jeremy Ellis | A .NET library that translates SPIR-V shader modules to WGSL, the shading langu… |
-| 2026-12-23 02:59:57 | [Sevencat.Ruoc.Common](https://www.nuget.org/packages/Sevencat.Ruoc.Common) | 0.1.0 | Sevencat | RuoyiSharp 公共基础库：FreeSql 扩展、数据权限、雪花 ID、缓存抽象与实体基类。 |
-| 2026-12-23 03:00:01 | [Sevencat.Ruoc.Sys](https://www.nuget.org/packages/Sevencat.Ruoc.Sys) | 0.1.0 | Sevencat | RuoyiSharp 系统模块：登录认证、用户/角色/菜单/部门等服务与控制器。 |
-| 2026-12-23 03:02:40 | [riri.bpmodloader.Interfaces](https://www.nuget.org/packages/riri.bpmodloader.Interfaces) | 1.0.0 | Rirurin | UE Toolkit based Blueprint mod loader for UE4/UE5 |
-| 2026-12-23 03:13:52 | [Soenneker.Massive.HttpClients](https://www.nuget.org/packages/Soenneker.Massive.HttpClients) | 11.0.1 | Jake Soenneker | A thread-safe singleton HttpClient for Massive's OpenAPI integration. |
-| 2026-12-23 03:13:59 | [Soenneker.Alpaca.OpenApiClient](https://www.nuget.org/packages/Soenneker.Alpaca.OpenApiClient) | 11.0.1 | Jake Soenneker | A generated OpenAPI client for Alpaca. |
-| 2026-12-23 03:14:03 | [Soenneker.Benzinga.HttpClients](https://www.nuget.org/packages/Soenneker.Benzinga.HttpClients) | 11.0.1 | Jake Soenneker | A thread-safe singleton HttpClient for Benzinga's OpenAPI integration. |
-| 2026-12-23 03:14:05 | [Soenneker.Finnhub.HttpClients](https://www.nuget.org/packages/Soenneker.Finnhub.HttpClients) | 11.0.1 | Jake Soenneker | A thread-safe singleton HttpClient for Finnhub's OpenAPI integration. |
-| 2026-12-23 03:14:07 | [SeekKit.AspNetCore](https://www.nuget.org/packages/SeekKit.AspNetCore) | 2.5.0 | Le Thanh Truc | ASP.NET Core integration for SeekKit cursor (keyset) pagination: turns unusable… |
-| 2026-12-23 03:14:09 | [Soenneker.Alpaca.HttpClients](https://www.nuget.org/packages/Soenneker.Alpaca.HttpClients) | 11.0.1 | Jake Soenneker | A thread-safe singleton HttpClient for Alpaca's OpenAPI integration. |
-| 2026-12-23 03:14:09 | [Soenneker.Benzinga.OpenApiClient](https://www.nuget.org/packages/Soenneker.Benzinga.OpenApiClient) | 11.0.1 | Jake Soenneker | A generated OpenAPI client for Benzinga. |
-| 2026-12-23 03:14:09 | [Soenneker.Massive.OpenApiClient](https://www.nuget.org/packages/Soenneker.Massive.OpenApiClient) | 11.0.1 | Jake Soenneker | A generated OpenAPI client for Massive. |
-| 2026-12-23 03:14:11 | [Soenneker.UnusualWhales.HttpClients](https://www.nuget.org/packages/Soenneker.UnusualWhales.HttpClients) | 11.0.1 | Jake Soenneker | A thread-safe singleton HttpClient for UnusualWhales's OpenAPI integration. |
-| 2026-12-23 03:14:14 | [Soenneker.Finnhub.OpenApiClient](https://www.nuget.org/packages/Soenneker.Finnhub.OpenApiClient) | 11.0.1 | Jake Soenneker | A generated OpenAPI client for Finnhub. |
-| 2026-12-23 03:14:17 | [Soenneker.UnusualWhales.OpenApiClient](https://www.nuget.org/packages/Soenneker.UnusualWhales.OpenApiClient) | 11.0.1 | Jake Soenneker | A generated OpenAPI client for UnusualWhales. |
+| 2026-12-23 03:25:45 | [Fdw.Services.Apps](https://www.nuget.org/packages/Fdw.Services.Apps) | 1.10.0 | Fdw Team | Applications kept as configuration: each one an assembly of the platform's serv… |
+| 2026-12-23 03:25:46 | [Fdw.Services.Apps.Endpoints](https://www.nuget.org/packages/Fdw.Services.Apps.Endpoints) | 1.10.0 | Fdw Team | The HTTP routes of the app domain: list, read, create, change and delete an app… |
+| 2026-12-23 03:26:28 | [Fdw.Services.DataTests](https://www.nuget.org/packages/Fdw.Services.DataTests) | 1.10.0 | Fdw Team | Data test suites kept as configuration, with the cases made from their Gherkin… |
+| 2026-12-23 03:26:30 | [Fdw.Services.DataTests.Clients](https://www.nuget.org/packages/Fdw.Services.DataTests.Clients) | 1.10.0 | Fdw Team | Development tools and utilities for the Fdw ecosystem. |
+| 2026-12-23 03:26:31 | [Fdw.Services.DataTests.Clients.Models](https://www.nuget.org/packages/Fdw.Services.DataTests.Clients.Models) | 1.10.0 | Fdw Team | Development tools and utilities for the Fdw ecosystem. |
+| 2026-12-23 03:26:32 | [Fdw.Services.DataTests.Endpoints](https://www.nuget.org/packages/Fdw.Services.DataTests.Endpoints) | 1.10.0 | Fdw Team | Development tools and utilities for the Fdw ecosystem. |
+| 2026-12-23 03:28:21 | [Fdw.Testing.DataTests](https://www.nuget.org/packages/Fdw.Testing.DataTests) | 1.10.0 | Fdw Team | Data tests (FDW-9688): the step executors that run the typed steps of Fdw.Testi… |
+| 2026-12-23 03:28:22 | [Fdw.Testing.DataTests.Abstractions](https://www.nuget.org/packages/Fdw.Testing.DataTests.Abstractions) | 1.10.0 | Fdw Team | Data tests (FDW-9686): the keyword, role, parameter and comparison TypeCollecti… |
+| 2026-12-23 03:28:23 | [Fdw.Testing.DataTests.Xunit](https://www.nuget.org/packages/Fdw.Testing.DataTests.Xunit) | 1.10.0 | Fdw Team | Data tests (FDW-9694): a test project references this package and lists .featur… |
+| 2026-12-23 03:28:25 | [Fdw.Testing.Results](https://www.nuget.org/packages/Fdw.Testing.Results) | 1.10.0 | Fdw Team | Development tools and utilities for the Fdw ecosystem. |
+| 2026-12-23 03:28:26 | [Fdw.Testing.Results.Abstractions](https://www.nuget.org/packages/Fdw.Testing.Results.Abstractions) | 1.10.0 | Fdw Team | Development tools and utilities for the Fdw ecosystem. |
+| 2026-12-23 03:33:44 | [ApiShape.EntityFrameworkCore](https://www.nuget.org/packages/ApiShape.EntityFrameworkCore) | 2.1.0 | lttruc1402 | EF Core integration for ApiShape: turns a field expression such as "id,customer… |
+| 2026-12-23 03:40:04 | [Ram7Ex](https://www.nuget.org/packages/Ram7Ex) | 1.0.0 | Me | This is a test nupkg. |
+| 2026-12-23 03:41:23 | [EdgePDF.Viewer.AspNet.Embed](https://www.nuget.org/packages/EdgePDF.Viewer.AspNet.Embed) | 12.6.0 | RasterEdge | RasterEdge EdgePDF ASP.NET Embed PDF Viewer: Embed, view, comment PDF viewer in… |
+| 2026-12-23 03:47:06 | [MorphStage.Client](https://www.nuget.org/packages/MorphStage.Client) | 1.0.0 | MorphStage | Lightweight .NET helper for building MorphStage AI photo-to-video template URLs. |
+| 2026-12-23 03:55:26 | [SharpDeps.any](https://www.nuget.org/packages/SharpDeps.any) | 2.0.0 | SharpDeps.Cli | Local C# code search and dependency analysis for AI coding agents. Use the Shar… |
+| 2026-12-23 03:55:28 | [SharpDeps.linux-musl-x64](https://www.nuget.org/packages/SharpDeps.linux-musl-x64) | 2.0.0 | SharpDeps.Cli | Local C# code search and dependency analysis for AI coding agents. Use the Shar… |
+| 2026-12-23 03:55:30 | [SharpDeps.linux-x64](https://www.nuget.org/packages/SharpDeps.linux-x64) | 2.0.0 | SharpDeps.Cli | Local C# code search and dependency analysis for AI coding agents. Use the Shar… |
+| 2026-12-23 03:55:31 | [SharpDeps.win-x64](https://www.nuget.org/packages/SharpDeps.win-x64) | 2.0.0 | SharpDeps.Cli | Local C# code search and dependency analysis for AI coding agents. Use the Shar… |
+| 2026-12-23 04:00:21 | [Zhmdff.Auth.Infrastructure.Design](https://www.nuget.org/packages/Zhmdff.Auth.Infrastructure.Design) | 5.0.0 | Mahmud Ahmadov | Design-time `dotnet ef` tooling factory for AuthPackage (BaseAuthDbContextFacto… |
+| 2026-12-23 04:00:25 | [xmldocdowner](https://www.nuget.org/packages/xmldocdowner) | 0.4.0.7 | Pxtl | Converts Visual Studio XML documentation files to GitHub-flavored Markdown, as… |
 
 ## Data source
 
