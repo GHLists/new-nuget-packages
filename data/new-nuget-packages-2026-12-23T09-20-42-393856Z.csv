@@ -1,0 +1,29 @@
+created_at,package,version,authors,description
+2026-12-23T08:23:49.6Z,Murphy.SpecoLogius,0.57.2.51458,Murphy,Rich console logging with Spectre.Console
+2026-12-23T08:30:27.017Z,BBTRulesEngine.Connectors.Pipedrive,6.5.0,BBT,Il sistema Pipedrive dei connettori di BBT Rules Engine: connessioni al CRM Pipedrive per il nodo connettore (lettura guidata e scrittura).
+2026-12-23T08:31:35.92Z,CopperPlay,0.1.0,Ilkka Lehtoranta,"Deterministic planning, control learning and trajectory evaluation for simulation hosts."
+2026-12-23T08:32:27.477Z,Lakona.Game.Web,0.3.1,Lakona,Browser ES module and TypeScript declarations generated from Lakona Shared contracts.
+2026-12-23T08:41:38.283Z,Ordjony.GRSync,0.0.1,grsync,"Keep a set of local git repositories up to date by syncing them in groups, from the command line or a terminal UI."
+2026-12-23T08:46:46.467Z,AppLogger_MimoProhodimo,1.0.0,Mimo,Package Description
+2026-12-23T08:47:57.72Z,WASU.Abstraction.AppCapability,26.1223.16,WASU.Abstraction.AppCapability,Package Description
+2026-12-23T08:50:14.007Z,DjongNET,0.1.0,sahabatservice,"Zero-dependency, batteries-included full-stack .NET 9 framework with Zero-API RPC, Schema Validator, Auth, Security Middlewares, Plugins, and MCP."
+2026-12-23T08:55:42.4Z,NCMS,0.1.1-a,Behemot,Package Description
+2026-12-23T08:56:20.8Z,DevPulse.Sdk,1.0.0,RitualDev Lab,"Zero-bloat .NET telemetry SDK for ASP.NET Core, Minimal APIs, MAUI, and WPF with breadcrumbs, PII scrubbing, and crash capture."
+2026-12-23T09:00:27.28Z,VehicleVision.PleasanterTools.Core.Ldap,0.9.0,"PMC Co., Ltd. IT Solution Div.",VehicleVision.PleasanterTools 各ツール・各アプリ共通の LDAP の ID・パスワードの検証。LDAPS／StartTLS を必須にし、サーバー証明書を検証する。
+2026-12-23T09:00:29.29Z,VehicleVision.PleasanterTools.Core.Passkey,0.9.0,"PMC Co., Ltd. IT Solution Div.",VehicleVision.PleasanterTools 各ツール・各アプリ共通の、Pleasanter 本体に登録済みのパスキーの検証。本体の DB へは書かない。ASP.NET Core の共有フレームワークを必要としない。
+2026-12-23T09:01:56.957Z,MLDT.ReferenceAnalyzer,1.0.9,DrMueller,DrMuellers little Reference Analyzer
+2026-12-23T09:11:30.603Z,Plumix,3.47.0,Egor Zheludkov,"A Flutter-inspired declarative UI framework for .NET. Provides the widget/element/render-object architecture, state management and the render pipeline with Flutter's own API shapes; run it with a host package such as Plumix.Avalonia."
+2026-12-23T09:11:31.617Z,Plumix.Avalonia,3.47.0,Egor Zheludkov,"Avalonia host for Plumix — a Flutter-inspired UI framework for .NET. Provides PlumixApplication, the PlumixHost control that shows a widget tree in an Avalonia window, view, browser canvas or Android activity, and conversions between Plumix and Avalonia value types."
+2026-12-23T09:11:32.503Z,Plumix.FSharp,3.47.0,Egor Zheludkov,F# bindings for Plumix — a Flutter-inspired UI framework for .NET. Feliz-style widget factory functions over the Plumix and Plumix.Material widget sets.
+2026-12-23T09:11:33.343Z,Plumix.Elmish,3.47.0,Egor Zheludkov,Elmish (MVU) integration for Plumix — a Flutter-inspired UI framework for .NET. Hosts an Elmish program inside a widget and lets Plumix's element reconciliation do the diffing: Elmish without a virtual DOM.
+2026-12-23T09:11:34.153Z,Plumix.Impeller,3.47.0,Egor Zheludkov,"Impeller rendering backend for Plumix's native hosts — display lists, layers, HarfBuzz text as Impeller glyph runs, images and fragment programs on Flutter's renderer, through NImpeller (Plumix.NImpeller)."
+2026-12-23T09:11:35.01Z,Plumix.Android,3.47.0,Egor Zheludkov,"Native Android host for Plumix, without Avalonia: PlumixActivity renders through Impeller (Plumix.Impeller) and ports the Flutter engine's Android embedding — input, keyboard, IME, autofill, accessibility, platform channels, predictive back and state restoration."
+2026-12-23T09:11:35.883Z,Plumix.iOS,3.47.0,Egor Zheludkov,"Native iOS host for Plumix, without Avalonia: PlumixViewController renders through Impeller on Metal (Plumix.Impeller) and ports the Flutter engine's iOS embedding — platform plugin, text input, keyboard, accessibility and user settings."
+2026-12-23T09:11:36.697Z,Plumix.Templates,3.47.0,Egor Zheludkov,dotnet new templates for Plumix apps: plumix-app creates shared Flutter-style widgets with a desktop project on Avalonia and Android and iOS projects on Plumix's native Impeller hosts.
+2026-12-23T09:11:37.59Z,Plumix.Cupertino,1.1.7,Egor Zheludkov,"Cupertino (iOS-style) component library for Plumix — a Flutter-inspired UI framework for .NET. Includes iOS-style buttons, navigation bars, and Cupertino theming."
+2026-12-23T09:11:38.647Z,Plumix.Material,1.11.1,Egor Zheludkov,"Material Design 3 component library for Plumix — a Flutter-inspired UI framework for .NET. Includes buttons, app bars, navigation, dialogs, and full Material theming."
+2026-12-23T09:13:24.15Z,YMJake.Aspire.Hosting.VictoriaLogs,1.0.0,Aspire.Hosting.VictoriaLogs,VictoriaLogs hosting integration for .NET Aspire.
+2026-12-23T09:13:26.06Z,YMJake.Aspire.VictoriaLogs,1.0.0,Aspire.VictoriaLogs,A VictoriaLogs client that sends an Aspire project's OpenTelemetry logs to VictoriaLogs.
+2026-12-23T09:13:54.2Z,WizardKit,1.1.0,Thomas Loeb,A reusable Windows Forms installation-wizard control (TabControl-style multi-step flow with Next/Previous/Skip/Cancel/Finish).
+2026-12-23T09:14:00.717Z,WizardKit.Templates,1.1.0,Thomas Loeb,"Reusable, front-end-only wizard pages for WizardKit. Consumers instantiate a page and bind its exposed field values."
+2026-12-23T09:14:02.427Z,D365KnowledgeBase.XppCodeGen,1.1.0,D365KnowledgeBase.XppCodeGen,"X++ code generation for Dynamics 365 Finance and Operations: identifier naming, class members and their parm methods, formatting profiles and AxClass XML."
