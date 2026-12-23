@@ -1,0 +1,12 @@
+created_at,package,version,authors,description
+2026-12-23T17:24:42.34Z,AioMcp.Plugins.CodeIntelligence.Rust,1.0.0,aio-mcp,"Rust language module and engineering skills for AIO Code Intelligence: syntax rules, declarative grammar, symbols, targeted context, precision edits, Cargo project inspection, structured cargo-check diagnostics and 22 Rust engineering skills."
+2026-12-23T17:25:48.847Z,fsharp,0.2.0,fsharp,"The FSharp door: a typed F# client over the FSharp MCP endpoint, with fsi-mcp as the execution engine."
+2026-12-23T17:40:42.083Z,Bitwarden.Server.Sdk.Infrastructure.Testing,0.1.0,Bitwarden Inc.,Test helper that runs a service's startup and collects the infrastructure it declares through Bitwarden.Server.Sdk.Infrastructure.
+2026-12-23T17:54:03.087Z,DesktopForgeX,0.1.1,Przemysław Kłys,"Native Avalonia components for desktop apps: a light and dark theme with brand overrides, styles, live charts, gauges, meters, icons and motion."
+2026-12-23T17:54:05.017Z,DesktopForgeX.Markdown,0.1.1,Przemysław Kłys,"A native Avalonia Markdown view for DesktopForgeX apps: headings, lists, tables, code, quotes, callouts and links in the DesktopForgeX theme, read by OfficeIMO.Markdown."
+2026-12-23T17:56:59.533Z,Passenger.WindowsForms,0.0.1-placeholder,Zaneris,"A placeholder: this version holds nothing yet, and a project gains nothing by referencing it. The name is kept for work under way in Passenger, an open-source .NET IDE, on running Windows Forms apps on macOS and Linux."
+2026-12-23T18:03:45.307Z,NapkinLaf.Components,0.1.0,Alex Hedley,Hand-drawn Blazor components and a scoped paper-and-ink theme.
+2026-12-23T18:05:32.02Z,AioMcp.Plugins.CodeIntelligence.Framework.Sdk,1.3.0,aio-mcp,"Public SDK for framework plugins that contribute framework knowledge, engineering standards, detection rules, skills and capabilities to AIO Code Intelligence."
+2026-12-23T18:05:53.13Z,libaaruformat,1.0.0,claunia,Library for management of AaruFormat images.
+2026-12-23T18:07:02.503Z,Parsift,0.1.0,Parsift,"Official .NET SDK for the Parsift document extraction API: typed responses, schema-driven extraction, retry and billing-aware errors, and webhook verification. Native AOT compatible."
+2026-12-23T18:15:43.03Z,XenoAtom.Mdns,1.0.0,Alexandre Mutel,"Announces and finds services in the local network, without a server and without a configuration: mDNS (RFC 6762) and DNS-SD (RFC 6763) for .NET, without dependencies and ready for NativeAOT."

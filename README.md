@@ -12,24 +12,25 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 17:19 UTC
+## Latest list — 2026-12-23 18:22 UTC
 
-New packages created between 2026-12-23 16:19 UTC and 2026-12-23 17:19 UTC.
+New packages created between 2026-12-23 17:19 UTC and 2026-12-23 18:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-23T17-19-41-634516Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-23T18-22-51-470536Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-23 16:22:52 | [Skanr.Conventions](https://www.nuget.org/packages/Skanr.Conventions) | 1.4.1 | Mark Warpool | Assembly-level attributes and conventions for compile-time dependency injection… |
-| 2026-12-23 16:37:04 | [Majorsilence.CrystalCmd.Testcontainers](https://www.nuget.org/packages/Majorsilence.CrystalCmd.Testcontainers) | 2.0.18 | Majorsilence | Runs CrystalCmd in containers for integration tests: the API, the Majorsilence.… |
-| 2026-12-23 16:38:45 | [BigQueryWrapper](https://www.nuget.org/packages/BigQueryWrapper) | 1.0.1 | László Nemes | ADO.NET provider for Google BigQuery: DbConnection, DbCommand, DbDataReader, pa… |
-| 2026-12-23 16:41:30 | [Typeport.Duplex.Security.Sources](https://www.nuget.org/packages/Typeport.Duplex.Security.Sources) | 0.6.0 | ayecue | The C# sources of Typeport.Duplex.Security, compiled into the project that refe… |
-| 2026-12-23 16:41:44 | [Typeport.Duplex.Security](https://www.nuget.org/packages/Typeport.Duplex.Security) | 0.6.0 | ayecue | Package Description |
-| 2026-12-23 16:42:00 | [Chrononuensis.Generators](https://www.nuget.org/packages/Chrononuensis.Generators) | 0.41.0 | Cédric L. Charlier | Consumer-facing Roslyn source generator for named Chrononuensis calendar period… |
-| 2026-12-23 16:48:51 | [DexterController.Connectivity](https://www.nuget.org/packages/DexterController.Connectivity) | 1.7.0 | Champalimaud Foundation | Unified connectivity layer for the Dexter hand controller (UART and BLE transpo… |
-| 2026-12-23 16:50:10 | [Ekin.Templates](https://www.nuget.org/packages/Ekin.Templates) | 1.0.0 | erkmangelis | A hardened ASP.NET Core HTTP API template for .NET 10 with optional sign-in (AS… |
-| 2026-12-23 16:50:11 | [Ekin](https://www.nuget.org/packages/Ekin) | 1.0.0 | erkmangelis | Generate and update projects from the Ekin .NET templates: presets, interactive… |
-| 2026-12-23 16:51:34 | [Noxun.Auth.Service11](https://www.nuget.org/packages/Noxun.Auth.Service11) | 1.0.0 | Noxun | Módulo de Autenticación compartido con JWT y HMACSHA512 para proyectos .NET. |
+| 2026-12-23 17:24:42 | [AioMcp.Plugins.CodeIntelligence.Rust](https://www.nuget.org/packages/AioMcp.Plugins.CodeIntelligence.Rust) | 1.0.0 | aio-mcp | Rust language module and engineering skills for AIO Code Intelligence: syntax r… |
+| 2026-12-23 17:25:48 | [fsharp](https://www.nuget.org/packages/fsharp) | 0.2.0 | fsharp | The FSharp door: a typed F# client over the FSharp MCP endpoint, with fsi-mcp a… |
+| 2026-12-23 17:40:42 | [Bitwarden.Server.Sdk.Infrastructure.Testing](https://www.nuget.org/packages/Bitwarden.Server.Sdk.Infrastructure.Testing) | 0.1.0 | Bitwarden Inc. | Test helper that runs a service's startup and collects the infrastructure it de… |
+| 2026-12-23 17:54:03 | [DesktopForgeX](https://www.nuget.org/packages/DesktopForgeX) | 0.1.1 | Przemysław Kłys | Native Avalonia components for desktop apps: a light and dark theme with brand… |
+| 2026-12-23 17:54:05 | [DesktopForgeX.Markdown](https://www.nuget.org/packages/DesktopForgeX.Markdown) | 0.1.1 | Przemysław Kłys | A native Avalonia Markdown view for DesktopForgeX apps: headings, lists, tables… |
+| 2026-12-23 17:56:59 | [Passenger.WindowsForms](https://www.nuget.org/packages/Passenger.WindowsForms) | 0.0.1-placeholder | Zaneris | A placeholder: this version holds nothing yet, and a project gains nothing by r… |
+| 2026-12-23 18:03:45 | [NapkinLaf.Components](https://www.nuget.org/packages/NapkinLaf.Components) | 0.1.0 | Alex Hedley | Hand-drawn Blazor components and a scoped paper-and-ink theme. |
+| 2026-12-23 18:05:32 | [AioMcp.Plugins.CodeIntelligence.Framework.Sdk](https://www.nuget.org/packages/AioMcp.Plugins.CodeIntelligence.Framework.Sdk) | 1.3.0 | aio-mcp | Public SDK for framework plugins that contribute framework knowledge, engineeri… |
+| 2026-12-23 18:05:53 | [libaaruformat](https://www.nuget.org/packages/libaaruformat) | 1.0.0 | claunia | Library for management of AaruFormat images. |
+| 2026-12-23 18:07:02 | [Parsift](https://www.nuget.org/packages/Parsift) | 0.1.0 | Parsift | Official .NET SDK for the Parsift document extraction API: typed responses, sch… |
+| 2026-12-23 18:15:43 | [XenoAtom.Mdns](https://www.nuget.org/packages/XenoAtom.Mdns) | 1.0.0 | Alexandre Mutel | Announces and finds services in the local network, without a server and without… |
 
 ## Data source
 
