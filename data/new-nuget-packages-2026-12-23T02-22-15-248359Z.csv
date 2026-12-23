@@ -1,0 +1,19 @@
+created_at,package,version,authors,description
+2026-12-23T01:25:06.523Z,BlazorLoom,0.3.1,Jason Taylor,"C# compiled to plain JavaScript: runtime, view source generator, subset analyzer and the loom compiler."
+2026-12-23T01:30:03.007Z,Canonique.Tazel.Portal.ModulesProtocol,0.8.0,Canonique,"Client library and JSON protocol contracts for Tazel Portal Modules: module indexes, version manifests, verified archive and SBOM downloads, signatures, and authenticated push/yank operations."
+2026-12-23T01:30:03.567Z,Canonique.Tazel.PluginApi,0.8.0,Canonique,"The API of Tazel plugins: a plugin, and the build steps it adds to BUILD.csx files."
+2026-12-23T01:30:04.137Z,Canonique.Tazel.Portal.PluginsProtocol,0.8.0,Canonique,"Client library and JSON protocol contracts for Tazel Portal Plugins: plugin indexes, version manifests, PluginApi compatibility checks, verified archive and SBOM downloads, signatures, and authenticated push/yank operations."
+2026-12-23T01:30:04.69Z,Canonique.Tazel.Packaging,0.8.0,Canonique,"Tazel packages: their identity, reproducible .tazel.tar.xz archives and safe unpacking, .sha256sums files, the plugin manifest, and SPDX license expressions with the SPDX License List."
+2026-12-23T01:30:05.197Z,Canonique.Tazel.Dsl,0.8.0,Canonique,The types MODULE.csx and BUILD.csx files of Tazel are written against.
+2026-12-23T01:30:05.937Z,Canonique.Tazel.PluginTemplates,0.8.0,Canonique,dotnet new tazel-plugin: a Tazel plugin with a build step.
+2026-12-23T01:30:06.607Z,Canonique.Tazel.PluginSdk,0.8.0,Canonique,"The MSBuild project SDK of Tazel plugins: it references the plugin API, checks the plugin, and makes its .tazel.tar.xz on dotnet pack."
+2026-12-23T01:31:14.343Z,Soenneker.Utils.BasicAuthentication,11.0.1,Jake Soenneker,HTTP Basic authentication header construction
+2026-12-23T01:31:18.79Z,Soenneker.Gen.Razor.ImageOptimizer.Core,11.0.1,Jake Soenneker,Shared Razor image optimizer generator utilities
+2026-12-23T01:31:22.38Z,Soenneker.Extensions.HttpHeaders,11.0.2,Jake Soenneker,Extensions for copying HTTP headers safely
+2026-12-23T01:31:29.757Z,Soenneker.Utils.JsonPointers,11.0.1,Jake Soenneker,"JSON Pointer token escaping, decoding and path construction"
+2026-12-23T01:31:43.313Z,Soenneker.Runners.Hosting,11.0.1,Jake Soenneker,Shared hosting and lifecycle support for console runners
+2026-12-23T01:45:48.14Z,Cratis.Screenplay.Generation.DotNet.Conformance,0.46.0,Cratis,Fixture-based conformance checks for Cratis Screenplay source adapters
+2026-12-23T01:50:37.933Z,BngrPacket,0.1.1,Roan Angerer,"A lightweight, extensible C# library for structured packet serialization, deserialization, validation, and dispatching."
+2026-12-23T01:50:46.223Z,G.Merchant.Meslib,1.0.0,GWJTECH,MES 商户公共库与商户实现整体包，用于旧版自动线程序
+2026-12-23T01:53:41.29Z,AioMcp.Plugins.CodeIntelligence.TypeScript,1.0.0,aio-mcp,"TypeScript language module and engineering skills for AIO Code Intelligence: syntax rules, declarative grammar, symbols, targeted context, precision edits, project inspection, structured diagnostics and 22 TypeScript engineering skills."
+2026-12-23T01:58:07.12Z,Jaunt.Jit,1.0.6,AIDotNet,"Jaunt.Jit: opt-in tiered IL JIT compiler (Baseline, Type-Specialized Optimizing JIT, OSR, and unboxed fast calls) for Jaunt on JIT-capable .NET runtimes."
