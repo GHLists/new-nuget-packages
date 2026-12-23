@@ -1,0 +1,12 @@
+created_at,package,version,authors,description
+2026-12-23T06:21:45.557Z,FonteDeLetra.NomesPersonalizados,1.0.0,Fonte de Letra,"Gerador em C#/.NET de nomes personalizados e nicks estilizados com fontes Unicode, simbolos e molduras decorativas para jogos e redes sociais."
+2026-12-23T06:30:30.003Z,chengelvin.MyRandomNumberGeneratorMcpServer,0.1.0-beta,MyLocalMcpServer,An MCP server using the MCP C# SDK.
+2026-12-23T06:30:35.43Z,chengelvin.MyRandomNumberGeneratorMcpServer.linux-arm64,0.1.0-beta,MyLocalMcpServer,An MCP server using the MCP C# SDK.
+2026-12-23T06:30:38.673Z,chengelvin.MyRandomNumberGeneratorMcpServer.linux-musl-x64,0.1.0-beta,MyLocalMcpServer,An MCP server using the MCP C# SDK.
+2026-12-23T06:30:42.113Z,chengelvin.MyRandomNumberGeneratorMcpServer.linux-x64,0.1.0-beta,MyLocalMcpServer,An MCP server using the MCP C# SDK.
+2026-12-23T06:30:44.973Z,chengelvin.MyRandomNumberGeneratorMcpServer.osx-arm64,0.1.0-beta,MyLocalMcpServer,An MCP server using the MCP C# SDK.
+2026-12-23T06:30:48.093Z,chengelvin.MyRandomNumberGeneratorMcpServer.win-arm64,0.1.0-beta,MyLocalMcpServer,An MCP server using the MCP C# SDK.
+2026-12-23T06:30:51.967Z,chengelvin.MyRandomNumberGeneratorMcpServer.win-x64,0.1.0-beta,MyLocalMcpServer,An MCP server using the MCP C# SDK.
+2026-12-23T06:31:26.433Z,HitsExportEngine,2.7.0,HitsExportEngine contributors,"Export CSV and database records to XLSX, CSV, JSON and tab-delimited text with filtering, grouping and Excel templates. Supports .NET Framework 4.8 and .NET 8."
+2026-12-23T06:43:53.713Z,Moutansos.Seaweedfs,0.1.0,moutansos,"Manage buckets, users, inline policies, and access keys on an existing SeaweedFS S3 gateway."
+2026-12-23T06:54:29.137Z,AdminKit.Quiz,1.1.0,AdminKit contributors,"Quizzes for AdminKit: ordered steps (info, single choice, multiple choice, slider), a draft and publish lifecycle with immutable snapshots, and anonymous answer sessions."
