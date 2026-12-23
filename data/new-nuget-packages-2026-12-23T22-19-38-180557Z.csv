@@ -1,0 +1,33 @@
+created_at,package,version,authors,description
+2026-12-23T21:22:08.44Z,openapi-tremvik-payment,3.1.0,mehnoorsiddiqui,C# client for the Tremvik Payments API 3.1.0
+2026-12-23T21:24:01.67Z,Factura.CR.Sdk,1.1.0,Andrey Salazar,"Cliente .NET del API de facturación electrónica de Costa Rica (Hacienda v4.4): emitir, validar, consultar y descargar comprobantes."
+2026-12-23T21:24:03.467Z,Factura.CR.Sdk.MinimalApi,1.1.0,Andrey Salazar,"Rutas listas para montar en una aplicación ASP.NET Core sobre Factura.CR.Sdk: catálogos, contribuyentes, consultas y emisión."
+2026-12-23T21:24:52.483Z,CodeCrush.libsignal.runtime,0.2.1,"CodeCrush,Emmanuel Robles","In-memory Signal account and protocol-state runtime with opaque versioned snapshots, chat sends, receives, and pre-key maintenance."
+2026-12-23T21:24:55.29Z,CodeCrush.libsignal.interop,0.2.1,"CodeCrush,Emmanuel Robles","Generated P/Invoke surface for Signal's libsignal C FFI (signal_ffi), bundling the native libsignal_ffi libraries."
+2026-12-23T21:24:56.19Z,CodeCrush.libsignal,0.2.1,"CodeCrush,Emmanuel Robles","Idiomatic .NET API for Signal's libsignal protocol and chat service: registration, encryption sessions, pre-keys, and real-time chat connections."
+2026-12-23T21:26:54.897Z,Holos.Worker,0.1.0,Jesús Alejandro Molina Peñaherrera,Recuento por lotes con aceleración C++ para Linux x64 y respaldo administrado.
+2026-12-23T21:39:20.617Z,pkgsweep.linux-arm64,1.0.0,Martin Zikmund,"Cleans NuGet and npm caches without deleting the packages your projects still need. Fast, safe by default, and ready for scripts and AI agents."
+2026-12-23T21:39:22.183Z,pkgsweep.linux-x64,1.0.0,Martin Zikmund,"Cleans NuGet and npm caches without deleting the packages your projects still need. Fast, safe by default, and ready for scripts and AI agents."
+2026-12-23T21:39:23.63Z,pkgsweep.osx-arm64,1.0.0,Martin Zikmund,"Cleans NuGet and npm caches without deleting the packages your projects still need. Fast, safe by default, and ready for scripts and AI agents."
+2026-12-23T21:39:24.91Z,pkgsweep.osx-x64,1.0.0,Martin Zikmund,"Cleans NuGet and npm caches without deleting the packages your projects still need. Fast, safe by default, and ready for scripts and AI agents."
+2026-12-23T21:39:26.437Z,pkgsweep.win-arm64,1.0.0,Martin Zikmund,"Cleans NuGet and npm caches without deleting the packages your projects still need. Fast, safe by default, and ready for scripts and AI agents."
+2026-12-23T21:39:27.707Z,pkgsweep.win-x64,1.0.0,Martin Zikmund,"Cleans NuGet and npm caches without deleting the packages your projects still need. Fast, safe by default, and ready for scripts and AI agents."
+2026-12-23T21:39:28.743Z,pkgsweep,1.0.0,Martin Zikmund,"Cleans NuGet and npm caches without deleting the packages your projects still need. Fast, safe by default, and ready for scripts and AI agents."
+2026-12-23T21:48:47.74Z,Kodonic.RelayLoom.Abstractions,1.0.0,Kodonic,"Zero-dependency message contracts (IRequest, INotification, IStreamRequest, Unit) for RelayLoom by Kodonic."
+2026-12-23T21:48:50.097Z,Kodonic.MapLoom.Abstractions,1.0.0,Kodonic,"Zero-dependency object mapping contracts (IMapper, ITypeConverter, IValueConverter) for MapLoom by Kodonic."
+2026-12-23T21:48:52.64Z,Kodonic.RuleLoom.Abstractions,1.0.0,Kodonic,"Zero-dependency validation contracts (IValidator, ValidationResult, ValidationFailure, ValidationException) for RuleLoom by Kodonic."
+2026-12-23T21:48:55.403Z,Kodonic.RelayLoom,1.0.0,Kodonic,"High-performance, MIT-licensed in-process mediator library for .NET by Kodonic. Supports Request/Response, Notifications, Streams, Pipeline Behaviors, Pre/Post Processors, and Exception Handling."
+2026-12-23T21:48:58.12Z,Kodonic.MapLoom,1.0.0,Kodonic,"High-performance, MIT-licensed compiled Expression-tree object-to-object mapper for .NET by Kodonic."
+2026-12-23T21:49:00.86Z,Kodonic.RuleLoom,1.0.0,Kodonic,"High-performance, zero-allocation-on-valid, MIT-licensed fluent validation library for .NET by Kodonic."
+2026-12-23T21:49:03.817Z,Kodonic.CoreLoom,1.0.0,Kodonic,"All-in-one, zero-dependency .NET utility suite by Kodonic with Global utilities (Result, Guard, Humanizer, ULID/NanoID/IBAN/Luhn, Crypto/OTP/AES-GCM, Pagination, Dates, Retry, JSON) and rich India-specific modules under CoreLoom.India (PAN, Aadhaar Verhoeff, GSTIN Mod-36, TAN, CIN, UDYAM, FSSAI, Ve…"
+2026-12-23T21:49:06.34Z,Kodonic.CacheLoom,1.0.0,Kodonic,"High-performance multi-tier L1 (Memory) + L2 (Distributed) caching library for .NET by Kodonic with built-in stampede protection, tag-based invalidation, and hit/miss telemetry."
+2026-12-23T21:49:08.82Z,Kodonic.JobLoom,1.0.0,Kodonic,"Lightweight, MIT-licensed background job queue and 5-field Cron scheduler for .NET by Kodonic with scoped DI execution, exponential-backoff retries, dead-letter callbacks, and live telemetry."
+2026-12-23T21:49:11.23Z,Kodonic.AuditLoom,1.0.0,Kodonic,"Drop-in EF Core auto-auditing, soft-delete, field-level change diff, and [SensitiveData] PII redaction interceptor for .NET by Kodonic."
+2026-12-23T21:49:13.613Z,Kodonic.AuthLoom,1.0.0,Kodonic,"Lightweight, MIT-licensed .NET authentication toolkit by Kodonic: PBKDF2-SHA256 password hashing, zero-dependency HS256 JWT issuance/validation, refresh token rotation, stateless HMAC-bound OTPs, and API key management."
+2026-12-23T21:49:16.157Z,Kodonic.NotifyLoom,1.0.0,Kodonic,"Unified, pluggable multi-channel notification hub (Email, SMS, WhatsApp, Push, Webhook) with template rendering for .NET by Kodonic."
+2026-12-23T21:49:18.487Z,Kodonic.Templates,1.0.0,Kodonic,"dotnet new templates pre-wired with Kodonic.RelayLoom, Kodonic.MapLoom, Kodonic.RuleLoom, and Kodonic.CoreLoom."
+2026-12-23T21:51:38.74Z,DeckHost.Contracts,0.1.0,Marco Veltman,"The plugin API of DeckHost, the open-source host for control surfaces: actions, rendering, settings and variables. Reference it with ExcludeAssets=""runtime""; DeckHost supplies it."
+2026-12-23T21:51:39.343Z,DeckHost.Templates,0.1.0,Marco Veltman,dotnet new templates for DeckHost plugins: dotnet new deckhost-plugin.
+2026-12-23T21:54:49.07Z,Outward.EntityFinder,0.0.1,GymMed,Reusable enemy identification and targeting/matching library for Outward mods. Currently supports Enemies and ItemContainers. This library was created because scenes had repeating enemies UIDs and I needed dataset for loot manager.
+2026-12-23T21:57:56.933Z,URnetwork,2026.12.22,URnetwork,URnetwork userspace networking SDK over the CGo native library
+2026-12-23T21:59:02.097Z,Org.Cdk8s.Plus38,2.0.0,Amazon Web Services,cdk8s+ is a software development framework that provides high level abstractions for authoring Kubernetes applications. cdk8s-plus-38 synthesizes Kubernetes manifests for Kubernetes 1.38.0 (Stability: Stable)
