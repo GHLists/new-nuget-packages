@@ -1,0 +1,13 @@
+created_at,package,version,authors,description
+2026-12-23T12:21:47.38Z,IssueWorktree,0.1.0,usikpavel,"Git worktrees for issue tasks: start, sync, merge, accept, close, status."
+2026-12-23T12:32:02.607Z,gAPI.Templates,0.1.1-beta,Willem Beltman,Scaffold a complete gAPI solution.
+2026-12-23T12:33:38.507Z,NetIntelligentChat.Contracts,0.2.0,mahach666,"Give the tools of your plug-in to the NetIntelligentChat chat that runs in the same application: implement IChatToolSource and call ChatToolSources.Register. The package adds a few C# source files to your project (C# 7.3 or later), no assembly and no dependency on the chat: the plug-in loads in any…"
+2026-12-23T12:34:14.823Z,Chrononuensis.Periods,0.38.0,Cédric L. Charlier,"Lightweight, dependency-free calendar and instant period values, relations, set operations and explicit time-zone conversion."
+2026-12-23T12:39:39.13Z,Keel.ModLoader,0.9.1,Ratte,"Build Sea Power mods for Keel without copying DLLs around: Anchor Chain's library ([ACPlugin], IAnchorChainMod), Keel's public API and the matching HarmonyX. Compile-only, nothing ends up in your mod's build."
+2026-12-23T12:46:36.317Z,Soenneker.SecApi.HttpClients,11.0.2,Jake Soenneker,A thread-safe singleton HttpClient for SecApi's OpenAPI integration.
+2026-12-23T12:48:25.2Z,TYoshimura.IntervalArithmetic,1.0.0,T.Yoshimura,Interval arithmetic with double-double bounds and linear algebra with interval-valued vectors and matrices.
+2026-12-23T12:50:55.243Z,Soenneker.SecApi.OpenApiClient,11.0.1,Jake Soenneker,A generated OpenAPI client for SEC-API.io EDGAR data.
+2026-12-23T12:51:52.19Z,Haval.MyToolkit,2.1.4,Haval,"Opinionated MAUI base layer for new apps — ViewModels, navigation, popups, controls, error handling, logging, theme, storage."
+2026-12-23T12:56:37.537Z,Soenneker.SecApi.OpenApiClientUtil,11.0.2,Jake Soenneker,A thread-safe utility for obtaining SecApi's OpenApiClient singleton.
+2026-12-23T13:03:56.21Z,GitSync,2.0.0,https://github.com/SimonCropp/GitHubSync/graphs/contributors,A tool to help synchronizing specific files and folders across GitHub hosted repositories.
+2026-12-23T13:05:37.94Z,Dynasties,0.1.0,Kingcean Tuan,Package Description
