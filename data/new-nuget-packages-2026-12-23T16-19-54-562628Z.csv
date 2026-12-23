@@ -1,0 +1,48 @@
+created_at,package,version,authors,description
+2026-12-23T15:26:47.143Z,Soenneker.Finra.HttpClients,11.0.1,Jake Soenneker,A thread-safe singleton HttpClient for Finra's OpenAPI integration.
+2026-12-23T15:26:53.897Z,Soenneker.Darvas.HttpClients,11.0.1,Jake Soenneker,A thread-safe singleton HttpClient for Darvas's OpenAPI integration.
+2026-12-23T15:27:02.157Z,Soenneker.UsaSpending.HttpClients,11.0.1,Jake Soenneker,A thread-safe singleton HttpClient for UsaSpending's OpenAPI integration.
+2026-12-23T15:27:20.513Z,Soenneker.Finra.OpenApiClient,11.0.2,Jake Soenneker,A typed .NET client for the FINRA Query API.
+2026-12-23T15:27:43.497Z,Soenneker.Darvas.OpenApiClient,11.0.1,Jake Soenneker,A typed .NET client for the Darvas API.
+2026-12-23T15:33:43.253Z,Soenneker.UsaSpending.OpenApiClient,11.0.1,Jake Soenneker,A typed .NET client for the UsaSpending API.
+2026-12-23T15:34:40.407Z,Soenneker.Darvas.OpenApiClientUtil,11.0.1,Jake Soenneker,A thread-safe utility for obtaining Darvas's OpenApiClient singleton.
+2026-12-23T15:35:51.267Z,MeshLib.Wasm,3.2.1.282,AMV Consulting,"Mesh processing library: WebAssembly static libraries for .NET (browser-wasm), built by Emscripten"
+2026-12-23T15:36:06.337Z,Soenneker.Finra.OpenApiClientUtil,11.0.1,Jake Soenneker,A thread-safe utility for obtaining Finra's OpenApiClient singleton.
+2026-12-23T15:38:31.523Z,Soenneker.NewYorkFed.OpenApiClient,11.0.1,Jake Soenneker,A typed .NET client for the NewYorkFed API.
+2026-12-23T15:38:40.287Z,Soenneker.NewYorkFed.HttpClients,11.0.1,Jake Soenneker,A thread-safe singleton HttpClient for NewYorkFed's OpenAPI integration.
+2026-12-23T15:39:33.67Z,Soenneker.UsaSpending.OpenApiClientUtil,11.0.1,Jake Soenneker,A thread-safe utility for obtaining UsaSpending's OpenApiClient singleton.
+2026-12-23T15:40:00.8Z,Soenneker.Bls.OpenApiClient,11.0.1,Jake Soenneker,A typed .NET client for the Bls API.
+2026-12-23T15:40:15.527Z,Soenneker.Bls.HttpClients,11.0.1,Jake Soenneker,A thread-safe singleton HttpClient for Bls's OpenAPI integration.
+2026-12-23T15:41:40.583Z,Soenneker.OpenFigi.HttpClients,11.0.1,Jake Soenneker,A thread-safe singleton HttpClient for OpenFigi's OpenAPI integration.
+2026-12-23T15:41:42.773Z,Soenneker.Fdic.HttpClients,11.0.1,Jake Soenneker,A thread-safe singleton HttpClient for Fdic's OpenAPI integration.
+2026-12-23T15:42:04.38Z,Soenneker.OpenFigi.OpenApiClient,11.0.1,Jake Soenneker,A typed .NET client for the OpenFigi API.
+2026-12-23T15:42:17.01Z,Soenneker.Fdic.OpenApiClient,11.0.1,Jake Soenneker,A typed .NET client for the Fdic API.
+2026-12-23T15:43:29.5Z,Soenneker.Ofr.HttpClients,11.0.1,Jake Soenneker,A thread-safe singleton HttpClient for Ofr's OpenAPI integration.
+2026-12-23T15:43:34.837Z,Soenneker.Ofr.OpenApiClient,11.0.1,Jake Soenneker,A typed .NET client for the Ofr API.
+2026-12-23T15:44:27.003Z,Soenneker.NewYorkFed.OpenApiClientUtil,11.0.1,Jake Soenneker,A thread-safe utility for obtaining NewYorkFed's OpenApiClient singleton.
+2026-12-23T15:46:11.957Z,Soenneker.Eia.HttpClients,11.0.1,Jake Soenneker,A thread-safe singleton HttpClient for Eia's OpenAPI integration.
+2026-12-23T15:46:17.263Z,Soenneker.Eia.OpenApiClient,11.0.1,Jake Soenneker,A typed .NET client for the Eia API.
+2026-12-23T15:46:41.113Z,Soenneker.Bls.OpenApiClientUtil,11.0.1,Jake Soenneker,A thread-safe utility for obtaining Bls's OpenApiClient singleton.
+2026-12-23T15:47:01.493Z,AioMcp.Plugins.CodeIntelligence.Python,1.0.0,aio-mcp,"Python language module and engineering skills for AIO Code Intelligence: syntax rules, declarative grammar, symbols, targeted context, precision edits, project inspection, structured diagnostics and 22 Python engineering skills."
+2026-12-23T15:47:17.437Z,Soenneker.ClinicalTrials.HttpClients,11.0.1,Jake Soenneker,A thread-safe singleton HttpClient for ClinicalTrials's OpenAPI integration.
+2026-12-23T15:47:23.417Z,Soenneker.ClinicalTrials.OpenApiClient,11.0.1,Jake Soenneker,A typed .NET client for the ClinicalTrials API.
+2026-12-23T15:47:35.863Z,Soenneker.Gdelt.HttpClients,11.0.1,Jake Soenneker,A thread-safe singleton HttpClient for Gdelt's OpenAPI integration.
+2026-12-23T15:47:45.68Z,Soenneker.Gdelt.OpenApiClient,11.0.1,Jake Soenneker,A typed .NET client for the Gdelt API.
+2026-12-23T15:48:18.46Z,Soenneker.OpenFigi.OpenApiClientUtil,11.0.1,Jake Soenneker,A thread-safe utility for obtaining OpenFigi's OpenApiClient singleton.
+2026-12-23T15:48:51.743Z,Soenneker.Fdic.OpenApiClientUtil,11.0.1,Jake Soenneker,A thread-safe utility for obtaining Fdic's OpenApiClient singleton.
+2026-12-23T15:49:00.663Z,Beskar.Localization.Pages,11.0.0,Marvin Drude,"Static-site and SSR HTML localization adapter for Beskar.Pages featuring UTF-8 XSS-safe writers, hreflang SEO tags, RTL dir attributes, and localized route resolution."
+2026-12-23T15:49:01.4Z,Beskar.Localization.Audit,11.0.0,Marvin Drude,"Beskar.Audit adapter bridging compiled Beskar.Localization catalogs to IAuditTemplateOverrideProvider, AuditRecordLocalizedFormatter, and translation coverage auditing."
+2026-12-23T15:49:02.17Z,Beskar.Localization.Contracts,11.0.0,Marvin Drude,"Zero-reflection contracts, BCP-47 locale primitives, CLDR plural enums, attributes, and interfaces for Beskar.Localization."
+2026-12-23T15:49:02.96Z,Beskar.Localization.AspNetCore,11.0.0,Marvin Drude,"ASP.NET Core middleware, RFC 9110 Accept-Language negotiation, cookie/query/header locale resolution, and UTF-8 RFC 9457 ProblemDetails streaming for Beskar.Localization."
+2026-12-23T15:49:03.773Z,Beskar.Localization.Pipelines,11.0.0,Marvin Drude,"Beskar.Pipelines adapter providing compile-time catalog-backed IPipelineLocalizer, localized PipelineError factories, and LanguageOptions synchronization."
+2026-12-23T15:49:04.657Z,Beskar.Localization,11.0.0,Marvin Drude,"Compile-time strongly-typed, zero-allocation IBufferWriter-backed localization engine with CLDR plural rules, RFC 9110 Accept-Language span negotiation, ICU MessageFormat, JSON/PO parsers, and bundled Roslyn source generator."
+2026-12-23T15:50:01.693Z,PaymentProviders.Gateway.Core,1.0.0,Roman Lytvyn,"Base class, dependency injection, factory, resolver and routing shared by every PaymentProviders gateway."
+2026-12-23T15:50:46.153Z,Soenneker.Eia.OpenApiClientUtil,11.0.1,Jake Soenneker,A thread-safe utility for obtaining Eia's OpenApiClient singleton.
+2026-12-23T15:52:40.187Z,Soenneker.ClinicalTrials.OpenApiClientUtil,11.0.1,Jake Soenneker,A thread-safe utility for obtaining ClinicalTrials's OpenApiClient singleton.
+2026-12-23T15:53:32.717Z,Soenneker.Gdelt.OpenApiClientUtil,11.0.1,Jake Soenneker,A thread-safe utility for obtaining Gdelt's OpenApiClient singleton.
+2026-12-23T15:56:40.287Z,Soenneker.Ofr.OpenApiClientUtil,11.0.1,Jake Soenneker,A thread-safe utility for obtaining Ofr's OpenApiClient singleton.
+2026-12-23T15:57:37.08Z,GroupDocs.Editor.Net100,26.12.0,Aspose,"GroupDocs.Editor for .NET is a powerful, intuitive, and lightweight library which allows you to edit most popular document formats, including Word, Spreadsheet and Presentation documents, using 3rd party front-end WYSIWYG editors without any additional applications. No Open Office or MS Office is r…"
+2026-12-23T15:57:49.73Z,GroupDocs.Editor.Net462,26.12.0,Aspose,"GroupDocs.Editor for .NET is a powerful, intuitive, and lightweight library which allows you to edit most popular document formats, including Word, Spreadsheet and Presentation documents, using 3rd party front-end WYSIWYG editors without any additional applications. No Open Office or MS Office is r…"
+2026-12-23T15:58:00.667Z,GroupDocs.Editor.Net60,26.12.0,Aspose,"GroupDocs.Editor for .NET is a powerful, intuitive, and lightweight library which allows you to edit most popular document formats, including Word, Spreadsheet and Presentation documents, using 3rd party front-end WYSIWYG editors without any additional applications. No Open Office or MS Office is r…"
+2026-12-23T15:58:09.253Z,GroupDocs.Editor.Net80,26.12.0,Aspose,"GroupDocs.Editor for .NET is a powerful, intuitive, and lightweight library which allows you to edit most popular document formats, including Word, Spreadsheet and Presentation documents, using 3rd party front-end WYSIWYG editors without any additional applications. No Open Office or MS Office is r…"
+2026-12-23T16:08:11.527Z,ChosenFewSoftware.Helium.Runtime,0.1.0,Isabelle Santin,"Chosen Few Software's ""Helium"" runtime for the custom G-flat language."
