@@ -12,61 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 16:19 UTC
+## Latest list — 2026-12-23 17:19 UTC
 
-New packages created between 2026-12-23 15:22 UTC and 2026-12-23 16:19 UTC.
+New packages created between 2026-12-23 16:19 UTC and 2026-12-23 17:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-23T16-19-54-562628Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-23T17-19-41-634516Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-23 15:26:47 | [Soenneker.Finra.HttpClients](https://www.nuget.org/packages/Soenneker.Finra.HttpClients) | 11.0.1 | Jake Soenneker | A thread-safe singleton HttpClient for Finra's OpenAPI integration. |
-| 2026-12-23 15:26:53 | [Soenneker.Darvas.HttpClients](https://www.nuget.org/packages/Soenneker.Darvas.HttpClients) | 11.0.1 | Jake Soenneker | A thread-safe singleton HttpClient for Darvas's OpenAPI integration. |
-| 2026-12-23 15:27:02 | [Soenneker.UsaSpending.HttpClients](https://www.nuget.org/packages/Soenneker.UsaSpending.HttpClients) | 11.0.1 | Jake Soenneker | A thread-safe singleton HttpClient for UsaSpending's OpenAPI integration. |
-| 2026-12-23 15:27:20 | [Soenneker.Finra.OpenApiClient](https://www.nuget.org/packages/Soenneker.Finra.OpenApiClient) | 11.0.2 | Jake Soenneker | A typed .NET client for the FINRA Query API. |
-| 2026-12-23 15:27:43 | [Soenneker.Darvas.OpenApiClient](https://www.nuget.org/packages/Soenneker.Darvas.OpenApiClient) | 11.0.1 | Jake Soenneker | A typed .NET client for the Darvas API. |
-| 2026-12-23 15:33:43 | [Soenneker.UsaSpending.OpenApiClient](https://www.nuget.org/packages/Soenneker.UsaSpending.OpenApiClient) | 11.0.1 | Jake Soenneker | A typed .NET client for the UsaSpending API. |
-| 2026-12-23 15:34:40 | [Soenneker.Darvas.OpenApiClientUtil](https://www.nuget.org/packages/Soenneker.Darvas.OpenApiClientUtil) | 11.0.1 | Jake Soenneker | A thread-safe utility for obtaining Darvas's OpenApiClient singleton. |
-| 2026-12-23 15:35:51 | [MeshLib.Wasm](https://www.nuget.org/packages/MeshLib.Wasm) | 3.2.1.282 | AMV Consulting | Mesh processing library: WebAssembly static libraries for .NET (browser-wasm),… |
-| 2026-12-23 15:36:06 | [Soenneker.Finra.OpenApiClientUtil](https://www.nuget.org/packages/Soenneker.Finra.OpenApiClientUtil) | 11.0.1 | Jake Soenneker | A thread-safe utility for obtaining Finra's OpenApiClient singleton. |
-| 2026-12-23 15:38:31 | [Soenneker.NewYorkFed.OpenApiClient](https://www.nuget.org/packages/Soenneker.NewYorkFed.OpenApiClient) | 11.0.1 | Jake Soenneker | A typed .NET client for the NewYorkFed API. |
-| 2026-12-23 15:38:40 | [Soenneker.NewYorkFed.HttpClients](https://www.nuget.org/packages/Soenneker.NewYorkFed.HttpClients) | 11.0.1 | Jake Soenneker | A thread-safe singleton HttpClient for NewYorkFed's OpenAPI integration. |
-| 2026-12-23 15:39:33 | [Soenneker.UsaSpending.OpenApiClientUtil](https://www.nuget.org/packages/Soenneker.UsaSpending.OpenApiClientUtil) | 11.0.1 | Jake Soenneker | A thread-safe utility for obtaining UsaSpending's OpenApiClient singleton. |
-| 2026-12-23 15:40:00 | [Soenneker.Bls.OpenApiClient](https://www.nuget.org/packages/Soenneker.Bls.OpenApiClient) | 11.0.1 | Jake Soenneker | A typed .NET client for the Bls API. |
-| 2026-12-23 15:40:15 | [Soenneker.Bls.HttpClients](https://www.nuget.org/packages/Soenneker.Bls.HttpClients) | 11.0.1 | Jake Soenneker | A thread-safe singleton HttpClient for Bls's OpenAPI integration. |
-| 2026-12-23 15:41:40 | [Soenneker.OpenFigi.HttpClients](https://www.nuget.org/packages/Soenneker.OpenFigi.HttpClients) | 11.0.1 | Jake Soenneker | A thread-safe singleton HttpClient for OpenFigi's OpenAPI integration. |
-| 2026-12-23 15:41:42 | [Soenneker.Fdic.HttpClients](https://www.nuget.org/packages/Soenneker.Fdic.HttpClients) | 11.0.1 | Jake Soenneker | A thread-safe singleton HttpClient for Fdic's OpenAPI integration. |
-| 2026-12-23 15:42:04 | [Soenneker.OpenFigi.OpenApiClient](https://www.nuget.org/packages/Soenneker.OpenFigi.OpenApiClient) | 11.0.1 | Jake Soenneker | A typed .NET client for the OpenFigi API. |
-| 2026-12-23 15:42:17 | [Soenneker.Fdic.OpenApiClient](https://www.nuget.org/packages/Soenneker.Fdic.OpenApiClient) | 11.0.1 | Jake Soenneker | A typed .NET client for the Fdic API. |
-| 2026-12-23 15:43:29 | [Soenneker.Ofr.HttpClients](https://www.nuget.org/packages/Soenneker.Ofr.HttpClients) | 11.0.1 | Jake Soenneker | A thread-safe singleton HttpClient for Ofr's OpenAPI integration. |
-| 2026-12-23 15:43:34 | [Soenneker.Ofr.OpenApiClient](https://www.nuget.org/packages/Soenneker.Ofr.OpenApiClient) | 11.0.1 | Jake Soenneker | A typed .NET client for the Ofr API. |
-| 2026-12-23 15:44:27 | [Soenneker.NewYorkFed.OpenApiClientUtil](https://www.nuget.org/packages/Soenneker.NewYorkFed.OpenApiClientUtil) | 11.0.1 | Jake Soenneker | A thread-safe utility for obtaining NewYorkFed's OpenApiClient singleton. |
-| 2026-12-23 15:46:11 | [Soenneker.Eia.HttpClients](https://www.nuget.org/packages/Soenneker.Eia.HttpClients) | 11.0.1 | Jake Soenneker | A thread-safe singleton HttpClient for Eia's OpenAPI integration. |
-| 2026-12-23 15:46:17 | [Soenneker.Eia.OpenApiClient](https://www.nuget.org/packages/Soenneker.Eia.OpenApiClient) | 11.0.1 | Jake Soenneker | A typed .NET client for the Eia API. |
-| 2026-12-23 15:46:41 | [Soenneker.Bls.OpenApiClientUtil](https://www.nuget.org/packages/Soenneker.Bls.OpenApiClientUtil) | 11.0.1 | Jake Soenneker | A thread-safe utility for obtaining Bls's OpenApiClient singleton. |
-| 2026-12-23 15:47:01 | [AioMcp.Plugins.CodeIntelligence.Python](https://www.nuget.org/packages/AioMcp.Plugins.CodeIntelligence.Python) | 1.0.0 | aio-mcp | Python language module and engineering skills for AIO Code Intelligence: syntax… |
-| 2026-12-23 15:47:17 | [Soenneker.ClinicalTrials.HttpClients](https://www.nuget.org/packages/Soenneker.ClinicalTrials.HttpClients) | 11.0.1 | Jake Soenneker | A thread-safe singleton HttpClient for ClinicalTrials's OpenAPI integration. |
-| 2026-12-23 15:47:23 | [Soenneker.ClinicalTrials.OpenApiClient](https://www.nuget.org/packages/Soenneker.ClinicalTrials.OpenApiClient) | 11.0.1 | Jake Soenneker | A typed .NET client for the ClinicalTrials API. |
-| 2026-12-23 15:47:35 | [Soenneker.Gdelt.HttpClients](https://www.nuget.org/packages/Soenneker.Gdelt.HttpClients) | 11.0.1 | Jake Soenneker | A thread-safe singleton HttpClient for Gdelt's OpenAPI integration. |
-| 2026-12-23 15:47:45 | [Soenneker.Gdelt.OpenApiClient](https://www.nuget.org/packages/Soenneker.Gdelt.OpenApiClient) | 11.0.1 | Jake Soenneker | A typed .NET client for the Gdelt API. |
-| 2026-12-23 15:48:18 | [Soenneker.OpenFigi.OpenApiClientUtil](https://www.nuget.org/packages/Soenneker.OpenFigi.OpenApiClientUtil) | 11.0.1 | Jake Soenneker | A thread-safe utility for obtaining OpenFigi's OpenApiClient singleton. |
-| 2026-12-23 15:48:51 | [Soenneker.Fdic.OpenApiClientUtil](https://www.nuget.org/packages/Soenneker.Fdic.OpenApiClientUtil) | 11.0.1 | Jake Soenneker | A thread-safe utility for obtaining Fdic's OpenApiClient singleton. |
-| 2026-12-23 15:49:00 | [Beskar.Localization.Pages](https://www.nuget.org/packages/Beskar.Localization.Pages) | 11.0.0 | Marvin Drude | Static-site and SSR HTML localization adapter for Beskar.Pages featuring UTF-8… |
-| 2026-12-23 15:49:01 | [Beskar.Localization.Audit](https://www.nuget.org/packages/Beskar.Localization.Audit) | 11.0.0 | Marvin Drude | Beskar.Audit adapter bridging compiled Beskar.Localization catalogs to IAuditTe… |
-| 2026-12-23 15:49:02 | [Beskar.Localization.Contracts](https://www.nuget.org/packages/Beskar.Localization.Contracts) | 11.0.0 | Marvin Drude | Zero-reflection contracts, BCP-47 locale primitives, CLDR plural enums, attribu… |
-| 2026-12-23 15:49:02 | [Beskar.Localization.AspNetCore](https://www.nuget.org/packages/Beskar.Localization.AspNetCore) | 11.0.0 | Marvin Drude | ASP.NET Core middleware, RFC 9110 Accept-Language negotiation, cookie/query/hea… |
-| 2026-12-23 15:49:03 | [Beskar.Localization.Pipelines](https://www.nuget.org/packages/Beskar.Localization.Pipelines) | 11.0.0 | Marvin Drude | Beskar.Pipelines adapter providing compile-time catalog-backed IPipelineLocaliz… |
-| 2026-12-23 15:49:04 | [Beskar.Localization](https://www.nuget.org/packages/Beskar.Localization) | 11.0.0 | Marvin Drude | Compile-time strongly-typed, zero-allocation IBufferWriter-backed localization… |
-| 2026-12-23 15:50:01 | [PaymentProviders.Gateway.Core](https://www.nuget.org/packages/PaymentProviders.Gateway.Core) | 1.0.0 | Roman Lytvyn | Base class, dependency injection, factory, resolver and routing shared by every… |
-| 2026-12-23 15:50:46 | [Soenneker.Eia.OpenApiClientUtil](https://www.nuget.org/packages/Soenneker.Eia.OpenApiClientUtil) | 11.0.1 | Jake Soenneker | A thread-safe utility for obtaining Eia's OpenApiClient singleton. |
-| 2026-12-23 15:52:40 | [Soenneker.ClinicalTrials.OpenApiClientUtil](https://www.nuget.org/packages/Soenneker.ClinicalTrials.OpenApiClientUtil) | 11.0.1 | Jake Soenneker | A thread-safe utility for obtaining ClinicalTrials's OpenApiClient singleton. |
-| 2026-12-23 15:53:32 | [Soenneker.Gdelt.OpenApiClientUtil](https://www.nuget.org/packages/Soenneker.Gdelt.OpenApiClientUtil) | 11.0.1 | Jake Soenneker | A thread-safe utility for obtaining Gdelt's OpenApiClient singleton. |
-| 2026-12-23 15:56:40 | [Soenneker.Ofr.OpenApiClientUtil](https://www.nuget.org/packages/Soenneker.Ofr.OpenApiClientUtil) | 11.0.1 | Jake Soenneker | A thread-safe utility for obtaining Ofr's OpenApiClient singleton. |
-| 2026-12-23 15:57:37 | [GroupDocs.Editor.Net100](https://www.nuget.org/packages/GroupDocs.Editor.Net100) | 26.12.0 | Aspose | GroupDocs.Editor for .NET is a powerful, intuitive, and lightweight library whi… |
-| 2026-12-23 15:57:49 | [GroupDocs.Editor.Net462](https://www.nuget.org/packages/GroupDocs.Editor.Net462) | 26.12.0 | Aspose | GroupDocs.Editor for .NET is a powerful, intuitive, and lightweight library whi… |
-| 2026-12-23 15:58:00 | [GroupDocs.Editor.Net60](https://www.nuget.org/packages/GroupDocs.Editor.Net60) | 26.12.0 | Aspose | GroupDocs.Editor for .NET is a powerful, intuitive, and lightweight library whi… |
-| 2026-12-23 15:58:09 | [GroupDocs.Editor.Net80](https://www.nuget.org/packages/GroupDocs.Editor.Net80) | 26.12.0 | Aspose | GroupDocs.Editor for .NET is a powerful, intuitive, and lightweight library whi… |
-| 2026-12-23 16:08:11 | [ChosenFewSoftware.Helium.Runtime](https://www.nuget.org/packages/ChosenFewSoftware.Helium.Runtime) | 0.1.0 | Isabelle Santin | Chosen Few Software's "Helium" runtime for the custom G-flat language. |
+| 2026-12-23 16:22:52 | [Skanr.Conventions](https://www.nuget.org/packages/Skanr.Conventions) | 1.4.1 | Mark Warpool | Assembly-level attributes and conventions for compile-time dependency injection… |
+| 2026-12-23 16:37:04 | [Majorsilence.CrystalCmd.Testcontainers](https://www.nuget.org/packages/Majorsilence.CrystalCmd.Testcontainers) | 2.0.18 | Majorsilence | Runs CrystalCmd in containers for integration tests: the API, the Majorsilence.… |
+| 2026-12-23 16:38:45 | [BigQueryWrapper](https://www.nuget.org/packages/BigQueryWrapper) | 1.0.1 | László Nemes | ADO.NET provider for Google BigQuery: DbConnection, DbCommand, DbDataReader, pa… |
+| 2026-12-23 16:41:30 | [Typeport.Duplex.Security.Sources](https://www.nuget.org/packages/Typeport.Duplex.Security.Sources) | 0.6.0 | ayecue | The C# sources of Typeport.Duplex.Security, compiled into the project that refe… |
+| 2026-12-23 16:41:44 | [Typeport.Duplex.Security](https://www.nuget.org/packages/Typeport.Duplex.Security) | 0.6.0 | ayecue | Package Description |
+| 2026-12-23 16:42:00 | [Chrononuensis.Generators](https://www.nuget.org/packages/Chrononuensis.Generators) | 0.41.0 | Cédric L. Charlier | Consumer-facing Roslyn source generator for named Chrononuensis calendar period… |
+| 2026-12-23 16:48:51 | [DexterController.Connectivity](https://www.nuget.org/packages/DexterController.Connectivity) | 1.7.0 | Champalimaud Foundation | Unified connectivity layer for the Dexter hand controller (UART and BLE transpo… |
+| 2026-12-23 16:50:10 | [Ekin.Templates](https://www.nuget.org/packages/Ekin.Templates) | 1.0.0 | erkmangelis | A hardened ASP.NET Core HTTP API template for .NET 10 with optional sign-in (AS… |
+| 2026-12-23 16:50:11 | [Ekin](https://www.nuget.org/packages/Ekin) | 1.0.0 | erkmangelis | Generate and update projects from the Ekin .NET templates: presets, interactive… |
+| 2026-12-23 16:51:34 | [Noxun.Auth.Service11](https://www.nuget.org/packages/Noxun.Auth.Service11) | 1.0.0 | Noxun | Módulo de Autenticación compartido con JWT y HMACSHA512 para proyectos .NET. |
 
 ## Data source
 

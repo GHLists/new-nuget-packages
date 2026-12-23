@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2026-12-23T16:22:52.787Z,Skanr.Conventions,1.4.1,Mark Warpool,Assembly-level attributes and conventions for compile-time dependency injection registration with Skanr.
+2026-12-23T16:37:04.167Z,Majorsilence.CrystalCmd.Testcontainers,2.0.18,Majorsilence,"Runs CrystalCmd in containers for integration tests: the API, the Majorsilence.Crystal worker and their PostgreSQL queue, with Testcontainers for .NET. Needs Docker; no Wine and no SAP Crystal Reports runtime."
+2026-12-23T16:38:45.2Z,BigQueryWrapper,1.0.1,László Nemes,"ADO.NET provider for Google BigQuery: DbConnection, DbCommand, DbDataReader, parameters and transactions over the official Google.Cloud.BigQuery.V2 client. Works with Dapper and DataTable."
+2026-12-23T16:41:30.44Z,Typeport.Duplex.Security.Sources,0.6.0,ayecue,"The C# sources of Typeport.Duplex.Security, compiled into the project that references the package"
+2026-12-23T16:41:44.04Z,Typeport.Duplex.Security,0.6.0,ayecue,Package Description
+2026-12-23T16:42:00.127Z,Chrononuensis.Generators,0.41.0,Cédric L. Charlier,Consumer-facing Roslyn source generator for named Chrononuensis calendar periods.
+2026-12-23T16:48:51.223Z,DexterController.Connectivity,1.7.0,Champalimaud Foundation,Unified connectivity layer for the Dexter hand controller (UART and BLE transports)
+2026-12-23T16:50:10.397Z,Ekin.Templates,1.0.0,erkmangelis,"A hardened ASP.NET Core HTTP API template for .NET 10 with optional sign-in (ASP.NET Core Identity or OpenID Connect), PostgreSQL, SQL Server or SQLite, background jobs (hosted or Hangfire), a worker, multi-tenant organizations, plans and billing with Stripe or iyzico, .NET Aspire and AI agent guid…"
+2026-12-23T16:50:11.11Z,Ekin,1.0.0,erkmangelis,"Generate and update projects from the Ekin .NET templates: presets, interactive questions, a versioned project spec, option rules with clear reasons, and `ek update`, which three-way merges a newer template version into a generated project."
+2026-12-23T16:51:34.743Z,Noxun.Auth.Service11,1.0.0,Noxun,Módulo de Autenticación compartido con JWT y HMACSHA512 para proyectos .NET.
