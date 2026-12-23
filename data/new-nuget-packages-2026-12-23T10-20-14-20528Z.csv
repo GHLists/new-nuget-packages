@@ -1,0 +1,14 @@
+created_at,package,version,authors,description
+2026-12-23T09:32:46.06Z,Pycom.Misa,0.1.0-alpha,Pycom,"MISA AMIS Kế toán Open API v1 SDK cho các dịch vụ Pycom: client (token, save, get_dictionary, get_voucher_request_status) có cổng chống khóa ClientID, kiểm chữ ký callback, dựng chứng từ bán hàng / mua dịch vụ / thu / chi, đối chiếu mã đối tượng theo MST/SĐT, hàng đợi gửi chứng từ lưu bằng EF Core,…"
+2026-12-23T09:47:19.663Z,BBTRulesEngine.Connectors.Salesforce,6.5.0,BBT,"Il sistema Salesforce dei connettori di BBT Rules Engine: connessioni al CRM Salesforce (API REST) per il nodo connettore, in lettura e in scrittura."
+2026-12-23T09:47:21.383Z,BBTRulesEngine.Connectors.SqlServer,6.5.0,BBT,"Il sistema SQL Server dei connettori di BBT Rules Engine: connessioni a un database SQL Server per il nodo connettore, in lettura e in scrittura."
+2026-12-23T09:52:03.627Z,i28511.Hattrick.ApiTrick,2.0.0,i28511,"Typed .NET 10 client for every Hattrick CHPP XML file (read providers and write actions), with requests signed by i28511.Hattrick.OAuth"
+2026-12-23T09:58:09.003Z,X-Ray.Visio,26.12.9847,Curiosity GmbH,"Reads Microsoft Visio drawings (.vsd, .vsdx, .vsdm, .vdx, and templates and stencils) and converts every page to SVG and PDF: shapes with their masters, styles and themes, text, pictures, layers, shape data, hyperlinks, comments and document properties. No native code. Part of the X-Ray family."
+2026-12-23T10:10:21.143Z,Intility.JsonApiToolkit.Core,0.1.0,Intility,"Wire models, resource attribute, and resource classification shared by JsonApiToolkit packages."
+2026-12-23T10:10:25.757Z,Intility.JsonApiToolkit.TypeGen,0.1.0,Intility,Generates TypeScript resource types from [JsonApiResource]-attributed C# models.
+2026-12-23T10:10:28.863Z,Intility.JsonApiToolkit.Client,0.1.0,Intility,"Client for JSON:API endpoints built with JsonApiToolkit. Query building and parsing, typed resource mapping with include hydration, and error parsing."
+2026-12-23T10:11:30.663Z,Ringpine.Serilog,0.1.0,Milvasoft,Serilog sink for Ringpine.
+2026-12-23T10:11:31.363Z,Ringpine.Extensions.Logging,0.1.0,Milvasoft,Microsoft.Extensions.Logging provider for Ringpine.
+2026-12-23T10:11:32.053Z,Ringpine.Client,0.1.0,Milvasoft,Background sender used by the Ringpine logging packages.
+2026-12-23T10:11:32.653Z,Ringpine.NLog,0.1.0,Milvasoft,NLog target for Ringpine.
+2026-12-23T10:12:28.847Z,CodeCrush.RemoteSerial.net,0.1.0,CodeCrush,"Virtual serial ports at the OS level for .NET: managed bindings over the Rust cdylib, bundling native libraries for linux-x64, linux-arm64 and win-x64."
