@@ -1,0 +1,9 @@
+created_at,package,version,authors,description
+2026-12-24T12:32:35.167Z,Msobb.Quillheron,1.2.0.7,MSOBB,MSOBB test package of a security researcher. It has no useful function. Please do not use it.
+2026-12-24T12:36:43.803Z,Danom.Async,3.0.0-beta1,Pim Brouwers,Async combinators and helpers for Danom.
+2026-12-24T12:39:20.413Z,PascalABCNet.TreeSitter,0.0.1,PascalABC.NET team,Tree-sitter parser for PascalABC.NET plus .NET bindings (fork of TreeSitter.DotNet by Marius Greuel)
+2026-12-24T12:43:35.053Z,Novolis.Markup.Markdown.Site,2027.0.1.94,Novolis,Markdown site factory that emits GitHub-relative navigation and comparable HTML.
+2026-12-24T12:50:45.983Z,Pixelpanda.BusinessCentral,2.0.0,Daniel Rückenbach,"Lightweight, strongly-typed client for the Dynamics 365 Business Central OData API."
+2026-12-24T12:50:46.773Z,Pixelpanda.BusinessCentral.Testing,2.0.0,Daniel Rückenbach,"Test doubles for Pixelpanda.BusinessCentral: script responses, run your code against a real client, and assert the exact OData URLs it produced."
+2026-12-24T12:51:16.06Z,ManticoreSearch.Net,1.0.0,gimmick,"Minimal, strongly-typed .NET client for Manticore Search HTTP JSON API."
+2026-12-24T13:03:46.133Z,MuCraft,0.1.0,Nodirbek Abdulaxadov,"Reads, draws, converts, changes and signs PDF, Office and many other documents. One library without dependencies."
