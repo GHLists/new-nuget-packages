@@ -12,23 +12,27 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 09:21 UTC
+## Latest list — 2026-12-24 10:22 UTC
 
-New packages created between 2026-12-24 08:22 UTC and 2026-12-24 09:21 UTC.
+New packages created between 2026-12-24 09:21 UTC and 2026-12-24 10:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-24T09-21-11-063209Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-24T10-22-19-275537Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-24 08:22:45 | [GoNet.Modules.Yaml](https://www.nuget.org/packages/GoNet.Modules.Yaml) | 1.6.0 | Roman Lytvyn | YAML reading and writing with the type resolution, key order and formatting of… |
-| 2026-12-24 08:22:58 | [Moberg.Warp.Mediator](https://www.nuget.org/packages/Moberg.Warp.Mediator) | 11.0.0 | Moberg | In-memory mediator for .NET: requests, streams and pipeline behaviours, with so… |
-| 2026-12-24 08:25:17 | [Ejafi.Analyzers](https://www.nuget.org/packages/Ejafi.Analyzers) | 1.0.0 | Ejafi Software | Enforces Ejafi Software's C# standards at build time with six custom rules and… |
-| 2026-12-24 08:40:40 | [ProseReadability](https://www.nuget.org/packages/ProseReadability) | 1.0.0 | Jonathan Naylor | Counts words, sentences and syllables in English text and calculates Flesch Rea… |
-| 2026-12-24 08:51:39 | [OurOwn.DocKit.Fonts.Cjk](https://www.nuget.org/packages/OurOwn.DocKit.Fonts.Cjk) | 0.6.11 | CTNS | Chinese (simplified) fonts for OurOwn DocKit PDFs: Noto Sans SC Regular and Bol… |
-| 2026-12-24 08:56:36 | [TestResults.Utilities](https://www.nuget.org/packages/TestResults.Utilities) | 1.3.2.1 | progile AG | Additional elements and methods for variable manipulation for TestResults.io |
-| 2026-12-24 08:57:00 | [TestResults.DragAndDropHelper](https://www.nuget.org/packages/TestResults.DragAndDropHelper) | 1.3.2 | progile AG | DragAndDrop helper methods for TestResults |
-| 2026-12-24 09:00:23 | [Izayoi.Izsd](https://www.nuget.org/packages/Izayoi.Izsd) | 1.0.0 | Izayoi | A schema-first data format that represents records as ordered value arrays to r… |
-| 2026-12-24 09:00:55 | [EstSign.Cli](https://www.nuget.org/packages/EstSign.Cli) | 0.1.1 | su-senka | The estsign command-line sample for EstSign.NET: create Estonian ASiC-E contain… |
+| 2026-12-24 09:23:52 | [AlibabaCloud.SDK.Qwen2BScan20261109](https://www.nuget.org/packages/AlibabaCloud.SDK.Qwen2BScan20261109) | 1.0.0 | Alibaba Cloud | Alibaba Cloud Qwen2BScan (20261109) SDK Library for .NET |
+| 2026-12-24 09:29:28 | [Vintasoft.Barcode.Avalonia](https://www.nuget.org/packages/Vintasoft.Barcode.Avalonia) | 16.2.0.1 | VintaSoft LLC | A bridge between Vintasoft.Barcode.dll assembly and Avalonia library. |
+| 2026-12-24 09:34:43 | [StoreBilling.Paddle](https://www.nuget.org/packages/StoreBilling.Paddle) | 1.2.0 | StoreBilling contributors | Paddle Billing support: webhook signature verification (more in later releases). |
+| 2026-12-24 09:38:15 | [Muonroi.Pdf.Governance](https://www.nuget.org/packages/Muonroi.Pdf.Governance) | 3.1.0 | Le Anh Phi | Zero-dependency pure-managed CSS policy enforcement and HTML/CSS parsing engine… |
+| 2026-12-24 09:46:16 | [Knowit.CdnSupport.Optimizely](https://www.nuget.org/packages/Knowit.CdnSupport.Optimizely) | 2.0.0-beta01 | Knowit | Rewrites media URLs in EPiServer CMS. URLs are made unique and cacheable for 1… |
+| 2026-12-24 09:49:00 | [Gyscence.Tools.Plugins](https://www.nuget.org/packages/Gyscence.Tools.Plugins) | 1.0.0 | Gyscence | The plugins of Gyscence apps: finds the classes that implement a contract in Pl… |
+| 2026-12-24 09:50:28 | [dotnet-piping-server.win-x64](https://www.nuget.org/packages/dotnet-piping-server.win-x64) | 1.0.0 | juner | Self-host command for PipingServer.NET: streaming data transfer over HTTP/HTTPS… |
+| 2026-12-24 09:50:29 | [dotnet-piping-server.linux-x64](https://www.nuget.org/packages/dotnet-piping-server.linux-x64) | 1.0.0 | juner | Self-host command for PipingServer.NET: streaming data transfer over HTTP/HTTPS… |
+| 2026-12-24 09:50:30 | [dotnet-piping-server.osx-x64](https://www.nuget.org/packages/dotnet-piping-server.osx-x64) | 1.0.0 | juner | Self-host command for PipingServer.NET: streaming data transfer over HTTP/HTTPS… |
+| 2026-12-24 09:50:31 | [dotnet-piping-server.osx-arm64](https://www.nuget.org/packages/dotnet-piping-server.osx-arm64) | 1.0.0 | juner | Self-host command for PipingServer.NET: streaming data transfer over HTTP/HTTPS… |
+| 2026-12-24 09:50:31 | [dotnet-piping-server.any](https://www.nuget.org/packages/dotnet-piping-server.any) | 1.0.0 | juner | Self-host command for PipingServer.NET: streaming data transfer over HTTP/HTTPS… |
+| 2026-12-24 09:50:32 | [dotnet-piping-server](https://www.nuget.org/packages/dotnet-piping-server) | 1.0.0 | juner | Self-host command for PipingServer.NET: streaming data transfer over HTTP/HTTPS… |
+| 2026-12-24 09:50:32 | [PipingServer.AspNetCore](https://www.nuget.org/packages/PipingServer.AspNetCore) | 1.0.0 | juner | Streaming data transfer over HTTP/HTTPS for ASP.NET Core: a .NET implementation… |
 
 ## Data source
 

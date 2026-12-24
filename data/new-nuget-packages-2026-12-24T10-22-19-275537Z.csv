@@ -1,0 +1,14 @@
+created_at,package,version,authors,description
+2026-12-24T09:23:52.777Z,AlibabaCloud.SDK.Qwen2BScan20261109,1.0.0,Alibaba Cloud,Alibaba Cloud Qwen2BScan (20261109) SDK Library for .NET
+2026-12-24T09:29:28.94Z,Vintasoft.Barcode.Avalonia,16.2.0.1,VintaSoft LLC,A bridge between Vintasoft.Barcode.dll assembly and Avalonia library.
+2026-12-24T09:34:43.86Z,StoreBilling.Paddle,1.2.0,StoreBilling contributors,Paddle Billing support: webhook signature verification (more in later releases).
+2026-12-24T09:38:15.197Z,Muonroi.Pdf.Governance,3.1.0,Le Anh Phi,Zero-dependency pure-managed CSS policy enforcement and HTML/CSS parsing engine for Muonroi PDF rendering.
+2026-12-24T09:46:16.703Z,Knowit.CdnSupport.Optimizely,2.0.0-beta01,Knowit,Rewrites media URLs in EPiServer CMS. URLs are made unique and cacheable for 1 year.
+2026-12-24T09:49:00.423Z,Gyscence.Tools.Plugins,1.0.0,Gyscence,"The plugins of Gyscence apps: finds the classes that implement a contract in Plugins\{Name}\{Name}.dll next to the app, and copies a plugin to the apps that need it when it is built, without references between them."
+2026-12-24T09:50:28.66Z,dotnet-piping-server.win-x64,1.0.0,juner,"Self-host command for PipingServer.NET: streaming data transfer over HTTP/HTTPS, a .NET implementation of piping-server."
+2026-12-24T09:50:29.64Z,dotnet-piping-server.linux-x64,1.0.0,juner,"Self-host command for PipingServer.NET: streaming data transfer over HTTP/HTTPS, a .NET implementation of piping-server."
+2026-12-24T09:50:30.31Z,dotnet-piping-server.osx-x64,1.0.0,juner,"Self-host command for PipingServer.NET: streaming data transfer over HTTP/HTTPS, a .NET implementation of piping-server."
+2026-12-24T09:50:31.26Z,dotnet-piping-server.osx-arm64,1.0.0,juner,"Self-host command for PipingServer.NET: streaming data transfer over HTTP/HTTPS, a .NET implementation of piping-server."
+2026-12-24T09:50:31.72Z,dotnet-piping-server.any,1.0.0,juner,"Self-host command for PipingServer.NET: streaming data transfer over HTTP/HTTPS, a .NET implementation of piping-server."
+2026-12-24T09:50:32.237Z,dotnet-piping-server,1.0.0,juner,"Self-host command for PipingServer.NET: streaming data transfer over HTTP/HTTPS, a .NET implementation of piping-server."
+2026-12-24T09:50:32.723Z,PipingServer.AspNetCore,1.0.0,juner,Streaming data transfer over HTTP/HTTPS for ASP.NET Core: a .NET implementation of piping-server. AddPipingServer/MapPipingServer endpoints stream a sender body to receivers on the same path without storing it.
