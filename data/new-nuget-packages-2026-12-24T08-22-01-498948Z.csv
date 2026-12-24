@@ -1,0 +1,68 @@
+created_at,package,version,authors,description
+2026-12-24T07:23:51.747Z,Sharp.OpenGauss.EntityFrameworkCore,10.0.0,OpenGauss.EntityFrameworkCore,"Entity Framework Core provider for openGauss across its PG, A, B, C and D compatibility modes."
+2026-12-24T07:28:32.48Z,FuseOpen.Native.Fonts,2.0.0,Fuse Open,Cross-platform font loading and glyph rendering for Uno.
+2026-12-24T07:29:03.76Z,FuseOpen.Native.Fonts.Stb.linux-arm64,2.0.0,Fuse Open,stb fallback for FuseOpen.Native.Fonts on linux-arm64.
+2026-12-24T07:31:21.27Z,FuseOpen.Native.Fonts.Stb.linux-x64,2.0.0,Fuse Open,stb fallback for FuseOpen.Native.Fonts on linux-x64.
+2026-12-24T07:31:43.117Z,FuseOpen.Native.Fonts.Stb.osx-arm64,2.0.0,Fuse Open,stb fallback for FuseOpen.Native.Fonts on osx-arm64.
+2026-12-24T07:31:46.76Z,Sharp.Kingbase.EntityFrameworkCore,10.0.0,Kingbase.EntityFrameworkCore contributors,"Entity Framework Core provider for KingbaseES V9 across PostgreSQL, Oracle, MySQL and SQL Server compatibility modes using KingbaseConnector."
+2026-12-24T07:31:56.383Z,FuseOpen.Native.Fonts.Stb.osx-x64,2.0.0,Fuse Open,stb fallback for FuseOpen.Native.Fonts on osx-x64.
+2026-12-24T07:32:08.03Z,FuseOpen.Native.Fonts.Stb.win-arm64,2.0.0,Fuse Open,stb fallback for FuseOpen.Native.Fonts on win-arm64.
+2026-12-24T07:32:20.37Z,FuseOpen.Native.Fonts.Stb.win-x64,2.0.0,Fuse Open,stb fallback for FuseOpen.Native.Fonts on win-x64.
+2026-12-24T07:32:40.693Z,FuseOpen.Native.Images,2.0.0,Fuse Open,Cross-platform image decoding and PNG writing for Uno.
+2026-12-24T07:32:52.73Z,FuseOpen.Native.Images.Stb.linux-arm64,2.0.0,Fuse Open,stb fallback for FuseOpen.Native.Images on linux-arm64.
+2026-12-24T07:33:03.18Z,FuseOpen.Native.Images.Stb.linux-x64,2.0.0,Fuse Open,stb fallback for FuseOpen.Native.Images on linux-x64.
+2026-12-24T07:33:20.053Z,FuseOpen.Native.Images.Stb.osx-arm64,2.0.0,Fuse Open,stb fallback for FuseOpen.Native.Images on osx-arm64.
+2026-12-24T07:33:31.407Z,FuseOpen.Native.Images.Stb.osx-x64,2.0.0,Fuse Open,stb fallback for FuseOpen.Native.Images on osx-x64.
+2026-12-24T07:33:42.72Z,FuseOpen.Native.Images.Stb.win-arm64,2.0.0,Fuse Open,stb fallback for FuseOpen.Native.Images on win-arm64.
+2026-12-24T07:33:54.233Z,FuseOpen.Native.Images.Stb.win-x64,2.0.0,Fuse Open,stb fallback for FuseOpen.Native.Images on win-x64.
+2026-12-24T07:35:43.423Z,GdNet.Repositories,1.26.0,GdNet.Repositories,Package Description
+2026-12-24T07:40:22.407Z,ZH.Logger.Avalonia,1.0.11,Logger.Avalonia,Avalonia log viewer control for ZH.Logger.
+2026-12-24T07:40:34.69Z,ZH.Logger.UI.ViewModels,1.0.11,Logger.UI.ViewModels,UI-independent view models shared by ZH.Logger UI controls.
+2026-12-24T07:51:31.463Z,mpr,1.0.0-beta,dbones-labs,"Convention-based object mapping with compiled delegates, streaming and query projections."
+2026-12-24T08:06:41.12Z,PaymentProviders.Api.Worldline,1.0.0,Roman Lytvyn,.NET client for the Worldline Direct API (also serves Ingenico Connect merchants)
+2026-12-24T08:11:53.927Z,MsgHatch.Templates.Liquid,1.0.0,Tamás Bilik,"The Liquid template engine of MsgHatch, on Fluid."
+2026-12-24T08:11:54.3Z,MsgHatch.Subscriptions,1.0.0,Tamás Bilik,"The subscription router of MsgHatch: the subscriptions of users, companies, and tenants, their resolution, the management API, the cache wrapper, and the routing verifier."
+2026-12-24T08:11:54.687Z,MsgHatch.Subscriptions.Data.EFCore.PostgreSql,1.0.0,Tamás Bilik,"The PostgreSQL package of the EF Core subscription store of MsgHatch.Subscriptions: the collation C, the schema migrations, and a setup with one call."
+2026-12-24T08:11:55.04Z,MsgHatch.Channels.Email.Resend,1.0.0,Tamás Bilik,The Resend client of the MsgHatch email channel.
+2026-12-24T08:11:55.42Z,MsgHatch.Subscriptions.Data.Sqlite,1.0.0,Tamás Bilik,The SQLite subscription store of MsgHatch.Subscriptions.
+2026-12-24T08:11:55.787Z,MsgHatch.Channels.Broker,1.0.0,Tamás Bilik,"The message broker channel of MsgHatch: the broker composer and transport, and the IBrokerClient contract."
+2026-12-24T08:11:56.13Z,MsgHatch.Data.EFCore.SqlServer,1.0.0,Tamás Bilik,"The SQL Server package of the EF Core stores of MsgHatch: the claim with READPAST, the binary collation, the schema migrations, and a setup with one call."
+2026-12-24T08:11:56.48Z,MsgHatch.Api.Client,1.0.0,Tamás Bilik,"The HTTP client of the MsgHatch registry and delivery APIs: IRegistryQueries, IRegistryCommands, IDeliveryQueries, and IDeliveryCommands over HTTP, and ITrafficQueries over the SignalR traffic hub."
+2026-12-24T08:11:56.843Z,MsgHatch.Subscriptions.AdminUI.Blazor,1.0.0,Tamás Bilik,The Blazor admin pages of the MsgHatch subscriptions and of the routing verification.
+2026-12-24T08:11:57.223Z,MsgHatch.Channels.Broker.Wolverine,1.0.0,Tamás Bilik,The Wolverine client of the MsgHatch broker channel.
+2026-12-24T08:11:57.607Z,MsgHatch.Subscriptions.Api.Contracts,1.0.0,Tamás Bilik,The HTTP bodies and JSON contexts of the MsgHatch subscription management API.
+2026-12-24T08:11:57.97Z,MsgHatch.Caching.Hybrid,1.0.0,Tamás Bilik,The HybridCache backend of the MsgHatch tenant cache.
+2026-12-24T08:11:58.377Z,MsgHatch.Subscriptions.Data.FileSystem,1.0.0,Tamás Bilik,The JSON file subscription store of MsgHatch.Subscriptions.
+2026-12-24T08:11:58.76Z,MsgHatch.Channels.Email.AmazonSes,1.0.0,Tamás Bilik,The Amazon SES client of the MsgHatch email channel.
+2026-12-24T08:11:59.143Z,MsgHatch.Subscriptions.Data.MongoDb,1.0.0,Tamás Bilik,The MongoDB subscription store of MsgHatch.Subscriptions.
+2026-12-24T08:11:59.5Z,MsgHatch.Subscriptions.Data.EFCore,1.0.0,Tamás Bilik,"The EF Core subscription store of MsgHatch.Subscriptions, on each relational EF Core provider."
+2026-12-24T08:11:59.843Z,MsgHatch.Subscriptions.Caching.Hybrid,1.0.0,Tamás Bilik,The HybridCache backend of the MsgHatch subscription cache.
+2026-12-24T08:12:00.203Z,MsgHatch.Data.FileSystem,1.0.0,Tamás Bilik,"The JSON file stores of MsgHatch: the inbox, the outbox, and the registry settings in a folder."
+2026-12-24T08:12:00.563Z,MsgHatch.Dispatch.NamedPipes,1.0.0,Tamás Bilik,"The MsgHatch dispatch signal between the processes of one machine, with named pipes."
+2026-12-24T08:12:00.95Z,MsgHatch.Templates,1.0.0,Tamás Bilik,"The MsgHatch template library, which knows no channel: the template engine contract, the file template store, the template selector, and the placeholder engine."
+2026-12-24T08:12:01.34Z,MsgHatch.Subscriptions.Data.EFCore.MySql,1.0.0,Tamás Bilik,"The MySQL package of the EF Core subscription store of MsgHatch.Subscriptions: the binary collation, the table prefix MsgHatch, the schema migrations, and a setup with one call."
+2026-12-24T08:12:01.697Z,MsgHatch.Dispatch.RabbitMq,1.0.0,Tamás Bilik,"The MsgHatch dispatch signal between hosts on different machines, through a fanout exchange of RabbitMQ."
+2026-12-24T08:12:02.093Z,MsgHatch.Data.EFCore.PostgreSql,1.0.0,Tamás Bilik,"The PostgreSQL package of the EF Core stores of MsgHatch: the claim with SKIP LOCKED, the collation C, the schema migrations, and a setup with one call."
+2026-12-24T08:12:02.483Z,MsgHatch.AspNetCore,1.0.0,Tamás Bilik,"The ASP.NET Core HTTP endpoints of the MsgHatch delivery management API and of the registry administration, and the SignalR hub of the live traffic."
+2026-12-24T08:12:02.93Z,MsgHatch.Data.EFCore,1.0.0,Tamás Bilik,"The EF Core stores of MsgHatch, on each relational EF Core provider."
+2026-12-24T08:12:03.32Z,MsgHatch.Inbound.MassTransit,1.0.0,Tamás Bilik,"The inbound MassTransit adapter of MsgHatch: it gives the events of a MassTransit bus to MsgHatch, with no consumer for each message type."
+2026-12-24T08:12:03.693Z,MsgHatch.Templates.Api.Client,1.0.0,Tamás Bilik,The HTTP client of the MsgHatch template management API: ITemplateQueries and ITemplateCommands over HTTP.
+2026-12-24T08:12:04.1Z,MsgHatch.Subscriptions.Data.EFCore.SqlServer,1.0.0,Tamás Bilik,"The SQL Server package of the EF Core subscription store of MsgHatch.Subscriptions: the binary collation, the schema migrations, and a setup with one call."
+2026-12-24T08:12:04.627Z,MsgHatch,1.0.0,Tamás Bilik,"The core of MsgHatch: message routing, the inbox and the outbox, the dispatch loops, the channel and message type registries, delivery management, telemetry, and the DI builder."
+2026-12-24T08:12:04.993Z,MsgHatch.Templates.AdminUI.Blazor,1.0.0,Tamás Bilik,"The Blazor admin pages of the MsgHatch templates, with the template preview and the editor extension point."
+2026-12-24T08:12:05.35Z,MsgHatch.Channels.SignalR,1.0.0,Tamás Bilik,"The SignalR channel of MsgHatch, which sends messages through a SignalR hub."
+2026-12-24T08:12:05.72Z,MsgHatch.Templates.Liquid.AdminUI.Blazor,1.0.0,Tamás Bilik,The Liquid template editor of the MsgHatch template admin pages.
+2026-12-24T08:12:06.087Z,MsgHatch.Templates.Api.Contracts,1.0.0,Tamás Bilik,The HTTP bodies and JSON contexts of the MsgHatch template management API.
+2026-12-24T08:12:06.437Z,MsgHatch.Data.MongoDb,1.0.0,Tamás Bilik,"The MongoDB stores of MsgHatch, and the change stream dispatch signal between the hosts of one database."
+2026-12-24T08:12:06.787Z,MsgHatch.Channels.Email,1.0.0,Tamás Bilik,"The email channel of MsgHatch: the email composer on the template library, and the IEmailClient contract."
+2026-12-24T08:12:07.167Z,MsgHatch.Subscriptions.AspNetCore,1.0.0,Tamás Bilik,The ASP.NET Core HTTP endpoints of the MsgHatch subscription management API.
+2026-12-24T08:12:07.58Z,MsgHatch.Api.Contracts,1.0.0,Tamás Bilik,"The HTTP bodies and JSON contexts of the MsgHatch registry and delivery APIs, the JSON of the traffic hub, and the error metadata of all MsgHatch HTTP APIs."
+2026-12-24T08:12:07.953Z,MsgHatch.Channels.Email.Smtp,1.0.0,Tamás Bilik,"The SMTP client of the MsgHatch email channel, on MailKit."
+2026-12-24T08:12:08.3Z,MsgHatch.Data.EFCore.MySql,1.0.0,Tamás Bilik,"The MySQL package of the EF Core stores of MsgHatch: the binary collation, the table prefix MsgHatch, the schema migrations, and a setup with one call."
+2026-12-24T08:12:08.647Z,MsgHatch.Caching.FusionCache,1.0.0,Tamás Bilik,The FusionCache backend of the MsgHatch tenant cache.
+2026-12-24T08:12:08.99Z,MsgHatch.Subscriptions.Caching.FusionCache,1.0.0,Tamás Bilik,The FusionCache backend of the MsgHatch subscription cache.
+2026-12-24T08:12:09.4Z,MsgHatch.Channels.Broker.AmazonSns,1.0.0,Tamás Bilik,"The Amazon SNS client of the MsgHatch broker channel, on the AWS SDK."
+2026-12-24T08:12:09.753Z,MsgHatch.Templates.AspNetCore,1.0.0,Tamás Bilik,"The ASP.NET Core HTTP endpoints of the MsgHatch template management API, with the template preview."
+2026-12-24T08:12:10.143Z,MsgHatch.Subscriptions.Api.Client,1.0.0,Tamás Bilik,"The HTTP client of the MsgHatch subscription management API: ISubscriptionQueries, ISubscriptionCommands, and IRoutingVerifier over HTTP."
+2026-12-24T08:12:10.55Z,MsgHatch.Data.Sqlite,1.0.0,Tamás Bilik,"The SQLite stores of MsgHatch: the inbox, the outbox, and the registry settings in one database file."
+2026-12-24T08:12:10.923Z,MsgHatch.AdminUI.Blazor,1.0.0,Tamás Bilik,"The Blazor admin pages of MsgHatch: the shared page layout, and the pages of the channels, the message types, the delivery, and the live traffic."
