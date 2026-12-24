@@ -12,30 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 19:20 UTC
+## Latest list — 2026-12-24 20:22 UTC
 
-New packages created between 2026-12-24 18:19 UTC and 2026-12-24 19:20 UTC.
+New packages created between 2026-12-24 19:20 UTC and 2026-12-24 20:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-24T19-20-43-956557Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-24T20-22-36-112119Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-24 18:30:08 | [Farlook.Sdk](https://www.nuget.org/packages/Farlook.Sdk) | 0.2.0 | Farlook | .NET client for Farlook web search, extraction, crawling and monitoring. |
-| 2026-12-24 18:33:24 | [RequestProcessing.Core.Messaging](https://www.nuget.org/packages/RequestProcessing.Core.Messaging) | 1.0.0 | RequestProcessing SDK | Provider-independent contracts for durable messages and transactional outboxes. |
-| 2026-12-24 18:33:26 | [RequestProcessing.Core.RemoteCapability](https://www.nuget.org/packages/RequestProcessing.Core.RemoteCapability) | 1.0.0 | RequestProcessing SDK | Declare and call versioned remote services across miniapps. |
-| 2026-12-24 18:33:28 | [RequestProcessing.Core.Workflow](https://www.nuget.org/packages/RequestProcessing.Core.Workflow) | 1.0.0 | RequestProcessing SDK | Compile JSON and YAML workflow definitions and execute versioned workflows. |
-| 2026-12-24 18:33:29 | [RequestProcessing.Core.Workflow.Triggers](https://www.nuget.org/packages/RequestProcessing.Core.Workflow.Triggers) | 1.0.0 | RequestProcessing SDK | Connect durable application messages to workflow triggers. |
-| 2026-12-24 18:33:31 | [RequestProcessing.Core.Messaging.Wolverine](https://www.nuget.org/packages/RequestProcessing.Core.Messaging.Wolverine) | 1.0.0 | RequestProcessing SDK | Deliver durable messages with Wolverine using SQL Server and RabbitMQ. |
-| 2026-12-24 18:33:33 | [RequestProcessing.Core.Workflow.SqlServer](https://www.nuget.org/packages/RequestProcessing.Core.Workflow.SqlServer) | 1.0.0 | RequestProcessing SDK | Persist workflow definitions and runtime state in SQL Server. |
-| 2026-12-24 18:33:35 | [RequestProcessing.Core.Workflow.WorkflowCoreAdapter](https://www.nuget.org/packages/RequestProcessing.Core.Workflow.WorkflowCoreAdapter) | 1.0.0 | RequestProcessing SDK | Run workflow plans with Workflow Core and its SQL Server provider. |
-| 2026-12-24 18:33:36 | [RequestProcessing.Core.Workflow.SqlServer.Wolverine](https://www.nuget.org/packages/RequestProcessing.Core.Workflow.SqlServer.Wolverine) | 1.0.0 | RequestProcessing SDK | Coordinate SQL Server workflow commands with a Wolverine outbox. |
-| 2026-12-24 18:33:38 | [RequestProcessing.Core.RemoteCapability.Workflow](https://www.nuget.org/packages/RequestProcessing.Core.RemoteCapability.Workflow) | 1.0.0 | RequestProcessing SDK | Connect versioned remote services to workflow operations and triggers. |
-| 2026-12-24 18:35:56 | [TooPayZ.ComCore](https://www.nuget.org/packages/TooPayZ.ComCore) | 1.0.4 | TooPayZ | A reusable .NET library for serial port communication, connection management, a… |
-| 2026-12-24 18:36:30 | [TooPayZ.ComWinForm](https://www.nuget.org/packages/TooPayZ.ComWinForm) | 1.0.7 | TooPayZ | Windows Forms interface for ComCore serial communication library. |
-| 2026-12-24 18:59:01 | [LiveSet.Postgrest](https://www.nuget.org/packages/LiveSet.Postgrest) | 0.1.6 | Slava Knyazev | PostgREST connector for LiveSet: tables read and saved through a PostgREST API,… |
-| 2026-12-24 18:59:02 | [LiveSet.Supabase](https://www.nuget.org/packages/LiveSet.Supabase) | 0.1.6 | Slava Knyazev | Supabase connector for LiveSet: snapshots and writes through PostgREST, live ch… |
-| 2026-12-24 19:01:00 | [DevEcho.Testing](https://www.nuget.org/packages/DevEcho.Testing) | 0.3.0 | ODickins | Test client for DevEcho, a mock HTTP server with an SMTP inbox. Lets automated… |
-| 2026-12-24 19:03:43 | [BasePoint.Core.Testing](https://www.nuget.org/packages/BasePoint.Core.Testing) | 0.0.34 | Elias Silva | Test helpers, with Moq, for applications built on BasePoint.Core |
+| 2026-12-24 19:20:59 | [GSoulavy.RuleEngine.Json](https://www.nuget.org/packages/GSoulavy.RuleEngine.Json) | 3.5.0 | Gab Soulavy | Configure, serialize and safely reload JSON rule sets for GSoulavy.RuleEngine. |
+| 2026-12-24 19:43:42 | [Apos.Tablet](https://www.nuget.org/packages/Apos.Tablet) | 0.1.0 | Jean-David Moisan | Pen tablet input for .NET: pressure, tilt, and eraser on Windows, Linux, macOS,… |
+| 2026-12-24 20:04:44 | [BooBoot.Client](https://www.nuget.org/packages/BooBoot.Client) | 0.9.14 | sonatique | Client for BooBoot: power, SD card and serial console of a device under test, o… |
+| 2026-12-24 20:05:23 | [GSoulavy.RuleEngine.DependencyInjection](https://www.nuget.org/packages/GSoulavy.RuleEngine.DependencyInjection) | 3.5.0 | Gab Soulavy | Register GSoulavy.RuleEngine kernels and typed rule sets with Microsoft.Extensi… |
+| 2026-12-24 20:05:24 | [GSoulavy.RuleEngine.AspNetCore](https://www.nuget.org/packages/GSoulavy.RuleEngine.AspNetCore) | 3.5.0 | Gab Soulavy | Validate ASP.NET Core Minimal API requests with GSoulavy.RuleEngine. |
+| 2026-12-24 20:07:53 | [GoNet.Modules.Helm.Registry](https://www.nuget.org/packages/GoNet.Modules.Helm.Registry) | 3.19.0 | Roman Lytvyn | Helm chart downloads for .NET: HTTP getters, OCI registry access and dependency… |
 
 ## Data source
 

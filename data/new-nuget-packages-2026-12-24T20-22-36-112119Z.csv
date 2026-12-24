@@ -1,0 +1,7 @@
+created_at,package,version,authors,description
+2026-12-24T19:20:59.21Z,GSoulavy.RuleEngine.Json,3.5.0,Gab Soulavy,"Configure, serialize and safely reload JSON rule sets for GSoulavy.RuleEngine."
+2026-12-24T19:43:42.41Z,Apos.Tablet,0.1.0,Jean-David Moisan,"Pen tablet input for .NET: pressure, tilt, and eraser on Windows, Linux, macOS, and the browser."
+2026-12-24T20:04:44.22Z,BooBoot.Client,0.9.14,sonatique,"Client for BooBoot: power, SD card and serial console of a device under test, over the network."
+2026-12-24T20:05:23.25Z,GSoulavy.RuleEngine.DependencyInjection,3.5.0,Gab Soulavy,Register GSoulavy.RuleEngine kernels and typed rule sets with Microsoft.Extensions.DependencyInjection.
+2026-12-24T20:05:24.907Z,GSoulavy.RuleEngine.AspNetCore,3.5.0,Gab Soulavy,Validate ASP.NET Core Minimal API requests with GSoulavy.RuleEngine.
+2026-12-24T20:07:53.553Z,GoNet.Modules.Helm.Registry,3.19.0,Roman Lytvyn,"Helm chart downloads for .NET: HTTP getters, OCI registry access and dependency updates, a C# rewrite of the networking parts of helm.sh/helm/v3 that do not need a cluster."
