@@ -1,0 +1,35 @@
+created_at,package,version,authors,description
+2026-12-24T06:39:44.733Z,VirtoCommerce.SecurityPilot.Data.SqlServer,3.1001.0,VirtoCommerce.SecurityPilot.Data.SqlServer,Package Description
+2026-12-24T06:39:45.217Z,VirtoCommerce.SecurityPilot.Core,3.1001.0,VirtoCommerce.SecurityPilot.Core,Package Description
+2026-12-24T06:39:45.74Z,VirtoCommerce.SecurityPilot.Data.MySql,3.1001.0,VirtoCommerce.SecurityPilot.Data.MySql,Package Description
+2026-12-24T06:39:46.27Z,VirtoCommerce.SecurityPilot.Data.PostgreSql,3.1001.0,VirtoCommerce.SecurityPilot.Data.PostgreSql,Package Description
+2026-12-24T06:39:46.74Z,VirtoCommerce.SecurityPilot.Data,3.1001.0,VirtoCommerce.SecurityPilot.Data,Package Description
+2026-12-24T06:45:02.217Z,CodeBrix.VideoEncoding.Vpx.BsdLicenseForever,1.0.358.403,Jeremy Ellis,"VP8 and VP9 video encoding and decoding for CodeBrix.VideoProcessing. Vp8Encoder and Vp9Encoder turn planar 8-bit frames (I420, and I422 or I444 for VP9) into packets for WebM, MP4 or live streaming - constant quality, constrained quality, variable or constant bitrate, real-time settings, VP9 lossl…"
+2026-12-24T07:00:41.23Z,Erlang.Analysis,0.1.0,Erlang.Analysis,Intermodule Erlang type inference and versioned persistent lookup tables for Erlang abstract forms.
+2026-12-24T07:00:42.723Z,Erlang.Build.Tasks,0.1.0,Erlang.Build.Tasks,"MSBuild tasks for Erlang package layouts, variant selection and publication reports."
+2026-12-24T07:00:48.2Z,Erlang.Net.Hybrid,0.1.0,Erlang.Net,Build hybrid C# and Erlang projects with the Erlang.Net runtime and MSBuild integration.
+2026-12-24T07:00:51.31Z,Erlang.Net.Templates,0.1.0,Erlang.Net.Templates,"Console, library and EUnit test projects written in Erlang."
+2026-12-24T07:00:52.427Z,Erlang.Net.Terms,0.1.0,Erlang.Terms,Package Description
+2026-12-24T07:00:54.017Z,Erlang.Net.Serialization,0.1.0,Erlang.Serialization,Package Description
+2026-12-24T07:00:55.423Z,Erlang.Net.Beam.Format,0.1.0,Erlang.Beam.Format,Package Description
+2026-12-24T07:00:56.907Z,Erlang.Net.Runtime.Core,0.1.0,Erlang.Runtime,Package Description
+2026-12-24T07:01:02.22Z,Erlang.Otp.Stdlib.Managed,0.1.0,Erlang.Otp.Stdlib,Package Description
+2026-12-24T07:01:03.517Z,Erlang.Otp.Kernel.Managed,0.1.0,Erlang.Otp.Kernel,Package Description
+2026-12-24T07:01:04.747Z,Erlang.Net.Runtime,0.1.0,Erlang.Runtime.Bundle,Package Description
+2026-12-24T07:01:06.133Z,Erlang.Otp.Asn1.Beam,0.1.0,Erlang.Otp.Asn1.Beam,Pinned original OTP asn1 images and application resources for Erlang.Net.
+2026-12-24T07:01:07.383Z,Erlang.Otp.Behaviours,0.1.0,Erlang.Otp.Behaviours,Package Description
+2026-12-24T07:01:10.41Z,Erlang.Net.Compiler,0.1.0,Erlang.Compiler,Explicit in-process Erlang compilation API for CLR and BEAM with SDK Roslyn dependencies.
+2026-12-24T07:01:13.427Z,Erlang.Otp.Compiler.Beam,0.1.0,Erlang.Otp.Compiler.Beam,Pinned original OTP compiler images and application resources for Erlang.Net.
+2026-12-24T07:01:14.763Z,Erlang.Otp.Crypto.Beam,0.1.0,Erlang.Otp.Crypto.Beam,Pinned original OTP crypto images and application resources for Erlang.Net.
+2026-12-24T07:01:17.71Z,Erlang.Otp.Dialyzer.Beam,0.1.0,Erlang.Otp.Dialyzer.Beam,Pinned original OTP dialyzer images and application resources for Erlang.Net.
+2026-12-24T07:01:21.65Z,Erlang.Otp.Eldap.Beam,0.1.0,Erlang.Otp.Eldap.Beam,Pinned original OTP eldap images and application resources for Erlang.Net.
+2026-12-24T07:01:24.19Z,Erlang.Otp.Et.Beam,0.1.0,Erlang.Otp.Et.Beam,Pinned original OTP et images and application resources for Erlang.Net.
+2026-12-24T07:01:25.4Z,Erlang.Otp.Eunit.Beam,0.1.0,Erlang.Otp.Eunit.Beam,Pinned original OTP eunit images and application resources for Erlang.Net.
+2026-12-24T07:01:26.64Z,Erlang.Otp.Ftp.Beam,0.1.0,Erlang.Otp.Ftp.Beam,Pinned original OTP ftp images and application resources for Erlang.Net.
+2026-12-24T07:01:36.707Z,Erlang.Otp.OsMon.Beam,0.1.0,Erlang.Otp.OsMon.Beam,Pinned original OTP os_mon images and application resources for Erlang.Net.
+2026-12-24T07:01:38.11Z,Erlang.Otp.Parsetools.Beam,0.1.0,Erlang.Otp.Parsetools.Beam,Pinned original OTP parsetools images and application resources for Erlang.Net.
+2026-12-24T07:01:46.623Z,Erlang.Otp.Ssh.Beam,0.1.0,Erlang.Otp.Ssh.Beam,Pinned original OTP ssh images and application resources for Erlang.Net.
+2026-12-24T07:01:49.543Z,Erlang.Otp.Stdlib.Beam,0.1.0,Erlang.Otp.Stdlib.Beam,Pinned original OTP stdlib images for the Erlang.Net runtime.
+2026-12-24T07:01:50.82Z,Erlang.Otp.SyntaxTools.Beam,0.1.0,Erlang.Otp.SyntaxTools.Beam,Pinned original OTP syntax_tools images and application resources for Erlang.Net.
+2026-12-24T07:01:52.183Z,Erlang.Otp.Tftp.Beam,0.1.0,Erlang.Otp.Tftp.Beam,Pinned original OTP tftp images and application resources for Erlang.Net.
+2026-12-24T07:01:53.563Z,Erlang.Otp.Tools.Beam,0.1.0,Erlang.Otp.Tools.Beam,Pinned original OTP tools images and application resources for Erlang.Net.

@@ -12,22 +12,48 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 06:22 UTC
+## Latest list — 2026-12-24 07:20 UTC
 
-New packages created between 2026-12-24 05:22 UTC and 2026-12-24 06:22 UTC.
+New packages created between 2026-12-24 06:22 UTC and 2026-12-24 07:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-24T06-22-31-686553Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-24T07-20-17-058328Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-24 05:28:30 | [Symtech.Observability](https://www.nuget.org/packages/Symtech.Observability) | 1.0.0 | Symtech | Standard Application Insights observability, SmartTelemetryProcessor, and cost-… |
-| 2026-12-24 05:30:05 | [DigitalGulag.Contracts](https://www.nuget.org/packages/DigitalGulag.Contracts) | 0.1.0 | yaxz67 | Unified StreamJsonRpc contract (IService), DTOs, enums, and error codes for com… |
-| 2026-12-24 05:30:37 | [RedBird.Backends.Breakpoints](https://www.nuget.org/packages/RedBird.Backends.Breakpoints) | 2.0.0 | Viktor Legodzinski | Function detours for RedBird through a vectored exception handler (VEH) and sof… |
-| 2026-12-24 05:36:03 | [Fotile.MessageCenter.SDK](https://www.nuget.org/packages/Fotile.MessageCenter.SDK) | 3.0.1 | FOTILE | 通用消息中台客户端，支持企业微信、钉钉、飞书、微信公众号、邮件、短信、消息提交、查询、按请求编号回查和回调签名校验。 |
-| 2026-12-24 05:50:01 | [KotoText](https://www.nuget.org/packages/KotoText) | 0.1.0 | eZaKaMihS | Pure C# text layout and editing kernel for .NET 10, built for custom game engin… |
-| 2026-12-24 06:12:51 | [UMBFY.Umbraco.Hub](https://www.nuget.org/packages/UMBFY.Umbraco.Hub) | 1.0.0 | krishparmar,UMBFY | UMBFY Hub is the shared Umbraco backoffice home for UMBFY packages. It discover… |
-| 2026-12-24 06:12:59 | [HKW.Localization](https://www.nuget.org/packages/HKW.Localization) | 0.1.0 | HKW | A lightweight, zero-reflection, strongly-typed modular localization runtime and… |
-| 2026-12-24 06:13:01 | [HKW.Localization.Avalonia](https://www.nuget.org/packages/HKW.Localization.Avalonia) | 0.1.0 | HKW | Avalonia UI bindings, markup extensions, RTL FlowDirection and hot-reload integ… |
+| 2026-12-24 06:39:44 | [VirtoCommerce.SecurityPilot.Data.SqlServer](https://www.nuget.org/packages/VirtoCommerce.SecurityPilot.Data.SqlServer) | 3.1001.0 | VirtoCommerce.SecurityPilot.D… | Package Description |
+| 2026-12-24 06:39:45 | [VirtoCommerce.SecurityPilot.Core](https://www.nuget.org/packages/VirtoCommerce.SecurityPilot.Core) | 3.1001.0 | VirtoCommerce.SecurityPilot.C… | Package Description |
+| 2026-12-24 06:39:45 | [VirtoCommerce.SecurityPilot.Data.MySql](https://www.nuget.org/packages/VirtoCommerce.SecurityPilot.Data.MySql) | 3.1001.0 | VirtoCommerce.SecurityPilot.D… | Package Description |
+| 2026-12-24 06:39:46 | [VirtoCommerce.SecurityPilot.Data.PostgreSql](https://www.nuget.org/packages/VirtoCommerce.SecurityPilot.Data.PostgreSql) | 3.1001.0 | VirtoCommerce.SecurityPilot.D… | Package Description |
+| 2026-12-24 06:39:46 | [VirtoCommerce.SecurityPilot.Data](https://www.nuget.org/packages/VirtoCommerce.SecurityPilot.Data) | 3.1001.0 | VirtoCommerce.SecurityPilot.D… | Package Description |
+| 2026-12-24 06:45:02 | [CodeBrix.VideoEncoding.Vpx.BsdLicenseForever](https://www.nuget.org/packages/CodeBrix.VideoEncoding.Vpx.BsdLicenseForever) | 1.0.358.403 | Jeremy Ellis | VP8 and VP9 video encoding and decoding for CodeBrix.VideoProcessing. Vp8Encode… |
+| 2026-12-24 07:00:41 | [Erlang.Analysis](https://www.nuget.org/packages/Erlang.Analysis) | 0.1.0 | Erlang.Analysis | Intermodule Erlang type inference and versioned persistent lookup tables for Er… |
+| 2026-12-24 07:00:42 | [Erlang.Build.Tasks](https://www.nuget.org/packages/Erlang.Build.Tasks) | 0.1.0 | Erlang.Build.Tasks | MSBuild tasks for Erlang package layouts, variant selection and publication rep… |
+| 2026-12-24 07:00:48 | [Erlang.Net.Hybrid](https://www.nuget.org/packages/Erlang.Net.Hybrid) | 0.1.0 | Erlang.Net | Build hybrid C# and Erlang projects with the Erlang.Net runtime and MSBuild int… |
+| 2026-12-24 07:00:51 | [Erlang.Net.Templates](https://www.nuget.org/packages/Erlang.Net.Templates) | 0.1.0 | Erlang.Net.Templates | Console, library and EUnit test projects written in Erlang. |
+| 2026-12-24 07:00:52 | [Erlang.Net.Terms](https://www.nuget.org/packages/Erlang.Net.Terms) | 0.1.0 | Erlang.Terms | Package Description |
+| 2026-12-24 07:00:54 | [Erlang.Net.Serialization](https://www.nuget.org/packages/Erlang.Net.Serialization) | 0.1.0 | Erlang.Serialization | Package Description |
+| 2026-12-24 07:00:55 | [Erlang.Net.Beam.Format](https://www.nuget.org/packages/Erlang.Net.Beam.Format) | 0.1.0 | Erlang.Beam.Format | Package Description |
+| 2026-12-24 07:00:56 | [Erlang.Net.Runtime.Core](https://www.nuget.org/packages/Erlang.Net.Runtime.Core) | 0.1.0 | Erlang.Runtime | Package Description |
+| 2026-12-24 07:01:02 | [Erlang.Otp.Stdlib.Managed](https://www.nuget.org/packages/Erlang.Otp.Stdlib.Managed) | 0.1.0 | Erlang.Otp.Stdlib | Package Description |
+| 2026-12-24 07:01:03 | [Erlang.Otp.Kernel.Managed](https://www.nuget.org/packages/Erlang.Otp.Kernel.Managed) | 0.1.0 | Erlang.Otp.Kernel | Package Description |
+| 2026-12-24 07:01:04 | [Erlang.Net.Runtime](https://www.nuget.org/packages/Erlang.Net.Runtime) | 0.1.0 | Erlang.Runtime.Bundle | Package Description |
+| 2026-12-24 07:01:06 | [Erlang.Otp.Asn1.Beam](https://www.nuget.org/packages/Erlang.Otp.Asn1.Beam) | 0.1.0 | Erlang.Otp.Asn1.Beam | Pinned original OTP asn1 images and application resources for Erlang.Net. |
+| 2026-12-24 07:01:07 | [Erlang.Otp.Behaviours](https://www.nuget.org/packages/Erlang.Otp.Behaviours) | 0.1.0 | Erlang.Otp.Behaviours | Package Description |
+| 2026-12-24 07:01:10 | [Erlang.Net.Compiler](https://www.nuget.org/packages/Erlang.Net.Compiler) | 0.1.0 | Erlang.Compiler | Explicit in-process Erlang compilation API for CLR and BEAM with SDK Roslyn dep… |
+| 2026-12-24 07:01:13 | [Erlang.Otp.Compiler.Beam](https://www.nuget.org/packages/Erlang.Otp.Compiler.Beam) | 0.1.0 | Erlang.Otp.Compiler.Beam | Pinned original OTP compiler images and application resources for Erlang.Net. |
+| 2026-12-24 07:01:14 | [Erlang.Otp.Crypto.Beam](https://www.nuget.org/packages/Erlang.Otp.Crypto.Beam) | 0.1.0 | Erlang.Otp.Crypto.Beam | Pinned original OTP crypto images and application resources for Erlang.Net. |
+| 2026-12-24 07:01:17 | [Erlang.Otp.Dialyzer.Beam](https://www.nuget.org/packages/Erlang.Otp.Dialyzer.Beam) | 0.1.0 | Erlang.Otp.Dialyzer.Beam | Pinned original OTP dialyzer images and application resources for Erlang.Net. |
+| 2026-12-24 07:01:21 | [Erlang.Otp.Eldap.Beam](https://www.nuget.org/packages/Erlang.Otp.Eldap.Beam) | 0.1.0 | Erlang.Otp.Eldap.Beam | Pinned original OTP eldap images and application resources for Erlang.Net. |
+| 2026-12-24 07:01:24 | [Erlang.Otp.Et.Beam](https://www.nuget.org/packages/Erlang.Otp.Et.Beam) | 0.1.0 | Erlang.Otp.Et.Beam | Pinned original OTP et images and application resources for Erlang.Net. |
+| 2026-12-24 07:01:25 | [Erlang.Otp.Eunit.Beam](https://www.nuget.org/packages/Erlang.Otp.Eunit.Beam) | 0.1.0 | Erlang.Otp.Eunit.Beam | Pinned original OTP eunit images and application resources for Erlang.Net. |
+| 2026-12-24 07:01:26 | [Erlang.Otp.Ftp.Beam](https://www.nuget.org/packages/Erlang.Otp.Ftp.Beam) | 0.1.0 | Erlang.Otp.Ftp.Beam | Pinned original OTP ftp images and application resources for Erlang.Net. |
+| 2026-12-24 07:01:36 | [Erlang.Otp.OsMon.Beam](https://www.nuget.org/packages/Erlang.Otp.OsMon.Beam) | 0.1.0 | Erlang.Otp.OsMon.Beam | Pinned original OTP os_mon images and application resources for Erlang.Net. |
+| 2026-12-24 07:01:38 | [Erlang.Otp.Parsetools.Beam](https://www.nuget.org/packages/Erlang.Otp.Parsetools.Beam) | 0.1.0 | Erlang.Otp.Parsetools.Beam | Pinned original OTP parsetools images and application resources for Erlang.Net. |
+| 2026-12-24 07:01:46 | [Erlang.Otp.Ssh.Beam](https://www.nuget.org/packages/Erlang.Otp.Ssh.Beam) | 0.1.0 | Erlang.Otp.Ssh.Beam | Pinned original OTP ssh images and application resources for Erlang.Net. |
+| 2026-12-24 07:01:49 | [Erlang.Otp.Stdlib.Beam](https://www.nuget.org/packages/Erlang.Otp.Stdlib.Beam) | 0.1.0 | Erlang.Otp.Stdlib.Beam | Pinned original OTP stdlib images for the Erlang.Net runtime. |
+| 2026-12-24 07:01:50 | [Erlang.Otp.SyntaxTools.Beam](https://www.nuget.org/packages/Erlang.Otp.SyntaxTools.Beam) | 0.1.0 | Erlang.Otp.SyntaxTools.Beam | Pinned original OTP syntax_tools images and application resources for Erlang.Ne… |
+| 2026-12-24 07:01:52 | [Erlang.Otp.Tftp.Beam](https://www.nuget.org/packages/Erlang.Otp.Tftp.Beam) | 0.1.0 | Erlang.Otp.Tftp.Beam | Pinned original OTP tftp images and application resources for Erlang.Net. |
+| 2026-12-24 07:01:53 | [Erlang.Otp.Tools.Beam](https://www.nuget.org/packages/Erlang.Otp.Tools.Beam) | 0.1.0 | Erlang.Otp.Tools.Beam | Pinned original OTP tools images and application resources for Erlang.Net. |
 
 ## Data source
 
