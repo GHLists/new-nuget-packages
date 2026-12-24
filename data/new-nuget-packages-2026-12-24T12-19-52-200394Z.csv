@@ -1,0 +1,5 @@
+created_at,package,version,authors,description
+2026-12-24T11:52:03.63Z,Morion.SqlClient,1.0.0,".NET Foundation,Morion","Pure Managed SNI, zero-reflection, NativeAOT-compatible ADO.NET provider for SQL Server with built-in zero-reflection Source Generator Interceptor Micro-ORM."
+2026-12-24T11:54:34.907Z,TencentCloudSDKIntlEN.Cngw,3.0.1451,Tencent Cloud API Team,Tencent Cloud API 3.0 SDK for .NET
+2026-12-24T12:04:12.157Z,Messaia.Net.Data.PostgreSql,11.0.0-beta03,Fouad Messaia,PostgreSQL data access utilities
+2026-12-24T12:05:27.45Z,Cloudmob.ZitadelConfiguration,1.0.0,Cloudmob,Configuracao e utilitarios de integracao com o ZITADEL para .NET: opcoes de configuracao do Zitadel e conversao das roles do ZITADEL em claims de role do .NET.
