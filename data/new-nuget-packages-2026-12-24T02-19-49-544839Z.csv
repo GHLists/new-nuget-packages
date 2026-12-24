@@ -1,0 +1,4 @@
+created_at,package,version,authors,description
+2026-12-24T01:41:31.207Z,ThomasFreudenberg.PsuCtl,0.1.0,Thomas Freudenberg,"Control a Kiprim DC310S bench power supply over USB serial. Set the voltage and current limit, switch the output and read measurements."
+2026-12-24T02:09:11.77Z,AioMcp.Plugins.ProjectManagement,1.0.0,aio-plugins,"AIO MCP plugin for general-purpose project management and AI work tracking: projects, epics, tickets, subtasks, persistent ticket context, comments, status messages, resources, dependencies, activity history, search, atomic JSON filesystem storage and workflow skills."
+2026-12-24T02:12:11.94Z,AioMcp.Plugins.ProjectManagement.Sdk,1.0.0,aio-plugins,"Reusable, storage-agnostic project management SDK: domain models, contracts, validation, service abstractions and default service implementations for projects, epics, tickets, subtasks, persistent ticket context, comments, status messages, resources, activity history and search."
