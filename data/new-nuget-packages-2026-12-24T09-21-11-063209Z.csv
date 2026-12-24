@@ -1,0 +1,10 @@
+created_at,package,version,authors,description
+2026-12-24T08:22:45.497Z,GoNet.Modules.Yaml,1.6.0,Roman Lytvyn,"YAML reading and writing with the type resolution, key order and formatting of Go's sigs.k8s.io/yaml, a C# rewrite."
+2026-12-24T08:22:58.33Z,Moberg.Warp.Mediator,11.0.0,Moberg,"In-memory mediator for .NET: requests, streams and pipeline behaviours, with source-generated handler registration. No database."
+2026-12-24T08:25:17.553Z,Ejafi.Analyzers,1.0.0,Ejafi Software,Enforces Ejafi Software's C# standards at build time with six custom rules and a tuned set of existing analyzers.
+2026-12-24T08:40:40.07Z,ProseReadability,1.0.0,Jonathan Naylor,"Counts words, sentences and syllables in English text and calculates Flesch Reading Ease and Flesch-Kincaid Grade Level. Lists over-long sentences so you can fix them. No dependencies."
+2026-12-24T08:51:39.56Z,OurOwn.DocKit.Fonts.Cjk,0.6.11,CTNS,"Chinese (simplified) fonts for OurOwn DocKit PDFs: Noto Sans SC Regular and Bold, added after the OurOwn.DocKit.Fonts chain so Chinese text, ¥ and full-width punctuation find a glyph. Only the glyphs a document uses are embedded. Fonts are licensed under the SIL Open Font License 1.1 (see the licen…"
+2026-12-24T08:56:36.483Z,TestResults.Utilities,1.3.2.1,progile AG,Additional elements and methods for variable manipulation for TestResults.io
+2026-12-24T08:57:00.487Z,TestResults.DragAndDropHelper,1.3.2,progile AG,DragAndDrop helper methods for TestResults
+2026-12-24T09:00:23.673Z,Izayoi.Izsd,1.0.0,Izayoi,A schema-first data format that represents records as ordered value arrays to reduce repetition.
+2026-12-24T09:00:55.773Z,EstSign.Cli,0.1.1,su-senka,"The estsign command-line sample for EstSign.NET: create Estonian ASiC-E containers, sign them through SK's demo Smart-ID and Mobile-ID services, and validate them offline or with SiVa. Demo environments only."
