@@ -12,42 +12,51 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 15:21 UTC
+## Latest list — 2026-12-24 17:23 UTC
 
-New packages created between 2026-12-24 14:21 UTC and 2026-12-24 15:21 UTC.
+New packages created between 2026-12-24 16:19 UTC and 2026-12-24 17:23 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-24T15-21-17-677707Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-24T17-23-06-079182Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-24 14:29:39 | [Pantheon.Mail.Composite](https://www.nuget.org/packages/Pantheon.Mail.Composite) | 1.0.11 | itzmerobby | Composite email provider and module for Pantheon applications. |
-| 2026-12-24 14:29:51 | [Pantheon.Storage](https://www.nuget.org/packages/Pantheon.Storage) | 1.0.11 | itzmerobby | Provider-neutral blob storage contracts, composite failover, and storage module… |
-| 2026-12-24 14:29:53 | [Pantheon.Storage.Composite](https://www.nuget.org/packages/Pantheon.Storage.Composite) | 1.0.11 | itzmerobby | Composite blob storage provider and module for Pantheon applications. |
-| 2026-12-24 14:29:56 | [Pantheon.Storage.Local](https://www.nuget.org/packages/Pantheon.Storage.Local) | 1.0.11 | itzmerobby | Local filesystem blob storage provider module for Pantheon.Storage. |
-| 2026-12-24 14:29:58 | [OrcFiles](https://www.nuget.org/packages/OrcFiles) | 1.0.0 | Pascal Schuchhard | Reads and writes Apache ORC files. Every row is an object of your own class, re… |
-| 2026-12-24 14:29:58 | [Pantheon.Storage.S3](https://www.nuget.org/packages/Pantheon.Storage.S3) | 1.0.11 | itzmerobby | S3-compatible blob storage provider module for Pantheon.Storage. |
-| 2026-12-24 14:30:01 | [Pantheon.Storage.AzureBlob](https://www.nuget.org/packages/Pantheon.Storage.AzureBlob) | 1.0.11 | itzmerobby | Azure Blob Storage provider module for Pantheon.Storage. |
-| 2026-12-24 14:31:14 | [TNagy.AIGameEngine](https://www.nuget.org/packages/TNagy.AIGameEngine) | 0.0.0.47 | Tamas Nagy | Board game rules (chess, Go, checkers, reversi, gomoku, connect four, nine men'… |
-| 2026-12-24 14:36:33 | [AzuraCast.NET](https://www.nuget.org/packages/AzuraCast.NET) | 0.24.3 | Sella-GH, AzuraCast.NET Contr… | A .NET client for the web radio API of AzuraCast, with a method for every opera… |
-| 2026-12-24 14:41:00 | [difr](https://www.nuget.org/packages/difr) | 0.1.0 | difr contributors | See what changed inside spreadsheets, Word documents, PDFs, JSON and YAML |
-| 2026-12-24 14:48:24 | [Gordon.Platform.Base](https://www.nuget.org/packages/Gordon.Platform.Base) | 1.0.0 | Khanh Nguyen | Common services, extensions and utilities |
-| 2026-12-24 14:51:21 | [WorkerKit.Hosting.AspNetCore](https://www.nuget.org/packages/WorkerKit.Hosting.AspNetCore) | 0.3.0-preview | WorkerKit | ASP.NET Core web host integration, Kestrel health endpoints, CLI-before-Kestrel… |
-| 2026-12-24 14:55:35 | [TalosStep.Templates](https://www.nuget.org/packages/TalosStep.Templates) | 0.2.0 | TalosStep | Project template for TalosStep: an MSTest project that tests a Windows applicat… |
-| 2026-12-24 14:55:36 | [TalosStep.MSTest](https://www.nuget.org/packages/TalosStep.MSTest) | 0.2.0 | TalosStep | TalosStep for MSTest. Turns feature files into test cases at build time and att… |
-| 2026-12-24 14:58:45 | [DotNetFence.OutputGuard](https://www.nuget.org/packages/DotNetFence.OutputGuard) | 1.2.0 | DotNetFence | Free .NET component for AI and LLM applications. OutputGuard inspects and sanit… |
-| 2026-12-24 14:59:05 | [DotNetFence.RagGuard](https://www.nuget.org/packages/DotNetFence.RagGuard) | 1.2.0 | DotNetFence | RagGuard inspects, authorizes and sanitizes retrieved document chunks before th… |
-| 2026-12-24 15:01:27 | [GoNet.Modules.Helm](https://www.nuget.org/packages/GoNet.Modules.Helm) | 3.19.0 | Roman Lytvyn | Helm charts for .NET: loading, values handling and template rendering, a C# rew… |
-| 2026-12-24 15:04:03 | [Dloizides.Billing.Documents](https://www.nuget.org/packages/Dloizides.Billing.Documents) | 0.2.0 | DLoizides | Generic metered billing: accounts, price schedules, append-only usage and seat… |
-| 2026-12-24 15:05:30 | [StrudelSharp.Sounds.Mridangam](https://www.nuget.org/packages/StrudelSharp.Sounds.Mridangam) | 0.1.0 | deerios | Recordings of a mridangam, a South Indian drum, for StrudelSharp. |
-| 2026-12-24 15:05:31 | [StrudelSharp.Sounds.Piano](https://www.nuget.org/packages/StrudelSharp.Sounds.Piano) | 0.1.0 | deerios | A grand piano for StrudelSharp: the Salamander Grand Piano recordings that Stru… |
-| 2026-12-24 15:05:32 | [StrudelSharp.Sounds.GeneralMidi](https://www.nuget.org/packages/StrudelSharp.Sounds.GeneralMidi) | 0.1.0 | deerios | The General MIDI instruments (gm_*) for StrudelSharp, from the FluidR3 soundfon… |
-| 2026-12-24 15:05:33 | [StrudelSharp](https://www.nuget.org/packages/StrudelSharp) | 0.1.0 | deerios | The Strudel live coding language for .NET: write musical patterns in C# and tur… |
-| 2026-12-24 15:05:34 | [StrudelSharp.Sounds.DrumKit](https://www.nuget.org/packages/StrudelSharp.Sounds.DrumKit) | 0.1.0 | deerios | An electronic drum kit for StrudelSharp: the uzu-drumkit recordings that Strude… |
-| 2026-12-24 15:14:00 | [Gordon.Platform.Http](https://www.nuget.org/packages/Gordon.Platform.Http) | 1.0.0 | Khanh Nguyen | Http utilities and extensions |
-| 2026-12-24 15:14:03 | [Mauragas.CodeQuality.Analyzers](https://www.nuget.org/packages/Mauragas.CodeQuality.Analyzers) | 0.1.0 | mauragas | Custom Roslyn analyzers: standard member layout (MCQ001), opt-in no-throw polic… |
-| 2026-12-24 15:15:16 | [Diesis.Kernel](https://www.nuget.org/packages/Diesis.Kernel) | 1.7.0 | Diesis contributors | Check Lean 4.36.0 proofs from a .NET program with an independent kernel written… |
-| 2026-12-24 15:15:17 | [Diesis.Kernel.Lean.4.37.0](https://www.nuget.org/packages/Diesis.Kernel.Lean.4.37.0) | 1.7.0 | Diesis contributors | Check Lean 4.37.0 proofs from a .NET program with an independent kernel written… |
-| 2026-12-24 15:15:19 | [Diesis.Kernel.Lean.4.38.0-rc1](https://www.nuget.org/packages/Diesis.Kernel.Lean.4.38.0-rc1) | 1.7.0 | Diesis contributors | Check Lean 4.38.0-rc1 proofs from a .NET program with an independent kernel wri… |
+| 2026-12-24 16:26:11 | [NvnPrass.WinForms.MasterDetailGrid](https://www.nuget.org/packages/NvnPrass.WinForms.MasterDetailGrid) | 1.0.0 | Novan Prastyo | Schema-independent Master-Detail DataGridView control for WinForms with inline… |
+| 2026-12-24 16:29:06 | [jmrplens-arcane-mcp.linux-x64](https://www.nuget.org/packages/jmrplens-arcane-mcp.linux-x64) | 3.0.0 | José M. Requena Plens | The linux-x64 binary of the jmrplens-arcane-mcp .NET tool, selected by the jmrp… |
+| 2026-12-24 16:29:08 | [jmrplens-arcane-mcp.linux-arm64](https://www.nuget.org/packages/jmrplens-arcane-mcp.linux-arm64) | 3.0.0 | José M. Requena Plens | The linux-arm64 binary of the jmrplens-arcane-mcp .NET tool, selected by the jm… |
+| 2026-12-24 16:29:10 | [jmrplens-arcane-mcp.osx-x64](https://www.nuget.org/packages/jmrplens-arcane-mcp.osx-x64) | 3.0.0 | José M. Requena Plens | The osx-x64 binary of the jmrplens-arcane-mcp .NET tool, selected by the jmrple… |
+| 2026-12-24 16:29:11 | [jmrplens-arcane-mcp.osx-arm64](https://www.nuget.org/packages/jmrplens-arcane-mcp.osx-arm64) | 3.0.0 | José M. Requena Plens | The osx-arm64 binary of the jmrplens-arcane-mcp .NET tool, selected by the jmrp… |
+| 2026-12-24 16:29:13 | [jmrplens-arcane-mcp.win-x64](https://www.nuget.org/packages/jmrplens-arcane-mcp.win-x64) | 3.0.0 | José M. Requena Plens | The win-x64 binary of the jmrplens-arcane-mcp .NET tool, selected by the jmrple… |
+| 2026-12-24 16:29:15 | [jmrplens-arcane-mcp.win-arm64](https://www.nuget.org/packages/jmrplens-arcane-mcp.win-arm64) | 3.0.0 | José M. Requena Plens | The win-arm64 binary of the jmrplens-arcane-mcp .NET tool, selected by the jmrp… |
+| 2026-12-24 16:29:16 | [jmrplens-arcane-mcp](https://www.nuget.org/packages/jmrplens-arcane-mcp) | 3.0.0 | José M. Requena Plens | MCP server for Arcane (Docker management): every Arcane capability as Model Con… |
+| 2026-12-24 16:36:26 | [HsSqlCore.Compiler.Abstractions](https://www.nuget.org/packages/HsSqlCore.Compiler.Abstractions) | 0.5.0 | tse-wei-chen | Dependency-free contracts for registering SQL compiler extensions. |
+| 2026-12-24 16:36:28 | [HsSqlCore.Compiler.Postgres.Pgvector](https://www.nuget.org/packages/HsSqlCore.Compiler.Postgres.Pgvector) | 0.5.0 | tse-wei-chen | PostgreSQL pgvector function bindings for HsSqlCore.Compiler. |
+| 2026-12-24 16:36:29 | [HsSqlCore.Compiler.Postgres.PgTrgm](https://www.nuget.org/packages/HsSqlCore.Compiler.Postgres.PgTrgm) | 0.5.0 | tse-wei-chen | PostgreSQL pg_trgm function bindings for HsSqlCore.Compiler. |
+| 2026-12-24 16:36:31 | [HsSqlCore.Compiler.Postgres.Fuzzystrmatch](https://www.nuget.org/packages/HsSqlCore.Compiler.Postgres.Fuzzystrmatch) | 0.5.0 | tse-wei-chen | PostgreSQL fuzzystrmatch function bindings for HsSqlCore.Compiler. |
+| 2026-12-24 16:36:33 | [HsSqlCore.Compiler.Postgres.Unaccent](https://www.nuget.org/packages/HsSqlCore.Compiler.Postgres.Unaccent) | 0.5.0 | tse-wei-chen | PostgreSQL unaccent function bindings for HsSqlCore.Compiler. |
+| 2026-12-24 16:36:35 | [HsSqlCore.Compiler.Postgres.Cube](https://www.nuget.org/packages/HsSqlCore.Compiler.Postgres.Cube) | 0.5.0 | tse-wei-chen | PostgreSQL cube function bindings for HsSqlCore.Compiler. |
+| 2026-12-24 16:36:36 | [HsSqlCore.Compiler.Postgres.Earthdistance](https://www.nuget.org/packages/HsSqlCore.Compiler.Postgres.Earthdistance) | 0.5.0 | tse-wei-chen | PostgreSQL earthdistance function bindings for HsSqlCore.Compiler. |
+| 2026-12-24 16:36:38 | [HsSqlCore.Compiler.Postgres.Ltree](https://www.nuget.org/packages/HsSqlCore.Compiler.Postgres.Ltree) | 0.5.0 | tse-wei-chen | PostgreSQL ltree function bindings for HsSqlCore.Compiler. |
+| 2026-12-24 16:36:40 | [HsSqlCore.Compiler.Postgres.Hstore](https://www.nuget.org/packages/HsSqlCore.Compiler.Postgres.Hstore) | 0.5.0 | tse-wei-chen | PostgreSQL hstore function bindings for HsSqlCore.Compiler. |
+| 2026-12-24 16:43:20 | [Bertoluchi.ReformaTributaria](https://www.nuget.org/packages/Bertoluchi.ReformaTributaria) | 2.0.2 | Bertoluchi Software | Motor de cálculo da Reforma Tributária (IBS, CBS e Imposto Seletivo) em C#, por… |
+| 2026-12-24 16:43:20 | [Bertoluchi.ReformaTributaria.Blazor](https://www.nuget.org/packages/Bertoluchi.ReformaTributaria.Blazor) | 2.0.2 | Bertoluchi Software | Calculadora da Reforma Tributária (CBS, IBS e Imposto Seletivo) como componente… |
+| 2026-12-24 16:51:45 | [Shiny.Locations.Push](https://www.nuget.org/packages/Shiny.Locations.Push) | 7.4.0 | Allan Ritchie | Shiny Location Push - your server asks "where is this device right now?" with a… |
+| 2026-12-24 16:53:31 | [TwitchDock.Helix](https://www.nuget.org/packages/TwitchDock.Helix) | 1.0.0 | TwitchDock contributors | Typed, async Twitch Helix API client for .NET: users, streams, channels, chat,… |
+| 2026-12-24 16:53:32 | [TwitchDock.DependencyInjection](https://www.nuget.org/packages/TwitchDock.DependencyInjection) | 1.0.0 | TwitchDock contributors | TwitchDock.NET for ASP.NET Core and the generic host: AddTwitchDock, hourly tok… |
+| 2026-12-24 16:53:32 | [TwitchDock.Core](https://www.nuget.org/packages/TwitchDock.Core) | 1.0.0 | TwitchDock contributors | Core of TwitchDock.NET, a modern Twitch SDK: HTTP transport, rate limits, bound… |
+| 2026-12-24 16:53:32 | [TwitchDock.EventSub](https://www.nuget.org/packages/TwitchDock.EventSub) | 1.0.0 | TwitchDock contributors | Twitch EventSub for .NET: typed subscriptions and events for all 83 types, WebS… |
+| 2026-12-24 16:53:33 | [TwitchDock.Authentication](https://www.nuget.org/packages/TwitchDock.Authentication) | 1.0.0 | TwitchDock contributors | Twitch OAuth for .NET: device login, authorization code, client credentials, Op… |
+| 2026-12-24 16:53:33 | [TwitchDock.Chat](https://www.nuget.org/packages/TwitchDock.Chat) | 1.0.0 | TwitchDock contributors | Twitch chat bots for .NET: chat over EventSub and Helix, plus an IRC client wit… |
+| 2026-12-24 16:57:46 | [PRI.ArchitecturalAnalysis](https://www.nuget.org/packages/PRI.ArchitecturalAnalysis) | 0.6.0 | Peter Ritchie | Validated project source code against architectural design configuration. |
+| 2026-12-24 16:59:55 | [Expressif.Core](https://www.nuget.org/packages/Expressif.Core) | 3.0.0 | Cédric L. Charlier | Core language, binding, evaluation, planning, and extension contracts for Expre… |
+| 2026-12-24 16:59:57 | [Expressif.Library](https://www.nuget.org/packages/Expressif.Library) | 3.0.0 | Cédric L. Charlier | The official built-in functions, predicates, accumulators, constants, and defau… |
+| 2026-12-24 17:00:55 | [Metis.Net.QuikGraph](https://www.nuget.org/packages/Metis.Net.QuikGraph) | 0.2.0 | Ondrej Svitek | Partitions QuikGraph graphs with METIS: splits the vertices of a graph into par… |
+| 2026-12-24 17:00:56 | [Metis.Net.MathNet](https://www.nuget.org/packages/Metis.Net.MathNet) | 0.2.0 | Ondrej Svitek | Partitions and reorders Math.NET Numerics matrices with METIS: splits the rows… |
+| 2026-12-24 17:05:17 | [StevanFreeborn.Atproto.IdentityResolver](https://www.nuget.org/packages/StevanFreeborn.Atproto.IdentityResolver) | 0.0.1 | Stevan Freeborn | A minimalistic, AOT-compatible library for resolving did:plc and did:web identi… |
+| 2026-12-24 17:10:02 | [Mythetech.Editor](https://www.nuget.org/packages/Mythetech.Editor) | 0.11.1 | Mythetech | A Blazor code editor on CodeMirror 6 with a .NET-owned document model, language… |
+| 2026-12-24 17:10:03 | [Mythetech.Editor.Core](https://www.nuget.org/packages/Mythetech.Editor.Core) | 0.11.1 | Mythetech | Document model and language service contracts for the Mythetech code editor: a… |
+| 2026-12-24 17:11:10 | [Tl.Params](https://www.nuget.org/packages/Tl.Params) | 5.0.0 | IAFahim | tl-params: bakes tl timelines whose clip fields take their value from each enti… |
+| 2026-12-24 17:11:15 | [Tl.OnDemand](https://www.nuget.org/packages/Tl.OnDemand) | 5.0.0 | IAFahim | Reads tl timeline values only when asked, with cheap ticks and rollback. |
+| 2026-12-24 17:11:16 | [Tl.Rewind](https://www.nuget.org/packages/Tl.Rewind) | 5.0.0 | IAFahim | An optional rewind buffer for tl: go back to any tick it holds, step through th… |
 
 ## Data source
 
