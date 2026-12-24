@@ -12,25 +12,25 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 04:20 UTC
+## Latest list — 2026-12-24 05:22 UTC
 
-New packages created between 2026-12-24 03:21 UTC and 2026-12-24 04:20 UTC.
+New packages created between 2026-12-24 04:20 UTC and 2026-12-24 05:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-24T04-20-30-583569Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-24T05-22-09-365644Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-24 03:26:44 | [DQD.MIDI](https://www.nuget.org/packages/DQD.MIDI) | 1.0.0 | logiclrd | .NET library abstracting MIDI 1.0 input and output across Windows, Linux and ma… |
-| 2026-12-24 03:48:03 | [YAFNET.Orm](https://www.nuget.org/packages/YAFNET.Orm) | 1.0.0 | Ingo Herbote | Typed queries, inserts, updates and deletes from lambda expressions, the core w… |
-| 2026-12-24 03:48:04 | [YAFNET.Orm.MySql](https://www.nuget.org/packages/YAFNET.Orm.MySql) | 1.0.0 | Ingo Herbote | The MySQL and MariaDB dialect |
-| 2026-12-24 03:48:06 | [YAFNET.Orm.PostgreSQL](https://www.nuget.org/packages/YAFNET.Orm.PostgreSQL) | 1.0.0 | Ingo Herbote | The PostgreSQL dialect |
-| 2026-12-24 03:48:07 | [YAFNET.Orm.SqlServer](https://www.nuget.org/packages/YAFNET.Orm.SqlServer) | 1.0.0 | Ingo Herbote | The SQL Server dialect |
-| 2026-12-24 03:48:08 | [YAFNET.Orm.Sqlite](https://www.nuget.org/packages/YAFNET.Orm.Sqlite) | 1.0.0 | Ingo Herbote | The SQLite dialect with the driver System.Data.SQLite |
-| 2026-12-24 03:48:10 | [YAFNET.Orm.Sqlite.Data](https://www.nuget.org/packages/YAFNET.Orm.Sqlite.Data) | 1.0.0 | Ingo Herbote | The SQLite dialect with the driver Microsoft.Data.Sqlite |
-| 2026-12-24 03:49:25 | [aldirafa.VbTailwind](https://www.nuget.org/packages/aldirafa.VbTailwind) | 0.1.0 | aldirafa | ASP.NET Core website template for Visual Basic, with Tailwind CSS built in. No… |
-| 2026-12-24 03:50:13 | [Codalus.DependencyValidation](https://www.nuget.org/packages/Codalus.DependencyValidation) | 1.0.0 | Codalus IDE contributors | Checks code against layer diagrams (.layerdiagram): each dependency between lay… |
-| 2026-12-24 04:03:43 | [GameSharp.Interop](https://www.nuget.org/packages/GameSharp.Interop) | 1.0.0 | willbldn | A high-performance, thread-safe sub-allocator for contiguous, fixed-stride nati… |
-| 2026-12-24 04:10:49 | [LabSync.Labware](https://www.nuget.org/packages/LabSync.Labware) | 0.1.0 | Lab Sync | Definitions of plates, tubes, racks and pipette tips, with every field precisel… |
+| 2026-12-24 04:29:23 | [Flare.AutoInstrumentation.Profiler](https://www.nuget.org/packages/Flare.AutoInstrumentation.Profiler) | 0.1.0 | Amin Parsa | OpenTelemetry .NET Automatic Instrumentation plugin that sends continuous-profi… |
+| 2026-12-24 04:32:04 | [LaunchAtLogin](https://www.nuget.org/packages/LaunchAtLogin) | 0.2.0 | LaunchAtLogin | Launches a Windows app at login, and respects the user turning it off in Task M… |
+| 2026-12-24 04:32:05 | [LaunchAtLogin.Velopack](https://www.nuget.org/packages/LaunchAtLogin.Velopack) | 0.2.0 | LaunchAtLogin.Velopack | Keeps a Velopack app in Windows' startup apps across installs, updates and unin… |
+| 2026-12-24 04:34:09 | [Webority.Seo.Ai](https://www.nuget.org/packages/Webority.Seo.Ai) | 0.42.0 | Webority Technologies | The weekly SEO loops over the evidence of Webority.Seo.Collector: page titles a… |
+| 2026-12-24 04:36:06 | [ImFineUI.Wpf](https://www.nuget.org/packages/ImFineUI.Wpf) | 1.0.0 | ImFineUI | ImFine UI 的 WPF 实现：安然 Serene 设计语言。4 套品牌色 × 明暗 × 3 档密度运行时切换，40+ 个 F 前缀控件（表格虚拟化、对… |
+| 2026-12-24 04:38:02 | [ImFineUI.Avalonia](https://www.nuget.org/packages/ImFineUI.Avalonia) | 1.0.0 | ImFineUI | ImFine UI 的 Avalonia 实现：安然 Serene 设计语言。4 套品牌色 × 明暗 × 3 档密度运行时切换，40+ 个 F 前缀控件（表格… |
+| 2026-12-24 04:56:53 | [RecursiveAI.OneSsh](https://www.nuget.org/packages/RecursiveAI.OneSsh) | 1.0.0 | Recursive AI, LLC | An SSH client and server for .NET. Run commands, open shells, forward ports and… |
+| 2026-12-24 04:56:53 | [RecursiveAI.OneSsh.Cli](https://www.nuget.org/packages/RecursiveAI.OneSsh.Cli) | 1.0.0 | Recursive AI, LLC | The onessh command-line tool: an SSH client used like ssh, scp and ssh-keyscan,… |
+| 2026-12-24 04:56:54 | [RecursiveAI.OneSsh.AspNetCore](https://www.nuget.org/packages/RecursiveAI.OneSsh.AspNetCore) | 1.0.0 | Recursive AI, LLC | Serves SSH connections from Kestrel, through a ConnectionHandler over a OneSsh… |
+| 2026-12-24 04:56:54 | [RecursiveAI.OneSsh.Hosting](https://www.nuget.org/packages/RecursiveAI.OneSsh.Hosting) | 1.0.0 | Recursive AI, LLC | Runs a OneSsh SSH server under the .NET generic host: started, drained and logg… |
+| 2026-12-24 04:58:42 | [RecursiveAI.OneEcma.TypeScript](https://www.nuget.org/packages/RecursiveAI.OneEcma.TypeScript) | 1.5.0 | Recursive AI, LLC | Run TypeScript from .NET, in pure C#, with no Node and no JavaScript build step… |
 
 ## Data source
 
