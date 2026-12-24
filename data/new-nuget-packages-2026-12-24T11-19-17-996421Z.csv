@@ -1,0 +1,19 @@
+created_at,package,version,authors,description
+2026-12-24T10:24:24.537Z,WowUI.Sdk,0.1.7,WowUI Team,"MSBuild Project SDK for WowUI supporting both root (<Project Sdk=""WowUI.Sdk/..."">) and additive (<Sdk Name=""WowUI.Sdk"" Version=""..."" />) modes, automatic Central Package Management (CPM) version lockstep, opt-in design systems & features, and strict Debug-only isolation of DevTools/HotReload/Compil…"
+2026-12-24T10:24:47.447Z,WowUI.Desktop.DevTools,0.1.7,WowUI Team,Development-only Desktop F12 DevTools and dual-path Hot Reload host integration for WowUI.Desktop (automatically included in Debug by WowUI.Sdk and omitted from Release builds).
+2026-12-24T10:25:06.823Z,WowUI.Mobile.DevTools,0.1.7,WowUI Team,Development-only Mobile remote Chrome F12 DevTools host integration for WowUI.Mobile (automatically included in Debug by WowUI.Sdk and omitted from Release builds).
+2026-12-24T10:25:38.38Z,BulletsForHumanity.Scribe.Templates,0.6.3,Max Obrist,"Templates for `dotnet new`: a library with your own C# rules, code fixes and source generator, with tests and a sample app."
+2026-12-24T10:25:38.96Z,BulletsForHumanity.Scribe.Fixes,0.6.3,Max Obrist,"Code fixes for the rules of Scribe shapes: change modifiers, add what is missing, rename, and create types that don't exist yet."
+2026-12-24T10:25:40.22Z,BulletsForHumanity.Scribe.Testing,0.6.3,Max Obrist,"Test helpers for Roslyn analyzers, incremental generators and code fixes. Works with any test framework, and with components that don't use Scribe."
+2026-12-24T10:35:44.593Z,LoadLoop,1.0.0,Grzegorz Blok,Small load test engine for .NET. Write scenarios in C#; get throughput and duration statistics.
+2026-12-24T10:40:50.19Z,OpenCarlinko,0.1.0,Shaun Jansen Van Nieuwenhuizen,"Unofficial client for the CarLinko cloud (Chery, Omoda, Jaecoo, iCAUR, Lepas), with a Rust core"
+2026-12-24T10:42:54.45Z,DevoAgent.Connector,1.0.0,Devofast,"Expose les fonctions d'une API de projet à DevoAgent (manifeste, appels signés, jetons utilisateur)."
+2026-12-24T10:46:34.563Z,AtomUI.GalleryKit.Desktop,6.4.0,Qinware Technologies Ltd.,"Reusable navigation, showcase controls and code preview for AtomUI desktop and browser galleries."
+2026-12-24T10:46:36.113Z,AtomUI.GalleryKit.Desktop.Generator,6.4.0,Qinware Technologies Ltd.,Roslyn source generator for Desktop GalleryKit showcase code snippets.
+2026-12-24T10:53:06.86Z,SharedViews,17.0.0,Lantzify,"Edit the views Umbraco doesn't show you, from the backoffice."
+2026-12-24T10:55:55.807Z,Montemdraco.Core.Data.Files,2026.2.0-alpha0090,Montemdraco,Package Description
+2026-12-24T10:58:55.057Z,Com.Mauimazing.Haptics,0.1.2,mauimazing,"Haptics for .NET MAUI: one IHapticPlayer API for Android, iOS, Mac Catalyst and Windows, with dependency injection support and safe fallbacks on devices without haptic hardware."
+2026-12-24T11:02:01.68Z,AuroraScienceHub.Integrations.PcIndexOrgClient,1.10.0,"Aleksei Ermilov,Alexander Nikolaev,Aurora Science Hub",Provides an HTTP client for the Polar Cap South (PCS) quick-look index published by AARI and DTU Space at pcindex.org.
+2026-12-24T11:06:41.943Z,TooPayZ.JsonCore,1.0.5,TooPayZ,A reusable JSON configuration and serialization library.
+2026-12-24T11:07:49.603Z,Montemdraco.Core.BrowserAdapter,2026.2.0-alpha0090,Montemdraco,Package Description
+2026-12-24T11:07:51.73Z,Montemdraco.Core.BrowserAdapter.Playwright,2026.2.0-alpha0090,Montemdraco,Package Description
