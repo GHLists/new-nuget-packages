@@ -1,0 +1,43 @@
+created_at,package,version,authors,description
+2026-12-23T23:38:33.767Z,Our.Umbraco.MailQueue,19.0.0,Steve Vaneeckhout,"Never lose an email because the mail server was down. Every email Umbraco sends is stored in the database first, sent in the background, and retried until the mail server accepts it. Administrators see the queue in the backoffice, can retry or delete emails, and can optionally keep a history of sen…"
+2026-12-23T23:59:14.863Z,Postilon,1.0.0,Postilon,.NET client for the Postilon transactional email API.
+2026-12-23T23:59:34.147Z,VirtoCommerce.SolutionArchitectureMap.Data.SqlServer,3.1000.0,VirtoCommerce.SolutionArchitectureMap.Data.SqlServer,Package Description
+2026-12-23T23:59:34.65Z,VirtoCommerce.SolutionArchitectureMap.Data,3.1000.0,VirtoCommerce.SolutionArchitectureMap.Data,Package Description
+2026-12-23T23:59:35.22Z,VirtoCommerce.SolutionArchitectureMap.Data.MySql,3.1000.0,VirtoCommerce.SolutionArchitectureMap.Data.MySql,Package Description
+2026-12-23T23:59:35.737Z,VirtoCommerce.SolutionArchitectureMap.Data.PostgreSql,3.1000.0,VirtoCommerce.SolutionArchitectureMap.Data.PostgreSql,Package Description
+2026-12-23T23:59:36.23Z,VirtoCommerce.SolutionArchitectureMap.Core,3.1000.0,VirtoCommerce.SolutionArchitectureMap.Core,Package Description
+2026-12-24T00:01:48.243Z,WebWayCMS.Mcp,0.0.11,Justin Spicer,The MCP server and the API tokens it accepts.
+2026-12-24T00:01:48.8Z,WebWayCMS.Dashboard,0.0.11,Justin Spicer,The Dashboard widgets.
+2026-12-24T00:01:49.323Z,WebWayCMS.Articles,0.0.11,Justin Spicer,"Articles and article lists, and the Article widget."
+2026-12-24T00:01:49.833Z,WebWayCMS.Media,0.0.11,Justin Spicer,"Media: images, the library, /media, the image picker and the Image widget."
+2026-12-24T00:01:50.39Z,WebWayCMS.Consent,0.0.11,Justin Spicer,Cookie consent: the consent banner and cookie-list widgets and the script gate.
+2026-12-24T00:01:51.167Z,WebWayCMS.Accounts,0.0.11,Justin Spicer,"Accounts: ASP.NET Core Identity, its pages, passkeys, two-factor sign-in, auth rate limiting and account email."
+2026-12-24T00:01:51.673Z,WebWayCMS.Forms,0.0.11,Justin Spicer,"WebWayCMS — a modular, reusable code first ASP.NET Core MVC content management system."
+2026-12-24T00:01:52.193Z,WebWayCMS.Logging,0.0.11,Justin Spicer,"Database logging: the store, the Serilog sink and the Log Viewer widget."
+2026-12-24T00:01:52.773Z,WebWayCMS.Routing,0.0.11,Justin Spicer,"WebWayCMS — a modular, reusable code first ASP.NET Core MVC content management system."
+2026-12-24T00:01:53.4Z,WebWayCMS.Accounts.Google,0.0.11,Justin Spicer,Google sign-in for the Accounts module.
+2026-12-24T00:01:54.063Z,WebWayCMS.PageHistory,0.0.11,Justin Spicer,"Page history: every change of a page with its zones, to compare, preview and revert."
+2026-12-24T00:01:54.76Z,WebWayCMS.Accounts.Microsoft,0.0.11,Justin Spicer,Microsoft sign-in for the Accounts module.
+2026-12-24T00:01:55.33Z,WebWayCMS.UserManagement,0.0.11,Justin Spicer,User management: the Users and User Roles widgets and their pages.
+2026-12-24T00:01:55.92Z,WebWayCMS.Mcp.Tools,0.0.11,Justin Spicer,"What a module needs to offer MCP tools, without the MCP server itself."
+2026-12-24T00:01:56.36Z,WebWayCMS,0.0.11,Justin Spicer,"WebWayCMS with every module: the kernel, accounts, the admin and all features."
+2026-12-24T00:01:56.94Z,WebWayCMS.Accounts.GitHub,0.0.11,Justin Spicer,GitHub sign-in for the Accounts module.
+2026-12-24T00:01:57.507Z,WebWayCMS.Core,0.0.11,Justin Spicer,"WebWayCMS — a modular, reusable code first ASP.NET Core MVC content management system."
+2026-12-24T00:01:57.993Z,WebWayCMS.ContentZones,0.0.11,Justin Spicer,"WebWayCMS — a modular, reusable code first ASP.NET Core MVC content management system."
+2026-12-24T00:01:58.47Z,WebWayCMS.Kernel,0.0.11,Justin Spicer,The CMS kernel: renders a published public site. No accounts and no admin.
+2026-12-24T00:01:59.07Z,WebWayCMS.Presentation,0.0.11,Justin Spicer,"WebWayCMS — a modular, reusable code first ASP.NET Core MVC content management system."
+2026-12-24T00:01:59.56Z,WebWayCMS.ContentBlocks,0.0.11,Justin Spicer,Content blocks and the Content Block widget.
+2026-12-24T00:02:00.087Z,WebWayCMS.Scheduling,0.0.11,Justin Spicer,Scheduled publishing and unpublishing.
+2026-12-24T00:02:00.713Z,WebWayCMS.EditingAwareness,0.0.11,Justin Spicer,"Who else is editing the same content, and what changed meanwhile."
+2026-12-24T00:02:01.33Z,WebWayCMS.Data,0.0.11,Justin Spicer,"WebWayCMS — a modular, reusable code first ASP.NET Core MVC content management system."
+2026-12-24T00:02:01.87Z,WebWayCMS.Admin,0.0.11,Justin Spicer,"The admin: content screens, the zone editor, preview, form controls and the role guard."
+2026-12-24T00:02:02.43Z,WebWayCMS.Widgets,0.0.11,Justin Spicer,"The WebWayCMS content widgets: Content Block, Image, Article and Log Viewer."
+2026-12-24T00:03:25.957Z,TRCrypto.BinanceTR,1.0.0,TRCrypto Contributors,Binance TR REST ve WebSocket API'leri icin .NET client kutuphanesi; CryptoExchange.Net uzerine kuruludur. Bu paket resmi degildir ve Binance TR ile bir baglantisi yoktur.
+2026-12-24T00:03:26.33Z,TRCrypto.CoinTR,1.0.0,TRCrypto Contributors,CoinTR REST ve WebSocket API'leri icin .NET client kutuphanesi; CryptoExchange.Net uzerine kuruludur. Bu paket resmi degildir ve CoinTR ile bir baglantisi yoktur.
+2026-12-24T00:03:26.723Z,TRCrypto.BtcTurk,1.0.0,TRCrypto Contributors,BtcTurk REST ve WebSocket API'leri icin .NET client kutuphanesi; CryptoExchange.Net uzerine kuruludur. Bu paket resmi degildir ve BtcTurk ile bir baglantisi yoktur.
+2026-12-24T00:04:02.807Z,VirtoCommerce.ProductSubscription.Data,3.1000.0,VirtoCommerce.ProductSubscription.Data,Package Description
+2026-12-24T00:04:03.29Z,VirtoCommerce.ProductSubscription.Data.MySql,3.1000.0,VirtoCommerce.ProductSubscription.Data.MySql,Package Description
+2026-12-24T00:04:03.717Z,VirtoCommerce.ProductSubscription.Core,3.1000.0,VirtoCommerce.ProductSubscription.Core,Package Description
+2026-12-24T00:04:04.193Z,VirtoCommerce.ProductSubscription.Data.SqlServer,3.1000.0,VirtoCommerce.ProductSubscription.Data.SqlServer,Package Description
+2026-12-24T00:04:04.663Z,VirtoCommerce.ProductSubscription.Xapi,3.1000.0,VirtoCommerce.ProductSubscription.Xapi,Package Description
+2026-12-24T00:04:05.167Z,VirtoCommerce.ProductSubscription.Data.PostgreSql,3.1000.0,VirtoCommerce.ProductSubscription.Data.PostgreSql,Package Description
