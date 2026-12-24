@@ -1,0 +1,17 @@
+created_at,package,version,authors,description
+2026-12-24T18:30:08.413Z,Farlook.Sdk,0.2.0,Farlook,".NET client for Farlook web search, extraction, crawling and monitoring."
+2026-12-24T18:33:24.933Z,RequestProcessing.Core.Messaging,1.0.0,RequestProcessing SDK,Provider-independent contracts for durable messages and transactional outboxes.
+2026-12-24T18:33:26.513Z,RequestProcessing.Core.RemoteCapability,1.0.0,RequestProcessing SDK,Declare and call versioned remote services across miniapps.
+2026-12-24T18:33:28.247Z,RequestProcessing.Core.Workflow,1.0.0,RequestProcessing SDK,Compile JSON and YAML workflow definitions and execute versioned workflows.
+2026-12-24T18:33:29.89Z,RequestProcessing.Core.Workflow.Triggers,1.0.0,RequestProcessing SDK,Connect durable application messages to workflow triggers.
+2026-12-24T18:33:31.457Z,RequestProcessing.Core.Messaging.Wolverine,1.0.0,RequestProcessing SDK,Deliver durable messages with Wolverine using SQL Server and RabbitMQ.
+2026-12-24T18:33:33.343Z,RequestProcessing.Core.Workflow.SqlServer,1.0.0,RequestProcessing SDK,Persist workflow definitions and runtime state in SQL Server.
+2026-12-24T18:33:35.057Z,RequestProcessing.Core.Workflow.WorkflowCoreAdapter,1.0.0,RequestProcessing SDK,Run workflow plans with Workflow Core and its SQL Server provider.
+2026-12-24T18:33:36.633Z,RequestProcessing.Core.Workflow.SqlServer.Wolverine,1.0.0,RequestProcessing SDK,Coordinate SQL Server workflow commands with a Wolverine outbox.
+2026-12-24T18:33:38.16Z,RequestProcessing.Core.RemoteCapability.Workflow,1.0.0,RequestProcessing SDK,Connect versioned remote services to workflow operations and triggers.
+2026-12-24T18:35:56.403Z,TooPayZ.ComCore,1.0.4,TooPayZ,"A reusable .NET library for serial port communication, connection management, and configurable message handling."
+2026-12-24T18:36:30.99Z,TooPayZ.ComWinForm,1.0.7,TooPayZ,Windows Forms interface for ComCore serial communication library.
+2026-12-24T18:59:01.82Z,LiveSet.Postgrest,0.1.6,Slava Knyazev,"PostgREST connector for LiveSet: tables read and saved through a PostgREST API, with filters, order and pages applied by the server, polling, and optimistic writes replaced by the row the server returned."
+2026-12-24T18:59:02.547Z,LiveSet.Supabase,0.1.6,Slava Knyazev,"Supabase connector for LiveSet: snapshots and writes through PostgREST, live changes through Realtime postgres_changes, query subsets on demand, and optimistic writes handed over to the row the server returned."
+2026-12-24T19:01:00.28Z,DevEcho.Testing,0.3.0,ODickins,"Test client for DevEcho, a mock HTTP server with an SMTP inbox. Lets automated tests check which mocked calls were made, wait for the emails and messages your app sent, read stores and history, load flows and reset everything between tests. Works with any test framework."
+2026-12-24T19:03:43.97Z,BasePoint.Core.Testing,0.0.34,Elias Silva,"Test helpers, with Moq, for applications built on BasePoint.Core"
