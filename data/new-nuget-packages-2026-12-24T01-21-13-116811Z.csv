@@ -1,0 +1,38 @@
+created_at,package,version,authors,description
+2026-12-24T00:19:45.05Z,GoNet.Modules.Sprig,3.3.0,Roman Lytvyn,"The Sprig template function library for .NET, a C# rewrite of github.com/Masterminds/sprig."
+2026-12-24T00:28:26.413Z,ServiceBusLite,0.1.0,Tom Biddulph,A local Azure Service Bus emulator for development and testing.
+2026-12-24T00:28:27.833Z,ServiceBusLite.Aspire.Hosting,0.1.0,Tom Biddulph,Run a local ServiceBus Lite container from an Aspire AppHost.
+2026-12-24T00:28:29.397Z,ServiceBusLite.Testing,0.1.0,Tom Biddulph,Isolated in-process Service Bus Lite hosts for .NET integration tests.
+2026-12-24T00:32:39.36Z,Vaporsoft.DesignSystem.Wpf,0.0.2-alpha,Vaporsoft,"Vaporsoft design system for WPF: colours, type, spacing, radius, glyphs, icons and control styles generated from the web tokens, plus custom window chrome in five looks (Vs.Window, Vs.Window.Mac, .Gnome, .Studio, .Tool), the Layer panel the component snippets place parts with, and copy and code-inp…"
+2026-12-24T00:32:40.25Z,Vaporsoft.DesignSystem.Avalonia,0.0.1-alpha,Vaporsoft,"Vaporsoft design system for Avalonia: colours, type, spacing, radius, glyphs, icons and control styles generated from the web tokens, plus custom window chrome (VsWindowFrame), the Layer panel the component snippets place parts with, and copy and code-input behaviours."
+2026-12-24T00:37:45.167Z,HamzaBarrak.EventPipelineInspector.AssemblyScanner,1.2026.12.25,Hamza BARRAK,"Reads Dataverse plugin assemblies without loading them (System.Reflection.Metadata): the string literals of each plugin type, the columns assigned on Entity objects (late-bound and early-bound), the IOrganizationService calls, and the usual loop guards (context.Depth, PreEntityImages). Also extract…"
+2026-12-24T00:38:07.633Z,HamzaBarrak.EventPipelineInspector.Core,1.2026.12.25,Hamza BARRAK,"Core of Event Pipeline Inspector: the ordered model of everything Dataverse runs when a record of a table receives a message (plugin steps, real-time and background workflows, cloud flows, business rules, webhooks, Custom APIs), built from plain records read from Dataverse; the 15 alert rules A01 t…"
+2026-12-24T00:39:25.283Z,VirtoCommerce.SecurityPosture.Core,3.1000.0,VirtoCommerce.SecurityPosture.Core,Package Description
+2026-12-24T00:39:25.82Z,VirtoCommerce.SecurityPosture.Data.SqlServer,3.1000.0,VirtoCommerce.SecurityPosture.Data.SqlServer,Package Description
+2026-12-24T00:39:26.35Z,VirtoCommerce.SecurityPosture.Data.PostgreSql,3.1000.0,VirtoCommerce.SecurityPosture.Data.PostgreSql,Package Description
+2026-12-24T00:39:26.887Z,VirtoCommerce.SecurityPosture.Data.MySql,3.1000.0,VirtoCommerce.SecurityPosture.Data.MySql,Package Description
+2026-12-24T00:39:27.4Z,VirtoCommerce.SecurityPosture.Data,3.1000.0,VirtoCommerce.SecurityPosture.Data,Package Description
+2026-12-24T00:40:24.453Z,VirtoCommerce.AccountLockout.Data.PostgreSql,3.1000.0,VirtoCommerce.AccountLockout.Data.PostgreSql,Package Description
+2026-12-24T00:40:25.107Z,VirtoCommerce.AccountLockout.Data.MySql,3.1000.0,VirtoCommerce.AccountLockout.Data.MySql,Package Description
+2026-12-24T00:40:25.687Z,VirtoCommerce.AccountLockout.Data,3.1000.0,VirtoCommerce.AccountLockout.Data,Package Description
+2026-12-24T00:40:26.263Z,VirtoCommerce.AccountLockout.Core,3.1000.0,VirtoCommerce.AccountLockout.Core,Package Description
+2026-12-24T00:40:26.857Z,VirtoCommerce.AccountLockout.Data.SqlServer,3.1000.0,VirtoCommerce.AccountLockout.Data.SqlServer,Package Description
+2026-12-24T00:43:49.257Z,VirtoCommerce.CustomerActivity.Data.MySql,3.1000.0,VirtoCommerce.CustomerActivity.Data.MySql,Package Description
+2026-12-24T00:43:49.743Z,VirtoCommerce.CustomerActivity.Data,3.1000.0,VirtoCommerce.CustomerActivity.Data,Package Description
+2026-12-24T00:43:50.253Z,VirtoCommerce.CustomerActivity.Data.PostgreSql,3.1000.0,VirtoCommerce.CustomerActivity.Data.PostgreSql,Package Description
+2026-12-24T00:43:50.757Z,VirtoCommerce.CustomerActivity.Core,3.1000.0,VirtoCommerce.CustomerActivity.Core,Package Description
+2026-12-24T00:43:51.217Z,VirtoCommerce.CustomerActivity.Xapi,3.1000.0,VirtoCommerce.CustomerActivity.Xapi,Package Description
+2026-12-24T00:43:51.68Z,VirtoCommerce.CustomerActivity.Data.SqlServer,3.1000.0,VirtoCommerce.CustomerActivity.Data.SqlServer,Package Description
+2026-12-24T00:44:20.44Z,Sheridan.Aspire.Pulumi.Azure.Foundry,3.12.0,Brian Sheridan,"Microsoft Foundry (AI Foundry) accounts, projects, deployments, agents and toolboxes provisioned by Pulumi. Part of Sheridan.Aspire.Pulumi, which provisions Aspire resources with Pulumi instead of Bicep. Usage and docs: https://github.com/two4suited/Sheridan.Aspire.Pulumi/tree/main/src/Sheridan.Asp…"
+2026-12-24T00:46:54.513Z,Unnamed.POS.Contracts,1.1.0,Pos.Contracts,Package Description
+2026-12-24T00:46:56.047Z,Unnamed.POS.Sdk,1.1.0,Pos.Sdk,Package Description
+2026-12-24T00:46:57.433Z,Unnamed.POS.Sdk.AspNetCore,1.1.0,Pos.Sdk.AspNetCore,Package Description
+2026-12-24T00:50:20.61Z,FluentCMS.Plugins.Workflows,1.3.0,FluentCMS,"Approval workflows for FluentCMS: stages and transitions of a draft, and a review that a publish waits for."
+2026-12-24T00:50:30.02Z,FluentCMS.Plugins.Workflows.Admin,1.3.0,FluentCMS,"The admin half of the FluentCMS workflows plugin: the review of an entry, the review queue with its notifications, a widget and the settings of the workflows in the admin."
+2026-12-24T00:51:01.27Z,GoNet.Text.Template,1.27.5,Roman Lytvyn,"The Go text/template engine for .NET, a C# rewrite of Go's text/template package."
+2026-12-24T00:57:14.503Z,Beskar.Validation.Localization,11.0.0,Marvin Drude,"Zero-reflection Beskar.Localization adapter for Beskar.Validation providing compiled JSON/PO catalogs, CLDR TR35 plurals, ICU MessageFormat, localized field names, ambient locale resolution, and per-tenant runtime overrides."
+2026-12-24T00:57:15.193Z,Beskar.Validation.Contracts,11.0.0,Marvin Drude,"Zero-reflection validation contracts, declarative attributes, Patch<T> and Optional<T> tri-state models, RFC 7807 / RFC 9457 Problem Details, and enums for Beskar.Validation."
+2026-12-24T00:57:15.79Z,Beskar.Validation.AspNetCore,11.0.0,Marvin Drude,"Zero-reflection ASP.NET Core RFC 7807 / RFC 9457 Problem Details streaming writers, Minimal API endpoint validation filters, and IResult helpers for Beskar.Validation."
+2026-12-24T00:57:16.483Z,Beskar.Validation.Pipelines,11.0.0,Marvin Drude,Compile-time conditional pre-handler Beskar.Validation stages for Beskar.Pipelines with zero-allocation happy-path validation and RFC 7807 failure capture.
+2026-12-24T00:57:17.21Z,Beskar.Validation,11.0.0,Marvin Drude,"Compile-time, zero-allocation happy-path input and domain validation engine with pooled error buffers, streaming RFC 7807 / RFC 9457 JSON, Patch<T>/Optional<T> support, native Beskar.Memory integration, IOptions validation, and bundled Roslyn source generator."
+2026-12-24T00:58:35.77Z,Apstory.Mq.Model,2.1.0,Apstory (PTY) Ltd,.NETStandard model referenced by ApstoryMQ to publish and subscribe to messages on ApstoryMQ. Please contact apstoryza@gmail.com to request API documentation and a key.
