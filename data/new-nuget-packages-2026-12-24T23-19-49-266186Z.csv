@@ -1,0 +1,17 @@
+created_at,package,version,authors,description
+2026-12-24T22:33:59.453Z,Gpf.SimpleCQRS,0.1.0,Gunnar Peipman,"Simple CQRS library for .NET with request dispatching, pipelines, and notifications."
+2026-12-24T22:34:48.353Z,Angelves.Mapper,1.0.1,Angelves,"Simple, inspectable object transfer for .NET Standard 2.0 and .NET 10."
+2026-12-24T22:53:12.547Z,Chrono.Net,0.1.0,Gravicode Studios (led by Kang Fadhil),"High-performance .NET 10 wrapper for Project Chrono: multibody dynamics, contacts, joints, motors, springs, FEA beams/cables, vehicles and terrain. Ships native win-x64 binaries."
+2026-12-24T22:53:13.727Z,Chrono.Net.Avalonia,0.1.0,Gravicode Studios (led by Kang Fadhil),"Avalonia UI controls for Chrono.Net: interactive 3D simulation viewport, live signal plots, a real-time simulation host and the instrument-bench theme."
+2026-12-24T22:53:14.713Z,Vercuski.EventDriven.Templates,1.0.0.2,Scott Vercuski,"A .NET 11 service template that publishes and handles events through a swappable queue: RabbitMQ or Azure Service Bus. Includes an outbox and inbox, retries, dead letters, health checks, correlation IDs and tests against real containers, on SQL Server, PostgreSQL or MySQL."
+2026-12-24T22:53:14.88Z,Chrono.Net.Blazor,0.1.0,Gravicode Studios (led by Kang Fadhil),"Blazor components for Chrono.Net: WebGL (three.js) simulation viewport, live SVG signal plots and a real-time simulation loop for interactive server rendering."
+2026-12-24T22:53:16.297Z,Chrono.Net.Cli,0.1.0,Gravicode Studios (led by Kang Fadhil),"Command-line tool for Chrono.Net: inspect the engine, run and benchmark scenes, export CSV, render PNG/GIF."
+2026-12-24T22:53:17.363Z,Chrono.Net.Rendering,0.1.0,Gravicode Studios (led by Kang Fadhil),"Platform-neutral rendering for Chrono.Net: render meshes from Chrono visual shapes, orbit camera, a multithreaded software rasterizer with shadows, and PNG/GIF export."
+2026-12-24T22:53:18.52Z,Chrono.Net.Samples,0.1.0,Gravicode Studios (led by Kang Fadhil),"Ready-to-run Chrono.Net sample scenes (mechanisms, contacts, robotics, FEA, vehicles) used by the Gallery, CLI and Simulator."
+2026-12-24T22:53:19.71Z,Chrono.Net.Templates,0.1.0,Gravicode Studios (led by Kang Fadhil),"dotnet new templates for Chrono.Net: console simulation (chrono-console), Avalonia desktop app (chrono-avalonia) and Blazor web app (chrono-blazor)."
+2026-12-24T22:54:43.593Z,AotValidation.Bridge,0.2.2,AotValidation Contributors,Optional drop-in compatibility bridge enabling existing FluentValidation-namespace validators to compile with zero reflection and Native AOT via AotValidation. Not affiliated with or endorsed by FluentValidation. Do not reference alongside the official FluentValidation package.
+2026-12-24T23:09:11.323Z,AppUp.Bitbucket,3.0.0,LyuVV,Bitbucket Cloud update source provider for AppUp (repository tags and downloads).
+2026-12-24T23:09:12.453Z,AppUp.Gitee,3.0.0,LyuVV,Gitee Releases update source provider for AppUp.
+2026-12-24T23:09:13.433Z,AppUp.GitHub,3.0.0,LyuVV,GitHub Releases update source provider for AppUp.
+2026-12-24T23:09:14.503Z,AppUp.GitLab,3.0.0,LyuVV,GitLab Releases update source provider for AppUp.
+2026-12-24T23:09:15.56Z,AppUp.GitVerse,3.0.0,LyuVV,GitVerse Releases update source provider for AppUp.
