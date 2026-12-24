@@ -1,0 +1,9 @@
+created_at,package,version,authors,description
+2026-12-24T05:28:30.54Z,Symtech.Observability,1.0.0,Symtech,"Standard Application Insights observability, SmartTelemetryProcessor, and cost-efficient logging/counter extensions for Symtech ASP.NET Core Web apps, .NET Isolated Azure Functions, and Worker Services (.NET 8/9/10+)."
+2026-12-24T05:30:05.487Z,DigitalGulag.Contracts,0.1.0,yaxz67,"Unified StreamJsonRpc contract (IService), DTOs, enums, and error codes for communicating with the DigitalGulag Windows Service."
+2026-12-24T05:30:37.163Z,RedBird.Backends.Breakpoints,2.0.0,Viktor Legodzinski,"Function detours for RedBird through a vectored exception handler (VEH) and software or hardware breakpoints instead of jumps. Windows only, x86 and x64."
+2026-12-24T05:36:03.037Z,Fotile.MessageCenter.SDK,3.0.1,FOTILE,通用消息中台客户端，支持企业微信、钉钉、飞书、微信公众号、邮件、短信、消息提交、查询、按请求编号回查和回调签名校验。
+2026-12-24T05:50:01.32Z,KotoText,0.1.0,eZaKaMihS,"Pure C# text layout and editing kernel for .NET 10, built for custom game engines, self-drawn GUIs, and interactive editors that bring their own font rasterizer and renderer."
+2026-12-24T06:12:51.74Z,UMBFY.Umbraco.Hub,1.0.0,"krishparmar,UMBFY","UMBFY Hub is the shared Umbraco backoffice home for UMBFY packages. It discovers installed UMBFY packages through the shared registry and provides overview, package details, and extensibility hooks for configuration, health, and support."
+2026-12-24T06:12:59.89Z,HKW.Localization,0.1.0,HKW,"A lightweight, zero-reflection, strongly-typed modular localization runtime and source generator for .NET."
+2026-12-24T06:13:01.477Z,HKW.Localization.Avalonia,0.1.0,HKW,"Avalonia UI bindings, markup extensions, RTL FlowDirection and hot-reload integration for HKW.Localization."
