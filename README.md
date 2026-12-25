@@ -12,33 +12,32 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 18:20 UTC
+## Latest list — 2026-12-25 19:22 UTC
 
-New packages created between 2026-12-25 17:21 UTC and 2026-12-25 18:20 UTC.
+New packages created between 2026-12-25 18:20 UTC and 2026-12-25 19:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-25T18-20-56-327636Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-25T19-22-05-717379Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-25 17:24:46 | [Cvrkode](https://www.nuget.org/packages/Cvrkode) | 1.0.0 | Rishah ApS (cvrkode) | Klient til cvrkode: danske CVR-data (virksomheder, P-enheder, regnskaber, ejere… |
-| 2026-12-25 17:41:56 | [Genbox.FastGenetics](https://www.nuget.org/packages/Genbox.FastGenetics) | 0.1.0 | Ian Qvist | A general-purpose genetic algorithm engine with pluggable selection, crossover,… |
-| 2026-12-25 17:49:51 | [DylansTechStack.Pro.Operators.Postgres](https://www.nuget.org/packages/DylansTechStack.Pro.Operators.Postgres) | 0.75.0 | Dylan Snel | Operators on Postgres with row level security: the SQL function holds_operator_… |
-| 2026-12-25 17:49:54 | [DylansTechStack.Pro.Operators.EntityFramework](https://www.nuget.org/packages/DylansTechStack.Pro.Operators.EntityFramework) | 0.75.0 | Dylan Snel | Stores Operators with Entity Framework Core: the tables Operators, OperatorRole… |
-| 2026-12-25 17:49:57 | [DylansTechStack.Pro.Operators](https://www.nuget.org/packages/DylansTechStack.Pro.Operators) | 0.75.0 | Dylan Snel | The operators of an application: the staff who run it. Each operator has an add… |
-| 2026-12-25 17:50:00 | [DylansTechStack.Pro.Operators.DataLoaders](https://www.nuget.org/packages/DylansTechStack.Pro.Operators.DataLoaders) | 0.75.0 | Dylan Snel | A GreenDonut DataLoader over the service of Operators: operators by id. Each ba… |
-| 2026-12-25 17:50:03 | [DylansTechStack.Pro.Operators.Abstractions](https://www.nuget.org/packages/DylansTechStack.Pro.Operators.Abstractions) | 0.75.0 | Dylan Snel | The value objects of Operators: the address, the name, the note, the key of a r… |
-| 2026-12-25 17:50:06 | [DylansTechStack.Pro.Erasure.EntityFramework](https://www.nuget.org/packages/DylansTechStack.Pro.Erasure.EntityFramework) | 0.75.0 | Dylan Snel | Stores Erasure with Entity Framework Core: the tables ErasureRequests, ErasureS… |
-| 2026-12-25 17:50:09 | [DylansTechStack.Pro.Erasure.Abstractions](https://www.nuget.org/packages/DylansTechStack.Pro.Erasure.Abstractions) | 0.75.0 | Dylan Snel | The value objects of Erasure: the scope, the module, the legal basis, the reaso… |
-| 2026-12-25 17:50:11 | [DylansTechStack.Pro.Erasure](https://www.nuget.org/packages/DylansTechStack.Pro.Erasure) | 0.75.0 | Dylan Snel | The requests to erase the personal data of a person. A request has a scope, a l… |
-| 2026-12-25 17:50:14 | [DylansTechStack.Pro.Tenancy.SupportAccess.Abstractions](https://www.nuget.org/packages/DylansTechStack.Pro.Tenancy.SupportAccess.Abstractions) | 0.75.0 | Dylan Snel | The value objects of Support access: the reason of a request, the note of a con… |
-| 2026-12-25 17:50:20 | [DylansTechStack.Pro.Tenancy.SupportAccess](https://www.nuget.org/packages/DylansTechStack.Pro.Tenancy.SupportAccess) | 0.75.0 | Dylan Snel | Support access to a tenant, with the consent of a seat. An operator of the appl… |
-| 2026-12-25 17:50:38 | [DylansTechStack.Pro.Tenancy.SupportAccess.EntityFramework](https://www.nuget.org/packages/DylansTechStack.Pro.Tenancy.SupportAccess.EntityFramework) | 0.75.0 | Dylan Snel | Stores support access with Entity Framework Core: the tables SupportRequests, S… |
-| 2026-12-25 17:51:07 | [EfCoreQueryAnalyzers](https://www.nuget.org/packages/EfCoreQueryAnalyzers) | 1.0.0 | Dawid | Roslyn analyzers that catch EF Core query mistakes at compile time: queries ins… |
-| 2026-12-25 17:53:09 | [NuvTools.Notification.WhatsApp](https://www.nuget.org/packages/NuvTools.Notification.WhatsApp) | 11.0.0 | Nuv Tools | Abstraction library for WhatsApp in .NET applications. Defines the contracts to… |
-| 2026-12-25 17:54:05 | [WorkerServiceTemplate.ProductionReady](https://www.nuget.org/packages/WorkerServiceTemplate.ProductionReady) | 1.0.0 | Dawid | dotnet new worker-pro: a background worker with health endpoints, graceful shut… |
-| 2026-12-25 17:58:14 | [Pmad.LocalApi.AspNetCore](https://www.nuget.org/packages/Pmad.LocalApi.AspNetCore) | 0.1.1 | Julien Etelain | ASP.NET Core authentication, DataProtection-encrypted Web UI cookie, OTP-to-coo… |
-| 2026-12-25 18:01:36 | [NuvTools.Notification.WhatsApp.Meta](https://www.nuget.org/packages/NuvTools.Notification.WhatsApp.Meta) | 11.0.0 | Nuv Tools | Meta WhatsApp Business Platform (Cloud API) implementation for NuvTools.Notific… |
-| 2026-12-25 18:09:19 | [Fizibox.Luna.Sdk](https://www.nuget.org/packages/Fizibox.Luna.Sdk) | 2026.12.309.2 | Fizibox Corp | Hợp đồng (contract) để nhà phát triển bên thứ ba viết tool/plugin in-process ch… |
+| 2026-12-25 18:23:30 | [lispish-web](https://www.nuget.org/packages/lispish-web) | 0.2.2 | Alex Henderson | Runs Lispish programs that serve HTTP, on ASP.NET Core. |
+| 2026-12-25 18:23:31 | [lispish](https://www.nuget.org/packages/lispish) | 0.2.2 | Alex Henderson | Lispish, a Lisp on .NET: a REPL, a script runner and a formatter. |
+| 2026-12-25 18:29:51 | [NuvTools.Notification.Chat](https://www.nuget.org/packages/NuvTools.Notification.Chat) | 11.0.0 | Nuv Tools | Abstraction library for chat channels in .NET applications. Defines the contrac… |
+| 2026-12-25 18:31:39 | [Sanitizer.Html](https://www.nuget.org/packages/Sanitizer.Html) | 1.1.0 | AlexFlexer | A .NET library for sanitizing HTML and electronic documents by removing scripts… |
+| 2026-12-25 18:31:41 | [Sanitizer.Pdf](https://www.nuget.org/packages/Sanitizer.Pdf) | 1.1.0 | AlexFlexer | A .NET library for aggressively sanitizing PDF documents by stripping embedded… |
+| 2026-12-25 18:37:03 | [NuvTools.Notification.Chat.WhatsApp.Meta](https://www.nuget.org/packages/NuvTools.Notification.Chat.WhatsApp.Meta) | 11.0.0 | Nuv Tools | WhatsApp implementation for NuvTools.Notification.Chat, through the Meta WhatsA… |
+| 2026-12-25 18:44:37 | [MVFC.Aspire.Helpers.Solace](https://www.nuget.org/packages/MVFC.Aspire.Helpers.Solace) | 14.0.0 | Marcus Vinicius de Freitas Co… | Helpers para Solace Event Broker (Standard) em projetos .NET Aspire, com provis… |
+| 2026-12-25 18:44:38 | [MVFC.Aspire.Helpers.Vault](https://www.nuget.org/packages/MVFC.Aspire.Helpers.Vault) | 14.0.0 | Marcus Vinicius de Freitas Co… | Helpers para HashiCorp Vault em projetos .NET Aspire, com inicialização automát… |
+| 2026-12-25 18:55:11 | [Devart.Data.GoogleSheets](https://www.nuget.org/packages/Devart.Data.GoogleSheets) | 1.0.277 | Devart | dotConnect for Google Sheets is an ADO.NET provider for working with Google She… |
+| 2026-12-25 18:55:14 | [Devart.Data.GoogleSheets.EFCore](https://www.nuget.org/packages/Devart.Data.GoogleSheets.EFCore) | 1.0.277.11 | Devart | dotConnect for Google Sheets is an ADO.NET provider for working with Google She… |
+| 2026-12-25 18:55:27 | [Devart.Data.HubSpot](https://www.nuget.org/packages/Devart.Data.HubSpot) | 1.0.277 | Devart | dotConnect for HubSpot is an ADO.NET provider for working with HubSpot data thr… |
+| 2026-12-25 18:55:30 | [Devart.Data.HubSpot.EFCore](https://www.nuget.org/packages/Devart.Data.HubSpot.EFCore) | 1.0.277.11 | Devart | dotConnect for HubSpot is an ADO.NET provider for working with HubSpot data thr… |
+| 2026-12-25 19:01:56 | [Devart.Data.Zendesk](https://www.nuget.org/packages/Devart.Data.Zendesk) | 1.0.277 | Devart | dotConnect for Zendesk is an ADO.NET provider for working with Zendesk data thr… |
+| 2026-12-25 19:01:59 | [Devart.Data.Zendesk.EFCore](https://www.nuget.org/packages/Devart.Data.Zendesk.EFCore) | 1.0.277.11 | Devart | dotConnect for Zendesk is an ADO.NET provider for working with Zendesk data thr… |
+| 2026-12-25 19:04:18 | [DylansTechStack.Pro.Jobs.EntityFramework](https://www.nuget.org/packages/DylansTechStack.Pro.Jobs.EntityFramework) | 0.76.0 | Dylan Snel | Stores Jobs with Entity Framework Core: the table Jobs with its indexes, the re… |
+| 2026-12-25 19:04:20 | [DylansTechStack.Pro.Jobs](https://www.nuget.org/packages/DylansTechStack.Pro.Jobs) | 0.76.0 | Dylan Snel | Background jobs in the database of the application. The save of the change also… |
+| 2026-12-25 19:04:40 | [DylansTechStack.Pro.DocumentConversion](https://www.nuget.org/packages/DylansTechStack.Pro.DocumentConversion) | 0.76.0 | Dylan Snel | Converts a Word document to a PDF through IDocumentConverter. The first provide… |
+| 2026-12-25 19:11:41 | [Uremot](https://www.nuget.org/packages/Uremot) | 0.1.0 | Uremot | Hire AI agents from your own program, send them work and get answers your code… |
 
 ## Data source
 
