@@ -1,0 +1,9 @@
+created_at,package,version,authors,description
+2026-12-25T16:29:16.153Z,Flare.Components.LikeC4,0.74.0,FrigaT,"Flare LikeC4 viewer for the Flare Blazor component library: parses the LikeC4 DSL, lays out the architecture map, and offers zoom, flows, focus, legend and details over theme tokens."
+2026-12-25T16:30:44.56Z,ArmadaAI,2.0.0,jchristn,CLI interface for Armada multi-agent orchestration
+2026-12-25T16:37:33.643Z,PriceListImporter,1.1.0,Dawid,"Reads messy supplier price lists (CSV and XLSX): finds the header row, works out which columns hold the part code, description, price, pack size, barcode, VAT rate and brand, parses prices in any common format, and reports every row it could not read. Async, with size limits and zip-bomb protection…"
+2026-12-25T16:41:16.28Z,Muundo.Client,0.1.0,Kionowo,Thin HTTP client for the muundo analysis server (muundo-server)
+2026-12-25T16:49:11.553Z,LLamaServer.Client,1.0.0,worndown,"A .NET client for llama-server with model management, chat completions, embeddings, and reranking. Integrates with Microsoft.Extensions.AI."
+2026-12-25T16:57:05.667Z,Octri,1.0.0,Octri,"Error and performance monitoring for .NET. Reports exceptions with source context, application events and request spans to Octri, with credentials and personal data redacted before they leave the process."
+2026-12-25T16:57:07.453Z,Octri.AspNetCore,1.0.0,Octri,"ASP.NET Core middleware for Octri monitoring. Times every request, reports unhandled exceptions, and joins both to the trace the caller started."
+2026-12-25T16:58:25.703Z,Resto.Front.Api.CambridgeClubPlugin.V9,1.0.1,Diakonov Denis,Плагин автоматического запуска повременной тарификации в заказах для Cambridge Club

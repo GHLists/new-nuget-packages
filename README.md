@@ -12,22 +12,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 16:22 UTC
+## Latest list — 2026-12-25 17:21 UTC
 
-New packages created between 2026-12-25 15:22 UTC and 2026-12-25 16:22 UTC.
+New packages created between 2026-12-25 16:22 UTC and 2026-12-25 17:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-25T16-22-25-180108Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-25T17-21-00-424974Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-25 15:23:01 | [ThermalInk](https://www.nuget.org/packages/ThermalInk) | 4.0.0 | Luke Paireepinart | Community-maintained ESC/POS library for .NET 10/11 (fork of ESC-POS.NET). Impl… |
-| 2026-12-25 15:23:14 | [ThermalInk.Imaging](https://www.nuget.org/packages/ThermalInk.Imaging) | 4.0.0 | Luke Paireepinart | Optional broad-format image package for ThermalInk. Uses SkiaSharp to decode We… |
-| 2026-12-25 15:31:50 | [DotNetMap.Visualizer](https://www.nuget.org/packages/DotNetMap.Visualizer) | 1.0.1 | Vishal Dodekar | Lightweight ASP.NET Core middleware that visualizes classes, interfaces, enums,… |
-| 2026-12-25 15:40:04 | [NwUi.Cli](https://www.nuget.org/packages/NwUi.Cli) | 0.1.0 | Mattias Engman | Adds NetWasm.UI Kit components (styled, accessible, Tailwind CSS v4) to a NetWa… |
-| 2026-12-25 15:40:05 | [NwUi.Icons](https://www.nuget.org/packages/NwUi.Icons) | 0.1.0 | Mattias Engman | The Lucide icons as C# values and an Icon component for NetWasm.UI. An app only… |
-| 2026-12-25 15:40:05 | [NwUi.Tailwind](https://www.nuget.org/packages/NwUi.Tailwind) | 0.1.0 | Mattias Engman | Tailwind CSS v4 for .NET projects without Node: downloads the pinned standalone… |
-| 2026-12-25 15:46:55 | [MyfirstNuget_CBMS](https://www.nuget.org/packages/MyfirstNuget_CBMS) | 1.0.0 | CBMS | CBMS Class Library |
-| 2026-12-25 15:48:50 | [SqlTools.QueryBreakdown.SqlAnywhere](https://www.nuget.org/packages/SqlTools.QueryBreakdown.SqlAnywhere) | 0.7.0 | Lambda Associates | SAP SQL Anywhere specific implementations for SqlTools, built on SqlTools.SqlSe… |
+| 2026-12-25 16:29:16 | [Flare.Components.LikeC4](https://www.nuget.org/packages/Flare.Components.LikeC4) | 0.74.0 | FrigaT | Flare LikeC4 viewer for the Flare Blazor component library: parses the LikeC4 D… |
+| 2026-12-25 16:30:44 | [ArmadaAI](https://www.nuget.org/packages/ArmadaAI) | 2.0.0 | jchristn | CLI interface for Armada multi-agent orchestration |
+| 2026-12-25 16:37:33 | [PriceListImporter](https://www.nuget.org/packages/PriceListImporter) | 1.1.0 | Dawid | Reads messy supplier price lists (CSV and XLSX): finds the header row, works ou… |
+| 2026-12-25 16:41:16 | [Muundo.Client](https://www.nuget.org/packages/Muundo.Client) | 0.1.0 | Kionowo | Thin HTTP client for the muundo analysis server (muundo-server) |
+| 2026-12-25 16:49:11 | [LLamaServer.Client](https://www.nuget.org/packages/LLamaServer.Client) | 1.0.0 | worndown | A .NET client for llama-server with model management, chat completions, embeddi… |
+| 2026-12-25 16:57:05 | [Octri](https://www.nuget.org/packages/Octri) | 1.0.0 | Octri | Error and performance monitoring for .NET. Reports exceptions with source conte… |
+| 2026-12-25 16:57:07 | [Octri.AspNetCore](https://www.nuget.org/packages/Octri.AspNetCore) | 1.0.0 | Octri | ASP.NET Core middleware for Octri monitoring. Times every request, reports unha… |
+| 2026-12-25 16:58:25 | [Resto.Front.Api.CambridgeClubPlugin.V9](https://www.nuget.org/packages/Resto.Front.Api.CambridgeClubPlugin.V9) | 1.0.1 | Diakonov Denis | Плагин автоматического запуска повременной тарификации в заказах для Cambridge… |
 
 ## Data source
 
