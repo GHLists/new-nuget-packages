@@ -1,0 +1,7 @@
+created_at,package,version,authors,description
+2026-12-25T20:29:21.517Z,Microfon.Papoi,1.0.0,Microfon.Papoi,"Справочник команд, SQL-примеров и готовых решений для PostgreSQL, ASP.NET Core MVC и Entity Framework Core на .NET 8."
+2026-12-25T20:33:31.6Z,Mascaron.Maker,0.1.0,nullkelvin,"Turn a portrait photo into an animated 3D face made of dots, for the Mascaron player. Runs on the device, with no native library."
+2026-12-25T20:33:32.417Z,Mascaron.Wpf,0.1.0,nullkelvin,A WPF element that shows a living face made of dots.
+2026-12-25T20:33:33.27Z,Mascaron,0.1.0,nullkelvin,"A living face made of dots for WPF, WinUI, MAUI, Avalonia, Unity or any pixel buffer. It looks around, thinks, laughs and moves its lips."
+2026-12-25T20:43:31.183Z,Vestigium-CLI,1.0.0,Vestigium,Package Description
+2026-12-25T21:00:58.263Z,Sawabona.Sdk,0.1.0,Kionowo,"Client SDK for the Sawabona licensing engine: validate a licence over HTTPS, verify the signed Ed25519 entitlement, gate features, track usage with an offline buffer, read offline licence tokens, and manage subscriptions from your server. The geometric proof is computed by the shared sawabona-proof…"
