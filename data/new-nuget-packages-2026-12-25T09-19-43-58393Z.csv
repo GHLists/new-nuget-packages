@@ -1,0 +1,27 @@
+created_at,package,version,authors,description
+2026-12-25T08:39:26.67Z,OfficeOpenXml,0.1.0,https://github.com/Papyrine/OfficeOpenXml/graphs/contributors,"A .NET library for reading, writing and validating Word, Excel and PowerPoint files (docx, xlsx and pptx). Office is not required. This is a fork of Microsoft's Open XML SDK. It is not maintained or supported by Microsoft. This one package replaces DocumentFormat.OpenXml, DocumentFormat.OpenXml.Fra…"
+2026-12-25T08:46:15.02Z,Pfpack.Core.Unit,5.0.0,"Andrei Sergeev, Pavel Moskovoy",Pfpack Core.Unit is a core library for .NET consisting of Unit type targeted for use in functional programming.
+2026-12-25T08:46:36.717Z,EsUtil.Feature.AreaSelector.Core,0.16.0,tomokuni,領域選択の複合コントロール（選択矩形 + 暗転マスク + ルーペ）の UI 非依存の設定・状態・破線の幾何・付加情報ラベルの配置。
+2026-12-25T08:46:40.63Z,EsUtil.Feature.CropView.Core,0.16.0,tomokuni,画像の表示と領域選択（選択矩形 + ルーペ + ズームビュー）を組み合わせる複合コントロールの UI 非依存の設定・状態・子コントロールへの値の解決。
+2026-12-25T08:46:52.303Z,EsUtil.Feature.ZoomView.Core,0.16.0,tomokuni,ズーム・パン可能な画像表示ビューポートの UI 非依存の状態管理・遷移計算・外観。
+2026-12-25T08:46:57.9Z,EsUtil.Ui.AvaloniaUI.AreaSelector,0.16.0,tomokuni,領域選択の複合コントロール（選択矩形 + 暗転マスク + ルーペ）の Avalonia UI 版コントロール。
+2026-12-25T08:47:01.81Z,EsUtil.Ui.AvaloniaUI.CropView,0.16.0,tomokuni,画像の表示と領域選択（ズームビュー + 領域選択コントロール）を組み合わせる Avalonia UI 版の複合コントロール。
+2026-12-25T08:47:09.497Z,EsUtil.Ui.AvaloniaUI.ZoomView,0.16.0,tomokuni,ズーム・パン可能な画像表示ビューポートの AvaloniaUI 版コントロール。
+2026-12-25T08:47:11.743Z,EsUtil.Ui.MewUI.AreaSelector,0.16.0,tomokuni,領域選択の複合コントロール（選択矩形 + 暗転マスク + ルーペ）の MewUI 版コントロール。
+2026-12-25T08:47:15.08Z,EsUtil.Ui.MewUI.CropView,0.16.0,tomokuni,画像の表示と領域選択（ズームビュー + 領域選択コントロール）を組み合わせる MewUI 版の複合コントロール。
+2026-12-25T08:47:23.543Z,EsUtil.Ui.MewUI.ZoomView,0.16.0,tomokuni,ズーム・パン可能な画像表示ビューポートの MewUI 版コントロール。
+2026-12-25T08:47:26.1Z,EsUtil.Ui.WinForms.AreaSelector,0.16.0,tomokuni,領域選択の複合コントロール（選択矩形 + 暗転マスク + ルーペ）の WinForms 版コントロール。
+2026-12-25T08:47:27.48Z,EsUtil.Ui.WinForms.CropView,0.16.0,tomokuni,画像の表示と領域選択（ズームビュー + 領域選択コントロール）を組み合わせる WinForms 版の複合コントロール。
+2026-12-25T08:47:35.587Z,EsUtil.Ui.WinForms.ZoomView,0.16.0,tomokuni,ズーム・パン可能な画像表示ビューポートの WinForms 版コントロール。
+2026-12-25T08:47:38.183Z,EsUtil.Ui.WinUI3.AreaSelector,0.16.0,tomokuni,領域選択の複合コントロール（選択矩形 + 暗転マスク + ルーペ）の WinUI 3 版コントロール。
+2026-12-25T08:47:42.11Z,EsUtil.Ui.WinUI3.CropView,0.16.0,tomokuni,画像の表示と領域選択（ズームビュー + 領域選択コントロール）を組み合わせる WinUI 3 版の複合コントロール。
+2026-12-25T08:47:50.683Z,EsUtil.Ui.WinUI3.ZoomView,0.16.0,tomokuni,ズーム・パン可能な画像表示ビューポートの WinUI3 版コントロール。
+2026-12-25T08:50:37.88Z,FrameFlux.AwAUI,0.4.0,FrameFlux,"AwAUI cross-platform media playback controls and hardware rendering backends (Windows D3D11, Linux DMA-BUF/X11, Android HardwareBuffer/SurfaceView, and SoftwareBitmap fallback) for FrameFlux."
+2026-12-25T08:59:43.653Z,PSI8.Infrastructure.Jobs,1.0.0,PSI8.Infrastructure.Jobs,Package Description
+2026-12-25T09:04:41.713Z,LinKit.AI,1.0.0,Linh Nguyen,"Provider-agnostic AI building blocks for LinKit: chat completions, tool-calling agent loop, embeddings, vector index and an offline deterministic provider."
+2026-12-25T09:07:11.8Z,Lolitacoding.Nacos,0.1.0,Lolitacoding,"Modern .NET client SDK for Nacos 3.x: configuration center, service registration and discovery, and distributed locking."
+2026-12-25T09:07:12.27Z,Lolitacoding.Nacos.AspNetCore,0.1.0,Lolitacoding,Automatic Nacos service registration and deregistration for ASP.NET Core applications.
+2026-12-25T09:07:12.633Z,Lolitacoding.Nacos.Extensions.Configuration,0.1.0,Lolitacoding,IConfiguration provider for Lolitacoding.Nacos with hot reload through IChangeToken.
+2026-12-25T09:07:13.017Z,Lolitacoding.Nacos.Extensions.DependencyInjection,0.1.0,Lolitacoding,"Dependency injection extensions for Lolitacoding.Nacos: AddNacos, options binding and validation, client lifetime management."
+2026-12-25T09:07:13.393Z,Lolitacoding.Nacos.Extensions.ServiceDiscovery,0.1.0,Lolitacoding,Microsoft.Extensions.ServiceDiscovery integration for Lolitacoding.Nacos: resolve service endpoints from the Nacos registry.
+2026-12-25T09:08:20.343Z,LogNet4,1.0.1,LogNet4,LogNet4 description
