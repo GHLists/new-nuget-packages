@@ -1,0 +1,30 @@
+created_at,package,version,authors,description
+2026-12-25T19:28:49.847Z,CBMS_V4_Foundation,1.0.0,CBMS_V4_Foundation,Package Description
+2026-12-25T19:35:29.117Z,Codezerg.DirectHtml.AspNetCore,1.0.0,codezerg,"Return Codezerg.DirectHtml pages from ASP.NET Core endpoints with Results.Html(h => ...), stream long pages, and read and set htmx headers. Works with Native AOT and one-file apps (dotnet run app.cs)."
+2026-12-25T19:35:29.803Z,Codezerg.DirectHtml,1.0.0,codezerg,"HTML written straight to the output from plain C# functions. About as fast as a hand-written StringBuilder, and nothing is allocated for the page's structure. No templates, no build step. Every htmx attribute included."
+2026-12-25T19:43:54.81Z,PdfBuildEngine,0.1.0,Peter537,Managed C# library for generating tagged PDF documents.
+2026-12-25T19:45:23.203Z,CommunityToolkit.Uno.Animations,9.0.261223-preview1,Microsoft.Toolkit,"A collection of implicit, composition and connected animation helpers and builders."
+2026-12-25T19:45:24.48Z,CommunityToolkit.Uno.Collections,9.0.261223-preview1,Microsoft.Toolkit,This package contains the AdvancedCollectionView and IncrementalLoadingCollection.
+2026-12-25T19:45:25.093Z,CommunityToolkit.Uno.Controls.ColorPicker,9.0.261223-preview1,Microsoft.Toolkit,"An extended color picker that enables picking a color using a spectrum, sliders, or text input."
+2026-12-25T19:45:25.71Z,CommunityToolkit.Uno.Controls.HeaderedControls,9.0.261223-preview1,Microsoft.Toolkit,"This package contains controls such as HeaderedItemsControl, HeaderedTreeView, and HeaderedContentControl."
+2026-12-25T19:45:26.31Z,CommunityToolkit.Uno.Controls.LayoutTransformControl,9.0.261223-preview1,Microsoft.Toolkit,The LayoutTransformControl is a control that supports transformations on FrameworkElement as if applied by LayoutTransform.
+2026-12-25T19:45:26.84Z,CommunityToolkit.Uno.Controls.MetadataControl,9.0.261223-preview1,Microsoft.Toolkit,The MetadataControl control displays a list of labels and hyper-links separated by a bullet.
+2026-12-25T19:45:27.4Z,CommunityToolkit.Uno.Controls.Primitives,9.0.261223-preview1,Microsoft.Toolkit,"Primitive layout controls such as SwitchPresenter, UniformGrid, WrapLayout, StaggeredPanel, WrapPanel, DockPanel, ConstrainedBox and more."
+2026-12-25T19:45:27.94Z,CommunityToolkit.Uno.Controls.RadialGauge,9.0.261223-preview1,Microsoft.Toolkit,The Radial Gauge Control displays a value in a certain range using a needle on a circular face.
+2026-12-25T19:45:28.527Z,CommunityToolkit.Uno.Controls.RangeSelector,9.0.261223-preview1,Microsoft.Toolkit,A double Slider control that allows the user to select a sub-range of values from a larger range of values.
+2026-12-25T19:45:29.067Z,CommunityToolkit.Uno.Controls.Segmented,9.0.261223-preview1,Microsoft.Toolkit,A common UI control to configure a view or setting.
+2026-12-25T19:45:30.257Z,CommunityToolkit.Uno.Controls.SettingsControls,9.0.261223-preview1,Microsoft.Toolkit,Create a Windows 11 style settings experiences with these controls.
+2026-12-25T19:45:30.81Z,CommunityToolkit.Uno.Controls.Sizers,9.0.261223-preview1,Microsoft.Toolkit,Resize various parts of your UI easily in a consistent fashion.
+2026-12-25T19:45:31.41Z,CommunityToolkit.Uno.Controls.TabbedCommandBar,9.0.261223-preview1,Microsoft.Toolkit,"Display multiple CommandBars in the same space using tabs, like Microsoft Office's ribbon."
+2026-12-25T19:45:31.94Z,CommunityToolkit.Uno.Controls.TokenizingTextBox,9.0.261223-preview1,Microsoft.Toolkit,A text input control that auto-suggests and displays token items.
+2026-12-25T19:45:32.5Z,CommunityToolkit.Uno.Converters,9.0.261223-preview1,Microsoft.Toolkit,Commonly used converters that allow the data to be modified as it passes through the binding engine.
+2026-12-25T19:45:33.107Z,CommunityToolkit.Uno.DeveloperTools,9.0.261223-preview1,Microsoft.Toolkit,The FocusTracker and AlignmentGrid help you to get more information about aligning UI elements.
+2026-12-25T19:45:33.65Z,CommunityToolkit.Uno.Extensions,9.0.261223-preview1,Microsoft.Toolkit,"This package contains various Extensions for text, framework components (dispatcher, visual tree, FrameworkElement, etc.), visual transforms, shadows, ScrollViewer, ListViewBase, and more."
+2026-12-25T19:45:34.183Z,CommunityToolkit.Uno.Helpers,9.0.261223-preview1,Microsoft.Toolkit,"This package contains various helpers for Colors, Network, Camera, WeakEventListener, PackageVersion, ScreenUnit and more."
+2026-12-25T19:45:34.787Z,CommunityToolkit.Uno.Triggers,9.0.261223-preview1,Microsoft.Toolkit,A collection of custom visual State Triggers.
+2026-12-25T20:09:23.94Z,Tronnx.Ocr.Core,2.0.0,Edit Schönperger,Tronnx.Ocr core pipeline (detection + recognition) without bundled models or native ONNX Runtime. Most users should reference the Tronnx.Ocr package instead.
+2026-12-25T20:10:18.45Z,Tronnx.Ocr.Models.Latin,2.0.0,Edit Schönperger,"PP-OCRv5 mobile detection + Latin-script recognition models (32 languages incl. English, German, French, Hungarian, Polish, Czech) for Tronnx.Ocr. Models: Apache 2.0, © PaddlePaddle Authors."
+2026-12-25T20:10:37.707Z,Tronnx.Ocr.Pdf,2.0.0,Edit Schönperger,"Searchable PDF and highlighting for Tronnx.Ocr: images or scanned PDFs in, PDF with an invisible, selectable and searchable text layer out. Full Unicode (incl. Hungarian ő/ű) via an embedded font subset. Apache 2.0, no AGPL dependencies."
+2026-12-25T20:13:06.76Z,AgentGate.Connect,1.0.0,Ben Brown,"Expose ASP.NET Core operations through MCP, WebMCP and A2A. Register tools with explicit access policies, import OpenAPI operations, connect existing services and verify discovery with the native C# Doctor API."
+2026-12-25T20:13:09.277Z,AgentGate.Connect.Doctor,1.0.0,Ben Brown,"Inspect website discovery, test MCP connections over HTTP or local stdio and compare tool listings in CI. This .NET tool bundles the AgentGate Connect SDK and runs without Node.js."
+2026-12-25T20:16:01.727Z,GitLabel,0.3.0,Anton Kantyshev,"Embed Git tags, commit hashes, branches and a display version as C# constants using MSBuild. Supports automatic detection, manual values and per-field overrides without runtime dependencies."
