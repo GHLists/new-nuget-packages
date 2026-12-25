@@ -1,0 +1,9 @@
+created_at,package,version,authors,description
+2026-12-25T00:36:57.777Z,Wolfe.Toolbox,0.1.0,Tom Wolfe,Small building blocks shared between projects.
+2026-12-25T00:37:35.447Z,PipeEx.ResultChaining,0.1.0,Timon Krebs,"Railway oriented chaining of methods that can succeed or fail, without exceptions for control flow."
+2026-12-25T00:43:12.357Z,GoNet.Modules.Helm.Kube,3.19.0.1,Roman Lytvyn,"Helm cluster access for .NET: resource lists, create/update/delete with three-way merge patches, readiness waiting and hook watching, a C# rewrite of helm.sh/helm/v3 pkg/kube."
+2026-12-25T00:48:44.8Z,GoNet.Modules.Helm.Actions,3.19.0.1,Roman Lytvyn,"Helm release operations for .NET: install, upgrade, rollback, uninstall, list, history, status, show, pull, push, package, lint and test, a C# rewrite of helm.sh/helm/v3 pkg/action."
+2026-12-25T00:55:26.58Z,TKWF.Ext.SmsCode.Abstractions,0.1.0,LoongBa.cn 龙爸出品,TKWF 短信验证码契约抽象（SmsCode.Abstractions——ISmsCodeService / ISmsSender / SmsMessage / SmsScenes / 结果类型 / ISmsCodeScopeResolver）——零实体零 SG1，契约包供跨扩展消费（AuthCenter 短信委托）与消费方实现发送渠道
+2026-12-25T00:55:31.227Z,TKWF.Sms.Abstractions,0.1.0,LoongBa.cn 龙爸出品,TKWF 短信投递契约抽象：ISmsTransport / SmsDispatchRequest / 回执 / 类型化异常 / 手机号 E.164 归一化——零框架引用（纯 BCL），供 TKWF.Sms.* 提供方库与扩展消费
+2026-12-25T00:55:31.76Z,TKWF.Sms.Aliyun,0.1.0,LoongBa.cn 龙爸出品,TKWF 阿里云短信提供方：ACS3-HMAC-SHA256（V3）请求签名 + SendSms(2017-05-25) + 模板/参数映射——零第三方 SDK（纯 HttpClient），实现 TKWF.Sms.Abstractions.ISmsTransport
+2026-12-25T00:55:32.25Z,TKWF.Sms.TencentCloud,0.1.0,LoongBa.cn 龙爸出品,TKWF 腾讯云短信提供方：TC3-HMAC-SHA256 请求签名 + SendSms(2021-01-11) + 模板/参数映射——零第三方 SDK（纯 HttpClient），实现 TKWF.Sms.Abstractions.ISmsTransport
