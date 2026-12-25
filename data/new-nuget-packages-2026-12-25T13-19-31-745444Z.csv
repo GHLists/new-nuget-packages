@@ -1,0 +1,31 @@
+created_at,package,version,authors,description
+2026-12-25T12:27:47.003Z,MasterX.Observability.Abstractions,3.1.3,master-X (Marco Sena),"Shared options, provider registrations, and configuration contracts for MasterX observability."
+2026-12-25T12:27:51.96Z,MasterX.Observability.Core,3.1.3,master-X (Marco Sena),Provider-neutral configuration and startup validation for MasterX observability.
+2026-12-25T12:27:53.59Z,SmartPdf.Core,0.1.0,SmartPdf Contributors,"Pure managed .NET PDF creation engine — declarative AST, JSON parity, and validator-driven PDF standard coverage."
+2026-12-25T12:27:54.27Z,SmartPdf.Barcodes,0.1.0,SmartPdf Contributors,"Pure managed vector QR codes (including SEPA/EPC GiroCode) and 1D barcodes (Code 128, EAN-13) for SmartPdf — zero native dependencies, AOT and WASM safe."
+2026-12-25T12:27:54.947Z,SmartPdf.Svg,0.1.0,SmartPdf Contributors,"Pure managed SVG-to-vector importer for SmartPdf (zero native dependencies, AOT and WASM safe)."
+2026-12-25T12:27:55.46Z,SmartPdf,0.1.0,SmartPdf Contributors,Create PDFs from C# or JSON with no setup: the SmartPdf engine with default fonts and SVG images.
+2026-12-25T12:27:56.01Z,SmartPdf.EInvoice,0.1.0,SmartPdf Contributors,"ZUGFeRD, Factur-X and XRechnung e-invoices for SmartPdf: typed invoice model and CII XML (pure managed, AOT and WASM safe)."
+2026-12-25T12:27:56.63Z,SmartPdf.Signatures,0.1.0,SmartPdf Contributors,PAdES digital signatures for SmartPdf using incremental PDF updates and System.Security.Cryptography.Pkcs.
+2026-12-25T12:27:56.963Z,MasterX.Observability,3.1.3,master-X (Marco Sena),Configuration-driven observability orchestration for MasterX applications.
+2026-12-25T12:27:57.46Z,SmartPdf.Fonts.Default,0.1.0,SmartPdf Contributors,"Noto Sans Regular, Bold and Italic for SmartPdf. Code under Apache-2.0, fonts under SIL OFL 1.1."
+2026-12-25T12:31:58.603Z,Doraemon.DahengImaging.Galaxy.Net,2.5.2509.9041,Doraemon,GalaxySDK 版本：2.5.2509.9041；GxIAPI 版本：2.0.2508.8211；GxIAPINET 版本：1.0.2508.8201。运行时需安装大恒图像 GalaxySDK。
+2026-12-25T12:32:24.427Z,XenoAtom.Interop.harfbuzz,1.0.0,Alexandre Mutel,This package provides a low-level and modern .NET P/Invoke wrapper around the HarfBuzz text shaping library.
+2026-12-25T12:33:12.863Z,Doraemon.Hikrobot.MVS.Net,5.1.0,Doraemon,MVS 版本：5.1.0；SDK 版本：4.8.2.2；程序集版本：4.8.1.0。运行时需安装海康机器人 MVS Runtime。
+2026-12-25T13:08:01.693Z,Paradise.Rendering.ShaderReload,0.76.0,ParadiseEngine,"Shader hot reload for development builds: recompiles a changed Slang file, and every program that includes a changed header, off the render thread with the build's own slangc arguments and WGSL patch, then replaces the PBR renderer's custom material programs between frames. A development tool: the…"
+2026-12-25T13:08:11.947Z,Cropex.Base,10.0.40,Robert Persson,"A library with basic utility function and utilities, used by other Cropex libraries."
+2026-12-25T13:08:13.963Z,Cropex.Draw,10.0.40,Robert Persson,Drawing in 2d functionallity for Cropex framework
+2026-12-25T13:08:13Z,Cropex.Calc,10.0.40,Robert Persson,Geometry and math utilities for Cropex framework.
+2026-12-25T13:08:15.387Z,Cropex.Draw.GDIPlus,10.0.40,Robert Persson,Addon for Cropex.Draw hooking into GDIPlus
+2026-12-25T13:08:16.853Z,Cropex.Draw.GL,10.0.40,Robert Persson,Addon for Cropex.Draw drawing with OpenGL 3.3 core
+2026-12-25T13:08:18.02Z,Cropex.Draw.Skia,10.0.40,Robert Persson,Addon for Cropex.Draw hooking into Skia
+2026-12-25T13:08:19.163Z,Cropex.Forms,10.0.40,Robert Persson,UI functionallity for Cropex framework
+2026-12-25T13:08:20.263Z,Cropex.Forms.Avalonia,10.0.40,Robert Persson,"Avalonia driver for Cropex.Forms (Windows, Linux, macOS)"
+2026-12-25T13:08:21.27Z,Cropex.Forms.WinForms,10.0.40,Robert Persson,WinForms driver for Cropex.Forms (Windows)
+2026-12-25T13:08:22.193Z,Cropex.Nesting,10.0.40,Robert Persson,True shape nesting for Cropex framework
+2026-12-25T13:08:23.103Z,Cropex.OpenGL,10.0.40,Robert Persson,"Minimal OpenGL 3.3 core bindings (function pointers, no dependencies) and the IGLContext interface"
+2026-12-25T13:08:24.347Z,Cropex.Paint,10.0.40,Robert Persson,Cropex paint and graphic utility library.
+2026-12-25T13:08:27.097Z,Cropex.VectorIO,10.0.40,Robert Persson,"Readers for PDF, PostScript, EPS, SVG, EMF, WMF and HP-GL, drawing through Cropex.Draw."
+2026-12-25T13:09:43.053Z,RecursiveAI.OneWasm.JavaScript,0.1.0,"Recursive AI, LLC","The WebAssembly JavaScript API (the WebAssembly object) for OneEcma, the JavaScript engine for .NET, on the OneWasm engine."
+2026-12-25T13:09:43.37Z,RecursiveAI.OneWasm,0.1.0,"Recursive AI, LLC","A WebAssembly engine for .NET in pure C#, written from the specification: run modules inside any .NET program, with limits on memory, call depth and work."
+2026-12-25T13:10:32.907Z,FluentExceptionHandler,0.2.0,Andrey Kolesnichenko,Package Description
