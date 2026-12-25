@@ -1,0 +1,20 @@
+created_at,package,version,authors,description
+2026-12-25T14:26:21.02Z,Niobium.Platform.Notification.Email.SendGrid,5.0.144,Niobium,SendGrid template and attachment notification adapter for .NET.
+2026-12-25T14:26:22.72Z,Niobium.SNS,5.0.144,Niobium,Infrastructure-independent social network capabilities for .NET applications.
+2026-12-25T14:48:14.697Z,BraidDB,1.0.0,BraidDB,"BraidDB core — a POCO-first, SQLite-class embedded graph database for .NET."
+2026-12-25T14:49:13.99Z,BraidDB.Cli,1.0.0,BraidDB.Cli,Command-line tooling for BraidDB (command: braid).
+2026-12-25T14:49:43.45Z,BraidDB.Legacy.SliccDb,1.0.0,BraidDB.Legacy.SliccDb,"One-way, bounded read-only importer for legacy SliccDB snapshots (.sliccdb/.siccdb)."
+2026-12-25T14:50:12.643Z,BraidDB.Mapping.Generator,1.0.0,BraidDB.Mapping.Generator,Compile-time POCO mapping generator for BraidDB (build-time only; no runtime dependency).
+2026-12-25T14:50:39.603Z,BraidDB.Query,1.0.0,BraidDB.Query,"Optional GQL-aligned, Cypher-compatible text query surface for BraidDB."
+2026-12-25T14:57:51.343Z,SkeinDB,1.1.0,SkeinDB contributors,SQLite-class embedded vector database for .NET with a POCO-first API.
+2026-12-25T14:59:13.897Z,Hyperbee.Migrations.Providers.Sqlite,4.1.0,"Stillpoint Software, Inc.","SQLite provider for Hyperbee.Migrations. Versioned, journaled migration framework with raw .sql resources via SqliteResourceRunner, a ledger lock table for cross-process serialization (ADR-0005), transaction-scoped apply over a single connection (ADR-0028), and a normalized replaces child table for…"
+2026-12-25T14:59:17.943Z,Hyperbee.Migrations.Providers.Sqlite.Squash,4.1.0,"Stillpoint Software, Inc.",SQLite ISquashProvider implementation for the hyperbee-migrations CLI. Reference this package from a migration project to enable hyperbee-migrations squash --provider sqlite codegen. Needs no Docker: it builds its scratch databases as temp files.
+2026-12-25T14:59:44.543Z,SkeinDB.Cli,1.1.0,SkeinDB contributors,Command-line tool for SkeinDB.
+2026-12-25T15:00:02.577Z,SkeinDB.Sql,1.1.0,SkeinDB contributors,Optional read-only SQLite SQL query surface for SkeinDB (table-valued vector/text/hybrid search and scalar distance functions).
+2026-12-25T15:00:24.46Z,SkeinDB.VectorData,1.1.0,SkeinDB contributors,Microsoft.Extensions.VectorData (MEVD) adapter for SkeinDB.
+2026-12-25T15:04:04.07Z,PorulChunker,0.1.0,Elavarasan Thamizharasan,"Structure-aware, adaptive RAG chunking SDK for .NET with hybrid ONNX semantic boundary detection."
+2026-12-25T15:07:12.91Z,WPFLiquidGlass.Materials,0.1.0,刘冲,"A WPF backdrop material with blur, edge refraction, dispersion, and highlights."
+2026-12-25T15:08:54.033Z,PicoDB,0.1.4,cnefan31,"PicoDB - Native AOT friendly embedded document database, independently derived from LiteDB v5.0.21 (MIT). Storage engine and disk format preserved; mapping via source generators; expressions via AST interpreter."
+2026-12-25T15:08:54.943Z,PicoDB.Compat,0.1.4,cnefan31,JIT-only IQueryable/LINQ compatibility layer for PicoDB (not included in the AOT core package).
+2026-12-25T15:14:47.27Z,DYRES.Core,1.0.0,Liuham Dynamics Limited,"Core DTOs, entities, enums, options, and contracts for DYRES."
+2026-12-25T15:15:08.697Z,DYRES.Sdk,1.0.0,Liuham Dynamics Limited,"Official .NET SDK for DYRES: REST and gRPC client for authentication, MFA, cache, tenant, user, session, and admin operations."

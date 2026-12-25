@@ -12,27 +12,33 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 14:21 UTC
+## Latest list — 2026-12-25 15:22 UTC
 
-New packages created between 2026-12-25 13:19 UTC and 2026-12-25 14:21 UTC.
+New packages created between 2026-12-25 14:21 UTC and 2026-12-25 15:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-25T14-21-16-534371Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-25T15-22-24-851849Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-25 13:49:57 | [sqlite1.1](https://www.nuget.org/packages/sqlite1.1) | 1.1.1 | ExamHelper | PostgreSQL project toolkit: schema constructor, SQL/Python code generation, and… |
-| 2026-12-25 13:52:52 | [Rito.Bindings](https://www.nuget.org/packages/Rito.Bindings) | 4.3.0 | Rito.NET Contributors | Auto-generated full C# P/Invoke bindings (via ClangSharpPInvokeGenerator) and m… |
-| 2026-12-25 13:56:06 | [Rito.NativeAssets.Desktop](https://www.nuget.org/packages/Rito.NativeAssets.Desktop) | 4.3.0 | Rito.NativeAssets.Desktop | Desktop (Windows, Linux, macOS) native binaries for Rito.Bindings. |
-| 2026-12-25 13:57:28 | [Rito.NativeAssets.Android](https://www.nuget.org/packages/Rito.NativeAssets.Android) | 4.3.0 | Rito.NativeAssets.Android | Android native binaries (arm64-v8a, x86_64) for Rito.Bindings. |
-| 2026-12-25 13:58:36 | [Rito.NativeAssets.iOS](https://www.nuget.org/packages/Rito.NativeAssets.iOS) | 4.3.0 | Rito.NativeAssets.iOS | iOS and iPadOS XCFramework native assets for Rito.Bindings. |
-| 2026-12-25 13:59:00 | [Rito.NativeAssets.WebAssembly](https://www.nuget.org/packages/Rito.NativeAssets.WebAssembly) | 4.3.0 | Rito.NativeAssets.Web | WebAssembly (wasm32 + JS glue) native assets for Rito.Bindings. |
-| 2026-12-25 14:03:23 | [DylansTechStack.Pro.Worklist.Abstractions](https://www.nuget.org/packages/DylansTechStack.Pro.Worklist.Abstractions) | 0.74.0 | Dylan Snel | WorkAssignment, the value object with the person or the role that a piece of wo… |
-| 2026-12-25 14:03:25 | [DylansTechStack.Pro.Worklist](https://www.nuget.org/packages/DylansTechStack.Pro.Worklist) | 0.74.0 | Dylan Snel | One list with the open work of a person from every module. The package holds th… |
-| 2026-12-25 14:03:28 | [DylansTechStack.Pro.Worklist.Tenancy](https://www.nuget.org/packages/DylansTechStack.Pro.Worklist.Tenancy) | 0.74.0 | Dylan Snel | Connects Worklist to Tenancy. Each row of the list has a tenant and a seat. A c… |
-| 2026-12-25 14:03:30 | [DylansTechStack.Pro.Worklist.DataLoaders](https://www.nuget.org/packages/DylansTechStack.Pro.Worklist.DataLoaders) | 0.74.0 | Dylan Snel | A GreenDonut DataLoader over the reader of Worklist. Each key gives the open wo… |
-| 2026-12-25 14:03:33 | [DylansTechStack.Pro.Worklist.EntityFramework](https://www.nuget.org/packages/DylansTechStack.Pro.Worklist.EntityFramework) | 0.74.0 | Dylan Snel | Stores the work of every module in one table with a row per person, from the in… |
-| 2026-12-25 14:03:56 | [PyNet.Modules.Jinja2](https://www.nuget.org/packages/PyNet.Modules.Jinja2) | 3.1.6 | Roman Lytvyn | Jinja2 template engine for .NET: the Jinja2 template language with the same syn… |
-| 2026-12-25 14:10:45 | [PaymentProviders.Api.Opayo](https://www.nuget.org/packages/PaymentProviders.Api.Opayo) | 1.0.0 | Roman Lytvyn | .NET client for the Opayo (Elavon UK) REST API |
+| 2026-12-25 14:26:21 | [Niobium.Platform.Notification.Email.SendGrid](https://www.nuget.org/packages/Niobium.Platform.Notification.Email.SendGrid) | 5.0.144 | Niobium | SendGrid template and attachment notification adapter for .NET. |
+| 2026-12-25 14:26:22 | [Niobium.SNS](https://www.nuget.org/packages/Niobium.SNS) | 5.0.144 | Niobium | Infrastructure-independent social network capabilities for .NET applications. |
+| 2026-12-25 14:48:14 | [BraidDB](https://www.nuget.org/packages/BraidDB) | 1.0.0 | BraidDB | BraidDB core — a POCO-first, SQLite-class embedded graph database for .NET. |
+| 2026-12-25 14:49:13 | [BraidDB.Cli](https://www.nuget.org/packages/BraidDB.Cli) | 1.0.0 | BraidDB.Cli | Command-line tooling for BraidDB (command: braid). |
+| 2026-12-25 14:49:43 | [BraidDB.Legacy.SliccDb](https://www.nuget.org/packages/BraidDB.Legacy.SliccDb) | 1.0.0 | BraidDB.Legacy.SliccDb | One-way, bounded read-only importer for legacy SliccDB snapshots (.sliccdb/.sic… |
+| 2026-12-25 14:50:12 | [BraidDB.Mapping.Generator](https://www.nuget.org/packages/BraidDB.Mapping.Generator) | 1.0.0 | BraidDB.Mapping.Generator | Compile-time POCO mapping generator for BraidDB (build-time only; no runtime de… |
+| 2026-12-25 14:50:39 | [BraidDB.Query](https://www.nuget.org/packages/BraidDB.Query) | 1.0.0 | BraidDB.Query | Optional GQL-aligned, Cypher-compatible text query surface for BraidDB. |
+| 2026-12-25 14:57:51 | [SkeinDB](https://www.nuget.org/packages/SkeinDB) | 1.1.0 | SkeinDB contributors | SQLite-class embedded vector database for .NET with a POCO-first API. |
+| 2026-12-25 14:59:13 | [Hyperbee.Migrations.Providers.Sqlite](https://www.nuget.org/packages/Hyperbee.Migrations.Providers.Sqlite) | 4.1.0 | Stillpoint Software, Inc. | SQLite provider for Hyperbee.Migrations. Versioned, journaled migration framewo… |
+| 2026-12-25 14:59:17 | [Hyperbee.Migrations.Providers.Sqlite.Squash](https://www.nuget.org/packages/Hyperbee.Migrations.Providers.Sqlite.Squash) | 4.1.0 | Stillpoint Software, Inc. | SQLite ISquashProvider implementation for the hyperbee-migrations CLI. Referenc… |
+| 2026-12-25 14:59:44 | [SkeinDB.Cli](https://www.nuget.org/packages/SkeinDB.Cli) | 1.1.0 | SkeinDB contributors | Command-line tool for SkeinDB. |
+| 2026-12-25 15:00:02 | [SkeinDB.Sql](https://www.nuget.org/packages/SkeinDB.Sql) | 1.1.0 | SkeinDB contributors | Optional read-only SQLite SQL query surface for SkeinDB (table-valued vector/te… |
+| 2026-12-25 15:00:24 | [SkeinDB.VectorData](https://www.nuget.org/packages/SkeinDB.VectorData) | 1.1.0 | SkeinDB contributors | Microsoft.Extensions.VectorData (MEVD) adapter for SkeinDB. |
+| 2026-12-25 15:04:04 | [PorulChunker](https://www.nuget.org/packages/PorulChunker) | 0.1.0 | Elavarasan Thamizharasan | Structure-aware, adaptive RAG chunking SDK for .NET with hybrid ONNX semantic b… |
+| 2026-12-25 15:07:12 | [WPFLiquidGlass.Materials](https://www.nuget.org/packages/WPFLiquidGlass.Materials) | 0.1.0 | 刘冲 | A WPF backdrop material with blur, edge refraction, dispersion, and highlights. |
+| 2026-12-25 15:08:54 | [PicoDB](https://www.nuget.org/packages/PicoDB) | 0.1.4 | cnefan31 | PicoDB - Native AOT friendly embedded document database, independently derived… |
+| 2026-12-25 15:08:54 | [PicoDB.Compat](https://www.nuget.org/packages/PicoDB.Compat) | 0.1.4 | cnefan31 | JIT-only IQueryable/LINQ compatibility layer for PicoDB (not included in the AO… |
+| 2026-12-25 15:14:47 | [DYRES.Core](https://www.nuget.org/packages/DYRES.Core) | 1.0.0 | Liuham Dynamics Limited | Core DTOs, entities, enums, options, and contracts for DYRES. |
+| 2026-12-25 15:15:08 | [DYRES.Sdk](https://www.nuget.org/packages/DYRES.Sdk) | 1.0.0 | Liuham Dynamics Limited | Official .NET SDK for DYRES: REST and gRPC client for authentication, MFA, cach… |
 
 ## Data source
 
