@@ -12,18 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 05:22 UTC
+## Latest list — 2026-12-25 06:19 UTC
 
-New packages created between 2026-12-25 04:19 UTC and 2026-12-25 05:22 UTC.
+New packages created between 2026-12-25 05:22 UTC and 2026-12-25 06:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-25T05-22-44-925728Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-25T06-19-24-045149Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-25 04:36:42 | [Goo.Themes](https://www.nuget.org/packages/Goo.Themes) | 0.1.0 | obselate | Drop-in cascading themes and bundled fonts for Goo across .NET languages. |
-| 2026-12-25 04:44:28 | [WASU.Abstraction.MCP](https://www.nuget.org/packages/WASU.Abstraction.MCP) | 26.1225.12 | WASU.Abstraction.MCP | Package Description |
-| 2026-12-25 04:51:52 | [MG.GitHubAutoUpdater](https://www.nuget.org/packages/MG.GitHubAutoUpdater) | 1.0.0 | Mauro Gutierrez | Lightweight, zero-dependency .NET auto-updater library for applications distrib… |
-| 2026-12-25 04:54:57 | [WASU.Plugin.MTO](https://www.nuget.org/packages/WASU.Plugin.MTO) | 26.1225.12 | WASU.Plugin.MTO | Package Description |
+| 2026-12-25 05:25:47 | [Superroute.STwin](https://www.nuget.org/packages/Superroute.STwin) | 0.1.0 | Superroute Inc. | sTwin for Windows: a warehouse or store floor plan as a detailed 3D scene, as a… |
+| 2026-12-25 05:25:49 | [Superroute.STwin.Gtk](https://www.nuget.org/packages/Superroute.STwin.Gtk) | 0.1.0 | Superroute Inc. | sTwin for Linux: a warehouse or store floor plan as a detailed 3D scene, as a G… |
+| 2026-12-25 05:27:41 | [CommitGenerator.DevToys](https://www.nuget.org/packages/CommitGenerator.DevToys) | 0.0.1 | gillian.godallier | DevToys extension (English / French): generates commit messages that follow Con… |
+| 2026-12-25 05:53:06 | [MtlxWasmSharp](https://www.nuget.org/packages/MtlxWasmSharp) | 0.1.0 | MtlxWasmSharp contributors | Experimental generated typed C# bindings for MaterialX 1.39.5 compiled to WebAs… |
 
 ## Data source
 
