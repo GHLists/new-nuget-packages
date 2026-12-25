@@ -1,0 +1,6 @@
+created_at,package,version,authors,description
+2026-12-25T11:29:50.98Z,Suprsonic.YoutubeDownloader,0.1.0,Suprsonic,"Download YouTube videos as one MP4 with picture and sound, up to 1080p, or as MP3, from any server: ASP.NET Core, Azure, AWS or a container. The calls of YoutubeExplode and YoutubeExplode.Converter with its own types, for where YouTube answers ""Sign in to confirm you're not a bot"" or 403. No FFmpeg…"
+2026-12-25T11:34:24.707Z,DemoExam.AutoBackend,1.0.1,DemoExam.AutoBackend.Cli,Package Description
+2026-12-25T12:11:00.787Z,GCR.Components,1.0.0,GCR,GCR 通用后台组件库：基于 gcr.css 设计体系的 Blazor 组件集合
+2026-12-25T12:11:19.51Z,Vera20k.Sdk,0.1.0,YuriPlanet,"C# API and NetWasm build integration for VERA20K rules, UI and bot modules."
+2026-12-25T12:11:35.867Z,Vera20k.Templates,0.1.0,YuriPlanet,Creates VERA20K C# Mods (rules.wasm and ui.wasm) and independent bots (bot.wasm).
