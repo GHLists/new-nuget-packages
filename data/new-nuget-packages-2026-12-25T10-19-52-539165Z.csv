@@ -1,0 +1,9 @@
+created_at,package,version,authors,description
+2026-12-25T09:22:08.753Z,HtmlForgeX.Configuration,3.13.0,Przemyslaw Klys,"Safe editing of a service's JSON settings file: described settings, review before saving, atomic writes, history with undo and secrets that are never shown again."
+2026-12-25T09:22:22.54Z,HtmlForgeX.Mermaid,3.13.0,Przemyslaw Klys,"Mermaid diagrams as HtmlForgeX content: flowcharts, sequence, class, state, ER, Gantt and other diagrams drawn in .NET in the page's theme, explored with the pointer or keyboard, without Mermaid's JavaScript. Reads Mermaid with ChartForgeX.Mermaid."
+2026-12-25T09:23:03.21Z,TickerAll,0.19.0,TickerAll,"Official .NET SDK for TickerAll: the hosted MetaTrader (MT4 and MT5) REST + WebSocket API. Place trades, stream live ticks, read candles, copy-trade, and manage broker accounts from your code, with no VPS or terminal. For .NET 8 or later and .NET Framework 4.8."
+2026-12-25T09:32:19.03Z,MultiRegex,1.0.2,Vitaly Yakovlev (optinsoft),Thread-safe multi-pattern regex matching based on Vectorscan.
+2026-12-25T09:35:17.14Z,Endatix.Contracts,1.0.0,Endatix Team,"Contracts for integrating with Endatix: the bodies of the events it sends through its message broker, generated from their OpenAPI schemas."
+2026-12-25T09:44:00.16Z,PatrikVolka.OrchardCore.GoogleConsent2,3.0.1.2,Patrik Volka,"Cookie consent banner and Google Consent Mode v2 for Orchard Core. Runs Google Analytics, Google Ads, Tag Manager, Meta Pixel, Microsoft Clarity and other scripts only after the visitor consents, and keeps consent records."
+2026-12-25T09:47:11.193Z,MailerMine,1.3.0,MailerMine,"Official .NET SDK for the MailerMine email API: transactional email, contacts, campaigns, analytics and webhook verification."
+2026-12-25T09:57:48.207Z,Angelves.Mongo.SimpleORM,0.1.0,Angelves,"A simple ORM with LINQ, Include and change tracking, in the style of Entity Framework, compatible with MongoDB. Independent project, not affiliated with MongoDB, Inc."
