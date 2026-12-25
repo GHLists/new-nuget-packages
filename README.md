@@ -12,44 +12,27 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 13:19 UTC
+## Latest list — 2026-12-25 14:21 UTC
 
-New packages created between 2026-12-25 12:19 UTC and 2026-12-25 13:19 UTC.
+New packages created between 2026-12-25 13:19 UTC and 2026-12-25 14:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-25T13-19-31-745444Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-25T14-21-16-534371Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-25 12:27:47 | [MasterX.Observability.Abstractions](https://www.nuget.org/packages/MasterX.Observability.Abstractions) | 3.1.3 | master-X (Marco Sena) | Shared options, provider registrations, and configuration contracts for MasterX… |
-| 2026-12-25 12:27:51 | [MasterX.Observability.Core](https://www.nuget.org/packages/MasterX.Observability.Core) | 3.1.3 | master-X (Marco Sena) | Provider-neutral configuration and startup validation for MasterX observability. |
-| 2026-12-25 12:27:53 | [SmartPdf.Core](https://www.nuget.org/packages/SmartPdf.Core) | 0.1.0 | SmartPdf Contributors | Pure managed .NET PDF creation engine — declarative AST, JSON parity, and valid… |
-| 2026-12-25 12:27:54 | [SmartPdf.Barcodes](https://www.nuget.org/packages/SmartPdf.Barcodes) | 0.1.0 | SmartPdf Contributors | Pure managed vector QR codes (including SEPA/EPC GiroCode) and 1D barcodes (Cod… |
-| 2026-12-25 12:27:54 | [SmartPdf.Svg](https://www.nuget.org/packages/SmartPdf.Svg) | 0.1.0 | SmartPdf Contributors | Pure managed SVG-to-vector importer for SmartPdf (zero native dependencies, AOT… |
-| 2026-12-25 12:27:55 | [SmartPdf](https://www.nuget.org/packages/SmartPdf) | 0.1.0 | SmartPdf Contributors | Create PDFs from C# or JSON with no setup: the SmartPdf engine with default fon… |
-| 2026-12-25 12:27:56 | [SmartPdf.EInvoice](https://www.nuget.org/packages/SmartPdf.EInvoice) | 0.1.0 | SmartPdf Contributors | ZUGFeRD, Factur-X and XRechnung e-invoices for SmartPdf: typed invoice model an… |
-| 2026-12-25 12:27:56 | [SmartPdf.Signatures](https://www.nuget.org/packages/SmartPdf.Signatures) | 0.1.0 | SmartPdf Contributors | PAdES digital signatures for SmartPdf using incremental PDF updates and System.… |
-| 2026-12-25 12:27:56 | [MasterX.Observability](https://www.nuget.org/packages/MasterX.Observability) | 3.1.3 | master-X (Marco Sena) | Configuration-driven observability orchestration for MasterX applications. |
-| 2026-12-25 12:27:57 | [SmartPdf.Fonts.Default](https://www.nuget.org/packages/SmartPdf.Fonts.Default) | 0.1.0 | SmartPdf Contributors | Noto Sans Regular, Bold and Italic for SmartPdf. Code under Apache-2.0, fonts u… |
-| 2026-12-25 12:31:58 | [Doraemon.DahengImaging.Galaxy.Net](https://www.nuget.org/packages/Doraemon.DahengImaging.Galaxy.Net) | 2.5.2509.9041 | Doraemon | GalaxySDK 版本：2.5.2509.9041；GxIAPI 版本：2.0.2508.8211；GxIAPINET 版本：1.0.2508.8201。运… |
-| 2026-12-25 12:32:24 | [XenoAtom.Interop.harfbuzz](https://www.nuget.org/packages/XenoAtom.Interop.harfbuzz) | 1.0.0 | Alexandre Mutel | This package provides a low-level and modern .NET P/Invoke wrapper around the H… |
-| 2026-12-25 12:33:12 | [Doraemon.Hikrobot.MVS.Net](https://www.nuget.org/packages/Doraemon.Hikrobot.MVS.Net) | 5.1.0 | Doraemon | MVS 版本：5.1.0；SDK 版本：4.8.2.2；程序集版本：4.8.1.0。运行时需安装海康机器人 MVS Runtime。 |
-| 2026-12-25 13:08:01 | [Paradise.Rendering.ShaderReload](https://www.nuget.org/packages/Paradise.Rendering.ShaderReload) | 0.76.0 | ParadiseEngine | Shader hot reload for development builds: recompiles a changed Slang file, and… |
-| 2026-12-25 13:08:11 | [Cropex.Base](https://www.nuget.org/packages/Cropex.Base) | 10.0.40 | Robert Persson | A library with basic utility function and utilities, used by other Cropex libra… |
-| 2026-12-25 13:08:13 | [Cropex.Draw](https://www.nuget.org/packages/Cropex.Draw) | 10.0.40 | Robert Persson | Drawing in 2d functionallity for Cropex framework |
-| 2026-12-25 13:08:13 | [Cropex.Calc](https://www.nuget.org/packages/Cropex.Calc) | 10.0.40 | Robert Persson | Geometry and math utilities for Cropex framework. |
-| 2026-12-25 13:08:15 | [Cropex.Draw.GDIPlus](https://www.nuget.org/packages/Cropex.Draw.GDIPlus) | 10.0.40 | Robert Persson | Addon for Cropex.Draw hooking into GDIPlus |
-| 2026-12-25 13:08:16 | [Cropex.Draw.GL](https://www.nuget.org/packages/Cropex.Draw.GL) | 10.0.40 | Robert Persson | Addon for Cropex.Draw drawing with OpenGL 3.3 core |
-| 2026-12-25 13:08:18 | [Cropex.Draw.Skia](https://www.nuget.org/packages/Cropex.Draw.Skia) | 10.0.40 | Robert Persson | Addon for Cropex.Draw hooking into Skia |
-| 2026-12-25 13:08:19 | [Cropex.Forms](https://www.nuget.org/packages/Cropex.Forms) | 10.0.40 | Robert Persson | UI functionallity for Cropex framework |
-| 2026-12-25 13:08:20 | [Cropex.Forms.Avalonia](https://www.nuget.org/packages/Cropex.Forms.Avalonia) | 10.0.40 | Robert Persson | Avalonia driver for Cropex.Forms (Windows, Linux, macOS) |
-| 2026-12-25 13:08:21 | [Cropex.Forms.WinForms](https://www.nuget.org/packages/Cropex.Forms.WinForms) | 10.0.40 | Robert Persson | WinForms driver for Cropex.Forms (Windows) |
-| 2026-12-25 13:08:22 | [Cropex.Nesting](https://www.nuget.org/packages/Cropex.Nesting) | 10.0.40 | Robert Persson | True shape nesting for Cropex framework |
-| 2026-12-25 13:08:23 | [Cropex.OpenGL](https://www.nuget.org/packages/Cropex.OpenGL) | 10.0.40 | Robert Persson | Minimal OpenGL 3.3 core bindings (function pointers, no dependencies) and the I… |
-| 2026-12-25 13:08:24 | [Cropex.Paint](https://www.nuget.org/packages/Cropex.Paint) | 10.0.40 | Robert Persson | Cropex paint and graphic utility library. |
-| 2026-12-25 13:08:27 | [Cropex.VectorIO](https://www.nuget.org/packages/Cropex.VectorIO) | 10.0.40 | Robert Persson | Readers for PDF, PostScript, EPS, SVG, EMF, WMF and HP-GL, drawing through Crop… |
-| 2026-12-25 13:09:43 | [RecursiveAI.OneWasm.JavaScript](https://www.nuget.org/packages/RecursiveAI.OneWasm.JavaScript) | 0.1.0 | Recursive AI, LLC | The WebAssembly JavaScript API (the WebAssembly object) for OneEcma, the JavaSc… |
-| 2026-12-25 13:09:43 | [RecursiveAI.OneWasm](https://www.nuget.org/packages/RecursiveAI.OneWasm) | 0.1.0 | Recursive AI, LLC | A WebAssembly engine for .NET in pure C#, written from the specification: run m… |
-| 2026-12-25 13:10:32 | [FluentExceptionHandler](https://www.nuget.org/packages/FluentExceptionHandler) | 0.2.0 | Andrey Kolesnichenko | Package Description |
+| 2026-12-25 13:49:57 | [sqlite1.1](https://www.nuget.org/packages/sqlite1.1) | 1.1.1 | ExamHelper | PostgreSQL project toolkit: schema constructor, SQL/Python code generation, and… |
+| 2026-12-25 13:52:52 | [Rito.Bindings](https://www.nuget.org/packages/Rito.Bindings) | 4.3.0 | Rito.NET Contributors | Auto-generated full C# P/Invoke bindings (via ClangSharpPInvokeGenerator) and m… |
+| 2026-12-25 13:56:06 | [Rito.NativeAssets.Desktop](https://www.nuget.org/packages/Rito.NativeAssets.Desktop) | 4.3.0 | Rito.NativeAssets.Desktop | Desktop (Windows, Linux, macOS) native binaries for Rito.Bindings. |
+| 2026-12-25 13:57:28 | [Rito.NativeAssets.Android](https://www.nuget.org/packages/Rito.NativeAssets.Android) | 4.3.0 | Rito.NativeAssets.Android | Android native binaries (arm64-v8a, x86_64) for Rito.Bindings. |
+| 2026-12-25 13:58:36 | [Rito.NativeAssets.iOS](https://www.nuget.org/packages/Rito.NativeAssets.iOS) | 4.3.0 | Rito.NativeAssets.iOS | iOS and iPadOS XCFramework native assets for Rito.Bindings. |
+| 2026-12-25 13:59:00 | [Rito.NativeAssets.WebAssembly](https://www.nuget.org/packages/Rito.NativeAssets.WebAssembly) | 4.3.0 | Rito.NativeAssets.Web | WebAssembly (wasm32 + JS glue) native assets for Rito.Bindings. |
+| 2026-12-25 14:03:23 | [DylansTechStack.Pro.Worklist.Abstractions](https://www.nuget.org/packages/DylansTechStack.Pro.Worklist.Abstractions) | 0.74.0 | Dylan Snel | WorkAssignment, the value object with the person or the role that a piece of wo… |
+| 2026-12-25 14:03:25 | [DylansTechStack.Pro.Worklist](https://www.nuget.org/packages/DylansTechStack.Pro.Worklist) | 0.74.0 | Dylan Snel | One list with the open work of a person from every module. The package holds th… |
+| 2026-12-25 14:03:28 | [DylansTechStack.Pro.Worklist.Tenancy](https://www.nuget.org/packages/DylansTechStack.Pro.Worklist.Tenancy) | 0.74.0 | Dylan Snel | Connects Worklist to Tenancy. Each row of the list has a tenant and a seat. A c… |
+| 2026-12-25 14:03:30 | [DylansTechStack.Pro.Worklist.DataLoaders](https://www.nuget.org/packages/DylansTechStack.Pro.Worklist.DataLoaders) | 0.74.0 | Dylan Snel | A GreenDonut DataLoader over the reader of Worklist. Each key gives the open wo… |
+| 2026-12-25 14:03:33 | [DylansTechStack.Pro.Worklist.EntityFramework](https://www.nuget.org/packages/DylansTechStack.Pro.Worklist.EntityFramework) | 0.74.0 | Dylan Snel | Stores the work of every module in one table with a row per person, from the in… |
+| 2026-12-25 14:03:56 | [PyNet.Modules.Jinja2](https://www.nuget.org/packages/PyNet.Modules.Jinja2) | 3.1.6 | Roman Lytvyn | Jinja2 template engine for .NET: the Jinja2 template language with the same syn… |
+| 2026-12-25 14:10:45 | [PaymentProviders.Api.Opayo](https://www.nuget.org/packages/PaymentProviders.Api.Opayo) | 1.0.0 | Roman Lytvyn | .NET client for the Opayo (Elavon UK) REST API |
 
 ## Data source
 

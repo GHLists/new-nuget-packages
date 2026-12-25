@@ -1,0 +1,14 @@
+created_at,package,version,authors,description
+2026-12-25T13:49:57.44Z,sqlite1.1,1.1.1,ExamHelper,"PostgreSQL project toolkit: schema constructor, SQL/Python code generation, and Excel/CSV data import."
+2026-12-25T13:52:52.523Z,Rito.Bindings,4.3.0,Rito.NET Contributors,Auto-generated full C# P/Invoke bindings (via ClangSharpPInvokeGenerator) and multi-platform native binaries for Rito (rito-ffi).
+2026-12-25T13:56:06.157Z,Rito.NativeAssets.Desktop,4.3.0,Rito.NativeAssets.Desktop,"Desktop (Windows, Linux, macOS) native binaries for Rito.Bindings."
+2026-12-25T13:57:28.833Z,Rito.NativeAssets.Android,4.3.0,Rito.NativeAssets.Android,"Android native binaries (arm64-v8a, x86_64) for Rito.Bindings."
+2026-12-25T13:58:36.083Z,Rito.NativeAssets.iOS,4.3.0,Rito.NativeAssets.iOS,iOS and iPadOS XCFramework native assets for Rito.Bindings.
+2026-12-25T13:59:00.313Z,Rito.NativeAssets.WebAssembly,4.3.0,Rito.NativeAssets.Web,WebAssembly (wasm32 + JS glue) native assets for Rito.Bindings.
+2026-12-25T14:03:23.227Z,DylansTechStack.Pro.Worklist.Abstractions,0.74.0,Dylan Snel,"WorkAssignment, the value object with the person or the role that a piece of work is for, and with the person who claimed the work of a role. A domain project references this package. The package does not reference Entity Framework."
+2026-12-25T14:03:25.743Z,DylansTechStack.Pro.Worklist,0.74.0,Dylan Snel,"One list with the open work of a person from every module. The package holds the row of the list, the integration event WorkItemChangedV1 that a module publishes for its work, and the interface that reads the list. The package references no database provider and no Tenancy package."
+2026-12-25T14:03:28.35Z,DylansTechStack.Pro.Worklist.Tenancy,0.74.0,Dylan Snel,Connects Worklist to Tenancy. Each row of the list has a tenant and a seat. A caller reads the rows of the current tenant only.
+2026-12-25T14:03:30.99Z,DylansTechStack.Pro.Worklist.DataLoaders,0.74.0,Dylan Snel,A GreenDonut DataLoader over the reader of Worklist. Each key gives the open work of one person. Worklist itself has no GreenDonut dependency.
+2026-12-25T14:03:33.7Z,DylansTechStack.Pro.Worklist.EntityFramework,0.74.0,Dylan Snel,"Stores the work of every module in one table with a row per person, from the integration event WorkItemChangedV1, and reads the list of a person with Entity Framework."
+2026-12-25T14:03:56.497Z,PyNet.Modules.Jinja2,3.1.6,Roman Lytvyn,"Jinja2 template engine for .NET: the Jinja2 template language with the same syntax, filters, tests and sandbox semantics as the Python library."
+2026-12-25T14:10:45.42Z,PaymentProviders.Api.Opayo,1.0.0,Roman Lytvyn,.NET client for the Opayo (Elavon UK) REST API
