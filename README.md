@@ -12,20 +12,28 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 21:22 UTC
+## Latest list — 2026-12-25 22:19 UTC
 
-New packages created between 2026-12-25 20:21 UTC and 2026-12-25 21:22 UTC.
+New packages created between 2026-12-25 21:22 UTC and 2026-12-25 22:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-25T21-22-04-357027Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-25T22-19-56-802705Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-25 20:29:21 | [Microfon.Papoi](https://www.nuget.org/packages/Microfon.Papoi) | 1.0.0 | Microfon.Papoi | Справочник команд, SQL-примеров и готовых решений для PostgreSQL, ASP.NET Core… |
-| 2026-12-25 20:33:31 | [Mascaron.Maker](https://www.nuget.org/packages/Mascaron.Maker) | 0.1.0 | nullkelvin | Turn a portrait photo into an animated 3D face made of dots, for the Mascaron p… |
-| 2026-12-25 20:33:32 | [Mascaron.Wpf](https://www.nuget.org/packages/Mascaron.Wpf) | 0.1.0 | nullkelvin | A WPF element that shows a living face made of dots. |
-| 2026-12-25 20:33:33 | [Mascaron](https://www.nuget.org/packages/Mascaron) | 0.1.0 | nullkelvin | A living face made of dots for WPF, WinUI, MAUI, Avalonia, Unity or any pixel b… |
-| 2026-12-25 20:43:31 | [Vestigium-CLI](https://www.nuget.org/packages/Vestigium-CLI) | 1.0.0 | Vestigium | Package Description |
-| 2026-12-25 21:00:58 | [Sawabona.Sdk](https://www.nuget.org/packages/Sawabona.Sdk) | 0.1.0 | Kionowo | Client SDK for the Sawabona licensing engine: validate a licence over HTTPS, ve… |
+| 2026-12-25 21:27:37 | [OpenCAD2D.Viewer](https://www.nuget.org/packages/OpenCAD2D.Viewer) | 5.0.0 | Nguyen Thang | A control for WPF, usable in Windows Forms through ElementHost, that shows a dr… |
+| 2026-12-25 21:33:29 | [Tralys.Tasks](https://www.nuget.org/packages/Tralys.Tasks) | 0.1.0 | Tralys.Tasks contributors | Async for single-threaded loops: pooled ValueTask promises that resume on the l… |
+| 2026-12-25 21:33:30 | [Tralys.Tasks.Testing](https://www.nuget.org/packages/Tralys.Tasks.Testing) | 0.1.0 | Tralys.Tasks contributors | What a loop built on Tralys.Tasks is tested with: the contract every loop has t… |
+| 2026-12-25 22:02:04 | [TKWF.Domain.Linq2Db](https://www.nuget.org/packages/TKWF.Domain.Linq2Db) | 4.10.208 | LoongBa.cn 龙爸出品 | TKWF linq2db 6.6 支持（.NET 10；DAC / ORM 中性查询聚合适配 / SQLite 官验 + PostgreSQL env-gat… |
+| 2026-12-25 22:02:05 | [TKWF.Domain.SqlSugar](https://www.nuget.org/packages/TKWF.Domain.SqlSugar) | 4.10.208 | LoongBa.cn 龙爸出品 | TKWF SqlSugar ORM 集成（SqlSugarCore 5.1.4.222 硬锁；能力档位 ProprietaryQueryable，不作 Gra… |
+| 2026-12-25 22:13:52 | [Versioneer.Tool.win-x64](https://www.nuget.org/packages/Versioneer.Tool.win-x64) | 0.1.0-u20261225-215… | Kim Hugener-Ohlsen | vnr, the Versioneer client: numbers a package build from the repository's relea… |
+| 2026-12-25 22:13:54 | [Versioneer.Tool.linux-x64](https://www.nuget.org/packages/Versioneer.Tool.linux-x64) | 0.1.0-u20261225-215… | Kim Hugener-Ohlsen | vnr, the Versioneer client: numbers a package build from the repository's relea… |
+| 2026-12-25 22:13:56 | [Versioneer.Tool.linux-arm64](https://www.nuget.org/packages/Versioneer.Tool.linux-arm64) | 0.1.0-u20261225-215… | Kim Hugener-Ohlsen | vnr, the Versioneer client: numbers a package build from the repository's relea… |
+| 2026-12-25 22:13:57 | [Versioneer.Tool.linux-musl-x64](https://www.nuget.org/packages/Versioneer.Tool.linux-musl-x64) | 0.1.0-u20261225-215… | Kim Hugener-Ohlsen | vnr, the Versioneer client: numbers a package build from the repository's relea… |
+| 2026-12-25 22:13:59 | [Versioneer.Tool.linux-musl-arm64](https://www.nuget.org/packages/Versioneer.Tool.linux-musl-arm64) | 0.1.0-u20261225-215… | Kim Hugener-Ohlsen | vnr, the Versioneer client: numbers a package build from the repository's relea… |
+| 2026-12-25 22:14:00 | [Versioneer.Tool.osx-arm64](https://www.nuget.org/packages/Versioneer.Tool.osx-arm64) | 0.1.0-u20261225-215… | Kim Hugener-Ohlsen | vnr, the Versioneer client: numbers a package build from the repository's relea… |
+| 2026-12-25 22:14:02 | [Versioneer.Tool.any](https://www.nuget.org/packages/Versioneer.Tool.any) | 0.1.0-u20261225-215… | Kim Hugener-Ohlsen | vnr, the Versioneer client: numbers a package build from the repository's relea… |
+| 2026-12-25 22:15:04 | [S3Sharp](https://www.nuget.org/packages/S3Sharp) | 1.0.0 | GXR | Lightweight, high-performance, NativeAOT-ready S3-compatible client for .NET (M… |
+| 2026-12-25 22:15:17 | [S3Sharp.TouchSocket](https://www.nuget.org/packages/S3Sharp.TouchSocket) | 1.0.0 | GXR | TouchSocket.Http transport provider for S3Sharp — enables high-performance pool… |
 
 ## Data source
 
