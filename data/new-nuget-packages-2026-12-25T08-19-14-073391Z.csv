@@ -1,0 +1,19 @@
+created_at,package,version,authors,description
+2026-12-25T07:36:14.42Z,Azunt.Components.Mvc,1.0.0,Azunt,Accessible MVC and Razor Pages pager Tag Helper with four standalone styles.
+2026-12-25T07:36:51.207Z,Azunt.Components.Paging,1.0.0,Azunt,Page ranges and button windows for Azunt pagers.
+2026-12-25T07:38:17.99Z,Sunda.NET,0.1.0,aldirafa,"Sundanese for .NET: convert between Latin and Sundanese script (aksara Sunda), search Sundanese–Indonesian and Sundanese–English dictionaries, look up speech levels (undak-usuk), read grammar and loanword explanations, and make script exercises. Works offline."
+2026-12-25T07:41:30.217Z,ZL.DataDistribution,1.1.0,dingyuw,ZL.DataDistribution 通用数据传输分发类库（netstandard2.0 / net48 / net10.0）：多通道队列、状态与自检、可扩展 Sink Provider 及 TextFile/Socket/WebApi/MQTT 内置通道。
+2026-12-25T07:52:04.26Z,OJDSDK,0.1.0,OpenJoystickDriver contributors,"Client for the OpenJoystickDriver SDK endpoint: controllers, profiles, mods, output, virtual gamepad feeds and the network controller."
+2026-12-25T07:53:02.98Z,Kalvato.Core,0.1.0,Mohsen Vaziri,"The Kalvato engine, independent of the web framework and the database."
+2026-12-25T07:53:03.857Z,Kalvato.Cli,0.1.0,Mohsen Vaziri,"Opens an admin panel on any PostgreSQL or SQL Server database, and turns it into C# code."
+2026-12-25T07:53:04.4Z,Kalvato.Sql,0.1.0,Mohsen Vaziri,Dapper and raw SQL provider for Kalvato.
+2026-12-25T07:53:04.927Z,Kalvato.Testing,0.1.0,Mohsen Vaziri,"Tests the lists, forms, actions and rules of a Kalvato panel without a browser, with any test framework."
+2026-12-25T07:53:05.43Z,Kalvato.Mcp,0.1.0,Mohsen Vaziri,"Lets agents work with a Kalvato panel through the Model Context Protocol, with the rules of the panel and of the user."
+2026-12-25T07:53:06.003Z,Kalvato.EntityFrameworkCore,0.1.0,Mohsen Vaziri,Entity Framework Core provider for Kalvato.
+2026-12-25T07:53:06.523Z,Kalvato.Ask,0.1.0,Mohsen Vaziri,"Lets people ask a Kalvato panel questions in plain language, with the language model of your choice."
+2026-12-25T07:53:07.157Z,Kalvato.AspNetCore,0.1.0,Mohsen Vaziri,"The Kalvato panel for ASP.NET Core, with its user interface embedded."
+2026-12-25T07:53:07.683Z,Kalvato.Identity,0.1.0,Mohsen Vaziri,"Sign-in pages for Kalvato panels on ASP.NET Core Identity, with two-step sign-in and recovery codes."
+2026-12-25T07:53:08.17Z,Kalvato,0.1.0,Mohsen Vaziri,"Admin panel and business-app framework for ASP.NET Core. Installs the panel, the EF Core provider and the SQL provider."
+2026-12-25T08:04:29.203Z,Shz.BackgroundJobs.RabbitMQ,0.3.0,Shizaki,Announces enqueued background jobs over RabbitMQ so workers start them at once.
+2026-12-25T08:04:45.523Z,Shz.MultiTenancy.AspNetCore,0.3.0,Shizaki,"HTTP tenant resolution: claim, query, header, subdomain and cookie contributors plus middleware."
+2026-12-25T08:12:05.757Z,SJ.Excel,26.12.25.1,SJ.Excel,Package Description
