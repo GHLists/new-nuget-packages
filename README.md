@@ -12,28 +12,26 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 22:19 UTC
+## Latest list — 2026-12-25 23:21 UTC
 
-New packages created between 2026-12-25 21:22 UTC and 2026-12-25 22:19 UTC.
+New packages created between 2026-12-25 22:19 UTC and 2026-12-25 23:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-25T22-19-56-802705Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-25T23-21-09-32433Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-25 21:27:37 | [OpenCAD2D.Viewer](https://www.nuget.org/packages/OpenCAD2D.Viewer) | 5.0.0 | Nguyen Thang | A control for WPF, usable in Windows Forms through ElementHost, that shows a dr… |
-| 2026-12-25 21:33:29 | [Tralys.Tasks](https://www.nuget.org/packages/Tralys.Tasks) | 0.1.0 | Tralys.Tasks contributors | Async for single-threaded loops: pooled ValueTask promises that resume on the l… |
-| 2026-12-25 21:33:30 | [Tralys.Tasks.Testing](https://www.nuget.org/packages/Tralys.Tasks.Testing) | 0.1.0 | Tralys.Tasks contributors | What a loop built on Tralys.Tasks is tested with: the contract every loop has t… |
-| 2026-12-25 22:02:04 | [TKWF.Domain.Linq2Db](https://www.nuget.org/packages/TKWF.Domain.Linq2Db) | 4.10.208 | LoongBa.cn 龙爸出品 | TKWF linq2db 6.6 支持（.NET 10；DAC / ORM 中性查询聚合适配 / SQLite 官验 + PostgreSQL env-gat… |
-| 2026-12-25 22:02:05 | [TKWF.Domain.SqlSugar](https://www.nuget.org/packages/TKWF.Domain.SqlSugar) | 4.10.208 | LoongBa.cn 龙爸出品 | TKWF SqlSugar ORM 集成（SqlSugarCore 5.1.4.222 硬锁；能力档位 ProprietaryQueryable，不作 Gra… |
-| 2026-12-25 22:13:52 | [Versioneer.Tool.win-x64](https://www.nuget.org/packages/Versioneer.Tool.win-x64) | 0.1.0-u20261225-215… | Kim Hugener-Ohlsen | vnr, the Versioneer client: numbers a package build from the repository's relea… |
-| 2026-12-25 22:13:54 | [Versioneer.Tool.linux-x64](https://www.nuget.org/packages/Versioneer.Tool.linux-x64) | 0.1.0-u20261225-215… | Kim Hugener-Ohlsen | vnr, the Versioneer client: numbers a package build from the repository's relea… |
-| 2026-12-25 22:13:56 | [Versioneer.Tool.linux-arm64](https://www.nuget.org/packages/Versioneer.Tool.linux-arm64) | 0.1.0-u20261225-215… | Kim Hugener-Ohlsen | vnr, the Versioneer client: numbers a package build from the repository's relea… |
-| 2026-12-25 22:13:57 | [Versioneer.Tool.linux-musl-x64](https://www.nuget.org/packages/Versioneer.Tool.linux-musl-x64) | 0.1.0-u20261225-215… | Kim Hugener-Ohlsen | vnr, the Versioneer client: numbers a package build from the repository's relea… |
-| 2026-12-25 22:13:59 | [Versioneer.Tool.linux-musl-arm64](https://www.nuget.org/packages/Versioneer.Tool.linux-musl-arm64) | 0.1.0-u20261225-215… | Kim Hugener-Ohlsen | vnr, the Versioneer client: numbers a package build from the repository's relea… |
-| 2026-12-25 22:14:00 | [Versioneer.Tool.osx-arm64](https://www.nuget.org/packages/Versioneer.Tool.osx-arm64) | 0.1.0-u20261225-215… | Kim Hugener-Ohlsen | vnr, the Versioneer client: numbers a package build from the repository's relea… |
-| 2026-12-25 22:14:02 | [Versioneer.Tool.any](https://www.nuget.org/packages/Versioneer.Tool.any) | 0.1.0-u20261225-215… | Kim Hugener-Ohlsen | vnr, the Versioneer client: numbers a package build from the repository's relea… |
-| 2026-12-25 22:15:04 | [S3Sharp](https://www.nuget.org/packages/S3Sharp) | 1.0.0 | GXR | Lightweight, high-performance, NativeAOT-ready S3-compatible client for .NET (M… |
-| 2026-12-25 22:15:17 | [S3Sharp.TouchSocket](https://www.nuget.org/packages/S3Sharp.TouchSocket) | 1.0.0 | GXR | TouchSocket.Http transport provider for S3Sharp — enables high-performance pool… |
+| 2026-12-25 22:23:27 | [PyNet.Modules.Paramiko](https://www.nuget.org/packages/PyNet.Modules.Paramiko) | 1.0.0 | Roman Lytvyn | SSH 2 client for .NET with no third-party dependencies: transport, public key,… |
+| 2026-12-25 22:30:10 | [Papoi.Npgg.Tools.Web](https://www.nuget.org/packages/Papoi.Npgg.Tools.Web) | 1.0.0 | Papoi | Учебный справочник: PostgreSQL + ASP.NET Core MVC (.NET 9). Unofficial package,… |
+| 2026-12-25 22:36:41 | [IpmiSharp](https://www.nuget.org/packages/IpmiSharp) | 1.0.0 | GXR | Pure managed IPMI v1.5 (LAN) and v2.0 (RMCP+/LANPLUS) protocol stack with built… |
+| 2026-12-25 22:37:17 | [IpmiSharp.TouchSocket4](https://www.nuget.org/packages/IpmiSharp.TouchSocket4) | 1.0.0 | GXR | TouchSocket 4.3.9+ TCP and UDP transports for IpmiSharp. |
+| 2026-12-25 22:39:32 | [OfficeOpenXml.Html](https://www.nuget.org/packages/OfficeOpenXml.Html) | 0.2.0 | https://github.com/Papyrine/O… | Converts HTML to Word and Excel content, as OfficeOpenXml elements for docx and… |
+| 2026-12-25 22:46:33 | [Bin.Tasks](https://www.nuget.org/packages/Bin.Tasks) | 0.1.0 | Kots(Константин Телеснин) | Асинхронное событие с автоматическим сбросом и потокобезопасная очередь с уведо… |
+| 2026-12-25 22:51:33 | [MobileConcept.Core.Maps](https://www.nuget.org/packages/MobileConcept.Core.Maps) | 0.1.0 | Paulin Laroche | Native map component for .NET MAUI (iOS + Android): a portable NativeMapView co… |
+| 2026-12-25 22:55:10 | [PaymentProviders.Api.Elavon](https://www.nuget.org/packages/PaymentProviders.Api.Elavon) | 1.0.0 | Roman Lytvyn | .NET client for the Elavon Payment Gateway (EPG) REST API |
+| 2026-12-25 22:58:43 | [vNugetPub](https://www.nuget.org/packages/vNugetPub) | 1.0.0 | Vestigium | Package Description |
+| 2026-12-25 22:59:51 | [PaymentProviders.Api.Paysafe](https://www.nuget.org/packages/PaymentProviders.Api.Paysafe) | 1.0.0 | Roman Lytvyn | .NET client for the Paysafe Payments API |
+| 2026-12-25 23:04:00 | [PaymentProviders.Api.Barclaycard](https://www.nuget.org/packages/PaymentProviders.Api.Barclaycard) | 1.0.0 | Roman Lytvyn | .NET client for Barclaycard ePDQ |
+| 2026-12-25 23:11:34 | [PaymentProviders.Api.Adyen](https://www.nuget.org/packages/PaymentProviders.Api.Adyen) | 1.0.0 | Roman Lytvyn | .NET client for the Adyen APIs |
 
 ## Data source
 

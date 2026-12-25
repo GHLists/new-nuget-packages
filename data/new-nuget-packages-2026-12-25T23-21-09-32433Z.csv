@@ -1,0 +1,13 @@
+created_at,package,version,authors,description
+2026-12-25T22:23:27.173Z,PyNet.Modules.Paramiko,1.0.0,Roman Lytvyn,"SSH 2 client for .NET with no third-party dependencies: transport, public key, password and keyboard-interactive authentication, command execution with standard input, pseudo terminals, SFTP, port forwarding and jump hosts."
+2026-12-25T22:30:10.773Z,Papoi.Npgg.Tools.Web,1.0.0,Papoi,"Учебный справочник: PostgreSQL + ASP.NET Core MVC (.NET 9). Unofficial package, not affiliated with the Npgsql project."
+2026-12-25T22:36:41.3Z,IpmiSharp,1.0.0,GXR,"Pure managed IPMI v1.5 (LAN) and v2.0 (RMCP+/LANPLUS) protocol stack with built-in BCL UDP/TCP transports, SDR/SEL/FRU support, and Linux OpenIPMI."
+2026-12-25T22:37:17.9Z,IpmiSharp.TouchSocket4,1.0.0,GXR,TouchSocket 4.3.9+ TCP and UDP transports for IpmiSharp.
+2026-12-25T22:39:32.407Z,OfficeOpenXml.Html,0.2.0,https://github.com/Papyrine/OfficeOpenXml/graphs/contributors,"Converts HTML to Word and Excel content, as OfficeOpenXml elements for docx and xlsx files."
+2026-12-25T22:46:33.02Z,Bin.Tasks,0.1.0,Kots(Константин Телеснин),Асинхронное событие с автоматическим сбросом и потокобезопасная очередь с уведомлением о добавлении элементов для .NET.
+2026-12-25T22:51:33.053Z,MobileConcept.Core.Maps,0.1.0,Paulin Laroche,"Native map component for .NET MAUI (iOS + Android): a portable NativeMapView control and one handler per platform (MapKit on iOS, Google Maps on Android) that carry map creation and lifecycle, navigation with an optional fly-over, visible region, map taps, pins (images loaded off the main thread, c…"
+2026-12-25T22:55:10.96Z,PaymentProviders.Api.Elavon,1.0.0,Roman Lytvyn,.NET client for the Elavon Payment Gateway (EPG) REST API
+2026-12-25T22:58:43.193Z,vNugetPub,1.0.0,Vestigium,Package Description
+2026-12-25T22:59:51.66Z,PaymentProviders.Api.Paysafe,1.0.0,Roman Lytvyn,.NET client for the Paysafe Payments API
+2026-12-25T23:04:00.66Z,PaymentProviders.Api.Barclaycard,1.0.0,Roman Lytvyn,.NET client for Barclaycard ePDQ
+2026-12-25T23:11:34.977Z,PaymentProviders.Api.Adyen,1.0.0,Roman Lytvyn,.NET client for the Adyen APIs
