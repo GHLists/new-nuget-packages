@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2026-12-26T08:23:42.26Z,FSharp.Gui.Review,0.2.3-preview,The fsharp-wasm contributors,"Comments on a text in the widget toolkit: a comment tree under the headings, a box to write them in, the revision of a model checked comment by comment, and the export. Runs under .NET and as WebAssembly GC."
+2026-12-26T08:23:43.24Z,FSharp.Gui.Document,0.2.3-preview,The fsharp-wasm contributors,"A document view for the widget toolkit: any document of FSharp.Wasm.Info set on a page, with source positions (select and mark in the view). Runs under .NET and as WebAssembly GC."
+2026-12-26T08:23:43.77Z,FSharp.Gui.Accounts,0.2.3-preview,The fsharp-wasm contributors,"Sign-in and account forms, the card of a space and its code, the list of people and the audit log, over FSharp.Wasm.Accounts, in the widget toolkit. Runs under .NET and as WebAssembly GC."
+2026-12-26T08:23:44.807Z,FSharp.Gui.Qr,0.2.3-preview,The fsharp-wasm contributors,A QR code as a widget of the toolkit. Runs under .NET and as WebAssembly GC.
+2026-12-26T08:28:19.407Z,Ukku.Runtime,0.2.0,ukku,ukku Runtime SDK for server applications
+2026-12-26T08:28:20.817Z,Ukku.Control,0.2.0,ukku,ukku Control SDK for server applications
+2026-12-26T08:36:50.233Z,Gufel.QrRender.Models,2.0.2,mahdiit,"Shared QR rendering options, models and storage interfaces for Gufel.QrRender."
+2026-12-26T08:42:34.933Z,RowDelta,0.2.2,Henry Ho,SIMD-accelerated lossless and bounded-error RGB24 compression.
+2026-12-26T08:45:30.937Z,ChargeMaster.NET,0.1.0,EECSB,"C# USB HID driver for Turnigy Accucel-6, SkyRC B6 Mini, B6AC V2 and Voltcraft Ultimate 1000 W. Linux transport, program review and live telemetry."
+2026-12-26T08:48:30.19Z,PacDessert1436.GSharpWinFormsTemplate,1.0.0,Pac-Dessert1436,A lightweight G# WinForms template for quickly spinning up new Windows Forms projects; requires .NET 10.0 or later.
