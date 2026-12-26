@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2026-12-26T06:21:08.533Z,Zefirin.Client,0.1.0,lllggghhhaaaa,Client for the files of a Zefirin project.
+2026-12-26T06:21:27.1Z,Zefirin.Contracts,0.1.0,lllggghhhaaaa,What Zefirin's API sends and receives. Used by Zefirin.Client.
+2026-12-26T06:23:05Z,BioLabRun.Sdk,0.1.0,BioLab.run,"Client for the BioLab.run public API: workspaces, projects, samples, files, runs, events and webhooks, with paging, retries, ranged downloads checked by CRC32C and webhook signature verification."
+2026-12-26T06:29:42.533Z,Fdw.Services.Organizations,1.12.0,Fdw Team,Development tools and utilities for the Fdw ecosystem.
+2026-12-26T06:30:16.49Z,Fdw.Services.Tenants,1.12.0,Fdw Team,Development tools and utilities for the Fdw ecosystem.
+2026-12-26T06:52:10.267Z,RoguelikeToolkit.HexGrid,0.1.0,RoguelikeToolkit Contributors,"Hex grid building blocks for turn-based games: axial coordinates, rectangular map storage, symmetric field of view and pathfinding, with no engine dependency."
+2026-12-26T07:03:01.6Z,PyNet.Modules.PyYaml,6.0.5,Roman Lytvyn,"YAML 1.1 parser and emitter for .NET with the same scanner, parser, resolver, constructor, representer and emitter behavior as the Python PyYAML library."
+2026-12-26T07:05:07.357Z,Com.Mauimazing.AppIcon,0.1.0,mauimazing,"Alternate app icons for .NET MAUI: switch the home screen icon of your app at runtime for seasonal, themed or premium icons. IAppIconSwitcher API for Android and iOS with dependency injection support."
+2026-12-26T07:14:31.79Z,MasonLab.Webhooks.Signatures.Redis,0.1.0,MasonLab,"An atomic Redis replay guard for MasonLab.Webhooks.Signatures.AspNetCore: each webhook delivery id is claimed with SET NX and an expiry, so several app instances never accept the same delivery twice."
+2026-12-26T07:14:32.523Z,MasonLab.Webhooks.Signatures.AspNetCore,0.1.0,MasonLab,"Verify incoming webhook signatures in ASP.NET Core before model binding: one [WebhookSignature(""name"")] attribute for controllers and minimal APIs, or .RequireWebhookSignature(""name""), with the raw body, key rotation, per-tenant keys, a timestamp window, a replay guard and Problem Details refusals.…"
