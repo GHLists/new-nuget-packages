@@ -1,0 +1,6 @@
+created_at,package,version,authors,description
+2026-12-26T18:37:58.12Z,RodiumAi.Sdk,0.1.0,akaletekoffilevis,"SDK .NET non officiel pour l'API RodiumAI (chat, modeles, erreurs typees)."
+2026-12-26T18:46:17.667Z,isaaholic.POTranslate.Cli,2.0.0,isaaholic,Command line tool that translates gettext .po files with Google Translate. Fills only the empty translations and keeps placeholders such as %s and {0}.
+2026-12-26T18:46:57.09Z,csformat,1.0.0,imrcpan,"A high performance, highly flexible CLI tool for formatting C# code."
+2026-12-26T19:01:09.203Z,TauSharp.Extensions.WebAccess,0.1.0,Ivan Berezhnyk,Lets TauSharp search the web and read web pages and PDFs. Searching works without an account; Brave Search and your own SearXNG server can be used instead.
+2026-12-26T19:10:19.64Z,Morion.Graphics.Codecs.Psd,1.1.0,Morion,"Standalone zero-dependency pure-managed .NET 10 NativeAOT Adobe Photoshop (PSD v1 / PSB v2) codec plugin for Morion.Graphics (1/8/16/32-bit float, Bitmap/Grayscale/Indexed/RGB/CMYK/Lab, Raw/PackBits/ZIP/ZIP-Prediction, Unicode luni layers, layer extraction, 15 blend modes compositor, and single/mul…"
