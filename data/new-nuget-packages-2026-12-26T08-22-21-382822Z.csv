@@ -1,0 +1,21 @@
+created_at,package,version,authors,description
+2026-12-26T07:25:47.137Z,MedAppDev.Monitoring,1.0.1,Soft24 Technologies,"Official MedApp Error Monitoring SDK for .NET: exception capture, Microsoft.Extensions.Logging provider, DI, hosted-service shutdown flushing."
+2026-12-26T07:25:47.887Z,MedAppDev.Monitoring.AspNetCore,1.0.1,Soft24 Technologies,MedApp Error Monitoring for ASP.NET Core: request-context middleware and IExceptionHandler integration that never alters your pipeline or responses.
+2026-12-26T07:29:42.383Z,FSharp.Wasm.Qr,0.2.3-preview,The fsharp-wasm contributors,"QR code encoder (byte mode, versions 1-40, levels L, M, Q, H). Runs under .NET and as WebAssembly GC."
+2026-12-26T07:29:43.393Z,FSharp.Wasm.Info.Markdown,0.2.3-preview,The fsharp-wasm contributors,Markdown read into and written from the elements of FSharp.Wasm.Info. Runs under .NET and as WebAssembly GC.
+2026-12-26T07:29:45.117Z,FSharp.Wasm.Info,0.2.3-preview,The fsharp-wasm contributors,"Documents as graphs: one tree shape for every format, kept in an incremental data graph, updated by the smallest patch so that node ids stay. Runs under .NET and as WebAssembly GC."
+2026-12-26T07:29:47.153Z,FSharp.Wasm.Registers,0.2.3-preview,The fsharp-wasm contributors,"Registers as data: columns, links, record numbering, typed values, derived columns and pivots, over a graph document. Runs under .NET and as WebAssembly GC."
+2026-12-26T07:46:19.03Z,MasonLab.Webhooks.Signatures.EntityFrameworkCore,0.2.0,MasonLab,"An atomic EF Core replay guard for MasonLab.Webhooks.Signatures.AspNetCore: each webhook delivery id is claimed with a row under a unique key in your own database, so several app instances never accept the same delivery twice. Works with any relational EF Core provider."
+2026-12-26T07:51:42.58Z,TranscribeDotNet,0.6.0,mmahdium,.NET bindings for transcribe.cpp (speech-to-text). Targets the transcribe.cpp v0.6.0 C ABI.
+2026-12-26T07:51:44.09Z,TranscribeDotNet.Runtime.LinuxX64.Vulkan,0.6.0,mmahdium,Linux x64 (CPU+Vulkan) native runtime for TranscribeDotNet/transcribe.cpp. Contains libtranscribe and ggml native libraries.
+2026-12-26T07:58:18.207Z,LeXtudio.UI.DataTransfer,1.0.0,LeXtudio,"The system clipboard for .NET on Windows, macOS, Linux, iOS, Android and in browsers: asynchronous reading and writing, an event when the contents change, and a mark that keeps passwords out of clipboard histories. For UI frameworks also drag and drop between programs on Windows, macOS and Linux. I…"
+2026-12-26T08:01:41.56Z,Doxa.Guard,0.2.0,Doxa,"Doxa Shield for ASP.NET Core apps: one line of middleware (app.UseDoxaShield) that refuses attacks before they reach the app. Rate limits, address blocks, bot rules and short bans, with signed rules that update themselves when the app has a Doxa key."
+2026-12-26T08:04:19.89Z,Beep.Utility,1.0.1,Beep,Package Description
+2026-12-26T08:04:47.307Z,Softly.Automation,0.3.0,o0lp,"Shared dependencies for .NET QA automation with Softly, Fetchly, and Waitr."
+2026-12-26T08:04:48.36Z,Softly.Automation.Execution,0.3.0,o0lp,"Runs desktop programs and test suites for QA automation, checks measured budgets, and merges results into Markdown and JUnit reports."
+2026-12-26T08:04:49.4Z,Softly.Automation.MSTest,0.3.0,o0lp,MSTest base class for Softly.Automation.
+2026-12-26T08:04:50.433Z,Softly.Automation.NUnit,0.3.0,o0lp,NUnit base class for Softly.Automation.
+2026-12-26T08:04:51.457Z,Softly.Automation.Playwright,0.3.0,o0lp,Optional Playwright dependencies and Waitr integration for Softly.Automation.
+2026-12-26T08:04:52.457Z,Softly.Automation.Selenium,0.3.0,o0lp,Optional Selenium dependencies and Waitr integration for Softly.Automation.
+2026-12-26T08:04:53.483Z,Softly.Automation.XUnit,0.3.0,o0lp,xUnit v2 base class for Softly.Automation.
+2026-12-26T08:04:54.57Z,Softly.Automation.XUnit.V3,0.3.0,o0lp,xUnit v3 base class for Softly.Automation.
