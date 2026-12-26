@@ -1,0 +1,6 @@
+created_at,package,version,authors,description
+2026-12-26T19:31:27.987Z,CloudyWing.DesktopKit.Store,0.4.0,周尚緯,桌面 App 的 Microsoft Store 共用套件，提供 MSIX 套件身分偵測與 Store 授權與商品資訊查詢，不依賴 WPF，主控台程式也可以使用。Store 查詢尚未用真實 Store 驗證。只支援 Windows。
+2026-12-26T19:34:08.747Z,LazyCat.CodeGenerator,1.0.59,LazyCat,LazyCat Source Generator
+2026-12-26T19:35:06.503Z,MoqStatic.Analyzers,1.0.1,Stepami,"Roslyn diagnostics and code fixes for MoqStatic interception expressions, argument matchers and mock lifetime."
+2026-12-26T19:35:07.267Z,MoqStatic,1.0.1,Stepami,"Mock static methods, extension methods and non-virtual methods in C# with Roslyn interceptors. Test-only builds, no runtime reflection."
+2026-12-26T19:42:39.993Z,catiqueue.PaintDotNet.Toolkit,1.0.0,catiqueue,"Paint.NET plugin toolkit with immutable UI nodes, fluent builders, validated keys, provider-graph bindings, and CPU rendering helpers."
