@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2026-12-26T12:32:12.24Z,Supprocom.CSharp2CUDA.Functions,0.1.0,Supprocom,"Commercial or AGPL-3.0. CUDA's device functions, types and threads in C#: write and debug kernel code on the processor, without a graphics card."
+2026-12-26T12:32:21.947Z,Softly.Automation.Templates,0.5.0,o0lp,"Project template for the Softly.Automation QA automation testing framework. One command creates a .NET test project with a working API test, and optionally a Playwright or Selenium browser test, for NUnit, MSTest or xUnit. Run: dotnet new softly-tests"
+2026-12-26T12:34:44.03Z,OpenDevTools.Avalonia,1.0.0,"Sylinko,The Avalonia Project","Modern, open-source local F12 DevTools for Avalonia 12+ with live property editors, change tracking, source navigation, an always-on event flight recorder, and a structured log console."
+2026-12-26T12:44:18.837Z,Agash.Webhook.AspNetCore,1.0.4-dev3,Agash,Maps the webhook handlers of Agash.Webhook.Abstractions to ASP.NET Core minimal API endpoints.
+2026-12-26T12:54:25.54Z,ProMax.Dapper,1.0.0,月下德猫,零新增依赖的 MySQL Dapper 扩展：会话/UoW/保存点、声明式事务、双向映射、批量、缓存与慢查询监控。
+2026-12-26T12:54:28.013Z,ProMax.Dapper.Mysql,1.0.0,月下德猫,MySQL 专项 Provider：连接串调优、LOAD DATA 高速导入、参数上限感知分批、暂存表 Upsert 合并。
+2026-12-26T12:54:32.017Z,ProMax.Dapper.PostgreSql,1.0.0,月下德猫,PostgreSQL 专项 Provider：双引号方言、ON CONFLICT 幂等 Upsert、COPY 高速导入、Npgsql 连接调优。
+2026-12-26T12:54:34.213Z,ProMax.Dapper.Redis,1.0.0,月下德猫,Redis 共享查询缓存 Provider：StackExchange.Redis 后端、TTL 抖动、标签失效，可替换主库内存缓存。
+2026-12-26T12:54:38.9Z,ProMax.Dapper.Sharding,1.0.0,月下德猫,分库分表 Provider：分片键提取、取模/范围路由、逻辑表到物理表解析、数据源路由。零第三方依赖。
+2026-12-26T12:54:42.733Z,ProMax.Dapper.Sqlite,1.0.0,月下德猫,SQLite 专项 Provider：WAL/PRAGMA 调优、ON CONFLICT 幂等 Upsert、单写者友好的分批写入与 busy 重试。
