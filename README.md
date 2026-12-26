@@ -12,26 +12,33 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 04:22 UTC
+## Latest list — 2026-12-26 05:20 UTC
 
-New packages created between 2026-12-26 03:21 UTC and 2026-12-26 04:22 UTC.
+New packages created between 2026-12-26 04:22 UTC and 2026-12-26 05:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-26T04-22-23-124065Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-26T05-20-29-253142Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-26 03:29:10 | [DotNetCore.GrpcAdapter.TcpKestrel](https://www.nuget.org/packages/DotNetCore.GrpcAdapter.TcpKestrel) | 11.0.100 | Wallsmedia Ltd | Package Description |
-| 2026-12-26 03:29:34 | [DotNetCore.AspNetCore.TcpKestrel](https://www.nuget.org/packages/DotNetCore.AspNetCore.TcpKestrel) | 11.0.100 | Wallsmedia Ltd | Package Description |
-| 2026-12-26 03:34:05 | [Hmz.Core.Ledger](https://www.nuget.org/packages/Hmz.Core.Ledger) | 0.1.0 | Hmz | Immutable append-only double-entry journal, idempotent multi-bucket credit ledg… |
-| 2026-12-26 03:34:08 | [Hmz.Core.Reporting](https://www.nuget.org/packages/Hmz.Core.Reporting) | 0.1.0 | Hmz | High-performance financial and operational reporting primitives for Hmz backend… |
-| 2026-12-26 03:35:29 | [Laranet.DependencyInjection](https://www.nuget.org/packages/Laranet.DependencyInjection) | 0.4.11 | TheJavaZ | Optional convention-based service registration for Laranet applications, built… |
-| 2026-12-26 03:35:31 | [Laranet.Permission](https://www.nuget.org/packages/Laranet.Permission) | 0.4.11 | TheJavaZ | Optional Identity-based roles and permissions with ASP.NET Core Authorization p… |
-| 2026-12-26 03:37:32 | [OfficeDump](https://www.nuget.org/packages/OfficeDump) | 0.1.0 | office-format-testing contrib… | Dumps the structure of Office 97-2003 binary files (Word .doc, Excel .xls, Powe… |
-| 2026-12-26 03:44:16 | [Argos.Client](https://www.nuget.org/packages/Argos.Client) | 0.4.2 | Lautaro Solis | Cliente de ARGOS para APIs ASP.NET Core: health checks en /health, captura y en… |
-| 2026-12-26 03:56:12 | [KaasuFlow](https://www.nuget.org/packages/KaasuFlow) | 1.0.15 | KaasuFlow | 100% offline, private Liquid Glass personal money tracker PWA assets (single-fi… |
-| 2026-12-26 03:57:15 | [CatSpeak.Storage](https://www.nuget.org/packages/CatSpeak.Storage) | 2.5.1 | Catspeak | Enterprise object storage library for Catspeak applications. Supports multi-buc… |
-| 2026-12-26 03:57:17 | [CatSpeak.Notification](https://www.nuget.org/packages/CatSpeak.Notification) | 2.12.0 | Catspeak | Shared notification services for Catspeak applications. Supports Firestore in-a… |
-| 2026-12-26 03:57:19 | [CatSpeak.AI](https://www.nuget.org/packages/CatSpeak.AI) | 1.1.0 | Catspeak | Thin, fail-closed .NET client for the CatSpeak AI Gateway covering Workload Pro… |
+| 2026-12-26 04:34:20 | [DylansTechStack.Pro.Realtime](https://www.nuget.org/packages/DylansTechStack.Pro.Realtime) | 0.78.0 | Dylan Snel | The changes of aggregates with [Realtime]: which object was added, changed or r… |
+| 2026-12-26 04:34:22 | [DylansTechStack.Pro.Realtime.EntityFramework](https://www.nuget.org/packages/DylansTechStack.Pro.Realtime.EntityFramework) | 0.78.0 | Dylan Snel | Writes a change for every save of an aggregate with [Realtime], in the transact… |
+| 2026-12-26 04:34:32 | [DylansTechStack.Pro.Communication.Expo](https://www.nuget.org/packages/DylansTechStack.Pro.Communication.Expo) | 0.78.0 | Dylan Snel | Sends the push messages of Communication to apps on phones through the push ser… |
+| 2026-12-26 04:37:28 | [HXR.Extensions.Configuration.LaunchDarkly](https://www.nuget.org/packages/HXR.Extensions.Configuration.LaunchDarkly) | 0.1.0 | Harley Rossetto | A .NET configuration provider backed by LaunchDarkly feature flags, with typed… |
+| 2026-12-26 05:01:12 | [HaishinKit](https://www.nuget.org/packages/HaishinKit) | 0.1.0 | HaishinKit | Live audio and video mixing, streaming, playback and recording for desktop .NET. |
+| 2026-12-26 05:01:14 | [HaishinKit.Codecs.Aom](https://www.nuget.org/packages/HaishinKit.Codecs.Aom) | 0.1.0 | HaishinKit | AV1 software video encoding and decoding with libaom. |
+| 2026-12-26 05:01:15 | [HaishinKit.Codecs.De265](https://www.nuget.org/packages/HaishinKit.Codecs.De265) | 0.1.0 | HaishinKit | Linux HEVC software decoding with libde265 for SDR and Main10 HLG playback. |
+| 2026-12-26 05:01:16 | [HaishinKit.Codecs.FdkAac](https://www.nuget.org/packages/HaishinKit.Codecs.FdkAac) | 0.1.0 | HaishinKit | AAC audio support with the Fraunhofer FDK AAC library. |
+| 2026-12-26 05:01:18 | [HaishinKit.Codecs.OpenH264](https://www.nuget.org/packages/HaishinKit.Codecs.OpenH264) | 0.1.0 | HaishinKit | H.264 software video support on Linux with OpenH264. |
+| 2026-12-26 05:01:19 | [HaishinKit.Codecs.Opus](https://www.nuget.org/packages/HaishinKit.Codecs.Opus) | 0.1.0 | HaishinKit | Opus audio encoding and decoding with libopus. |
+| 2026-12-26 05:01:20 | [HaishinKit.Codecs.Vpx](https://www.nuget.org/packages/HaishinKit.Codecs.Vpx) | 0.1.0 | HaishinKit | VP8 and VP9 software video encoding and decoding with libvpx. |
+| 2026-12-26 05:01:21 | [HaishinKit.ScreenObjects.Lottie](https://www.nuget.org/packages/HaishinKit.ScreenObjects.Lottie) | 0.1.0 | HaishinKit | Lottie animation layers for HaishinKit with browser-free Skottie playback. |
+| 2026-12-26 05:01:23 | [HaishinKit.ScreenObjects.Pag](https://www.nuget.org/packages/HaishinKit.ScreenObjects.Pag) | 0.1.0 | HaishinKit | PAG animation layers and frame decoding for HaishinKit. Deploy libpag separatel… |
+| 2026-12-26 05:01:24 | [HaishinKit.Streaming.Rtmp](https://www.nuget.org/packages/HaishinKit.Streaming.Rtmp) | 0.1.0 | HaishinKit | RTMP, RTMPS and Enhanced RTMP publishing and playback. |
+| 2026-12-26 05:01:25 | [HaishinKit.Streaming.Srt](https://www.nuget.org/packages/HaishinKit.Streaming.Srt) | 0.1.0 | HaishinKit | SRT publishing and playback with MPEG-TS in caller, listener and rendezvous mod… |
+| 2026-12-26 05:01:27 | [HaishinKit.Streaming.WebRtc](https://www.nuget.org/packages/HaishinKit.Streaming.WebRtc) | 0.1.0 | HaishinKit | WHIP publishing, WHEP playback, WebRTC duplex sessions and data channels with l… |
+| 2026-12-26 05:01:28 | [HaishinKit.ScreenObjects.All](https://www.nuget.org/packages/HaishinKit.ScreenObjects.All) | 0.1.0 | HaishinKit | Text, images, browser capture, PAG and Lottie layers for HaishinKit on Windows,… |
+| 2026-12-26 05:01:29 | [HaishinKit.Streaming](https://www.nuget.org/packages/HaishinKit.Streaming) | 0.1.0 | HaishinKit | RTMP, SRT, WHIP, WHEP and WebRTC providers with an SRT to RTMP relay. |
+| 2026-12-26 05:01:31 | [HaishinKit.Codecs](https://www.nuget.org/packages/HaishinKit.Codecs) | 0.1.0 | HaishinKit | All six HaishinKit software codec providers for audio and video. |
 
 ## Data source
 

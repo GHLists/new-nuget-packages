@@ -1,0 +1,20 @@
+created_at,package,version,authors,description
+2026-12-26T04:34:20.213Z,DylansTechStack.Pro.Realtime,0.78.0,Dylan Snel,"The changes of aggregates with [Realtime]: which object was added, changed or removed, and the cursor of a change. A client reads the changes after a cursor to catch up after it was offline. The package references no database provider and no Tenancy package."
+2026-12-26T04:34:22.84Z,DylansTechStack.Pro.Realtime.EntityFramework,0.78.0,Dylan Snel,"Writes a change for every save of an aggregate with [Realtime], in the transaction of the save, to the table Changes of the module and to its outbox. Reads the changes after a cursor. On Postgres the reader returns only the changes of finished transactions."
+2026-12-26T04:34:32.393Z,DylansTechStack.Pro.Communication.Expo,0.78.0,Dylan Snel,"Sends the push messages of Communication to apps on phones through the push service of Expo, in batches of 100, and reads the receipts. The application needs an Expo project. An access token is optional."
+2026-12-26T04:37:28.087Z,HXR.Extensions.Configuration.LaunchDarkly,0.1.0,Harley Rossetto,"A .NET configuration provider backed by LaunchDarkly feature flags, with typed JSON flags, validation and hot reload."
+2026-12-26T05:01:12.917Z,HaishinKit,0.1.0,HaishinKit,"Live audio and video mixing, streaming, playback and recording for desktop .NET."
+2026-12-26T05:01:14.37Z,HaishinKit.Codecs.Aom,0.1.0,HaishinKit,AV1 software video encoding and decoding with libaom.
+2026-12-26T05:01:15.607Z,HaishinKit.Codecs.De265,0.1.0,HaishinKit,Linux HEVC software decoding with libde265 for SDR and Main10 HLG playback.
+2026-12-26T05:01:16.837Z,HaishinKit.Codecs.FdkAac,0.1.0,HaishinKit,AAC audio support with the Fraunhofer FDK AAC library.
+2026-12-26T05:01:18.133Z,HaishinKit.Codecs.OpenH264,0.1.0,HaishinKit,H.264 software video support on Linux with OpenH264.
+2026-12-26T05:01:19.387Z,HaishinKit.Codecs.Opus,0.1.0,HaishinKit,Opus audio encoding and decoding with libopus.
+2026-12-26T05:01:20.69Z,HaishinKit.Codecs.Vpx,0.1.0,HaishinKit,VP8 and VP9 software video encoding and decoding with libvpx.
+2026-12-26T05:01:21.983Z,HaishinKit.ScreenObjects.Lottie,0.1.0,HaishinKit,Lottie animation layers for HaishinKit with browser-free Skottie playback.
+2026-12-26T05:01:23.29Z,HaishinKit.ScreenObjects.Pag,0.1.0,HaishinKit,PAG animation layers and frame decoding for HaishinKit. Deploy libpag separately.
+2026-12-26T05:01:24.717Z,HaishinKit.Streaming.Rtmp,0.1.0,HaishinKit,"RTMP, RTMPS and Enhanced RTMP publishing and playback."
+2026-12-26T05:01:25.97Z,HaishinKit.Streaming.Srt,0.1.0,HaishinKit,"SRT publishing and playback with MPEG-TS in caller, listener and rendezvous modes."
+2026-12-26T05:01:27.217Z,HaishinKit.Streaming.WebRtc,0.1.0,HaishinKit,"WHIP publishing, WHEP playback, WebRTC duplex sessions and data channels with libdatachannel."
+2026-12-26T05:01:28.54Z,HaishinKit.ScreenObjects.All,0.1.0,HaishinKit,"Text, images, browser capture, PAG and Lottie layers for HaishinKit on Windows, Linux and macOS."
+2026-12-26T05:01:29.813Z,HaishinKit.Streaming,0.1.0,HaishinKit,"RTMP, SRT, WHIP, WHEP and WebRTC providers with an SRT to RTMP relay."
+2026-12-26T05:01:31.16Z,HaishinKit.Codecs,0.1.0,HaishinKit,All six HaishinKit software codec providers for audio and video.
