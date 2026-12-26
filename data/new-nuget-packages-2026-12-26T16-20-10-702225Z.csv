@@ -1,0 +1,111 @@
+created_at,package,version,authors,description
+2026-12-26T15:25:02.017Z,Dsh.A2A,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.A2A module.
+2026-12-26T15:25:02.55Z,Dsh.Account,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Account module.
+2026-12-26T15:25:03.06Z,Dsh.Acp,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Acp module.
+2026-12-26T15:25:03.69Z,Dsh.Agent,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Agent module.
+2026-12-26T15:25:04.183Z,Dsh.AgentAdapters,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.AgentAdapters module.
+2026-12-26T15:25:04.743Z,Dsh.AgentInstructions,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.AgentInstructions module.
+2026-12-26T15:25:05.343Z,Dsh.Board,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Board module.
+2026-12-26T15:25:06.007Z,Dsh.Boot,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Boot module.
+2026-12-26T15:25:06.553Z,Dsh.CSharpRepl,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.CSharpRepl module.
+2026-12-26T15:25:07.167Z,Dsh.Channels,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Channels module.
+2026-12-26T15:25:07.647Z,Dsh.Checkpoints,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Checkpoints module.
+2026-12-26T15:25:08.163Z,Dsh.Checkpoints.Contracts,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Checkpoints.Contracts module.
+2026-12-26T15:25:08.843Z,Dsh.Collab,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Collab module.
+2026-12-26T15:25:09.43Z,Dsh.Compaction,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Compaction module.
+2026-12-26T15:25:10.04Z,Dsh.Core,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Core module.
+2026-12-26T15:25:10.5Z,Dsh.Csx,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Csx module.
+2026-12-26T15:25:11.003Z,Dsh.Deliverables,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Deliverables module.
+2026-12-26T15:25:11.437Z,Dsh.E2b,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.E2b module.
+2026-12-26T15:25:11.947Z,Dsh.Fleet,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Fleet module.
+2026-12-26T15:25:12.47Z,Dsh.Fleet.Iroh,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Fleet.Iroh module.
+2026-12-26T15:25:12.967Z,Dsh.GitInspect,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.GitInspect module.
+2026-12-26T15:25:13.51Z,Dsh.Goal,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Goal module.
+2026-12-26T15:25:14.213Z,Dsh.Gui,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Gui module.
+2026-12-26T15:25:14.73Z,Dsh.Gui.Shared,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Gui.Shared module.
+2026-12-26T15:25:15.267Z,Dsh.Host,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Host module.
+2026-12-26T15:25:15.98Z,Dsh.Ide,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Ide module.
+2026-12-26T15:25:16.493Z,Dsh.Inspection,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Inspection module.
+2026-12-26T15:25:17.053Z,Dsh.Interaction,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Interaction module.
+2026-12-26T15:25:17.62Z,Dsh.Interaction.AskUser,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Interaction.AskUser module.
+2026-12-26T15:25:18.143Z,Dsh.Jobs,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Jobs module.
+2026-12-26T15:25:18.883Z,Dsh.Llm,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Llm module.
+2026-12-26T15:25:19.38Z,Dsh.Llm.Anthropic,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Llm.Anthropic module.
+2026-12-26T15:25:19.903Z,Dsh.Llm.DeepSeek,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Llm.DeepSeek module.
+2026-12-26T15:25:20.4Z,Dsh.Llm.OpenAi,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Llm.OpenAi module.
+2026-12-26T15:25:20.96Z,Dsh.Lsp,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Lsp module.
+2026-12-26T15:25:21.5Z,Dsh.Lsp.CSharp,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Lsp.CSharp module.
+2026-12-26T15:25:22.083Z,Dsh.Lsp.Clang,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Lsp.Clang module.
+2026-12-26T15:25:22.817Z,Dsh.Lsp.Go,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Lsp.Go module.
+2026-12-26T15:25:23.493Z,Dsh.Lsp.Java,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Lsp.Java module.
+2026-12-26T15:25:24.1Z,Dsh.Lsp.PowerShell,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Lsp.PowerShell module.
+2026-12-26T15:25:24.67Z,Dsh.Lsp.Python,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Lsp.Python module.
+2026-12-26T15:25:25.21Z,Dsh.Lsp.Swift,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Lsp.Swift module.
+2026-12-26T15:25:25.81Z,Dsh.Lsp.TypeScript,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Lsp.TypeScript module.
+2026-12-26T15:25:26.397Z,Dsh.Mcp,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Mcp module.
+2026-12-26T15:25:26.917Z,Dsh.Memory,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Memory module.
+2026-12-26T15:25:27.42Z,Dsh.Notifications,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Notifications module.
+2026-12-26T15:25:28.057Z,Dsh.Persistence.Core,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Persistence.Core module.
+2026-12-26T15:25:28.683Z,Dsh.Persistence.Database,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Persistence.Database module.
+2026-12-26T15:25:29.243Z,Dsh.Persistence.File,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Persistence.File module.
+2026-12-26T15:25:29.81Z,Dsh.Plugins.Abstractions,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Plugins.Abstractions module.
+2026-12-26T15:25:30.403Z,Dsh.Plugins.Generator,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Plugins.Generator module.
+2026-12-26T15:25:31.007Z,Dsh.Plugins.Host,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Plugins.Host module.
+2026-12-26T15:25:31.57Z,Dsh.Plugins.Native,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Plugins.Native module.
+2026-12-26T15:25:32.12Z,Dsh.Plugins.Native.Host,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Plugins.Native.Host module.
+2026-12-26T15:25:32.79Z,Dsh.Plugins.Sandbox,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Plugins.Sandbox module.
+2026-12-26T15:25:33.35Z,Dsh.Ptc,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Ptc module.
+2026-12-26T15:25:33.88Z,Dsh.Pty,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Pty module.
+2026-12-26T15:25:34.403Z,Dsh.PtyTerminal,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.PtyTerminal module.
+2026-12-26T15:25:35.04Z,Dsh.RemoteHost.Client,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.RemoteHost.Client module.
+2026-12-26T15:25:35.997Z,Dsh.RemoteHost.Contracts,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.RemoteHost.Contracts module.
+2026-12-26T15:25:36.587Z,Dsh.RemoteHost.Server,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.RemoteHost.Server module.
+2026-12-26T15:25:37.18Z,Dsh.Runtime,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Runtime module.
+2026-12-26T15:25:37.73Z,Dsh.Sandbox,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Sandbox module.
+2026-12-26T15:25:38.393Z,Dsh.Schedule,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Schedule module.
+2026-12-26T15:25:38.937Z,Dsh.ScriptHost,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.ScriptHost module.
+2026-12-26T15:25:39.49Z,Dsh.Sdk,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Sdk module.
+2026-12-26T15:25:40.063Z,Dsh.SessionGraph,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.SessionGraph module.
+2026-12-26T15:25:40.72Z,Dsh.SessionQuery,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.SessionQuery module.
+2026-12-26T15:25:43.663Z,Dsh.Skills,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Skills module.
+2026-12-26T15:25:44.363Z,Dsh.Software,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Software module.
+2026-12-26T15:25:44.897Z,Dsh.Software.Gui,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Software.Gui module.
+2026-12-26T15:25:45.527Z,Dsh.Software.Tools,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Software.Tools module.
+2026-12-26T15:25:46.233Z,Dsh.Subagent,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Subagent module.
+2026-12-26T15:25:46.78Z,Dsh.Subprocess,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Subprocess module.
+2026-12-26T15:25:47.383Z,Dsh.Telemetry,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Telemetry module.
+2026-12-26T15:25:48.037Z,Dsh.Tools,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Tools module.
+2026-12-26T15:25:48.51Z,Dsh.Toon,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Toon module.
+2026-12-26T15:25:49.163Z,Dsh.Transport,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Transport module.
+2026-12-26T15:25:49.81Z,Dsh.Transport.Pqc,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Transport.Pqc module.
+2026-12-26T15:25:50.61Z,Dsh.Tui,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Tui module.
+2026-12-26T15:25:52.357Z,Dsh.Web,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Web module.
+2026-12-26T15:25:53.05Z,Dsh.WebBridge,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.WebBridge module.
+2026-12-26T15:25:53.647Z,Dsh.Workflow,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Workflow module.
+2026-12-26T15:25:54.12Z,Dsh.Workspace,0.5.0,forestbat,DeepSeek Harness Sharp Dsh.Workspace module.
+2026-12-26T15:27:29.043Z,Bielu.StaticCode.Analyzers,1.0.0,bielu,Bielu.StaticCode.Analyzers - Roslyn-based static code analyzers enforcing bielu coding conventions
+2026-12-26T15:28:52.44Z,Openstead.Client,0.1.0,Openstead,.NET client for Openstead projects
+2026-12-26T15:31:02.353Z,IanLucas.ServerManager,0.0.0,Ian Lucas,"Sends events from SwiftlyS2 and CounterStrikeSharp plugins to your platform, through the CS2 orchestrator."
+2026-12-26T15:32:04.253Z,Paidwork.Connect,1.0.0,Paidwork,"Paidwork Connect for .NET servers: verify signed calls, build connect links."
+2026-12-26T15:47:28.753Z,Bielu.PersistentQueues.Cluster,2.0.0,"bielu,Corey Kaylor",Distributed clustering with partition replication for Bielu.PersistentQueues
+2026-12-26T15:49:53.84Z,EntitleForge,0.5.1,Wayne Boyles,"Signed license keys for .NET apps: validation, activation and feature checks, offline or with optional online checks."
+2026-12-26T15:49:55.217Z,EntitleForge.AspNetCore,0.5.1,Wayne Boyles,"Lock ASP.NET Core endpoints, Blazor pages and parts of a page by licensed feature, with EntitleForge license keys."
+2026-12-26T15:50:30.27Z,I10.FluentEmail,0.1.0,i10,Send emails via I10 using their API
+2026-12-26T15:50:30.84Z,I10.Webhooks,0.1.0,i10,ASP.NET utilities for I10 Webhook events
+2026-12-26T15:50:31.447Z,I10,0.1.0,i10,.NET client for i10 mail API
+2026-12-26T16:07:10.787Z,ExPivot.Chart,0.7.0,AkiraMisawa,"The chart of an ExPivot report: the report a Pivot Layout makes of a report source's data as a Chart Definition ExChart draws. The report's rows are its positions and its columns and Value Fields its series, in the report's order, under its filters and in its number formats; subtotals and grand tot…"
+2026-12-26T16:13:15.81Z,Maomi.LLM.Image,0.1.6,whuanle,Backend-agnostic bounded raster decoding and SIMD pixel conversion for model preprocessing on x86/x64.
+2026-12-26T16:13:16.58Z,Maomi.LLM.Image.SkiaSharp,0.1.6,whuanle,SkiaSharp-backed bounded raster decoding for Maomi.LLM.Image.
+2026-12-26T16:13:17.397Z,Maomi.LLM.Image.TurboJpeg,0.1.6,whuanle,Optional TurboJPEG decoder with SkiaSharp fallback for x64 image preprocessing.
+2026-12-26T16:13:25.47Z,Maomi.LLM.Runtime.Jev.JevOS.Q4,0.1.6,whuanle,Pure C# CPU runtime for the validated JevOS v4 Q4_K_M binary decision profile.
+2026-12-26T16:13:27.397Z,Maomi.LLM.Runtime.Ocr.Helper,0.1.6,whuanle,Simple encoded-image and pixel conversion helpers for Maomi OCR sessions.
+2026-12-26T16:13:29.16Z,Maomi.LLM.Runtime.Ocr.Pleias,0.1.6,whuanle,Optional Pleias-OCR CPU document pipeline adapter backed by the official pure-ONNX Python runtime.
+2026-12-26T16:13:31.6Z,Maomi.LLM.Runtime.Ocr.PpOcrV4.Fp32,0.1.6,whuanle,Native C# PP-OCRv4 FP32 text-line recognition with packed channels-last convolutions and SIMD squeeze gates.
+2026-12-26T16:13:33.59Z,Maomi.LLM.Runtime.Ocr.PpOcrV6.Tiny.Det.Fp32,0.1.6,whuanle,Fixed PP-OCRv6 Tiny FP32 detector network with native C# CPU kernels.
+2026-12-26T16:13:39.113Z,Maomi.LLM.Runtime.Vision.Yolo,0.1.6,whuanle,Bounded pure C# CPU object detection for exported YOLO ONNX models.
+2026-12-26T16:13:39.86Z,Maomi.LLM.Runtime.Vision.StbImageSharp,0.1.6,whuanle,Decode bounded PNG and JPEG images into Maomi YOLO RGB24 detection sessions.
+2026-12-26T16:13:40.64Z,Maomi.LLM.Runtime.Vision.Video,0.1.6,whuanle,"Owned, bounded video frames and serial YOLO detection pipeline."
+2026-12-26T16:14:03.3Z,Maomi.LLM.Runtime.Vision.Video.FFmpeg,0.1.6,whuanle,Verified precompiled FFmpeg 7.1.1 win-x64 and linux-x64 backend for Maomi.LLM video inference.
+2026-12-26T16:14:04.077Z,Maomi.LLM.Runtime.Vision.Yolo.Media,0.1.6,whuanle,"Encoded-image, local-file, and RTSP convenience for Maomi YOLO models."
+2026-12-26T16:14:04.943Z,Maomi.LLM.Runtime.Vision.Yolo.OnnxRuntime,0.1.6,whuanle,Optional native CPU ONNX Runtime backend for Maomi YOLO detection.
+2026-12-26T16:14:52.267Z,ServiceBroker.Net.Outbox.Abstractions,6.0.3,ServiceBroker.NET Contributors,"Provider-agnostic transactional outbox and consumer inbox contracts, options, records, and OpenTelemetry metrics for ServiceBroker.NET."
