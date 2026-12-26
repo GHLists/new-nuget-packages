@@ -12,31 +12,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 10:21 UTC
+## Latest list — 2026-12-26 11:21 UTC
 
-New packages created between 2026-12-26 09:19 UTC and 2026-12-26 10:21 UTC.
+New packages created between 2026-12-26 10:21 UTC and 2026-12-26 11:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-26T10-21-22-698999Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-26T11-21-46-815225Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-26 09:26:35 | [Supprocom.CSharp2CUDA.Emulation](https://www.nuget.org/packages/Supprocom.CSharp2CUDA.Emulation) | 0.1.0 | Supprocom | Commercial or AGPL-3.0. CUDA's device functions, types and threads in C#: write… |
-| 2026-12-26 09:27:20 | [Egulu.Sdk](https://www.nuget.org/packages/Egulu.Sdk) | 0.1.0 | Egulu.Sdk | Egulu Cloud .NET SDK generated from OpenAPI 3.1 (ADR-0705). |
-| 2026-12-26 09:28:46 | [egulu](https://www.nuget.org/packages/egulu) | 0.1.324-alpha | Egulu | Egulu Cloud command-line interface generated from OpenAPI 3.1 (ADR-0705). |
-| 2026-12-26 09:29:57 | [Egulu.Hosting](https://www.nuget.org/packages/Egulu.Hosting) | 0.1.324-alpha | Egulu | Deploys a .NET Aspire app to Egulu with aspire deploy. |
-| 2026-12-26 09:30:33 | [Egulu.Templates](https://www.nuget.org/packages/Egulu.Templates) | 0.1.324-alpha | Egulu | dotnet new templates for Egulu: egulu-aspire, a .NET Aspire app ready for aspir… |
-| 2026-12-26 09:31:54 | [QiPaymentSdk](https://www.nuget.org/packages/QiPaymentSdk) | 1.0.0 | Abbas Al-Mussawi | C# SDK for the QiCard Payment Gateway (developers-gate.qi.iq). Create, query, r… |
-| 2026-12-26 09:32:51 | [KayCue](https://www.nuget.org/packages/KayCue) | 0.1.0 | The KayCue authors | Lets an application's users query its database in Kusto Query Language (KQL) |
-| 2026-12-26 09:39:52 | [Gwj.Merchant.Meslib](https://www.nuget.org/packages/Gwj.Merchant.Meslib) | 1.0.0.2 | GWJTECH | MES 商户公共库与商户实现整体包，用于旧版自动线程序 |
-| 2026-12-26 09:41:18 | [XTools.Contracts](https://www.nuget.org/packages/XTools.Contracts) | 1.0.0 | yiszza | Interfaces and data types for building XTools launcher plugins with .NET. |
-| 2026-12-26 09:47:15 | [Line.Framework.DepthScope](https://www.nuget.org/packages/Line.Framework.DepthScope) | 2026.1226.0 | SmellyFish | 3D scope layer for Line.Framework (Scope / ScopeObject / ScopeView) |
-| 2026-12-26 09:47:16 | [Line.Framework.DepthScope.Default](https://www.nuget.org/packages/Line.Framework.DepthScope.Default) | 2026.1226.0 | SmellyFish | Default implementations for Line.Framework.DepthScope (ScopeView, ScreenScopeOb… |
-| 2026-12-26 09:50:09 | [AllAboard](https://www.nuget.org/packages/AllAboard) | 0.1.0 | davidsho | A process waits for a known list of participants to finish work on one entity,… |
-| 2026-12-26 09:56:15 | [DrawnUi.Add3d.Ktx2](https://www.nuget.org/packages/DrawnUi.Add3d.Ktx2) | 11.0.1-pre10 | Nick Kovalsky aka AppoMobi an… | Add this package to open glTF models with KTX2 / Basis Universal pictures (KHR_… |
-| 2026-12-26 10:00:40 | [MDISVG](https://www.nuget.org/packages/MDISVG) | 1.0.0 | norawl2190 | Material Design Icons for WPF and WinForms. |
-| 2026-12-26 10:01:21 | [MDISVG.WinForms](https://www.nuget.org/packages/MDISVG.WinForms) | 1.0.0 | norawl2190 | Material Design Icons for WPF and WinForms. |
-| 2026-12-26 10:01:44 | [MDISVG.Wpf](https://www.nuget.org/packages/MDISVG.Wpf) | 1.0.0 | norawl2190 | Material Design Icons for WPF and WinForms. |
-| 2026-12-26 10:12:20 | [Chuongmep.Acad.Api.AcWindows](https://www.nuget.org/packages/Chuongmep.Acad.Api.AcWindows) | 2027.0.0 | chuongmep | AcWindows.dll reference assembly for AutoCAD 2027 .NET plugin development. Unof… |
+| 2026-12-26 10:45:24 | [DmytroKrasnikov.MiniRpgEngine](https://www.nuget.org/packages/DmytroKrasnikov.MiniRpgEngine) | 1.0.0 | Dmytro Krasnikov | Легка бібліотека на C# для кидків RPG-кубиків (2d6+3, 1d20) та покрокової симул… |
+| 2026-12-26 10:47:37 | [DylansTechStack.Pro.Realtime.Tenancy](https://www.nuget.org/packages/DylansTechStack.Pro.Realtime.Tenancy) | 0.81.0 | Dylan Snel | Reads the tenant of the caller of nodeChanges and changes from Tenancy, and rea… |
+| 2026-12-26 10:47:41 | [DylansTechStack.Pro.Realtime.HotChocolate](https://www.nuget.org/packages/DylansTechStack.Pro.Realtime.HotChocolate) | 0.81.0 | Dylan Snel | The GraphQL part of Realtime: the subscription nodeChanges and the field change… |
+| 2026-12-26 10:47:50 | [Muta.OpenApi](https://www.nuget.org/packages/Muta.OpenApi) | 1.0.0 | JialiZhou | Companion OpenAPI transformers for Microsoft.AspNetCore.OpenApi (.NET 9 / .NET… |
+| 2026-12-26 10:47:53 | [Muta.OpenApiUI](https://www.nuget.org/packages/Muta.OpenApiUI) | 1.0.0 | JialiZhou | Modern, Apifox-inspired OpenAPI 3.0/3.1 UI and interactive API debugger for ASP… |
+| 2026-12-26 10:52:42 | [lispish.abstractions](https://www.nuget.org/packages/lispish.abstractions) | 0.4.0 | Alex Henderson | What a .NET library references to extend Lispish: the values, errors, native fo… |
+| 2026-12-26 11:05:15 | [Packata.LinkML](https://www.nuget.org/packages/Packata.LinkML) | 1.69.0 | Cédric L. Charlier | Native LinkML schema models and YAML/JSON serialization. |
+| 2026-12-26 11:06:32 | [R0Browser](https://www.nuget.org/packages/R0Browser) | 0.3.2 | r0ysue | Local R0Browser profiles with Playwright for .NET and Windows CLI integration. |
 
 ## Data source
 

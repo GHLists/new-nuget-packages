@@ -1,0 +1,9 @@
+created_at,package,version,authors,description
+2026-12-26T10:45:24.183Z,DmytroKrasnikov.MiniRpgEngine,1.0.0,Dmytro Krasnikov,"Легка бібліотека на C# для кидків RPG-кубиків (2d6+3, 1d20) та покрокової симуляції боїв."
+2026-12-26T10:47:37.407Z,DylansTechStack.Pro.Realtime.Tenancy,0.81.0,Dylan Snel,"Reads the tenant of the caller of nodeChanges and changes from Tenancy, and reads the table Changes in system work in that tenant."
+2026-12-26T10:47:41.9Z,DylansTechStack.Pro.Realtime.HotChocolate,0.81.0,Dylan Snel,"The GraphQL part of Realtime: the subscription nodeChanges and the field changes of the tenant, in a source schema of the Fusion gateway. A change holds the kind and the node id of the object, and the client reads the object with node(id:)."
+2026-12-26T10:47:50.04Z,Muta.OpenApi,1.0.0,JialiZhou,"Companion OpenAPI transformers for Microsoft.AspNetCore.OpenApi (.NET 9 / .NET 10+): automatic Controller XML tag descriptions, [Authorize]-aware Bearer security schemes, enum member descriptions, and [MutaOrder] sorting."
+2026-12-26T10:47:53.383Z,Muta.OpenApiUI,1.0.0,JialiZhou,"Modern, Apifox-inspired OpenAPI 3.0/3.1 UI and interactive API debugger for ASP.NET Core (.NET 9 / .NET 10+), with Markdown docs, schema tree, global Bearer token, one-click token extraction, and zero third-party dependencies."
+2026-12-26T10:52:42.2Z,lispish.abstractions,0.4.0,Alex Henderson,"What a .NET library references to extend Lispish: the values, errors, native forms and extension API."
+2026-12-26T11:05:15.92Z,Packata.LinkML,1.69.0,Cédric L. Charlier,Native LinkML schema models and YAML/JSON serialization.
+2026-12-26T11:06:32.973Z,R0Browser,0.3.2,r0ysue,Local R0Browser profiles with Playwright for .NET and Windows CLI integration.
