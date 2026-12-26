@@ -12,21 +12,26 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 00:20 UTC
+## Latest list — 2026-12-26 01:20 UTC
 
-New packages created between 2026-12-25 23:21 UTC and 2026-12-26 00:20 UTC.
+New packages created between 2026-12-26 00:20 UTC and 2026-12-26 01:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-26T00-20-05-200893Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-26T01-20-48-976367Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-25 23:24:53 | [CushtyUI](https://www.nuget.org/packages/CushtyUI) | 0.1.0 | CushtyUI | The CushtyUI framework: desktop apps in C#, drawn on the GPU, published as one… |
-| 2026-12-25 23:24:54 | [CushtyUI.Templates](https://www.nuget.org/packages/CushtyUI.Templates) | 0.1.0 | CushtyUI | The dotnet new template for a CushtyUI desktop app. |
-| 2026-12-25 23:27:11 | [Freprocom.TypedUnits](https://www.nuget.org/packages/Freprocom.TypedUnits) | 0.1.0 | Freprocom | Units of measure for C#, checked when you build. |
-| 2026-12-25 23:27:42 | [Gantry.Secrets.AzureKeyVault](https://www.nuget.org/packages/Gantry.Secrets.AzureKeyVault) | 0.7.0 | Patrick Matthiesen | Azure Key Vault secret provider for Gantry. |
-| 2026-12-25 23:28:44 | [PaymentProviders.Api.AmazonPay](https://www.nuget.org/packages/PaymentProviders.Api.AmazonPay) | 1.0.0 | Roman Lytvyn | .NET client for the Amazon Pay API |
-| 2026-12-25 23:36:07 | [PaymentProviders.Api.Cashfree](https://www.nuget.org/packages/PaymentProviders.Api.Cashfree) | 1.0.0 | Roman Lytvyn | .NET client for the Cashfree Payment Gateway API |
-| 2026-12-26 00:04:18 | [DubUrl.QueryModel](https://www.nuget.org/packages/DubUrl.QueryModel) | 0.1.0 | Cédric L. Charlier | Immutable scalar expressions, predicates and single-source queries for .NET. |
+| 2026-12-26 00:31:36 | [MobileConcept.Core.Toolkit](https://www.nuget.org/packages/MobileConcept.Core.Toolkit) | 1.0.0 | Paulin Laroche | UI building blocks for .NET MAUI 11 (iOS + Android) built on public MAUI APIs o… |
+| 2026-12-26 00:41:42 | [SteckWerk.Baseplate](https://www.nuget.org/packages/SteckWerk.Baseplate) | 0.1.2 | Julian Richter | A lightweight, dependency-free .NET class library providing shared domain model… |
+| 2026-12-26 00:43:38 | [Sidub.Platform.Compliance](https://www.nuget.org/packages/Sidub.Platform.Compliance) | 2.7.1 | Sidub Inc. | Package Description |
+| 2026-12-26 00:43:40 | [Sidub.Platform.Compliance.Payments](https://www.nuget.org/packages/Sidub.Platform.Compliance.Payments) | 2.7.1 | Sidub Inc. | Package Description |
+| 2026-12-26 00:43:47 | [Sidub.Platform.Conversations](https://www.nuget.org/packages/Sidub.Platform.Conversations) | 2.7.1 | Sidub Inc. | Package Description |
+| 2026-12-26 00:43:51 | [MobileConcept.Core.FCMPushNotifications](https://www.nuget.org/packages/MobileConcept.Core.FCMPushNotifications) | 1.0.0 | Paulin Laroche | Native FCM push notifications for .NET MAUI (iOS + Android), with backend-agnos… |
+| 2026-12-26 00:57:41 | [PaymentProviders.Api.DLocal](https://www.nuget.org/packages/PaymentProviders.Api.DLocal) | 1.0.0 | Roman Lytvyn | .NET client for the dLocal Payins and Payouts APIs |
+| 2026-12-26 01:03:54 | [PaymentProviders.Api.Flutterwave](https://www.nuget.org/packages/PaymentProviders.Api.Flutterwave) | 1.0.0 | Roman Lytvyn | .NET client for the Flutterwave v3 API |
+| 2026-12-26 01:06:10 | [NoctlyUI.Blazor](https://www.nuget.org/packages/NoctlyUI.Blazor) | 1.0.4 | Noctly UI | Free Blazor components for AI chat interfaces: chat bubbles, streaming text, pr… |
+| 2026-12-26 01:10:20 | [PaymentProviders.Api.Mangopay](https://www.nuget.org/packages/PaymentProviders.Api.Mangopay) | 1.0.0 | Roman Lytvyn | .NET client for the Mangopay API |
+| 2026-12-26 01:13:53 | [WASU.Plugin.MCP.Host](https://www.nuget.org/packages/WASU.Plugin.MCP.Host) | 26.1226.9 | WASU.Plugin.MCP.Host | Package Description |
+| 2026-12-26 01:15:52 | [PaymentProviders.Api.MercadoPago](https://www.nuget.org/packages/PaymentProviders.Api.MercadoPago) | 1.0.0 | Roman Lytvyn | .NET client for the Mercado Pago API |
 
 ## Data source
 

@@ -1,0 +1,13 @@
+created_at,package,version,authors,description
+2026-12-26T00:31:36.477Z,MobileConcept.Core.Toolkit,1.0.0,Paulin Laroche,"UI building blocks for .NET MAUI 11 (iOS + Android) built on public MAUI APIs only. NativePopup shows any MAUI view in a native modal window (Android Dialog, iOS view controller) above pages, modals and bottom sheets."
+2026-12-26T00:41:42.567Z,SteckWerk.Baseplate,0.1.2,Julian Richter,"A lightweight, dependency-free .NET class library providing shared domain models and fundamental types across the SteckWerk ecosystem, independent of hardware, communication protocols, and infrastructure."
+2026-12-26T00:43:38.493Z,Sidub.Platform.Compliance,2.7.1,Sidub Inc.,Package Description
+2026-12-26T00:43:40.277Z,Sidub.Platform.Compliance.Payments,2.7.1,Sidub Inc.,Package Description
+2026-12-26T00:43:47.773Z,Sidub.Platform.Conversations,2.7.1,Sidub Inc.,Package Description
+2026-12-26T00:43:51.767Z,MobileConcept.Core.FCMPushNotifications,1.0.0,Paulin Laroche,"Native FCM push notifications for .NET MAUI (iOS + Android), with backend-agnostic token registration and topic management. Transport-only abstraction: the consuming app defines its own categories and payload conventions."
+2026-12-26T00:57:41.537Z,PaymentProviders.Api.DLocal,1.0.0,Roman Lytvyn,.NET client for the dLocal Payins and Payouts APIs
+2026-12-26T01:03:54.007Z,PaymentProviders.Api.Flutterwave,1.0.0,Roman Lytvyn,.NET client for the Flutterwave v3 API
+2026-12-26T01:06:10.137Z,NoctlyUI.Blazor,1.0.4,Noctly UI,"Free Blazor components for AI chat interfaces: chat bubbles, streaming text, prompt input, thinking skeleton, pricing card and toasts. Dark theme, compiled CSS, no Node.js. For Blazor Server and WebAssembly on .NET 8 and newer."
+2026-12-26T01:10:20.46Z,PaymentProviders.Api.Mangopay,1.0.0,Roman Lytvyn,.NET client for the Mangopay API
+2026-12-26T01:13:53.323Z,WASU.Plugin.MCP.Host,26.1226.9,WASU.Plugin.MCP.Host,Package Description
+2026-12-26T01:15:52.197Z,PaymentProviders.Api.MercadoPago,1.0.0,Roman Lytvyn,.NET client for the Mercado Pago API
