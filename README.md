@@ -12,36 +12,45 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 21:21 UTC
+## Latest list — 2026-12-26 22:20 UTC
 
-New packages created between 2026-12-26 20:19 UTC and 2026-12-26 21:21 UTC.
+New packages created between 2026-12-26 21:21 UTC and 2026-12-26 22:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-26T21-21-04-176047Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-26T22-20-49-954911Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-26 20:21:16 | [LazyCat.Core](https://www.nuget.org/packages/LazyCat.Core) | 1.0.173 | LazyCat | Unified LazyCat SDK: includes LazyCat.Base, LazyCat.Core. |
-| 2026-12-26 20:21:18 | [SiNNGA](https://www.nuget.org/packages/SiNNGA) | 0.1.0 | @ivansnpmaster | Simple Neural Networks in Geometric Algebra (Clifford Algebras) for .NET. |
-| 2026-12-26 20:57:39 | [ThinkPDF](https://www.nuget.org/packages/ThinkPDF) | 1.7.1 | ThinkPDF LLC | Fill PDF forms, read and store custom data, flatten and compress PDFs, and conv… |
-| 2026-12-26 20:59:46 | [Jagveer.Platform.Contracts](https://www.nuget.org/packages/Jagveer.Platform.Contracts) | 0.1.0 | Jagveer Technologies LLC | Public configuration and wire contracts for Jagveer applications. |
-| 2026-12-26 20:59:48 | [Jagveer.Platform.Accounts.Client](https://www.nuget.org/packages/Jagveer.Platform.Accounts.Client) | 0.1.0 | Jagveer Technologies LLC | Scoped Accounts service tokens, commerce, usage, workspace and lifecycle client… |
-| 2026-12-26 20:59:49 | [Jagveer.Platform.Runtime](https://www.nuget.org/packages/Jagveer.Platform.Runtime) | 0.1.0 | Jagveer Technologies LLC | What the servers of Jagveer apps share: settings, errors, the connection to Acc… |
-| 2026-12-26 21:07:18 | [Seg](https://www.nuget.org/packages/Seg) | 1.0.0 | Maciej Chmiel | Seg is a serializer-agnostic library for typed configuration files. Seg support… |
-| 2026-12-26 21:11:37 | [JainilTailor.DbPilot](https://www.nuget.org/packages/JainilTailor.DbPilot) | 1.0.0 | Jainil Tailor | Finds slow SQL Server queries, explains why, proves fixes and checks migrations… |
-| 2026-12-26 21:13:09 | [Beskar.Permissions.Contracts](https://www.nuget.org/packages/Beskar.Permissions.Contracts) | 11.0.0 | Marvin Drude | Zero-allocation compile-time bitmask RBAC contracts, attributes, enums, Flags12… |
-| 2026-12-26 21:13:10 | [Beskar.Tokens.Audit](https://www.nuget.org/packages/Beskar.Tokens.Audit) | 11.0.0 | Marvin Drude | Beskar.Audit adapter streaming Beskar.Tokens and Beskar.Permissions security ev… |
-| 2026-12-26 21:13:11 | [Beskar.Permissions.EntityFrameworkCore](https://www.nuget.org/packages/Beskar.Permissions.EntityFrameworkCore) | 11.0.0 | Marvin Drude | Entity Framework Core persistence adapter for Beskar.Permissions providing data… |
-| 2026-12-26 21:13:12 | [Beskar.Tokens.Contracts](https://www.nuget.org/packages/Beskar.Tokens.Contracts) | 11.0.0 | Marvin Drude | Zero-reflection contracts, models, enums, password hashing abstractions, and cr… |
-| 2026-12-26 21:13:12 | [Beskar.Tokens.AspNetCore](https://www.nuget.org/packages/Beskar.Tokens.AspNetCore) | 11.0.0 | Marvin Drude | Zero-reflection ASP.NET Core middleware, hardened HttpOnly session cookie auth… |
-| 2026-12-26 21:13:13 | [Beskar.Permissions](https://www.nuget.org/packages/Beskar.Permissions) | 11.0.0 | Marvin Drude | Compile-time [PermissionSet] bitmask RBAC engine compiled onto Beskar.Memory Fl… |
-| 2026-12-26 21:13:14 | [Beskar.Tokens.Secrets](https://www.nuget.org/packages/Beskar.Tokens.Secrets) | 11.0.0 | Marvin Drude | Beskar.Secrets key-rotation adapter bridging IKeyRing and AsymmetricSigningKeyR… |
-| 2026-12-26 21:13:14 | [Beskar.Tokens.Pipelines](https://www.nuget.org/packages/Beskar.Tokens.Pipelines) | 11.0.0 | Marvin Drude | Beskar.Pipelines and Beskar.Pipelines.Mqtt adapter bridging MQTT v5.0 cluster-w… |
-| 2026-12-26 21:13:15 | [Beskar.Tokens](https://www.nuget.org/packages/Beskar.Tokens) | 11.0.0 | Marvin Drude | Enterprise-grade, NativeAOT-ready authentication primitives: prefixed API keys… |
-| 2026-12-26 21:14:17 | [Lafebe](https://www.nuget.org/packages/Lafebe) | 0.1.0 | mircin | Keeps track of what every character in a game heard, believes and would say, so… |
-| 2026-12-26 21:14:45 | [Chrysalis.Tx.Providers.Koios](https://www.nuget.org/packages/Chrysalis.Tx.Providers.Koios) | 2.0.0-alpha | Clark Alesna, Rico Quiblat | Koios data provider for Chrysalis.Tx |
-| 2026-12-26 21:14:49 | [Chrysalis.Tx.Providers.Ouroboros](https://www.nuget.org/packages/Chrysalis.Tx.Providers.Ouroboros) | 2.0.0-alpha | Clark Alesna, Rico Quiblat | Local-node data provider for Chrysalis.Tx |
-| 2026-12-26 21:14:51 | [Chrysalis.Tx.Providers.UtxoRpc](https://www.nuget.org/packages/Chrysalis.Tx.Providers.UtxoRpc) | 2.0.0-alpha | Clark Alesna, Rico Quiblat | Optional UTxO RPC data provider for Chrysalis.Tx (.NET 11) |
-| 2026-12-26 21:15:11 | [RykenLibrary.Code](https://www.nuget.org/packages/RykenLibrary.Code) | 0.9.65-beta | RykenLibrary.Code | Package Description |
+| 2026-12-26 21:25:34 | [Levante.Keyshift](https://www.nuget.org/packages/Levante.Keyshift) | 0.1.0 | Sergey Lapshin | Envelope encryption for .NET with AES-256-GCM. Switch the KMS or rotate the key… |
+| 2026-12-26 21:25:34 | [Levante.Keyshift.Abstractions](https://www.nuget.org/packages/Levante.Keyshift.Abstractions) | 0.1.0 | Sergey Lapshin | Contracts for writing your own KMS adapter for Levante.Keyshift, envelope encry… |
+| 2026-12-26 21:25:34 | [Levante.Keyshift.Vault](https://www.nuget.org/packages/Levante.Keyshift.Vault) | 0.1.0 | Sergey Lapshin | HashiCorp Vault Transit and OpenBao adapter for Levante.Keyshift, envelope encr… |
+| 2026-12-26 21:25:35 | [Levante.Keyshift.Vault.StrictTls](https://www.nuget.org/packages/Levante.Keyshift.Vault.StrictTls) | 0.1.0 | Sergey Lapshin | Experimental. TLS for the Levante.Keyshift.Vault adapter that refuses a connect… |
+| 2026-12-26 21:25:35 | [Levante.Keyshift.Testing](https://www.nuget.org/packages/Levante.Keyshift.Testing) | 0.1.0 | Sergey Lapshin | In-memory KMS and contract tests for Levante.Keyshift adapters. For tests only,… |
+| 2026-12-26 21:38:17 | [Turkish.HRSolutions.SalaryCalculator](https://www.nuget.org/packages/Turkish.HRSolutions.SalaryCalculator) | 0.1.0 | Deniz İrgin | Turkish payroll calculator: gross to net, net to gross and total cost to gross,… |
+| 2026-12-26 21:40:25 | [Cratis.Arc.EntityFrameworkCore.PostgreSql](https://www.nuget.org/packages/Cratis.Arc.EntityFrameworkCore.PostgreSql) | 25.91.0 | Cratis | PostgreSQL for the Entity Framework Core persistence of Cratis Arc. |
+| 2026-12-26 21:40:28 | [Cratis.Arc.EntityFrameworkCore.SqlServer](https://www.nuget.org/packages/Cratis.Arc.EntityFrameworkCore.SqlServer) | 25.91.0 | Cratis | SQL Server for the Entity Framework Core persistence of Cratis Arc. |
+| 2026-12-26 21:40:31 | [Cratis.Arc.EntityFrameworkCore.Sqlite](https://www.nuget.org/packages/Cratis.Arc.EntityFrameworkCore.Sqlite) | 25.91.0 | Cratis | SQLite for the Entity Framework Core persistence of Cratis Arc. |
+| 2026-12-26 21:45:00 | [Diesis.Proving](https://www.nuget.org/packages/Diesis.Proving) | 2.0.0 | Diesis contributors | A test tries some inputs, a proof is about every input. Check Lean 4.36.0 proof… |
+| 2026-12-26 21:45:01 | [Diesis.Proving.Lean.4.37.0](https://www.nuget.org/packages/Diesis.Proving.Lean.4.37.0) | 2.0.0 | Diesis contributors | A test tries some inputs, a proof is about every input. Check Lean 4.37.0 proof… |
+| 2026-12-26 21:45:03 | [Diesis.Proving.Lean.4.37.1](https://www.nuget.org/packages/Diesis.Proving.Lean.4.37.1) | 2.0.0 | Diesis contributors | A test tries some inputs, a proof is about every input. Check Lean 4.37.1 proof… |
+| 2026-12-26 21:45:04 | [Diesis.Proving.Lean.4.38.0-rc1](https://www.nuget.org/packages/Diesis.Proving.Lean.4.38.0-rc1) | 2.0.0 | Diesis contributors | A test tries some inputs, a proof is about every input. Check Lean 4.38.0-rc1 p… |
+| 2026-12-26 21:57:53 | [Legate.Abstractions](https://www.nuget.org/packages/Legate.Abstractions) | 0.1.2 | KubeBridge | Contracts for the Legate agent harness: domain types, store, tool, workspace, a… |
+| 2026-12-26 21:57:56 | [Legate.AspNetCore](https://www.nuget.org/packages/Legate.AspNetCore) | 0.1.2 | KubeBridge | ASP.NET Core registration and tenant-bound request integration for Legate. |
+| 2026-12-26 21:57:57 | [Legate.Cluster.Kubernetes](https://www.nuget.org/packages/Legate.Cluster.Kubernetes) | 0.1.2 | KubeBridge | Kubernetes bootstrap for Legate's clustered runtime: Akka.Management plus Akka.… |
+| 2026-12-26 21:57:59 | [Legate.Coordination.Redis](https://www.nuget.org/packages/Legate.Coordination.Redis) | 0.1.2 | KubeBridge | Distributed LLM admission over Redis for Legate: an IDistributedLlmAdmission cl… |
+| 2026-12-26 21:58:01 | [Legate.Llm.Anthropic](https://www.nuget.org/packages/Legate.Llm.Anthropic) | 0.1.2 | KubeBridge | Native Anthropic LLM provider for the Legate agent harness: ILlmProvider over t… |
+| 2026-12-26 21:58:02 | [Legate.Llm.Google](https://www.nuget.org/packages/Legate.Llm.Google) | 0.1.2 | KubeBridge | Google Gemini LLM provider for the Legate agent harness: ILlmProvider over the… |
+| 2026-12-26 21:58:04 | [Legate.Llm.OpenAI](https://www.nuget.org/packages/Legate.Llm.OpenAI) | 0.1.2 | KubeBridge | OpenAI, Anthropic (OpenAI-compatible), Ollama Cloud, and generic OpenAI-compati… |
+| 2026-12-26 21:58:05 | [Legate.Mcp](https://www.nuget.org/packages/Legate.Mcp) | 0.1.2 | KubeBridge | MCP server connections for Legate: an IToolSource over the ModelContextProtocol… |
+| 2026-12-26 21:58:07 | [Legate.Storage.FileSystem](https://www.nuget.org/packages/Legate.Storage.FileSystem) | 0.1.2 | KubeBridge | File-system implementations of the Legate blob and agent package stores over on… |
+| 2026-12-26 21:58:08 | [Legate.Storage.InMemory](https://www.nuget.org/packages/Legate.Storage.InMemory) | 0.1.2 | KubeBridge | In-memory implementations of the Legate store contracts: sessions, events, agen… |
+| 2026-12-26 21:58:10 | [Legate.Storage.Migrations](https://www.nuget.org/packages/Legate.Storage.Migrations) | 0.1.2 | KubeBridge | Shared FluentMigrator migrations for the Legate relational stores: one versione… |
+| 2026-12-26 21:58:11 | [Legate.Storage.Packages](https://www.nuget.org/packages/Legate.Storage.Packages) | 0.1.2 | KubeBridge | Shared renewing agent-package lease service over the Legate package contracts:… |
+| 2026-12-26 21:58:12 | [Legate.Storage.Postgres](https://www.nuget.org/packages/Legate.Storage.Postgres) | 0.1.2 | KubeBridge | PostgreSQL implementations of the Legate store contracts: sessions, events, and… |
+| 2026-12-26 21:58:14 | [Legate.Storage.S3](https://www.nuget.org/packages/Legate.Storage.S3) | 0.1.2 | KubeBridge | S3-compatible implementations of the Legate blob and agent package contracts: I… |
+| 2026-12-26 21:58:15 | [Legate.Storage.Sqlite](https://www.nuget.org/packages/Legate.Storage.Sqlite) | 0.1.2 | KubeBridge | SQLite implementations of the Legate store contracts: sessions, events, agents,… |
+| 2026-12-26 21:58:16 | [Legate.Workspace.Docker](https://www.nuget.org/packages/Legate.Workspace.Docker) | 0.1.2 | KubeBridge | A Legate workspace runtime with one container per session over the docker CLI,… |
+| 2026-12-26 21:58:17 | [Legate.Workspace.HostDirectory](https://www.nuget.org/packages/Legate.Workspace.HostDirectory) | 0.1.2 | KubeBridge | A Legate workspace runtime bound to a host directory with symlink-aware path co… |
+| 2026-12-26 21:58:19 | [Legate.Workspace.Process](https://www.nuget.org/packages/Legate.Workspace.Process) | 0.1.2 | KubeBridge | A Legate workspace runtime on a per-session scratch directory with host-shell e… |
 
 ## Data source
 
