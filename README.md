@@ -12,26 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 23:21 UTC
+## Latest list — 2026-12-26 00:20 UTC
 
-New packages created between 2026-12-25 22:19 UTC and 2026-12-25 23:21 UTC.
+New packages created between 2026-12-25 23:21 UTC and 2026-12-26 00:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-25T23-21-09-32433Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-26T00-20-05-200893Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-25 22:23:27 | [PyNet.Modules.Paramiko](https://www.nuget.org/packages/PyNet.Modules.Paramiko) | 1.0.0 | Roman Lytvyn | SSH 2 client for .NET with no third-party dependencies: transport, public key,… |
-| 2026-12-25 22:30:10 | [Papoi.Npgg.Tools.Web](https://www.nuget.org/packages/Papoi.Npgg.Tools.Web) | 1.0.0 | Papoi | Учебный справочник: PostgreSQL + ASP.NET Core MVC (.NET 9). Unofficial package,… |
-| 2026-12-25 22:36:41 | [IpmiSharp](https://www.nuget.org/packages/IpmiSharp) | 1.0.0 | GXR | Pure managed IPMI v1.5 (LAN) and v2.0 (RMCP+/LANPLUS) protocol stack with built… |
-| 2026-12-25 22:37:17 | [IpmiSharp.TouchSocket4](https://www.nuget.org/packages/IpmiSharp.TouchSocket4) | 1.0.0 | GXR | TouchSocket 4.3.9+ TCP and UDP transports for IpmiSharp. |
-| 2026-12-25 22:39:32 | [OfficeOpenXml.Html](https://www.nuget.org/packages/OfficeOpenXml.Html) | 0.2.0 | https://github.com/Papyrine/O… | Converts HTML to Word and Excel content, as OfficeOpenXml elements for docx and… |
-| 2026-12-25 22:46:33 | [Bin.Tasks](https://www.nuget.org/packages/Bin.Tasks) | 0.1.0 | Kots(Константин Телеснин) | Асинхронное событие с автоматическим сбросом и потокобезопасная очередь с уведо… |
-| 2026-12-25 22:51:33 | [MobileConcept.Core.Maps](https://www.nuget.org/packages/MobileConcept.Core.Maps) | 0.1.0 | Paulin Laroche | Native map component for .NET MAUI (iOS + Android): a portable NativeMapView co… |
-| 2026-12-25 22:55:10 | [PaymentProviders.Api.Elavon](https://www.nuget.org/packages/PaymentProviders.Api.Elavon) | 1.0.0 | Roman Lytvyn | .NET client for the Elavon Payment Gateway (EPG) REST API |
-| 2026-12-25 22:58:43 | [vNugetPub](https://www.nuget.org/packages/vNugetPub) | 1.0.0 | Vestigium | Package Description |
-| 2026-12-25 22:59:51 | [PaymentProviders.Api.Paysafe](https://www.nuget.org/packages/PaymentProviders.Api.Paysafe) | 1.0.0 | Roman Lytvyn | .NET client for the Paysafe Payments API |
-| 2026-12-25 23:04:00 | [PaymentProviders.Api.Barclaycard](https://www.nuget.org/packages/PaymentProviders.Api.Barclaycard) | 1.0.0 | Roman Lytvyn | .NET client for Barclaycard ePDQ |
-| 2026-12-25 23:11:34 | [PaymentProviders.Api.Adyen](https://www.nuget.org/packages/PaymentProviders.Api.Adyen) | 1.0.0 | Roman Lytvyn | .NET client for the Adyen APIs |
+| 2026-12-25 23:24:53 | [CushtyUI](https://www.nuget.org/packages/CushtyUI) | 0.1.0 | CushtyUI | The CushtyUI framework: desktop apps in C#, drawn on the GPU, published as one… |
+| 2026-12-25 23:24:54 | [CushtyUI.Templates](https://www.nuget.org/packages/CushtyUI.Templates) | 0.1.0 | CushtyUI | The dotnet new template for a CushtyUI desktop app. |
+| 2026-12-25 23:27:11 | [Freprocom.TypedUnits](https://www.nuget.org/packages/Freprocom.TypedUnits) | 0.1.0 | Freprocom | Units of measure for C#, checked when you build. |
+| 2026-12-25 23:27:42 | [Gantry.Secrets.AzureKeyVault](https://www.nuget.org/packages/Gantry.Secrets.AzureKeyVault) | 0.7.0 | Patrick Matthiesen | Azure Key Vault secret provider for Gantry. |
+| 2026-12-25 23:28:44 | [PaymentProviders.Api.AmazonPay](https://www.nuget.org/packages/PaymentProviders.Api.AmazonPay) | 1.0.0 | Roman Lytvyn | .NET client for the Amazon Pay API |
+| 2026-12-25 23:36:07 | [PaymentProviders.Api.Cashfree](https://www.nuget.org/packages/PaymentProviders.Api.Cashfree) | 1.0.0 | Roman Lytvyn | .NET client for the Cashfree Payment Gateway API |
+| 2026-12-26 00:04:18 | [DubUrl.QueryModel](https://www.nuget.org/packages/DubUrl.QueryModel) | 0.1.0 | Cédric L. Charlier | Immutable scalar expressions, predicates and single-source queries for .NET. |
 
 ## Data source
 

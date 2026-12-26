@@ -1,0 +1,8 @@
+created_at,package,version,authors,description
+2026-12-25T23:24:53.15Z,CushtyUI,0.1.0,CushtyUI,"The CushtyUI framework: desktop apps in C#, drawn on the GPU, published as one NativeAOT executable. How to write and check a page is in the package's README.md, every call in its docs/cushtyui.md."
+2026-12-25T23:24:54.787Z,CushtyUI.Templates,0.1.0,CushtyUI,The dotnet new template for a CushtyUI desktop app.
+2026-12-25T23:27:11.287Z,Freprocom.TypedUnits,0.1.0,Freprocom,"Units of measure for C#, checked when you build."
+2026-12-25T23:27:42.763Z,Gantry.Secrets.AzureKeyVault,0.7.0,Patrick Matthiesen,Azure Key Vault secret provider for Gantry.
+2026-12-25T23:28:44.03Z,PaymentProviders.Api.AmazonPay,1.0.0,Roman Lytvyn,.NET client for the Amazon Pay API
+2026-12-25T23:36:07.687Z,PaymentProviders.Api.Cashfree,1.0.0,Roman Lytvyn,.NET client for the Cashfree Payment Gateway API
+2026-12-26T00:04:18.597Z,DubUrl.QueryModel,0.1.0,Cédric L. Charlier,"Immutable scalar expressions, predicates and single-source queries for .NET."
