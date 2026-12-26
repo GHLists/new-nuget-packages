@@ -1,0 +1,6 @@
+created_at,package,version,authors,description
+2026-12-26T05:21:47.61Z,Hmz.Core.Ai.Mcp,0.1.0,Hmz,"In-process bridge connecting Hmz.Core.Mcp catalog tools (IMcpToolExecutor) to Hmz.Core.Ai agent turns (IAiToolsetProvider) with per-user authorization, exact JSON Schema passthrough, and dual write-tool protection."
+2026-12-26T05:31:01.597Z,ValhallaTech.Security.IdentityModel,1.0.0,ValhallaTech,Makes and checks signed and encrypted JSON Web Tokens with the ValhallaTech house algorithms.
+2026-12-26T05:31:03.153Z,ValhallaTech.Security.IdentityModel.AspNetCore,1.0.0,ValhallaTech,"ASP.NET Core setup for ValhallaTech token checks, and password rules for ASP.NET Core Identity."
+2026-12-26T05:39:19.203Z,Verify.OfficeOpenXml,1.0.0,https://github.com/VerifyTests/Verify.OfficeOpenXml/graphs/contributors,"Extends Verify (https://github.com/VerifyTests/Verify) to allow verification of Word, Excel, and PowerPoint documents via OfficeOpenXml https://github.com/Papyrine/OfficeOpenXml"
+2026-12-26T06:13:22.267Z,SealMark.Core,1.0.0,Wang125510,"Zero-dependency post-quantum (NIST FIPS 204 ML-DSA-65 + SHA3-512) invisible PDF logo steganography signing, per-page watermarking, and verification library."
