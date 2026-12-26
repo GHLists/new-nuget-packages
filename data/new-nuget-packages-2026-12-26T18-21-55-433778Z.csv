@@ -1,0 +1,46 @@
+created_at,package,version,authors,description
+2026-12-26T17:35:01.27Z,Nama,0.1.0,BenjaminAbt,"Nama is a high-performance, lightweight email address validation and analysis library for .NET. It provides syntax validation, disposable email detection, typo suggestions, domain classification and security checks without databases, external APIs or persistent storage."
+2026-12-26T17:35:02.64Z,Nama.AspNetCore,0.1.0,BenjaminAbt,"Validates email addresses in ASP.NET Core with Nama: a data annotation for MVC and Minimal APIs, an endpoint filter with DNS support and problem details without technical DNS details."
+2026-12-26T17:35:03.993Z,Nama.DependencyInjection,0.1.0,BenjaminAbt,"Registers the email address validation of Nama in Microsoft.Extensions.DependencyInjection, including validated options, custom rules and optional DNS checks."
+2026-12-26T17:35:05.32Z,Nama.Dns,0.1.0,BenjaminAbt,"DNS checks for Nama: domain existence, mail exchange records, null MX, implicit mail exchanges, mail provider detection and diagnostics for SPF, DMARC, DKIM, MTA-STS and TLS-RPT. Includes a bounded in-memory cache. No SMTP connections."
+2026-12-26T17:35:06.697Z,Nama.FluentValidation,0.1.0,BenjaminAbt,"FluentValidation rules for the email address validation of Nama: syntax, disposable addresses, role accounts, complete validations and asynchronous DNS checks."
+2026-12-26T17:35:37.847Z,LittleMonkeyGene.GraphQL,0.1.0,Jan-Willem Spuij,"Serves a GraphQL API over an Entity Framework Core model described by Little Monkey Gene, through its hook pipeline, on Hot Chocolate."
+2026-12-26T17:35:38.53Z,LittleMonkeyGene.Core,0.1.0,Jan-Willem Spuij,"Generates OData and GraphQL APIs from an Entity Framework Core model, with typed hooks checked at compile time."
+2026-12-26T17:35:39.3Z,LittleMonkeyGene.OData,0.1.0,Jan-Willem Spuij,"Serves an OData API over an Entity Framework Core model described by Little Monkey Gene, through its hook pipeline."
+2026-12-26T17:36:57.83Z,Rishah,1.0.0,Rishah ApS,Klient til Rishah: send og modtag e-fakturaer gennem NemHandel og Peppol fra jeres eget regnskabs- eller fakturasystem. Ingen afhængigheder.
+2026-12-26T17:41:38.15Z,SkiaGameRendering.Godot,0.29.0,SkiaGameRendering.Godot,"GPU SkiaSharp rendering into Godot 4 textures on the Vulkan, D3D12 and Metal RenderingDevice drivers (Forward+ and Mobile renderers) and the Compatibility renderer's native OpenGL driver, with zero-copy GPU texture sharing on Vulkan, Metal and OpenGL."
+2026-12-26T17:43:47.327Z,Net.Code.Pdf.Templating,1.0.0,Jeroen Haegebaert,"Render PDFs in-process from Markdown templates and JSON or .NET objects: parse a template once, render records to a byte array or stream, with culture-aware number, currency, percent and date formatting, embedded TrueType fonts, PNG/JPEG images from disk, memory, embedded resources or data: URIs, P…"
+2026-12-26T17:43:48.677Z,Net.Code.Pdf.Cli,1.0.0,Jeroen Haegebaert,"The netpdf command-line tool: render PDFs from Markdown templates and JSON data, validate, check and snapshot templates, split and merge PDFs, and serve the template commands to coding agents over the Model Context Protocol (netpdf mcp). Managed-only: no native or HTML engine."
+2026-12-26T17:48:01.467Z,go.internal.mediatype,1.26.12.1,go2cs Authors,go.internal.mediatype (net10.0 - Release) -- C# project converted from Go source
+2026-12-26T17:49:21.743Z,PaymentProviders.Gateway.Vipps,1.2.0,Roman Lytvyn,"Vipps MobilePay payment gateway for PaymentProviders, built on PaymentProviders.Gateway.Core and PaymentProviders.Api.VippsMobilePay."
+2026-12-26T17:51:08.52Z,AwAUI.Framebuffer,0.3.25,AwAUI,AwAUI Linux framebuffer backend for fbdev displays and evdev touch input.
+2026-12-26T17:51:21.643Z,Gears.Framework,0.2.0,Jacob Dahlke,"A framework to simplify working with data from multiple sources, including files, databases and APIs."
+2026-12-26T17:56:14.033Z,MathForge.Random,1.1.0,NovoDwarf,MathForge.Random library for MathForge.
+2026-12-26T17:56:14.32Z,MathForge.Hashing,1.1.0,NovoDwarf,MathForge.Hashing library for MathForge.
+2026-12-26T17:56:14.6Z,MathForge.Procedural,1.1.0,NovoDwarf,MathForge.Procedural library for MathForge.
+2026-12-26T17:56:14.89Z,MathForge.Graphs,1.1.0,NovoDwarf,MathForge.Graphs library for MathForge.
+2026-12-26T17:56:15.207Z,MathForge.Optimization,1.1.0,NovoDwarf,MathForge.Optimization library for MathForge.
+2026-12-26T17:56:15.493Z,MathForge.Numerical,1.1.0,NovoDwarf,MathForge.Numerical library for MathForge.
+2026-12-26T17:56:15.767Z,MathForge.Nonsense,1.1.0,NovoDwarf,MathForge.Nonsense library for MathForge.
+2026-12-26T17:56:16.08Z,MathForge.Probability,1.1.0,NovoDwarf,MathForge.Probability library for MathForge.
+2026-12-26T17:56:16.407Z,MathForge.Core,1.1.0,NovoDwarf,MathForge.Core library for MathForge.
+2026-12-26T17:56:16.687Z,MathForge.Measurements,1.1.0,NovoDwarf,MathForge.Measurements library for MathForge.
+2026-12-26T17:56:16.973Z,MathForge.StochasticProcesses,1.1.0,NovoDwarf,MathForge.StochasticProcesses library for MathForge.
+2026-12-26T17:56:17.317Z,MathForge.Mathematics,1.1.0,NovoDwarf,MathForge.Mathematics library for MathForge.
+2026-12-26T17:56:17.607Z,MathForge.Statistics,1.1.0,NovoDwarf,MathForge.Statistics library for MathForge.
+2026-12-26T17:56:17.903Z,MathForge.Analyzers.CSharp,1.1.0,NovoDwarf,Roslyn diagnostics and code fixes for numeric argument guards in MathForge.Mathematics.
+2026-12-26T17:59:48.93Z,Gears.Data.Cosmos,0.2.0,Jacob Dahlke,"Azure Cosmos DB for NoSQL provider for Gears.Framework, built on Entity Framework Core."
+2026-12-26T18:00:06.74Z,Gears.Data.Csv,0.2.0,Jacob Dahlke,"CSV file provider for Gears.Framework: read, query and write CSV files through the same API as a database."
+2026-12-26T18:01:54.57Z,Gears.Data.LiteDb,0.2.0,Jacob Dahlke,LiteDB provider for Gears.Framework: an embedded document database with file storage.
+2026-12-26T18:02:10.01Z,Gears.Data.DuckDb,0.2.0,Jacob Dahlke,"DuckDB provider for Gears.Framework, built on Entity Framework Core."
+2026-12-26T18:02:15.883Z,Gears.Data.MsSql,0.2.0,Jacob Dahlke,"Microsoft SQL Server provider for Gears.Framework, built on Entity Framework Core."
+2026-12-26T18:02:25.003Z,Gears.Data.MongoDb,0.2.0,Jacob Dahlke,"MongoDB provider for Gears.Framework, built on Entity Framework Core."
+2026-12-26T18:02:52.297Z,Gears.Data.MySql,0.2.0,Jacob Dahlke,"MySQL provider for Gears.Framework, built on Entity Framework Core and Oracle's official provider."
+2026-12-26T18:02:53.21Z,Gears.Data.PgSql,0.2.0,Jacob Dahlke,"PostgreSQL provider for Gears.Framework, built on Entity Framework Core and Npgsql."
+2026-12-26T18:03:09.68Z,Gears.Data.Snowflake,0.2.0,Jacob Dahlke,"Snowflake provider for Gears.Framework, built on Entity Framework Core."
+2026-12-26T18:03:11.787Z,Gears.Data.Spreadsheet,0.2.0,Jacob Dahlke,"Excel workbook (.xlsx) provider for Gears.Framework: read, query and write sheets through the same API as a database."
+2026-12-26T18:03:28.353Z,Gears.Data.Sqlite,0.2.0,Jacob Dahlke,"SQLite provider for Gears.Framework, built on Entity Framework Core."
+2026-12-26T18:12:10.743Z,csformat.linux-arm64,1.0.0,imrcpan,"A high performance, highly flexible CLI tool for formatting C# code."
+2026-12-26T18:12:12.667Z,csformat.linux-x64,1.0.0,imrcpan,"A high performance, highly flexible CLI tool for formatting C# code."
+2026-12-26T18:12:14.543Z,csformat.osx-arm64,1.0.0,imrcpan,"A high performance, highly flexible CLI tool for formatting C# code."
+2026-12-26T18:12:20.09Z,csformat.win-x64,1.0.0,imrcpan,"A high performance, highly flexible CLI tool for formatting C# code."
