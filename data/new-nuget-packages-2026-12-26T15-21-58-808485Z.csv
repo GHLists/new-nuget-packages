@@ -1,0 +1,26 @@
+created_at,package,version,authors,description
+2026-12-26T14:21:01.427Z,PaymentProviders.Gateway.Revolut,1.0.0,Roman Lytvyn,"Revolut payment gateway for PaymentProviders, built on PaymentProviders.Gateway.Core and PaymentProviders.Api.Revolut."
+2026-12-26T14:22:24.117Z,PaymentProviders.Gateway.Polar,1.0.0,Roman Lytvyn,"Polar payment gateway for PaymentProviders, built on PaymentProviders.Gateway.Core and PaymentProviders.Api.Polar."
+2026-12-26T14:22:36.037Z,PaymentProviders.Gateway.Przelewy24,1.0.0,Roman Lytvyn,"Przelewy24 payment gateway for PaymentProviders, built on PaymentProviders.Gateway.Core and PaymentProviders.Api.Przelewy24."
+2026-12-26T14:22:59.367Z,PaymentProviders.Gateway.Stripe,1.1.0,Roman Lytvyn,"Stripe payment gateway for PaymentProviders, built on PaymentProviders.Gateway.Core and PaymentProviders.Api.Stripe."
+2026-12-26T14:25:31.74Z,PaymentProviders.Gateway.Worldpay,1.0.0,Roman Lytvyn,"Worldpay payment gateway for PaymentProviders, built on PaymentProviders.Gateway.Core and PaymentProviders.Api.Worldpay."
+2026-12-26T14:26:14.55Z,PaymentProviders.Gateway.Wise,1.1.0,Roman Lytvyn,"Wise payment gateway for PaymentProviders, built on PaymentProviders.Gateway.Core and PaymentProviders.Api.Wise."
+2026-12-26T14:27:48.58Z,PaymentProviders.Gateway.TrueLayer,1.0.0,Roman Lytvyn,"TrueLayer payment gateway for PaymentProviders, built on PaymentProviders.Gateway.Core and PaymentProviders.Api.TrueLayer."
+2026-12-26T14:28:21.28Z,StdUnit.AceZero.DAL.D1,0.1.2,StdUnit,StdUnit.AceZero.Shared for Cloudflare D1
+2026-12-26T14:28:28.767Z,PaymentProviders.Gateway.VippsMobilePay,1.1.0,Roman Lytvyn,"VippsMobilePay payment gateway for PaymentProviders, built on PaymentProviders.Gateway.Core and PaymentProviders.Api.VippsMobilePay."
+2026-12-26T14:29:20.91Z,PaymentProviders.Gateway.Worldline,1.0.0,Roman Lytvyn,"Worldline payment gateway for PaymentProviders, built on PaymentProviders.Gateway.Core and PaymentProviders.Api.Worldline."
+2026-12-26T14:29:24.453Z,PaymentProviders.Gateway.Xendit,1.0.0,Roman Lytvyn,"Xendit payment gateway for PaymentProviders, built on PaymentProviders.Gateway.Core and PaymentProviders.Api.Xendit."
+2026-12-26T14:29:56.41Z,NightCodeForge.Cli,0.1.0-beta1,Pmad,"NightCodeForge CLI — Deterministic repository preparation, onboarding, and readiness audit."
+2026-12-26T14:30:24.22Z,PaymentProviders.Gateway.Trustly,1.0.0,Roman Lytvyn,"Trustly payment gateway for PaymentProviders, built on PaymentProviders.Gateway.Core and PaymentProviders.Api.Trustly."
+2026-12-26T14:30:53.31Z,PaymentProviders.Gateway.WayForPay,1.1.0,Roman Lytvyn,"WayForPay payment gateway for PaymentProviders, built on PaymentProviders.Gateway.Core and PaymentProviders.Api.WayForPay."
+2026-12-26T14:47:06.4Z,BulletsForHumanity.Hermetic.Keys,0.5.34,Max Obrist,"Hierarchical, path-shaped keys for .NET, built around source generation. Declare a partial record struct with a typed parent; the generator writes creation, parsing and navigation to every ancestor."
+2026-12-26T14:47:07.027Z,BulletsForHumanity.Hermetic.Essence,0.5.34,Max Obrist,"Typed identifiers, smart enums and validated value objects for .NET, built around source generation. Declare a partial record struct; the generator writes parsing, comparison and validation, plus JSON, EF Core, Npgsql and OpenAPI support."
+2026-12-26T14:47:08.007Z,BulletsForHumanity.Hermetic.Essence.AspNetCore,0.5.34,Max Obrist,"Turns the results of Hermetic.Essence into HTTP responses. Endpoints and controllers return a Result or a Validated, and a failure becomes problem details with the status you choose."
+2026-12-26T14:53:57.757Z,ServiceBroker.Net.Sagas,6.0.1,ServiceBroker.NET Contributors,"Strongly typed, compile-time-generic saga and state machine engine for ServiceBroker.NET."
+2026-12-26T14:56:03.423Z,Torrent.Engine.Sqlite,1.0.0,Torrent.EntityFrameworkCore.SqlLite,SQLite storage and migrations for Torrent.Engine.
+2026-12-26T14:56:04.017Z,Torrent.Engine,1.0.0,Torrent.Engine,Host-agnostic BitTorrent engine on top of libtorrent (TorrentSharp.Wrap).
+2026-12-26T14:56:04.663Z,Torrent.Engine.Infrastructure,1.0.0,Torrent.Engine.Infrastructure,"Torrent client registration, network binding and SignalR session details for Torrent.Engine."
+2026-12-26T15:04:41.81Z,Kalvato.MongoDB,0.4.0,Mohsen Vaziri,"Admin panels on MongoDB. Finds the fields, links and nested documents of your collections by itself."
+2026-12-26T15:05:55.14Z,BorealHub.Sdk,0.1.0,Boreal Sistemas,"SDK .NET das APIs da Boreal Sistemas: Hub, Dispara, Gostei e Vazei."
+2026-12-26T15:09:25.53Z,AuthIMO.Protection,0.2.0,Evotec,"Secrets in a service's settings and the files that hold them: env: and DPAPI references, protection for this machine or account, and files replaced in one step with restricted access. Targets .NET 10 and .NET Framework 4.7.2."
+2026-12-26T15:09:25.927Z,PaymentProviders.Gateway.SumUp,1.0.0,Roman Lytvyn,"SumUp payment gateway for PaymentProviders, built on PaymentProviders.Gateway.Core and PaymentProviders.Api.SumUp."
