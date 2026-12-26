@@ -12,24 +12,31 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 09:19 UTC
+## Latest list — 2026-12-26 10:21 UTC
 
-New packages created between 2026-12-26 08:22 UTC and 2026-12-26 09:19 UTC.
+New packages created between 2026-12-26 09:19 UTC and 2026-12-26 10:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-26T09-19-31-624259Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-26T10-21-22-698999Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-26 08:23:42 | [FSharp.Gui.Review](https://www.nuget.org/packages/FSharp.Gui.Review) | 0.2.3-preview | The fsharp-wasm contributors | Comments on a text in the widget toolkit: a comment tree under the headings, a… |
-| 2026-12-26 08:23:43 | [FSharp.Gui.Document](https://www.nuget.org/packages/FSharp.Gui.Document) | 0.2.3-preview | The fsharp-wasm contributors | A document view for the widget toolkit: any document of FSharp.Wasm.Info set on… |
-| 2026-12-26 08:23:43 | [FSharp.Gui.Accounts](https://www.nuget.org/packages/FSharp.Gui.Accounts) | 0.2.3-preview | The fsharp-wasm contributors | Sign-in and account forms, the card of a space and its code, the list of people… |
-| 2026-12-26 08:23:44 | [FSharp.Gui.Qr](https://www.nuget.org/packages/FSharp.Gui.Qr) | 0.2.3-preview | The fsharp-wasm contributors | A QR code as a widget of the toolkit. Runs under .NET and as WebAssembly GC. |
-| 2026-12-26 08:28:19 | [Ukku.Runtime](https://www.nuget.org/packages/Ukku.Runtime) | 0.2.0 | ukku | ukku Runtime SDK for server applications |
-| 2026-12-26 08:28:20 | [Ukku.Control](https://www.nuget.org/packages/Ukku.Control) | 0.2.0 | ukku | ukku Control SDK for server applications |
-| 2026-12-26 08:36:50 | [Gufel.QrRender.Models](https://www.nuget.org/packages/Gufel.QrRender.Models) | 2.0.2 | mahdiit | Shared QR rendering options, models and storage interfaces for Gufel.QrRender. |
-| 2026-12-26 08:42:34 | [RowDelta](https://www.nuget.org/packages/RowDelta) | 0.2.2 | Henry Ho | SIMD-accelerated lossless and bounded-error RGB24 compression. |
-| 2026-12-26 08:45:30 | [ChargeMaster.NET](https://www.nuget.org/packages/ChargeMaster.NET) | 0.1.0 | EECSB | C# USB HID driver for Turnigy Accucel-6, SkyRC B6 Mini, B6AC V2 and Voltcraft U… |
-| 2026-12-26 08:48:30 | [PacDessert1436.GSharpWinFormsTemplate](https://www.nuget.org/packages/PacDessert1436.GSharpWinFormsTemplate) | 1.0.0 | Pac-Dessert1436 | A lightweight G# WinForms template for quickly spinning up new Windows Forms pr… |
+| 2026-12-26 09:26:35 | [Supprocom.CSharp2CUDA.Emulation](https://www.nuget.org/packages/Supprocom.CSharp2CUDA.Emulation) | 0.1.0 | Supprocom | Commercial or AGPL-3.0. CUDA's device functions, types and threads in C#: write… |
+| 2026-12-26 09:27:20 | [Egulu.Sdk](https://www.nuget.org/packages/Egulu.Sdk) | 0.1.0 | Egulu.Sdk | Egulu Cloud .NET SDK generated from OpenAPI 3.1 (ADR-0705). |
+| 2026-12-26 09:28:46 | [egulu](https://www.nuget.org/packages/egulu) | 0.1.324-alpha | Egulu | Egulu Cloud command-line interface generated from OpenAPI 3.1 (ADR-0705). |
+| 2026-12-26 09:29:57 | [Egulu.Hosting](https://www.nuget.org/packages/Egulu.Hosting) | 0.1.324-alpha | Egulu | Deploys a .NET Aspire app to Egulu with aspire deploy. |
+| 2026-12-26 09:30:33 | [Egulu.Templates](https://www.nuget.org/packages/Egulu.Templates) | 0.1.324-alpha | Egulu | dotnet new templates for Egulu: egulu-aspire, a .NET Aspire app ready for aspir… |
+| 2026-12-26 09:31:54 | [QiPaymentSdk](https://www.nuget.org/packages/QiPaymentSdk) | 1.0.0 | Abbas Al-Mussawi | C# SDK for the QiCard Payment Gateway (developers-gate.qi.iq). Create, query, r… |
+| 2026-12-26 09:32:51 | [KayCue](https://www.nuget.org/packages/KayCue) | 0.1.0 | The KayCue authors | Lets an application's users query its database in Kusto Query Language (KQL) |
+| 2026-12-26 09:39:52 | [Gwj.Merchant.Meslib](https://www.nuget.org/packages/Gwj.Merchant.Meslib) | 1.0.0.2 | GWJTECH | MES 商户公共库与商户实现整体包，用于旧版自动线程序 |
+| 2026-12-26 09:41:18 | [XTools.Contracts](https://www.nuget.org/packages/XTools.Contracts) | 1.0.0 | yiszza | Interfaces and data types for building XTools launcher plugins with .NET. |
+| 2026-12-26 09:47:15 | [Line.Framework.DepthScope](https://www.nuget.org/packages/Line.Framework.DepthScope) | 2026.1226.0 | SmellyFish | 3D scope layer for Line.Framework (Scope / ScopeObject / ScopeView) |
+| 2026-12-26 09:47:16 | [Line.Framework.DepthScope.Default](https://www.nuget.org/packages/Line.Framework.DepthScope.Default) | 2026.1226.0 | SmellyFish | Default implementations for Line.Framework.DepthScope (ScopeView, ScreenScopeOb… |
+| 2026-12-26 09:50:09 | [AllAboard](https://www.nuget.org/packages/AllAboard) | 0.1.0 | davidsho | A process waits for a known list of participants to finish work on one entity,… |
+| 2026-12-26 09:56:15 | [DrawnUi.Add3d.Ktx2](https://www.nuget.org/packages/DrawnUi.Add3d.Ktx2) | 11.0.1-pre10 | Nick Kovalsky aka AppoMobi an… | Add this package to open glTF models with KTX2 / Basis Universal pictures (KHR_… |
+| 2026-12-26 10:00:40 | [MDISVG](https://www.nuget.org/packages/MDISVG) | 1.0.0 | norawl2190 | Material Design Icons for WPF and WinForms. |
+| 2026-12-26 10:01:21 | [MDISVG.WinForms](https://www.nuget.org/packages/MDISVG.WinForms) | 1.0.0 | norawl2190 | Material Design Icons for WPF and WinForms. |
+| 2026-12-26 10:01:44 | [MDISVG.Wpf](https://www.nuget.org/packages/MDISVG.Wpf) | 1.0.0 | norawl2190 | Material Design Icons for WPF and WinForms. |
+| 2026-12-26 10:12:20 | [Chuongmep.Acad.Api.AcWindows](https://www.nuget.org/packages/Chuongmep.Acad.Api.AcWindows) | 2027.0.0 | chuongmep | AcWindows.dll reference assembly for AutoCAD 2027 .NET plugin development. Unof… |
 
 ## Data source
 

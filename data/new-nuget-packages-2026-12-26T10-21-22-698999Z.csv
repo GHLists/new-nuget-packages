@@ -1,0 +1,18 @@
+created_at,package,version,authors,description
+2026-12-26T09:26:35.35Z,Supprocom.CSharp2CUDA.Emulation,0.1.0,Supprocom,"Commercial or AGPL-3.0. CUDA's device functions, types and threads in C#: write and debug kernel code on the processor, without a graphics card."
+2026-12-26T09:27:20.263Z,Egulu.Sdk,0.1.0,Egulu.Sdk,Egulu Cloud .NET SDK generated from OpenAPI 3.1 (ADR-0705).
+2026-12-26T09:28:46.907Z,egulu,0.1.324-alpha,Egulu,Egulu Cloud command-line interface generated from OpenAPI 3.1 (ADR-0705).
+2026-12-26T09:29:57.97Z,Egulu.Hosting,0.1.324-alpha,Egulu,Deploys a .NET Aspire app to Egulu with aspire deploy.
+2026-12-26T09:30:33.43Z,Egulu.Templates,0.1.324-alpha,Egulu,"dotnet new templates for Egulu: egulu-aspire, a .NET Aspire app ready for aspire deploy."
+2026-12-26T09:31:54.343Z,QiPaymentSdk,1.0.0,Abbas Al-Mussawi,"C# SDK for the QiCard Payment Gateway (developers-gate.qi.iq). Create, query, refund and cancel payments, card tokenization, Basic or RSA signature auth, and webhook signature verification."
+2026-12-26T09:32:51.143Z,KayCue,0.1.0,The KayCue authors,Lets an application's users query its database in Kusto Query Language (KQL)
+2026-12-26T09:39:52.28Z,Gwj.Merchant.Meslib,1.0.0.2,GWJTECH,MES 商户公共库与商户实现整体包，用于旧版自动线程序
+2026-12-26T09:41:18.31Z,XTools.Contracts,1.0.0,yiszza,Interfaces and data types for building XTools launcher plugins with .NET.
+2026-12-26T09:47:15.36Z,Line.Framework.DepthScope,2026.1226.0,SmellyFish,3D scope layer for Line.Framework (Scope / ScopeObject / ScopeView)
+2026-12-26T09:47:16.257Z,Line.Framework.DepthScope.Default,2026.1226.0,SmellyFish,"Default implementations for Line.Framework.DepthScope (ScopeView, ScreenScopeObject)"
+2026-12-26T09:50:09.023Z,AllAboard,0.1.0,davidsho,"A process waits for a known list of participants to finish work on one entity, then moves on exactly once, even if the last two finish at the same moment. For EF Core, with your own database, outbox and message consumer."
+2026-12-26T09:56:15.09Z,DrawnUi.Add3d.Ktx2,11.0.1-pre10,Nick Kovalsky aka AppoMobi and contributors,"Add this package to open glTF models with KTX2 / Basis Universal pictures (KHR_texture_basisu) in the DrawnUI 3D add-on, on every platform: MAUI, WPF, OpenTK, Blazor and WebAssembly. No code to write. Use the same version as your DrawnUi Add3d package."
+2026-12-26T10:00:40.54Z,MDISVG,1.0.0,norawl2190,Material Design Icons for WPF and WinForms.
+2026-12-26T10:01:21.577Z,MDISVG.WinForms,1.0.0,norawl2190,Material Design Icons for WPF and WinForms.
+2026-12-26T10:01:44.353Z,MDISVG.Wpf,1.0.0,norawl2190,Material Design Icons for WPF and WinForms.
+2026-12-26T10:12:20.94Z,Chuongmep.Acad.Api.AcWindows,2027.0.0,chuongmep,"AcWindows.dll reference assembly for AutoCAD 2027 .NET plugin development. Unofficial package, not affiliated with Autodesk."
