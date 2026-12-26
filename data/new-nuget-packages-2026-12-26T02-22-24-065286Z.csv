@@ -1,0 +1,13 @@
+created_at,package,version,authors,description
+2026-12-26T01:25:11.72Z,Tralys.Networking.WebSockets,0.1.0,Tralys.Networking contributors,"Tralys.Networking over WebSockets: browsers reach the same server, behind a proxy that ends TLS."
+2026-12-26T01:25:12.51Z,Tralys.Networking,0.1.0,Tralys.Networking contributors,"A managed game transport that follows QUIC: one reliable ordered stream of messages over UDP, TLS or WebSocket. Once warm, a packet on UDP allocates nothing."
+2026-12-26T01:25:13.2Z,Tralys.Networking.Testing,0.1.0,Tralys.Networking contributors,"A simulated network for Tralys.Networking: whole servers and clients in one process, on a clock that moves only when the test says so."
+2026-12-26T01:36:22.09Z,PocketTSQL,0.1.0,PocketTSQL contributors,Start a local T-SQL database for SQL Server driver and EF Core integration tests without Docker. Includes the native PocketTSQL server.
+2026-12-26T01:37:20.107Z,PaymentProviders.Api.Nuvei,1.0.0,Roman Lytvyn,.NET client for the Nuvei REST API
+2026-12-26T01:42:46.983Z,PaymentProviders.Api.Paystack,1.0.0,Roman Lytvyn,.NET client for the Paystack API
+2026-12-26T01:50:19.327Z,PaymentProviders.Api.Przelewy24,1.0.0,Roman Lytvyn,.NET client for the Przelewy24 payment API
+2026-12-26T01:56:33.69Z,PaymentProviders.Api.Razorpay,1.0.0,Roman Lytvyn,.NET client for the Razorpay API
+2026-12-26T02:02:15.513Z,PaymentProviders.Api.Revolut,1.0.0,Roman Lytvyn,.NET client for the Revolut Merchant API
+2026-12-26T02:08:24.013Z,PaymentProviders.Api.Trustly,1.0.0,Roman Lytvyn,.NET client for the Trustly open banking payment API
+2026-12-26T02:10:25.593Z,TouchSuite.RawInput,0.1.0,PrefacedCorg,Windows RawInput / HID 触摸、手写笔、鼠标与键盘输入封装库，支持 .NET Framework 4.6.2、.NET 6 与 .NET 10。
+2026-12-26T02:14:17.877Z,PaymentProviders.Api.TrueLayer,1.0.0,Roman Lytvyn,.NET client for the TrueLayer Payments API v3
