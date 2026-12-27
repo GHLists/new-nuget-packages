@@ -12,18 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 01:19 UTC
+## Latest list — 2026-12-27 02:22 UTC
 
-New packages created between 2026-12-27 00:21 UTC and 2026-12-27 01:19 UTC.
+New packages created between 2026-12-27 01:19 UTC and 2026-12-27 02:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-27T01-19-22-75694Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-27T02-22-26-236063Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-27 00:21:33 | [Majorsilence.NativeStatic.AvaloniaNative.macOS](https://www.nuget.org/packages/Majorsilence.NativeStatic.AvaloniaNative.macOS) | 12.2.2.1 | Majorsilence | Static libAvaloniaNative for single-file NativeAOT publishing of Avalonia appli… |
-| 2026-12-27 00:41:02 | [vPing](https://www.nuget.org/packages/vPing) | 1.0.0 | Vestigium | Package Description |
-| 2026-12-27 00:48:43 | [D365KnowledgeBase.SignIn](https://www.nuget.org/packages/D365KnowledgeBase.SignIn) | 1.0.0 | D365KnowledgeBase.SignIn | What a desktop tool needs to know to sign in to a Dynamics 365 Finance and Oper… |
-| 2026-12-27 00:58:22 | [Vakarchuk.XrmToolBox.ErdVisualizer](https://www.nuget.org/packages/Vakarchuk.XrmToolBox.ErdVisualizer) | 1.2026.12.1 | Oleg Vakarchuk | Draws entity relationship diagrams from live Dataverse metadata, with lines you… |
+| 2026-12-27 01:24:19 | [XYS.Message.DB](https://www.nuget.org/packages/XYS.Message.DB) | 3.1.0 | Zhng | Package Description |
+| 2026-12-27 01:24:21 | [XYS.Message.Sms](https://www.nuget.org/packages/XYS.Message.Sms) | 3.1.0 | Zhng | Package Description |
+| 2026-12-27 01:24:23 | [XYS.Message.Mail](https://www.nuget.org/packages/XYS.Message.Mail) | 3.1.0 | Zhng | Package Description |
+| 2026-12-27 01:34:21 | [XYS.Message.Sms.Util](https://www.nuget.org/packages/XYS.Message.Sms.Util) | 3.0.0 | Zhng | Package Description |
+| 2026-12-27 02:00:59 | [EricksonLopez.ValueObjects.Testing](https://www.nuget.org/packages/EricksonLopez.ValueObjects.Testing) | 3.0.0 | Erickson Lopez | FsCheck property-based Arbitrary generators and deterministic shrinkers for Eri… |
+| 2026-12-27 02:05:22 | [MASS4.Timeline](https://www.nuget.org/packages/MASS4.Timeline) | 1.0.0 | Bruno Massa | Precise, domain-neutral timeline documents, typed animation and reversible edit… |
 
 ## Data source
 

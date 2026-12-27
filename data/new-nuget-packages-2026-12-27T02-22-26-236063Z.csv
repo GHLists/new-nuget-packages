@@ -1,0 +1,7 @@
+created_at,package,version,authors,description
+2026-12-27T01:24:19.13Z,XYS.Message.DB,3.1.0,Zhng,Package Description
+2026-12-27T01:24:21.107Z,XYS.Message.Sms,3.1.0,Zhng,Package Description
+2026-12-27T01:24:23.533Z,XYS.Message.Mail,3.1.0,Zhng,Package Description
+2026-12-27T01:34:21.097Z,XYS.Message.Sms.Util,3.0.0,Zhng,Package Description
+2026-12-27T02:00:59.417Z,EricksonLopez.ValueObjects.Testing,3.0.0,Erickson Lopez,"FsCheck property-based Arbitrary generators and deterministic shrinkers for EricksonLopez.ValueObjects and Dominican Republic fiscal primitives (Money, Percentage, RNC Modulo-11, Cedula Luhn)."
+2026-12-27T02:05:22.53Z,MASS4.Timeline,1.0.0,Bruno Massa,"Precise, domain-neutral timeline documents, typed animation and reversible editing."
