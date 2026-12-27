@@ -1,0 +1,9 @@
+created_at,package,version,authors,description
+2026-12-27T05:36:06.727Z,LeanFake,0.1.0,Paul DeVito,"Test data for .NET with a source generator: immutable recipes, no reflection, Native AOT."
+2026-12-27T06:04:50.44Z,FAP5.Sops.linux-arm64,1.0.1,FAP5,FAP5.Sops native runtime for linux-arm64.
+2026-12-27T06:04:54.727Z,FAP5.Sops.linux-musl-arm64,1.0.1,FAP5,FAP5.Sops native runtime for linux-musl-arm64.
+2026-12-27T06:04:58.92Z,FAP5.Sops.linux-musl-x64,1.0.1,FAP5,FAP5.Sops native runtime for linux-musl-x64.
+2026-12-27T06:05:03.557Z,FAP5.Sops.linux-x64,1.0.1,FAP5,FAP5.Sops native runtime for linux-x64.
+2026-12-27T06:05:07.767Z,FAP5.Sops.win-arm64,1.0.1,FAP5,FAP5.Sops native runtime for win-arm64.
+2026-12-27T06:05:12.583Z,FAP5.Sops.win-x64,1.0.1,FAP5,FAP5.Sops native runtime for win-x64.
+2026-12-27T06:09:01.27Z,Minori.MFoundation,1.1.5,mino-ri,F# foundations (for my personal use)
