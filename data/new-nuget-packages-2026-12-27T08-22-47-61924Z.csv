@@ -1,0 +1,19 @@
+created_at,package,version,authors,description
+2026-12-27T07:23:36.897Z,ZenValidation.Abstractions,0.1.0,tkym,"Dependency-free C# contracts for ZenValidation. Share validator interfaces, typed property tokens, validation schemas and compact error results across .NET projects."
+2026-12-27T07:23:38.653Z,ZenValidation,0.1.0,tkym,"Source-generated C# validation for .NET 10 and .NET 11. Define fluent rules for DTOs and collections, validate asynchronously or write errors to a caller-owned span. Supports Native AOT."
+2026-12-27T07:23:40.46Z,ZenValidation.AspNetCore,0.1.0,tkym,"ASP.NET Core Minimal API request validation with endpoint filters, HTTP 400 validation problems and OpenAPI constraints from generated schemas."
+2026-12-27T07:23:42.757Z,ZenValidation.Blazor,0.1.0,tkym,Blazor form validation for EditForm and EditContext. Recheck dependent fields after edits and discard stale asynchronous results.
+2026-12-27T07:23:45.323Z,ZenValidation.Zendiator,0.1.0,tkym,Request validation and route diagnostics for Zendiator CQRS handlers. Return typed failures or stop invalid messages before dispatch.
+2026-12-27T07:29:52.057Z,JasperFx.Events.AspNetCore,3.39.0,"Jeremy D. Miller,Jaedyn Tonee","Store-neutral HTTP logic for the ASP.NET Core integrations of Critter Stack stores: ETags and If-None-Match, conditional 200 / 304 / 404 responses, and the keyset (""cursor"") page envelope."
+2026-12-27T07:44:47.42Z,Laranet.Mail,0.4.13,TheJavaZ,"Optional Mailable and SMTP email integration for Laranet applications, built on MailKit and ready for Mailpit in development."
+2026-12-27T07:52:38.527Z,VpnHood.AppLogic.Accounts.Web.Android,9.1.910,VpnHood.AppLogic.Accounts.Web.Android,"Sign-in on the portal's own page for VpnHood apps on Android, in the device's own browser, where the portal has such a page. It holds no store's billing, so an app on any Android store can use it."
+2026-12-27T07:52:39.8Z,VpnHood.AppLogic.Accounts.Web.Ios,9.1.910,VpnHood.AppLogic.Accounts.Web.Ios,"Sign-in on the portal's own page for VpnHood apps on iOS and tvOS, in the system's own browser sheet, where the portal has such a page. It holds no store's billing, which is in VpnHood.AppLogic.Stores.AppStore.Billing."
+2026-12-27T07:58:54.227Z,SignalR.ProtocolBridge,1.0.0,Jørn Wildt,"ASP.NET Core SignalR JSON client for .NET Framework with WebSockets, Server-Sent Events and Long Polling."
+2026-12-27T08:09:21.223Z,KintoneNetLibrary.Backup,1.0.0,k14a,kintone アプリのレコードと添付ファイルを、JSON とファイルでバックアップ・リストアするライブラリ。
+2026-12-27T08:09:21.897Z,KintoneNetLibrary,1.0.0,k14a,kintone の REST API を扱う .NET クライアント。モデルの定義による型付きの CRUD、LINQ 風のクエリ、101 件以上の自動取得（カーソル）、添付ファイル、複数アプリの同時利用に対応する。
+2026-12-27T08:09:22.537Z,KintoneNetLibrary.CodeGen,1.0.0,k14a,kintone アプリのフィールド定義から、KintoneNetLibrary のモデル（C#）や Python のコードを生成するライブラリ。
+2026-12-27T08:10:13.77Z,Reqq.Cli,0.1.0,Quinten Martens,"The reqq command: runs scripts in Reqq, a scripting language for .NET inspired by Rexx and ARexx, makes programs of them, and has a REPL."
+2026-12-27T08:10:14.4Z,Reqq.Packages,0.1.0,Quinten Martens,"Lets the Reqq scripts that your program runs with Reqq.Hosting use NuGet packages, and fetches those."
+2026-12-27T08:10:15.063Z,Reqq.Hosting,0.1.0,Quinten Martens,"Runs Reqq scripts in a .NET program: the engine, with a sandbox that you open as far as you like. Reqq is a scripting language inspired by Rexx and ARexx."
+2026-12-27T08:10:16.033Z,Reqq.Sdk,0.1.0,Quinten Martens,"Builds projects of Reqq scripts (.rqproj) with dotnet build, and has the template for dotnet new."
+2026-12-27T08:11:41.047Z,NWS.GameDevTools,0.4.0,Cuc Denis Octavian,"Reusable game tools for events, game state and audio."

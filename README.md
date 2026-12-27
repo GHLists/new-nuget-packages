@@ -12,26 +12,32 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 07:22 UTC
+## Latest list — 2026-12-27 08:22 UTC
 
-New packages created between 2026-12-27 06:22 UTC and 2026-12-27 07:22 UTC.
+New packages created between 2026-12-27 07:22 UTC and 2026-12-27 08:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-27T07-22-57-594973Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-27T08-22-47-61924Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-27 06:37:59 | [ProjectLadder.Apk](https://www.nuget.org/packages/ProjectLadder.Apk) | 1.0.25 | ahhhhhn0Q932 | Project-Ladder Android APK distribution payload (fast CDN delivery). |
-| 2026-12-27 06:39:32 | [Sphere10.Framework.Windows.Forms.VisualRenderer](https://www.nuget.org/packages/Sphere10.Framework.Windows.Forms.VisualRenderer) | 3.3.0 | Herman Schoenfeld | Windows Forms hosts for the Sphere10 Framework visual renderer: a WebView2 view… |
-| 2026-12-27 06:42:51 | [SwarmPatch](https://www.nuget.org/packages/SwarmPatch) | 0.3.1 | lofnyy | Peer-to-peer updater that you embed in your program: users pass new versions on… |
-| 2026-12-27 06:54:55 | [Softly.Automation.Appium](https://www.nuget.org/packages/Softly.Automation.Appium) | 0.7.0 | o0lp | Mobile app testing for the Softly.Automation QA automation testing framework fo… |
-| 2026-12-27 06:56:35 | [Synvro.Modulus.AI](https://www.nuget.org/packages/Synvro.Modulus.AI) | 3.7.0 | synvro | Governed access to AI models for Modulus apps: token budgets, audit and guards… |
-| 2026-12-27 06:56:50 | [Synvro.Modulus.AI.Assistant](https://www.nuget.org/packages/Synvro.Modulus.AI.Assistant) | 3.7.0 | synvro | An in-app assistant: chat that answers from the app's data with the caller's ow… |
-| 2026-12-27 06:57:44 | [Synvro.Modulus.AI.EntityFrameworkCore](https://www.nuget.org/packages/Synvro.Modulus.AI.EntityFrameworkCore) | 3.7.0 | synvro | Keeps AI token usage in a database, so budgets hold across restarts and replica… |
-| 2026-12-27 06:57:58 | [Synvro.Modulus.AI.Mcp](https://www.nuget.org/packages/Synvro.Modulus.AI.Mcp) | 3.7.0 | synvro | Serves a Modulus app's read-only AI capabilities to agents over the Model Conte… |
-| 2026-12-27 06:58:08 | [StdUnit.AceOne.WorkerApi](https://www.nuget.org/packages/StdUnit.AceOne.WorkerApi) | 0.5.0 | StdUnit | SharpFlare-based Cloudflare Worker API for StdUnit.AceOne |
-| 2026-12-27 06:58:10 | [Synvro.Modulus.AI.Rag](https://www.nuget.org/packages/Synvro.Modulus.AI.Rag) | 3.7.0 | synvro | Search by meaning over a Modulus app's records, with every hit authorized as th… |
-| 2026-12-27 06:58:14 | [StdUnit.AceOne.DAL.D1](https://www.nuget.org/packages/StdUnit.AceOne.DAL.D1) | 0.5.0 | StdUnit | StdUnit.AceOne DAL implementation for Cloudflare D1 based on SharpFlare |
-| 2026-12-27 06:58:15 | [Synvro.Modulus.AI.Rag.PostgreSql](https://www.nuget.org/packages/Synvro.Modulus.AI.Rag.PostgreSql) | 3.7.0 | synvro | Keeps the Modulus AI search index in PostgreSQL with pgvector. |
+| 2026-12-27 07:23:36 | [ZenValidation.Abstractions](https://www.nuget.org/packages/ZenValidation.Abstractions) | 0.1.0 | tkym | Dependency-free C# contracts for ZenValidation. Share validator interfaces, typ… |
+| 2026-12-27 07:23:38 | [ZenValidation](https://www.nuget.org/packages/ZenValidation) | 0.1.0 | tkym | Source-generated C# validation for .NET 10 and .NET 11. Define fluent rules for… |
+| 2026-12-27 07:23:40 | [ZenValidation.AspNetCore](https://www.nuget.org/packages/ZenValidation.AspNetCore) | 0.1.0 | tkym | ASP.NET Core Minimal API request validation with endpoint filters, HTTP 400 val… |
+| 2026-12-27 07:23:42 | [ZenValidation.Blazor](https://www.nuget.org/packages/ZenValidation.Blazor) | 0.1.0 | tkym | Blazor form validation for EditForm and EditContext. Recheck dependent fields a… |
+| 2026-12-27 07:23:45 | [ZenValidation.Zendiator](https://www.nuget.org/packages/ZenValidation.Zendiator) | 0.1.0 | tkym | Request validation and route diagnostics for Zendiator CQRS handlers. Return ty… |
+| 2026-12-27 07:29:52 | [JasperFx.Events.AspNetCore](https://www.nuget.org/packages/JasperFx.Events.AspNetCore) | 3.39.0 | Jeremy D. Miller,Jaedyn Tonee | Store-neutral HTTP logic for the ASP.NET Core integrations of Critter Stack sto… |
+| 2026-12-27 07:44:47 | [Laranet.Mail](https://www.nuget.org/packages/Laranet.Mail) | 0.4.13 | TheJavaZ | Optional Mailable and SMTP email integration for Laranet applications, built on… |
+| 2026-12-27 07:52:38 | [VpnHood.AppLogic.Accounts.Web.Android](https://www.nuget.org/packages/VpnHood.AppLogic.Accounts.Web.Android) | 9.1.910 | VpnHood.AppLogic.Accounts.Web… | Sign-in on the portal's own page for VpnHood apps on Android, in the device's o… |
+| 2026-12-27 07:52:39 | [VpnHood.AppLogic.Accounts.Web.Ios](https://www.nuget.org/packages/VpnHood.AppLogic.Accounts.Web.Ios) | 9.1.910 | VpnHood.AppLogic.Accounts.Web… | Sign-in on the portal's own page for VpnHood apps on iOS and tvOS, in the syste… |
+| 2026-12-27 07:58:54 | [SignalR.ProtocolBridge](https://www.nuget.org/packages/SignalR.ProtocolBridge) | 1.0.0 | Jørn Wildt | ASP.NET Core SignalR JSON client for .NET Framework with WebSockets, Server-Sen… |
+| 2026-12-27 08:09:21 | [KintoneNetLibrary.Backup](https://www.nuget.org/packages/KintoneNetLibrary.Backup) | 1.0.0 | k14a | kintone アプリのレコードと添付ファイルを、JSON とファイルでバックアップ・リストアするライブラリ。 |
+| 2026-12-27 08:09:21 | [KintoneNetLibrary](https://www.nuget.org/packages/KintoneNetLibrary) | 1.0.0 | k14a | kintone の REST API を扱う .NET クライアント。モデルの定義による型付きの CRUD、LINQ 風のクエリ、101 件以上の自動取得（カ… |
+| 2026-12-27 08:09:22 | [KintoneNetLibrary.CodeGen](https://www.nuget.org/packages/KintoneNetLibrary.CodeGen) | 1.0.0 | k14a | kintone アプリのフィールド定義から、KintoneNetLibrary のモデル（C#）や Python のコードを生成するライブラリ。 |
+| 2026-12-27 08:10:13 | [Reqq.Cli](https://www.nuget.org/packages/Reqq.Cli) | 0.1.0 | Quinten Martens | The reqq command: runs scripts in Reqq, a scripting language for .NET inspired… |
+| 2026-12-27 08:10:14 | [Reqq.Packages](https://www.nuget.org/packages/Reqq.Packages) | 0.1.0 | Quinten Martens | Lets the Reqq scripts that your program runs with Reqq.Hosting use NuGet packag… |
+| 2026-12-27 08:10:15 | [Reqq.Hosting](https://www.nuget.org/packages/Reqq.Hosting) | 0.1.0 | Quinten Martens | Runs Reqq scripts in a .NET program: the engine, with a sandbox that you open a… |
+| 2026-12-27 08:10:16 | [Reqq.Sdk](https://www.nuget.org/packages/Reqq.Sdk) | 0.1.0 | Quinten Martens | Builds projects of Reqq scripts (.rqproj) with dotnet build, and has the templa… |
+| 2026-12-27 08:11:41 | [NWS.GameDevTools](https://www.nuget.org/packages/NWS.GameDevTools) | 0.4.0 | Cuc Denis Octavian | Reusable game tools for events, game state and audio. |
 
 ## Data source
 
