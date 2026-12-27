@@ -12,24 +12,27 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 13:22 UTC
+## Latest list — 2026-12-27 14:20 UTC
 
-New packages created between 2026-12-27 12:21 UTC and 2026-12-27 13:22 UTC.
+New packages created between 2026-12-27 13:22 UTC and 2026-12-27 14:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-27T13-22-53-959584Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-27T14-20-54-537891Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-27 12:22:09 | [ExcelForge](https://www.nuget.org/packages/ExcelForge) | 4.0.0 | ExcelForge | Read and write XLSX and XLSM workbooks in .NET. |
-| 2026-12-27 12:22:55 | [AbdallahAlhasan.BulkViewColumnEditor](https://www.nuget.org/packages/AbdallahAlhasan.BulkViewColumnEditor) | 1.0.0 | Abdallah Alhasan | Apply reusable ordered column templates to multiple Dynamics 365 views, with pr… |
-| 2026-12-27 12:28:05 | [Arc56.Generated.PrathamKalburgi.AlgoPay-Oracle](https://www.nuget.org/packages/Arc56.Generated.PrathamKalburgi.AlgoPay-Oracle) | 1.0.1.2026122712 | PrathamKalburgi | Generated ARC-56 Algorand smart-contract clients for PrathamKalburgi/AlgoPay-Or… |
-| 2026-12-27 12:33:06 | [RoccoZero.Hexa.NET.ImGui](https://www.nuget.org/packages/RoccoZero.Hexa.NET.ImGui) | 1.93.1 | RoccoZero, Juna Meinhold | Dear ImGui Docking bindings with Win32, Direct3D 11 and Vulkan for Windows x64.… |
-| 2026-12-27 12:39:41 | [nugetsecprobe-20261227-a1](https://www.nuget.org/packages/nugetsecprobe-20261227-a1) | 1.0.0 | Security Research | NuGet repository signature layout probe. Harmless package; not for production u… |
-| 2026-12-27 12:41:01 | [Du.Abp.HangFire.AspNetCore](https://www.nuget.org/packages/Du.Abp.HangFire.AspNetCore) | 0.2.0 | Volosoft / dusdong | Abp.HangFire.AspNetCore |
-| 2026-12-27 12:44:14 | [Ahmed.Ledgers](https://www.nuget.org/packages/Ahmed.Ledgers) | 0.4.0 | Wajeeh Ahmed | Double-entry accounting for Entity Framework Core. Inspired by the MIT-licensed… |
-| 2026-12-27 12:45:44 | [Gears.Connectors.S3](https://www.nuget.org/packages/Gears.Connectors.S3) | 0.1.1 | Jacob Dahlke | The Gears S3 connector: S3-compatible buckets as connected storage, with their… |
-| 2026-12-27 12:47:01 | [Gears.Connectors.Sftp](https://www.nuget.org/packages/Gears.Connectors.Sftp) | 0.1.1 | Jacob Dahlke | The Gears SFTP connector: folders on SSH servers as connected storage, signed i… |
-| 2026-12-27 12:48:43 | [Gears.Connectors.OpenSearch](https://www.nuget.org/packages/Gears.Connectors.OpenSearch) | 0.1.1 | Jacob Dahlke | The Gears OpenSearch connector: an OpenSearch cluster as an environment's searc… |
+| 2026-12-27 13:36:14 | [IqdExchangeRates](https://www.nuget.org/packages/IqdExchangeRates) | 1.0.2 | TheKurdishProgrammer | Receive IQD per USD market rates in a .NET background service. Configure the po… |
+| 2026-12-27 13:51:41 | [RenderLabels.QlaronPdf](https://www.nuget.org/packages/RenderLabels.QlaronPdf) | 1.2.0 | RenderLabels.com | Generate, inspect, validate, fill AcroForms, attach ZUGFeRD/Factur-X XML, encry… |
+| 2026-12-27 13:51:47 | [RenderLabels.QlaronInvoice](https://www.nuget.org/packages/RenderLabels.QlaronInvoice) | 1.2.0 | RenderLabels.com | Build, validate, convert, and embed compliant European e-invoices (XRechnung 3.… |
+| 2026-12-27 13:51:52 | [RenderLabels.QlaronEdi](https://www.nuget.org/packages/RenderLabels.QlaronEdi) | 1.2.0 | RenderLabels.com | Build, parse, validate, and convert UN/EDIFACT, ANSI X12, VDA, and BDEW message… |
+| 2026-12-27 13:51:58 | [RenderLabels.QlaronXml](https://www.nuget.org/packages/RenderLabels.QlaronXml) | 1.2.0 | RenderLabels.com | Strict XXE-safe XML 1.1 parsing, XPath 3.1 evaluation, XSD 1.1, RELAX NG, Open… |
+| 2026-12-27 13:52:14 | [RenderLabels.QlaronSheet](https://www.nuget.org/packages/RenderLabels.QlaronSheet) | 1.2.0 | RenderLabels.com | Read, create, recalculate (162 formulas), validate, and export Excel (XLSX, XLS… |
+| 2026-12-27 13:52:20 | [RenderLabels.QlaronOffice](https://www.nuget.org/packages/RenderLabels.QlaronOffice) | 1.2.0 | RenderLabels.com | Create, edit, mail-merge, diff, redact, validate, and render DOCX, ODT 1.4, RTF… |
+| 2026-12-27 13:52:26 | [RenderLabels.QlaronSlides](https://www.nuget.org/packages/RenderLabels.QlaronSlides) | 1.2.0 | RenderLabels.com | Create, merge, diff, redact, validate, and render PowerPoint (PPTX), ODP 1.4, M… |
+| 2026-12-27 13:52:32 | [RenderLabels.QlaronCrypto](https://www.nuget.org/packages/RenderLabels.QlaronCrypto) | 1.2.0 | RenderLabels.com | Post-Quantum Cryptography & CBOM SDK: FIPS 203/204/205 (ML-KEM, ML-DSA, SLH-DSA… |
+| 2026-12-27 13:52:47 | [RenderLabels.QlaronCharts](https://www.nuget.org/packages/RenderLabels.QlaronCharts) | 1.2.0 | RenderLabels.com | Render publication-grade SVG, HTML5, PNG, and PDF 2.0 charts across 41 visualiz… |
+| 2026-12-27 13:52:53 | [RenderLabels.QlaronLayout](https://www.nuget.org/packages/RenderLabels.QlaronLayout) | 1.2.0 | RenderLabels.com | Deterministic hierarchical (Sugiyama), orthogonal, radial, and force-directed g… |
+| 2026-12-27 13:52:59 | [RenderLabels.Qlaron](https://www.nuget.org/packages/RenderLabels.Qlaron) | 1.5.0 | RenderLabels.com | 100% Copyleft-Free Rust Browser Engine & Embeddable WebView Control SDK for .NE… |
+| 2026-12-27 13:59:29 | [KiteKey.EntityFrameworkCore](https://www.nuget.org/packages/KiteKey.EntityFrameworkCore) | 0.5.0 | Kite & Key | Customer-scoped Entity Framework Core queries, tracked write guards and automat… |
 
 ## Data source
 
