@@ -1,0 +1,9 @@
+created_at,package,version,authors,description
+2026-12-26T23:30:31.46Z,SourceConnector,0.1.0,iyulab,"What the SourceConnector packages share: sets, columns, conditions, complete reads, followed changes, typed failures, and accounts for sources read over HTTP."
+2026-12-26T23:30:32.777Z,SourceConnector.OData,0.1.0,iyulab,"Reads an OData 4 service through SourceConnector: whole sets that rows leaving meanwhile do not disturb, look-ups, and changes where the service tracks them."
+2026-12-26T23:37:26.543Z,ServiceBroker.Net.Aspire.Hosting,6.0.5,ServiceBroker.NET Contributors,"Official .NET Aspire hosting integration for ServiceBroker.NET: orchestrates SQL Server with ENABLE_BROKER, ServiceBroker.Net.Service container endpoints, readiness probes, and OpenTelemetry export."
+2026-12-26T23:40:57.22Z,DylansTechStack.Pro.Audit.HotChocolate,0.88.0,Dylan Snel,"The descriptions of the fields of an audit entry in GraphQL, and its id as ID. AddAuditEntryType() adds them to the GraphQL type of each class that derives from AuditEntry."
+2026-12-26T23:48:47.97Z,D365KnowledgeBase.ERCore,1.0.0,D365KnowledgeBase.ERCore,"How Dynamics 365 Finance and Operations Electronic Reporting treats the versions of its configurations: statuses, kinds, what an import checks, and the order to import several in."
+2026-12-26T23:52:52.16Z,NdyPush.Client,1.0.0,NdyLAB,"NdyPush çok kiracılı bildirim platformu için resmi .NET 8 sunucu istemci SDK'sı (FCM, APNs, Web Push, segment hedefleme ve HMAC-SHA256 kimlik doğrulama)."
+2026-12-27T00:01:31.077Z,Wolfe.Toolbox.OpenApi,0.3.0,Tom Wolfe,Provides helpers for tweaking generated OpenAPI documents.
+2026-12-27T00:04:49.657Z,FGY.Kernel.AspNetCore,2.1.0,Fatih Göktuğ Yıldırım,"ASP.NET Core integration package for FGY.Kernel providing IExceptionHandler mapping to OperationResult, HttpContext-backed ICurrentUser, and header-based culture middleware for .NET 10 APIs."
