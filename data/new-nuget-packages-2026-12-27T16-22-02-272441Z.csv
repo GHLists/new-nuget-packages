@@ -1,0 +1,18 @@
+created_at,package,version,authors,description
+2026-12-27T15:24:42.623Z,Expressif.Sql,0.1.0,Cédric L. Charlier,Translate analyzed Expressif predicates into provider-independent DubUrl.QueryModel expressions and parameter bindings.
+2026-12-27T15:26:17.45Z,UnambitiousFx.Synapse.Outbox.DynamoDb,3.13.0,UnambitiousFx,"A lightweight, performance-oriented library for building message-driven applications and in-process mediators. Provides composable primitives for Commands, Queries, Events, and Pipelines with a focus on low latency and minimal allocations."
+2026-12-27T15:30:10.497Z,ServiceBusLite.Mcp,0.2.0,Tom Biddulph,Read-only local Service Bus Lite diagnostics over MCP stdio.
+2026-12-27T15:31:50.66Z,IspcSharp.Vulkan,2.0.0,JayArrowz,Persistent Vulkan compute buffers and dispatch for IspcSharp generated SPIR-V kernels.
+2026-12-27T15:43:11.707Z,JsonSubTypes.Text.Json,1.0.0,Emmanuel Counasse,Discriminated Json Subtypes Converter implementation for System.Text.Json
+2026-12-27T15:43:14.113Z,JsonSubTypes.Text.Json.Aot,1.0.0,Emmanuel Counasse,"Source generator emitting compiled subtype converters for JsonSubTypes.Text.Json, removing reflection from polymorphic serialization (Native AOT friendly)"
+2026-12-27T15:55:03.68Z,WoofWare.DeterministicCrypto,0.1.1,PatrickStevens,"Not for protecting real secrets. Cryptographic algorithms as pure functions over immutable state, with randomness as an argument, for simulation, testing and replay: SHA-1, SHA-2, SHA-3, MD5, HMAC, PBKDF2, HKDF, KBKDF, AES, triple DES, ChaCha20-Poly1305, RSA, ECDSA and ECDH."
+2026-12-27T15:57:50.71Z,Lite.Addins,1.5.0.1,"Xeno Innovations, Inc.","Lite.Addins is a framework for creating extensible applications, and for creating add-ins which extend applications."
+2026-12-27T15:58:09.09Z,Lite.Addins.CecilReflector,1.5.0.1,"Xeno Innovations, Inc.",Scans assemblies for Lite.Addins extensions using Mono.Cecil without loading them into the application.
+2026-12-27T15:58:21.02Z,Lite.Addins.Gui,1.5.0.1,"Xeno Innovations, Inc.","GTK dialogs and widgets for browsing, installing and managing Lite.Addins extensions."
+2026-12-27T15:58:32.097Z,Lite.Addins.GuiGtk3,1.5.0.1,"Xeno Innovations, Inc.",GTK 3 user interface for browsing and managing Lite.Addins extensions and repositories.
+2026-12-27T15:58:41.437Z,Lite.Addins.Setup,1.5.0.1,"Xeno Innovations, Inc.","Lite.Addins is a framework for creating extensible applications, and for creating add-ins which extend applications. Lite.Addins.Setup provides an API for managing add-ins, creating add-in packages and publishing add-ins in on-line repositories."
+2026-12-27T15:58:51.327Z,Lite.Addins.UtilTool,1.5.0.1,"Xeno Innovations, Inc.","Command-line tool for managing Lite.Addins registries, add-in packages and repositories."
+2026-12-27T16:00:16.867Z,Lsj.Core,5.1.1,Daniele Fusi,LSJ core.
+2026-12-27T16:00:18.013Z,Lsj.Migration,5.1.1,Lsj.Migration,Package Description
+2026-12-27T16:00:19.11Z,Lsj.MySql,5.1.1,Lsj.MySql,Package Description
+2026-12-27T16:00:20.253Z,Lsj.PgSql,5.1.1,Lsj.PgSql,Package Description
