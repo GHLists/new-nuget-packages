@@ -1,0 +1,9 @@
+created_at,package,version,authors,description
+2026-12-27T09:23:19.413Z,Gufel.QrRender.Inkscape,2.1.1,mahdiit,Optional Inkscape CLI SVG to PNG and PDF exporter for Gufel.QrRender.
+2026-12-27T09:23:20.42Z,Gufel.QrRender.MagickNet,2.1.1,mahdiit,Optional Magick.NET SVG to PNG and PDF exporter and raster logo loader for Gufel.QrRender.
+2026-12-27T09:23:22.14Z,Gufel.QrRender.SkiaSharp,2.1.1,mahdiit,Optional SkiaSharp and Svg.Skia SVG to PNG and PDF exporter for Gufel.QrRender.
+2026-12-27T09:34:54.733Z,Mxui.Runtime.OpenSSL.HarmonyOS,3.5.10,MicroSugar,"Static OpenSSL libraries for .NET cryptography and HTTPS in Mxui apps on HarmonyOS, built by Mxui from the unmodified OpenSSL sources."
+2026-12-27T09:37:41.09Z,navaro-360.MinhaDependencia,0.2.0,Redwane Jacline,Dependência .NET com deploy e página de estado do sistema para uma API.
+2026-12-27T09:55:28.633Z,GenHook,0.1.0,Shoaib,Lightweight local webhook receiver and JSON-configured mock API server powered by GenHTTP.
+2026-12-27T09:55:54.97Z,UncaughtSquirrel.StrideOcclusionSilhouette,2.0.0,Uncaught Squirrel,Renders a flat-colored silhouette for entities hidden behind other geometry in Stride. Supports animated and skinned meshes and follows the shape of alpha-blended and alpha-cutoff materials.
+2026-12-27T09:56:15.043Z,MutateNet.Testing,1.0.0-preview8,Rafsanul Hasan,"Helpers for tests that kill mutants. CountingContext shows whether an await goes back to its caller's SynchronizationContext, so a test can check ConfigureAwait. Works with xUnit, NUnit, MSTest and TUnit."
