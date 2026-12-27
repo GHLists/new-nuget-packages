@@ -1,0 +1,6 @@
+created_at,package,version,authors,description
+2026-12-27T11:30:45.337Z,Docent.Client,0.5.0,iyulab,"The client of docent, the document knowledge layer for .NET: one API for an instance inside your process and for a docent server, told apart by the connection string alone."
+2026-12-27T11:33:52.78Z,Pinqponq.Identity.Sessions,1.0.0,Pinqponq,"Sign in on a new device by approving a one-time code on a signed-in device, and user sessions that can be listed and ended: an access token of an ended session is rejected at once. Storage interfaces are left to the consumer."
+2026-12-27T11:47:54.197Z,DylansTechStack.Pro.Search,0.90.0,Dylan Snel,"Search over the records of several modules. [Searchable] marks a class, and IsSearchable() returns true for the records that a person finds. The package ranks a hit on its code, its title and its context line. It references no database provider and no Tenancy package."
+2026-12-27T11:47:56.62Z,DylansTechStack.Pro.Search.EntityFramework,0.90.0,Dylan Snel,"Searches the classes with [Searchable] of every registered context on Postgres. Each context reads its own tables as the caller, so row level security leaves out what the caller may not read. The search needs no index table and no migration."
+2026-12-27T11:59:54.007Z,Mu.Infrastructure.Persistence.Marten,0.3.0,Paul Martins,PostgreSQL event storage for Mu aggregates using Marten.
