@@ -1,0 +1,13 @@
+created_at,package,version,authors,description
+2026-12-27T06:37:59.81Z,ProjectLadder.Apk,1.0.25,ahhhhhn0Q932,Project-Ladder Android APK distribution payload (fast CDN delivery).
+2026-12-27T06:39:32.067Z,Sphere10.Framework.Windows.Forms.VisualRenderer,3.3.0,Herman Schoenfeld,"Windows Forms hosts for the Sphere10 Framework visual renderer: a WebView2 view that shows rendered pages from memory, a print preview window that prints and saves PDF through the browser engine, live markup editors for pages and forms, a form designer as a screen and as a control over a store a pr…"
+2026-12-27T06:42:51.167Z,SwarmPatch,0.3.1,lofnyy,"Peer-to-peer updater that you embed in your program: users pass new versions on to each other, like a torrent, with your own server as the fallback. Your users don't install anything."
+2026-12-27T06:54:55.943Z,Softly.Automation.Appium,0.7.0,o0lp,"Mobile app testing for the Softly.Automation QA automation testing framework for .NET. Adds Appium for Android and iOS apps and mobile browsers, and waits for screen conditions, so mobile tests do not need fixed delays. Use it with the MSTest, NUnit or xUnit package."
+2026-12-27T06:56:35.827Z,Synvro.Modulus.AI,3.7.0,synvro,"Governed access to AI models for Modulus apps: token budgets, audit and guards around any IChatClient."
+2026-12-27T06:56:50.6Z,Synvro.Modulus.AI.Assistant,3.7.0,synvro,"An in-app assistant: chat that answers from the app's data with the caller's own permissions, with citations."
+2026-12-27T06:57:44.743Z,Synvro.Modulus.AI.EntityFrameworkCore,3.7.0,synvro,"Keeps AI token usage in a database, so budgets hold across restarts and replicas."
+2026-12-27T06:57:58.593Z,Synvro.Modulus.AI.Mcp,3.7.0,synvro,Serves a Modulus app's read-only AI capabilities to agents over the Model Context Protocol.
+2026-12-27T06:58:08.803Z,StdUnit.AceOne.WorkerApi,0.5.0,StdUnit,SharpFlare-based Cloudflare Worker API for StdUnit.AceOne
+2026-12-27T06:58:10.373Z,Synvro.Modulus.AI.Rag,3.7.0,synvro,"Search by meaning over a Modulus app's records, with every hit authorized as the caller."
+2026-12-27T06:58:14.267Z,StdUnit.AceOne.DAL.D1,0.5.0,StdUnit,StdUnit.AceOne DAL implementation for Cloudflare D1 based on SharpFlare
+2026-12-27T06:58:15.953Z,Synvro.Modulus.AI.Rag.PostgreSql,3.7.0,synvro,Keeps the Modulus AI search index in PostgreSQL with pgvector.

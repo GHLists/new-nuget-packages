@@ -12,22 +12,26 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 06:22 UTC
+## Latest list — 2026-12-27 07:22 UTC
 
-New packages created between 2026-12-27 05:22 UTC and 2026-12-27 06:22 UTC.
+New packages created between 2026-12-27 06:22 UTC and 2026-12-27 07:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-27T06-22-02-158776Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-27T07-22-57-594973Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-27 05:36:06 | [LeanFake](https://www.nuget.org/packages/LeanFake) | 0.1.0 | Paul DeVito | Test data for .NET with a source generator: immutable recipes, no reflection, N… |
-| 2026-12-27 06:04:50 | [FAP5.Sops.linux-arm64](https://www.nuget.org/packages/FAP5.Sops.linux-arm64) | 1.0.1 | FAP5 | FAP5.Sops native runtime for linux-arm64. |
-| 2026-12-27 06:04:54 | [FAP5.Sops.linux-musl-arm64](https://www.nuget.org/packages/FAP5.Sops.linux-musl-arm64) | 1.0.1 | FAP5 | FAP5.Sops native runtime for linux-musl-arm64. |
-| 2026-12-27 06:04:58 | [FAP5.Sops.linux-musl-x64](https://www.nuget.org/packages/FAP5.Sops.linux-musl-x64) | 1.0.1 | FAP5 | FAP5.Sops native runtime for linux-musl-x64. |
-| 2026-12-27 06:05:03 | [FAP5.Sops.linux-x64](https://www.nuget.org/packages/FAP5.Sops.linux-x64) | 1.0.1 | FAP5 | FAP5.Sops native runtime for linux-x64. |
-| 2026-12-27 06:05:07 | [FAP5.Sops.win-arm64](https://www.nuget.org/packages/FAP5.Sops.win-arm64) | 1.0.1 | FAP5 | FAP5.Sops native runtime for win-arm64. |
-| 2026-12-27 06:05:12 | [FAP5.Sops.win-x64](https://www.nuget.org/packages/FAP5.Sops.win-x64) | 1.0.1 | FAP5 | FAP5.Sops native runtime for win-x64. |
-| 2026-12-27 06:09:01 | [Minori.MFoundation](https://www.nuget.org/packages/Minori.MFoundation) | 1.1.5 | mino-ri | F# foundations (for my personal use) |
+| 2026-12-27 06:37:59 | [ProjectLadder.Apk](https://www.nuget.org/packages/ProjectLadder.Apk) | 1.0.25 | ahhhhhn0Q932 | Project-Ladder Android APK distribution payload (fast CDN delivery). |
+| 2026-12-27 06:39:32 | [Sphere10.Framework.Windows.Forms.VisualRenderer](https://www.nuget.org/packages/Sphere10.Framework.Windows.Forms.VisualRenderer) | 3.3.0 | Herman Schoenfeld | Windows Forms hosts for the Sphere10 Framework visual renderer: a WebView2 view… |
+| 2026-12-27 06:42:51 | [SwarmPatch](https://www.nuget.org/packages/SwarmPatch) | 0.3.1 | lofnyy | Peer-to-peer updater that you embed in your program: users pass new versions on… |
+| 2026-12-27 06:54:55 | [Softly.Automation.Appium](https://www.nuget.org/packages/Softly.Automation.Appium) | 0.7.0 | o0lp | Mobile app testing for the Softly.Automation QA automation testing framework fo… |
+| 2026-12-27 06:56:35 | [Synvro.Modulus.AI](https://www.nuget.org/packages/Synvro.Modulus.AI) | 3.7.0 | synvro | Governed access to AI models for Modulus apps: token budgets, audit and guards… |
+| 2026-12-27 06:56:50 | [Synvro.Modulus.AI.Assistant](https://www.nuget.org/packages/Synvro.Modulus.AI.Assistant) | 3.7.0 | synvro | An in-app assistant: chat that answers from the app's data with the caller's ow… |
+| 2026-12-27 06:57:44 | [Synvro.Modulus.AI.EntityFrameworkCore](https://www.nuget.org/packages/Synvro.Modulus.AI.EntityFrameworkCore) | 3.7.0 | synvro | Keeps AI token usage in a database, so budgets hold across restarts and replica… |
+| 2026-12-27 06:57:58 | [Synvro.Modulus.AI.Mcp](https://www.nuget.org/packages/Synvro.Modulus.AI.Mcp) | 3.7.0 | synvro | Serves a Modulus app's read-only AI capabilities to agents over the Model Conte… |
+| 2026-12-27 06:58:08 | [StdUnit.AceOne.WorkerApi](https://www.nuget.org/packages/StdUnit.AceOne.WorkerApi) | 0.5.0 | StdUnit | SharpFlare-based Cloudflare Worker API for StdUnit.AceOne |
+| 2026-12-27 06:58:10 | [Synvro.Modulus.AI.Rag](https://www.nuget.org/packages/Synvro.Modulus.AI.Rag) | 3.7.0 | synvro | Search by meaning over a Modulus app's records, with every hit authorized as th… |
+| 2026-12-27 06:58:14 | [StdUnit.AceOne.DAL.D1](https://www.nuget.org/packages/StdUnit.AceOne.DAL.D1) | 0.5.0 | StdUnit | StdUnit.AceOne DAL implementation for Cloudflare D1 based on SharpFlare |
+| 2026-12-27 06:58:15 | [Synvro.Modulus.AI.Rag.PostgreSql](https://www.nuget.org/packages/Synvro.Modulus.AI.Rag.PostgreSql) | 3.7.0 | synvro | Keeps the Modulus AI search index in PostgreSQL with pgvector. |
 
 ## Data source
 
