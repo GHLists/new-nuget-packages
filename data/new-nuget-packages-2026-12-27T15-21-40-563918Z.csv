@@ -1,0 +1,10 @@
+created_at,package,version,authors,description
+2026-12-27T14:34:27.037Z,Mistruna.Core.Messaging.Outbox,5.1.0,Mistruna,Transactional outbox and inbox for integration events over PostgreSQL and RabbitMQ.
+2026-12-27T14:35:46.48Z,Gears.Cli,0.1.1,Jacob Dahlke,"The gears CLI: clone a Gears project, pull the Studio's changes, check and push code changes back."
+2026-12-27T14:37:16.56Z,Gears.Templates,0.1.1,Jacob Dahlke,"dotnet new templates for Gears: gears-solution (a model library, API host and Worker) and gears-connector (a connector or node types)."
+2026-12-27T14:40:26.55Z,LexQ,0.1.0,LexQ,The .NET client for the LexQ execution API.
+2026-12-27T14:57:18.487Z,NGB.Platform.OpenTelemetry,3.6.0,NGB Platform,Optional OpenTelemetry integration for NGB host applications.
+2026-12-27T15:04:40.113Z,StanzaSharp.Embeddings,1.18.0,Jakob Boman,"Local sentence embeddings for .NET with no native library: sentence-transformers models (all-MiniLM-L6-v2, multilingual E5, a Swedish sentence BERT) as a Microsoft.Extensions.AI IEmbeddingGenerator on StanzaSharp's managed transformer encoder, with sentence-transformers' vectors, Native AOT-compati…"
+2026-12-27T15:04:57.35Z,EricksonLopez.SqlBuilder.Dapper,3.0.0,Erickson Lopez,Seamless integration with Dapper and OpenTelemetry for EricksonLopez.SqlBuilder.
+2026-12-27T15:04:59.533Z,EricksonLopez.SqlBuilder.Pagination,3.0.0,Erickson Lopez,Pagination integration for EricksonLopez.SqlBuilder. Provides offset and keyset cursor pagination extension methods for SelectQuery AST.
+2026-12-27T15:05:44.247Z,stashcc,1.0.0,elkhaff,C# client for stash.cc.cd — free anonymous file sharing up to 50 MB with expiry and download limits. Client C# untuk stash.cc.cd — berbagi file anonim gratis hingga 50 MB dengan masa berlaku dan batas unduhan.

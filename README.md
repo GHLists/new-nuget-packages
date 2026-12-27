@@ -12,27 +12,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 14:20 UTC
+## Latest list — 2026-12-27 15:21 UTC
 
-New packages created between 2026-12-27 13:22 UTC and 2026-12-27 14:20 UTC.
+New packages created between 2026-12-27 14:20 UTC and 2026-12-27 15:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-27T14-20-54-537891Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-27T15-21-40-563918Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-27 13:36:14 | [IqdExchangeRates](https://www.nuget.org/packages/IqdExchangeRates) | 1.0.2 | TheKurdishProgrammer | Receive IQD per USD market rates in a .NET background service. Configure the po… |
-| 2026-12-27 13:51:41 | [RenderLabels.QlaronPdf](https://www.nuget.org/packages/RenderLabels.QlaronPdf) | 1.2.0 | RenderLabels.com | Generate, inspect, validate, fill AcroForms, attach ZUGFeRD/Factur-X XML, encry… |
-| 2026-12-27 13:51:47 | [RenderLabels.QlaronInvoice](https://www.nuget.org/packages/RenderLabels.QlaronInvoice) | 1.2.0 | RenderLabels.com | Build, validate, convert, and embed compliant European e-invoices (XRechnung 3.… |
-| 2026-12-27 13:51:52 | [RenderLabels.QlaronEdi](https://www.nuget.org/packages/RenderLabels.QlaronEdi) | 1.2.0 | RenderLabels.com | Build, parse, validate, and convert UN/EDIFACT, ANSI X12, VDA, and BDEW message… |
-| 2026-12-27 13:51:58 | [RenderLabels.QlaronXml](https://www.nuget.org/packages/RenderLabels.QlaronXml) | 1.2.0 | RenderLabels.com | Strict XXE-safe XML 1.1 parsing, XPath 3.1 evaluation, XSD 1.1, RELAX NG, Open… |
-| 2026-12-27 13:52:14 | [RenderLabels.QlaronSheet](https://www.nuget.org/packages/RenderLabels.QlaronSheet) | 1.2.0 | RenderLabels.com | Read, create, recalculate (162 formulas), validate, and export Excel (XLSX, XLS… |
-| 2026-12-27 13:52:20 | [RenderLabels.QlaronOffice](https://www.nuget.org/packages/RenderLabels.QlaronOffice) | 1.2.0 | RenderLabels.com | Create, edit, mail-merge, diff, redact, validate, and render DOCX, ODT 1.4, RTF… |
-| 2026-12-27 13:52:26 | [RenderLabels.QlaronSlides](https://www.nuget.org/packages/RenderLabels.QlaronSlides) | 1.2.0 | RenderLabels.com | Create, merge, diff, redact, validate, and render PowerPoint (PPTX), ODP 1.4, M… |
-| 2026-12-27 13:52:32 | [RenderLabels.QlaronCrypto](https://www.nuget.org/packages/RenderLabels.QlaronCrypto) | 1.2.0 | RenderLabels.com | Post-Quantum Cryptography & CBOM SDK: FIPS 203/204/205 (ML-KEM, ML-DSA, SLH-DSA… |
-| 2026-12-27 13:52:47 | [RenderLabels.QlaronCharts](https://www.nuget.org/packages/RenderLabels.QlaronCharts) | 1.2.0 | RenderLabels.com | Render publication-grade SVG, HTML5, PNG, and PDF 2.0 charts across 41 visualiz… |
-| 2026-12-27 13:52:53 | [RenderLabels.QlaronLayout](https://www.nuget.org/packages/RenderLabels.QlaronLayout) | 1.2.0 | RenderLabels.com | Deterministic hierarchical (Sugiyama), orthogonal, radial, and force-directed g… |
-| 2026-12-27 13:52:59 | [RenderLabels.Qlaron](https://www.nuget.org/packages/RenderLabels.Qlaron) | 1.5.0 | RenderLabels.com | 100% Copyleft-Free Rust Browser Engine & Embeddable WebView Control SDK for .NE… |
-| 2026-12-27 13:59:29 | [KiteKey.EntityFrameworkCore](https://www.nuget.org/packages/KiteKey.EntityFrameworkCore) | 0.5.0 | Kite & Key | Customer-scoped Entity Framework Core queries, tracked write guards and automat… |
+| 2026-12-27 14:34:27 | [Mistruna.Core.Messaging.Outbox](https://www.nuget.org/packages/Mistruna.Core.Messaging.Outbox) | 5.1.0 | Mistruna | Transactional outbox and inbox for integration events over PostgreSQL and Rabbi… |
+| 2026-12-27 14:35:46 | [Gears.Cli](https://www.nuget.org/packages/Gears.Cli) | 0.1.1 | Jacob Dahlke | The gears CLI: clone a Gears project, pull the Studio's changes, check and push… |
+| 2026-12-27 14:37:16 | [Gears.Templates](https://www.nuget.org/packages/Gears.Templates) | 0.1.1 | Jacob Dahlke | dotnet new templates for Gears: gears-solution (a model library, API host and W… |
+| 2026-12-27 14:40:26 | [LexQ](https://www.nuget.org/packages/LexQ) | 0.1.0 | LexQ | The .NET client for the LexQ execution API. |
+| 2026-12-27 14:57:18 | [NGB.Platform.OpenTelemetry](https://www.nuget.org/packages/NGB.Platform.OpenTelemetry) | 3.6.0 | NGB Platform | Optional OpenTelemetry integration for NGB host applications. |
+| 2026-12-27 15:04:40 | [StanzaSharp.Embeddings](https://www.nuget.org/packages/StanzaSharp.Embeddings) | 1.18.0 | Jakob Boman | Local sentence embeddings for .NET with no native library: sentence-transformer… |
+| 2026-12-27 15:04:57 | [EricksonLopez.SqlBuilder.Dapper](https://www.nuget.org/packages/EricksonLopez.SqlBuilder.Dapper) | 3.0.0 | Erickson Lopez | Seamless integration with Dapper and OpenTelemetry for EricksonLopez.SqlBuilder. |
+| 2026-12-27 15:04:59 | [EricksonLopez.SqlBuilder.Pagination](https://www.nuget.org/packages/EricksonLopez.SqlBuilder.Pagination) | 3.0.0 | Erickson Lopez | Pagination integration for EricksonLopez.SqlBuilder. Provides offset and keyset… |
+| 2026-12-27 15:05:44 | [stashcc](https://www.nuget.org/packages/stashcc) | 1.0.0 | elkhaff | C# client for stash.cc.cd — free anonymous file sharing up to 50 MB with expiry… |
 
 ## Data source
 
