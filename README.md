@@ -12,20 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 02:22 UTC
+## Latest list — 2026-12-27 03:20 UTC
 
-New packages created between 2026-12-27 01:19 UTC and 2026-12-27 02:22 UTC.
+New packages created between 2026-12-27 02:22 UTC and 2026-12-27 03:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-27T02-22-26-236063Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-27T03-20-23-924767Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-27 01:24:19 | [XYS.Message.DB](https://www.nuget.org/packages/XYS.Message.DB) | 3.1.0 | Zhng | Package Description |
-| 2026-12-27 01:24:21 | [XYS.Message.Sms](https://www.nuget.org/packages/XYS.Message.Sms) | 3.1.0 | Zhng | Package Description |
-| 2026-12-27 01:24:23 | [XYS.Message.Mail](https://www.nuget.org/packages/XYS.Message.Mail) | 3.1.0 | Zhng | Package Description |
-| 2026-12-27 01:34:21 | [XYS.Message.Sms.Util](https://www.nuget.org/packages/XYS.Message.Sms.Util) | 3.0.0 | Zhng | Package Description |
-| 2026-12-27 02:00:59 | [EricksonLopez.ValueObjects.Testing](https://www.nuget.org/packages/EricksonLopez.ValueObjects.Testing) | 3.0.0 | Erickson Lopez | FsCheck property-based Arbitrary generators and deterministic shrinkers for Eri… |
-| 2026-12-27 02:05:22 | [MASS4.Timeline](https://www.nuget.org/packages/MASS4.Timeline) | 1.0.0 | Bruno Massa | Precise, domain-neutral timeline documents, typed animation and reversible edit… |
+| 2026-12-27 02:31:20 | [Themia.ETax.Chromium](https://www.nuget.org/packages/Themia.ETax.Chromium) | 0.80.0 | Sarawut Phaekuntod | Opt-in legacy HTML/Handlebars/Chromium rendering for Themia.ETax (versions "1"… |
+| 2026-12-27 02:48:28 | [NekoLib.Mcp](https://www.nuget.org/packages/NekoLib.Mcp) | 3.0.0 | Rafael Sakamoto | Typed Model Context Protocol tools, clients and servers over standard streams w… |
+| 2026-12-27 02:48:32 | [NekoLib.Navigation.Generators](https://www.nuget.org/packages/NekoLib.Navigation.Generators) | 3.0.0 | Rafael Sakamoto | Opt-in C# discovery of Navigation page types in one assembly. |
+| 2026-12-27 02:48:35 | [NekoLib.Navigation.WinForms.Design](https://www.nuget.org/packages/NekoLib.Navigation.WinForms.Design) | 3.0.0 | Rafael Sakamoto | Optional WinForms Navigation host and loading mask with native design-time prev… |
+| 2026-12-27 02:48:38 | [NekoLib.Navigation.Wpf.Design](https://www.nuget.org/packages/NekoLib.Navigation.Wpf.Design) | 3.0.0 | Rafael Sakamoto | Optional WPF Navigation host and loading mask with native design-time previews. |
+| 2026-12-27 03:00:33 | [Majorsilence.Forms.Avalonia.NativeStatic](https://www.nuget.org/packages/Majorsilence.Forms.Avalonia.NativeStatic) | 26.13.0 | Majorsilence | Statically links SkiaSharp, HarfBuzzSharp, ANGLE (Windows) and libAvaloniaNativ… |
+| 2026-12-27 03:04:14 | [FeralBool.BlazorQuery](https://www.nuget.org/packages/FeralBool.BlazorQuery) | 0.1.0 | FeralBool | Typed queries, shared caching and mutations for Blazor WebAssembly and Interact… |
 
 ## Data source
 
