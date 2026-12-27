@@ -1,0 +1,16 @@
+created_at,package,version,authors,description
+2026-12-27T16:26:25.73Z,Tedeapolis.CodeWalker.LinuxParser.linux-x64,1.0.1,Niek Schoemaker,"Checks and fixes the streamed assets (ydr, ydd, yft, ytd, ybn, ytyp, ymap) of a FiveM server: memory use, polygon counts, LOD distances, textures and collisions."
+2026-12-27T16:26:26.313Z,Tedeapolis.CodeWalker.LinuxParser,1.0.1,Niek Schoemaker,"Checks and fixes the streamed assets (ydr, ydd, yft, ytd, ybn, ytyp, ymap) of a FiveM server: memory use, polygon counts, LOD distances, textures and collisions."
+2026-12-27T16:26:26.947Z,Tedeapolis.CodeWalker.Core,1.0.1,Niek Schoemaker,"Reads and writes GTA V game files (rpf, ydr, ydd, yft, ytd, ybn, ymap, ytyp and more), and converts them to and from XML. The library behind a fork of dexyfex's CodeWalker."
+2026-12-27T16:26:27.773Z,Tedeapolis.CodeWalker.LinuxParser.any,1.0.1,Niek Schoemaker,"Checks and fixes the streamed assets (ydr, ydd, yft, ytd, ybn, ytyp, ymap) of a FiveM server: memory use, polygon counts, LOD distances, textures and collisions."
+2026-12-27T16:26:28.61Z,Tedeapolis.CodeWalker.LinuxParser.win-x64,1.0.1,Niek Schoemaker,"Checks and fixes the streamed assets (ydr, ydd, yft, ytd, ybn, ytyp, ymap) of a FiveM server: memory use, polygon counts, LOD distances, textures and collisions."
+2026-12-27T16:33:22.37Z,SmartPlatform.Edge.Contracts,0.1.0,SmartPlatform,"Wire contracts shared by the SmartPlatform Edge SDK and EdgeBase: schema/DTO models, JSON-RPC envelopes and JSON serialization options."
+2026-12-27T16:33:23.61Z,SmartPlatform.Edge.Sdk,0.1.0,SmartPlatform,"C# SDK for building SmartPlatform edge applications: attribute-declared EdgeModel / EdgeRecord / EdgeEvent / EdgeContext / EdgeAction / EdgeVariable with automatic schema registration, cross-process events, actions, and live state changes through EdgeBase."
+2026-12-27T16:37:00.917Z,Gears.Testing,0.3.2,Jacob Dahlke,xUnit tests for Gears storage providers: derive from StorageProviderTestsBase to check that a provider keeps the IStorageProvider contract.
+2026-12-27T16:37:26.997Z,Sendium.Client,1.0.0,bugnuker,Typed .NET client for the Sendium email platform.
+2026-12-27T16:37:51.263Z,Meteor.Addons,0.1.0,IslePilot,"Write addons for IslePilot Meteor, a game server for The Isle Evrima: events, hooks, commands, dinosaurs, wildlife, world and storage, async and without dependencies."
+2026-12-27T16:38:05.15Z,Meteor.Addons.Templates,0.1.0,IslePilot,dotnet new meteor-addon: a ready project for an addon of IslePilot Meteor.
+2026-12-27T16:53:54.463Z,Defement.Shortcuts,1.0.0,Sleddie,Useful if you are going to set up shortcuts for your app.
+2026-12-27T16:56:29.633Z,TteLcl.CsvTools,1.0.0,TteLcl,Package Description
+2026-12-27T16:56:54.673Z,ang-Crosscutting.Cache,2.0.0,Crosscutting.Cache,Hybrid cache crosscutting concern
+2026-12-27T16:59:48.51Z,OCP.Plugin.SDK,0.9.11,OCP contributors,"Build plugins for Open Calculation Platform (OCP): the plugin API, helpers and packaging targets."
