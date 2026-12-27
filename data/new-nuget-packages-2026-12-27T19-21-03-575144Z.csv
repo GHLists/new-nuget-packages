@@ -1,0 +1,42 @@
+created_at,package,version,authors,description
+2026-12-27T18:26:26.903Z,SpawnDev.AI.Hive,1.6.0,LostBeard,SpawnDev.AI as a hive peer over SpawnDev.Swarm: binds a HiveAiServerHost (serve) and a HiveAiClient (call) to an authenticated SwarmSession.
+2026-12-27T18:28:52.61Z,OutWit.Shared.Intelligence.Mcp,3.3.0,Dmitry Ratner,"An MCP server for OutWit applications: an agent outside the application calls the tools registered in it, through the host's dispatcher and policy, as an embedded agent does. Answers with JSON, words and images, progress, cancellation, notifications of a changed list of tools, approvals asked in th…"
+2026-12-27T18:28:57.237Z,OutWit.Shared.Intelligence.Provider.Ollama,3.3.0,Dmitry Ratner,"Ollama provider for OutWit hosts, over its own API: a conversation with tools and images on a model of this machine or its network, the context it is loaded with, the model that is loading or not installed, and a conversation that does not fit refused instead of silently cut. Structured answers by…"
+2026-12-27T18:30:19.75Z,InstallKit.PupNet,2.0.0,Luca,"PupNet engine for InstallKit: AppImage and Flatpak, built on Linux with the PupNet Deploy tool you install."
+2026-12-27T18:30:21.917Z,InstallKit.Nfpm,2.0.0,Luca,"nFPM engine for InstallKit: Linux .deb and .rpm packages, built on Windows or Linux."
+2026-12-27T18:30:22.543Z,InstallKit.PkgBuild,2.0.0,Luca,"macOS engine for InstallKit: .app bundles in .pkg installers, signed and notarized with your own Apple certificates. Runs on macOS."
+2026-12-27T18:57:00.987Z,Quetzal.Builder,0.0.1,junglistkirss,Quetzal
+2026-12-27T18:57:01.253Z,Quetzal.Relational.Migration,0.0.1,junglistkirss,Quetzal
+2026-12-27T18:57:01.493Z,Quetzal.PostgreSQL,0.0.1,junglistkirss,Quetzal
+2026-12-27T18:57:01.733Z,Quetzal.Linq,0.0.1,junglistkirss,Quetzal
+2026-12-27T18:57:01.997Z,Quetzal.Relational.Linq,0.0.1,junglistkirss,Quetzal
+2026-12-27T18:57:02.247Z,Quetzal.PostgreSQL.Builder,0.0.1,junglistkirss,Quetzal
+2026-12-27T18:57:02.507Z,Quetzal.PostgreSQL.Metadata,0.0.1,junglistkirss,Quetzal
+2026-12-27T18:57:03.13Z,Quetzal.PostgreSQL.Metadata.Serialization,0.0.1,junglistkirss,Quetzal
+2026-12-27T18:57:03.403Z,Quetzal.Contracts,0.0.1,junglistkirss,Quetzal
+2026-12-27T18:57:03.687Z,Quetzal.PostgreSQL.Migration,0.0.1,junglistkirss,Quetzal
+2026-12-27T18:57:03.923Z,Quetzal.Query,0.0.1,junglistkirss,Quetzal
+2026-12-27T18:57:04.18Z,Quetzal,0.0.1,junglistkirss,Quetzal
+2026-12-27T18:57:04.427Z,Quetzal.Relational.Builder,0.0.1,junglistkirss,Quetzal
+2026-12-27T18:57:04.677Z,Quetzal.Migration,0.0.1,junglistkirss,Quetzal
+2026-12-27T18:57:04.943Z,Quetzal.PostgreSQL.Linq,0.0.1,junglistkirss,Quetzal
+2026-12-27T18:57:05.19Z,Quetzal.Relational,0.0.1,junglistkirss,Quetzal
+2026-12-27T18:57:05.823Z,Quetzal.PostgreSQL.Builder.Serialization,0.0.1,junglistkirss,Quetzal
+2026-12-27T18:57:06.077Z,Quetzal.Relational.Metadata,0.0.1,junglistkirss,Quetzal
+2026-12-27T18:57:06.673Z,Quetzal.PostgreSQL.Migrations.Advanced,0.0.1,junglistkirss,Quetzal
+2026-12-27T18:57:07.297Z,Quetzal.PostgreSQL.Metadata.Advanced,0.0.1,junglistkirss,Quetzal
+2026-12-27T18:57:07.627Z,Quetzal.Metadata,0.0.1,junglistkirss,Quetzal
+2026-12-27T18:58:13.777Z,uWarden.Security,14.0.0,Steven Moya,"Manage redirects, security headers, caching, CORS, cookies and access restrictions from the Umbraco backoffice instead of web.config."
+2026-12-27T18:58:52.5Z,Morion.Document.Core,1.0.0,Morion,"Pure .NET 10 NativeAOT-compatible core primitives, enums, metadata, XML security, image contracts, chart/theme/math AST models, and C# export helpers for Morion.Document (v1.0.0) with zero external dependencies."
+2026-12-27T18:58:54.043Z,Morion.Document.OoxmlCommon,1.0.0,Morion,"Shared .NET 10 NativeAOT-compatible Open XML (OPC, XML writer, validation, Flat OPC, DrawingML charts/SmartArt/effects, OMML math codec, theme XML codec, template data binding, and merge helpers) for Morion.Document (v1.0.0) with zero external dependencies."
+2026-12-27T18:58:55.51Z,Morion.Document.Wordprocessing,1.0.0,Morion,"Pure .NET 10 NativeAOT-compatible WordprocessingML (.docx, .dotx, Flat OPC XML) standalone package in the 10-package modular Morion.Document architecture (v1.0.0): exposes the MorionWord facade for building, reading, template editing, Track Changes, merging, theme application, and HTML/C# export wi…"
+2026-12-27T18:58:56.913Z,Morion.Document.Presentation,1.0.0,Morion,"Pure .NET 10 NativeAOT-compatible PresentationML (.pptx, .potx, .ppsx, .sldx) standalone package in the 10-package modular Morion.Document architecture (v1.0.0): exposes the MorionPresentation facade for building, reading, slide inspection, layout auditing, template editing, merging, theme applicat…"
+2026-12-27T18:58:58.383Z,Morion.Document.Spreadsheet,1.0.0,Morion,"Pure .NET 10 NativeAOT-compatible SpreadsheetML (.xlsx, .xltx) standalone package in the 10-package modular Morion.Document architecture (v1.0.0): exposes the MorionSpreadsheet facade for building, reading, streaming I/O, A1 notation, 525-function formula evaluation, template editing, merging, them…"
+2026-12-27T18:59:01.377Z,Morion.Document,1.0.0,Morion,"Pure .NET 10 NativeAOT-compatible umbrella package (v1.0.0) unifying the 10-package modular Morion.Document architecture with zero external NuGet dependencies: OOXML (.docx, .dotx, .xml, .xlsx, .xltx, .pptx, .potx, .ppsx, .sldx, .thmx) and PDF 1.7/2.0 creation, editing, reading, merging, conversion…"
+2026-12-27T18:59:02.863Z,Morion.Document.Graphics,1.0.0,Morion,"Pure .NET 10 NativeAOT-compatible zero-Skia graphics bridge (v1.0.0) connecting Morion.Document.Pdf (zero OOXML dependencies) with pure managed Morion.Graphics: provides swappable default IDocumentImageCodecProvider, IDocumentImageEffectProvider, and IPdfPageRasterizer implementations (PNG/JPEG/BMP…"
+2026-12-27T18:59:04.347Z,Morion.Document.Markdown.Core,1.0.0,Morion,"Pure .NET 10 NativeAOT-compatible CommonMark + GFM + extension Markdown parser, AST, HTML/PlainText renderer, 13-family Mermaid diagram parser/auto-layout/SVG renderer, and inline color code pill engine in the 10-package modular Morion.Document architecture (v1.0.0) with zero external dependencies."
+2026-12-27T18:59:05.66Z,Morion.Document.Markdown,1.0.0,Morion,"Pure .NET 10 NativeAOT bidirectional bridge library integrating Morion.Document.Markdown.Core and Morion.Document (zero external NuGet dependencies): converts CommonMark / GFM / LaTeX Math / 13-family Mermaid Markdown to PDF, Word (.docx), PowerPoint (.pptx), Excel (.xlsx), HTML5, and C# Fluent cod…"
+2026-12-27T19:06:00.607Z,CargoRouter,0.1.0,Karthik Nandakumar,Weather-aware cargo routing: assess a route's weather risk and recommend a safer one.
+2026-12-27T19:07:02.66Z,StudioWhy.Terraform.Plugin,1.0.2,"SamuelFisher,StudioWhy",Write Terraform providers in C#.
+2026-12-27T19:07:04.5Z,StudioWhy.Terraform.Plugin.Annotations,1.0.2,"SamuelFisher,StudioWhy",Attributes that describe Terraform provider schemas for StudioWhy.Terraform.Plugin.
+2026-12-27T19:07:06.277Z,StudioWhy.Terraform.Plugin.Testing,1.0.2,"SamuelFisher,StudioWhy",Support for writing functional tests for Terraform providers.
