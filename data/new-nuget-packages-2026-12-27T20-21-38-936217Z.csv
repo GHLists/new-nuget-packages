@@ -1,0 +1,8 @@
+created_at,package,version,authors,description
+2026-12-27T19:25:54.217Z,ArvionTech.DataverseRetestPlanner,0.3.2.1,ArvionTech,Compare published Dataverse table metadata in XrmToolBox and export a regression checklist. Search for Arvion Retest Desk 032.
+2026-12-27T19:29:51.273Z,MintPlayer.MP3,11.0.0,MintPlayer,"Writes MP3 files (MPEG-1 Layer III) from samples, in managed code without dependencies. Constant bit rate, joint stereo, with a tag for the title, the composer and a comment."
+2026-12-27T19:29:55.15Z,RuleLoom.EntityFrameworkCore,0.10.0,Stefan Totev,"Keeps the RuleLoom catalog in your application's PostgreSQL database with EF Core: modelBuilder.AddRuleLoomCatalog() adds the tables to your migrations, UseEntityFrameworkCatalogStore() reads and writes them."
+2026-12-27T19:32:25.823Z,PatternGuard.Analyzer,0.1.2552.34643,Amerilytics,"Checks C# member order, naming, code metrics and architecture rules in every build, from the configuration files your team keeps in source control. Layout and naming checks are free; the metrics and architecture rules need PatternGuard Pro or higher."
+2026-12-27T19:32:34.137Z,PatternGuard.Cli.Render,0.1.2552.34643,Amerilytics,"Draws PatternGuard's call diagrams as PNG images. An add-on for the PatternGuard.Cli tool, which runs it when an AI assistant asks for a picture. Needs PatternGuard Pro or higher."
+2026-12-27T19:32:35.89Z,PatternGuard.Cli,0.1.2552.34643,Amerilytics,"PatternGuard's command line. Puts C# files in your team's layout, checks them in a build pipeline, and gives AI assistants your code rules through an MCP server. Needs a PatternGuard license."
+2026-12-27T19:32:41.357Z,EyePop.Sdk,5.0.0,EyePop,.NET client for the EyePop pipeline API. Pre-release.
