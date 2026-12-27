@@ -12,19 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 12:21 UTC
+## Latest list — 2026-12-27 13:22 UTC
 
-New packages created between 2026-12-27 11:22 UTC and 2026-12-27 12:21 UTC.
+New packages created between 2026-12-27 12:21 UTC and 2026-12-27 13:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-27T12-21-55-011396Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-27T13-22-53-959584Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-27 11:30:45 | [Docent.Client](https://www.nuget.org/packages/Docent.Client) | 0.5.0 | iyulab | The client of docent, the document knowledge layer for .NET: one API for an ins… |
-| 2026-12-27 11:33:52 | [Pinqponq.Identity.Sessions](https://www.nuget.org/packages/Pinqponq.Identity.Sessions) | 1.0.0 | Pinqponq | Sign in on a new device by approving a one-time code on a signed-in device, and… |
-| 2026-12-27 11:47:54 | [DylansTechStack.Pro.Search](https://www.nuget.org/packages/DylansTechStack.Pro.Search) | 0.90.0 | Dylan Snel | Search over the records of several modules. [Searchable] marks a class, and IsS… |
-| 2026-12-27 11:47:56 | [DylansTechStack.Pro.Search.EntityFramework](https://www.nuget.org/packages/DylansTechStack.Pro.Search.EntityFramework) | 0.90.0 | Dylan Snel | Searches the classes with [Searchable] of every registered context on Postgres.… |
-| 2026-12-27 11:59:54 | [Mu.Infrastructure.Persistence.Marten](https://www.nuget.org/packages/Mu.Infrastructure.Persistence.Marten) | 0.3.0 | Paul Martins | PostgreSQL event storage for Mu aggregates using Marten. |
+| 2026-12-27 12:22:09 | [ExcelForge](https://www.nuget.org/packages/ExcelForge) | 4.0.0 | ExcelForge | Read and write XLSX and XLSM workbooks in .NET. |
+| 2026-12-27 12:22:55 | [AbdallahAlhasan.BulkViewColumnEditor](https://www.nuget.org/packages/AbdallahAlhasan.BulkViewColumnEditor) | 1.0.0 | Abdallah Alhasan | Apply reusable ordered column templates to multiple Dynamics 365 views, with pr… |
+| 2026-12-27 12:28:05 | [Arc56.Generated.PrathamKalburgi.AlgoPay-Oracle](https://www.nuget.org/packages/Arc56.Generated.PrathamKalburgi.AlgoPay-Oracle) | 1.0.1.2026122712 | PrathamKalburgi | Generated ARC-56 Algorand smart-contract clients for PrathamKalburgi/AlgoPay-Or… |
+| 2026-12-27 12:33:06 | [RoccoZero.Hexa.NET.ImGui](https://www.nuget.org/packages/RoccoZero.Hexa.NET.ImGui) | 1.93.1 | RoccoZero, Juna Meinhold | Dear ImGui Docking bindings with Win32, Direct3D 11 and Vulkan for Windows x64.… |
+| 2026-12-27 12:39:41 | [nugetsecprobe-20261227-a1](https://www.nuget.org/packages/nugetsecprobe-20261227-a1) | 1.0.0 | Security Research | NuGet repository signature layout probe. Harmless package; not for production u… |
+| 2026-12-27 12:41:01 | [Du.Abp.HangFire.AspNetCore](https://www.nuget.org/packages/Du.Abp.HangFire.AspNetCore) | 0.2.0 | Volosoft / dusdong | Abp.HangFire.AspNetCore |
+| 2026-12-27 12:44:14 | [Ahmed.Ledgers](https://www.nuget.org/packages/Ahmed.Ledgers) | 0.4.0 | Wajeeh Ahmed | Double-entry accounting for Entity Framework Core. Inspired by the MIT-licensed… |
+| 2026-12-27 12:45:44 | [Gears.Connectors.S3](https://www.nuget.org/packages/Gears.Connectors.S3) | 0.1.1 | Jacob Dahlke | The Gears S3 connector: S3-compatible buckets as connected storage, with their… |
+| 2026-12-27 12:47:01 | [Gears.Connectors.Sftp](https://www.nuget.org/packages/Gears.Connectors.Sftp) | 0.1.1 | Jacob Dahlke | The Gears SFTP connector: folders on SSH servers as connected storage, signed i… |
+| 2026-12-27 12:48:43 | [Gears.Connectors.OpenSearch](https://www.nuget.org/packages/Gears.Connectors.OpenSearch) | 0.1.1 | Jacob Dahlke | The Gears OpenSearch connector: an OpenSearch cluster as an environment's searc… |
 
 ## Data source
 

@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2026-12-27T12:22:09.013Z,ExcelForge,4.0.0,ExcelForge,Read and write XLSX and XLSM workbooks in .NET.
+2026-12-27T12:22:55.72Z,AbdallahAlhasan.BulkViewColumnEditor,1.0.0,Abdallah Alhasan,"Apply reusable ordered column templates to multiple Dynamics 365 views, with preview, backups, conditional restoration, conflict checks, and explicit publishing."
+2026-12-27T12:28:05.21Z,Arc56.Generated.PrathamKalburgi.AlgoPay-Oracle,1.0.1.2026122712,PrathamKalburgi,Generated ARC-56 Algorand smart-contract clients for PrathamKalburgi/AlgoPay-Oracle.
+2026-12-27T12:33:06.373Z,RoccoZero.Hexa.NET.ImGui,1.93.1,"RoccoZero, Juna Meinhold","Dear ImGui Docking bindings with Win32, Direct3D 11 and Vulkan for Windows x64. Independent fork of Hexa.NET.ImGui."
+2026-12-27T12:39:41.57Z,nugetsecprobe-20261227-a1,1.0.0,Security Research,NuGet repository signature layout probe. Harmless package; not for production use.
+2026-12-27T12:41:01.29Z,Du.Abp.HangFire.AspNetCore,0.2.0,Volosoft / dusdong,Abp.HangFire.AspNetCore
+2026-12-27T12:44:14.667Z,Ahmed.Ledgers,0.4.0,Wajeeh Ahmed,Double-entry accounting for Entity Framework Core. Inspired by the MIT-licensed double-entry accounting library by Edward Mungai.
+2026-12-27T12:45:44.463Z,Gears.Connectors.S3,0.1.1,Jacob Dahlke,"The Gears S3 connector: S3-compatible buckets as connected storage, with their credentials, a bucket picker and nodes."
+2026-12-27T12:47:01.937Z,Gears.Connectors.Sftp,0.1.1,Jacob Dahlke,"The Gears SFTP connector: folders on SSH servers as connected storage, signed in with a password or a key, the host key pinned."
+2026-12-27T12:48:43.4Z,Gears.Connectors.OpenSearch,0.1.1,Jacob Dahlke,The Gears OpenSearch connector: an OpenSearch cluster as an environment's search engine.
