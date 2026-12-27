@@ -1,0 +1,54 @@
+created_at,package,version,authors,description
+2026-12-27T08:30:17.663Z,Hits.Common,0.0.19,Hits.Common,面向 .NET Standard 2.0 的通用帮助库，提供类型与数组转换、字节与位操作、大小端与字序、ASCII、BCD、报文校验、日期时间、工程量换算、数值处理、重试、INI、文件与目录、序列化、流及图像转换。
+2026-12-27T08:38:08.09Z,Mahta.Auditing.Abstractions,10.0.0,Mahta Authors,Marker interface for entities that track creation and modification information.
+2026-12-27T08:38:08.883Z,Mahta.Auditing.ChangeDataLog.Abstractions,10.0.0,Mahta Authors,Shared contracts for recording entity and property changes.
+2026-12-27T08:38:09.633Z,Mahta.Auditing.EntityFrameworkCore,10.0.0,Mahta Authors,EF Core shadow properties and interceptor for tracking who created or modified an entity and when.
+2026-12-27T08:38:10.293Z,Mahta.Auditing.Hamster,10.0.0,Mahta Authors,EF Core interceptor for capturing entity and property changes.
+2026-12-27T08:38:10.94Z,Mahta.Auditing.Sql,10.0.0,Mahta Authors,SQL Server storage for entity and property changes using Dapper.
+2026-12-27T08:38:11.67Z,Mahta.Caching.Abstractions,10.0.0,Mahta Authors,Shared contract for synchronous and asynchronous cache operations.
+2026-12-27T08:38:12.323Z,Mahta.Caching.InMemory,10.0.0,Mahta Authors,In-memory caching for Mahta.
+2026-12-27T08:38:12.967Z,Mahta.Caching.Redis,10.0.0,Mahta Authors,Distributed caching with Redis for Mahta.
+2026-12-27T08:38:13.613Z,Mahta.Caching.Sql,10.0.0,Mahta Authors,Distributed caching with SQL Server for Mahta.
+2026-12-27T08:38:14.56Z,Mahta.DDD.Core.ApplicationServices,10.0.0,Mahta Authors,"Mahta DDD Core application services: command, query and event dispatchers with their decorators and base handlers."
+2026-12-27T08:38:15.253Z,Mahta.DDD.Core.Contracts,10.0.0,Mahta Authors,"Mahta DDD Core contracts: command, query and event dispatchers, handlers and repositories."
+2026-12-27T08:38:15.95Z,Mahta.DDD.Core.Domain,10.0.0,Mahta Authors,"Mahta DDD domain building blocks: entities, aggregate roots, value objects and domain events."
+2026-12-27T08:38:16.673Z,Mahta.DDD.Core.Domain.Toolkits,10.0.0,Mahta Authors,"Reusable DDD value objects such as national identifiers, legal national IDs and priority."
+2026-12-27T08:38:17.377Z,Mahta.DDD.Core.RequestResponse,10.0.0,Mahta Authors,"Mahta DDD request and response contracts: commands, queries and application service results."
+2026-12-27T08:38:18.043Z,Mahta.DDD.Endpoints.Web,10.0.0,Mahta Authors,"Mahta DDD Endpoints web package: base controller, API exception handler, model binding, and dependency injection extensions for ASP.NET Core hosts."
+2026-12-27T08:38:18.827Z,Mahta.DDD.Infrastructure.Data.Sql,10.0.0,Mahta Authors,Base SQL data package for the Mahta DDD Infrastructure layer.
+2026-12-27T08:38:19.617Z,Mahta.DDD.Infrastructure.Data.Sql.Commands,10.0.0,Mahta Authors,"SQL command-side infrastructure for Mahta DDD with command DbContexts, optional outbox support, repositories and unit of work."
+2026-12-27T08:38:20.433Z,Mahta.DDD.Infrastructure.Data.Sql.Queries,10.0.0,Mahta Authors,"SQL query-side infrastructure for the Mahta DDD layer: query DbContext, repositories and paging extensions."
+2026-12-27T08:38:21.067Z,Mahta.DependencyInjection,10.0.0,Mahta Authors,Registers services by scanning assemblies for Mahta lifetime markers.
+2026-12-27T08:38:21.76Z,Mahta.DependencyInjection.Abstractions,10.0.0,Mahta Authors,Lifetime markers for automatic dependency registration.
+2026-12-27T08:38:22.397Z,Mahta.Idempotency,10.0.0,Mahta Authors,Retention settings and background cleanup for idempotency records.
+2026-12-27T08:38:23.19Z,Mahta.Idempotency.Abstractions,10.0.0,Mahta Authors,Shared contracts for identifying retries and storing successful results.
+2026-12-27T08:38:23.833Z,Mahta.Idempotency.Sql,10.0.0,Mahta Authors,SQL Server idempotency store and EF Core transaction interceptors.
+2026-12-27T08:38:24.513Z,Mahta.Mapping.Abstractions,10.0.0,Mahta Authors,Shared contract for mapping between object types.
+2026-12-27T08:38:25.197Z,Mahta.Mapping.Mapster,10.0.0,Mahta Authors,Mahta object mapping using Mapster.
+2026-12-27T08:38:25.89Z,Mahta.Messaging,10.0.0,Mahta Authors,Standalone consumption and dispatch of events to registered handlers.
+2026-12-27T08:38:26.617Z,Mahta.Messaging.Abstractions,10.0.0,Mahta Authors,"Message envelopes, bus contracts, event handlers and inbox storage contracts."
+2026-12-27T08:38:27.293Z,Mahta.Messaging.Inbox,10.0.0,Mahta Authors,Tracks incoming messages and handles retries before acknowledging delivery.
+2026-12-27T08:38:27.983Z,Mahta.Messaging.Inbox.Sql,10.0.0,Mahta Authors,SQL Server storage for incoming messages and retry state using Dapper.
+2026-12-27T08:38:28.7Z,Mahta.Messaging.Outbox.Abstractions,10.0.0,Mahta Authors,Outbox records and the repository contract for publishing stored events.
+2026-12-27T08:38:29.44Z,Mahta.Messaging.Outbox.EntityFrameworkCore,10.0.0,Mahta Authors,Stages outgoing events with the changes saved by EF Core.
+2026-12-27T08:38:30.187Z,Mahta.Messaging.PollingPublisher,10.0.0,Mahta Authors,Publishes pending outbox events on a background interval.
+2026-12-27T08:38:30.943Z,Mahta.Messaging.PollingPublisher.Sql,10.0.0,Mahta Authors,SQL Server storage for querying and marking published outbox events using Dapper.
+2026-12-27T08:38:31.61Z,Mahta.Messaging.RabbitMQ,10.0.0,Mahta Authors,RabbitMQ transport for sending and receiving Mahta messages.
+2026-12-27T08:38:33.05Z,Mahta.Observability.Serilog,10.0.0,Mahta Authors,Serilog integration with application and user information for Mahta.
+2026-12-27T08:38:33.75Z,Mahta.OpenApi.Scalar,10.0.0,Mahta Authors,OpenAPI registration and Scalar API reference for ASP.NET Core applications.
+2026-12-27T08:38:34.457Z,Mahta.Security.Authentication,10.0.0,Mahta Authors,JWT bearer authentication for Mahta APIs.
+2026-12-27T08:38:35.12Z,Mahta.Security.Authorization,10.0.0,Mahta Authors,Request authorization and Access decision enforcement for Mahta APIs.
+2026-12-27T08:38:35.92Z,Mahta.Security.Authorization.Abstractions,10.0.0,Mahta Authors,Mahta API authorization contracts for request DTOs and Access decision messages.
+2026-12-27T08:38:36.593Z,Mahta.Security.UserManagement,10.0.0,Mahta Authors,Current user information from ASP.NET Core claims.
+2026-12-27T08:38:37.34Z,Mahta.Security.UserManagement.Abstractions,10.0.0,Mahta Authors,Shared contract for accessing current user information.
+2026-12-27T08:38:38.22Z,Mahta.Serialization.Abstractions,10.0.0,Mahta Authors,Shared contract for JSON serialization.
+2026-12-27T08:38:38.917Z,Mahta.Serialization.Microsoft,10.0.0,Mahta Authors,Mahta JSON serialization using System.Text.Json.
+2026-12-27T08:38:39.64Z,Mahta.Serialization.NewtonSoft,10.0.0,Mahta Authors,Mahta JSON serialization using Newtonsoft.Json.
+2026-12-27T08:38:40.36Z,Mahta.Spreadsheets.Abstractions,10.0.0,Mahta Authors,Shared contract for importing and exporting Excel spreadsheets.
+2026-12-27T08:38:41.017Z,Mahta.Spreadsheets.EPPlus,10.0.0,Mahta Authors,Excel import and export with translated column headers using EPPlus.
+2026-12-27T08:38:41.707Z,Mahta.Translation.Abstractions,10.0.0,Mahta Authors,Shared contract for translating text by culture.
+2026-12-27T08:38:42.407Z,Mahta.Translation.Parrot,10.0.0,Mahta Authors,Parrot translation provider for SQL Server.
+2026-12-27T08:38:43.59Z,Mahta.Utilities.Services,10.1.0,Mahta Authors,MahtaServices and its dependency injection registration.
+2026-12-27T08:48:01.727Z,JoinRpg.Common.Postbox.Interfaces,2026.10.0,Leonid Tsarev and Co,"Contracts for sending email through Yandex Cloud Postbox: sender interface, message and options, without a dependency on the AWS SDK."
+2026-12-27T08:48:17.32Z,JoinRpg.Common.Postbox,2026.10.0,Leonid Tsarev and Co,"Yandex Cloud Postbox email client: sends ready-made messages, classifies delivery errors, validates configuration on startup."
+2026-12-27T09:07:26.983Z,LocalIntelligence,0.1.0,Local Intelligence,Local Intelligence Rust runtime for .NET
