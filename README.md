@@ -12,38 +12,30 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 21:19 UTC
+## Latest list — 2026-12-27 22:19 UTC
 
-New packages created between 2026-12-27 20:21 UTC and 2026-12-27 21:19 UTC.
+New packages created between 2026-12-27 21:19 UTC and 2026-12-27 22:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-27T21-19-52-301313Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-27T22-19-11-668294Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-27 20:42:29 | [nu-port](https://www.nuget.org/packages/nu-port) | 1.1.15 | DarthPedro | A command-line tool that tracks the download history of your NuGet packages. Sa… |
-| 2026-12-27 20:42:43 | [MintPlayer.GuitarPro](https://www.nuget.org/packages/MintPlayer.GuitarPro) | 11.0.0 | MintPlayer | Reads Guitar Pro files into a document of tracks, bars, beats and notes, with t… |
-| 2026-12-27 20:44:40 | [Cipfs](https://www.nuget.org/packages/Cipfs) | 0.6.7 | Richard J. Safier | C# bindings for c-ipfs: in-process IPFS node, Nostr, libp2p host, git and a tru… |
-| 2026-12-27 20:48:07 | [Tedeapolis.CodeWalker.Cli.any](https://www.nuget.org/packages/Tedeapolis.CodeWalker.Cli.any) | 1.0.2 | Niek Schoemaker | Checks and fixes the streamed assets (ydr, ydd, yft, ytd, ybn, ytyp, ymap) of a… |
-| 2026-12-27 20:48:07 | [Tedeapolis.CodeWalker.Cli.linux-x64](https://www.nuget.org/packages/Tedeapolis.CodeWalker.Cli.linux-x64) | 1.0.2 | Niek Schoemaker | Checks and fixes the streamed assets (ydr, ydd, yft, ytd, ybn, ytyp, ymap) of a… |
-| 2026-12-27 20:48:08 | [Tedeapolis.CodeWalker.Cli](https://www.nuget.org/packages/Tedeapolis.CodeWalker.Cli) | 1.0.2 | Niek Schoemaker | Checks and fixes the streamed assets (ydr, ydd, yft, ytd, ybn, ytyp, ymap) of a… |
-| 2026-12-27 20:48:09 | [Tedeapolis.CodeWalker.Cli.win-x64](https://www.nuget.org/packages/Tedeapolis.CodeWalker.Cli.win-x64) | 1.0.2 | Niek Schoemaker | Checks and fixes the streamed assets (ydr, ydd, yft, ytd, ybn, ytyp, ymap) of a… |
-| 2026-12-27 20:56:44 | [AgredoApplication.Ooui](https://www.nuget.org/packages/AgredoApplication.Ooui) | 0.15.0 | praeclarum,Agredo | Small cross-platform UI library for .NET that uses web technologies. A fork of… |
-| 2026-12-27 20:56:45 | [AgredoApplication.Ooui.AspNetCore](https://www.nuget.org/packages/AgredoApplication.Ooui.AspNetCore) | 0.15.0 | praeclarum,Agredo | ASP.NET Core MVC extensions to make working with Ooui easy. A fork of Ooui by F… |
-| 2026-12-27 20:56:46 | [AgredoApplication.Ooui.Forms](https://www.nuget.org/packages/AgredoApplication.Ooui.Forms) | 0.15.0 | praeclarum,Agredo | Xamarin.Forms backend for the web using Ooui technologies. A fork of Ooui by Fr… |
-| 2026-12-27 20:56:47 | [AgredoApplication.Ooui.Maui](https://www.nuget.org/packages/AgredoApplication.Ooui.Maui) | 0.15.0-alpha | praeclarum,Agredo | .NET MAUI backend that renders pages into HTML, on a server or in the browser w… |
-| 2026-12-27 20:56:48 | [AgredoApplication.Ooui.Maui.Essentials](https://www.nuget.org/packages/AgredoApplication.Ooui.Maui.Essentials) | 0.15.0-alpha | praeclarum,Agredo | .NET MAUI Essentials in the browser for Ooui.Maui apps on WebAssembly: FilePick… |
-| 2026-12-27 20:56:49 | [AgredoApplication.Ooui.Maui.SkiaSharp](https://www.nuget.org/packages/AgredoApplication.Ooui.Maui.SkiaSharp) | 0.15.0-alpha | praeclarum,Agredo | SkiaSharp's SKCanvasView and SKGLView for Ooui.Maui: Skia draws into an HTML ca… |
-| 2026-12-27 20:57:20 | [Ecoparcel.Sdk](https://www.nuget.org/packages/Ecoparcel.Sdk) | 1.0.0 | Ecoparcel | .NET client of the Ecoparcel API: compare services, book, pay, print labels and… |
-| 2026-12-27 21:01:40 | [XamlLEDControl.WinUI](https://www.nuget.org/packages/XamlLEDControl.WinUI) | 3.0.0 | Chris Pulman | Display a status light or a selectable cluster of LEDs with custom colors, labe… |
-| 2026-12-27 21:02:05 | [DvlSql.Domain](https://www.nuget.org/packages/DvlSql.Domain) | 1.0.0 | Daviti Dvali | Entity and DTO base classes, mapping attributes and serializable filters for th… |
-| 2026-12-27 21:02:39 | [GoldenScene](https://www.nuget.org/packages/GoldenScene) | 0.0.1 | OpenGolden Contributors | Cross-platform golden test scene renderer for .NET, built on the OpenGolden pro… |
-| 2026-12-27 21:02:56 | [OfficeIMO.Json](https://www.nuget.org/packages/OfficeIMO.Json) | 4.1.0 | Przemyslaw Klys | JSON for .NET with source positions and exact numbers: JSON Schema validation w… |
-| 2026-12-27 21:03:05 | [kjanat.Runny](https://www.nuget.org/packages/kjanat.Runny) | 0.6.0 | Kaj Kowalski | Evaluate GitHub Actions expressions and parse workflows and action manifests wi… |
-| 2026-12-27 21:03:19 | [OfficeIMO.BrowserData](https://www.nuget.org/packages/OfficeIMO.BrowserData) | 4.1.0 | Przemyslaw Klys | Reads, converts, merges, backs up and restores browser bookmarks per profile fo… |
-| 2026-12-27 21:06:59 | [Patina](https://www.nuget.org/packages/Patina) | 1.6.0 | rust-sl | Patina is the plugin API of rust-sl, a server for SCP: Secret Laboratory. This… |
-| 2026-12-27 21:08:16 | [FlowtideDotNet.Cluster.Orleans](https://www.nuget.org/packages/FlowtideDotNet.Cluster.Orleans) | 0.16.0-rc1 | .NET Foundation and Contribut… | Microsoft Orleans 8 clustering integration for Flowtide.NET (targets .NET 8; co… |
-| 2026-12-27 21:11:31 | [Sangre](https://www.nuget.org/packages/Sangre) | 0.1.0 | Jose Ojeda | C# for Blood: translates C# to Blood and builds it natively. |
-| 2026-12-27 21:11:32 | [Sangre.Templates](https://www.nuget.org/packages/Sangre.Templates) | 0.1.0 | Jose Ojeda | Project templates for Sangre: C# that builds to native programs through Blood. |
+| 2026-12-27 21:25:29 | [Sanet.SharpGate](https://www.nuget.org/packages/Sanet.SharpGate) | 0.1.0 | Anton Makarevich | Diff-scoped .NET analyzer and style gate. Runs dotnet format analyzers/style an… |
+| 2026-12-27 21:30:17 | [WhiteLightRising.Foundry.Desktop](https://www.nuget.org/packages/WhiteLightRising.Foundry.Desktop) | 0.2.0 | Stu Smith | The shared look, splash screen, launch screen and common windows of the Foundry… |
+| 2026-12-27 21:40:49 | [ExcelGen](https://www.nuget.org/packages/ExcelGen) | 1.0.0 | RVerheggen | Source generator that turns annotated C# classes and records into fast, strongl… |
+| 2026-12-27 21:47:02 | [Dvali.Orm](https://www.nuget.org/packages/Dvali.Orm) | 1.0.0 | Daviti Dvali | Core of Dvali.Orm, a lightweight async ORM for .NET with a typed, SQL-like quer… |
+| 2026-12-27 21:48:06 | [BitLakeLab.Cav.Runtime](https://www.nuget.org/packages/BitLakeLab.Cav.Runtime) | 0.3.0 | Bit Lake Lab | The CAV Runtime for .NET: AI models on the user's own machine. Models named by… |
+| 2026-12-27 21:54:45 | [Vemento.Health](https://www.nuget.org/packages/Vemento.Health) | 1.0.0 | Vemento | Health endpoints for ASP.NET Core APIs: an open /health with only a status, and… |
+| 2026-12-27 21:56:32 | [AvaloniaCrt](https://www.nuget.org/packages/AvaloniaCrt) | 0.1.0 | Chris Stone | A CRT shader effect for Avalonia applications and SkiaSharp that simulates how… |
+| 2026-12-27 21:56:33 | [AvaloniaCrt.Avalonia11](https://www.nuget.org/packages/AvaloniaCrt.Avalonia11) | 0.1.0 | Chris Stone | A CRT shader effect for Avalonia applications and SkiaSharp that simulates how… |
+| 2026-12-27 21:56:34 | [AvaloniaCrt.Skia](https://www.nuget.org/packages/AvaloniaCrt.Skia) | 0.1.0 | Chris Stone | A CRT shader effect for Avalonia applications and SkiaSharp that simulates how… |
+| 2026-12-27 22:00:05 | [Keboo.SourceWeaver.Templates](https://www.nuget.org/packages/Keboo.SourceWeaver.Templates) | 0.0.2 | Keboo | Scaffold a C# project using the Keboo.SourceWeaver SDK. |
+| 2026-12-27 22:00:14 | [PdfPinata.ImagePastel](https://www.nuget.org/packages/PdfPinata.ImagePastel) | 0.7.0 | Stefan Steiger and Contributo… | PinataLabs.ImagePastel imaging and font backend for PdfPinata. Provides ImageSh… |
+| 2026-12-27 22:00:15 | [PdfPinata.Rendering.ImagePastel](https://www.nuget.org/packages/PdfPinata.Rendering.ImagePastel) | 0.7.0 | Stefan Steiger and Contributo… | ICC colour management, JPEG 2000 decoding and exact CMYK JPEG inks for PdfPinat… |
+| 2026-12-27 22:00:15 | [PdfPinata.Rendering.Skia](https://www.nuget.org/packages/PdfPinata.Rendering.Skia) | 0.7.0 | Stefan Steiger and Contributo… | Draws the pages of an existing PDF onto a SkiaSharp canvas, picture, bitmap or… |
+| 2026-12-27 22:03:18 | [Dvali.Orm.SqlServer](https://www.nuget.org/packages/Dvali.Orm.SqlServer) | 1.0.0 | Daviti Dvali | SQL Server provider for Dvali.Orm, a lightweight async ORM for .NET with a type… |
+| 2026-12-27 22:04:20 | [Dvali.Orm.PostgreSql](https://www.nuget.org/packages/Dvali.Orm.PostgreSql) | 1.0.0 | Daviti Dvali | PostgreSQL provider for Dvali.Orm, a lightweight async ORM for .NET with a type… |
+| 2026-12-27 22:06:23 | [OSK.Petra.Abilities](https://www.nuget.org/packages/OSK.Petra.Abilities) | 0.1.1 | BlankDev117 | Provides an engine-agnostic system for executing abilities and tracking the eff… |
 
 ## Data source
 
