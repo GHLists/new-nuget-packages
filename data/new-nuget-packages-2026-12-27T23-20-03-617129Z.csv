@@ -1,0 +1,15 @@
+created_at,package,version,authors,description
+2026-12-27T22:24:28.683Z,Pageside.V8,0.1.0,staffannyren,"Pages in React and SolidJS for ASP.NET Core. They are rendered on the server with V8, without Node and npm."
+2026-12-27T22:24:29.223Z,Pageside.Csjsx.Headless,0.1.0,staffannyren,"Menus, dialogs, lists and other components without a look of their own, for pages in C# with JSX."
+2026-12-27T22:24:29.87Z,Pageside.Build,0.1.0,staffannyren,"Builds pages in React and SolidJS without Node. It is a part of Pageside.V8, which you install instead."
+2026-12-27T22:24:30.323Z,Pageside.AspNetCore,0.1.0,staffannyren,"Pages in React, SolidJS or C# with JSX for ASP.NET Core. An endpoint returns a view model, and it becomes a page. This is what the three have in common."
+2026-12-27T22:24:30.773Z,Pageside.Csjsx,0.1.0,staffannyren,"Pages in C# with JSX for ASP.NET Core. They are rendered on the server and run in the browser as JavaScript, without Node and npm."
+2026-12-27T22:24:31.193Z,Pageside.Tool,0.1.0,staffannyren,"Adds and removes npm packages in apps with Pageside, without Node: dotnet pageside add date-fns."
+2026-12-27T22:25:30.597Z,MasonLab.OpenApi.Enums,0.1.0,MasonLab,"Better enum schemas for Microsoft.AspNetCore.OpenApi: options.AddEnumSchemas() states the missing type of every enum, and adds x-enum-varnames and x-enum-descriptions (from [Description] or XML comments) so Scalar, Swagger UI, NSwag, Kiota and openapi-generator show member names and descriptions in…"
+2026-12-27T22:25:47.06Z,MasonLab.Lookups.AspNetCore,0.1.0,MasonLab,"Minimal API endpoints for MasonLab.Lookups: GET /lookups and /lookups/{keys} with a strong ETag and 304 replies, a per-scope route for tenant sets, problem details for unknown keys, and an OpenAPI transformer that lists the registered keys so generated clients type them."
+2026-12-27T22:25:47.513Z,MasonLab.Lookups,0.1.0,MasonLab,"One catalogue for every dropdown, filter and badge: lookup sets from enums and your own providers, merged under one strong ETag, cached with HybridCache, and per-tenant sets cached per scope. Pair with MasonLab.Lookups.AspNetCore for the endpoints and @masonlab/ng-lookups for Angular."
+2026-12-27T22:39:31.373Z,OSK.Petra.Godot.Abilities,0.1.0,BlankDev117,"Provides Godot resources for configuring abilities, effects, cooldowns, lifetimes, schedulers, targeting and target validators from the editor, for use with the Petra ability system."
+2026-12-27T22:44:28.393Z,Dvali.Orm.SqlServer.Api,1.0.1,Daviti Dvali,Ready-made ASP.NET Core CRUD controllers for Dvali.Orm with SQL Server.
+2026-12-27T22:46:17.097Z,Dvali.Orm.PostgreSql.Api,1.0.1,Daviti Dvali,Ready-made ASP.NET Core CRUD controllers for Dvali.Orm with PostgreSQL.
+2026-12-27T22:47:50.8Z,PiperLang.Templates,0.7.0,Mark Timmings,"Project templates for Piper: a console app and a web API, for dotnet new and Visual Studio."
+2026-12-27T23:02:09.117Z,Wormhole.NET,1.0.0-nightly-02,Kotz,"Unofficial client for wormhole.app, the end-to-end encrypted file sharing service. Upload, download, change the expiry of and delete rooms."
