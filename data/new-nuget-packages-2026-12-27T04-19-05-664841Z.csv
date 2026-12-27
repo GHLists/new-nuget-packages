@@ -1,0 +1,41 @@
+created_at,package,version,authors,description
+2026-12-27T03:20:42.937Z,ZoneTree.BlobStorage,1.0.0,Ahmed Yasin Koculu,Shared contracts for ZoneTree blob storage.
+2026-12-27T03:20:44.09Z,ZoneTree.BlobStorage.Client,1.0.0,Ahmed Yasin Koculu,Client for ZoneTree blob storage.
+2026-12-27T03:20:45.293Z,ZoneTree.BlobStorage.Server,1.0.0,Ahmed Yasin Koculu,Single-server blob storage for Linux and Windows.
+2026-12-27T03:20:46.967Z,ZoneTree.BlobStorage.Server.Daemon.linux-x64,1.0.0,Ahmed Yasin Koculu,"ztblobd, the standalone ZoneTree blob storage daemon for Linux and Windows."
+2026-12-27T03:20:48.54Z,ZoneTree.BlobStorage.Server.Daemon.linux-arm64,1.0.0,Ahmed Yasin Koculu,"ztblobd, the standalone ZoneTree blob storage daemon for Linux and Windows."
+2026-12-27T03:20:50.017Z,ZoneTree.BlobStorage.Server.Daemon.win-x64,1.0.0,Ahmed Yasin Koculu,"ztblobd, the standalone ZoneTree blob storage daemon for Linux and Windows."
+2026-12-27T03:20:51.403Z,ZoneTree.BlobStorage.Server.Daemon.win-arm64,1.0.0,Ahmed Yasin Koculu,"ztblobd, the standalone ZoneTree blob storage daemon for Linux and Windows."
+2026-12-27T03:20:52.247Z,ZoneTree.BlobStorage.Server.Daemon,1.0.0,Ahmed Yasin Koculu,"ztblobd, the standalone ZoneTree blob storage daemon for Linux and Windows."
+2026-12-27T03:21:27.627Z,LYSoft.Libs.AspNetCore.CPC3.Abstractions,11.1.2,LYSoft,Package Description
+2026-12-27T03:21:30.297Z,LYSoft.Libs.CPC3,11.1.2,LYSoft,Package Description
+2026-12-27T03:21:31.067Z,LYSoft.Libs.AspNetCore.CPC3,11.1.2,LYSoft,Package Description
+2026-12-27T03:21:31.863Z,LYSoft.Libs.Desktop.Abstractions,11.1.2,LYSoft,Package Description
+2026-12-27T03:21:32.607Z,LYSoft.Libs.Desktop.CPC3,11.1.2,LYSoft,Package Description
+2026-12-27T03:21:33.497Z,LYSoft.Libs.Desktop.CPC3.Abstractions,11.1.2,LYSoft,Package Description
+2026-12-27T03:21:34.213Z,LYSoft.Libs.Desktop.WinUI,11.1.2,LYSoft,Package Description
+2026-12-27T03:21:35.573Z,LYSoft.Libs.Git.Abstractions,11.1.2,LYSoft,Package Description
+2026-12-27T03:27:54.907Z,VerificationGlue,1.0.0,Ian Johnson,Verify and Check assertions with generated failure messages that work under Native AOT.
+2026-12-27T03:27:55.9Z,VerificationGlue.Mocks,1.0.0,Ian Johnson,Source-generated mocks with NSubstitute-style setup that work under Native AOT.
+2026-12-27T03:27:56.84Z,VerificationGlue.Data,1.0.0,Ian Johnson,Generated test data with a fixed seed that replays the same values on every operating system.
+2026-12-27T03:27:57.71Z,VerificationGlue.Data.Locale.De,1.0.0,Ian Johnson,"The German language pack of VerificationGlue.Data: German names, cities, streets, postal codes and phone numbers for a test under a de culture."
+2026-12-27T03:27:58.777Z,VerificationGlue.Tests,1.0.0,Ian Johnson,A test framework on Microsoft.Testing.Platform with generated discovery and per-test containers.
+2026-12-27T03:27:59.69Z,VerificationGlue.Tests.AspNetCore,1.0.0,Ian Johnson,"Starts an ASP.NET Core app on TestServer for each VerificationGlue.Tests test, with the test's mocks in the app."
+2026-12-27T03:28:00.617Z,VerificationGlue.Tests.DependencyInjection,1.0.0,Ian Johnson,"Gives VerificationGlue.Tests tests a Microsoft.Extensions.DependencyInjection container, with the test's mocks in it."
+2026-12-27T03:28:01.44Z,VerificationGlue.Tests.Playwright,1.0.0,Ian Johnson,Gives a VerificationGlue.Tests test of an ASP.NET Core app on Kestrel a Playwright page whose base address is the app. A failed test keeps a trace and a screenshot.
+2026-12-27T03:28:02.27Z,VerificationGlue.Tests.Benchmarks,1.0.0,Ian Johnson,"Runs a BenchmarkDotNet class once from a VerificationGlue.Tests test marked [BenchmarkTest<T>] and gives the test each method's results as parameters, such as the bytes it allocated for each operation."
+2026-12-27T03:28:03.17Z,VerificationGlue.Generators.Testing,1.0.0,Ian Johnson,"Runs an incremental source generator over in-memory sources, reports why each tracked step ran again, and compares its output with a reviewed snapshot."
+2026-12-27T03:28:03.98Z,VerificationGlue.Migrate,1.0.0,Ian Johnson,"Analyzers and code fixes that rewrite Shouldly and xunit Assert calls as VerificationGlue checks, and xunit, MSTest, NUnit and TUnit test attributes as VerificationGlue.Tests attributes. Add it for the move, run the fixes and remove it."
+2026-12-27T03:30:05.747Z,BlockedInteger,1.2612.15,RossHeo,"정수(long) 목록을 Protobuf로 압축해 인코딩하는 라이브러리입니다. ID 목록 등을 저장하거나 네트워크로 전송할 때 크기를 줄여 줍니다. / Compact Protobuf encoding for lists and sets of 64-bit integers, with safe bounded decoding."
+2026-12-27T03:30:41.56Z,Lolitacoding.Aspire.Nacos,17.0.1.1,Lolitacoding,Aspire client integration for Lolitacoding.Nacos: register the Nacos clients from the connection string an Aspire resource injects.
+2026-12-27T03:31:35.557Z,Moten.Shared,1.0.0,wangx,Moten 公共工具库：JSON 转换器、Excel/文件/FTP/HTTP/邮件辅助与通用工具。
+2026-12-27T03:33:04.51Z,CodeBrix.Audio.MidiConnect.Android.MitLicenseForever,1.0.361.211,Jeremy Ellis,"Adds Android support to CodeBrix.Audio.MidiConnect: discovering MIDI devices, capturing the notes a player performs, and sending music out to the devices that accept it, through the MIDI service built into Android 13 and later. Add it to your Android application; there is nothing to call or configu…"
+2026-12-27T03:33:47.12Z,FlightBounds,0.1.0-alpha,Flightbounds,"The .NET client of the Flightbounds Data Gateway: give it your API key once, and it exchanges the key for a bearer, keeps the bearer fresh, retries what is safe to retry and turns every refusal into a typed exception that carries the gateway's error code."
+2026-12-27T03:34:28.35Z,AS400LibSharp,1.0.0,AS400LibSharp Contributors,".NET 10 native IBM i (AS/400) client library ported from JTOpen: core data converters, host server transport, signon/password management, CommandCall, ProgramCall, and DataQueue/KeyedDataQueue."
+2026-12-27T03:38:40.587Z,Tailored,1.0.0,MaiKoru contributors,"Fluent class and style builders for Tailwind CSS in Blazor and .NET. Consumer classes override component classes without style conflicts, using the conflict engine of tailwind-merge 3.7.1 ported to C#."
+2026-12-27T03:38:42.357Z,Tailored.Analyzers,1.0.0,MaiKoru contributors,"Roslyn analyzers for Tailored: warnings on unlabeled ambiguous Tailwind arbitrary values (font family vs weight, background position vs size) in class strings."
+2026-12-27T03:38:43.88Z,Tailored.DependencyInjection,1.0.0,MaiKoru contributors,Dependency-injection integration for Tailored: register a configured merger as a singleton in Blazor and other Microsoft.Extensions.DependencyInjection apps.
+2026-12-27T03:46:09.33Z,CodeBrix.Sdl3.Android.ZlibLicenseForever,1.0.361.225,Jeremy Ellis,"Adds Android support to CodeBrix.Sdl3, the C# bindings for SDL3 (Simple DirectMedia Layer 3): the SDL3 native libraries for ARM64 and x64, the SDL Java bridge (SDLActivity), and SDL notifications on Android. For applications on Android 13 and later."
+2026-12-27T03:48:59.743Z,ZuvoSign,0.1.0,ZuvoSign,"The official .NET client for the ZuvoSign e-signature API: send documents for signature, follow them, download the signed files, verify signed PDFs and check webhook signatures. Async, typed, with retries and idempotency keys."
+2026-12-27T03:49:01.083Z,ZuvoSign.Extensions.DependencyInjection,0.1.0,ZuvoSign,"services.AddZuvoSign(): registers the ZuvoSign client as a typed client through IHttpClientFactory, with options from code or from the ""ZuvoSign"" configuration section."
+2026-12-27T04:01:58.56Z,Moten.Infrastructure.WebApi,1.0.0,wangx,Moten WebApi 基础设施：控制器、认证授权、缓存、日志、异常处理、RabbitMQ、Quartz 等封装。
