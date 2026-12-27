@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2026-12-27T10:24:50.657Z,RedCrab.Transport.Kafka.Aws,6.1.0,Nicola Boffoli,"RedCrab.Transport.Kafka.Aws – AWS MSK IAM authentication for the RedCrab Kafka transport: mechanism=aws-msk-iam, tokens signed by AWS's own signer with the credentials of AWS's default chain, a profile or a role."
+2026-12-27T10:30:43.423Z,Bread.Mvc.Generator,1.0.0,fuxiaokun,Source generator for Bread.Mvc that emits ModelProperty descriptors for Model classes.
+2026-12-27T10:36:15.697Z,Reicon.Blazor,1.0.0,Dev Chauhan,"Official Reicon Razor component library for Blazor (Web App, Server, and WebAssembly) with 2,707+ Outline and Filled SVG icons."
+2026-12-27T10:49:01.053Z,SharePoint.ListContext.Tool,0.1.0,Jeppe Mastrup Spanggaard,Scaffolds the Entities and the List Context of SharePoint.ListContext from existing SharePoint lists.
+2026-12-27T10:49:01.603Z,SharePoint.ListContext,0.1.0,Jeppe Mastrup Spanggaard,"Entity Framework-style LINQ querying and saving of SharePoint list items, built on PnP.Core."
+2026-12-27T10:49:02.29Z,SharePoint.ListContext.Scaffolding,0.1.0,Jeppe Mastrup Spanggaard,Scaffolds the Entities and the List Context of SharePoint.ListContext from existing SharePoint lists.
+2026-12-27T10:50:16.017Z,BlackShield.Security.Sdk,0.4.0,BlackShield Security,Official zero-dependency .NET 8 SDK and MCP adapter for the BlackShield autonomous cybersecurity platform with 1:1 OpenAPI 3.1 parity.
+2026-12-27T10:50:33.663Z,Graphene.TeamToDo.Core,1.0.7,TeamToDo.Core,"Team To Do core: domain, protocol and services of the Team To Do collaborative task manager."
+2026-12-27T10:55:26.553Z,Graphene.PhoneMissionTool,1.26.12.27,PhoneMissionTool,"PhoneMission agent tool: list, create and start PhoneMission missions, read finished missions and their transcripts, and poll them for task triage."
+2026-12-27T11:05:00.063Z,EasyPeppol,1.6.0,Dashweb B.V.,"Send invoices and credit notes through Peppol from .NET, with or without UBL, follow them with a webhook, and receive invoices."

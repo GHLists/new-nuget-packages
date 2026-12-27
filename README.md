@@ -12,22 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 10:20 UTC
+## Latest list — 2026-12-27 11:22 UTC
 
-New packages created between 2026-12-27 09:20 UTC and 2026-12-27 10:20 UTC.
+New packages created between 2026-12-27 10:20 UTC and 2026-12-27 11:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-27T10-20-13-866658Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-27T11-22-48-550677Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-27 09:23:19 | [Gufel.QrRender.Inkscape](https://www.nuget.org/packages/Gufel.QrRender.Inkscape) | 2.1.1 | mahdiit | Optional Inkscape CLI SVG to PNG and PDF exporter for Gufel.QrRender. |
-| 2026-12-27 09:23:20 | [Gufel.QrRender.MagickNet](https://www.nuget.org/packages/Gufel.QrRender.MagickNet) | 2.1.1 | mahdiit | Optional Magick.NET SVG to PNG and PDF exporter and raster logo loader for Gufe… |
-| 2026-12-27 09:23:22 | [Gufel.QrRender.SkiaSharp](https://www.nuget.org/packages/Gufel.QrRender.SkiaSharp) | 2.1.1 | mahdiit | Optional SkiaSharp and Svg.Skia SVG to PNG and PDF exporter for Gufel.QrRender. |
-| 2026-12-27 09:34:54 | [Mxui.Runtime.OpenSSL.HarmonyOS](https://www.nuget.org/packages/Mxui.Runtime.OpenSSL.HarmonyOS) | 3.5.10 | MicroSugar | Static OpenSSL libraries for .NET cryptography and HTTPS in Mxui apps on Harmon… |
-| 2026-12-27 09:37:41 | [navaro-360.MinhaDependencia](https://www.nuget.org/packages/navaro-360.MinhaDependencia) | 0.2.0 | Redwane Jacline | Dependência .NET com deploy e página de estado do sistema para uma API. |
-| 2026-12-27 09:55:28 | [GenHook](https://www.nuget.org/packages/GenHook) | 0.1.0 | Shoaib | Lightweight local webhook receiver and JSON-configured mock API server powered… |
-| 2026-12-27 09:55:54 | [UncaughtSquirrel.StrideOcclusionSilhouette](https://www.nuget.org/packages/UncaughtSquirrel.StrideOcclusionSilhouette) | 2.0.0 | Uncaught Squirrel | Renders a flat-colored silhouette for entities hidden behind other geometry in… |
-| 2026-12-27 09:56:15 | [MutateNet.Testing](https://www.nuget.org/packages/MutateNet.Testing) | 1.0.0-preview8 | Rafsanul Hasan | Helpers for tests that kill mutants. CountingContext shows whether an await goe… |
+| 2026-12-27 10:24:50 | [RedCrab.Transport.Kafka.Aws](https://www.nuget.org/packages/RedCrab.Transport.Kafka.Aws) | 6.1.0 | Nicola Boffoli | RedCrab.Transport.Kafka.Aws – AWS MSK IAM authentication for the RedCrab Kafka… |
+| 2026-12-27 10:30:43 | [Bread.Mvc.Generator](https://www.nuget.org/packages/Bread.Mvc.Generator) | 1.0.0 | fuxiaokun | Source generator for Bread.Mvc that emits ModelProperty descriptors for Model c… |
+| 2026-12-27 10:36:15 | [Reicon.Blazor](https://www.nuget.org/packages/Reicon.Blazor) | 1.0.0 | Dev Chauhan | Official Reicon Razor component library for Blazor (Web App, Server, and WebAss… |
+| 2026-12-27 10:49:01 | [SharePoint.ListContext.Tool](https://www.nuget.org/packages/SharePoint.ListContext.Tool) | 0.1.0 | Jeppe Mastrup Spanggaard | Scaffolds the Entities and the List Context of SharePoint.ListContext from exis… |
+| 2026-12-27 10:49:01 | [SharePoint.ListContext](https://www.nuget.org/packages/SharePoint.ListContext) | 0.1.0 | Jeppe Mastrup Spanggaard | Entity Framework-style LINQ querying and saving of SharePoint list items, built… |
+| 2026-12-27 10:49:02 | [SharePoint.ListContext.Scaffolding](https://www.nuget.org/packages/SharePoint.ListContext.Scaffolding) | 0.1.0 | Jeppe Mastrup Spanggaard | Scaffolds the Entities and the List Context of SharePoint.ListContext from exis… |
+| 2026-12-27 10:50:16 | [BlackShield.Security.Sdk](https://www.nuget.org/packages/BlackShield.Security.Sdk) | 0.4.0 | BlackShield Security | Official zero-dependency .NET 8 SDK and MCP adapter for the BlackShield autonom… |
+| 2026-12-27 10:50:33 | [Graphene.TeamToDo.Core](https://www.nuget.org/packages/Graphene.TeamToDo.Core) | 1.0.7 | TeamToDo.Core | Team To Do core: domain, protocol and services of the Team To Do collaborative… |
+| 2026-12-27 10:55:26 | [Graphene.PhoneMissionTool](https://www.nuget.org/packages/Graphene.PhoneMissionTool) | 1.26.12.27 | PhoneMissionTool | PhoneMission agent tool: list, create and start PhoneMission missions, read fin… |
+| 2026-12-27 11:05:00 | [EasyPeppol](https://www.nuget.org/packages/EasyPeppol) | 1.6.0 | Dashweb B.V. | Send invoices and credit notes through Peppol from .NET, with or without UBL, f… |
 
 ## Data source
 
