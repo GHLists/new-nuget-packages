@@ -12,22 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 00:21 UTC
+## Latest list — 2026-12-27 01:19 UTC
 
-New packages created between 2026-12-26 23:19 UTC and 2026-12-27 00:21 UTC.
+New packages created between 2026-12-27 00:21 UTC and 2026-12-27 01:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-27T00-21-33-517731Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-27T01-19-22-75694Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-26 23:30:31 | [SourceConnector](https://www.nuget.org/packages/SourceConnector) | 0.1.0 | iyulab | What the SourceConnector packages share: sets, columns, conditions, complete re… |
-| 2026-12-26 23:30:32 | [SourceConnector.OData](https://www.nuget.org/packages/SourceConnector.OData) | 0.1.0 | iyulab | Reads an OData 4 service through SourceConnector: whole sets that rows leaving… |
-| 2026-12-26 23:37:26 | [ServiceBroker.Net.Aspire.Hosting](https://www.nuget.org/packages/ServiceBroker.Net.Aspire.Hosting) | 6.0.5 | ServiceBroker.NET Contributors | Official .NET Aspire hosting integration for ServiceBroker.NET: orchestrates SQ… |
-| 2026-12-26 23:40:57 | [DylansTechStack.Pro.Audit.HotChocolate](https://www.nuget.org/packages/DylansTechStack.Pro.Audit.HotChocolate) | 0.88.0 | Dylan Snel | The descriptions of the fields of an audit entry in GraphQL, and its id as ID.… |
-| 2026-12-26 23:48:47 | [D365KnowledgeBase.ERCore](https://www.nuget.org/packages/D365KnowledgeBase.ERCore) | 1.0.0 | D365KnowledgeBase.ERCore | How Dynamics 365 Finance and Operations Electronic Reporting treats the version… |
-| 2026-12-26 23:52:52 | [NdyPush.Client](https://www.nuget.org/packages/NdyPush.Client) | 1.0.0 | NdyLAB | NdyPush çok kiracılı bildirim platformu için resmi .NET 8 sunucu istemci SDK'sı… |
-| 2026-12-27 00:01:31 | [Wolfe.Toolbox.OpenApi](https://www.nuget.org/packages/Wolfe.Toolbox.OpenApi) | 0.3.0 | Tom Wolfe | Provides helpers for tweaking generated OpenAPI documents. |
-| 2026-12-27 00:04:49 | [FGY.Kernel.AspNetCore](https://www.nuget.org/packages/FGY.Kernel.AspNetCore) | 2.1.0 | Fatih Göktuğ Yıldırım | ASP.NET Core integration package for FGY.Kernel providing IExceptionHandler map… |
+| 2026-12-27 00:21:33 | [Majorsilence.NativeStatic.AvaloniaNative.macOS](https://www.nuget.org/packages/Majorsilence.NativeStatic.AvaloniaNative.macOS) | 12.2.2.1 | Majorsilence | Static libAvaloniaNative for single-file NativeAOT publishing of Avalonia appli… |
+| 2026-12-27 00:41:02 | [vPing](https://www.nuget.org/packages/vPing) | 1.0.0 | Vestigium | Package Description |
+| 2026-12-27 00:48:43 | [D365KnowledgeBase.SignIn](https://www.nuget.org/packages/D365KnowledgeBase.SignIn) | 1.0.0 | D365KnowledgeBase.SignIn | What a desktop tool needs to know to sign in to a Dynamics 365 Finance and Oper… |
+| 2026-12-27 00:58:22 | [Vakarchuk.XrmToolBox.ErdVisualizer](https://www.nuget.org/packages/Vakarchuk.XrmToolBox.ErdVisualizer) | 1.2026.12.1 | Oleg Vakarchuk | Draws entity relationship diagrams from live Dataverse metadata, with lines you… |
 
 ## Data source
 

@@ -1,0 +1,5 @@
+created_at,package,version,authors,description
+2026-12-27T00:21:33.957Z,Majorsilence.NativeStatic.AvaloniaNative.macOS,12.2.2.1,Majorsilence,Static libAvaloniaNative for single-file NativeAOT publishing of Avalonia applications on macOS.
+2026-12-27T00:41:02.697Z,vPing,1.0.0,Vestigium,Package Description
+2026-12-27T00:48:43.027Z,D365KnowledgeBase.SignIn,1.0.0,D365KnowledgeBase.SignIn,"What a desktop tool needs to know to sign in to a Dynamics 365 Finance and Operations environment, in the cloud or on a devbox: its address, its Microsoft Entra directory, the resource and the application to ask a token for, and what the sign-in errors mean. No sign-in library inside."
+2026-12-27T00:58:22.487Z,Vakarchuk.XrmToolBox.ErdVisualizer,1.2026.12.1,Oleg Vakarchuk,"Draws entity relationship diagrams from live Dataverse metadata, with lines you can follow. The tool places the tables, routes the lines around them and looks for the arrangement with the fewest crossings. Pick tables by solution, app or publisher, or one by one. Every table a line points to has it…"
