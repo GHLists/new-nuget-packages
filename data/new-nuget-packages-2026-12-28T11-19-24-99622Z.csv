@@ -1,0 +1,7 @@
+created_at,package,version,authors,description
+2026-12-28T10:21:12.613Z,Levante.Keyshift.EntityFrameworkCore,0.2.0,Sergey Lapshin,"Experimental. Encrypted properties in Entity Framework Core for Levante.Keyshift: the model holds envelopes, a page of entities is encrypted or decrypted with one KMS call, every envelope is bound to its tenant and primary key."
+2026-12-28T10:24:40.607Z,Shz.AspNetCore.BrowserSession,0.5.0,Shizaki,Package Description
+2026-12-28T10:25:48.36Z,EricksonLopez.Validation,3.0.0,Erickson Lopez,"Vendor-neutral, zero-reflection validation contracts for EricksonLopez.* applications and pipelines."
+2026-12-28T10:29:53.897Z,Arkki.Pdf.Invoicing,1.4.0,Arkki contributors,"E-invoices for Arkki.Pdf: one invoice as Finvoice 3.0, Peppol BIS Billing 3.0, XRechnung and Factur-X / ZUGFeRD, written, read and checked against the rules of EN 16931, and as a PDF for people. No other dependencies."
+2026-12-28T10:32:17.707Z,Vulthil.SharedKernel.Http,2.3.0,Vulthil,Turns the HTTP answers of a Vulthil.SharedKernel.Api service back into Result and Outcome values.
+2026-12-28T10:32:18.383Z,Vulthil.SharedKernel.Infrastructure.SqlServer,2.3.0,Vulthil,Provider-specific EF Core mapping and optimizations for SQL Server and Azure SQL.
