@@ -1,0 +1,8 @@
+created_at,package,version,authors,description
+2026-12-28T13:21:41.097Z,WebSpark.TailwindThemes,5.5.0,"Mark Hazleton,Make Bold Solutions","Ready-made Tailwind CSS themes for ASP.NET Core. Your site serves each theme as one stylesheet for a small set of spk- class names, with no Node.js build and no external requests. The same HTML also works with the themes in WebSpark.Bootswatch. Targets .NET 10 and supports .NET 11 hosts. Developed…"
+2026-12-28T13:23:06.2Z,nanoFramework.Iot.Device.Ens160,1.0.1,nanoframework,This package includes the .NET IoT Core binding Iot.Device.Ens160 for .NET nanoFramework C# projects.
+2026-12-28T13:24:33.35Z,BlitzPdf,0.1.0-beta,BlitzPdf contributors,"Fast, fully managed PDF generation for .NET: fluent C# API or XML templates, tables that flow over pages, charts, images, SVG, QR codes and barcodes. No native libraries, no NuGet dependencies, Native AOT compatible."
+2026-12-28T13:34:31.24Z,Interactions,1.0.0,dducode,"Connect .NET modules with strongly typed queries, commands, and events. Register and replace handlers, manage subscriptions, and run operations synchronously or asynchronously."
+2026-12-28T13:42:27.047Z,Vtesr,0.0.1,YourName,Empty sample package with te
+2026-12-28T13:52:52.15Z,Novolis.Raylib.Scene,2027.0.1.125,Novolis,"CAD-agnostic GPU scene renderer for Raylib: meshes, materials, lights, camera moves, offscreen stills, and video."
+2026-12-28T13:53:14.67Z,Waland,0.3.0,Waland,Official .NET SDK for the Waland WhatsApp API
