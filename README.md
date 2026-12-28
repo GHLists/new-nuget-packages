@@ -12,26 +12,42 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 04:19 UTC
+## Latest list — 2026-12-28 05:19 UTC
 
-New packages created between 2026-12-28 03:21 UTC and 2026-12-28 04:19 UTC.
+New packages created between 2026-12-28 04:19 UTC and 2026-12-28 05:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-28T04-19-37-35443Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-28T05-19-42-057363Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-28 03:22:25 | [Kimlik.Licensing](https://www.nuget.org/packages/Kimlik.Licensing) | 0.10.0 | TradeWize | Licenses for .NET apps that customers install: activates a Kimlik license key o… |
-| 2026-12-28 03:25:13 | [Sidub.Platform.Credentials](https://www.nuget.org/packages/Sidub.Platform.Credentials) | 2.8.2 | Sidub Inc. | The credentials the platform presents to the services it calls, and the credent… |
-| 2026-12-28 03:25:15 | [Sidub.Platform.Credentials.Azure](https://www.nuget.org/packages/Sidub.Platform.Credentials.Azure) | 2.8.2 | Sidub Inc. | Microsoft Entra credentials for service, user and web tokens, and the one token… |
-| 2026-12-28 03:25:27 | [Sidub.Platform.Messaging.SignalR.IsolatedFunction](https://www.nuget.org/packages/Sidub.Platform.Messaging.SignalR.IsolatedFunction) | 2.8.2 | Sidub Inc. | Serverless SignalR hub for Azure Functions, with negotiate, claim-scoped groups… |
-| 2026-12-28 03:25:30 | [Sidub.Platform.Messaging.StorageQueue.IsolatedFunction](https://www.nuget.org/packages/Sidub.Platform.Messaging.StorageQueue.IsolatedFunction) | 2.8.2 | Sidub Inc. | Drains storage queue channels from Azure Functions queue triggers, so a host sc… |
-| 2026-12-28 03:26:02 | [NucleusDB.Data](https://www.nuget.org/packages/NucleusDB.Data) | 0.1.0 | Dávid Sárosi | The ADO.NET driver for nucleus, the database: its own protocol, async throughou… |
-| 2026-12-28 03:58:26 | [NekoLib.Http.AspNetCore](https://www.nuget.org/packages/NekoLib.Http.AspNetCore) | 3.1.0 | Rafael Sakamoto | Host typed HTTP routes and server-sent events with ASP.NET Core. |
-| 2026-12-28 03:58:28 | [NekoLib.Http.Contracts](https://www.nuget.org/packages/NekoLib.Http.Contracts) | 3.1.0 | Rafael Sakamoto | Share explicit HTTP routes and typed request bindings between clients and serve… |
-| 2026-12-28 03:58:34 | [NekoLib.Mcp.AspNetCore](https://www.nuget.org/packages/NekoLib.Mcp.AspNetCore) | 3.1.0 | Rafael Sakamoto | Host NekoLib tools over Streamable HTTP with request authentication and per-too… |
-| 2026-12-28 03:58:35 | [NekoLib.Mcp.Generators](https://www.nuget.org/packages/NekoLib.Mcp.Generators) | 3.1.0 | Rafael Sakamoto | Opt-in C# catalog of marked MCP tool methods in the compiling assembly. |
-| 2026-12-28 03:58:39 | [Armada.Core](https://www.nuget.org/packages/Armada.Core) | 2.0.0 | jchristn | Core models, database, and services for Armada multi-agent orchestration |
-| 2026-12-28 03:58:41 | [Armada.Client](https://www.nuget.org/packages/Armada.Client) | 2.0.0 | jchristn | Typed .NET client for the Armada REST API and WebSocket, mirroring the web dash… |
+| 2026-12-28 04:29:43 | [Invex.Extensions.Hosting.WindowsServices](https://www.nuget.org/packages/Invex.Extensions.Hosting.WindowsServices) | 1.3.0 | Declan Smith | Run Microsoft.Extensions.Hosting apps as Windows services without nssm: service… |
+| 2026-12-28 04:31:13 | [iTOSConsult.FastReport.OpenSource.Skia.Drawing](https://www.nuget.org/packages/iTOSConsult.FastReport.OpenSource.Skia.Drawing) | 2026.2.1 | Fast Reports Inc.,OpenSource… | Cross-platform MIT-licensed SkiaSharp drawing backend for FastReport OpenSource… |
+| 2026-12-28 04:31:16 | [iTOSConsult.FastReport.OpenSource.Skia.Compat](https://www.nuget.org/packages/iTOSConsult.FastReport.OpenSource.Skia.Compat) | 2026.2.1 | Fast Reports Inc. | Common Skia-backed compatible types for FastReport OpenSource on .NET 8 and .NE… |
+| 2026-12-28 04:32:00 | [iTOSConsult.FastReport.OpenSource.Skia](https://www.nuget.org/packages/iTOSConsult.FastReport.OpenSource.Skia) | 2026.2.1 | Fast Reports Inc. | FastReport Open Source (SkiaSharp edition) provides a free cross-platform repor… |
+| 2026-12-28 04:32:03 | [iTOSConsult.FastReport.OpenSource.Skia.Export.PdfSimple](https://www.nuget.org/packages/iTOSConsult.FastReport.OpenSource.Skia.Export.PdfSimple) | 2026.2.1 | Fast Reports Inc. | Simple PDF export plugin for FastReport Open Source (SkiaSharp edition) on .NET… |
+| 2026-12-28 04:32:24 | [iTOSConsult.FastReport.OpenSource.Skia.Web](https://www.nuget.org/packages/iTOSConsult.FastReport.OpenSource.Skia.Web) | 2026.2.1 | Fast Reports Inc. | ASP.NET Core WebReport integration for FastReport Open Source (SkiaSharp editio… |
+| 2026-12-28 04:35:25 | [App.Repository](https://www.nuget.org/packages/App.Repository) | 1.0.0 | Santosh Kumar | dotnet ef core generic repository |
+| 2026-12-28 04:39:39 | [Laranet.MultiTenancy](https://www.nuget.org/packages/Laranet.MultiTenancy) | 0.4.15 | TheJavaZ | Optional tenant context, resolution, and tenant catalog contracts for Laranet a… |
+| 2026-12-28 04:39:40 | [Laranet.MultiTenancy.EntityFrameworkCore](https://www.nuget.org/packages/Laranet.MultiTenancy.EntityFrameworkCore) | 0.4.15 | TheJavaZ | Optional EF Core tenant query filters and save-time tenant validation for Laran… |
+| 2026-12-28 04:45:37 | [StockSharp.Broker.Setup](https://www.nuget.org/packages/StockSharp.Broker.Setup) | 5.0.0 | StockSharp Platform LLC https… | Broker.Setup More info on web site https://stocksharp.com/store/ |
+| 2026-12-28 04:45:39 | [broker-setup](https://www.nuget.org/packages/broker-setup) | 5.0.0 | StockSharp Platform LLC https… | Broker.Setup.Cli More info on web site https://stocksharp.com/store/ |
+| 2026-12-28 04:45:39 | [StockSharp.Broker.Setup.Avalonia](https://www.nuget.org/packages/StockSharp.Broker.Setup.Avalonia) | 5.0.0 | StockSharp Platform LLC https… | Broker.Setup.Avalonia More info on web site https://stocksharp.com/store/ |
+| 2026-12-28 04:57:48 | [RecurPixel.Notify.GoogleChat](https://www.nuget.org/packages/RecurPixel.Notify.GoogleChat) | 0.4.0 | RecurPixel | Google Chat incoming webhook adapter for RecurPixel.Notify with text, cardsV2,… |
+| 2026-12-28 04:57:51 | [RecurPixel.Notify.Webhook](https://www.nuget.org/packages/RecurPixel.Notify.Webhook) | 0.4.0 | RecurPixel | Outbound webhook adapter for RecurPixel.Notify with byte-exact HMAC-SHA256 sign… |
+| 2026-12-28 04:57:52 | [RecurPixel.Notify.PagerDuty](https://www.nuget.org/packages/RecurPixel.Notify.PagerDuty) | 0.4.0 | RecurPixel | PagerDuty Events API v2 adapter for RecurPixel.Notify supporting US/EU endpoint… |
+| 2026-12-28 04:57:53 | [RecurPixel.Notify.Ntfy](https://www.nuget.org/packages/RecurPixel.Notify.Ntfy) | 0.4.0 | RecurPixel | ntfy HTTP notification adapter for RecurPixel.Notify supporting ntfy.sh and sel… |
+| 2026-12-28 04:57:54 | [RecurPixel.Notify.Pushover](https://www.nuget.org/packages/RecurPixel.Notify.Pushover) | 0.4.0 | RecurPixel | Pushover Messages API adapter for RecurPixel.Notify supporting priorities (-2 t… |
+| 2026-12-28 04:57:55 | [RecurPixel.Notify.OpenTelemetry](https://www.nuget.org/packages/RecurPixel.Notify.OpenTelemetry) | 0.4.0 | RecurPixel | OpenTelemetry tracing and metrics instrumentation extensions for RecurPixel.Not… |
+| 2026-12-28 04:59:09 | [ZanAuth](https://www.nuget.org/packages/ZanAuth) | 2026.12.0 | ZanHosting Corporation | Official ZanAuth SDK for .NET: OAuth 2.0 sign-in with PKCE, local token verific… |
+| 2026-12-28 05:03:14 | [AIGuiders.YamlSchema](https://www.nuget.org/packages/AIGuiders.YamlSchema) | 0.1.0 | AIGuiders | YAML-native JSON Schema validator on SharpYaml — a .NET port of yaml-schema (ys… |
+| 2026-12-28 05:05:40 | [IT.Tangdao.Lite](https://www.nuget.org/packages/IT.Tangdao.Lite) | 1.0.0 | liuxin | 精简版 Tangdao 核心库：不含任何 WPF 依赖，可在 netstandard2.0 平台通用 |
+| 2026-12-28 05:07:46 | [GeeSsh](https://www.nuget.org/packages/GeeSsh) | 1.0.6 | David Obando | .NET SSH Library: A flexible implementation of the Secure Shell (SSH2) client a… |
+| 2026-12-28 05:07:47 | [GeeSsh.Keys](https://www.nuget.org/packages/GeeSsh.Keys) | 1.0.6 | David Obando | .NET SSH Library - Extensions for importing and exporting keys |
+| 2026-12-28 05:07:48 | [GeeSsh.Tcp](https://www.nuget.org/packages/GeeSsh.Tcp) | 1.0.6 | David Obando | .NET SSH Library - Extensions for TCP connections and port-forwarding |
+| 2026-12-28 05:12:03 | [PolarDev.Reports.Core](https://www.nuget.org/packages/PolarDev.Reports.Core) | 0.1.0 | WOHTS | PolarReports: dominio de reportería embebible para .NET (definición, catálogo,… |
+| 2026-12-28 05:12:05 | [PolarDev.Reports.Engine](https://www.nuget.org/packages/PolarDev.Reports.Engine) | 0.1.0 | WOHTS | PolarReports: ejecución de informes (validación, parámetros, orden, tope, colum… |
+| 2026-12-28 05:12:06 | [PolarDev.Reports.Export](https://www.nuget.org/packages/PolarDev.Reports.Export) | 0.1.0 | WOHTS | PolarReports: renderizadores de salida (CSV, PDF, HTML, JSON). Un renderizador… |
+| 2026-12-28 05:12:07 | [PolarDev.Reports.AspNetCore](https://www.nuget.org/packages/PolarDev.Reports.AspNetCore) | 0.1.0 | WOHTS | PolarReports para ASP.NET Core: endpoints de definiciones, catálogo, ejecución,… |
 
 ## Data source
 
