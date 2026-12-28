@@ -1,0 +1,33 @@
+created_at,package,version,authors,description
+2026-12-28T14:30:36.28Z,PeekPoke,0.1.0,Jeff Nyman,A cleanroom Commodore 64 emulator core. Headless and deterministic: you bring the ROMs and the screen.
+2026-12-28T14:31:59.863Z,Whatsmeow.NET,0.1.0,Lucas Fernando Padilha Stertz,"A .NET client for the Whatsmeow Go library. Connect to WhatsApp multidevice, send and receive messages, media, groups, and events through a local bridge."
+2026-12-28T14:32:53.86Z,LiveCharts.Classic,0.9.7.1,"Alberto Rodriguez, LiveCharts contributors, Maarten Kruijver (fork maintainer)",Core chart model for the maintenance fork of LiveCharts 0.9.7 targeting .NET 8.
+2026-12-28T14:33:08.68Z,LiveCharts.Classic.Wpf,0.9.7.1,"Alberto Rodriguez, LiveCharts contributors, Maarten Kruijver (fork maintainer)","Maintenance fork of LiveCharts.Wpf 0.9.7. WPF charts, maps and gauges for .NET 8"
+2026-12-28T14:33:18.8Z,LiveCharts.Classic.WinForms,0.9.7.1,"Alberto Rodriguez, LiveCharts contributors, Maarten Kruijver (fork maintainer)",Maintenance fork of LiveCharts.WinForms 0.9.7 targeting .NET 8.
+2026-12-28T14:37:08.457Z,EricksonLopez.Transaction.Mediator,3.0.0,Erickson Lopez,"Enterprise mediator pipeline behavior for EricksonLopez.Transaction. Automatically coordinates database transaction lifecycles, committing on success and rolling back on functional failure (Result.IsFailure) or unhandled exceptions."
+2026-12-28T14:37:09.287Z,EricksonLopez.Transaction.EntityFrameworkCore,3.0.0,Erickson Lopez,Entity Framework Core DbContext transaction bridge extensions for EricksonLopez.Transaction.
+2026-12-28T14:37:12.64Z,EricksonLopez.Transaction.Analyzers,3.0.0,Erickson Lopez,Roslyn static code analyzers enforcing transaction and connection lifecycle safety for EricksonLopez.Transaction (ELT001).
+2026-12-28T14:37:14.65Z,EricksonLopez.Transaction.Resilience,3.0.0,Erickson Lopez,Polly resilience extensions for handling ambiguous transaction commits.
+2026-12-28T14:37:25.39Z,RolandK.RepositoryWatcher.Cli,0.1.0-preview1,RolandK.RepositoryWatcher.Cli,Package Description
+2026-12-28T14:39:27.76Z,AwAUI.Bloub,0.1.1,AwA.Bloub Contributors,"Animated AI agent avatar component library for AwAUI featuring Flat, Plush (with interactive brushing), holographic Sticker, and LED Matrix materials."
+2026-12-28T14:39:29.243Z,AwAUI.Bloub.Core,0.1.1,AwA.Bloub Contributors,"Headless animation engine, shapes, colors, expressions, states, and gestures for AwA.Bloub AI agent avatars."
+2026-12-28T14:43:12.023Z,Rinpush.Mail,0.1.0,Rinpush,Official zero-dependency .NET SDK for the Rinpush transactional email API.
+2026-12-28T14:43:47.643Z,DotNetProve.Annotations,0.1.26,Onur Gumus,Source-only C# and F# proof annotations for DotNetProve.
+2026-12-28T14:43:49.117Z,DotNetProve.MSBuild,0.1.26,Onur Gumus,Opt in with Prove=true to run a pinned DotNetProve tool against a separate proof build.
+2026-12-28T14:46:12.55Z,WhatsAppRust.NET,0.1.1,Lucas Fernando Padilha Stertz,"WhatsApp for .NET: link a number, send and receive messages, files, groups and calls. Runs the Rust library whatsapp-rust in a small local process that comes in the package."
+2026-12-28T14:56:33.077Z,UnifiedDeviceSimulator,1.1.0,UnifiedDeviceSimulator,Multi-protocol industrial device simulator and client library - Mitsubishi MC / Omron FINS / Keyence SLMP / Modbus TCP. Ships the simulator classes and the protocol clients in a single package.
+2026-12-28T14:57:10.483Z,Waymark.Local.win-x64,1.0.0,Prashant Patil,"Gives Claude your real codebase: a memory of how your code flows, verified package APIs, and commands that wait for your approval. An MCP server that runs on your own Windows or Mac."
+2026-12-28T14:57:19.413Z,Waymark.Local.win-arm64,1.0.0,Prashant Patil,"Gives Claude your real codebase: a memory of how your code flows, verified package APIs, and commands that wait for your approval. An MCP server that runs on your own Windows or Mac."
+2026-12-28T14:57:30.143Z,Waymark.Local.osx-x64,1.0.0,Prashant Patil,"Gives Claude your real codebase: a memory of how your code flows, verified package APIs, and commands that wait for your approval. An MCP server that runs on your own Windows or Mac."
+2026-12-28T14:57:38.003Z,Waymark.Local.osx-arm64,1.0.0,Prashant Patil,"Gives Claude your real codebase: a memory of how your code flows, verified package APIs, and commands that wait for your approval. An MCP server that runs on your own Windows or Mac."
+2026-12-28T14:57:40.453Z,Waymark.Local,1.0.0,Prashant Patil,"Gives Claude your real codebase: a memory of how your code flows, verified package APIs, and commands that wait for your approval. An MCP server that runs on your own Windows or Mac."
+2026-12-28T14:59:51.853Z,SharpLink.Schema,4.0.0,sunsi,"SharpLink contract schema validation, UTF-8 interchange and schema-driven wire transcoding."
+2026-12-28T14:59:52.937Z,SharpLink.DynamicClient,4.0.0,sunsi,"Invoke SharpLink contracts over native RPC using validated, discoverable schemas and UTF-8 JSON."
+2026-12-28T14:59:54.12Z,SharpLink.Interop.JsonRpc,4.0.0,sunsi,"Optional JSON-RPC 2.0 HTTP, WebSocket and NDJSON gateway for SharpLink generated services."
+2026-12-28T14:59:55.31Z,SharpLink.Cli,4.0.0,sunsi,"Inspect SharpLink RPC schemas, pull reviewable C# contracts and invoke endpoints with JSON."
+2026-12-28T15:04:52.15Z,MFRA.XAE.PLC.Lib.MF1001_FactoryIO_MB,0.0.0.2,MFRAutomation - MFrancey,Modbus function for FactoryIO
+2026-12-28T15:05:51.013Z,Novolis.Cad.Raylib,2027.0.1.123,Novolis,GPU stills and offline camera playback for prepared CAD scenes.
+2026-12-28T15:08:10.62Z,SmartProfile,0.2.0,awork-io,Measure TUnit CPU profiles and inspect live .NET processes from the command line.
+2026-12-28T15:12:16.63Z,WebBotAuth,1.0.0,WebBotAuth Contributors,"Core Web Bot Auth library for .NET: RFC 9421 HTTP Message Signatures, Web Bot Auth request signing and verification, Content-Digest (RFC 9530), JWK/JWKS thumbprints and bounded key directory discovery."
+2026-12-28T15:12:20.29Z,WebBotAuth.AspNetCore,1.0.0,WebBotAuth Contributors,ASP.NET Core middleware and signed JWKS directory endpoint for Web Bot Auth verification.
+2026-12-28T15:12:22.27Z,WebBotAuth.HttpClient,1.0.0,WebBotAuth Contributors,HttpClient DelegatingHandler that signs outgoing requests with Web Bot Auth (RFC 9421 profile) and optional Content-Digest.
