@@ -1,0 +1,32 @@
+created_at,package,version,authors,description
+2026-12-28T18:26:31.393Z,EBay.OrderManagement,0.0.1,Security Research,Security research placeholder - authorized dependency confusion proof
+2026-12-28T18:32:28.723Z,OSK.Petra.Godot.Settings,0.1.0,BlankDev117,"Provides the Godot integration for OSK.Petra.Settings, with UI components such as sliders, toggles and dropdowns that let players view and change game settings"
+2026-12-28T18:32:29.39Z,OSK.Petra.Settings,0.1.0,BlankDev117,"Provides an engine-agnostic system for storing, retrieving, and applying settings in a game or application, such as graphics options or gameplay values."
+2026-12-28T18:33:17.49Z,Emailchaser,0.1.0,Emailchaser,"The official .NET client for the Emailchaser API. Add leads to a cold email campaign, launch it, read and answer the replies, verify email addresses and check webhooks from your own code."
+2026-12-28T18:34:23.157Z,Jyunwaa.StaticSpan,1.0.0,Jyunwaa,将特定结构体的序列编译为程序集静态只读段数据的增量源生成器。
+2026-12-28T18:36:59.037Z,Veritera.Generators.CSAudio,1.0.0,Veritera,Roslyn source generator for the CSAudio Project.
+2026-12-28T18:54:41.2Z,Techne.Loom.Runtime.Rust.linux-arm64,0.5.14-beta,Techne Loom,Techne Loom Rust runtime for linux-arm64
+2026-12-28T18:54:43.18Z,Techne.Loom.Runtime.Rust.linux-musl-arm64,0.5.14-beta,Techne Loom,Techne Loom Rust runtime for linux-musl-arm64
+2026-12-28T18:54:45.083Z,Techne.Loom.Runtime.Rust.linux-musl-x64,0.5.14-beta,Techne Loom,Techne Loom Rust runtime for linux-musl-x64
+2026-12-28T18:54:47.127Z,Techne.Loom.Runtime.Rust.linux-x64,0.5.14-beta,Techne Loom,Techne Loom Rust runtime for linux-x64
+2026-12-28T18:54:49.1Z,Techne.Loom.Runtime.Rust.osx-arm64,0.5.14-beta,Techne Loom,Techne Loom Rust runtime for osx-arm64
+2026-12-28T18:54:51.037Z,Techne.Loom.Runtime.Rust.osx-x64,0.5.14-beta,Techne Loom,Techne Loom Rust runtime for osx-x64
+2026-12-28T18:54:52.96Z,Techne.Loom.Runtime.Rust.win-arm64,0.5.14-beta,Techne Loom,Techne Loom Rust runtime for win-arm64
+2026-12-28T18:54:54.8Z,Techne.Loom.Runtime.Rust.win-x64,0.5.14-beta,Techne Loom,Techne Loom Rust runtime for win-x64
+2026-12-28T19:00:04.977Z,Makomatic,0.6.0,Darío Kondratiuk,"A macOS accessibility driver for .NET: lists an app's windows, reads its accessibility tree, clicks, types, presses keys, drives menus, and captures windows. The same driver as the makomatic command line tool and Node addon."
+2026-12-28T19:01:56.727Z,LiteVerify,0.1.0,LiteNova Solutions,"Zero-reflection NativeAOT verification runner, PCG64 property generator and shrinker, deterministic scheduler, state-machine runner, and fixture pool for LiteVerify."
+2026-12-28T19:01:58.397Z,LiteVerify.Abstractions,0.1.0,LiteNova Solutions,"Pure, zero-dependency contracts, attributes, caller-argument assertions, determinism primitives, and fixture abstractions for LiteVerify."
+2026-12-28T19:02:00.217Z,LiteVerify.Extensions.Microsoft.DependencyInjection,0.1.0,LiteNova Solutions,Microsoft.Extensions.DependencyInjection helpers for wiring LiteVerify deterministic clocks into .NET service collections without pulling in framework-specific harnesses.
+2026-12-28T19:02:01.81Z,LiteVerify.Fixtures.PostgreSql,0.1.0,LiteNova Solutions,"Pre-baked PostgreSQL 18 test fixture and database isolation for LiteVerify: single shared tmpfs server, schema-hash cached FILE_COPY templates, warm savepoint pools, and isolated clones."
+2026-12-28T19:02:03.52Z,LiteVerify.Fixtures.Sqlite,0.1.0,LiteNova Solutions,"Pre-baked real SQLite test fixture and database isolation for LiteVerify: quiesced WAL-checkpointed template snapshots, /dev/shm tmpfs file clones, pooled savepoint leases, and read-only leases."
+2026-12-28T19:02:05.147Z,LiteVerify.Harnesses.LiteBus,0.1.0,LiteNova Solutions,"Deterministic in-process verification harness for LiteBus 8.3: scope-safe mediation, synchronous outbox stepping, redelivery, dead-letter control, virtual-clock recurring jobs, and fault-injecting dispatch."
+2026-12-28T19:02:05.803Z,CSAudio.Common,1.0.0,Veritera,Shared Windows audio identifiers and definitions for the CSAudio libraries.
+2026-12-28T19:02:06.503Z,CSAudio.Native,1.0.0,Veritera,Low-level Windows audio COM interfaces and native structures for .NET.
+2026-12-28T19:02:06.71Z,LiteVerify.SourceGen,0.1.0,LiteNova Solutions,"Roslyn incremental source generator and LV1xxx compile-time analyzers for LiteVerify: zero-reflection verification manifests, determinism guards, and proof-integrity checks."
+2026-12-28T19:02:07.037Z,CSAudio.SDK,1.0.0,Veritera,"A .NET SDK for Windows Audio Processing Objects (APOs), with audio processing, COM activation, and registration support for NativeAOT."
+2026-12-28T19:02:08.23Z,LiteVerify.TestingPlatform,0.1.0,LiteNova Solutions,"Microsoft.Testing.Platform ITestFramework adapter for LiteVerify providing native IDE Test Explorer, dotnet test, TRX reporting, CLI filtering, and NativeAOT execution."
+2026-12-28T19:02:09.977Z,LiteVerify.Theorems.Z3,0.1.0,LiteNova Solutions,NativeAOT-compatible SMT theorem solver for LiteVerify using direct [LibraryImport] P/Invoke bindings to libz3.
+2026-12-28T19:08:30.147Z,DnsClientX.DnsSec.EdDsa,2.4.0,Przemyslaw Klys,Optional portable RFC 6605 ECDSA and RFC 8080 Ed25519/Ed448 DNSSEC signature verification for DnsClientX.
+2026-12-28T19:08:30.157Z,DnsClientX.DnsCrypt,2.4.0,Przemyslaw Klys,"Optional authenticated DNSCrypt v2 and Anonymized DNSCrypt transport for DnsClientX, using libsodium."
+2026-12-28T19:08:30.177Z,DnsClientX.Odoh,2.4.0,Przemyslaw Klys,Optional portable RFC 9230 Oblivious DNS over HTTPS with RFC 9180 HPKE for DnsClientX.
+2026-12-28T19:12:34.25Z,TaxVett,0.1.0,TaxVett,Official TaxVett API client for .NET
