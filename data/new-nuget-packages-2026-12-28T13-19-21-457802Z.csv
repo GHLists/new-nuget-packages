@@ -1,0 +1,67 @@
+created_at,package,version,authors,description
+2026-12-28T12:22:26.03Z,ChorusSoftware.Cli.win-x64,0.2.0,Chorus Software,"Chorus command-line interface for delegated access to Chorus organizations, search, and work items."
+2026-12-28T12:22:27.907Z,ChorusSoftware.Cli.linux-x64,0.2.0,Chorus Software,"Chorus command-line interface for delegated access to Chorus organizations, search, and work items."
+2026-12-28T12:22:29.68Z,ChorusSoftware.Cli.osx-arm64,0.2.0,Chorus Software,"Chorus command-line interface for delegated access to Chorus organizations, search, and work items."
+2026-12-28T12:22:30.913Z,ChorusSoftware.Cli,0.2.0,Chorus Software,"Chorus command-line interface for delegated access to Chorus organizations, search, and work items."
+2026-12-28T12:24:13.887Z,Apache.Luovell.Excel,0.1.2-incubating,The Apache Software Foundation,"Apache Luovell (incubating) Excel module: reads, writes and fills templates for xlsx and csv files."
+2026-12-28T12:24:29.083Z,Apache.Luovell.Excel.FluentMapping,0.1.2-incubating,The Apache Software Foundation,Apache Luovell (incubating) Excel fluent mapping: configure the Excel column mapping in code instead of attributes.
+2026-12-28T12:25:58.73Z,Apache.Luovell.Pdf,0.1.2-incubating,The Apache Software Foundation,"Apache Luovell (incubating) Pdf module: creates PDF documents and converts xlsx, docx and pptx files to PDF."
+2026-12-28T12:26:44.48Z,Pogefikriye.LineCounter,1.0.0,pogefikriye,"Counts lines, words, and characters in text."
+2026-12-28T12:27:08.97Z,Hmz.Core.Tenancy.Abstractions,0.1.0,Hmz,"Pure contracts of the Hmz domain-based multi-tenancy engine: TenantInfo, TenantStatus, TenantIsolationTier, ambient ITenantContext and ITenantScopeAccessor, ITenantDirectory, ITenantMembershipValidator, ITenantPrincipalCrossChecker, ITenantScopeRunner, ITenantScopedEntity data-scope markers, cache…"
+2026-12-28T12:27:22.92Z,Hmz.Core.Tenancy,0.1.0,Hmz,"Domain-based multi-tenancy runtime engine for Hmz services: RFC 1035/IDN host normalization, HMAC-signed edge tenant header verification, negative-cached HybridCache tenant directory, resolution and anti-replay authorization middleware, tenant-partitioned HybridCache decorator, EF Core query-filter…"
+2026-12-28T12:31:27.84Z,Identity.Sessions.OpenIddict,1.0.1,DLoizides,"OpenIddict server wiring for Identity.Sessions: token lifetimes from the session profile, an absolute cap and idle limit on refresh, a family revoke on refresh-token reuse, and refresh_expires_in on token responses."
+2026-12-28T12:34:32.047Z,BamToolkit.Base,3.1.0,Bryan Apellanes,Base of the Bam Framework
+2026-12-28T12:34:51.09Z,AlphaTab.SoundFont,1.10.0,Danielku15,"The default SoundFont of the alphaTab controls (AlphaTab.Windows, AlphaTab.Avalonia, AlphaTab.Maui): embeds the General MIDI subset of GeneralUser GS into the app that references it."
+2026-12-28T12:34:55.313Z,AlphaTab.Avalonia,1.10.0,Danielku15,alphaTab is a cross platform music notation and guitar tablature rendering library.
+2026-12-28T12:34:56.72Z,AlphaTab.Maui,1.10.0,Danielku15,alphaTab for .NET MAUI on Android: music notation and guitar tablature rendering and playback.
+2026-12-28T12:37:27.49Z,IdemPipeline,0.1.0,Mahmood Ali Hunain,"Exactly-once effects pipeline for ASP.NET Core on PostgreSQL: idempotency keys, transactional outbox, leased dispatcher, inbox dedupe, per-aggregate ordering, DLQ replay, uncertain outcomes, multi-tenant security and observability."
+2026-12-28T12:42:19.757Z,BIMworks.Sdk,3.0.0,BIM Base B.V.,"BIM.works API client, generated from the OpenAPI specification"
+2026-12-28T12:44:47.11Z,Solar.DesignSystem,11.0.0,Solar,"Design System para Blazor: tokens CSS, temas, tipografias, iconos y componentes de presentacion organizados segun Atomic Design."
+2026-12-28T12:51:26.807Z,DragoAnt.Build.Sdk.Tool,1.0.0,DragoAnt,"da-sdk, the tool of DragoAnt.Build.Sdk: generates a company's own copy of the MSBuild SDK from one YAML file, tests, packs and documents it, and migrates a git repository to an SDK."
+2026-12-28T12:54:32.703Z,AuCore.AI,2.5.20.250-pre,electric plum LLC,Embedded local AI (OpenAI compatible) for Alchemium Unlimited applications
+2026-12-28T12:57:12.767Z,Allegory.Axiom.Feature.Application,0.1.8,Allegorysoft,Package Description
+2026-12-28T12:57:13.127Z,Allegory.Axiom.Bundle.Framework.Implementations,0.1.8,Allegorysoft,Allegory Axiom Framework
+2026-12-28T12:57:13.487Z,Allegory.Axiom.Feature.Domain,0.1.8,Allegorysoft,Package Description
+2026-12-28T12:57:13.81Z,Allegory.Axiom.Bundle.Framework.Abstractions,0.1.8,Allegorysoft,Allegory Axiom Framework
+2026-12-28T12:57:14.13Z,Allegory.Axiom.Feature.Shared,0.1.8,Allegorysoft,Package Description
+2026-12-28T12:57:14.767Z,Allegory.Axiom.Feature.EntityFrameworkCore,0.1.8,Allegorysoft,Package Description
+2026-12-28T12:57:15.113Z,Allegory.Axiom.Bundle.Infrastructure,0.1.8,Allegorysoft,Allegory Axiom Framework
+2026-12-28T12:57:15.46Z,Allegory.Axiom.Feature.HttpApi,0.1.8,Allegorysoft,Package Description
+2026-12-28T12:57:16.123Z,Allegory.Axiom.Localization.Domain,0.1.8,Allegorysoft,Package Description
+2026-12-28T12:57:16.463Z,Allegory.Axiom.Localization.EntityFrameworkCore.MongoDB,0.1.8,Allegorysoft,Package Description
+2026-12-28T12:57:16.827Z,Allegory.Axiom.Setting.EntityFrameworkCore.MongoDB,0.1.8,Allegorysoft,Package Description
+2026-12-28T12:57:17.48Z,Allegory.Axiom.Setting.EntityFrameworkCore,0.1.8,Allegorysoft,Package Description
+2026-12-28T12:57:17.827Z,Allegory.Axiom.Setting.Shared,0.1.8,Allegorysoft,Package Description
+2026-12-28T12:57:18.167Z,Allegory.Axiom.Authorization.Abstractions,0.1.8,Allegorysoft,Allegory Axiom Framework
+2026-12-28T12:57:18.81Z,Allegory.Axiom.AspNetCore.Authorization,0.1.8,Allegorysoft,Allegory Axiom Framework
+2026-12-28T12:57:19.75Z,Allegory.Axiom.Feature.Abstractions,0.1.8,Allegorysoft,Allegory Axiom Framework
+2026-12-28T12:57:20.33Z,Allegory.Axiom.AspNetCore.Localization,0.1.8,Allegorysoft,Allegory Axiom Framework
+2026-12-28T12:57:20.913Z,Allegory.Axiom.Setting.Abstractions,0.1.8,Allegorysoft,Allegory Axiom Framework
+2026-12-28T12:57:21.223Z,Allegory.Axiom.AspNetCore.Setting,0.1.8,Allegorysoft,Allegory Axiom Framework
+2026-12-28T12:57:21.53Z,Allegory.Axiom.Setting,0.1.8,Allegorysoft,Allegory Axiom Framework
+2026-12-28T12:57:22.61Z,Allegory.Axiom.Redis,0.1.8,Allegorysoft,Allegory Axiom Framework
+2026-12-28T12:57:22.89Z,Allegory.Axiom.RabbitMQ,0.1.8,Allegorysoft,Allegory Axiom Framework
+2026-12-28T12:57:23.16Z,Allegory.Axiom.Data,0.1.8,Allegorysoft,Allegory Axiom Framework
+2026-12-28T12:57:23.453Z,Allegory.Axiom.Data.Abstractions,0.1.8,Allegorysoft,Allegory Axiom Framework
+2026-12-28T12:57:23.72Z,Allegory.Axiom.Caching,0.1.8,Allegorysoft,Allegory Axiom Framework
+2026-12-28T12:57:24.043Z,Allegory.Axiom.Caching.Abstractions,0.1.8,Allegorysoft,Allegory Axiom Framework
+2026-12-28T12:57:24.663Z,Allegory.Axiom.Caching.Redis,0.1.8,Allegorysoft,Allegory Axiom Framework
+2026-12-28T12:57:25.043Z,Allegory.Axiom.EntityFrameworkCore.MongoDB,0.1.8,Allegorysoft,Allegory Axiom Framework
+2026-12-28T12:57:25.747Z,Allegory.Axiom.EntityFrameworkCore,0.1.8,Allegorysoft,Allegory Axiom Framework
+2026-12-28T12:57:26.043Z,Allegory.Axiom.Domain,0.1.8,Allegorysoft,Allegory Axiom Framework
+2026-12-28T12:57:26.347Z,Allegory.Axiom.Application,0.1.8,Allegorysoft,Allegory Axiom Framework
+2026-12-28T12:57:27.217Z,Allegory.Axiom.AspNetCore.Abstractions,0.1.8,Allegorysoft,Allegory Axiom Framework
+2026-12-28T12:57:27.497Z,Allegory.Axiom.AspNetCore,0.1.8,Allegorysoft,Allegory Axiom Framework
+2026-12-28T12:57:27.85Z,Allegory.Axiom.AspNetCore.Mvc.Abstractions,0.1.8,Allegorysoft,Allegory Axiom Framework
+2026-12-28T12:57:28.64Z,Allegory.Axiom.AspNetCore.Mvc,0.1.8,Allegorysoft,Allegory Axiom Framework
+2026-12-28T12:57:30.033Z,Allegory.Axiom.EventBus.Abstractions,0.1.8,Allegorysoft,Allegory Axiom Framework
+2026-12-28T12:57:30.377Z,Allegory.Axiom.EventBus.RabbitMQ,0.1.8,Allegorysoft,Allegory Axiom Framework
+2026-12-28T12:57:30.673Z,Allegory.Axiom.EventBus,0.1.8,Allegorysoft,Allegory Axiom Framework
+2026-12-28T12:57:30.98Z,Allegory.Axiom.FileProvider,0.1.8,Allegorysoft,Allegory Axiom Framework
+2026-12-28T12:57:31.297Z,Allegory.Axiom.FileProvider.Abstractions,0.1.8,Allegorysoft,Allegory Axiom Framework
+2026-12-28T12:57:32.643Z,Allegory.Axiom.Testing.Xunit,0.1.8,Allegorysoft,Allegory Axiom Framework
+2026-12-28T12:57:33.053Z,Allegory.Axiom.DistributedLocking.Abstractions,0.1.8,Allegorysoft,Allegory Axiom Framework
+2026-12-28T12:57:33.41Z,Allegory.Axiom.DistributedLocking.Madelson,0.1.8,Allegorysoft,Allegory Axiom Framework
+2026-12-28T12:57:34.32Z,Allegory.Axiom.AspNetCore.OpenApi,0.1.8,Allegorysoft,Package Description
+2026-12-28T12:57:35.147Z,Allegory.Axiom.Interception,0.1.8,Allegorysoft,Package Description
+2026-12-28T12:57:35.46Z,Allegory.Axiom.OpenTelemetry,0.1.8,Allegorysoft,Package Description
