@@ -1,0 +1,31 @@
+created_at,package,version,authors,description
+2026-12-28T21:20:29.497Z,Wolfe.Toolbox.CommandLine,0.5.0,Tom Wolfe,"Provides extensions for System.CommandLine, including installing shell tab completion."
+2026-12-28T21:23:08.14Z,Larasharp.Database.Postgres,0.5.0,John Michael Manlupig,PostgreSQL database driver and migration dialect for Larasharp.
+2026-12-28T21:23:09.107Z,Larasharp.Mcp,0.5.0,John Michael Manlupig,"Model Context Protocol servers with typed tools, resources, and prompts over Streamable HTTP and stdio for Larasharp."
+2026-12-28T21:23:09.83Z,Larasharp.Foundation.Generators,0.5.0,John Michael Manlupig,Source generator that lists the service providers of the installed packages at compile time.
+2026-12-28T21:23:11.013Z,Larasharp.Cache.Database,0.5.0,John Michael Manlupig,Database cache driver for Larasharp.
+2026-12-28T21:23:12.6Z,Larasharp.Notifications.Database,0.5.0,John Michael Manlupig,Database notification store for Larasharp.
+2026-12-28T21:23:16.32Z,Larasharp.Queue.Database,0.5.0,John Michael Manlupig,"Database queue driver, atomic store, failed job store, and batch store for Larasharp."
+2026-12-28T21:23:18.61Z,Larasharp.Tenancy.Cells,0.5.0,John Michael Manlupig,Runs a Larasharp application as one of several cells that share a central database and serve different tenants.
+2026-12-28T21:23:22.09Z,Larasharp.Broadcasting.Pusher,0.5.0,John Michael Manlupig,Pusher and Reverb broadcast drivers over the Pusher HTTP API for Larasharp.
+2026-12-28T21:23:23.193Z,Larasharp.Broadcasting.Encryption,0.5.0,John Michael Manlupig,"Payload encryption for private-encrypted broadcast channels, in the format of Pusher clients, for Larasharp."
+2026-12-28T21:23:23.953Z,Larasharp.Tenancy.Cells.Control,0.5.0,John Michael Manlupig,Command line tools that create the cells of a Larasharp deployment and move tenants between them.
+2026-12-28T21:23:24.63Z,Larasharp.Bootstrap,0.5.0,John Michael Manlupig,Web and console hosts for Larasharp applications.
+2026-12-28T21:23:25.41Z,Larasharp.Hashing.Bcrypt,0.5.0,John Michael Manlupig,Bcrypt password hashing driver with PHP-compatible hashes for Larasharp.
+2026-12-28T21:23:26.087Z,Larasharp.Database.Sqlite,0.5.0,John Michael Manlupig,SQLite database driver and migration dialect for Larasharp.
+2026-12-28T21:23:26.76Z,Larasharp.OAuth,0.5.0,John Michael Manlupig,"OAuth 2.1 authorization server, oauth guard, and scope checks for Larasharp."
+2026-12-28T21:23:28.91Z,Larasharp.Hashing.Argon2,0.5.0,John Michael Manlupig,Argon2i and Argon2id password hashing drivers for Larasharp.
+2026-12-28T21:23:29.607Z,Larasharp.Database.Translation,0.5.0,John Michael Manlupig,PostgreSQL SQL migration and query translator for Larasharp.
+2026-12-28T21:23:31.277Z,Larasharp.Tenancy,0.5.0,John Michael Manlupig,"One database per tenant, with isolated requests, jobs, cache, files, and commands for Larasharp."
+2026-12-28T21:23:31.923Z,Larasharp.Tenancy.Cells.Router,0.5.0,John Michael Manlupig,Sends each request of a tenant to the cell that serves it.
+2026-12-28T21:25:32.26Z,MicaPDF.Pdf,2027.1.0,MicaPDF,Engine used by the MicaPDF package to read and edit existing PDF documents. It is a fork of PDFsharp 6.2.4 (MIT). Applications should reference the MicaPDF package instead.
+2026-12-28T21:25:58.687Z,MicaPDF,2027.1.0,MicaPDF,"Generates PDF documents in C#: invoices, statements, reports, and contracts. Provides a fluent API, a layout engine with automatic pagination, PDF/A documents, electronic invoices (Factur-X / ZUGFeRD), and operations on existing files."
+2026-12-28T21:27:15.11Z,BrunoCPF.Waymark,0.1.0,Bruno Fernandes,"A quest, unlock and achievement system. Report what happened in your game, and goals, rewards, unlocked features and UI stay in sync. Plain C# with no dependencies."
+2026-12-28T21:27:15.66Z,BrunoCPF.Waymark.R3,0.1.0,Bruno Fernandes,"R3 streams for Waymark, the quest, unlock and achievement system: observe facts, quests, unlocks and milestones."
+2026-12-28T21:33:37.587Z,Osfx.Agents.Testing,0.8.4-preview,iosama,Test kit for Microsoft Agent Framework agents: a scripted IChatClient and assertions on what a run did.
+2026-12-28T21:33:49.55Z,Osfx.Mcp.Contracts,0.8.4-preview,iosama,Osfx MCP client contracts: take another server's tools without referencing the MCP server implementation.
+2026-12-28T21:50:03.497Z,Hits.Messaging,0.0.17,XQ,进程内强类型消息总线，支持通道隔离、同步与异步订阅、线程调度、最新值回放、请求响应及有界队列。
+2026-12-28T21:50:12.137Z,Medrunner.Api.Sdk,3.0.1,Medrunner.Api.Sdk,Generated HTTP and SignalR clients for the Medrunner API.
+2026-12-28T21:58:11Z,Wolfe.Toolbox.Spectre,0.5.0,Tom Wolfe,"Provides helpers for Spectre.Console: consoles that behave when redirected, and approval prompts."
+2026-12-28T22:06:13.88Z,ScreenOx,0.4.0,Ruchir Chawdhry,"Windows screenshot CLI and MCP server for passive window, desktop, taskbar and UI Automation element capture. Requires .NET 10 Windows Desktop Runtime."
+2026-12-28T22:08:37.32Z,ScoutWall,1.2.1,Blue Shift Technologies Inc.,"Error recording, request auditing, and attacker blocking for .NET applications, old and new: Web Forms, MVC, Web API, ASP.NET Core, and Blazor. Add the package and it works, with no code. Streams to Amazon CloudWatch or Azure Monitor, or writes text files when neither is configured. Tells humans fr…"
