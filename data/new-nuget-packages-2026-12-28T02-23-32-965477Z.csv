@@ -1,0 +1,22 @@
+created_at,package,version,authors,description
+2026-12-28T01:22:15.67Z,supercov,5.3.0,supercorp-ai,"Test coverage, test by test, and mutation testing for xUnit, NUnit and MSTest suites: lines, branches and MC/DC, and which test reached each."
+2026-12-28T01:32:17.043Z,BloodPdf,1.0.0,İlyas Akın,"Pure-Blood, zero-import WebAssembly HTML5/CSS3 Paged Media to PDF 1.7 engine for .NET. Achieves 0.9989 SSIM Chrome 159 visual parity with zero network/FS host imports (SSRF-impossible) and bit-for-bit deterministic output."
+2026-12-28T01:32:19.44Z,BloodKit,1.2.0,İlyas Akın,"Sandboxed virtual Bash interpreter and in-memory VFS written in pure Blood, running over zero-import WebAssembly via Wasmtime."
+2026-12-28T01:32:22.78Z,BloodyWasm,1.0.0,İlyas Akın,"Pure-Blood WebAssembly 1.0 + WASI Preview 1 interpreter with deterministic instruction fuel metering, embedded as a zero-import Wasm-in-Wasm module via Wasmtime."
+2026-12-28T01:42:15.673Z,Obelisk.Plugins.Network,1.0.0,Obelisk.Plugins.Network,Package Description
+2026-12-28T01:42:17.34Z,Obelisk.Plugins.Network.Server,1.0.0,Obelisk.Plugins.Network.Server,Package Description
+2026-12-28T01:42:19.083Z,Obelisk.Plugins.Database,1.0.0,Obelisk.Plugins.Database,Package Description
+2026-12-28T01:42:20.797Z,Obelisk.Plugins.XmlSprites,1.0.0,Obelisk.Plugins.XmlSprites,Package Description
+2026-12-28T01:44:26.747Z,AuthStackId.AuthStack,0.7.0,authstackid,"OAuth integration layer for ASP.NET Core. Pair with @authstackid/authstack-ui to get ready-to-use sign-in components for web apps. Supports GitHub, Google, Microsoft, OIDC providers, SAML 2.0 identity providers, magic links and passkeys."
+2026-12-28T01:47:55.923Z,BloodyWasmOptimizer,1.0.0,İlyas Akın,"Pure-Blood, zero-import WebAssembly binary optimizer for .NET (30.8x faster than Binaryen wasm-opt 134, smaller raw and Brotli-11 output, 100% SHA-256 deterministic parity with Native CLI)."
+2026-12-28T02:11:12.983Z,Vantoris.Office.Core,1.0.3,Vantoris,"核心统一文档模型、工作簿模型、模板引擎与 OLE 复合文档读取。Vantoris.Office core document model, template engine and OLE compound file reader."
+2026-12-28T02:11:16.717Z,Vantoris.Pdf,1.0.3,Vantoris,"自研 PDF 生成、解析、文本表格提取与字体嵌入。Self-contained PDF writer, renderer, font subsetter and text extractor."
+2026-12-28T02:11:20.793Z,Vantoris.Word,1.0.3,Vantoris,"自研 DOCX 读写、流式构建、模板填充、邮件合并、自定义属性、标签纸与信封、旧版 DOC 读取。Self-contained DOCX reader/writer, fluent builder, template engine, mail merge, custom properties, label sheets, envelopes and legacy DOC text reader."
+2026-12-28T02:11:24.42Z,Vantoris.Excel,1.0.3,Vantoris,自研 XLSX 读写与旧版 XLS (BIFF8) 读取。Self-contained XLSX reader/writer and legacy XLS (BIFF8) reader.
+2026-12-28T02:11:27.98Z,Vantoris.Ppt,1.0.3,Vantoris,自研 PPTX 演示文稿读写。Self-contained PPTX presentation reader and writer.
+2026-12-28T02:11:31.183Z,Vantoris.Markdown,1.0.3,Vantoris,自研 Markdown 解析与渲染，接入统一文档模型。Self-contained Markdown parser and renderer bridged into the unified document model.
+2026-12-28T02:11:34.133Z,Vantoris.Office,1.0.3,Vantoris,"Word/Excel/PowerPoint/PDF/Markdown 统一读写与转换门面。Unified facade for reading, writing and converting Word, Excel, PowerPoint, PDF and Markdown files."
+2026-12-28T02:14:48.57Z,VatSysExtensions.Alerts,0.7.1,Eoin Motherway,"Custom alerts for vatSys plugins, shown in the labels and the strips as the alerts of vatSys."
+2026-12-28T02:15:02.06Z,LYSoft.Tools.OpenApi,11.2.2,LYSoft,Package Description
+2026-12-28T02:15:02.87Z,LYSoft.Tools.CPC3,11.2.2,LYSoft,Package Description
+2026-12-28T02:15:03.64Z,LYSoft.Tools,11.2.2,LYSoft,Package Description

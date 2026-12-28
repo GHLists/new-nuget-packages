@@ -12,46 +12,35 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 01:21 UTC
+## Latest list — 2026-12-28 02:23 UTC
 
-New packages created between 2026-12-28 00:21 UTC and 2026-12-28 01:21 UTC.
+New packages created between 2026-12-28 01:21 UTC and 2026-12-28 02:23 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-28T01-21-03-746496Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-28T02-23-32-965477Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-28 00:21:45 | [DamianH.HubSpot.KiotaClient.V3.CMS](https://www.nuget.org/packages/DamianH.HubSpot.KiotaClient.V3.CMS) | 26.1227.1 | Damian Hickey | HubSpot CMS V3 API clients generated with Microsoft Kiota. |
-| 2026-12-28 00:21:46 | [DamianH.HubSpot.KiotaClient.V202609.Account](https://www.nuget.org/packages/DamianH.HubSpot.KiotaClient.V202609.Account) | 26.1227.1 | Damian Hickey | HubSpot Account V202609 API clients generated with Microsoft Kiota. |
-| 2026-12-28 00:21:46 | [DamianH.HubSpot.Simulator.Aspire.Hosting](https://www.nuget.org/packages/DamianH.HubSpot.Simulator.Aspire.Hosting) | 26.1227.1 | Damian Hickey | .NET Aspire hosting integration for the in-memory HubSpot Simulator (container… |
-| 2026-12-28 00:21:47 | [DamianH.HubSpot.KiotaClient.Extensions.DependencyInjection](https://www.nuget.org/packages/DamianH.HubSpot.KiotaClient.Extensions.DependencyInjection) | 26.1227.1 | Damian Hickey | Dependency injection, HttpClientFactory, configuration, and health check extens… |
-| 2026-12-28 00:21:48 | [DamianH.HubSpot.KiotaClient.V3.Files](https://www.nuget.org/packages/DamianH.HubSpot.KiotaClient.V3.Files) | 26.1227.1 | Damian Hickey | HubSpot Files V3 API clients generated with Microsoft Kiota. |
-| 2026-12-28 00:21:49 | [DamianH.HubSpot.KiotaClient.V202603.Marketing](https://www.nuget.org/packages/DamianH.HubSpot.KiotaClient.V202603.Marketing) | 26.1227.1 | Damian Hickey | HubSpot Marketing V202603 API clients generated with Microsoft Kiota. |
-| 2026-12-28 00:21:49 | [DamianH.HubSpot.KiotaClient.V3.Settings](https://www.nuget.org/packages/DamianH.HubSpot.KiotaClient.V3.Settings) | 26.1227.1 | Damian Hickey | HubSpot Settings V3 API clients generated with Microsoft Kiota. |
-| 2026-12-28 00:21:50 | [DamianH.HubSpot.KiotaClient.V3.Marketing](https://www.nuget.org/packages/DamianH.HubSpot.KiotaClient.V3.Marketing) | 26.1227.1 | Damian Hickey | HubSpot Marketing V3 API clients generated with Microsoft Kiota. |
-| 2026-12-28 00:21:51 | [DamianH.HubSpot.KiotaClient.V3.BusinessUnits](https://www.nuget.org/packages/DamianH.HubSpot.KiotaClient.V3.BusinessUnits) | 26.1227.1 | Damian Hickey | HubSpot BusinessUnits V3 API clients generated with Microsoft Kiota. |
-| 2026-12-28 00:21:51 | [DamianH.HubSpot.KiotaClient.V4.CRM](https://www.nuget.org/packages/DamianH.HubSpot.KiotaClient.V4.CRM) | 26.1227.1 | Damian Hickey | HubSpot CRM V4 API clients generated with Microsoft Kiota. |
-| 2026-12-28 00:21:52 | [DamianH.HubSpot.KiotaClient.V202509.CRM](https://www.nuget.org/packages/DamianH.HubSpot.KiotaClient.V202509.CRM) | 26.1227.1 | Damian Hickey | HubSpot CRM V202509 API clients generated with Microsoft Kiota. |
-| 2026-12-28 00:21:53 | [DamianH.HubSpot.KiotaClient.V1.Settings](https://www.nuget.org/packages/DamianH.HubSpot.KiotaClient.V1.Settings) | 26.1227.1 | Damian Hickey | HubSpot Settings V1 API clients generated with Microsoft Kiota. |
-| 2026-12-28 00:21:53 | [DamianH.HubSpot.KiotaClient.V1.Meta](https://www.nuget.org/packages/DamianH.HubSpot.KiotaClient.V1.Meta) | 26.1227.1 | Damian Hickey | HubSpot Meta V1 API clients generated with Microsoft Kiota. |
-| 2026-12-28 00:21:54 | [DamianH.HubSpot.KiotaClient.V202509.Account](https://www.nuget.org/packages/DamianH.HubSpot.KiotaClient.V202509.Account) | 26.1227.1 | Damian Hickey | HubSpot Account V202509 API clients generated with Microsoft Kiota. |
-| 2026-12-28 00:21:55 | [DamianH.HubSpot.KiotaClient.V3.CommunicationPreferences](https://www.nuget.org/packages/DamianH.HubSpot.KiotaClient.V3.CommunicationPreferences) | 26.1227.1 | Damian Hickey | HubSpot CommunicationPreferences V3 API clients generated with Microsoft Kiota. |
-| 2026-12-28 00:21:55 | [DamianH.HubSpot.KiotaClient.V4.CommunicationPreferences](https://www.nuget.org/packages/DamianH.HubSpot.KiotaClient.V4.CommunicationPreferences) | 26.1227.1 | Damian Hickey | HubSpot CommunicationPreferences V4 API clients generated with Microsoft Kiota. |
-| 2026-12-28 00:21:56 | [DamianH.HubSpot.KiotaClient.V202609.CRM](https://www.nuget.org/packages/DamianH.HubSpot.KiotaClient.V202609.CRM) | 26.1227.1 | Damian Hickey | HubSpot CRM V202609 API clients generated with Microsoft Kiota. |
-| 2026-12-28 00:21:57 | [DamianH.HubSpot.KiotaClient.V202603.CRM](https://www.nuget.org/packages/DamianH.HubSpot.KiotaClient.V202603.CRM) | 26.1227.1 | Damian Hickey | HubSpot CRM V202603 API clients generated with Microsoft Kiota. |
-| 2026-12-28 00:21:57 | [DamianH.HubSpot.KiotaClient.V4.Automation](https://www.nuget.org/packages/DamianH.HubSpot.KiotaClient.V4.Automation) | 26.1227.1 | Damian Hickey | HubSpot Automation V4 API clients generated with Microsoft Kiota. |
-| 2026-12-28 00:21:58 | [DamianH.HubSpot.KiotaClient.V3.Account](https://www.nuget.org/packages/DamianH.HubSpot.KiotaClient.V3.Account) | 26.1227.1 | Damian Hickey | HubSpot Account V3 API clients generated with Microsoft Kiota. |
-| 2026-12-28 00:21:59 | [DamianH.HubSpot.KiotaClient.V3.CRM](https://www.nuget.org/packages/DamianH.HubSpot.KiotaClient.V3.CRM) | 26.1227.1 | Damian Hickey | HubSpot CRM V3 API clients generated with Microsoft Kiota. |
-| 2026-12-28 00:21:59 | [DamianH.HubSpot.KiotaClient.V202609.Meta](https://www.nuget.org/packages/DamianH.HubSpot.KiotaClient.V202609.Meta) | 26.1227.1 | Damian Hickey | HubSpot Meta V202609 API clients generated with Microsoft Kiota. |
-| 2026-12-28 00:22:00 | [DamianH.HubSpot.KiotaClient.V3.Webhooks](https://www.nuget.org/packages/DamianH.HubSpot.KiotaClient.V3.Webhooks) | 26.1227.1 | Damian Hickey | HubSpot Webhooks V3 API clients generated with Microsoft Kiota. |
-| 2026-12-28 00:22:01 | [DamianH.HubSpot.KiotaClient.V202609.Scheduler](https://www.nuget.org/packages/DamianH.HubSpot.KiotaClient.V202609.Scheduler) | 26.1227.1 | Damian Hickey | HubSpot Scheduler V202609 API clients generated with Microsoft Kiota. |
-| 2026-12-28 00:22:01 | [DamianH.HubSpot.KiotaClient.V202609.Marketing](https://www.nuget.org/packages/DamianH.HubSpot.KiotaClient.V202609.Marketing) | 26.1227.1 | Damian Hickey | HubSpot Marketing V202609 API clients generated with Microsoft Kiota. |
-| 2026-12-28 00:31:19 | [RocketMonsters.Heimdall.Surveys.Client](https://www.nuget.org/packages/RocketMonsters.Heimdall.Surveys.Client) | 0.1.0 | Rocket Monsters | The .NET client for Heimdall surveys: send a survey to a guest and receive the… |
-| 2026-12-28 00:37:07 | [wormhole-net-cli](https://www.nuget.org/packages/wormhole-net-cli) | 1.0.0 | Kotz | Unofficial CLI tool to share files through wormhole.app, encrypted end to end. |
-| 2026-12-28 00:45:30 | [Zendiator.PubSub](https://www.nuget.org/packages/Zendiator.PubSub) | 2.1.0 | tkym | Typed in-process publish and subscribe for Zendiator. Filter messages, stream u… |
-| 2026-12-28 00:54:20 | [AudioDsp](https://www.nuget.org/packages/AudioDsp) | 0.1.0 | Mike Oliphant | Audio DSP for .NET: pitch shifting, time stretching, resampling, pitch detectio… |
-| 2026-12-28 01:01:00 | [NetDock](https://www.nuget.org/packages/NetDock) | 1.0.0 | NetDock contributors | Runs Docker containers from .NET code and tests: typed options, networks, volum… |
-| 2026-12-28 01:03:18 | [Inertia.Net.Pwa.Redis](https://www.nuget.org/packages/Inertia.Net.Pwa.Redis) | 1.15.4 | Inertia.Net contributors | Shared PWA push and write limits for Inertia.Net using Redis. |
-| 2026-12-28 01:14:03 | [Ephany.Framework.Sdk](https://www.nuget.org/packages/Ephany.Framework.Sdk) | 0.3.0 | Jay Merlan | .NET SDK for interacting with the Ephany Framework |
+| 2026-12-28 01:22:15 | [supercov](https://www.nuget.org/packages/supercov) | 5.3.0 | supercorp-ai | Test coverage, test by test, and mutation testing for xUnit, NUnit and MSTest s… |
+| 2026-12-28 01:32:17 | [BloodPdf](https://www.nuget.org/packages/BloodPdf) | 1.0.0 | İlyas Akın | Pure-Blood, zero-import WebAssembly HTML5/CSS3 Paged Media to PDF 1.7 engine fo… |
+| 2026-12-28 01:32:19 | [BloodKit](https://www.nuget.org/packages/BloodKit) | 1.2.0 | İlyas Akın | Sandboxed virtual Bash interpreter and in-memory VFS written in pure Blood, run… |
+| 2026-12-28 01:32:22 | [BloodyWasm](https://www.nuget.org/packages/BloodyWasm) | 1.0.0 | İlyas Akın | Pure-Blood WebAssembly 1.0 + WASI Preview 1 interpreter with deterministic inst… |
+| 2026-12-28 01:42:15 | [Obelisk.Plugins.Network](https://www.nuget.org/packages/Obelisk.Plugins.Network) | 1.0.0 | Obelisk.Plugins.Network | Package Description |
+| 2026-12-28 01:42:17 | [Obelisk.Plugins.Network.Server](https://www.nuget.org/packages/Obelisk.Plugins.Network.Server) | 1.0.0 | Obelisk.Plugins.Network.Server | Package Description |
+| 2026-12-28 01:42:19 | [Obelisk.Plugins.Database](https://www.nuget.org/packages/Obelisk.Plugins.Database) | 1.0.0 | Obelisk.Plugins.Database | Package Description |
+| 2026-12-28 01:42:20 | [Obelisk.Plugins.XmlSprites](https://www.nuget.org/packages/Obelisk.Plugins.XmlSprites) | 1.0.0 | Obelisk.Plugins.XmlSprites | Package Description |
+| 2026-12-28 01:44:26 | [AuthStackId.AuthStack](https://www.nuget.org/packages/AuthStackId.AuthStack) | 0.7.0 | authstackid | OAuth integration layer for ASP.NET Core. Pair with @authstackid/authstack-ui t… |
+| 2026-12-28 01:47:55 | [BloodyWasmOptimizer](https://www.nuget.org/packages/BloodyWasmOptimizer) | 1.0.0 | İlyas Akın | Pure-Blood, zero-import WebAssembly binary optimizer for .NET (30.8x faster tha… |
+| 2026-12-28 02:11:12 | [Vantoris.Office.Core](https://www.nuget.org/packages/Vantoris.Office.Core) | 1.0.3 | Vantoris | 核心统一文档模型、工作簿模型、模板引擎与 OLE 复合文档读取。Vantoris.Office core document model, template e… |
+| 2026-12-28 02:11:16 | [Vantoris.Pdf](https://www.nuget.org/packages/Vantoris.Pdf) | 1.0.3 | Vantoris | 自研 PDF 生成、解析、文本表格提取与字体嵌入。Self-contained PDF writer, renderer, font subsetter an… |
+| 2026-12-28 02:11:20 | [Vantoris.Word](https://www.nuget.org/packages/Vantoris.Word) | 1.0.3 | Vantoris | 自研 DOCX 读写、流式构建、模板填充、邮件合并、自定义属性、标签纸与信封、旧版 DOC 读取。Self-contained DOCX reader/wri… |
+| 2026-12-28 02:11:24 | [Vantoris.Excel](https://www.nuget.org/packages/Vantoris.Excel) | 1.0.3 | Vantoris | 自研 XLSX 读写与旧版 XLS (BIFF8) 读取。Self-contained XLSX reader/writer and legacy XLS (… |
+| 2026-12-28 02:11:27 | [Vantoris.Ppt](https://www.nuget.org/packages/Vantoris.Ppt) | 1.0.3 | Vantoris | 自研 PPTX 演示文稿读写。Self-contained PPTX presentation reader and writer. |
+| 2026-12-28 02:11:31 | [Vantoris.Markdown](https://www.nuget.org/packages/Vantoris.Markdown) | 1.0.3 | Vantoris | 自研 Markdown 解析与渲染，接入统一文档模型。Self-contained Markdown parser and renderer bridged… |
+| 2026-12-28 02:11:34 | [Vantoris.Office](https://www.nuget.org/packages/Vantoris.Office) | 1.0.3 | Vantoris | Word/Excel/PowerPoint/PDF/Markdown 统一读写与转换门面。Unified facade for reading, writin… |
+| 2026-12-28 02:14:48 | [VatSysExtensions.Alerts](https://www.nuget.org/packages/VatSysExtensions.Alerts) | 0.7.1 | Eoin Motherway | Custom alerts for vatSys plugins, shown in the labels and the strips as the ale… |
+| 2026-12-28 02:15:02 | [LYSoft.Tools.OpenApi](https://www.nuget.org/packages/LYSoft.Tools.OpenApi) | 11.2.2 | LYSoft | Package Description |
+| 2026-12-28 02:15:02 | [LYSoft.Tools.CPC3](https://www.nuget.org/packages/LYSoft.Tools.CPC3) | 11.2.2 | LYSoft | Package Description |
+| 2026-12-28 02:15:03 | [LYSoft.Tools](https://www.nuget.org/packages/LYSoft.Tools) | 11.2.2 | LYSoft | Package Description |
 
 ## Data source
 
