@@ -1,0 +1,33 @@
+created_at,package,version,authors,description
+2026-12-28T00:21:45.457Z,DamianH.HubSpot.KiotaClient.V3.CMS,26.1227.1,Damian Hickey,HubSpot CMS V3 API clients generated with Microsoft Kiota.
+2026-12-28T00:21:46.367Z,DamianH.HubSpot.KiotaClient.V202609.Account,26.1227.1,Damian Hickey,HubSpot Account V202609 API clients generated with Microsoft Kiota.
+2026-12-28T00:21:46.937Z,DamianH.HubSpot.Simulator.Aspire.Hosting,26.1227.1,Damian Hickey,.NET Aspire hosting integration for the in-memory HubSpot Simulator (container and in-process modes)
+2026-12-28T00:21:47.633Z,DamianH.HubSpot.KiotaClient.Extensions.DependencyInjection,26.1227.1,Damian Hickey,"Dependency injection, HttpClientFactory, configuration, and health check extensions for DamianH.HubSpot.KiotaClient"
+2026-12-28T00:21:48.263Z,DamianH.HubSpot.KiotaClient.V3.Files,26.1227.1,Damian Hickey,HubSpot Files V3 API clients generated with Microsoft Kiota.
+2026-12-28T00:21:49.067Z,DamianH.HubSpot.KiotaClient.V202603.Marketing,26.1227.1,Damian Hickey,HubSpot Marketing V202603 API clients generated with Microsoft Kiota.
+2026-12-28T00:21:49.76Z,DamianH.HubSpot.KiotaClient.V3.Settings,26.1227.1,Damian Hickey,HubSpot Settings V3 API clients generated with Microsoft Kiota.
+2026-12-28T00:21:50.477Z,DamianH.HubSpot.KiotaClient.V3.Marketing,26.1227.1,Damian Hickey,HubSpot Marketing V3 API clients generated with Microsoft Kiota.
+2026-12-28T00:21:51.067Z,DamianH.HubSpot.KiotaClient.V3.BusinessUnits,26.1227.1,Damian Hickey,HubSpot BusinessUnits V3 API clients generated with Microsoft Kiota.
+2026-12-28T00:21:51.66Z,DamianH.HubSpot.KiotaClient.V4.CRM,26.1227.1,Damian Hickey,HubSpot CRM V4 API clients generated with Microsoft Kiota.
+2026-12-28T00:21:52.603Z,DamianH.HubSpot.KiotaClient.V202509.CRM,26.1227.1,Damian Hickey,HubSpot CRM V202509 API clients generated with Microsoft Kiota.
+2026-12-28T00:21:53.22Z,DamianH.HubSpot.KiotaClient.V1.Settings,26.1227.1,Damian Hickey,HubSpot Settings V1 API clients generated with Microsoft Kiota.
+2026-12-28T00:21:53.843Z,DamianH.HubSpot.KiotaClient.V1.Meta,26.1227.1,Damian Hickey,HubSpot Meta V1 API clients generated with Microsoft Kiota.
+2026-12-28T00:21:54.453Z,DamianH.HubSpot.KiotaClient.V202509.Account,26.1227.1,Damian Hickey,HubSpot Account V202509 API clients generated with Microsoft Kiota.
+2026-12-28T00:21:55.047Z,DamianH.HubSpot.KiotaClient.V3.CommunicationPreferences,26.1227.1,Damian Hickey,HubSpot CommunicationPreferences V3 API clients generated with Microsoft Kiota.
+2026-12-28T00:21:55.657Z,DamianH.HubSpot.KiotaClient.V4.CommunicationPreferences,26.1227.1,Damian Hickey,HubSpot CommunicationPreferences V4 API clients generated with Microsoft Kiota.
+2026-12-28T00:21:56.363Z,DamianH.HubSpot.KiotaClient.V202609.CRM,26.1227.1,Damian Hickey,HubSpot CRM V202609 API clients generated with Microsoft Kiota.
+2026-12-28T00:21:57.127Z,DamianH.HubSpot.KiotaClient.V202603.CRM,26.1227.1,Damian Hickey,HubSpot CRM V202603 API clients generated with Microsoft Kiota.
+2026-12-28T00:21:57.743Z,DamianH.HubSpot.KiotaClient.V4.Automation,26.1227.1,Damian Hickey,HubSpot Automation V4 API clients generated with Microsoft Kiota.
+2026-12-28T00:21:58.33Z,DamianH.HubSpot.KiotaClient.V3.Account,26.1227.1,Damian Hickey,HubSpot Account V3 API clients generated with Microsoft Kiota.
+2026-12-28T00:21:59.07Z,DamianH.HubSpot.KiotaClient.V3.CRM,26.1227.1,Damian Hickey,HubSpot CRM V3 API clients generated with Microsoft Kiota.
+2026-12-28T00:21:59.703Z,DamianH.HubSpot.KiotaClient.V202609.Meta,26.1227.1,Damian Hickey,HubSpot Meta V202609 API clients generated with Microsoft Kiota.
+2026-12-28T00:22:00.387Z,DamianH.HubSpot.KiotaClient.V3.Webhooks,26.1227.1,Damian Hickey,HubSpot Webhooks V3 API clients generated with Microsoft Kiota.
+2026-12-28T00:22:01.05Z,DamianH.HubSpot.KiotaClient.V202609.Scheduler,26.1227.1,Damian Hickey,HubSpot Scheduler V202609 API clients generated with Microsoft Kiota.
+2026-12-28T00:22:01.713Z,DamianH.HubSpot.KiotaClient.V202609.Marketing,26.1227.1,Damian Hickey,HubSpot Marketing V202609 API clients generated with Microsoft Kiota.
+2026-12-28T00:31:19.297Z,RocketMonsters.Heimdall.Surveys.Client,0.1.0,Rocket Monsters,The .NET client for Heimdall surveys: send a survey to a guest and receive the answers.
+2026-12-28T00:37:07.9Z,wormhole-net-cli,1.0.0,Kotz,"Unofficial CLI tool to share files through wormhole.app, encrypted end to end."
+2026-12-28T00:45:30.617Z,Zendiator.PubSub,2.1.0,tkym,"Typed in-process publish and subscribe for Zendiator. Filter messages, stream updates by key, and bind subscriptions to DI scopes."
+2026-12-28T00:54:20.9Z,AudioDsp,0.1.0,Mike Oliphant,"Audio DSP for .NET: pitch shifting, time stretching, resampling, pitch detection, spectra and envelope following, in native C++ (SSE2, AVX2 or NEON, chosen at run time) behind a C# API that doesn't allocate while processing."
+2026-12-28T01:01:00.457Z,NetDock,1.0.0,NetDock contributors,"Runs Docker containers from .NET code and tests: typed options, networks, volumes, files, logs and readiness checks over the Docker Engine API, and image builds and Compose files with the docker command. The package has no dependencies."
+2026-12-28T01:03:18.963Z,Inertia.Net.Pwa.Redis,1.15.4,Inertia.Net contributors,Shared PWA push and write limits for Inertia.Net using Redis.
+2026-12-28T01:14:03.65Z,Ephany.Framework.Sdk,0.3.0,Jay Merlan,.NET SDK for interacting with the Ephany Framework
