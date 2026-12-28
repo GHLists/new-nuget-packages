@@ -1,0 +1,14 @@
+created_at,package,version,authors,description
+2026-12-28T19:21:18.967Z,logira-sdk-csharp,0.1.0,Logira,Official .NET client library for Logira
+2026-12-28T19:24:30.463Z,Com.Mauimazing.SignInWithGoogle,0.1.0,mauimazing,Sign in with Google for .NET MAUI without Firebase: the Google sign-in sheet on Android through Credential Manager. IGoogleSignIn API with dependency injection support.
+2026-12-28T19:24:52.48Z,Com.Mauimazing.SignInWithApple,0.1.0,mauimazing,"Sign in with Apple for .NET MAUI: the sign-in sheet of the system on iOS and Mac Catalyst through AuthenticationServices, without third-party dependencies. IAppleSignIn API with dependency injection support."
+2026-12-28T19:33:18.153Z,ArchGuard.Net.Cli,1.1.0,PKSoftLibs,"Scan compiled .NET assemblies without writing tests. Detect architecture violations and circular dependencies, then fail CI only on new findings against a committed baseline."
+2026-12-28T19:44:54.663Z,AWSSDK.KiroAdmin,4.1.100,Amazon Web Services,The Amazon Web Services SDK for .NET - Kiro Admin
+2026-12-28T19:53:13.577Z,DoughnutsPublishing.H2DB.Data,2026.12.28.5,S. Doug Hunt,"ADO.NET provider for H2 databases, on top of the pure .NET DoughnutsPublishing.H2DB driver: DbConnection with pooling, DbCommand with named parameters, DbDataReader and DbTransaction. Connects to an H2 server."
+2026-12-28T19:53:15.273Z,DoughnutsPublishing.H2DB.EntityFrameworkCore,2026.12.28.5,S. Doug Hunt,"Entity Framework Core 10 provider for H2 databases: options.UseH2(connectionString). Queries, SaveChanges, ExecuteUpdate and ExecuteDelete, EnsureCreated and GenerateCreateScript. No migrations or scaffolding."
+2026-12-28T19:55:43.423Z,CushtyApps,0.2.1,Kasper Eklander,"Runs a CushtyUI app from a single C# file, on the desktop or in the iOS simulator."
+2026-12-28T19:55:44.68Z,CushtyMaui,0.2.1,Kasper Eklander,"Renders .NET MAUI apps with CushtyUI, on Windows, Linux and macOS."
+2026-12-28T20:07:35.913Z,CushtyMaui.Templates,0.2.1,Kasper Eklander,"dotnet new templates for apps drawn by CushtyUI on the desktop and iOS: a .NET MAUI app, and an app of a single C# file."
+2026-12-28T20:09:37.76Z,Com.Mauimazing.Payments,0.1.0,mauimazing,"Apple Pay and Google Pay for .NET MAUI: the payment sheet of Google Pay on Android and of Apple Pay on iOS, which returns the payment token for your payment processor, and the provider's own pay button as a view. IPaymentSheet API with dependency injection support."
+2026-12-28T20:09:50.827Z,Dashkora.Maps,0.0.5-beta,Dashkora,"Dashkora ready-made maps: world countries, provinces and districts. Bundled in the package; nothing is downloaded at run time."
+2026-12-28T20:10:17.48Z,Dashkora.MySql,0.0.5-beta,Dashkora,"Dashkora MySQL and MariaDB provider: SQL dialect, read-only query executor (MySqlConnector) and schema reader."
