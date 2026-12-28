@@ -1,0 +1,18 @@
+created_at,package,version,authors,description
+2026-12-28T02:26:45.973Z,Agni.Postgres,2.0.0,Agni contributors,PostgreSQL connections for Agni.
+2026-12-28T02:26:46.403Z,Agni.Sql,2.0.0,Agni contributors,Shared database types and command runtime for Agni.
+2026-12-28T02:26:46.887Z,Agni.SqlServer,2.0.0,Agni contributors,SQL Server connections for Agni.
+2026-12-28T02:26:47.347Z,Agni.Sqlite,2.0.0,Agni contributors,SQLite connections for Agni.
+2026-12-28T02:26:48.683Z,Agni.Redis,2.0.0,Agni contributors,Short-lived values in Redis for Agni.
+2026-12-28T02:44:01.817Z,CodeBrix.GraphicsCore.Android.ApacheLicenseForever,1.0.362.162,Jeremy Ellis,"The Android platform package of CodeBrix.GraphicsCore: runs CodeBrix.GraphicsCore on Android 13 and later (ARM64 and x64), with SkiaSharp for 2D drawing and vector animation, HarfBuzzSharp for text shaping and CodeBrix.WebGpu for WebGPU. Add it to an application that runs on Android."
+2026-12-28T02:54:00.79Z,OpenSafeAgentProtocol.Sdk,1.3.0,Open Safe Agent Protocol Maintainers,Zero-dependency .NET SDK for the Open Safe Agent Protocol (OSAP).
+2026-12-28T02:57:30.273Z,TinComply,0.1.0,TIN Comply,"Official .NET client for the TIN Comply API: IRS TIN matching, EIN lookup, sanctions screening, address validation and more."
+2026-12-28T03:04:12.57Z,Hmz.Core.Payments,0.1.0,Hmz,"Provider-neutral stateless payment gateway and Vietnamese e-invoice primitives for Hmz .NET 10 backends: string-keyed checkout and e-invoice ports, pure-C# QR PNG rendering (zero SkiaSharp), hardened EMVCo VietQR builder, fail-closed HMAC payment link signing, gateway health caching with contributo…"
+2026-12-28T03:04:15.583Z,Hmz.Core.Payments.SePay,0.1.0,Hmz,"Stateless SePay payment gateway, bank transfer webhook and IPN authenticator, VietQR/checkout signer, and SePay e-Invoice REST v1 adapter for Hmz.Core.Payments."
+2026-12-28T03:04:17.57Z,Hmz.Core.Payments.PayOS,0.1.0,Hmz,"Stateless PayOS v2 payment gateway adapter, canonical sorted-key HMAC-SHA256 request signer and webhook verifier, and error classification adapter for Hmz.Core.Payments."
+2026-12-28T03:04:20.363Z,Hmz.Core.Payments.ViettelEInvoice,0.1.0,Hmz,"Stateless Viettel S-Invoice v2 electronic invoice adapter with single-flight JWT/cookie token refresh, password-fingerprinted caching, configurable UUIDv5 transaction keys, and error classification for Hmz.Core.Payments."
+2026-12-28T03:04:22.513Z,Hmz.Core.Payments.Testing,0.1.0,Hmz,"Deterministic, resettable test doubles, DI replacement helpers, and standalone SePay/PayOS webhook HMAC test signers for Hmz.Core.Payments (zero sibling adapter dependencies)."
+2026-12-28T03:06:14.21Z,ZenValidation.Zendiator.PubSub,0.2.0,tkym,"Validate messages once before publishing to Zendiator.PubSub topics. Supports keyed topics, sync and async publishers, and Native AOT."
+2026-12-28T03:09:06.367Z,Identixia.FaceSdk,2.0.1,Identixia,"Identixia FaceSDK for .NET MAUI: on-device face recognition, face detection, and liveness detection."
+2026-12-28T03:09:08.83Z,Identixia.FaceSDK.Native,2.0.1,Identixia,Identixia FaceSDK native server and desktop binding.
+2026-12-28T03:16:02.183Z,BrasilInterface,1.0.0,Pietro Bondioli,"Brazilian documents, municipalities, holidays, amounts in words, Pix codes and boletos, from one cited spec. Test data only for generate()."

@@ -12,35 +12,31 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 02:23 UTC
+## Latest list — 2026-12-28 03:21 UTC
 
-New packages created between 2026-12-28 01:21 UTC and 2026-12-28 02:23 UTC.
+New packages created between 2026-12-28 02:23 UTC and 2026-12-28 03:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-28T02-23-32-965477Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-28T03-21-11-206645Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-28 01:22:15 | [supercov](https://www.nuget.org/packages/supercov) | 5.3.0 | supercorp-ai | Test coverage, test by test, and mutation testing for xUnit, NUnit and MSTest s… |
-| 2026-12-28 01:32:17 | [BloodPdf](https://www.nuget.org/packages/BloodPdf) | 1.0.0 | İlyas Akın | Pure-Blood, zero-import WebAssembly HTML5/CSS3 Paged Media to PDF 1.7 engine fo… |
-| 2026-12-28 01:32:19 | [BloodKit](https://www.nuget.org/packages/BloodKit) | 1.2.0 | İlyas Akın | Sandboxed virtual Bash interpreter and in-memory VFS written in pure Blood, run… |
-| 2026-12-28 01:32:22 | [BloodyWasm](https://www.nuget.org/packages/BloodyWasm) | 1.0.0 | İlyas Akın | Pure-Blood WebAssembly 1.0 + WASI Preview 1 interpreter with deterministic inst… |
-| 2026-12-28 01:42:15 | [Obelisk.Plugins.Network](https://www.nuget.org/packages/Obelisk.Plugins.Network) | 1.0.0 | Obelisk.Plugins.Network | Package Description |
-| 2026-12-28 01:42:17 | [Obelisk.Plugins.Network.Server](https://www.nuget.org/packages/Obelisk.Plugins.Network.Server) | 1.0.0 | Obelisk.Plugins.Network.Server | Package Description |
-| 2026-12-28 01:42:19 | [Obelisk.Plugins.Database](https://www.nuget.org/packages/Obelisk.Plugins.Database) | 1.0.0 | Obelisk.Plugins.Database | Package Description |
-| 2026-12-28 01:42:20 | [Obelisk.Plugins.XmlSprites](https://www.nuget.org/packages/Obelisk.Plugins.XmlSprites) | 1.0.0 | Obelisk.Plugins.XmlSprites | Package Description |
-| 2026-12-28 01:44:26 | [AuthStackId.AuthStack](https://www.nuget.org/packages/AuthStackId.AuthStack) | 0.7.0 | authstackid | OAuth integration layer for ASP.NET Core. Pair with @authstackid/authstack-ui t… |
-| 2026-12-28 01:47:55 | [BloodyWasmOptimizer](https://www.nuget.org/packages/BloodyWasmOptimizer) | 1.0.0 | İlyas Akın | Pure-Blood, zero-import WebAssembly binary optimizer for .NET (30.8x faster tha… |
-| 2026-12-28 02:11:12 | [Vantoris.Office.Core](https://www.nuget.org/packages/Vantoris.Office.Core) | 1.0.3 | Vantoris | 核心统一文档模型、工作簿模型、模板引擎与 OLE 复合文档读取。Vantoris.Office core document model, template e… |
-| 2026-12-28 02:11:16 | [Vantoris.Pdf](https://www.nuget.org/packages/Vantoris.Pdf) | 1.0.3 | Vantoris | 自研 PDF 生成、解析、文本表格提取与字体嵌入。Self-contained PDF writer, renderer, font subsetter an… |
-| 2026-12-28 02:11:20 | [Vantoris.Word](https://www.nuget.org/packages/Vantoris.Word) | 1.0.3 | Vantoris | 自研 DOCX 读写、流式构建、模板填充、邮件合并、自定义属性、标签纸与信封、旧版 DOC 读取。Self-contained DOCX reader/wri… |
-| 2026-12-28 02:11:24 | [Vantoris.Excel](https://www.nuget.org/packages/Vantoris.Excel) | 1.0.3 | Vantoris | 自研 XLSX 读写与旧版 XLS (BIFF8) 读取。Self-contained XLSX reader/writer and legacy XLS (… |
-| 2026-12-28 02:11:27 | [Vantoris.Ppt](https://www.nuget.org/packages/Vantoris.Ppt) | 1.0.3 | Vantoris | 自研 PPTX 演示文稿读写。Self-contained PPTX presentation reader and writer. |
-| 2026-12-28 02:11:31 | [Vantoris.Markdown](https://www.nuget.org/packages/Vantoris.Markdown) | 1.0.3 | Vantoris | 自研 Markdown 解析与渲染，接入统一文档模型。Self-contained Markdown parser and renderer bridged… |
-| 2026-12-28 02:11:34 | [Vantoris.Office](https://www.nuget.org/packages/Vantoris.Office) | 1.0.3 | Vantoris | Word/Excel/PowerPoint/PDF/Markdown 统一读写与转换门面。Unified facade for reading, writin… |
-| 2026-12-28 02:14:48 | [VatSysExtensions.Alerts](https://www.nuget.org/packages/VatSysExtensions.Alerts) | 0.7.1 | Eoin Motherway | Custom alerts for vatSys plugins, shown in the labels and the strips as the ale… |
-| 2026-12-28 02:15:02 | [LYSoft.Tools.OpenApi](https://www.nuget.org/packages/LYSoft.Tools.OpenApi) | 11.2.2 | LYSoft | Package Description |
-| 2026-12-28 02:15:02 | [LYSoft.Tools.CPC3](https://www.nuget.org/packages/LYSoft.Tools.CPC3) | 11.2.2 | LYSoft | Package Description |
-| 2026-12-28 02:15:03 | [LYSoft.Tools](https://www.nuget.org/packages/LYSoft.Tools) | 11.2.2 | LYSoft | Package Description |
+| 2026-12-28 02:26:45 | [Agni.Postgres](https://www.nuget.org/packages/Agni.Postgres) | 2.0.0 | Agni contributors | PostgreSQL connections for Agni. |
+| 2026-12-28 02:26:46 | [Agni.Sql](https://www.nuget.org/packages/Agni.Sql) | 2.0.0 | Agni contributors | Shared database types and command runtime for Agni. |
+| 2026-12-28 02:26:46 | [Agni.SqlServer](https://www.nuget.org/packages/Agni.SqlServer) | 2.0.0 | Agni contributors | SQL Server connections for Agni. |
+| 2026-12-28 02:26:47 | [Agni.Sqlite](https://www.nuget.org/packages/Agni.Sqlite) | 2.0.0 | Agni contributors | SQLite connections for Agni. |
+| 2026-12-28 02:26:48 | [Agni.Redis](https://www.nuget.org/packages/Agni.Redis) | 2.0.0 | Agni contributors | Short-lived values in Redis for Agni. |
+| 2026-12-28 02:44:01 | [CodeBrix.GraphicsCore.Android.ApacheLicenseForever](https://www.nuget.org/packages/CodeBrix.GraphicsCore.Android.ApacheLicenseForever) | 1.0.362.162 | Jeremy Ellis | The Android platform package of CodeBrix.GraphicsCore: runs CodeBrix.GraphicsCo… |
+| 2026-12-28 02:54:00 | [OpenSafeAgentProtocol.Sdk](https://www.nuget.org/packages/OpenSafeAgentProtocol.Sdk) | 1.3.0 | Open Safe Agent Protocol Main… | Zero-dependency .NET SDK for the Open Safe Agent Protocol (OSAP). |
+| 2026-12-28 02:57:30 | [TinComply](https://www.nuget.org/packages/TinComply) | 0.1.0 | TIN Comply | Official .NET client for the TIN Comply API: IRS TIN matching, EIN lookup, sanc… |
+| 2026-12-28 03:04:12 | [Hmz.Core.Payments](https://www.nuget.org/packages/Hmz.Core.Payments) | 0.1.0 | Hmz | Provider-neutral stateless payment gateway and Vietnamese e-invoice primitives… |
+| 2026-12-28 03:04:15 | [Hmz.Core.Payments.SePay](https://www.nuget.org/packages/Hmz.Core.Payments.SePay) | 0.1.0 | Hmz | Stateless SePay payment gateway, bank transfer webhook and IPN authenticator, V… |
+| 2026-12-28 03:04:17 | [Hmz.Core.Payments.PayOS](https://www.nuget.org/packages/Hmz.Core.Payments.PayOS) | 0.1.0 | Hmz | Stateless PayOS v2 payment gateway adapter, canonical sorted-key HMAC-SHA256 re… |
+| 2026-12-28 03:04:20 | [Hmz.Core.Payments.ViettelEInvoice](https://www.nuget.org/packages/Hmz.Core.Payments.ViettelEInvoice) | 0.1.0 | Hmz | Stateless Viettel S-Invoice v2 electronic invoice adapter with single-flight JW… |
+| 2026-12-28 03:04:22 | [Hmz.Core.Payments.Testing](https://www.nuget.org/packages/Hmz.Core.Payments.Testing) | 0.1.0 | Hmz | Deterministic, resettable test doubles, DI replacement helpers, and standalone… |
+| 2026-12-28 03:06:14 | [ZenValidation.Zendiator.PubSub](https://www.nuget.org/packages/ZenValidation.Zendiator.PubSub) | 0.2.0 | tkym | Validate messages once before publishing to Zendiator.PubSub topics. Supports k… |
+| 2026-12-28 03:09:06 | [Identixia.FaceSdk](https://www.nuget.org/packages/Identixia.FaceSdk) | 2.0.1 | Identixia | Identixia FaceSDK for .NET MAUI: on-device face recognition, face detection, an… |
+| 2026-12-28 03:09:08 | [Identixia.FaceSDK.Native](https://www.nuget.org/packages/Identixia.FaceSDK.Native) | 2.0.1 | Identixia | Identixia FaceSDK native server and desktop binding. |
+| 2026-12-28 03:16:02 | [BrasilInterface](https://www.nuget.org/packages/BrasilInterface) | 1.0.0 | Pietro Bondioli | Brazilian documents, municipalities, holidays, amounts in words, Pix codes and… |
 
 ## Data source
 
