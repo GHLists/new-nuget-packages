@@ -1,0 +1,7 @@
+created_at,package,version,authors,description
+2026-12-27T23:20:22.277Z,BFC.WebSerial,0.1.0,Bruno F. Cruz,Serial port access for Blazor WebAssembly apps through the browser Web Serial API.
+2026-12-27T23:20:22.83Z,BFC.WebUsb,0.1.0,Bruno F. Cruz,USB device access for Blazor WebAssembly apps through the browser WebUSB API.
+2026-12-27T23:32:07.95Z,PowerTraces.Database,4.6.0,PowerTraces contributors,"Traces an app's database calls with their parameters: AddPowerTraces().AddDatabaseTracing() records every command (direct, Dapper or EF Core) sent to Oracle, SQL Server, PostgreSQL, MySQL or SQLite, with its SQL and parameters, without changing the code that runs them."
+2026-12-27T23:41:17.49Z,DotNetCloud.Modules.Sdk,0.8.8,DotNetCloud Contributors,"The whole DotNetCloud module contract in one package: manifest v2 model and loader, capability tiers, credential-authenticated core API clients (gRPC and REST), module host lifecycle base, EF Core base context, .dncpkg packaging, the browser-side SDK and the shared Blazor components."
+2026-12-27T23:48:05.56Z,rapidapi_TextTranslation,1.0.0,Jonathan Mousley,Shared utilities for .NET applications.
+2026-12-28T00:12:30.753Z,BlazorQueries,1.0.0,Boakade,"Typed queries, shared caching and mutations for Blazor WebAssembly and Interactive Server."
