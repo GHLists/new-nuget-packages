@@ -12,27 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 20:19 UTC
+## Latest list — 2026-12-28 21:19 UTC
 
-New packages created between 2026-12-28 19:20 UTC and 2026-12-28 20:19 UTC.
+New packages created between 2026-12-28 20:19 UTC and 2026-12-28 21:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-28T20-19-23-487211Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-28T21-19-05-567732Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-28 19:21:18 | [logira-sdk-csharp](https://www.nuget.org/packages/logira-sdk-csharp) | 0.1.0 | Logira | Official .NET client library for Logira |
-| 2026-12-28 19:24:30 | [Com.Mauimazing.SignInWithGoogle](https://www.nuget.org/packages/Com.Mauimazing.SignInWithGoogle) | 0.1.0 | mauimazing | Sign in with Google for .NET MAUI without Firebase: the Google sign-in sheet on… |
-| 2026-12-28 19:24:52 | [Com.Mauimazing.SignInWithApple](https://www.nuget.org/packages/Com.Mauimazing.SignInWithApple) | 0.1.0 | mauimazing | Sign in with Apple for .NET MAUI: the sign-in sheet of the system on iOS and Ma… |
-| 2026-12-28 19:33:18 | [ArchGuard.Net.Cli](https://www.nuget.org/packages/ArchGuard.Net.Cli) | 1.1.0 | PKSoftLibs | Scan compiled .NET assemblies without writing tests. Detect architecture violat… |
-| 2026-12-28 19:44:54 | [AWSSDK.KiroAdmin](https://www.nuget.org/packages/AWSSDK.KiroAdmin) | 4.1.100 | Amazon Web Services | The Amazon Web Services SDK for .NET - Kiro Admin |
-| 2026-12-28 19:53:13 | [DoughnutsPublishing.H2DB.Data](https://www.nuget.org/packages/DoughnutsPublishing.H2DB.Data) | 2026.12.28.5 | S. Doug Hunt | ADO.NET provider for H2 databases, on top of the pure .NET DoughnutsPublishing.… |
-| 2026-12-28 19:53:15 | [DoughnutsPublishing.H2DB.EntityFrameworkCore](https://www.nuget.org/packages/DoughnutsPublishing.H2DB.EntityFrameworkCore) | 2026.12.28.5 | S. Doug Hunt | Entity Framework Core 10 provider for H2 databases: options.UseH2(connectionStr… |
-| 2026-12-28 19:55:43 | [CushtyApps](https://www.nuget.org/packages/CushtyApps) | 0.2.1 | Kasper Eklander | Runs a CushtyUI app from a single C# file, on the desktop or in the iOS simulat… |
-| 2026-12-28 19:55:44 | [CushtyMaui](https://www.nuget.org/packages/CushtyMaui) | 0.2.1 | Kasper Eklander | Renders .NET MAUI apps with CushtyUI, on Windows, Linux and macOS. |
-| 2026-12-28 20:07:35 | [CushtyMaui.Templates](https://www.nuget.org/packages/CushtyMaui.Templates) | 0.2.1 | Kasper Eklander | dotnet new templates for apps drawn by CushtyUI on the desktop and iOS: a .NET… |
-| 2026-12-28 20:09:37 | [Com.Mauimazing.Payments](https://www.nuget.org/packages/Com.Mauimazing.Payments) | 0.1.0 | mauimazing | Apple Pay and Google Pay for .NET MAUI: the payment sheet of Google Pay on Andr… |
-| 2026-12-28 20:09:50 | [Dashkora.Maps](https://www.nuget.org/packages/Dashkora.Maps) | 0.0.5-beta | Dashkora | Dashkora ready-made maps: world countries, provinces and districts. Bundled in… |
-| 2026-12-28 20:10:17 | [Dashkora.MySql](https://www.nuget.org/packages/Dashkora.MySql) | 0.0.5-beta | Dashkora | Dashkora MySQL and MariaDB provider: SQL dialect, read-only query executor (MyS… |
+| 2026-12-28 20:26:58 | [MicroXml](https://www.nuget.org/packages/MicroXml) | 1.0.1 | Michael Ganss | A minimal XML library for .NET optimized for Native AOT and small binary size. |
+| 2026-12-28 20:27:13 | [MasonLab.Lookups.EntityFrameworkCore](https://www.nuget.org/packages/MasonLab.Lookups.EntityFrameworkCore) | 0.2.0 | MasonLab | Lookup sets read from Entity Framework Core tables for MasonLab.Lookups: regist… |
+| 2026-12-28 20:39:03 | [EasyReasy.Plugins](https://www.nuget.org/packages/EasyReasy.Plugins) | 1.0.0 | Adam Tovatt | Loads plugins into an ASP.NET Core server from folders at startup: services, co… |
+| 2026-12-28 20:39:31 | [Shmuelie.Dsc.Tools.Store](https://www.nuget.org/packages/Shmuelie.Dsc.Tools.Store) | 1.4.0 | Shmueli Englard | Windows DSC v3 CLI and JSON-RPC 2.0 resource tool hosting Shmuelie.Dsc.Store re… |
+| 2026-12-28 20:39:39 | [Shmuelie.Dsc.Resources.Shmuelie.Store](https://www.nuget.org/packages/Shmuelie.Dsc.Resources.Shmuelie.Store) | 1.4.0 | Shmueli Englard | Strongly-typed, NativeAOT-compatible .NET 10 & .NET 11 DSC v3 resource models a… |
+| 2026-12-28 20:51:56 | [MeshTopologyToolkit.TreeGen](https://www.nuget.org/packages/MeshTopologyToolkit.TreeGen) | 0.0.108 | MeshTopologyToolkit contribut… | Reader of TreeGen Studio engine files (.treegen: procedural trees with levels o… |
+| 2026-12-28 21:12:50 | [Std.LibSodium.NativeAssets.Linux](https://www.nuget.org/packages/Std.LibSodium.NativeAssets.Linux) | 1.0.23 | Jake Helfert | The native libsodium library for Linux (glibc), x64 and arm64. |
 
 ## Data source
 
