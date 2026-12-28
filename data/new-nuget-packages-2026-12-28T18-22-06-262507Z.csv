@@ -1,0 +1,10 @@
+created_at,package,version,authors,description
+2026-12-28T17:37:35.507Z,Crumpled.VerifyOwnership.Dns.Abstractions,1.0.0,Crumpled Dog,The interface a DNS provider implements to work with Crumpled.VerifyOwnership.
+2026-12-28T17:42:32.49Z,Crumpled.VerifyOwnership.Dns.Cloudflare,1.0.0,Crumpled Dog,Cloudflare DNS provider for Crumpled.VerifyOwnership: add and remove Google and Bing DNS verification records from the Umbraco backoffice.
+2026-12-28T17:47:51.493Z,EventStoreCore.Sqlite,1.1.0,Edvard Jinder,SQLite EF Core persistence configuration for EventStoreCore.
+2026-12-28T17:47:52.663Z,EventStoreCore.TickerQ,1.1.0,Edvard Jinder,TickerQ-backed durable scheduler integration for EventStoreCore subscriptions.
+2026-12-28T17:47:53.68Z,EventStoreCore.Quartz,1.1.0,Edvard Jinder,Quartz-backed durable scheduler integration for EventStoreCore subscriptions.
+2026-12-28T17:47:53.883Z,EventStoreCore.Scheduling,1.1.0,Edvard Jinder,Shared scheduling abstractions for EventStoreCore scheduler integrations.
+2026-12-28T17:47:54.103Z,EventStoreCore.Hangfire,1.1.0,Edvard Jinder,Hangfire-backed durable scheduler integration for EventStoreCore subscriptions.
+2026-12-28T17:49:28.327Z,Basix.Numerics,0.2.0-beta,kkatou7209,Package Description
+2026-12-28T17:52:15.127Z,Conseal,0.11.1,consealdev,"Encrypted sync backend for ASP.NET Core: the sync and circle routes of the Conseal Sync contract, over storage that only ever holds ciphertext. Pair with @consealdev/conseal/sync on the client."

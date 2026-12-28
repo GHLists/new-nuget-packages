@@ -12,29 +12,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 17:22 UTC
+## Latest list — 2026-12-28 18:22 UTC
 
-New packages created between 2026-12-28 16:21 UTC and 2026-12-28 17:22 UTC.
+New packages created between 2026-12-28 17:22 UTC and 2026-12-28 18:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-28T17-22-08-428547Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-28T18-22-06-262507Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-28 16:27:13 | [SafeWebCore.RequestBlocking.Redis](https://www.nuget.org/packages/SafeWebCore.RequestBlocking.Redis) | 1.0.0 | MPCoreDeveloper | Redis IIpBanStore for SafeWebCore.RequestBlocking. Shares bans and auto-ban cou… |
-| 2026-12-28 16:27:28 | [CDS.ScriptChat.Avalonia](https://www.nuget.org/packages/CDS.ScriptChat.Avalonia) | 2.0.0 | Jon Shadforth | Avalonia script+chat panel for the CDS.ScriptChat library. Host-agnostic: the s… |
-| 2026-12-28 16:29:06 | [Wivaryn.Tools.AppImage.linux-x64](https://www.nuget.org/packages/Wivaryn.Tools.AppImage.linux-x64) | 1.9.1 | Wivaryn | AppImage packaging tools for Wivaryn CLI on linux-x64. |
-| 2026-12-28 16:29:34 | [Wivaryn.Tools.AppImage.linux-arm64](https://www.nuget.org/packages/Wivaryn.Tools.AppImage.linux-arm64) | 1.9.1 | Wivaryn | AppImage packaging tools for Wivaryn CLI on linux-arm64. |
-| 2026-12-28 16:33:00 | [DoughnutsPublishing.H2DB](https://www.nuget.org/packages/DoughnutsPublishing.H2DB) | 2026.12.28.2 | S. Doug Hunt | Pure .NET client for H2 databases (2.0.202 and later). Speaks H2's own TCP prot… |
-| 2026-12-28 16:33:03 | [DoughnutsPublishing.H2DB.Server.Runtime.win-x64](https://www.nuget.org/packages/DoughnutsPublishing.H2DB.Server.Runtime.win-x64) | 2026.12.28.2 | S. Doug Hunt | Trimmed Java 21 runtime (win-x64) for DoughnutsPublishing.H2DB.Server, so appli… |
-| 2026-12-28 16:33:06 | [DoughnutsPublishing.H2DB.Server.Runtime.linux-x64](https://www.nuget.org/packages/DoughnutsPublishing.H2DB.Server.Runtime.linux-x64) | 2026.12.28.2 | S. Doug Hunt | Trimmed Java 21 runtime (linux-x64) for DoughnutsPublishing.H2DB.Server, so app… |
-| 2026-12-28 16:33:07 | [DoughnutsPublishing.H2DB.Server](https://www.nuget.org/packages/DoughnutsPublishing.H2DB.Server) | 2026.12.28.2 | S. Doug Hunt | Opens local H2 database files from .NET by running the official H2 engine in a… |
-| 2026-12-28 16:34:09 | [JaEntityName](https://www.nuget.org/packages/JaEntityName) | 0.7.0 | k14a | 日本の企業名・法人名を照合や名寄せのための比較用キーに正規化するライブラリ |
-| 2026-12-28 16:34:10 | [JaEntityName.DictionaryTool](https://www.nuget.org/packages/JaEntityName.DictionaryTool) | 0.7.0 | k14a | JaEntityName のユーザー辞書と別名辞書（JSON）を CSV/TSV から作るコマンド |
-| 2026-12-28 16:36:24 | [StarBridger.Contracts](https://www.nuget.org/packages/StarBridger.Contracts) | 1.0.0 | PANIGE,StarBridger contributo… | Shared versioned telemetry models and IPC contracts for StarBridger and its .NE… |
-| 2026-12-28 16:36:25 | [StarBridger.SDK](https://www.nuget.org/packages/StarBridger.SDK) | 1.0.0 | PANIGE,StarBridger contributo… | A typed .NET SDK for accessing Star Citizen telemetry through the StarBridger H… |
-| 2026-12-28 16:39:14 | [LexiSharp.StaticEmbeddings](https://www.nuget.org/packages/LexiSharp.StaticEmbeddings) | 1.7.0 | manu | Model2Vec static embeddings for LexiSharp in pure managed code: BCL tokenizers… |
-| 2026-12-28 16:39:14 | [LexiSharp.VectorData](https://www.nuget.org/packages/LexiSharp.VectorData) | 1.7.0 | manu | Microsoft.Extensions.VectorData adapter for LexiSharp: VectorStore and VectorSt… |
-| 2026-12-28 16:47:08 | [Pxoqxo.ConsolePlus](https://www.nuget.org/packages/Pxoqxo.ConsolePlus) | 1.0.0 | pxoqxo | Package Description |
+| 2026-12-28 17:37:35 | [Crumpled.VerifyOwnership.Dns.Abstractions](https://www.nuget.org/packages/Crumpled.VerifyOwnership.Dns.Abstractions) | 1.0.0 | Crumpled Dog | The interface a DNS provider implements to work with Crumpled.VerifyOwnership. |
+| 2026-12-28 17:42:32 | [Crumpled.VerifyOwnership.Dns.Cloudflare](https://www.nuget.org/packages/Crumpled.VerifyOwnership.Dns.Cloudflare) | 1.0.0 | Crumpled Dog | Cloudflare DNS provider for Crumpled.VerifyOwnership: add and remove Google and… |
+| 2026-12-28 17:47:51 | [EventStoreCore.Sqlite](https://www.nuget.org/packages/EventStoreCore.Sqlite) | 1.1.0 | Edvard Jinder | SQLite EF Core persistence configuration for EventStoreCore. |
+| 2026-12-28 17:47:52 | [EventStoreCore.TickerQ](https://www.nuget.org/packages/EventStoreCore.TickerQ) | 1.1.0 | Edvard Jinder | TickerQ-backed durable scheduler integration for EventStoreCore subscriptions. |
+| 2026-12-28 17:47:53 | [EventStoreCore.Quartz](https://www.nuget.org/packages/EventStoreCore.Quartz) | 1.1.0 | Edvard Jinder | Quartz-backed durable scheduler integration for EventStoreCore subscriptions. |
+| 2026-12-28 17:47:53 | [EventStoreCore.Scheduling](https://www.nuget.org/packages/EventStoreCore.Scheduling) | 1.1.0 | Edvard Jinder | Shared scheduling abstractions for EventStoreCore scheduler integrations. |
+| 2026-12-28 17:47:54 | [EventStoreCore.Hangfire](https://www.nuget.org/packages/EventStoreCore.Hangfire) | 1.1.0 | Edvard Jinder | Hangfire-backed durable scheduler integration for EventStoreCore subscriptions. |
+| 2026-12-28 17:49:28 | [Basix.Numerics](https://www.nuget.org/packages/Basix.Numerics) | 0.2.0-beta | kkatou7209 | Package Description |
+| 2026-12-28 17:52:15 | [Conseal](https://www.nuget.org/packages/Conseal) | 0.11.1 | consealdev | Encrypted sync backend for ASP.NET Core: the sync and circle routes of the Cons… |
 
 ## Data source
 
