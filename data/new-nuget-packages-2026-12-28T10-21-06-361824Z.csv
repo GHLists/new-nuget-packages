@@ -1,0 +1,18 @@
+created_at,package,version,authors,description
+2026-12-28T09:19:45.65Z,Chd.Mediator.Roslyn,10.0.1,Mehmet Yoldaş,"Chd (Cleverly Handle Difficulty) packages are easy to use. Mediator for commands, queries and notifications. Handlers and pipeline behaviors are found at compile time by a source generator, without reflection or assembly scanning."
+2026-12-28T09:27:20.33Z,Fuaran.Verify,0.1.0,Andrew J. Willshire,"Read-only cold DSSE v1 and in-toto Statement v1 Evidence Pack verifier library, manifest wire schema, and domain predicate URI registry."
+2026-12-28T09:27:21.56Z,Fuaran.Verify.Cli,0.1.0,Andrew J. Willshire,Standalone cold DSSE v1 and in-toto Statement v1 Evidence Pack verifier CLI.
+2026-12-28T09:33:44.747Z,Vizerunok.linux-x64,0.3.0,ManagedCode,"Draw Ukrainian folk patterns and badges from names, with a story for every SVG."
+2026-12-28T09:33:46.473Z,Vizerunok.linux-arm64,0.3.0,ManagedCode,"Draw Ukrainian folk patterns and badges from names, with a story for every SVG."
+2026-12-28T09:33:48.183Z,Vizerunok.osx-arm64,0.3.0,ManagedCode,"Draw Ukrainian folk patterns and badges from names, with a story for every SVG."
+2026-12-28T09:33:49.88Z,Vizerunok.osx-x64,0.3.0,ManagedCode,"Draw Ukrainian folk patterns and badges from names, with a story for every SVG."
+2026-12-28T09:33:51.547Z,Vizerunok.win-x64,0.3.0,ManagedCode,"Draw Ukrainian folk patterns and badges from names, with a story for every SVG."
+2026-12-28T09:33:53.24Z,Vizerunok.win-arm64,0.3.0,ManagedCode,"Draw Ukrainian folk patterns and badges from names, with a story for every SVG."
+2026-12-28T09:33:54.66Z,Vizerunok.any,0.3.0,ManagedCode,"Draw Ukrainian folk patterns and badges from names, with a story for every SVG."
+2026-12-28T09:35:07.973Z,Irihi.Iconica.Lucide,1.0.0,"IRIHI Technology Co., Ltd. 上海铱泓科技服务有限公司",Package Description
+2026-12-28T09:36:26.52Z,ZL.Push.Core,3.3.3,UseThink,通用 PLC 值变化/快照推送核心库：按 XML 或程序化设备配置启动 ZL.IotEngine 采集，输出 UTF-8 JSON 变化帧与定时设备快照帧；不含 Web 服务、页面与具体分发实现，可嵌入任意 .NET 宿主。
+2026-12-28T09:36:37.567Z,ZL.Push.Server,3.3.3,UseThink,ZL.Push 独立服务端：加载 XML 设备/点表，经 ZL.Push.Core 采集并推送 UTF-8 JSON 变化帧/设备快照帧到本地 WebSocket 与极简页面，可选通过 ZL.DataDistribution 1.1.1 分发到外部 Sink。
+2026-12-28T09:55:24.813Z,my-data-tui,0.3.0,Roger Weiss,"Fast multi-dialect SQL TUI (PostgreSQL & SQLite) with lock-free FK-aware JOIN autocompletion, JSONB inspector, EXPLAIN visualizer, and streaming CSV/Excel export. Supports Apple silicon macOS, Linux x64, and Windows x64."
+2026-12-28T09:55:26.18Z,my-data-cli,0.3.0,Roger Weiss,"Headless multi-dialect SQL CLI (PostgreSQL & SQLite) with FK-aware JOIN completion, EXPLAIN, streaming CSV/Excel export, and shared profiles with mydb TUI. Supports Apple silicon macOS, Linux x64, and Windows x64."
+2026-12-28T10:04:48.293Z,EricksonLopez.Mediator.Caching,3.0.0,Erickson Lopez,Query caching and cache invalidation pipeline behaviors for EricksonLopez.Mediator. Supports multi-tenant and multi-company isolated query caching and 100% Native AOT compatibility.
+2026-12-28T10:05:58.673Z,Flare.Components.Canvas,0.75.0,FrigaT,"Flare canvas data grid for the Flare Blazor component library: a virtualized flat table drawn on a single canvas for very large data sets, styled by the active theme's tokens."

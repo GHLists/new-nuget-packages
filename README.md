@@ -12,31 +12,31 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 09:19 UTC
+## Latest list — 2026-12-28 10:21 UTC
 
-New packages created between 2026-12-28 08:20 UTC and 2026-12-28 09:19 UTC.
+New packages created between 2026-12-28 09:19 UTC and 2026-12-28 10:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-28T09-19-38-394374Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-28T10-21-06-361824Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-28 08:23:23 | [Video2Gif](https://www.nuget.org/packages/Video2Gif) | 1.0.0 | Video2Gif contributors | A small .NET wrapper around FFmpeg for converting video files to optimized anim… |
-| 2026-12-28 08:25:22 | [Umbraco.Community.DocumentHub](https://www.nuget.org/packages/Umbraco.Community.DocumentHub) | 17.0.0-beta1 | Erik-Jan Westendorp | An extensible, read-only document hub for the Umbraco backoffice: release notes… |
-| 2026-12-28 08:25:22 | [Umbraco.Community.DocumentHub.Assets](https://www.nuget.org/packages/Umbraco.Community.DocumentHub.Assets) | 17.0.0-beta1 | Erik-Jan Westendorp | Static backoffice assets for Umbraco.Community.DocumentHub. Install Umbraco.Com… |
-| 2026-12-28 08:33:21 | [DotNetDocs.Tests.Shared](https://www.nuget.org/packages/DotNetDocs.Tests.Shared) | 2.0.2 | CloudNimble | Package Description |
-| 2026-12-28 08:42:38 | [VeloxDev.Core.WebAssembly](https://www.nuget.org/packages/VeloxDev.Core.WebAssembly) | 17.0.0 | Axvser | VeloxDev.Core browser and WebAssembly substrate: TypeScript object model, compo… |
-| 2026-12-28 08:47:18 | [Santosh.App.Core](https://www.nuget.org/packages/Santosh.App.Core) | 1.0.0 | Santosh Kumar | A core library for .NET applications |
-| 2026-12-28 08:50:08 | [sealforge](https://www.nuget.org/packages/sealforge) | 1.1.0 | SealForge contributors | SealForge command line signing client. |
-| 2026-12-28 08:52:57 | [ManagedCode.Vizerunok](https://www.nuget.org/packages/ManagedCode.Vizerunok) | 0.2.0 | ManagedCode | Give any name its own Ukrainian folk pattern. The same name always gets the sam… |
-| 2026-12-28 08:52:58 | [Vizerunok](https://www.nuget.org/packages/Vizerunok) | 0.1.0 | ManagedCode | Draw Ukrainian folk patterns and badges from names, with a story for every SVG. |
-| 2026-12-28 08:55:06 | [Apache.Luovell.Word](https://www.nuget.org/packages/Apache.Luovell.Word) | 0.1.2-incubating | The Apache Software Foundation | Apache Luovell (incubating) Word module: fills docx templates without COM or in… |
-| 2026-12-28 09:00:46 | [Hsic.Configuration.Decryption](https://www.nuget.org/packages/Hsic.Configuration.Decryption) | 1.0.0 | 周景盛 | 在 .NET 配置体系中自动识别并解密以密文形式存储的配置值，支持 **SM4-CBC** 与 **SM4-GCM**，兼容 Nacos 等远程配置源的热更新。 |
-| 2026-12-28 09:07:20 | [DotKtX.Compose.UI.Annotations](https://www.nuget.org/packages/DotKtX.Compose.UI.Annotations) | 0.4.6 | yutaka | Annotations that Compose UI backends on DotKt put on their API to declare requi… |
-| 2026-12-28 09:07:22 | [DotKtX.Compose.UI.WinUI](https://www.nuget.org/packages/DotKtX.Compose.UI.WinUI) | 0.4.6 | yutaka | WinUI 3 for the Compose runtime on DotKt: application and windows, controls, la… |
-| 2026-12-28 09:07:23 | [DotKtX.Compose.UI.AppKit](https://www.nuget.org/packages/DotKtX.Compose.UI.AppKit) | 0.4.6 | yutaka | AppKit (macOS) for the Compose runtime on DotKt: application and windows, contr… |
-| 2026-12-28 09:09:53 | [ExpressiveParser.Generators](https://www.nuget.org/packages/ExpressiveParser.Generators) | 4.0.0-preview1 | Shaun Lawrence | Optional compile-time model binding for ExpressiveParser. |
-| 2026-12-28 09:09:55 | [ExpressiveParser.DependencyInjection](https://www.nuget.org/packages/ExpressiveParser.DependencyInjection) | 4.0.0-preview1 | Shaun Lawrence | Optional scoped registration of Expressive contexts, typed functions and operat… |
-| 2026-12-28 09:12:25 | [Paper.RevitDocs.Mcp](https://www.nuget.org/packages/Paper.RevitDocs.Mcp) | 1.0.1 | Cazorlas | Local, read-only STDIO MCP server for versioned Revit API documentation, review… |
+| 2026-12-28 09:19:45 | [Chd.Mediator.Roslyn](https://www.nuget.org/packages/Chd.Mediator.Roslyn) | 10.0.1 | Mehmet Yoldaş | Chd (Cleverly Handle Difficulty) packages are easy to use. Mediator for command… |
+| 2026-12-28 09:27:20 | [Fuaran.Verify](https://www.nuget.org/packages/Fuaran.Verify) | 0.1.0 | Andrew J. Willshire | Read-only cold DSSE v1 and in-toto Statement v1 Evidence Pack verifier library,… |
+| 2026-12-28 09:27:21 | [Fuaran.Verify.Cli](https://www.nuget.org/packages/Fuaran.Verify.Cli) | 0.1.0 | Andrew J. Willshire | Standalone cold DSSE v1 and in-toto Statement v1 Evidence Pack verifier CLI. |
+| 2026-12-28 09:33:44 | [Vizerunok.linux-x64](https://www.nuget.org/packages/Vizerunok.linux-x64) | 0.3.0 | ManagedCode | Draw Ukrainian folk patterns and badges from names, with a story for every SVG. |
+| 2026-12-28 09:33:46 | [Vizerunok.linux-arm64](https://www.nuget.org/packages/Vizerunok.linux-arm64) | 0.3.0 | ManagedCode | Draw Ukrainian folk patterns and badges from names, with a story for every SVG. |
+| 2026-12-28 09:33:48 | [Vizerunok.osx-arm64](https://www.nuget.org/packages/Vizerunok.osx-arm64) | 0.3.0 | ManagedCode | Draw Ukrainian folk patterns and badges from names, with a story for every SVG. |
+| 2026-12-28 09:33:49 | [Vizerunok.osx-x64](https://www.nuget.org/packages/Vizerunok.osx-x64) | 0.3.0 | ManagedCode | Draw Ukrainian folk patterns and badges from names, with a story for every SVG. |
+| 2026-12-28 09:33:51 | [Vizerunok.win-x64](https://www.nuget.org/packages/Vizerunok.win-x64) | 0.3.0 | ManagedCode | Draw Ukrainian folk patterns and badges from names, with a story for every SVG. |
+| 2026-12-28 09:33:53 | [Vizerunok.win-arm64](https://www.nuget.org/packages/Vizerunok.win-arm64) | 0.3.0 | ManagedCode | Draw Ukrainian folk patterns and badges from names, with a story for every SVG. |
+| 2026-12-28 09:33:54 | [Vizerunok.any](https://www.nuget.org/packages/Vizerunok.any) | 0.3.0 | ManagedCode | Draw Ukrainian folk patterns and badges from names, with a story for every SVG. |
+| 2026-12-28 09:35:07 | [Irihi.Iconica.Lucide](https://www.nuget.org/packages/Irihi.Iconica.Lucide) | 1.0.0 | IRIHI Technology Co., Ltd. 上海… | Package Description |
+| 2026-12-28 09:36:26 | [ZL.Push.Core](https://www.nuget.org/packages/ZL.Push.Core) | 3.3.3 | UseThink | 通用 PLC 值变化/快照推送核心库：按 XML 或程序化设备配置启动 ZL.IotEngine 采集，输出 UTF-8 JSON 变化帧与定时设备快照帧；不… |
+| 2026-12-28 09:36:37 | [ZL.Push.Server](https://www.nuget.org/packages/ZL.Push.Server) | 3.3.3 | UseThink | ZL.Push 独立服务端：加载 XML 设备/点表，经 ZL.Push.Core 采集并推送 UTF-8 JSON 变化帧/设备快照帧到本地 WebSock… |
+| 2026-12-28 09:55:24 | [my-data-tui](https://www.nuget.org/packages/my-data-tui) | 0.3.0 | Roger Weiss | Fast multi-dialect SQL TUI (PostgreSQL & SQLite) with lock-free FK-aware JOIN a… |
+| 2026-12-28 09:55:26 | [my-data-cli](https://www.nuget.org/packages/my-data-cli) | 0.3.0 | Roger Weiss | Headless multi-dialect SQL CLI (PostgreSQL & SQLite) with FK-aware JOIN complet… |
+| 2026-12-28 10:04:48 | [EricksonLopez.Mediator.Caching](https://www.nuget.org/packages/EricksonLopez.Mediator.Caching) | 3.0.0 | Erickson Lopez | Query caching and cache invalidation pipeline behaviors for EricksonLopez.Media… |
+| 2026-12-28 10:05:58 | [Flare.Components.Canvas](https://www.nuget.org/packages/Flare.Components.Canvas) | 0.75.0 | FrigaT | Flare canvas data grid for the Flare Blazor component library: a virtualized fl… |
 
 ## Data source
 
