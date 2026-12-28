@@ -1,0 +1,13 @@
+created_at,package,version,authors,description
+2026-12-28T03:22:25.873Z,Kimlik.Licensing,0.10.0,TradeWize,"Licenses for .NET apps that customers install: activates a Kimlik license key on a device, checks it, and goes on offline with the last signed answer."
+2026-12-28T03:25:13.743Z,Sidub.Platform.Credentials,2.8.2,Sidub Inc.,"The credentials the platform presents to the services it calls, and the credential service that applies them to a client."
+2026-12-28T03:25:15.227Z,Sidub.Platform.Credentials.Azure,2.8.2,Sidub Inc.,"Microsoft Entra credentials for service, user and web tokens, and the one token credential a process shares."
+2026-12-28T03:25:27.63Z,Sidub.Platform.Messaging.SignalR.IsolatedFunction,2.8.2,Sidub Inc.,"Serverless SignalR hub for Azure Functions, with negotiate, claim-scoped groups and server-side publish."
+2026-12-28T03:25:30.777Z,Sidub.Platform.Messaging.StorageQueue.IsolatedFunction,2.8.2,Sidub Inc.,"Drains storage queue channels from Azure Functions queue triggers, so a host scaled to zero wakes per message."
+2026-12-28T03:26:02.96Z,NucleusDB.Data,0.1.0,Dávid Sárosi,"The ADO.NET driver for nucleus, the database: its own protocol, async throughout, no dependencies."
+2026-12-28T03:58:26.89Z,NekoLib.Http.AspNetCore,3.1.0,Rafael Sakamoto,Host typed HTTP routes and server-sent events with ASP.NET Core.
+2026-12-28T03:58:28.46Z,NekoLib.Http.Contracts,3.1.0,Rafael Sakamoto,Share explicit HTTP routes and typed request bindings between clients and servers.
+2026-12-28T03:58:34.32Z,NekoLib.Mcp.AspNetCore,3.1.0,Rafael Sakamoto,Host NekoLib tools over Streamable HTTP with request authentication and per-tool authorization.
+2026-12-28T03:58:35.977Z,NekoLib.Mcp.Generators,3.1.0,Rafael Sakamoto,Opt-in C# catalog of marked MCP tool methods in the compiling assembly.
+2026-12-28T03:58:39.76Z,Armada.Core,2.0.0,jchristn,"Core models, database, and services for Armada multi-agent orchestration"
+2026-12-28T03:58:41.63Z,Armada.Client,2.0.0,jchristn,"Typed .NET client for the Armada REST API and WebSocket, mirroring the web dashboard's API surface"

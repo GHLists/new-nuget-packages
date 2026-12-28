@@ -12,31 +12,26 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 03:21 UTC
+## Latest list — 2026-12-28 04:19 UTC
 
-New packages created between 2026-12-28 02:23 UTC and 2026-12-28 03:21 UTC.
+New packages created between 2026-12-28 03:21 UTC and 2026-12-28 04:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-28T03-21-11-206645Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-28T04-19-37-35443Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-28 02:26:45 | [Agni.Postgres](https://www.nuget.org/packages/Agni.Postgres) | 2.0.0 | Agni contributors | PostgreSQL connections for Agni. |
-| 2026-12-28 02:26:46 | [Agni.Sql](https://www.nuget.org/packages/Agni.Sql) | 2.0.0 | Agni contributors | Shared database types and command runtime for Agni. |
-| 2026-12-28 02:26:46 | [Agni.SqlServer](https://www.nuget.org/packages/Agni.SqlServer) | 2.0.0 | Agni contributors | SQL Server connections for Agni. |
-| 2026-12-28 02:26:47 | [Agni.Sqlite](https://www.nuget.org/packages/Agni.Sqlite) | 2.0.0 | Agni contributors | SQLite connections for Agni. |
-| 2026-12-28 02:26:48 | [Agni.Redis](https://www.nuget.org/packages/Agni.Redis) | 2.0.0 | Agni contributors | Short-lived values in Redis for Agni. |
-| 2026-12-28 02:44:01 | [CodeBrix.GraphicsCore.Android.ApacheLicenseForever](https://www.nuget.org/packages/CodeBrix.GraphicsCore.Android.ApacheLicenseForever) | 1.0.362.162 | Jeremy Ellis | The Android platform package of CodeBrix.GraphicsCore: runs CodeBrix.GraphicsCo… |
-| 2026-12-28 02:54:00 | [OpenSafeAgentProtocol.Sdk](https://www.nuget.org/packages/OpenSafeAgentProtocol.Sdk) | 1.3.0 | Open Safe Agent Protocol Main… | Zero-dependency .NET SDK for the Open Safe Agent Protocol (OSAP). |
-| 2026-12-28 02:57:30 | [TinComply](https://www.nuget.org/packages/TinComply) | 0.1.0 | TIN Comply | Official .NET client for the TIN Comply API: IRS TIN matching, EIN lookup, sanc… |
-| 2026-12-28 03:04:12 | [Hmz.Core.Payments](https://www.nuget.org/packages/Hmz.Core.Payments) | 0.1.0 | Hmz | Provider-neutral stateless payment gateway and Vietnamese e-invoice primitives… |
-| 2026-12-28 03:04:15 | [Hmz.Core.Payments.SePay](https://www.nuget.org/packages/Hmz.Core.Payments.SePay) | 0.1.0 | Hmz | Stateless SePay payment gateway, bank transfer webhook and IPN authenticator, V… |
-| 2026-12-28 03:04:17 | [Hmz.Core.Payments.PayOS](https://www.nuget.org/packages/Hmz.Core.Payments.PayOS) | 0.1.0 | Hmz | Stateless PayOS v2 payment gateway adapter, canonical sorted-key HMAC-SHA256 re… |
-| 2026-12-28 03:04:20 | [Hmz.Core.Payments.ViettelEInvoice](https://www.nuget.org/packages/Hmz.Core.Payments.ViettelEInvoice) | 0.1.0 | Hmz | Stateless Viettel S-Invoice v2 electronic invoice adapter with single-flight JW… |
-| 2026-12-28 03:04:22 | [Hmz.Core.Payments.Testing](https://www.nuget.org/packages/Hmz.Core.Payments.Testing) | 0.1.0 | Hmz | Deterministic, resettable test doubles, DI replacement helpers, and standalone… |
-| 2026-12-28 03:06:14 | [ZenValidation.Zendiator.PubSub](https://www.nuget.org/packages/ZenValidation.Zendiator.PubSub) | 0.2.0 | tkym | Validate messages once before publishing to Zendiator.PubSub topics. Supports k… |
-| 2026-12-28 03:09:06 | [Identixia.FaceSdk](https://www.nuget.org/packages/Identixia.FaceSdk) | 2.0.1 | Identixia | Identixia FaceSDK for .NET MAUI: on-device face recognition, face detection, an… |
-| 2026-12-28 03:09:08 | [Identixia.FaceSDK.Native](https://www.nuget.org/packages/Identixia.FaceSDK.Native) | 2.0.1 | Identixia | Identixia FaceSDK native server and desktop binding. |
-| 2026-12-28 03:16:02 | [BrasilInterface](https://www.nuget.org/packages/BrasilInterface) | 1.0.0 | Pietro Bondioli | Brazilian documents, municipalities, holidays, amounts in words, Pix codes and… |
+| 2026-12-28 03:22:25 | [Kimlik.Licensing](https://www.nuget.org/packages/Kimlik.Licensing) | 0.10.0 | TradeWize | Licenses for .NET apps that customers install: activates a Kimlik license key o… |
+| 2026-12-28 03:25:13 | [Sidub.Platform.Credentials](https://www.nuget.org/packages/Sidub.Platform.Credentials) | 2.8.2 | Sidub Inc. | The credentials the platform presents to the services it calls, and the credent… |
+| 2026-12-28 03:25:15 | [Sidub.Platform.Credentials.Azure](https://www.nuget.org/packages/Sidub.Platform.Credentials.Azure) | 2.8.2 | Sidub Inc. | Microsoft Entra credentials for service, user and web tokens, and the one token… |
+| 2026-12-28 03:25:27 | [Sidub.Platform.Messaging.SignalR.IsolatedFunction](https://www.nuget.org/packages/Sidub.Platform.Messaging.SignalR.IsolatedFunction) | 2.8.2 | Sidub Inc. | Serverless SignalR hub for Azure Functions, with negotiate, claim-scoped groups… |
+| 2026-12-28 03:25:30 | [Sidub.Platform.Messaging.StorageQueue.IsolatedFunction](https://www.nuget.org/packages/Sidub.Platform.Messaging.StorageQueue.IsolatedFunction) | 2.8.2 | Sidub Inc. | Drains storage queue channels from Azure Functions queue triggers, so a host sc… |
+| 2026-12-28 03:26:02 | [NucleusDB.Data](https://www.nuget.org/packages/NucleusDB.Data) | 0.1.0 | Dávid Sárosi | The ADO.NET driver for nucleus, the database: its own protocol, async throughou… |
+| 2026-12-28 03:58:26 | [NekoLib.Http.AspNetCore](https://www.nuget.org/packages/NekoLib.Http.AspNetCore) | 3.1.0 | Rafael Sakamoto | Host typed HTTP routes and server-sent events with ASP.NET Core. |
+| 2026-12-28 03:58:28 | [NekoLib.Http.Contracts](https://www.nuget.org/packages/NekoLib.Http.Contracts) | 3.1.0 | Rafael Sakamoto | Share explicit HTTP routes and typed request bindings between clients and serve… |
+| 2026-12-28 03:58:34 | [NekoLib.Mcp.AspNetCore](https://www.nuget.org/packages/NekoLib.Mcp.AspNetCore) | 3.1.0 | Rafael Sakamoto | Host NekoLib tools over Streamable HTTP with request authentication and per-too… |
+| 2026-12-28 03:58:35 | [NekoLib.Mcp.Generators](https://www.nuget.org/packages/NekoLib.Mcp.Generators) | 3.1.0 | Rafael Sakamoto | Opt-in C# catalog of marked MCP tool methods in the compiling assembly. |
+| 2026-12-28 03:58:39 | [Armada.Core](https://www.nuget.org/packages/Armada.Core) | 2.0.0 | jchristn | Core models, database, and services for Armada multi-agent orchestration |
+| 2026-12-28 03:58:41 | [Armada.Client](https://www.nuget.org/packages/Armada.Client) | 2.0.0 | jchristn | Typed .NET client for the Armada REST API and WebSocket, mirroring the web dash… |
 
 ## Data source
 
