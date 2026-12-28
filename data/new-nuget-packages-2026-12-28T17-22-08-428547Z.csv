@@ -1,0 +1,16 @@
+created_at,package,version,authors,description
+2026-12-28T16:27:13.14Z,SafeWebCore.RequestBlocking.Redis,1.0.0,MPCoreDeveloper,"Redis IIpBanStore for SafeWebCore.RequestBlocking. Shares bans and auto-ban counters across every instance and every site in a cluster: when site A blocks (or auto-bans) an address, site B sees the same key and rejects the next request. A short local cache keeps the hot path off Redis."
+2026-12-28T16:27:28.77Z,CDS.ScriptChat.Avalonia,2.0.0,Jon Shadforth,"Avalonia script+chat panel for the CDS.ScriptChat library. Host-agnostic: the script buffer is reached through caller-supplied delegates, with no dependency on any specific editor control."
+2026-12-28T16:29:06.153Z,Wivaryn.Tools.AppImage.linux-x64,1.9.1,Wivaryn,AppImage packaging tools for Wivaryn CLI on linux-x64.
+2026-12-28T16:29:34.643Z,Wivaryn.Tools.AppImage.linux-arm64,1.9.1,Wivaryn,AppImage packaging tools for Wivaryn CLI on linux-arm64.
+2026-12-28T16:33:00.64Z,DoughnutsPublishing.H2DB,2026.12.28.2,S. Doug Hunt,"Pure .NET client for H2 databases (2.0.202 and later). Speaks H2's own TCP protocol: no ADO.NET, no IKVM, no Java in your process, no dependencies."
+2026-12-28T16:33:03.953Z,DoughnutsPublishing.H2DB.Server.Runtime.win-x64,2026.12.28.2,S. Doug Hunt,"Trimmed Java 21 runtime (win-x64) for DoughnutsPublishing.H2DB.Server, so applications can open H2 database files on machines without Java."
+2026-12-28T16:33:06.827Z,DoughnutsPublishing.H2DB.Server.Runtime.linux-x64,2026.12.28.2,S. Doug Hunt,"Trimmed Java 21 runtime (linux-x64) for DoughnutsPublishing.H2DB.Server, so applications can open H2 database files on machines without Java."
+2026-12-28T16:33:07.92Z,DoughnutsPublishing.H2DB.Server,2026.12.28.2,S. Doug Hunt,"Opens local H2 database files from .NET by running the official H2 engine in a hidden, automatically managed process. Includes the H2 engine; add a DoughnutsPublishing.H2DB.Server.Runtime package to ship Java as well."
+2026-12-28T16:34:09.803Z,JaEntityName,0.7.0,k14a,日本の企業名・法人名を照合や名寄せのための比較用キーに正規化するライブラリ
+2026-12-28T16:34:10.683Z,JaEntityName.DictionaryTool,0.7.0,k14a,JaEntityName のユーザー辞書と別名辞書（JSON）を CSV/TSV から作るコマンド
+2026-12-28T16:36:24.553Z,StarBridger.Contracts,1.0.0,"PANIGE,StarBridger contributors",Shared versioned telemetry models and IPC contracts for StarBridger and its .NET SDK.
+2026-12-28T16:36:25.697Z,StarBridger.SDK,1.0.0,"PANIGE,StarBridger contributors",A typed .NET SDK for accessing Star Citizen telemetry through the StarBridger Host.
+2026-12-28T16:39:14.313Z,LexiSharp.StaticEmbeddings,1.7.0,manu,"Model2Vec static embeddings for LexiSharp in pure managed code: BCL tokenizers (WordPiece, WordLevel and Unigram pipelines including multilingual normalizers), a safetensors reader (float32, float16 and int8 embeddings, optional float weights and mappings), mean pooling, and the core IEmbeddingProv…"
+2026-12-28T16:39:14.92Z,LexiSharp.VectorData,1.7.0,manu,"Microsoft.Extensions.VectorData adapter for LexiSharp: VectorStore and VectorStoreCollection over LexiSharpIndex, with dense cosine search, BM25 lexical search, RRF hybrid search, metadata filters and in-process storage."
+2026-12-28T16:47:08.983Z,Pxoqxo.ConsolePlus,1.0.0,pxoqxo,Package Description
