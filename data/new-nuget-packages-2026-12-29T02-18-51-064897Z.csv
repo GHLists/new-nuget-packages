@@ -1,0 +1,9 @@
+created_at,package,version,authors,description
+2026-12-29T01:24:48.573Z,cffrm.net.Extras.RestClient,2.1.0,frm.Extras.RestClient,2.1.0 重构移植 restApiClient.ext 至 cffrm.net.Extras.RestClient：对齐 net8.0/net9.0/net10.0 与 Furion.Pure 4.9.7.35，清理冗余依赖，移除 JNPF 依赖并适配 AdminResult、X-Trace-Id 链路追踪、异步 Nacos/网关寻址、安全 SecretToken 解密与统一扫描注册扩展。 1.2.0.0 注意：Furion.Pure升级到4.9.7.35，不再支持net8一下版本； 1.1.2.0 furion升级版本到4.9.5.26 1.1.1.2 包引用升级 1.1.1 维护更新，…
+2026-12-29T01:26:44.59Z,OmniBuf.Unity.SourceGenerator,0.1.0,OmniBuf Contributors,"Roslyn incremental source generator for OmniBuf Unity [OmniBufMessage] partial structs, classes, and records (zero runtime reflection, IL2CPP/AOT-safe)."
+2026-12-29T01:26:45.237Z,OmniBuf.Unity.Core,0.1.0,OmniBuf Contributors,"Zero-dependency, IL2CPP and AOT-safe OmniBuf binary serialization runtime for Unity (.NET Standard 2.1 and .NET 8)."
+2026-12-29T01:38:37.81Z,Postgres.Tools.Net,1.0.0-beta02,Jeremy Morren,"Backup and restore PostgreSQL databases: runs pg_dump and pg_restore of the right version, and restores psql scripts with Npgsql"
+2026-12-29T01:41:52.49Z,ShirabeNetwork.Kanade,0.4.0-beta,ShirabeNetwork,A kanade client inside of your program. Experimental.
+2026-12-29T01:43:55.73Z,Pipewright,0.1.0-alpha,Pipewright contributors,"Free and open source mediator for .NET: requests, notifications, streams and pipeline behaviors."
+2026-12-29T02:12:06.387Z,Lpdf,0.41.0,lpdf.io,"Lpdf C# SDK: render PDF documents from XML or from code. With data binding, PDF/A, PDF/UA, PDF/X and Factur-X / ZUGFeRD."
+2026-12-29T02:12:59.173Z,EricksonLopez.Messaging.Idempotency,3.0.0,Erickson Lopez,Distributed idempotency and deduplication bridge for EricksonLopez.Messaging ecosystem integrating EricksonLopez.Idempotency.Abstractions.
