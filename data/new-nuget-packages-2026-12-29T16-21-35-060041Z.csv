@@ -1,0 +1,40 @@
+created_at,package,version,authors,description
+2026-12-29T15:23:42.85Z,vgeri108.MinesweeperCore,1.0.2,vgeri108,"A reusable core library for Minesweeper games, originally created for MinesweeperReborn."
+2026-12-29T15:28:11.17Z,Soenneker.SamGov.OpenApiClientUtil,11.0.1,Jake Soenneker,A thread-safe utility for obtaining SamGov's OpenApiClient singleton.
+2026-12-29T15:29:55.64Z,Phexon.NoiseLibrary,1.0.0,NoiseLibrary,Contains different types of noise map algorithms
+2026-12-29T15:30:29.54Z,Petrominds.VfmMind,0.1.0,Petrominds.VfmMind,Package Description
+2026-12-29T15:33:06.323Z,TesseractOCR.Handwriting.Latin,1.0.0,Kees van Spelde,Latin-script handwriting recognition and hOCR integration for TesseractOCR using PaddleOCR PP-OCRv5 ONNX models.
+2026-12-29T15:34:08.187Z,Soenneker.InteractiveBrokers.OpenApiClient,11.0.1,Jake Soenneker,A generated OpenAPI client for InteractiveBrokers.
+2026-12-29T15:36:20.72Z,TYoshimura.MultiPrecision.Regression,1.0.0,T.Yoshimura,"Least-squares regression with multiprecision floating-point arithmetic, including multiple linear, polynomial, and rational regression."
+2026-12-29T15:37:06.753Z,Zafiro.RetroDebug,0.1.1,SuperJMN,"Scriptable Game Boy, NES, Master System, Game Gear and Mega Drive debugger."
+2026-12-29T15:37:54.71Z,StrataDb.Aspire,0.3.0,Brad Westness,.NET Aspire client integration for StrataDB: registers StrataClient in DI from Aspire connection strings with built-in health checks and keyed service support.
+2026-12-29T15:37:55.36Z,StrataDb.Aspire.Hosting,0.3.0,Brad Westness,".NET Aspire AppHost integration for running the lightweight in-memory StrataDB emulator container with HTTP/Connect, gRPC, Web Inspector, and /readyz health checks."
+2026-12-29T15:38:47.197Z,DoughnutsPublishing.DnPDB,2026.12.29.5,S. Doug Hunt,"Small, fast, embedded ISO SQL database for local development and tests, entirely in .NET. In memory, with optional file storage. Includes the ADO.NET provider."
+2026-12-29T15:38:48.947Z,DoughnutsPublishing.DnPDB.EntityFrameworkCore,2026.12.29.5,S. Doug Hunt,"Entity Framework Core 10 provider for DnPDB, an embedded ISO SQL database in pure .NET: options.UseDnPDB(connectionString). Queries, SaveChanges, ExecuteUpdate and ExecuteDelete, EnsureCreated and migrations."
+2026-12-29T15:38:50.793Z,DoughnutsPublishing.DnPDB.Server,2026.12.29.5,S. Doug Hunt,"Server for DnPDB, an embedded ISO SQL database in pure .NET, as the command dnpdb. Lets several processes share databases in memory or in files."
+2026-12-29T15:39:26.773Z,ZenPredicator.Abstractions,0.1.0,Htkym,"Share Optional<T>, ISpecification<T>, typed fields, immutable filter snapshots and mapping attributes between .NET projects without database dependencies."
+2026-12-29T15:39:28.34Z,ZenPredicator,0.1.0,Htkym,"Build immutable C# predicates with Filter.For<T>(), ScopedFilter<T> and LINQ expression trees. Includes a source generator for typed fields and Roslyn diagnostics. Add the SQL, Dapper or EF Core integration as needed."
+2026-12-29T15:39:29.917Z,ZenPredicator.Sql,0.1.0,Htkym,"Generate parameterized SQL WHERE clauses and SELECT queries for ADO.NET. Supports reusable command parameters, paging and generated queries for SQL Server, PostgreSQL, SQLite, MySQL, MariaDB and Oracle."
+2026-12-29T15:39:31.48Z,ZenPredicator.Dapper,0.1.0,Htkym,Use ZenPredicator filters and generated queries with Dapper. Bind SQL parameters through SqlMapper.IDynamicParameters or reuse ADO.NET commands with Prepare and Bind.
+2026-12-29T15:39:33.127Z,ZenPredicator.EntityFrameworkCore,0.1.0,Htkym,"Apply shared predicates, projections and keyset pagination to IQueryable with EF Core 10 or 11. Reuse relational column names and value converters when generating SQL for Dapper or ADO.NET."
+2026-12-29T15:39:34.74Z,ZenPredicator.CodeFixes,0.1.0,Htkym,"Roslyn code fixes for ZenPredicator diagnostics ZPRD0005, ZPRD0010 and ZPRD0012. Make AND/OR grouping explicit, switch to generated fields or extract a compiled predicate in C# editors."
+2026-12-29T15:40:16.767Z,Soenneker.FederalRegister.OpenApiClientUtil,11.0.1,Jake Soenneker,A thread-safe utility for obtaining FederalRegister's OpenApiClient singleton.
+2026-12-29T15:41:39.923Z,Soenneker.GovInfo.OpenApiClientUtil,11.0.1,Jake Soenneker,A thread-safe utility for obtaining GovInfo's OpenApiClient singleton.
+2026-12-29T15:45:44.97Z,CodeKnowledgeGraph.Tool,0.1.2,mt3sliv,Local C# code and knowledge graph CLI with an OpenCode MCP server.
+2026-12-29T15:46:57.897Z,CrabCommander.FFmpeg.Native.linux-arm64,9.0.3,Will Thomas; FFmpeg; VideoLAN (dav1d); Mark Adler (zlib),"Auditable, decoder-only LGPL-2.1-or-later FFmpeg 9.0.3 native shared libraries (avutil-61, avcodec-63, avformat-63, swresample-7, swscale-10) with statically linked dav1d 1.6.0 and zlib 1.4 for linux-arm64. Pure data-only package with zero MSBuild targets and zero managed assemblies."
+2026-12-29T15:47:00.35Z,CrabCommander.FFmpeg.Native.linux-x64,9.0.3,Will Thomas; FFmpeg; VideoLAN (dav1d); Mark Adler (zlib),"Auditable, decoder-only LGPL-2.1-or-later FFmpeg 9.0.3 native shared libraries (avutil-61, avcodec-63, avformat-63, swresample-7, swscale-10) with statically linked dav1d 1.6.0 and zlib 1.4 for linux-x64. Pure data-only package with zero MSBuild targets and zero managed assemblies."
+2026-12-29T15:47:02.77Z,CrabCommander.FFmpeg.Native.osx-arm64,9.0.3,Will Thomas; FFmpeg; VideoLAN (dav1d); Mark Adler (zlib),"Auditable, decoder-only LGPL-2.1-or-later FFmpeg 9.0.3 native shared libraries (avutil-61, avcodec-63, avformat-63, swresample-7, swscale-10) with statically linked dav1d 1.6.0 and zlib 1.4 for osx-arm64. Pure data-only package with zero MSBuild targets and zero managed assemblies."
+2026-12-29T15:47:05.117Z,CrabCommander.FFmpeg.Native.win-arm64,9.0.3,Will Thomas; FFmpeg; VideoLAN (dav1d); Mark Adler (zlib),"Auditable, decoder-only LGPL-2.1-or-later FFmpeg 9.0.3 native shared libraries (avutil-61, avcodec-63, avformat-63, swresample-7, swscale-10) with statically linked dav1d 1.6.0 and zlib 1.4 for win-arm64. Pure data-only package with zero MSBuild targets and zero managed assemblies."
+2026-12-29T15:47:07.62Z,CrabCommander.FFmpeg.Native.win-x64,9.0.3,Will Thomas; FFmpeg; VideoLAN (dav1d); Mark Adler (zlib),"Auditable, decoder-only LGPL-2.1-or-later FFmpeg 9.0.3 native shared libraries (avutil-61, avcodec-63, avformat-63, swresample-7, swscale-10) with statically linked dav1d 1.6.0 and zlib 1.4 for win-x64. Pure data-only package with zero MSBuild targets and zero managed assemblies."
+2026-12-29T15:50:40.123Z,Gapfy.Echo.Testing.Mocks,1.3.1,Gapfy,"Use Echo contract checks, HTTP and gRPC mocks, endpoint discovery and offline snapshots in isolated .NET tests."
+2026-12-29T15:57:36.457Z,KioskHardware.Abstractions,0.1.0,Farruh4eg,Package Description
+2026-12-29T15:57:37.417Z,KioskHardware.EscPos,0.1.0,Farruh4eg,Package Description
+2026-12-29T15:57:38.07Z,KioskHardware.Puloon,0.1.0,Farruh4eg,Package Description
+2026-12-29T15:57:38.893Z,KioskHardware.Transport.SystemIO,0.1.0,Farruh4eg,Package Description
+2026-12-29T15:57:39.573Z,KioskHardware.CashCode,0.1.0,Farruh4eg,Package Description
+2026-12-29T15:57:40.23Z,KioskHardware.CcTalk,0.1.0,Farruh4eg,Package Description
+2026-12-29T15:57:40.93Z,KioskHardware.Modem,0.1.0,Farruh4eg,Package Description
+2026-12-29T15:58:35.513Z,Keelie,0.1.0,Apiable Oy,"The Keelie SDK, by Apiable. Checks tokens and scopes inside your own process, and reports usage in batches, off the request path."
+2026-12-29T15:58:37.27Z,Keelie.AspNetCore,0.1.0,Apiable Oy,"The ASP.NET Core adapters of the Keelie SDK, by Apiable: a token guard for a REST API, a per-route scope check, a guard for a Streamable HTTP MCP server, and the AI Catalog."
+2026-12-29T16:05:24.323Z,AllRatesToday,1.0.0,AllRatesToday,"Exchange rates for .NET: official central bank and tax authority rates, plus mid-market rates for 160+ currencies."
+2026-12-29T16:05:38.21Z,Photino.Android,5.0.0-alpha,TryPhotino,Host packaged web content in Android WebView with Photino messaging and origin-scoped .NET object calls.
