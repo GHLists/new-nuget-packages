@@ -1,0 +1,5 @@
+created_at,package,version,authors,description
+2026-12-29T16:39:22.927Z,EFCore.EntityHistory,0.1.0,Ilian Schokkaert,"Records every change to the entities an application wants logged: who changed what, when, and from what to what. For Entity Framework Core 10 and SQL Server."
+2026-12-29T17:03:20.75Z,wcom-getitup.win-x64,2026.12.29.13,GetIt,"Windows development-environment installer orchestrator: interactive multi-select catalog driven by a local content.json, with winget, PowerShell, and Chocolatey backends."
+2026-12-29T17:03:27.58Z,wcom-getitup.win-arm64,2026.12.29.13,GetIt,"Windows development-environment installer orchestrator: interactive multi-select catalog driven by a local content.json, with winget, PowerShell, and Chocolatey backends."
+2026-12-29T17:09:45.18Z,EBay.OtherApis,0.6.1,eBay,Other APIs SDK for eBay
