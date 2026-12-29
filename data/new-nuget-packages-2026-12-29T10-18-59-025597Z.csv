@@ -1,0 +1,38 @@
+created_at,package,version,authors,description
+2026-12-29T09:22:34.543Z,Eksen.Captcha.Cloudflare,0.7.0,Eksen.Captcha.Cloudflare,EksenOS - Eksenova Open-Source Code Libraries
+2026-12-29T09:22:35.4Z,Eksen.BackgroundJobs.Hangfire,0.7.0,Eksen.BackgroundJobs.Hangfire,EksenOS - Eksenova Open-Source Code Libraries
+2026-12-29T09:22:36.99Z,Eksen.ApiDocs,0.7.0,Eksen.ApiDocs,EksenOS - Eksenova Open-Source Code Libraries
+2026-12-29T09:22:38.28Z,Eksen.Telemetry.OpenTelemetry.AspNetCore,0.7.0,Eksen.Telemetry.OpenTelemetry.AspNetCore,EksenOS - Eksenova Open-Source Code Libraries
+2026-12-29T09:22:39.683Z,Eksen.Captcha,0.7.0,Eksen.Captcha,EksenOS - Eksenova Open-Source Code Libraries
+2026-12-29T09:22:40.52Z,Eksen.Telemetry.AspNetCore,0.7.0,Eksen.Telemetry.AspNetCore,EksenOS - Eksenova Open-Source Code Libraries
+2026-12-29T09:22:41.923Z,Eksen.OpenIddict,0.7.0,Eksen.OpenIddict,EksenOS - Eksenova Open-Source Code Libraries
+2026-12-29T09:22:43.027Z,Eksen.MultiTenancy,0.7.0,Eksen.MultiTenancy,EksenOS - Eksenova Open-Source Code Libraries
+2026-12-29T09:22:43.897Z,Eksen.MultiTenancy.AspNetCore,0.7.0,Eksen.MultiTenancy.AspNetCore,EksenOS - Eksenova Open-Source Code Libraries
+2026-12-29T09:22:45.757Z,Eksen.EventBus.Redis,0.7.0,Eksen.EventBus.Redis,EksenOS - Eksenova Open-Source Code Libraries
+2026-12-29T09:22:46.93Z,Eksen.MultiTenancy.EntityFrameworkCore,0.7.0,Eksen.MultiTenancy.EntityFrameworkCore,EksenOS - Eksenova Open-Source Code Libraries
+2026-12-29T09:22:47.86Z,Eksen.OpenIddict.OpenApi,0.7.0,Eksen.OpenIddict.OpenApi,EksenOS - Eksenova Open-Source Code Libraries
+2026-12-29T09:22:48.403Z,Eksen.Telemetry,0.7.0,Eksen.Telemetry,EksenOS - Eksenova Open-Source Code Libraries
+2026-12-29T09:22:50.53Z,Eksen.TestBase.AspNetCore.SqlServer,0.7.0,Eksen.TestBase.AspNetCore.SqlServer,EksenOS - Eksenova Open-Source Code Libraries
+2026-12-29T09:22:52.09Z,Eksen.Cloudflare.Redis,0.7.0,Eksen.Cloudflare.Redis,EksenOS - Eksenova Open-Source Code Libraries
+2026-12-29T09:22:52.687Z,Eksen.ApiDocs.EntityFrameworkCore,0.7.0,Eksen.ApiDocs.EntityFrameworkCore,EksenOS - Eksenova Open-Source Code Libraries
+2026-12-29T09:22:53.51Z,Eksen.Cloudflare,0.7.0,Eksen.Cloudflare,EksenOS - Eksenova Open-Source Code Libraries
+2026-12-29T09:22:57.953Z,Eksen.BackgroundJobs,0.7.0,Eksen.BackgroundJobs,EksenOS - Eksenova Open-Source Code Libraries
+2026-12-29T09:22:58.523Z,Eksen.OpenIddict.EntityFrameworkCore,0.7.0,Eksen.OpenIddict.EntityFrameworkCore,EksenOS - Eksenova Open-Source Code Libraries
+2026-12-29T09:36:12.2Z,Novolis.Cad.Atlas,2027.0.1.138,Novolis,"Avalonia-free CAD atlas: isolated sheet subjects from a .cadatlas.json companion, PNG visual plates and SVG technical drawings."
+2026-12-29T09:41:17.493Z,Hexta.PushCampaigns.Images.S3,0.10.0,HextaSoft Digital Solutions,"Keeps pictures uploaded for Hexta.PushCampaigns campaigns in Amazon S3, MinIO, Cloudflare R2 or other S3-compatible storage. Phones get a public (CDN) address, or a signed one made fresh for every send."
+2026-12-29T09:41:17.99Z,Hexta.PushCampaigns.Images.AzureBlob,0.10.0,HextaSoft Digital Solutions,"Keeps pictures uploaded for Hexta.PushCampaigns campaigns in Azure Blob Storage. Phones get a public (CDN) address, or a signed one (SAS) made fresh for every send, with an account key or a managed identity."
+2026-12-29T09:43:41.713Z,PackageCheck,0.1.0,https://github.com/SimonCropp/PackageCheck/graphs/contributors,"Measures the NuGet and npm packages a repository uses (release check, integrity, stewardship and known exposure) and snapshots the result, so a package whose measure changes shows up as a diff."
+2026-12-29T09:43:42.383Z,PackageCheck.Tool,0.1.0,https://github.com/SimonCropp/PackageCheck/graphs/contributors,"Measures the NuGet and npm packages a repository uses (release check, integrity, stewardship and known exposure) and snapshots the result, so a package whose measure changes shows up as a diff."
+2026-12-29T09:43:48.073Z,aarbla01.SampleMcpServer,0.1.0-beta,SampleMcpServer,An MCP server using the MCP C# SDK.
+2026-12-29T09:43:53.63Z,aarbla01.SampleMcpServer.linux-arm64,0.1.0-beta,SampleMcpServer,An MCP server using the MCP C# SDK.
+2026-12-29T09:44:00.13Z,aarbla01.SampleMcpServer.linux-musl-x64,0.1.0-beta,SampleMcpServer,An MCP server using the MCP C# SDK.
+2026-12-29T09:44:07.813Z,aarbla01.SampleMcpServer.linux-x64,0.1.0-beta,SampleMcpServer,An MCP server using the MCP C# SDK.
+2026-12-29T09:44:14.507Z,aarbla01.SampleMcpServer.osx-arm64,0.1.0-beta,SampleMcpServer,An MCP server using the MCP C# SDK.
+2026-12-29T09:44:22.363Z,aarbla01.SampleMcpServer.win-arm64,0.1.0-beta,SampleMcpServer,An MCP server using the MCP C# SDK.
+2026-12-29T09:44:29.567Z,aarbla01.SampleMcpServer.win-x64,0.1.0-beta,SampleMcpServer,An MCP server using the MCP C# SDK.
+2026-12-29T09:46:00.253Z,Divergent.Connect.AspNetCore,2.0.0,Divergent.Connect.AspNetCore,"ASP.NET Core webhook receiving for the divergent Connect v2 API: MapConnectWebhooks verifies signatures, dedupes deliveries and dispatches events by type."
+2026-12-29T09:56:57.02Z,SinkSharp.Alerting,1.0.0,SinkSharp,"Threshold-based alert rules for SinkSharp. AlertingSink watches the event stream for a rule's condition crossing N occurrences within a trailing window, then fires one notification through any existing sink — typically SinkSharp.Sinks.Slack or SinkSharp.Sinks.MicrosoftTeams — with a built-in cooldo…"
+2026-12-29T09:57:01.923Z,SinkSharp.Sinks.AzureMonitor,1.0.0,SinkSharp,"Azure Monitor sink for SinkSharp. Pushes log events directly to a Log Analytics workspace via a Data Collection Rule (DCR), using the Azure Monitor Logs Ingestion API — no Log Analytics agent, no Event Hub or storage account in between."
+2026-12-29T09:59:48.023Z,G4.Xpath.Core,2026.12.29.12,G4™ API Community,"Shared XPath 3.1 engine of the G4 XPath libraries. Provides expression evaluation, plan reuse, options and errors for G4.Uia.Xpath and G4.Sap.Xpath."
+2026-12-29T09:59:49.62Z,G4.Uia.Xpath,2026.12.29.12,G4™ API Community,"Query live Windows UI Automation trees with XPath 3.1. Find native UIA elements, evaluate expressions and inspect query plans from .NET."
+2026-12-29T09:59:51.147Z,G4.Sap.Xpath,2026.12.29.12,G4™ API Community,XPath 3.1 for SAP GUI for Windows. Finds SAP GUI Scripting objects through a small interface that the host implements.
