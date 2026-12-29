@@ -12,43 +12,34 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 19:23 UTC
+## Latest list — 2026-12-29 20:21 UTC
 
-New packages created between 2026-12-29 18:18 UTC and 2026-12-29 19:23 UTC.
+New packages created between 2026-12-29 19:23 UTC and 2026-12-29 20:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-29T19-23-12-951418Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-29T20-21-48-862332Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-29 18:22:11 | [StevanFreeborn.Elm.Tui](https://www.nuget.org/packages/StevanFreeborn.Elm.Tui) | 0.0.0 | Stevan Freeborn | A lightweight, Native AOT-compatible Elm Architecture framework for building te… |
-| 2026-12-29 18:22:12 | [StevanFreeborn.Elm.Tui.Spectre](https://www.nuget.org/packages/StevanFreeborn.Elm.Tui.Spectre) | 0.0.0 | Stevan Freeborn | Spectre.Console live renderer adapter for StevanFreeborn.Elm.Tui. Native AOT-co… |
-| 2026-12-29 18:22:29 | [StevanFreeborn.SpectreConsole.Widgets](https://www.nuget.org/packages/StevanFreeborn.SpectreConsole.Widgets) | 0.0.0 | Stevan Freeborn | Reusable, immutable, Native AOT-compatible TUI widgets for Spectre.Console (Tex… |
-| 2026-12-29 18:26:36 | [Kododo.AuthWay](https://www.nuget.org/packages/Kododo.AuthWay) | 4.0.0 | Kododo | User management for ASP.NET Core on top of ASP.NET Core Identity: permissions,… |
-| 2026-12-29 18:26:36 | [Kododo.AuthWay.Account](https://www.nuget.org/packages/Kododo.AuthWay.Account) | 4.0.0 | Kododo | Account pages for AuthWay: sign-in, registration, password reset, two-factor au… |
-| 2026-12-29 18:26:36 | [Kododo.AuthWay.Client](https://www.nuget.org/packages/Kododo.AuthWay.Client) | 4.0.0 | Kododo | Connects websites and APIs to an AuthWay server: signing in, signing out everyw… |
-| 2026-12-29 18:26:37 | [Kododo.AuthWay.Core](https://www.nuget.org/packages/Kododo.AuthWay.Core) | 4.0.0 | Kododo | Core abstractions for AuthWay: permissions, groups, sessions and security event… |
-| 2026-12-29 18:26:37 | [Kododo.AuthWay.PostgreSQL](https://www.nuget.org/packages/Kododo.AuthWay.PostgreSQL) | 4.0.0 | Kododo | PostgreSQL storage for AuthWay: its tables in the authway schema, created and u… |
-| 2026-12-29 18:26:37 | [Kododo.AuthWay.Server](https://www.nuget.org/packages/Kododo.AuthWay.Server) | 4.0.0 | Kododo | OpenID Connect server for AuthWay: single sign-on for other applications and to… |
-| 2026-12-29 18:26:37 | [Kododo.AuthWay.SqlServer](https://www.nuget.org/packages/Kododo.AuthWay.SqlServer) | 4.0.0 | Kododo | SQL Server storage for AuthWay: its tables in the authway schema, created and u… |
-| 2026-12-29 18:26:38 | [Kododo.AuthWay.UI](https://www.nuget.org/packages/Kododo.AuthWay.UI) | 4.0.0 | Kododo | Admin panel for AuthWay in Way.Shell: users, roles, groups and permissions, ser… |
-| 2026-12-29 18:28:09 | [XenoAtom.Drawing.Primitives](https://www.nuget.org/packages/XenoAtom.Drawing.Primitives) | 0.1.0 | Alexandre Mutel | Points, rectangles, matrices, colors, paths and strokes for 2D graphics in .NET… |
-| 2026-12-29 18:28:11 | [XenoAtom.Drawing.Text](https://www.nuget.org/packages/XenoAtom.Drawing.Text) | 0.1.0 | Alexandre Mutel | Fonts, shaping and paragraphs for .NET: from a string to glyphs with their plac… |
-| 2026-12-29 18:28:14 | [XenoAtom.Drawing.Text.Words](https://www.nuget.org/packages/XenoAtom.Drawing.Text.Words) | 0.1.0 | Alexandre Mutel | The words of Thai, Lao, Khmer and Burmese, for lines of XenoAtom.Drawing.Text t… |
-| 2026-12-29 18:28:16 | [XenoAtom.Drawing](https://www.nuget.org/packages/XenoAtom.Drawing) | 0.1.0 | Alexandre Mutel | 2D vector graphics in .NET: pictures made of shapes, paths and strokes, bitmaps… |
-| 2026-12-29 18:28:19 | [XenoAtom.Drawing.Vulkan](https://www.nuget.org/packages/XenoAtom.Drawing.Vulkan) | 0.1.0 | Alexandre Mutel | Draws the pictures of XenoAtom.Drawing on the GPU with Vulkan, through XenoAtom… |
-| 2026-12-29 18:28:22 | [TheNerdCollective.Integrations.Cursor](https://www.nuget.org/packages/TheNerdCollective.Integrations.Cursor) | 1.0.0 | The Nerd Collective | Client for the Cursor Cloud Agents API (Composer and other models) with prompt… |
-| 2026-12-29 18:28:25 | [TheNerdCollective.Integrations.Gemini](https://www.nuget.org/packages/TheNerdCollective.Integrations.Gemini) | 1.0.0 | The Nerd Collective | Generic Google Gemini (Generative Language API) client for text and multimodal… |
-| 2026-12-29 18:44:28 | [Webority.Analytics.Consent](https://www.nuget.org/packages/Webority.Analytics.Consent) | 0.61.0 | Webority Technologies | One consent choice per person, in the product's own database, shared by the web… |
-| 2026-12-29 18:44:28 | [Webority.Analytics.Attribution](https://www.nuget.org/packages/Webority.Analytics.Attribution) | 0.61.0 | Webority Technologies | One record of where a visitor came from, in the product's own database: first a… |
-| 2026-12-29 18:44:37 | [Webority.Email.Outreach.AspNetCore](https://www.nuget.org/packages/Webority.Email.Outreach.AspNetCore) | 0.131.0 | Webority Technologies | ASP.NET Core outreach admin JSON API (MapWeborityEmailOutreachAdminEndpoints):… |
-| 2026-12-29 18:44:38 | [Webority.Email.Outreach.Studio](https://www.nuget.org/packages/Webority.Email.Outreach.Studio) | 0.131.0 | Webority Technologies | Outreach letters written and approved in Email Studio: each outreach step sends… |
-| 2026-12-29 18:45:26 | [SimpleAccess.Common](https://www.nuget.org/packages/SimpleAccess.Common) | 6.0.0 | Abu Ali Muhammad Sharjeel | The common classes, interfaces and attributes of SimpleAccess |
-| 2026-12-29 18:45:31 | [SimpleAccess.Repository](https://www.nuget.org/packages/SimpleAccess.Repository) | 6.0.0 | Abu Ali Muhammad Sharjeel | Simple Access ORM provides database access in Ado.net methods naming pattern. D… |
-| 2026-12-29 18:45:38 | [SimpleAccess.SqlServer.Repository](https://www.nuget.org/packages/SimpleAccess.SqlServer.Repository) | 6.0.0 | Abu Ali Muhammad Sharjeel | Simple Access ORM provides database access in Ado.net methods naming pattern. D… |
-| 2026-12-29 18:46:55 | [SimpleAccess.SQLite.Repository](https://www.nuget.org/packages/SimpleAccess.SQLite.Repository) | 6.0.0 | Abu Ali Muhammad Sharjeel | Simple Access ORM provides database access in Ado.net methods naming pattern. D… |
-| 2026-12-29 18:49:16 | [MarqSpec.Client.Tiingo](https://www.nuget.org/packages/MarqSpec.Client.Tiingo) | 1.0.0 | Adam Marquette | A .NET client library for the Tiingo news REST API — a data-only news source. |
-| 2026-12-29 19:04:08 | [mbse.Auriga.Validation](https://www.nuget.org/packages/mbse.Auriga.Validation) | 3.0.0 | Sam Gerene | Checks an Eclipse Capella model that was read with Auriga against the design ru… |
-| 2026-12-29 19:08:06 | [Qalib.Runtime](https://www.nuget.org/packages/Qalib.Runtime) | 0.1.0 | Khaled Hawas | Applies Qalib model files to spectra: predictions, Hotelling's T² and Q residua… |
+| 2026-12-29 19:27:06 | [Net.Code.DiffMatchPatch.Tool](https://www.nuget.org/packages/Net.Code.DiffMatchPatch.Tool) | 2.2.0 | Jeroen Haegebaert | The netdiff command: review the changes an agent or a colleague proposes to a t… |
+| 2026-12-29 19:38:06 | [ScimBridge.Core](https://www.nuget.org/packages/ScimBridge.Core) | 0.0.1 | Robbert | The SCIM 2.0 server for SCIM Bridge: /Users, /Groups and discovery endpoints, t… |
+| 2026-12-29 19:38:07 | [ScimBridge.Abstractions](https://www.nuget.org/packages/ScimBridge.Abstractions) | 0.0.1 | Robbert | The connector contract for SCIM Bridge: IUserConnector, IGroupConnector, the SC… |
+| 2026-12-29 19:38:07 | [ScimBridge.TestKit](https://www.nuget.org/packages/ScimBridge.TestKit) | 0.0.1 | Robbert | Conformance tests for SCIM Bridge connectors (xUnit v3). Derive from UserConnec… |
+| 2026-12-29 19:38:08 | [ScimBridge.Templates](https://www.nuget.org/packages/ScimBridge.Templates) | 0.0.1 | Robbert | dotnet new template for a SCIM Bridge connector: connector library, container h… |
+| 2026-12-29 19:40:47 | [C-Sharp-V.ContractHelpers-Debug](https://www.nuget.org/packages/C-Sharp-V.ContractHelpers-Debug) | 1.0.0 | David Le Bansais | Provides helpers for the conditions of C#V contracts. |
+| 2026-12-29 19:40:49 | [C-Sharp-V.ContractHelpers](https://www.nuget.org/packages/C-Sharp-V.ContractHelpers) | 1.0.0 | David Le Bansais | Provides helpers for the conditions of C#V contracts. |
+| 2026-12-29 19:52:46 | [FastOutbox.Abstractions](https://www.nuget.org/packages/FastOutbox.Abstractions) | 1.0.0 | xllmnd | Core contracts and abstractions for FastOutbox. |
+| 2026-12-29 19:52:47 | [FastOutbox.Core](https://www.nuget.org/packages/FastOutbox.Core) | 1.0.0 | xllmnd | Channel-first in-memory outbox engine with startup recovery, retry policies, an… |
+| 2026-12-29 19:52:47 | [FastOutbox.EntityFrameworkCore](https://www.nuget.org/packages/FastOutbox.EntityFrameworkCore) | 1.0.0 | xllmnd | Entity Framework Core storage provider and SaveChangesInterceptor for FastOutbo… |
+| 2026-12-29 19:52:48 | [FastOutbox.LinqToDB](https://www.nuget.org/packages/FastOutbox.LinqToDB) | 1.0.0 | xllmnd | LinqToDB storage provider and transaction-safe session wrapper for FastOutbox. |
+| 2026-12-29 19:53:08 | [Portaqor.Testing](https://www.nuget.org/packages/Portaqor.Testing) | 1.1.2 | Portaqor contributors | Test your Portaqor application for Microsoft Power Pages without a portal or cl… |
+| 2026-12-29 19:53:13 | [Portaqor.Tool](https://www.nuget.org/packages/Portaqor.Tool) | 1.1.2 | Portaqor contributors | Run a Portaqor application on your computer with one command: a temporary Postg… |
+| 2026-12-29 19:56:00 | [Morion.Graphics.Charts](https://www.nuget.org/packages/Morion.Graphics.Charts) | 1.1.1 | Morion | Pure .NET 10 NativeAOT/WASM-ready charting library built directly on Morion.Gra… |
+| 2026-12-29 19:56:02 | [Morion.Graphics.Charts.Native](https://www.nuget.org/packages/Morion.Graphics.Charts.Native) | 1.1.1 | Morion | NativeAOT-ready native window chart views and presenters for Morion.Graphics.Ch… |
+| 2026-12-29 19:56:03 | [Morion.Graphics.Charts.WindowsDesktop](https://www.nuget.org/packages/Morion.Graphics.Charts.WindowsDesktop) | 1.1.1 | Morion | Interactive WPF and Windows Forms chart controls powered by Morion.Graphics.Cha… |
+| 2026-12-29 20:08:59 | [LParezanin.TrustedPublishingTest](https://www.nuget.org/packages/LParezanin.TrustedPublishingTest) | 1.0.18 | lparezanin | Trusted publishing test package |
+| 2026-12-29 20:12:13 | [AdaskoTheBeAsT.Hare.Amqp](https://www.nuget.org/packages/AdaskoTheBeAsT.Hare.Amqp) | 1.0.0 | AdaskoTheBeAsT | Independent, low-allocation AMQP 1.0 client for RabbitMQ® 4.x. RabbitMQ is a tr… |
+| 2026-12-29 20:12:19 | [AdaskoTheBeAsT.Hare.DependencyInjection](https://www.nuget.org/packages/AdaskoTheBeAsT.Hare.DependencyInjection) | 1.0.0 | AdaskoTheBeAsT | Dependency injection registration for the AdaskoTheBeAsT.Hare clients for Rabbi… |
+| 2026-12-29 20:12:21 | [AdaskoTheBeAsT.Hare.Streams](https://www.nuget.org/packages/AdaskoTheBeAsT.Hare.Streams) | 1.0.0 | AdaskoTheBeAsT | Independent, low-allocation Streams protocol client for RabbitMQ®. RabbitMQ is… |
 
 ## Data source
 

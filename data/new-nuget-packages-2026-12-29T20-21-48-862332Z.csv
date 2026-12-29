@@ -1,0 +1,21 @@
+created_at,package,version,authors,description
+2026-12-29T19:27:06.393Z,Net.Code.DiffMatchPatch.Tool,2.2.0,Jeroen Haegebaert,"The netdiff command: review the changes an agent or a colleague proposes to a text file, in a local page, reason by reason, and write what you accept. The document never leaves your machine."
+2026-12-29T19:38:06.767Z,ScimBridge.Core,0.0.1,Robbert,"The SCIM 2.0 server for SCIM Bridge: /Users, /Groups and discovery endpoints, the full filter grammar, PATCH with Entra ID's quirks, paging, RFC 7644 errors, bearer and JWT auth, and correlation-id logging. Add a connector with AddScimBridge().AddConnector<T>() and map it with MapScim()."
+2026-12-29T19:38:07.367Z,ScimBridge.Abstractions,0.0.1,Robbert,"The connector contract for SCIM Bridge: IUserConnector, IGroupConnector, the SCIM resource models and ScimException. Reference this from a connector; it has no ASP.NET Core dependency."
+2026-12-29T19:38:07.953Z,ScimBridge.TestKit,0.0.1,Robbert,"Conformance tests for SCIM Bridge connectors (xUnit v3). Derive from UserConnectorConformanceTests, GroupConnectorConformanceTests and EntraProvisioningConformanceTests to check that a connector behaves the way Entra ID's provisioning service expects."
+2026-12-29T19:38:08.51Z,ScimBridge.Templates,0.0.1,Robbert,"dotnet new template for a SCIM Bridge connector: connector library, container host with Dockerfile, and conformance tests."
+2026-12-29T19:40:47.977Z,C-Sharp-V.ContractHelpers-Debug,1.0.0,David Le Bansais,Provides helpers for the conditions of C#V contracts.
+2026-12-29T19:40:49.293Z,C-Sharp-V.ContractHelpers,1.0.0,David Le Bansais,Provides helpers for the conditions of C#V contracts.
+2026-12-29T19:52:46.84Z,FastOutbox.Abstractions,1.0.0,xllmnd,Core contracts and abstractions for FastOutbox.
+2026-12-29T19:52:47.36Z,FastOutbox.Core,1.0.0,xllmnd,"Channel-first in-memory outbox engine with startup recovery, retry policies, and OpenTelemetry tracing."
+2026-12-29T19:52:47.98Z,FastOutbox.EntityFrameworkCore,1.0.0,xllmnd,Entity Framework Core storage provider and SaveChangesInterceptor for FastOutbox.
+2026-12-29T19:52:48.59Z,FastOutbox.LinqToDB,1.0.0,xllmnd,LinqToDB storage provider and transaction-safe session wrapper for FastOutbox.
+2026-12-29T19:53:08.507Z,Portaqor.Testing,1.1.2,Portaqor contributors,"Test your Portaqor application for Microsoft Power Pages without a portal or cloud. Run the real host against a simulated Dataverse and portal, call operations, and follow jobs and live updates."
+2026-12-29T19:53:13.057Z,Portaqor.Tool,1.1.2,Portaqor contributors,"Run a Portaqor application on your computer with one command: a temporary PostgreSQL, the schema and the settings for a simulated Power Pages portal and Dataverse. Everything ends together."
+2026-12-29T19:56:00.76Z,Morion.Graphics.Charts,1.1.1,Morion,"Pure .NET 10 NativeAOT/WASM-ready charting library built directly on Morion.Graphics FrameCanvas: 30 plottables, 8 perceptual colormaps, LTTB/envelope decimation, UI-agnostic interaction controller, MultiPlotModel, and PNG/JPEG/SVG/CSV exporters."
+2026-12-29T19:56:02.253Z,Morion.Graphics.Charts.Native,1.1.1,Morion,"NativeAOT-ready native window chart views and presenters for Morion.Graphics.Charts: WinUI 3 SwapChainPanel, Win32 HWND, and Android ANativeWindow."
+2026-12-29T19:56:03.76Z,Morion.Graphics.Charts.WindowsDesktop,1.1.1,Morion,Interactive WPF and Windows Forms chart controls powered by Morion.Graphics.Charts and Morion.Graphics.Views.WindowsDesktop.
+2026-12-29T20:08:59.3Z,LParezanin.TrustedPublishingTest,1.0.18,lparezanin,Trusted publishing test package
+2026-12-29T20:12:13.187Z,AdaskoTheBeAsT.Hare.Amqp,1.0.0,AdaskoTheBeAsT,"Independent, low-allocation AMQP 1.0 client for RabbitMQ® 4.x. RabbitMQ is a trademark of Broadcom, Inc. in the U.S. and other countries."
+2026-12-29T20:12:19.157Z,AdaskoTheBeAsT.Hare.DependencyInjection,1.0.0,AdaskoTheBeAsT,"Dependency injection registration for the AdaskoTheBeAsT.Hare clients for RabbitMQ®. RabbitMQ is a trademark of Broadcom, Inc. in the U.S. and other countries."
+2026-12-29T20:12:21.277Z,AdaskoTheBeAsT.Hare.Streams,1.0.0,AdaskoTheBeAsT,"Independent, low-allocation Streams protocol client for RabbitMQ®. RabbitMQ is a trademark of Broadcom, Inc. in the U.S. and other countries."
