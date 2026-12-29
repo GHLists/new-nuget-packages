@@ -1,0 +1,78 @@
+created_at,package,version,authors,description
+2026-12-29T20:23:06.707Z,Reignite.Profiler.IncidentTelemetry,1.2.0,Reignite Software Performance,"SDK-neutral incident telemetry contract and bounded phased capture (opt-in, default off)."
+2026-12-29T20:24:50.233Z,Typeport.Duplex.Strategy.Sources,1.0.0,ayecue,"C# sources of Typeport.Duplex.Strategy, compiled into the referencing project."
+2026-12-29T20:24:52.89Z,Typeport.Duplex.Strategy,1.0.0,ayecue,Contracts for Typeport Duplex delivery strategies and ordered batch planning.
+2026-12-29T20:24:54.513Z,Typeport.Duplex.Strategy.Batch.Sources,1.0.0,ayecue,"C# sources of Typeport.Duplex.Strategy.Batch, compiled into the referencing project."
+2026-12-29T20:24:55.943Z,Typeport.Duplex.Strategy.Batch,1.0.0,ayecue,Ordered batch planning and fragment scheduling for Typeport Duplex transports.
+2026-12-29T20:24:57.57Z,Typeport.Duplex.Strategy.Snapshot.Sources,1.0.0,ayecue,"C# sources of Typeport.Duplex.Strategy.Snapshot, compiled into the referencing project."
+2026-12-29T20:24:59.097Z,Typeport.Duplex.Strategy.Snapshot,1.0.0,ayecue,"Keyed snapshots with bounded storage, replacement and expiry for Typeport Duplex."
+2026-12-29T20:25:08.61Z,Typeport.Duplex.Client.Strategy.Sources,1.0.0,ayecue,"C# sources of Typeport.Duplex.Client.Strategy, compiled into the referencing project."
+2026-12-29T20:25:11.23Z,Typeport.Duplex.Client.Strategy.Batch.Sources,1.0.0,ayecue,"C# sources of Typeport.Duplex.Client.Strategy.Batch, compiled into the referencing project."
+2026-12-29T20:25:13.767Z,Typeport.Duplex.Client.Strategy.Snapshot.Sources,1.0.0,ayecue,"C# sources of Typeport.Duplex.Client.Strategy.Snapshot, compiled into the referencing project."
+2026-12-29T20:25:15.687Z,Typeport.Duplex.Provider.Strategy.Sources,1.0.0,ayecue,"C# sources of Typeport.Duplex.Provider.Strategy, compiled into the referencing project."
+2026-12-29T20:25:18.217Z,Typeport.Duplex.Provider.Strategy.Batch.Sources,1.0.0,ayecue,"C# sources of Typeport.Duplex.Provider.Strategy.Batch, compiled into the referencing project."
+2026-12-29T20:25:20.31Z,Typeport.Duplex.Provider.Strategy.Snapshot.Sources,1.0.0,ayecue,"C# sources of Typeport.Duplex.Provider.Strategy.Snapshot, compiled into the referencing project."
+2026-12-29T20:25:23.853Z,Typeport.Duplex.Transport.Sources,1.0.0,ayecue,"C# sources of Typeport.Duplex.Transport, compiled into the referencing project."
+2026-12-29T20:25:26.043Z,Typeport.Duplex.Channel.Sources,1.0.0,ayecue,"C# sources of Typeport.Duplex.Channel, compiled into the referencing project."
+2026-12-29T20:25:28.143Z,Typeport.Duplex.Client.Sources,1.0.0,ayecue,"C# sources of Typeport.Duplex.Client, compiled into the referencing project."
+2026-12-29T20:25:30.037Z,Typeport.Duplex.EventLog.Sources,1.0.0,ayecue,"C# sources of Typeport.Duplex.EventLog, compiled into the referencing project."
+2026-12-29T20:25:31.883Z,Typeport.Duplex.Metrics.Channel.Sources,1.0.0,ayecue,"C# sources of Typeport.Duplex.Metrics.Channel, compiled into the referencing project."
+2026-12-29T20:25:33.687Z,Typeport.Duplex.Metrics.Transport.Sources,1.0.0,ayecue,"C# sources of Typeport.Duplex.Metrics.Transport, compiled into the referencing project."
+2026-12-29T20:25:36.177Z,Typeport.Duplex.OpenTelemetry.Sources,1.0.0,ayecue,"C# sources of Typeport.Duplex.OpenTelemetry, compiled into the referencing project."
+2026-12-29T20:25:38.09Z,Typeport.Duplex.Provider.Sources,1.0.0,ayecue,"C# sources of Typeport.Duplex.Provider, compiled into the referencing project."
+2026-12-29T20:25:41.563Z,Typeport.Duplex.Transport.Http.Sources,1.0.0,ayecue,"C# sources of Typeport.Duplex.Transport.Http, compiled into the referencing project."
+2026-12-29T20:25:44.107Z,Typeport.Duplex.Client.Driver.Http.Sources,1.0.0,ayecue,"C# sources of Typeport.Duplex.Client.Driver.Http, compiled into the referencing project."
+2026-12-29T20:25:49.79Z,Typeport.Duplex.Provider.Driver.Http.Sources,1.0.0,ayecue,"C# sources of Typeport.Duplex.Provider.Driver.Http, compiled into the referencing project."
+2026-12-29T20:25:51.61Z,Typeport.Duplex.Transport.Stream.Sources,1.0.0,ayecue,"C# sources of Typeport.Duplex.Transport.Stream, compiled into the referencing project."
+2026-12-29T20:25:53.493Z,Typeport.Duplex.Client.Driver.Stream.Sources,1.0.0,ayecue,"C# sources of Typeport.Duplex.Client.Driver.Stream, compiled into the referencing project."
+2026-12-29T20:25:55.34Z,Typeport.Duplex.Provider.Driver.Stream.Sources,1.0.0,ayecue,"C# sources of Typeport.Duplex.Provider.Driver.Stream, compiled into the referencing project."
+2026-12-29T20:25:57.75Z,Typeport.Duplex.Transport.WebSocket.Sources,1.0.0,ayecue,"C# sources of Typeport.Duplex.Transport.WebSocket, compiled into the referencing project."
+2026-12-29T20:25:59.67Z,Typeport.Duplex.Client.Driver.WebSocket.Sources,1.0.0,ayecue,"C# sources of Typeport.Duplex.Client.Driver.WebSocket, compiled into the referencing project."
+2026-12-29T20:26:01.767Z,Typeport.Duplex.Provider.Driver.WebSocket.Sources,1.0.0,ayecue,"C# sources of Typeport.Duplex.Provider.Driver.WebSocket, compiled into the referencing project."
+2026-12-29T20:26:04.027Z,Typeport.Duplex.Transport.Worker.Sources,1.0.0,ayecue,"C# sources of Typeport.Duplex.Transport.Worker, compiled into the referencing project."
+2026-12-29T20:26:06.287Z,Typeport.Duplex.Client.Driver.Worker.Sources,1.0.0,ayecue,"C# sources of Typeport.Duplex.Client.Driver.Worker, compiled into the referencing project."
+2026-12-29T20:26:08.32Z,Typeport.Duplex.Provider.Driver.Worker.Sources,1.0.0,ayecue,"C# sources of Typeport.Duplex.Provider.Driver.Worker, compiled into the referencing project."
+2026-12-29T20:26:14.48Z,Typeport.Duplex.Client.Strategy,1.0.0,ayecue,Outgoing messages and connection-scoped delivery of a Typeport Duplex client
+2026-12-29T20:26:16.14Z,Typeport.Duplex.Client.Strategy.Batch,1.0.0,ayecue,Ordered and prompt sends of a Typeport Duplex client
+2026-12-29T20:26:17.893Z,Typeport.Duplex.Client.Strategy.Snapshot,1.0.0,ayecue,Typed snapshot submissions for Typeport Duplex clients
+2026-12-29T20:26:18.377Z,TencentCloudSDK.Cmr,3.0.1562,Tencent Cloud API Team,Tencent Cloud API 3.0 SDK for .NET
+2026-12-29T20:26:19.61Z,Typeport.Duplex.Provider.Strategy,1.0.0,ayecue,Outgoing messages and connection-scoped delivery of a Typeport Duplex provider
+2026-12-29T20:26:21.157Z,Typeport.Duplex.Provider.Strategy.Batch,1.0.0,ayecue,Ordered and prompt sends of a Typeport Duplex provider
+2026-12-29T20:26:22.997Z,Typeport.Duplex.Provider.Strategy.Snapshot,1.0.0,ayecue,Typed snapshot submissions for Typeport Duplex providers
+2026-12-29T20:26:26.13Z,Typeport.Duplex.Transport,1.0.0,ayecue,"Transport scheduling, framing, routing and flow control for Typeport Duplex."
+2026-12-29T20:26:28.147Z,Typeport.Duplex.Channel,1.0.0,ayecue,"Sessions, messages, requests and streams shared by Typeport Duplex clients and providers."
+2026-12-29T20:26:30.337Z,Typeport.Duplex.Client,1.0.0,ayecue,"Client channels, connection setup and acknowledgment verification for Typeport Duplex."
+2026-12-29T20:26:32.01Z,Typeport.Duplex.EventLog,1.0.0,ayecue,Bounded event log for Typeport Duplex transports and channels.
+2026-12-29T20:26:34.027Z,Typeport.Duplex.Metrics.Channel,1.0.0,ayecue,Metrics collection for Typeport Duplex channels and their connections.
+2026-12-29T20:26:35.973Z,Typeport.Duplex.Metrics.Transport,1.0.0,ayecue,"Metrics collection for Typeport Duplex transport traffic, capacity and failures."
+2026-12-29T20:26:38.06Z,Typeport.Duplex.OpenTelemetry,1.0.0,ayecue,OpenTelemetry metrics and request tracing for Typeport Duplex.
+2026-12-29T20:26:40.077Z,Typeport.Duplex.Provider,1.0.0,ayecue,"Provider channels, connection acceptance and version negotiation for Typeport Duplex."
+2026-12-29T20:26:43.53Z,Typeport.Duplex.Transport.Http,1.0.0,ayecue,HTTP record framing and event stream codecs shared by the Typeport Duplex HTTP drivers.
+2026-12-29T20:26:45.487Z,Typeport.Duplex.Client.Driver.Http,1.0.0,ayecue,"Typeport Duplex client over HTTP long polling, server-sent events or binary streaming."
+2026-12-29T20:26:47.79Z,Typeport.Duplex.Provider.Driver.Http,1.0.0,ayecue,"HTTP sessions for Typeport Duplex providers, with an ASP.NET Core adapter on .NET 10."
+2026-12-29T20:26:49.813Z,Typeport.Duplex.Transport.Stream,1.0.0,ayecue,Length-prefixed records and stream I/O shared by the Typeport Duplex byte stream drivers.
+2026-12-29T20:26:51.797Z,Typeport.Duplex.Client.Driver.Stream,1.0.0,ayecue,"Typeport Duplex client over TCP, standard I/O or an existing byte stream."
+2026-12-29T20:26:53.757Z,Typeport.Duplex.Provider.Driver.Stream,1.0.0,ayecue,TCP listener and byte stream connections for Typeport Duplex providers.
+2026-12-29T20:26:55.633Z,Typeport.Duplex.Transport.WebSocket,1.0.0,ayecue,Binary messages and connection management shared by the Typeport Duplex WebSocket drivers.
+2026-12-29T20:26:57.47Z,Typeport.Duplex.Client.Driver.WebSocket,1.0.0,ayecue,WebSocket connections for Typeport Duplex client channels.
+2026-12-29T20:26:59.46Z,Typeport.Duplex.Provider.Driver.WebSocket,1.0.0,ayecue,"WebSocket connections for Typeport Duplex providers, with an ASP.NET Core adapter on .NET 10."
+2026-12-29T20:27:01.7Z,Typeport.Duplex.Transport.Worker,1.0.0,ayecue,"Managed ports for exchanging Typeport Duplex records between hubs. On .NET 10, also supports child process pipes."
+2026-12-29T20:27:03.96Z,Typeport.Duplex.Client.Driver.Worker,1.0.0,ayecue,Typeport Duplex client over managed worker ports or child process pipes.
+2026-12-29T20:27:06.243Z,Typeport.Duplex.Provider.Driver.Worker,1.0.0,ayecue,Typeport Duplex provider over managed worker ports or child process pipes.
+2026-12-29T20:31:07.017Z,K9o.Barbican,1.6.0,Kilimanjaro,Barbican free embeddable L2 guardrail for .NET over the audited Rust keep-core engine via the uniffi-bindgen-cs binding. The engine verifies signed rulesets itself; this wrapper holds no key and does no crypto. Throws K9o.KError.
+2026-12-29T20:41:52.41Z,Patware.Pipeline.Persistence.PostgreSql,0.6.0,Patware,"Persist .NET workflow history and execution state in PostgreSQL using Entity Framework Core persistence for pipeline runs, step outputs, and logs."
+2026-12-29T20:45:16.03Z,OSK.Petra.Achievements,0.1.0,BlankDev117,"Provides an engine-agnostic system for tracking achievements in a game or application, with prerequisites, milestones and saved progress, that can be kept in sync with platforms such as Steam or Google Play."
+2026-12-29T20:45:16.69Z,OSK.Petra.Achievements.Storage.Local,0.1.0,BlankDev117,"Saves the achievement progress tracked by OSK.Petra.Achievements to files on the player's device, with a backup in case a file is damaged."
+2026-12-29T20:45:17.283Z,OSK.Petra.Godot.Achievements,0.1.0,BlankDev117,"Provides the Godot integration for OSK.Petra.Achievements, with resources and nodes to configure achievements and requirements in the inspector, and platform selection for each export"
+2026-12-29T20:46:37.933Z,MarqSpec.Client.Finnhub,0.1.0,Adam Marquette,"A .NET client for Finnhub news REST and equities/indices market data — data-only, no execution."
+2026-12-29T20:46:38.76Z,WiemageSharp,0.1.0,nascimentolh,"Fully managed 2D image processing library for .NET: codecs, processing, drawing and text."
+2026-12-29T20:56:19.84Z,PyNet.Modules.Ansible,2.18.20.1,Roman Lytvyn,"Ansible playbook engine for .NET: inventories, variables, roles, playbooks, connections and built-in modules with the same behaviour as ansible-core."
+2026-12-29T20:57:18.587Z,SampSharp.OpenMp.Runtime,1.0.0-prerelease3,Tim Potze,open.mp server with the SampSharp component for running gamemodes during development.
+2026-12-29T20:59:04.88Z,Beskar.Storage.Contracts,11.0.0,Marvin Drude,"Zero-reflection contracts, validated blob keys, enums, attributes, models, and interfaces for Beskar.Storage."
+2026-12-29T20:59:05.617Z,Beskar.Storage.Audit,11.0.0,Marvin Drude,"Tamper-evident Beskar.Audit storage observer adapter recording blob mutations, presigned grants, MIME rejections, and cross-store transfers."
+2026-12-29T20:59:06.36Z,Beskar.Storage.PostgreSql,11.0.0,Marvin Drude,"Enterprise chunked PostgreSQL database IBlobStore adapter for Beskar.Storage with cross-chunk range reads, conditional writes, TTL sweeping, and multipart uploads."
+2026-12-29T20:59:07.067Z,Beskar.Storage.Sqlite,11.0.0,Marvin Drude,"Single-binary chunked SQLite database IBlobStore adapter for Beskar.Storage with byte-range reads, optimistic concurrency, TTL sweeping, and multipart uploads."
+2026-12-29T20:59:07.78Z,Beskar.Storage,11.0.0,Marvin Drude,"Unified .NET 11 blob storage swapping cleanly between Local Disk (1-binary), zero-SDK S3/R2/MinIO SigV4, multi-store routing, magic-byte MIME verification, HMAC and SigV4 presigned URLs, pre-compressed Brotli/Zstd static assets, framework-agnostic HTTP dispatch, and a cached responsive media pipeli…"
+2026-12-29T20:59:08.52Z,Beskar.Storage.Leases,11.0.0,Marvin Drude,Distributed single-flight media transform coordination adapter backed by Beskar.Leases.
+2026-12-29T20:59:09.203Z,Beskar.Storage.AspNetCore,11.0.0,Marvin Drude,"Configurable ASP.NET Core plugin for Beskar.Storage: immutable Brotli/Zstd static asset serving, responsive media endpoints, 1-liner blob streaming helpers, multi-store REST API, full S3 SigV4 gateway (with aws-chunked streaming and flexible checksums), health probes, and maintenance sweeper."
+2026-12-29T21:04:42.88Z,EFCore.EntityHistory.Abstractions,0.2.0,Ilian Schokkaert,"The interface and the attributes that mark the entities EFCore.EntityHistory logs. Without dependencies, for a project that holds entity classes and doesn't use Entity Framework Core."
