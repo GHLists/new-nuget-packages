@@ -12,40 +12,43 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 18:18 UTC
+## Latest list — 2026-12-29 19:23 UTC
 
-New packages created between 2026-12-29 17:23 UTC and 2026-12-29 18:18 UTC.
+New packages created between 2026-12-29 18:18 UTC and 2026-12-29 19:23 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-29T18-18-55-221111Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-29T19-23-12-951418Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-29 17:23:48 | [EBay.OffersAndLeads](https://www.nuget.org/packages/EBay.OffersAndLeads) | 0.5.3 | eBay | Offers and Leads SDK for eBay Feed API and GraphQL Offer operations |
-| 2026-12-29 17:25:11 | [Russkyc.Sflib.Sharp](https://www.nuget.org/packages/Russkyc.Sflib.Sharp) | 1.1.0 | russkyc | Pure managed C# library for reading, repairing and splitting SoundFont 2 (.sf2)… |
-| 2026-12-29 17:25:19 | [PythonWasm2Cs](https://www.nuget.org/packages/PythonWasm2Cs) | 0.1.0 | guitarrapc | CPython 3.14 as goccy/python-wasm builds it for WebAssembly, translated into C#… |
-| 2026-12-29 17:25:23 | [SkillAgentRegistry.Cli](https://www.nuget.org/packages/SkillAgentRegistry.Cli) | 0.4.1 | SkillAgentRegistry.Cli | Skill Agent Registry CLI — install skills and agents from the registry |
-| 2026-12-29 17:25:53 | [EBay.MarketingAndPromotions](https://www.nuget.org/packages/EBay.MarketingAndPromotions) | 0.5.2 | eBay | Marketing and Promotions SDK for eBay Marketing and Recommendation APIs |
-| 2026-12-29 17:25:58 | [Apstory.Mq.Mcp](https://www.nuget.org/packages/Apstory.Mq.Mcp) | 1.0.0 | Apstory (PTY) Ltd | ApstoryMQ MCP server: stdio Model Context Protocol server for the ApstoryMQ /ap… |
-| 2026-12-29 17:27:09 | [XenoAtom.Reactive](https://www.nuget.org/packages/XenoAtom.Reactive) | 0.1.0 | Alexandre Mutel | Reactive values, bindable properties and a dispatcher for .NET user interfaces:… |
-| 2026-12-29 17:27:15 | [EBay.ListingMetadata](https://www.nuget.org/packages/EBay.ListingMetadata) | 0.6.2 | eBay | Unified .NET SDK for eBay Listing Metadata APIs including Catalog, Taxonomy, Me… |
-| 2026-12-29 17:28:13 | [EBay.ListingManagement](https://www.nuget.org/packages/EBay.ListingManagement) | 0.7.3 | eBay | Listing Management SDK for eBay APIs - combines REST and GraphQL clients |
-| 2026-12-29 17:28:54 | [EBay.Communication](https://www.nuget.org/packages/EBay.Communication) | 0.5.2 | eBay | Communication SDK for eBay Feedback, Message, Notification, and Negotiation APIs |
-| 2026-12-29 17:29:42 | [EBay.AnalyticsAndReporting](https://www.nuget.org/packages/EBay.AnalyticsAndReporting) | 0.5.2 | eBay | Analytics and Reporting SDK for eBay APIs |
-| 2026-12-29 17:30:04 | [EBay.AccountManagement](https://www.nuget.org/packages/EBay.AccountManagement) | 0.6.1 | eBay | Account Management SDK for eBay APIs - combines REST and GraphQL clients |
-| 2026-12-29 17:30:28 | [Osc508](https://www.nuget.org/packages/Osc508) | 0.4.0 | Henry Catalini Smith | OSC 508 for .NET. Make terminal programs accessible. |
-| 2026-12-29 17:31:47 | [EricksonLopez.Outbox.Testing](https://www.nuget.org/packages/EricksonLopez.Outbox.Testing) | 4.0.0 | Erickson Lopez | In-memory test doubles, fake repositories, fake broker publishers, and fluent a… |
-| 2026-12-29 17:31:48 | [EricksonLopez.Inbox.MariaDb](https://www.nuget.org/packages/EricksonLopez.Inbox.MariaDb) | 4.0.0 | Erickson Lopez | MariaDB two-phase lease-fenced consumer Inbox store for EricksonLopez.Inbox usi… |
-| 2026-12-29 17:31:52 | [EricksonLopez.Outbox.OpenTelemetry](https://www.nuget.org/packages/EricksonLopez.Outbox.OpenTelemetry) | 4.0.0 | Erickson Lopez | Zero-leak W3C TraceContext (traceparent, tracestate, baggage) propagator and Op… |
-| 2026-12-29 17:31:53 | [EricksonLopez.Inbox.AspNetCore](https://www.nuget.org/packages/EricksonLopez.Inbox.AspNetCore) | 4.0.0 | Erickson Lopez | ASP.NET Core integration for two-phase HTTP Idempotency-Key header deduplicatio… |
-| 2026-12-29 17:31:54 | [EricksonLopez.Inbox.SqlServer](https://www.nuget.org/packages/EricksonLopez.Inbox.SqlServer) | 4.0.0 | Erickson Lopez | SQL Server two-phase lease-fenced consumer Inbox store for EricksonLopez.Inbox… |
-| 2026-12-29 17:31:55 | [EricksonLopez.Inbox.PostgreSql](https://www.nuget.org/packages/EricksonLopez.Inbox.PostgreSql) | 4.0.0 | Erickson Lopez | PostgreSQL Row-Level Security (RLS)-aware two-phase consumer Inbox store for Er… |
-| 2026-12-29 17:31:56 | [EricksonLopez.Inbox.EntityFrameworkCore](https://www.nuget.org/packages/EricksonLopez.Inbox.EntityFrameworkCore) | 4.0.0 | Erickson Lopez | Entity Framework Core two-phase lease-fenced consumer Inbox store for EricksonL… |
-| 2026-12-29 17:31:57 | [EricksonLopez.Inbox.MySql](https://www.nuget.org/packages/EricksonLopez.Inbox.MySql) | 4.0.0 | Erickson Lopez | MySQL two-phase lease-fenced consumer Inbox store for EricksonLopez.Inbox using… |
-| 2026-12-29 17:31:59 | [EricksonLopez.Inbox.Oracle](https://www.nuget.org/packages/EricksonLopez.Inbox.Oracle) | 4.0.0 | Erickson Lopez | Oracle Database two-phase lease-fenced consumer Inbox store for EricksonLopez.I… |
-| 2026-12-29 17:32:01 | [EricksonLopez.Inbox.Events](https://www.nuget.org/packages/EricksonLopez.Inbox.Events) | 4.0.0 | Erickson Lopez | Idempotent two-phase event consumer bridge for EricksonLopez.Events backed by E… |
-| 2026-12-29 17:32:03 | [EricksonLopez.Inbox.Sqlite](https://www.nuget.org/packages/EricksonLopez.Inbox.Sqlite) | 4.0.0 | Erickson Lopez | SQLite two-phase lease-fenced consumer Inbox store for EricksonLopez.Inbox with… |
-| 2026-12-29 17:49:27 | [Consolette.Logging](https://www.nuget.org/packages/Consolette.Logging) | 0.1.0 | Consolette contributors | Shows the lines of Microsoft.Extensions.Logging with Consolette: colors, values… |
-| 2026-12-29 17:49:28 | [Consolette](https://www.nuget.org/packages/Consolette) | 0.1.0 | Consolette contributors | Console programs that are nice to look at. Tables, charts, progress, questions… |
+| 2026-12-29 18:22:11 | [StevanFreeborn.Elm.Tui](https://www.nuget.org/packages/StevanFreeborn.Elm.Tui) | 0.0.0 | Stevan Freeborn | A lightweight, Native AOT-compatible Elm Architecture framework for building te… |
+| 2026-12-29 18:22:12 | [StevanFreeborn.Elm.Tui.Spectre](https://www.nuget.org/packages/StevanFreeborn.Elm.Tui.Spectre) | 0.0.0 | Stevan Freeborn | Spectre.Console live renderer adapter for StevanFreeborn.Elm.Tui. Native AOT-co… |
+| 2026-12-29 18:22:29 | [StevanFreeborn.SpectreConsole.Widgets](https://www.nuget.org/packages/StevanFreeborn.SpectreConsole.Widgets) | 0.0.0 | Stevan Freeborn | Reusable, immutable, Native AOT-compatible TUI widgets for Spectre.Console (Tex… |
+| 2026-12-29 18:26:36 | [Kododo.AuthWay](https://www.nuget.org/packages/Kododo.AuthWay) | 4.0.0 | Kododo | User management for ASP.NET Core on top of ASP.NET Core Identity: permissions,… |
+| 2026-12-29 18:26:36 | [Kododo.AuthWay.Account](https://www.nuget.org/packages/Kododo.AuthWay.Account) | 4.0.0 | Kododo | Account pages for AuthWay: sign-in, registration, password reset, two-factor au… |
+| 2026-12-29 18:26:36 | [Kododo.AuthWay.Client](https://www.nuget.org/packages/Kododo.AuthWay.Client) | 4.0.0 | Kododo | Connects websites and APIs to an AuthWay server: signing in, signing out everyw… |
+| 2026-12-29 18:26:37 | [Kododo.AuthWay.Core](https://www.nuget.org/packages/Kododo.AuthWay.Core) | 4.0.0 | Kododo | Core abstractions for AuthWay: permissions, groups, sessions and security event… |
+| 2026-12-29 18:26:37 | [Kododo.AuthWay.PostgreSQL](https://www.nuget.org/packages/Kododo.AuthWay.PostgreSQL) | 4.0.0 | Kododo | PostgreSQL storage for AuthWay: its tables in the authway schema, created and u… |
+| 2026-12-29 18:26:37 | [Kododo.AuthWay.Server](https://www.nuget.org/packages/Kododo.AuthWay.Server) | 4.0.0 | Kododo | OpenID Connect server for AuthWay: single sign-on for other applications and to… |
+| 2026-12-29 18:26:37 | [Kododo.AuthWay.SqlServer](https://www.nuget.org/packages/Kododo.AuthWay.SqlServer) | 4.0.0 | Kododo | SQL Server storage for AuthWay: its tables in the authway schema, created and u… |
+| 2026-12-29 18:26:38 | [Kododo.AuthWay.UI](https://www.nuget.org/packages/Kododo.AuthWay.UI) | 4.0.0 | Kododo | Admin panel for AuthWay in Way.Shell: users, roles, groups and permissions, ser… |
+| 2026-12-29 18:28:09 | [XenoAtom.Drawing.Primitives](https://www.nuget.org/packages/XenoAtom.Drawing.Primitives) | 0.1.0 | Alexandre Mutel | Points, rectangles, matrices, colors, paths and strokes for 2D graphics in .NET… |
+| 2026-12-29 18:28:11 | [XenoAtom.Drawing.Text](https://www.nuget.org/packages/XenoAtom.Drawing.Text) | 0.1.0 | Alexandre Mutel | Fonts, shaping and paragraphs for .NET: from a string to glyphs with their plac… |
+| 2026-12-29 18:28:14 | [XenoAtom.Drawing.Text.Words](https://www.nuget.org/packages/XenoAtom.Drawing.Text.Words) | 0.1.0 | Alexandre Mutel | The words of Thai, Lao, Khmer and Burmese, for lines of XenoAtom.Drawing.Text t… |
+| 2026-12-29 18:28:16 | [XenoAtom.Drawing](https://www.nuget.org/packages/XenoAtom.Drawing) | 0.1.0 | Alexandre Mutel | 2D vector graphics in .NET: pictures made of shapes, paths and strokes, bitmaps… |
+| 2026-12-29 18:28:19 | [XenoAtom.Drawing.Vulkan](https://www.nuget.org/packages/XenoAtom.Drawing.Vulkan) | 0.1.0 | Alexandre Mutel | Draws the pictures of XenoAtom.Drawing on the GPU with Vulkan, through XenoAtom… |
+| 2026-12-29 18:28:22 | [TheNerdCollective.Integrations.Cursor](https://www.nuget.org/packages/TheNerdCollective.Integrations.Cursor) | 1.0.0 | The Nerd Collective | Client for the Cursor Cloud Agents API (Composer and other models) with prompt… |
+| 2026-12-29 18:28:25 | [TheNerdCollective.Integrations.Gemini](https://www.nuget.org/packages/TheNerdCollective.Integrations.Gemini) | 1.0.0 | The Nerd Collective | Generic Google Gemini (Generative Language API) client for text and multimodal… |
+| 2026-12-29 18:44:28 | [Webority.Analytics.Consent](https://www.nuget.org/packages/Webority.Analytics.Consent) | 0.61.0 | Webority Technologies | One consent choice per person, in the product's own database, shared by the web… |
+| 2026-12-29 18:44:28 | [Webority.Analytics.Attribution](https://www.nuget.org/packages/Webority.Analytics.Attribution) | 0.61.0 | Webority Technologies | One record of where a visitor came from, in the product's own database: first a… |
+| 2026-12-29 18:44:37 | [Webority.Email.Outreach.AspNetCore](https://www.nuget.org/packages/Webority.Email.Outreach.AspNetCore) | 0.131.0 | Webority Technologies | ASP.NET Core outreach admin JSON API (MapWeborityEmailOutreachAdminEndpoints):… |
+| 2026-12-29 18:44:38 | [Webority.Email.Outreach.Studio](https://www.nuget.org/packages/Webority.Email.Outreach.Studio) | 0.131.0 | Webority Technologies | Outreach letters written and approved in Email Studio: each outreach step sends… |
+| 2026-12-29 18:45:26 | [SimpleAccess.Common](https://www.nuget.org/packages/SimpleAccess.Common) | 6.0.0 | Abu Ali Muhammad Sharjeel | The common classes, interfaces and attributes of SimpleAccess |
+| 2026-12-29 18:45:31 | [SimpleAccess.Repository](https://www.nuget.org/packages/SimpleAccess.Repository) | 6.0.0 | Abu Ali Muhammad Sharjeel | Simple Access ORM provides database access in Ado.net methods naming pattern. D… |
+| 2026-12-29 18:45:38 | [SimpleAccess.SqlServer.Repository](https://www.nuget.org/packages/SimpleAccess.SqlServer.Repository) | 6.0.0 | Abu Ali Muhammad Sharjeel | Simple Access ORM provides database access in Ado.net methods naming pattern. D… |
+| 2026-12-29 18:46:55 | [SimpleAccess.SQLite.Repository](https://www.nuget.org/packages/SimpleAccess.SQLite.Repository) | 6.0.0 | Abu Ali Muhammad Sharjeel | Simple Access ORM provides database access in Ado.net methods naming pattern. D… |
+| 2026-12-29 18:49:16 | [MarqSpec.Client.Tiingo](https://www.nuget.org/packages/MarqSpec.Client.Tiingo) | 1.0.0 | Adam Marquette | A .NET client library for the Tiingo news REST API — a data-only news source. |
+| 2026-12-29 19:04:08 | [mbse.Auriga.Validation](https://www.nuget.org/packages/mbse.Auriga.Validation) | 3.0.0 | Sam Gerene | Checks an Eclipse Capella model that was read with Auriga against the design ru… |
+| 2026-12-29 19:08:06 | [Qalib.Runtime](https://www.nuget.org/packages/Qalib.Runtime) | 0.1.0 | Khaled Hawas | Applies Qalib model files to spectra: predictions, Hotelling's T² and Q residua… |
 
 ## Data source
 
