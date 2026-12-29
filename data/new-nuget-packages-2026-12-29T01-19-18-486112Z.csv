@@ -1,0 +1,12 @@
+created_at,package,version,authors,description
+2026-12-29T00:24:29.25Z,Moedim.ACA.Sessions.Agents,1.2.0-preview,kdcllc,"Preview. Microsoft Agent Framework tools (ExecuteCode, ListFiles) that give AI agents a code interpreter backed by Azure Container Apps dynamic sessions."
+2026-12-29T00:25:24.233Z,AgredoApplication.Nearby,0.1.0,Agredo,"Finds other devices in the same network, pairs with them and exchanges data over an encrypted connection. Without any user interface."
+2026-12-29T00:25:25.37Z,AgredoApplication.Maui.Nearby,0.1.0,Agredo,"Finds other devices with the same app in the network, pairs with them and exchanges data over an encrypted connection. For Android, iOS, macOS and Windows, with .NET MAUI."
+2026-12-29T00:30:13.253Z,Hkmast.Engine,0.6.0,Cory Maass,"Hidden Key Model and Schema Tool (hkmast) as a library: build a PostgreSQL schema project from SQL files, compare it with a live database, plan and publish the difference, scaffold a project from a database, and document it. Runs on win-x64, win-arm64, linux-x64, linux-arm64, and osx-arm64."
+2026-12-29T00:30:15.53Z,hkmast,0.6.0,Cory Maass,"Hidden Key Model and Schema Tool: a PostgreSQL database project compiler that builds a schema from SQL files, compares it with a live database, and publishes the difference. Called pgproj before 0.6.0."
+2026-12-29T00:39:55.24Z,Transcriptyt.Client,0.1.0,Transcriptyt,"YouTube transcripts from your own machine, with an opt-in fallback to the Transcriptyt API."
+2026-12-29T00:44:05.38Z,FSharp.Wasm.Server.Api,0.2.5-preview,The fsharp-wasm contributors,"Typed APIs (FSharp.Wasm.Api) on the portable server layer: dispatch of a request to the handlers of a contract, its OpenAPI document and its tools."
+2026-12-29T00:44:05.903Z,FSharp.Wasm.Server.Graph,0.2.5-preview,The fsharp-wasm contributors,"The patches of the data layer (FSharp.Wasm.Graph) over Ghost, replicas of a document and the documents of a person. Runs under .NET and as WebAssembly GC."
+2026-12-29T00:44:06.367Z,FSharp.Wasm.Server.Host,0.2.5-preview,The fsharp-wasm contributors,"What a module that runs on a host of fsharp-wasm-edge needs of it: the imports, the key-value store and the request loop. WebAssembly GC."
+2026-12-29T00:44:06.84Z,FSharp.Wasm.Server,0.2.5-preview,The fsharp-wasm contributors,The portable layer of backend modules: HTTP types and the GGBP wire format. Runs under .NET and as WebAssembly GC from the same sources.
+2026-12-29T00:57:02.89Z,Eternet.Coordination.Contracts,1.1.0,Eternet.Coordination.Contracts,Package Description
