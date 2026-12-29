@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2026-12-29T04:23:24.26Z,Muonroi.SecurityTesting.Testcontainers,1.0.1,Le Anh Phi,"Optional Testcontainers PostgreSQL, SQL Server, and MySQL database container provider for Muonroi.SecurityTesting."
+2026-12-29T04:23:27.07Z,Muonroi.Mediator.SourceGenerators,1.0.1,Le Anh Phi,Roslyn incremental source generator for Muonroi.Mediator.Core — compile-time NativeAOT handler registration and reflection-free IMediatorDispatcher emission.
+2026-12-29T04:23:32.383Z,Muonroi.SecurityTesting.Abstractions,1.0.1,Le Anh Phi,"Zero-dependency contracts, security graph models, attributes, and extensibility interfaces for Muonroi.SecurityTesting."
+2026-12-29T04:23:39.453Z,Muonroi.Logging.Core,1.0.1,Le Anh Phi,"Standalone, zero-dependency, NativeAOT-compatible structured logging engine with Elastic Common Schema (ECS) output, PII masking, bounded payload serialization, and async priority channel queueing."
+2026-12-29T04:23:40.8Z,Muonroi.Mediator.Core,1.0.1,Le Anh Phi,"Standalone, zero-dependency, NativeAOT-compatible CQRS mediator core with compile-time source-generated dispatcher support."
+2026-12-29T04:23:43.32Z,Muonroi.Mapper.SourceGenerators,1.0.1,Le Anh Phi,"Roslyn incremental source generator for Muonroi.Mapper — compile-time, zero-reflection, NativeAOT-compatible object mapping for [MMapper]-decorated partial classes."
+2026-12-29T04:23:44.327Z,Muonroi.SecurityTesting.Extensions.Muonroi,1.0.1,Le Anh Phi,"Optional Muonroi ecosystem host customizer and sandbox spies (IMLog, IMessageRouter, IBackgroundJobScheduler) for Muonroi.SecurityTesting."
+2026-12-29T04:35:26.583Z,Soenneker.AlphaVantage.HttpClients,11.0.1,Jake Soenneker,A thread-safe singleton HttpClient for AlphaVantage's OpenAPI integration.
+2026-12-29T04:39:43.877Z,Soenneker.AlphaVantage.OpenApiClient,11.0.1,Jake Soenneker,A generated Kiota client for Alpha Vantage MCP tools.
+2026-12-29T04:40:23.433Z,Kruved.WhatsApp.Client,1.0.0,Kruved,"WhatsApp Business Cloud API client library supporting messaging, media, templates, QR codes, analytics, conversational components, calling, CSV batch sending, and webhook verification/parsing."
