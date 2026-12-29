@@ -1,0 +1,17 @@
+created_at,package,version,authors,description
+2026-12-29T02:23:47.103Z,DotSeal.AspNetCore.SignalR.PostgreSQL,0.1.0,DotSeal,Provides scale-out support for ASP.NET Core SignalR using PostgreSQL LISTEN/NOTIFY.
+2026-12-29T02:36:49.757Z,Provide.Telemetry.AspNetCore,0.13.0,provide.io,ASP.NET Core request tracing and HTTP duration metrics for Provide.Telemetry.
+2026-12-29T02:44:29.623Z,Wolfgang.AuditTrail.AspNetCore,0.6.0,Chris Wolfgang,"ASP.NET Core user provider for Wolfgang.AuditTrail. Records the user signed in to the current request on every audit row, with a configurable user id claim, on-behalf-of claim and fallback user."
+2026-12-29T02:44:37.983Z,Universal.Operative.Sdk.Remoting,1.1.0,Andrew Ong,Transport-neutral contracts and hosting for the Operative remote protocol.
+2026-12-29T02:44:48.327Z,Universal.Operative.Sdk.Remoting.AspNetCore,1.1.0,Andrew Ong,ASP.NET Core HTTP and SSE endpoints for Operative remoting.
+2026-12-29T02:44:59.583Z,Universal.Operative.Sdk.Remoting.Tools,1.1.0,Andrew Ong,SDK tool proxies and client-owned tool hosting for Operative remoting.
+2026-12-29T02:49:05.63Z,Wslc.Testcontainers.Modules.AzureServiceBus,0.11.0,Nick Nadolski,"Azure Service Bus emulator module for Wslc.Testcontainers, with a managed SQL Server backend."
+2026-12-29T02:53:41.16Z,NetPowerON.Network.Abstractions,0.0.0.9,Darren King,Package Description
+2026-12-29T02:57:51.74Z,Muonroi.Pdf.Fonts.NotoArabic,1.0.0,Le Anh Phi,Optional Noto Naskh Arabic Regular/Bold embedded font pack (SIL OFL-1.1) and IFontFallbackProvider for Muonroi.Pdf. Register with AddNotoArabicFonts() so Arabic text falls back to Naskh shaping instead of .notdef.
+2026-12-29T02:57:52.673Z,Muonroi.Pdf.Fonts.NotoEmoji,1.0.0,Le Anh Phi,Optional Noto Emoji (monochrome) Regular/Bold embedded font pack (SIL OFL-1.1) and IFontFallbackProvider for Muonroi.Pdf. Register with AddNotoEmojiFonts() so emoji codepoints fall back to outline glyphs instead of .notdef.
+2026-12-29T02:57:54.34Z,Muonroi.Pdf.Fonts.Liberation,1.0.0,Le Anh Phi,"Optional Liberation Sans, Serif, and Mono embedded font pack (SIL OFL-1.1) and IFontResolver for Muonroi.Pdf. Pair with PdfEmbedBundledFonts=false to slim Muonroi.Pdf by ~3.8 MB."
+2026-12-29T02:58:01.007Z,Muonroi.Pdf.Extensions.Muonroi,1.0.0,Le Anh Phi,"Thin Muonroi ecosystem bridge for Muonroi.Pdf: wires Muonroi.Logging, ITenantContext telemetry tagging, and OtelSetup telemetry descriptor discovery."
+2026-12-29T02:58:05.23Z,Muonroi.Pdf.Fonts.NotoCjk,1.0.0,Le Anh Phi,"Optional Noto Sans SC Regular/Bold embedded font pack (SIL OFL-1.1, ~21 MB) and IFontFallbackProvider for Muonroi.Pdf. Register with AddNotoCjkFonts() so Simplified Chinese / common CJK text falls back to real glyphs instead of .notdef."
+2026-12-29T03:04:05.85Z,GeWuYou.GFramework.Godot.Testing,4.1.0,gewuyou,"Headless scene-stepping, input simulation, and deterministic acceptance test harness for Godot 4.8 .NET projects using GFramework."
+2026-12-29T03:08:07.857Z,Okisioli.Internals.Git,0.1.0,Okisioli.Internals.Git,Local Git discovery and queries maintained for Buildup and related tools.
+2026-12-29T03:12:25.867Z,WASU.Plugin.MCP.DNC,26.1229.11,WASU.Plugin.MCP.DNC,Package Description

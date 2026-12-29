@@ -12,22 +12,30 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 02:18 UTC
+## Latest list — 2026-12-29 03:20 UTC
 
-New packages created between 2026-12-29 01:19 UTC and 2026-12-29 02:18 UTC.
+New packages created between 2026-12-29 02:18 UTC and 2026-12-29 03:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-29T02-18-51-064897Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-29T03-20-02-766554Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-29 01:24:48 | [cffrm.net.Extras.RestClient](https://www.nuget.org/packages/cffrm.net.Extras.RestClient) | 2.1.0 | frm.Extras.RestClient | 2.1.0 重构移植 restApiClient.ext 至 cffrm.net.Extras.RestClient：对齐 net8.0/net9.0/net… |
-| 2026-12-29 01:26:44 | [OmniBuf.Unity.SourceGenerator](https://www.nuget.org/packages/OmniBuf.Unity.SourceGenerator) | 0.1.0 | OmniBuf Contributors | Roslyn incremental source generator for OmniBuf Unity [OmniBufMessage] partial… |
-| 2026-12-29 01:26:45 | [OmniBuf.Unity.Core](https://www.nuget.org/packages/OmniBuf.Unity.Core) | 0.1.0 | OmniBuf Contributors | Zero-dependency, IL2CPP and AOT-safe OmniBuf binary serialization runtime for U… |
-| 2026-12-29 01:38:37 | [Postgres.Tools.Net](https://www.nuget.org/packages/Postgres.Tools.Net) | 1.0.0-beta02 | Jeremy Morren | Backup and restore PostgreSQL databases: runs pg_dump and pg_restore of the rig… |
-| 2026-12-29 01:41:52 | [ShirabeNetwork.Kanade](https://www.nuget.org/packages/ShirabeNetwork.Kanade) | 0.4.0-beta | ShirabeNetwork | A kanade client inside of your program. Experimental. |
-| 2026-12-29 01:43:55 | [Pipewright](https://www.nuget.org/packages/Pipewright) | 0.1.0-alpha | Pipewright contributors | Free and open source mediator for .NET: requests, notifications, streams and pi… |
-| 2026-12-29 02:12:06 | [Lpdf](https://www.nuget.org/packages/Lpdf) | 0.41.0 | lpdf.io | Lpdf C# SDK: render PDF documents from XML or from code. With data binding, PDF… |
-| 2026-12-29 02:12:59 | [EricksonLopez.Messaging.Idempotency](https://www.nuget.org/packages/EricksonLopez.Messaging.Idempotency) | 3.0.0 | Erickson Lopez | Distributed idempotency and deduplication bridge for EricksonLopez.Messaging ec… |
+| 2026-12-29 02:23:47 | [DotSeal.AspNetCore.SignalR.PostgreSQL](https://www.nuget.org/packages/DotSeal.AspNetCore.SignalR.PostgreSQL) | 0.1.0 | DotSeal | Provides scale-out support for ASP.NET Core SignalR using PostgreSQL LISTEN/NOT… |
+| 2026-12-29 02:36:49 | [Provide.Telemetry.AspNetCore](https://www.nuget.org/packages/Provide.Telemetry.AspNetCore) | 0.13.0 | provide.io | ASP.NET Core request tracing and HTTP duration metrics for Provide.Telemetry. |
+| 2026-12-29 02:44:29 | [Wolfgang.AuditTrail.AspNetCore](https://www.nuget.org/packages/Wolfgang.AuditTrail.AspNetCore) | 0.6.0 | Chris Wolfgang | ASP.NET Core user provider for Wolfgang.AuditTrail. Records the user signed in… |
+| 2026-12-29 02:44:37 | [Universal.Operative.Sdk.Remoting](https://www.nuget.org/packages/Universal.Operative.Sdk.Remoting) | 1.1.0 | Andrew Ong | Transport-neutral contracts and hosting for the Operative remote protocol. |
+| 2026-12-29 02:44:48 | [Universal.Operative.Sdk.Remoting.AspNetCore](https://www.nuget.org/packages/Universal.Operative.Sdk.Remoting.AspNetCore) | 1.1.0 | Andrew Ong | ASP.NET Core HTTP and SSE endpoints for Operative remoting. |
+| 2026-12-29 02:44:59 | [Universal.Operative.Sdk.Remoting.Tools](https://www.nuget.org/packages/Universal.Operative.Sdk.Remoting.Tools) | 1.1.0 | Andrew Ong | SDK tool proxies and client-owned tool hosting for Operative remoting. |
+| 2026-12-29 02:49:05 | [Wslc.Testcontainers.Modules.AzureServiceBus](https://www.nuget.org/packages/Wslc.Testcontainers.Modules.AzureServiceBus) | 0.11.0 | Nick Nadolski | Azure Service Bus emulator module for Wslc.Testcontainers, with a managed SQL S… |
+| 2026-12-29 02:53:41 | [NetPowerON.Network.Abstractions](https://www.nuget.org/packages/NetPowerON.Network.Abstractions) | 0.0.0.9 | Darren King | Package Description |
+| 2026-12-29 02:57:51 | [Muonroi.Pdf.Fonts.NotoArabic](https://www.nuget.org/packages/Muonroi.Pdf.Fonts.NotoArabic) | 1.0.0 | Le Anh Phi | Optional Noto Naskh Arabic Regular/Bold embedded font pack (SIL OFL-1.1) and IF… |
+| 2026-12-29 02:57:52 | [Muonroi.Pdf.Fonts.NotoEmoji](https://www.nuget.org/packages/Muonroi.Pdf.Fonts.NotoEmoji) | 1.0.0 | Le Anh Phi | Optional Noto Emoji (monochrome) Regular/Bold embedded font pack (SIL OFL-1.1)… |
+| 2026-12-29 02:57:54 | [Muonroi.Pdf.Fonts.Liberation](https://www.nuget.org/packages/Muonroi.Pdf.Fonts.Liberation) | 1.0.0 | Le Anh Phi | Optional Liberation Sans, Serif, and Mono embedded font pack (SIL OFL-1.1) and… |
+| 2026-12-29 02:58:01 | [Muonroi.Pdf.Extensions.Muonroi](https://www.nuget.org/packages/Muonroi.Pdf.Extensions.Muonroi) | 1.0.0 | Le Anh Phi | Thin Muonroi ecosystem bridge for Muonroi.Pdf: wires Muonroi.Logging, ITenantCo… |
+| 2026-12-29 02:58:05 | [Muonroi.Pdf.Fonts.NotoCjk](https://www.nuget.org/packages/Muonroi.Pdf.Fonts.NotoCjk) | 1.0.0 | Le Anh Phi | Optional Noto Sans SC Regular/Bold embedded font pack (SIL OFL-1.1, ~21 MB) and… |
+| 2026-12-29 03:04:05 | [GeWuYou.GFramework.Godot.Testing](https://www.nuget.org/packages/GeWuYou.GFramework.Godot.Testing) | 4.1.0 | gewuyou | Headless scene-stepping, input simulation, and deterministic acceptance test ha… |
+| 2026-12-29 03:08:07 | [Okisioli.Internals.Git](https://www.nuget.org/packages/Okisioli.Internals.Git) | 0.1.0 | Okisioli.Internals.Git | Local Git discovery and queries maintained for Buildup and related tools. |
+| 2026-12-29 03:12:25 | [WASU.Plugin.MCP.DNC](https://www.nuget.org/packages/WASU.Plugin.MCP.DNC) | 26.1229.11 | WASU.Plugin.MCP.DNC | Package Description |
 
 ## Data source
 
