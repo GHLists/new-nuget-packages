@@ -12,28 +12,38 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 12:21 UTC
+## Latest list — 2026-12-29 13:19 UTC
 
-New packages created between 2026-12-29 11:20 UTC and 2026-12-29 12:21 UTC.
+New packages created between 2026-12-29 12:21 UTC and 2026-12-29 13:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-29T12-21-33-920419Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-29T13-19-15-655597Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-29 11:26:07 | [S3Sharp.RustFSRdma](https://www.nuget.org/packages/S3Sharp.RustFSRdma) | 1.1.0 | GXR | RustFS RDMA transfers for .NET 8, 9, 10 and 11 on Linux x64 only. Requires a NI… |
-| 2026-12-29 11:26:14 | [S3Sharp.RustFSRdma.ILGPU](https://www.nuget.org/packages/S3Sharp.RustFSRdma.ILGPU) | 1.1.0 | GXR | ILGPU adapter for S3Sharp.RustFSRdma on .NET 8, 9, 10 and 11. RustFS RDMA is su… |
-| 2026-12-29 11:31:20 | [G4.Xpath.Swing](https://www.nuget.org/packages/G4.Xpath.Swing) | 2026.12.29.18 | G4™ API Community | XPath 3.1 for Java Swing. Finds controls in a copied control tree through a sma… |
-| 2026-12-29 11:35:22 | [BitMagic.Ca65Export](https://www.nuget.org/packages/BitMagic.Ca65Export) | 0.1.0 | Yazwh0 | Command line for BitMagic.Ca65Export: builds a BitMagic project and exports one… |
-| 2026-12-29 11:35:41 | [Xtarwall.XDefend.Console](https://www.nuget.org/packages/Xtarwall.XDefend.Console) | 0.1.0 | Bhawesh Tibrewal | The Xtarwall console plug-in for the XDefend .NET guard (Xtarwall.XDefend): sig… |
-| 2026-12-29 11:42:04 | [SkyCD.Runtime.PluginMarketplace](https://www.nuget.org/packages/SkyCD.Runtime.PluginMarketplace) | 0.1.0 | SkyCD contributors | Plugin marketplace, installation and runtime library for any .NET application. |
-| 2026-12-29 11:51:33 | [Semanticus.Dax.Formatting](https://www.nuget.org/packages/Semanticus.Dax.Formatting) | 1.3.0 | Kane Snyder | Offline, zero-network, MIT C# DAX formatter built on Semanticus.Dax. Preserves… |
-| 2026-12-29 11:51:33 | [Semanticus.Dax.Analysis](https://www.nuget.org/packages/Semanticus.Dax.Analysis) | 1.4.0 | Kane Snyder | Offline, zero-dependency MIT DAX lexical scope analysis, dependency extraction,… |
-| 2026-12-29 11:53:44 | [MicroVM.NET.Runtime.win-x64](https://www.nuget.org/packages/MicroVM.NET.Runtime.win-x64) | 1.0.0 | Vishvaka Ranasinghe | Native runtime for MicroVM.NET on Windows x64: OpenVMM (MIT), a Linux guest ker… |
-| 2026-12-29 11:53:58 | [MicroVM.NET.Runtime.osx-arm64](https://www.nuget.org/packages/MicroVM.NET.Runtime.osx-arm64) | 1.0.0 | Vishvaka Ranasinghe | Native runtime for MicroVM.NET on macOS with Apple silicon: OpenVMM (MIT), a Li… |
-| 2026-12-29 11:54:32 | [MicroVM.NET.Runtime.linux-x64](https://www.nuget.org/packages/MicroVM.NET.Runtime.linux-x64) | 1.0.0 | Vishvaka Ranasinghe | Native runtime for MicroVM.NET on Linux x64 with KVM: OpenVMM (MIT), a Linux gu… |
-| 2026-12-29 11:54:52 | [MicroVM.NET.Runtime.linux-arm64](https://www.nuget.org/packages/MicroVM.NET.Runtime.linux-arm64) | 1.0.0 | Vishvaka Ranasinghe | Native runtime for MicroVM.NET on Linux arm64 with KVM: OpenVMM (MIT), a Linux… |
-| 2026-12-29 11:55:11 | [MicroVM.NET](https://www.nuget.org/packages/MicroVM.NET) | 1.0.0 | Vishvaka Ranasinghe | Boot Docker/OCI images as Linux VMs from .NET, with OpenVMM as the VMM: run com… |
-| 2026-12-29 12:09:38 | [SkyCD.Runtime.Environments](https://www.nuget.org/packages/SkyCD.Runtime.Environments) | 0.1.0 | SkyCD contributors | Headless execution environment management for .NET applications. |
+| 2026-12-29 12:27:43 | [Soenneker.Equibles.OpenApiClientUtil](https://www.nuget.org/packages/Soenneker.Equibles.OpenApiClientUtil) | 11.0.1 | Jake Soenneker | A dependency injection utility for the typed Equibles client. |
+| 2026-12-29 12:28:25 | [Soenneker.OpenFda.HttpClients](https://www.nuget.org/packages/Soenneker.OpenFda.HttpClients) | 11.0.1 | Jake Soenneker | A thread-safe singleton HttpClient for OpenFda's OpenAPI integration. |
+| 2026-12-29 12:28:44 | [Soenneker.OpenFda.OpenApiClient](https://www.nuget.org/packages/Soenneker.OpenFda.OpenApiClient) | 11.0.1 | Jake Soenneker | A generated OpenAPI client for openFDA. |
+| 2026-12-29 12:31:34 | [ABox.AppHost](https://www.nuget.org/packages/ABox.AppHost) | 0.1.0 | ABox-labs | A host-agnostic entry point for .NET apps and libraries: app builder, app lifec… |
+| 2026-12-29 12:31:34 | [ABox.AppHost.Wrapper](https://www.nuget.org/packages/ABox.AppHost.Wrapper) | 0.1.0 | ABox-labs | The wrapper of AppHost: the build of a library makes an app that runs the libra… |
+| 2026-12-29 12:31:34 | [ABox.AppHost.Console](https://www.nuget.org/packages/ABox.AppHost.Console) | 0.1.0 | ABox-labs | The console host of AppHost: one operation from the command line. |
+| 2026-12-29 12:31:34 | [ABox.AppHost.Pipe](https://www.nuget.org/packages/ABox.AppHost.Pipe) | 0.1.0 | ABox-labs | The pipe host of AppHost: operations as JSON lines on the standard input and ou… |
+| 2026-12-29 12:31:35 | [ABox.AppHost.Sdk](https://www.nuget.org/packages/ABox.AppHost.Sdk) | 0.1.0 | ABox-labs | The MSBuild SDK of AppHost: it adds the host packages of apphost.json to an app. |
+| 2026-12-29 12:31:35 | [ABox.AppHost.Mcp](https://www.nuget.org/packages/ABox.AppHost.Mcp) | 0.1.0 | ABox-labs | The MCP host of AppHost: one MCP tool for each operation. |
+| 2026-12-29 12:31:35 | [ABox.AppHost.Web](https://www.nuget.org/packages/ABox.AppHost.Web) | 0.1.0 | ABox-labs | The web host of AppHost: one HTTP endpoint for each operation. |
+| 2026-12-29 12:40:29 | [Soenneker.RaspberryTrades.HttpClients](https://www.nuget.org/packages/Soenneker.RaspberryTrades.HttpClients) | 11.0.1 | Jake Soenneker | A thread-safe singleton HttpClient for RaspberryTrades's OpenAPI integration. |
+| 2026-12-29 12:40:38 | [Soenneker.VeritasData.HttpClients](https://www.nuget.org/packages/Soenneker.VeritasData.HttpClients) | 11.0.1 | Jake Soenneker | A thread-safe singleton HttpClient for VeritasData's OpenAPI integration. |
+| 2026-12-29 12:40:43 | [Soenneker.Sampoq.HttpClients](https://www.nuget.org/packages/Soenneker.Sampoq.HttpClients) | 11.0.1 | Jake Soenneker | A thread-safe singleton HttpClient for Sampoq's OpenAPI integration. |
+| 2026-12-29 12:40:48 | [Soenneker.Sampoq.OpenApiClient](https://www.nuget.org/packages/Soenneker.Sampoq.OpenApiClient) | 11.0.1 | Jake Soenneker | A generated OpenAPI client for Sampoq. |
+| 2026-12-29 12:40:49 | [Soenneker.RaspberryTrades.OpenApiClient](https://www.nuget.org/packages/Soenneker.RaspberryTrades.OpenApiClient) | 11.0.1 | Jake Soenneker | A generated OpenAPI client for RaspberryTrades. |
+| 2026-12-29 12:40:51 | [Soenneker.StockFit.HttpClients](https://www.nuget.org/packages/Soenneker.StockFit.HttpClients) | 11.0.1 | Jake Soenneker | A thread-safe singleton HttpClient for StockFit's OpenAPI integration. |
+| 2026-12-29 12:40:52 | [Soenneker.VeritasData.OpenApiClient](https://www.nuget.org/packages/Soenneker.VeritasData.OpenApiClient) | 11.0.1 | Jake Soenneker | A generated OpenAPI client for VeritasData. |
+| 2026-12-29 12:41:11 | [Soenneker.StockFit.OpenApiClient](https://www.nuget.org/packages/Soenneker.StockFit.OpenApiClient) | 11.0.2 | Jake Soenneker | A generated OpenAPI client for StockFit. |
+| 2026-12-29 12:48:49 | [Soenneker.VeritasData.OpenApiClientUtil](https://www.nuget.org/packages/Soenneker.VeritasData.OpenApiClientUtil) | 11.0.1 | Jake Soenneker | A thread-safe utility for obtaining VeritasData's OpenApiClient singleton. |
+| 2026-12-29 12:57:36 | [CloudPrint](https://www.nuget.org/packages/CloudPrint) | 0.1.0 | CloudPrint | Print PDFs, labels and receipts from C# and .NET. Discover printers, track prin… |
+| 2026-12-29 12:58:39 | [Soenneker.RaspberryTrades.OpenApiClientUtil](https://www.nuget.org/packages/Soenneker.RaspberryTrades.OpenApiClientUtil) | 11.0.1 | Jake Soenneker | A thread-safe utility for obtaining RaspberryTrades's OpenApiClient singleton. |
+| 2026-12-29 12:59:20 | [Soenneker.Sampoq.OpenApiClientUtil](https://www.nuget.org/packages/Soenneker.Sampoq.OpenApiClientUtil) | 11.0.1 | Jake Soenneker | A thread-safe utility for obtaining Sampoq's OpenApiClient singleton. |
+| 2026-12-29 12:59:30 | [Soenneker.StockFit.OpenApiClientUtil](https://www.nuget.org/packages/Soenneker.StockFit.OpenApiClientUtil) | 11.0.1 | Jake Soenneker | A thread-safe utility for obtaining StockFit's OpenApiClient singleton. |
+| 2026-12-29 13:00:30 | [EricksonLopez.DapperExtensions.Analyzers](https://www.nuget.org/packages/EricksonLopez.DapperExtensions.Analyzers) | 3.0.0 | Erickson Lopez | Roslyn compile-time analyzers for EricksonLopez.DapperExtensions enforcing Nati… |
 
 ## Data source
 

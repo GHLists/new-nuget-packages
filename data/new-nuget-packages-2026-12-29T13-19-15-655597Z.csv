@@ -1,0 +1,25 @@
+created_at,package,version,authors,description
+2026-12-29T12:27:43.133Z,Soenneker.Equibles.OpenApiClientUtil,11.0.1,Jake Soenneker,A dependency injection utility for the typed Equibles client.
+2026-12-29T12:28:25.643Z,Soenneker.OpenFda.HttpClients,11.0.1,Jake Soenneker,A thread-safe singleton HttpClient for OpenFda's OpenAPI integration.
+2026-12-29T12:28:44.353Z,Soenneker.OpenFda.OpenApiClient,11.0.1,Jake Soenneker,A generated OpenAPI client for openFDA.
+2026-12-29T12:31:34.21Z,ABox.AppHost,0.1.0,ABox-labs,"A host-agnostic entry point for .NET apps and libraries: app builder, app lifecycle, operations and routing."
+2026-12-29T12:31:34.44Z,ABox.AppHost.Wrapper,0.1.0,ABox-labs,The wrapper of AppHost: the build of a library makes an app that runs the library on the hosts of apphost.json.
+2026-12-29T12:31:34.74Z,ABox.AppHost.Console,0.1.0,ABox-labs,The console host of AppHost: one operation from the command line.
+2026-12-29T12:31:34.99Z,ABox.AppHost.Pipe,0.1.0,ABox-labs,The pipe host of AppHost: operations as JSON lines on the standard input and output.
+2026-12-29T12:31:35.207Z,ABox.AppHost.Sdk,0.1.0,ABox-labs,The MSBuild SDK of AppHost: it adds the host packages of apphost.json to an app.
+2026-12-29T12:31:35.427Z,ABox.AppHost.Mcp,0.1.0,ABox-labs,The MCP host of AppHost: one MCP tool for each operation.
+2026-12-29T12:31:35.633Z,ABox.AppHost.Web,0.1.0,ABox-labs,The web host of AppHost: one HTTP endpoint for each operation.
+2026-12-29T12:40:29.46Z,Soenneker.RaspberryTrades.HttpClients,11.0.1,Jake Soenneker,A thread-safe singleton HttpClient for RaspberryTrades's OpenAPI integration.
+2026-12-29T12:40:38.757Z,Soenneker.VeritasData.HttpClients,11.0.1,Jake Soenneker,A thread-safe singleton HttpClient for VeritasData's OpenAPI integration.
+2026-12-29T12:40:43.377Z,Soenneker.Sampoq.HttpClients,11.0.1,Jake Soenneker,A thread-safe singleton HttpClient for Sampoq's OpenAPI integration.
+2026-12-29T12:40:48.46Z,Soenneker.Sampoq.OpenApiClient,11.0.1,Jake Soenneker,A generated OpenAPI client for Sampoq.
+2026-12-29T12:40:49.497Z,Soenneker.RaspberryTrades.OpenApiClient,11.0.1,Jake Soenneker,A generated OpenAPI client for RaspberryTrades.
+2026-12-29T12:40:51.373Z,Soenneker.StockFit.HttpClients,11.0.1,Jake Soenneker,A thread-safe singleton HttpClient for StockFit's OpenAPI integration.
+2026-12-29T12:40:52.587Z,Soenneker.VeritasData.OpenApiClient,11.0.1,Jake Soenneker,A generated OpenAPI client for VeritasData.
+2026-12-29T12:41:11.763Z,Soenneker.StockFit.OpenApiClient,11.0.2,Jake Soenneker,A generated OpenAPI client for StockFit.
+2026-12-29T12:48:49.54Z,Soenneker.VeritasData.OpenApiClientUtil,11.0.1,Jake Soenneker,A thread-safe utility for obtaining VeritasData's OpenApiClient singleton.
+2026-12-29T12:57:36.073Z,CloudPrint,0.1.0,CloudPrint,"Print PDFs, labels and receipts from C# and .NET. Discover printers, track print jobs and manage customer accounts with CloudPrint."
+2026-12-29T12:58:39.3Z,Soenneker.RaspberryTrades.OpenApiClientUtil,11.0.1,Jake Soenneker,A thread-safe utility for obtaining RaspberryTrades's OpenApiClient singleton.
+2026-12-29T12:59:20.36Z,Soenneker.Sampoq.OpenApiClientUtil,11.0.1,Jake Soenneker,A thread-safe utility for obtaining Sampoq's OpenApiClient singleton.
+2026-12-29T12:59:30.603Z,Soenneker.StockFit.OpenApiClientUtil,11.0.1,Jake Soenneker,A thread-safe utility for obtaining StockFit's OpenApiClient singleton.
+2026-12-29T13:00:30.883Z,EricksonLopez.DapperExtensions.Analyzers,3.0.0,Erickson Lopez,Roslyn compile-time analyzers for EricksonLopez.DapperExtensions enforcing Native AOT safety and banning untyped dynamic Dapper queries (EL_DAP001).
