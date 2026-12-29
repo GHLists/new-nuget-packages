@@ -12,30 +12,29 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 03:20 UTC
+## Latest list — 2026-12-29 04:21 UTC
 
-New packages created between 2026-12-29 02:18 UTC and 2026-12-29 03:20 UTC.
+New packages created between 2026-12-29 03:20 UTC and 2026-12-29 04:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-29T03-20-02-766554Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-29T04-21-54-278589Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-29 02:23:47 | [DotSeal.AspNetCore.SignalR.PostgreSQL](https://www.nuget.org/packages/DotSeal.AspNetCore.SignalR.PostgreSQL) | 0.1.0 | DotSeal | Provides scale-out support for ASP.NET Core SignalR using PostgreSQL LISTEN/NOT… |
-| 2026-12-29 02:36:49 | [Provide.Telemetry.AspNetCore](https://www.nuget.org/packages/Provide.Telemetry.AspNetCore) | 0.13.0 | provide.io | ASP.NET Core request tracing and HTTP duration metrics for Provide.Telemetry. |
-| 2026-12-29 02:44:29 | [Wolfgang.AuditTrail.AspNetCore](https://www.nuget.org/packages/Wolfgang.AuditTrail.AspNetCore) | 0.6.0 | Chris Wolfgang | ASP.NET Core user provider for Wolfgang.AuditTrail. Records the user signed in… |
-| 2026-12-29 02:44:37 | [Universal.Operative.Sdk.Remoting](https://www.nuget.org/packages/Universal.Operative.Sdk.Remoting) | 1.1.0 | Andrew Ong | Transport-neutral contracts and hosting for the Operative remote protocol. |
-| 2026-12-29 02:44:48 | [Universal.Operative.Sdk.Remoting.AspNetCore](https://www.nuget.org/packages/Universal.Operative.Sdk.Remoting.AspNetCore) | 1.1.0 | Andrew Ong | ASP.NET Core HTTP and SSE endpoints for Operative remoting. |
-| 2026-12-29 02:44:59 | [Universal.Operative.Sdk.Remoting.Tools](https://www.nuget.org/packages/Universal.Operative.Sdk.Remoting.Tools) | 1.1.0 | Andrew Ong | SDK tool proxies and client-owned tool hosting for Operative remoting. |
-| 2026-12-29 02:49:05 | [Wslc.Testcontainers.Modules.AzureServiceBus](https://www.nuget.org/packages/Wslc.Testcontainers.Modules.AzureServiceBus) | 0.11.0 | Nick Nadolski | Azure Service Bus emulator module for Wslc.Testcontainers, with a managed SQL S… |
-| 2026-12-29 02:53:41 | [NetPowerON.Network.Abstractions](https://www.nuget.org/packages/NetPowerON.Network.Abstractions) | 0.0.0.9 | Darren King | Package Description |
-| 2026-12-29 02:57:51 | [Muonroi.Pdf.Fonts.NotoArabic](https://www.nuget.org/packages/Muonroi.Pdf.Fonts.NotoArabic) | 1.0.0 | Le Anh Phi | Optional Noto Naskh Arabic Regular/Bold embedded font pack (SIL OFL-1.1) and IF… |
-| 2026-12-29 02:57:52 | [Muonroi.Pdf.Fonts.NotoEmoji](https://www.nuget.org/packages/Muonroi.Pdf.Fonts.NotoEmoji) | 1.0.0 | Le Anh Phi | Optional Noto Emoji (monochrome) Regular/Bold embedded font pack (SIL OFL-1.1)… |
-| 2026-12-29 02:57:54 | [Muonroi.Pdf.Fonts.Liberation](https://www.nuget.org/packages/Muonroi.Pdf.Fonts.Liberation) | 1.0.0 | Le Anh Phi | Optional Liberation Sans, Serif, and Mono embedded font pack (SIL OFL-1.1) and… |
-| 2026-12-29 02:58:01 | [Muonroi.Pdf.Extensions.Muonroi](https://www.nuget.org/packages/Muonroi.Pdf.Extensions.Muonroi) | 1.0.0 | Le Anh Phi | Thin Muonroi ecosystem bridge for Muonroi.Pdf: wires Muonroi.Logging, ITenantCo… |
-| 2026-12-29 02:58:05 | [Muonroi.Pdf.Fonts.NotoCjk](https://www.nuget.org/packages/Muonroi.Pdf.Fonts.NotoCjk) | 1.0.0 | Le Anh Phi | Optional Noto Sans SC Regular/Bold embedded font pack (SIL OFL-1.1, ~21 MB) and… |
-| 2026-12-29 03:04:05 | [GeWuYou.GFramework.Godot.Testing](https://www.nuget.org/packages/GeWuYou.GFramework.Godot.Testing) | 4.1.0 | gewuyou | Headless scene-stepping, input simulation, and deterministic acceptance test ha… |
-| 2026-12-29 03:08:07 | [Okisioli.Internals.Git](https://www.nuget.org/packages/Okisioli.Internals.Git) | 0.1.0 | Okisioli.Internals.Git | Local Git discovery and queries maintained for Buildup and related tools. |
-| 2026-12-29 03:12:25 | [WASU.Plugin.MCP.DNC](https://www.nuget.org/packages/WASU.Plugin.MCP.DNC) | 26.1229.11 | WASU.Plugin.MCP.DNC | Package Description |
+| 2026-12-29 03:24:35 | [NetPowerON.Network](https://www.nuget.org/packages/NetPowerON.Network) | 0.0.0.9 | Darren King | Package Description |
+| 2026-12-29 03:40:56 | [PasteApeart.Domain.Audit](https://www.nuget.org/packages/PasteApeart.Domain.Audit) | 26.12.24 | PasteApeart.Domain.Audit | Package Description |
+| 2026-12-29 03:41:41 | [PasteApeart.Application.Contracts.Audit](https://www.nuget.org/packages/PasteApeart.Application.Contracts.Audit) | 26.12.24 | PasteApeart.Application.Contr… | Package Description |
+| 2026-12-29 03:41:56 | [PasteApeart.Application.Contracts.MCP](https://www.nuget.org/packages/PasteApeart.Application.Contracts.MCP) | 26.12.24 | PasteApeart.Application.Contr… | Package Description |
+| 2026-12-29 03:42:21 | [PasteApeart.Domain.MCP](https://www.nuget.org/packages/PasteApeart.Domain.MCP) | 26.12.24 | PasteApeart.Domain.MCP | Package Description |
+| 2026-12-29 03:42:33 | [PasteApeart.EntityFrameworkCore.Audit](https://www.nuget.org/packages/PasteApeart.EntityFrameworkCore.Audit) | 26.12.24 | PasteApeart.EntityFrameworkCo… | Package Description |
+| 2026-12-29 03:42:46 | [PasteApeart.EntityFrameworkCore.MCP](https://www.nuget.org/packages/PasteApeart.EntityFrameworkCore.MCP) | 26.12.24 | PasteApeart.EntityFrameworkCo… | Package Description |
+| 2026-12-29 03:42:58 | [PasteApeart.Handler.Audit](https://www.nuget.org/packages/PasteApeart.Handler.Audit) | 26.12.24 | PasteApeart.Handler.Audit | Package Description |
+| 2026-12-29 03:43:11 | [PasteApeart.Handler.MCP](https://www.nuget.org/packages/PasteApeart.Handler.MCP) | 26.12.24 | PasteApeart.Handler.MCP | Package Description |
+| 2026-12-29 03:47:31 | [Heroes.StormData](https://www.nuget.org/packages/Heroes.StormData) | 2.0.0 | Kevin Oliva | Loads and reads the Heroes of the Storm game data (XML, gamestrings, styles, an… |
+| 2026-12-29 03:53:45 | [Ereoz.Forge](https://www.nuget.org/packages/Ereoz.Forge) | 0.1.0 | Denis Plotnikov | WPF MVVM Framework |
+| 2026-12-29 04:07:03 | [Gua.Stride](https://www.nuget.org/packages/Gua.Stride) | 1.5.5 | Gua contributors | Expose standard full-screen Stride UI controls to Gua Inspector and external te… |
+| 2026-12-29 04:07:10 | [Gua.Testing.Stride](https://www.nuget.org/packages/Gua.Testing.Stride) | 1.5.5 | Gua contributors | Launch or attach to a prebuilt Windows Stride game from external .NET tests usi… |
+| 2026-12-29 04:08:19 | [Shz.OpenTelemetry](https://www.nuget.org/packages/Shz.OpenTelemetry) | 0.5.1 | Shizaki | Traces, metrics and logs over OTLP in one line, including PostgreSQL, RabbitMQ… |
+| 2026-12-29 04:10:54 | [Kyo.Libs.YouTubeMusic](https://www.nuget.org/packages/Kyo.Libs.YouTubeMusic) | 0.1.0 | Chris Sauermann | Reads artists, their releases, songs, release dates and covers from YouTube Mus… |
 
 ## Data source
 
