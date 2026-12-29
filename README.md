@@ -12,15 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 08:21 UTC
+## Latest list — 2026-12-29 09:21 UTC
 
-New packages created between 2026-12-29 07:20 UTC and 2026-12-29 08:21 UTC.
+New packages created between 2026-12-29 08:21 UTC and 2026-12-29 09:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-29T08-21-53-873627Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-29T09-21-46-374623Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-29 07:24:52 | [YaAdmin.Template](https://www.nuget.org/packages/YaAdmin.Template) | 1.1.1 | YaAdmin | 基于 ASP.NET Core 10 + Clean Architecture + Vue3 的企业级后端管理系统模板，含 JWT 认证、用户/角色/权限/字… |
+| 2026-12-29 08:27:08 | [ZenzInfer](https://www.nuget.org/packages/ZenzInfer) | 0.1.0 | nuskey | A fast inference engine for Japanese IME Zenz v3 GGUF models. |
+| 2026-12-29 08:35:11 | [Mutualzz.ApiTypes](https://www.nuget.org/packages/Mutualzz.ApiTypes) | 0.1.0 | Mutualzz | Names, numbers and routes of the Mutualzz bot API |
+| 2026-12-29 08:42:45 | [ahmedtaha.PsPublisherE2eTest](https://www.nuget.org/packages/ahmedtaha.PsPublisherE2eTest) | 1.0.0-t202612290842… | Dynatrace | Test package for the Promotion Service NuGet publish workflow. Do not use. |
+| 2026-12-29 08:46:15 | [Collares.AspNetCore](https://www.nuget.org/packages/Collares.AspNetCore) | 0.0.3 | mrstefangrimm | ASP.NET Core URL helper extensions for Collares HATEOAS responses. |
+| 2026-12-29 08:47:45 | [IqdExchangeRates.QamarPlaywright](https://www.nuget.org/packages/IqdExchangeRates.QamarPlaywright) | 1.1.0 | TheKurdishProgrammer | Optional hourly Qamar Alfajr sell quotes for IqdExchangeRates using Playwright… |
+| 2026-12-29 09:09:29 | [Docker.DotNet.Enhanced.Ssh](https://www.nuget.org/packages/Docker.DotNet.Enhanced.Ssh) | 4.7.0 | Docker.DotNet.Ssh | A Docker.DotNet transport implementation for SSH Docker Engine connections. |
 
 ## Data source
 
