@@ -12,18 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 07:20 UTC
+## Latest list — 2026-12-29 08:21 UTC
 
-New packages created between 2026-12-29 06:19 UTC and 2026-12-29 07:20 UTC.
+New packages created between 2026-12-29 07:20 UTC and 2026-12-29 08:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-29T07-20-17-926388Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-29T08-21-53-873627Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-29 06:23:39 | [CrossTML](https://www.nuget.org/packages/CrossTML) | 1.0.0 | CrossTML | Provides shared functionality to tModLoader mods that wouldn't fit into tML. No… |
-| 2026-12-29 06:41:36 | [AlibabaCloud.SDK.Health20261215](https://www.nuget.org/packages/AlibabaCloud.SDK.Health20261215) | 1.0.0 | Alibaba Cloud | Alibaba Cloud Health (20261215) SDK Library for .NET |
-| 2026-12-29 06:56:59 | [Gt.IoTelemetry.CNC.Kede](https://www.nuget.org/packages/Gt.IoTelemetry.CNC.Kede) | 1.0.5 | Gt.IoTelemetry.CNC.Kede | Package Description |
-| 2026-12-29 06:57:00 | [Gt.IoTelemetry.CNC.Simulator](https://www.nuget.org/packages/Gt.IoTelemetry.CNC.Simulator) | 1.0.5 | Gt.IoTelemetry.CNC.Simulator | Package Description |
+| 2026-12-29 07:24:52 | [YaAdmin.Template](https://www.nuget.org/packages/YaAdmin.Template) | 1.1.1 | YaAdmin | 基于 ASP.NET Core 10 + Clean Architecture + Vue3 的企业级后端管理系统模板，含 JWT 认证、用户/角色/权限/字… |
 
 ## Data source
 
