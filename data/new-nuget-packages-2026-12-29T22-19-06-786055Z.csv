@@ -1,0 +1,38 @@
+created_at,package,version,authors,description
+2026-12-29T21:21:51.847Z,Zwergenland.CleanDomainValidation.AspNetCore,2.0.0,Florian Königsmann,"Url parameters, json settings and OpenAPI support for CleanDomainValidation in ASP.NET Core"
+2026-12-29T21:37:56.423Z,EraTech.Subscriptions.Domain,2.5.0,EraTech,EraTech Subscriptions: domain layer.
+2026-12-29T21:37:56.51Z,EraTech.Subscriptions.Domain.Shared,2.5.0,EraTech,"EraTech Subscriptions: constants, error codes and localization."
+2026-12-29T21:37:56.5Z,EraTech.Subscriptions.EntityFrameworkCore,2.5.0,EraTech,EraTech Subscriptions: EF Core integration.
+2026-12-29T21:37:57.117Z,EraTech.Subscriptions.HttpApi,2.5.0,EraTech,EraTech Subscriptions: HTTP API controllers.
+2026-12-29T21:37:58.163Z,EraTech.Subscriptions.MongoDB,2.5.0,EraTech,EraTech Subscriptions: MongoDB integration.
+2026-12-29T21:37:58.207Z,EraTech.Subscriptions.Payments.Application,2.5.0,EraTech,EraTech Subscriptions: pay the invoices online. Application services.
+2026-12-29T21:37:58.2Z,EraTech.Subscriptions.HttpApi.Client,2.5.0,EraTech,EraTech Subscriptions: HTTP client proxies.
+2026-12-29T21:37:59.35Z,EraTech.Subscriptions.Payments.Domain,2.5.0,EraTech,"EraTech Subscriptions: pay the invoices online. What an invoice asks for, and what a payment does to it."
+2026-12-29T21:37:59.3Z,EraTech.Subscriptions.Payments.Application.Contracts,2.5.0,EraTech,EraTech Subscriptions: pay the invoices online. Application service contracts and permissions.
+2026-12-29T21:37:59.853Z,EraTech.Subscriptions.Payments.HttpApi.Client,2.5.0,EraTech,EraTech Subscriptions: pay the invoices online. HTTP client proxies.
+2026-12-29T21:38:00.13Z,EraTech.Subscriptions.Payments.Domain.Shared,2.5.0,EraTech,EraTech Subscriptions: pay the invoices online. Constants and localization.
+2026-12-29T21:38:00.35Z,EraTech.Subscriptions.QuestPdf,2.5.0,EraTech,"EraTech Subscriptions: the PDF file of an invoice, drawn with QuestPDF. The application chooses its QuestPDF licence."
+2026-12-29T21:38:00.363Z,EraTech.Subscriptions.Payments.HttpApi,2.5.0,EraTech,EraTech Subscriptions: pay the invoices online. HTTP API controllers.
+2026-12-29T21:38:00.51Z,EraTech.Subscriptions.Payments.Web,2.5.0,EraTech,EraTech Subscriptions: pay the invoices online. MVC user interface.
+2026-12-29T21:38:01.007Z,EraTech.Subscriptions.Web,2.5.0,EraTech,EraTech Subscriptions: MVC user interface.
+2026-12-29T21:40:21.28Z,ZenValidation.CodeFixes,0.3.0,tkym,"Roslyn code fixes for ZenValidation validators, generated regular expressions, Zendiator validation attributes and migration from FluentValidation."
+2026-12-29T21:45:02.787Z,SimpleBitware.AspectNet.Aspects.SingleFlight,2.0.0,Lucian Bornaz,Single-flight aspect for AspectNet
+2026-12-29T21:45:03.443Z,SimpleBitware.AspectNet.Aspects.Cache,2.0.0,Lucian Bornaz,In-process cache aspect for AspectNet
+2026-12-29T21:45:04.1Z,SimpleBitware.AspectNet.Aspects.Logging,2.0.0,Lucian Bornaz,Logging aspect for AspectNet
+2026-12-29T21:45:05.48Z,SimpleBitware.AspectNet.Aspects.Benchmark,2.0.0,Lucian Bornaz,Benchmark aspect for AspectNet
+2026-12-29T21:45:06.25Z,SimpleBitware.AspectNet.Aspects.DistributedCache,2.0.0,Lucian Bornaz,Distributed cache aspect for AspectNet
+2026-12-29T21:45:34.56Z,Sherlock.Heap,0.6.0,Mirco De Zorzi,"Fast analysis of the managed heap in .NET memory dumps: what fills it, what keeps objects alive, and how much they retain."
+2026-12-29T21:50:58.077Z,Umpk,0.10.0-beta,UMPK contributors,"The complete UMPK client stack for building bots, protocol tools, and automated Minecraft Java players."
+2026-12-29T21:50:59.47Z,Umpk.Auth,0.10.0-beta,UMPK contributors,"Microsoft, Yggdrasil, and offline authentication for UMPK Minecraft Java clients."
+2026-12-29T21:51:00.94Z,Umpk.Client,0.10.0-beta,UMPK contributors,"A supervised Minecraft Java client runtime with sessions, state, events, actions, transfers, and reconnects."
+2026-12-29T21:51:02.303Z,Umpk.Commands,0.10.0-beta,UMPK contributors,A Brigadier-backed Minecraft command tree with scoped registration and completions.
+2026-12-29T21:51:03.58Z,Umpk.Core,0.10.0-beta,UMPK contributors,"Protocol-neutral foundations for UMPK, including identities, geometry, events, and hosting abstractions."
+2026-12-29T21:51:05.257Z,Umpk.Data.Java,0.10.0-beta,UMPK contributors,"Generated packet, registry, block, item, entity, and collision data for every Minecraft Java protocol supported by UMPK."
+2026-12-29T21:51:06.583Z,Umpk.Data.Lang,0.10.0-beta,UMPK contributors,Generated vanilla English translation tables for every Minecraft Java protocol supported by UMPK.
+2026-12-29T21:51:07.843Z,Umpk.Game,0.10.0-beta,UMPK contributors,"Protocol-neutral Minecraft game models for blocks, entities, items, registries, inventories, and worlds."
+2026-12-29T21:51:09.24Z,Umpk.Nbt,0.10.0-beta,UMPK contributors,"Read, write, and model Minecraft Named Binary Tag (NBT) and stringified NBT data."
+2026-12-29T21:51:10.507Z,Umpk.Pathfinding,0.10.0-beta,UMPK contributors,A* route planning and movement execution for UMPK Minecraft Java clients.
+2026-12-29T21:51:11.747Z,Umpk.Physics,0.10.0-beta,UMPK contributors,"Version-aware Minecraft Java player movement, collision detection, and physics simulation."
+2026-12-29T21:51:13.187Z,Umpk.Protocol.Java,0.10.0-beta,UMPK contributors,"Minecraft Java protocol framing, codecs, packet registration, login, encryption, status, and chat signing."
+2026-12-29T21:51:14.557Z,Umpk.Realms,0.10.0-beta,UMPK contributors,A typed client for listing and joining Minecraft Realms worlds.
+2026-12-29T21:51:15.81Z,Umpk.Text,0.10.0-beta,UMPK contributors,"Model, serialize, and render Minecraft Java chat components, styles, and translations."
