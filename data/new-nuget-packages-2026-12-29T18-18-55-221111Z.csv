@@ -1,0 +1,27 @@
+created_at,package,version,authors,description
+2026-12-29T17:23:48.71Z,EBay.OffersAndLeads,0.5.3,eBay,Offers and Leads SDK for eBay Feed API and GraphQL Offer operations
+2026-12-29T17:25:11Z,Russkyc.Sflib.Sharp,1.1.0,russkyc,"Pure managed C# library for reading, repairing and splitting SoundFont 2 (.sf2) files. Native AOT ready, bounded memory, byte-exact split output."
+2026-12-29T17:25:19Z,PythonWasm2Cs,0.1.0,guitarrapc,"CPython 3.14 as goccy/python-wasm builds it for WebAssembly, translated into C# by wasm2cs, with its standard library, the Wasm2Cs.Runtime it runs on and a WASI preview1 implementation (Wasm2Cs.Wasi) that gives the interpreter nothing of the host unless configured."
+2026-12-29T17:25:23.5Z,SkillAgentRegistry.Cli,0.4.1,SkillAgentRegistry.Cli,Skill Agent Registry CLI — install skills and agents from the registry
+2026-12-29T17:25:53.427Z,EBay.MarketingAndPromotions,0.5.2,eBay,Marketing and Promotions SDK for eBay Marketing and Recommendation APIs
+2026-12-29T17:25:58.663Z,Apstory.Mq.Mcp,1.0.0,Apstory (PTY) Ltd,"ApstoryMQ MCP server: stdio Model Context Protocol server for the ApstoryMQ /api/v1 publish/subscribe API (subscribe, publish_messages, read_messages, commit_message, commit_messages, unsubscribe). Configure MQ_MCP_API_URL and MQ_MCP_API_KEY; never commit an API key."
+2026-12-29T17:27:09.77Z,XenoAtom.Reactive,0.1.0,Alexandre Mutel,"Reactive values, bindable properties and a dispatcher for .NET user interfaces: a change wakes only what has read it, without allocations and ready for NativeAOT."
+2026-12-29T17:27:15.65Z,EBay.ListingMetadata,0.6.2,eBay,"Unified .NET SDK for eBay Listing Metadata APIs including Catalog, Taxonomy, Metadata, and Charity operations"
+2026-12-29T17:28:13.883Z,EBay.ListingManagement,0.7.3,eBay,Listing Management SDK for eBay APIs - combines REST and GraphQL clients
+2026-12-29T17:28:54.597Z,EBay.Communication,0.5.2,eBay,"Communication SDK for eBay Feedback, Message, Notification, and Negotiation APIs"
+2026-12-29T17:29:42.58Z,EBay.AnalyticsAndReporting,0.5.2,eBay,Analytics and Reporting SDK for eBay APIs
+2026-12-29T17:30:04.157Z,EBay.AccountManagement,0.6.1,eBay,Account Management SDK for eBay APIs - combines REST and GraphQL clients
+2026-12-29T17:30:28.317Z,Osc508,0.4.0,Henry Catalini Smith,OSC 508 for .NET. Make terminal programs accessible.
+2026-12-29T17:31:47.167Z,EricksonLopez.Outbox.Testing,4.0.0,Erickson Lopez,"In-memory test doubles, fake repositories, fake broker publishers, and fluent assertions for testing EricksonLopez.Outbox consumers and producers without infrastructure dependencies."
+2026-12-29T17:31:48.147Z,EricksonLopez.Inbox.MariaDb,4.0.0,Erickson Lopez,MariaDB two-phase lease-fenced consumer Inbox store for EricksonLopez.Inbox using MySqlConnector with Native AOT compatibility.
+2026-12-29T17:31:52.42Z,EricksonLopez.Outbox.OpenTelemetry,4.0.0,Erickson Lopez,"Zero-leak W3C TraceContext (traceparent, tracestate, baggage) propagator and OpenTelemetry consumer/producer Activity instrumentation for EricksonLopez.Outbox."
+2026-12-29T17:31:53.503Z,EricksonLopez.Inbox.AspNetCore,4.0.0,Erickson Lopez,ASP.NET Core integration for two-phase HTTP Idempotency-Key header deduplication backed by EricksonLopez.Inbox.
+2026-12-29T17:31:54.17Z,EricksonLopez.Inbox.SqlServer,4.0.0,Erickson Lopez,SQL Server two-phase lease-fenced consumer Inbox store for EricksonLopez.Inbox (uses Microsoft.Data.SqlClient).
+2026-12-29T17:31:55.22Z,EricksonLopez.Inbox.PostgreSql,4.0.0,Erickson Lopez,PostgreSQL Row-Level Security (RLS)-aware two-phase consumer Inbox store for EricksonLopez.Inbox using atomic lease-fenced ON CONFLICT deduplication.
+2026-12-29T17:31:56.183Z,EricksonLopez.Inbox.EntityFrameworkCore,4.0.0,Erickson Lopez,Entity Framework Core two-phase lease-fenced consumer Inbox store for EricksonLopez.Inbox supporting shared DbContext and relational transactions.
+2026-12-29T17:31:57.54Z,EricksonLopez.Inbox.MySql,4.0.0,Erickson Lopez,MySQL two-phase lease-fenced consumer Inbox store for EricksonLopez.Inbox using MySqlConnector with Native AOT compatibility.
+2026-12-29T17:31:59.87Z,EricksonLopez.Inbox.Oracle,4.0.0,Erickson Lopez,Oracle Database two-phase lease-fenced consumer Inbox store for EricksonLopez.Inbox.
+2026-12-29T17:32:01.27Z,EricksonLopez.Inbox.Events,4.0.0,Erickson Lopez,Idempotent two-phase event consumer bridge for EricksonLopez.Events backed by EricksonLopez.Inbox.
+2026-12-29T17:32:03.26Z,EricksonLopez.Inbox.Sqlite,4.0.0,Erickson Lopez,SQLite two-phase lease-fenced consumer Inbox store for EricksonLopez.Inbox with Native AOT compatibility.
+2026-12-29T17:49:27.477Z,Consolette.Logging,0.1.0,Consolette contributors,"Shows the lines of Microsoft.Extensions.Logging with Consolette: colors, values, errors, JSON lines and files."
+2026-12-29T17:49:28.413Z,Consolette,0.1.0,Consolette contributors,"Console programs that are nice to look at. Tables, charts, progress, questions and whole screens take one line of code each, follow the size of the window and have 34 themes. No dependencies, ready for trimming and Native AOT."
