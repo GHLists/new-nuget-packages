@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2026-12-29T10:27:56.557Z,In.Infrastructure.Cqrs,1.1.0,In.Cqrs,Package Description
+2026-12-29T10:27:57.977Z,In.Infrastructure.Cqrs.Simple,1.1.0,In.Cqrs.Simple,Package Description
+2026-12-29T10:28:01.4Z,In.Infrastructure.Cqrs.Nats.Queries,1.1.0,In.Cqrs.Nats.Queries,Package Description
+2026-12-29T10:36:11.663Z,Gyscence.SimpleChat.Plugins.Contracts,1.0.0,Gyscence,"The contracts for plugins of SimpleChat, chat rooms on the local network: a plugin brings a type of room of its own, e.g. a game."
+2026-12-29T10:40:04.027Z,DomainDetective.CLI,1.0.1,Przemyslaw Klys,"Check the DNS, email, web and certificate security of a domain from the command line."
+2026-12-29T10:41:46.733Z,SkyCD.Diagnostics.SystemMetrics,1.0.1,SkyCD,"Cross-platform system CPU, memory, and machine information for .NET."
+2026-12-29T10:44:04.55Z,Enchart.Harmony.Analyzers,1.0.0,enchart,"Roslyn analyzers, code fixes, refactorings, target string completions, and static patch registration source generator for Harmony 2 and HarmonyX, including private member resolution in unpublicized external assemblies."
+2026-12-29T10:51:19.297Z,G4.Xpath.Uia,2026.12.29.14,G4™ API Community,"Query live Windows UI Automation trees with XPath 3.1. Find native UIA elements, evaluate expressions and inspect query plans from .NET."
+2026-12-29T10:51:20.92Z,G4.Xpath.Sap,2026.12.29.14,G4™ API Community,XPath 3.1 for SAP GUI for Windows. Finds SAP GUI Scripting objects through a small interface that the host implements.
+2026-12-29T10:57:52.253Z,Stravaig.MonotonicClock.DependencyInjection,1.0.0,Colin Angus Mackay,"Dependency injection extensions for registering the Stravaig monotonic clock as a TimeProvider. Built on Monday, 28 December 2026 at 23:38:32 +00:00. Build run details at: https://github.com/Stravaig-Projects/Stravaig.MonotonicClock/actions/runs/52409862675 Release notes at: https://github.com/Stra…"
