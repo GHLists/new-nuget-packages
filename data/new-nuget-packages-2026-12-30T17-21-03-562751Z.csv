@@ -1,0 +1,14 @@
+created_at,package,version,authors,description
+2026-12-30T16:21:57.74Z,Osdp.Pairing.Abstractions,3.0.21,Peter Lionel Jones,Package Description
+2026-12-30T16:22:24.503Z,Osdp.Pairing,3.0.21,Peter Lionel Jones,Package Description
+2026-12-30T16:35:47.667Z,Aion,0.1.0,rweritz,"A high-performance time series library for .NET, built on generic math (INumber<T>) with SIMD-accelerated operations, multiple storage strategies, and calendar-aware aggregation."
+2026-12-30T16:35:49.337Z,Aion.NodaTime,0.1.0,rweritz,"Aion numeric time series with NodaTime instants, zoned aggregation and native series interoperability."
+2026-12-30T16:35:51Z,Aion.Formulas,0.1.0,rweritz,"Compile and stream time series formulas over named series, with missing value policies and UTC rollups."
+2026-12-30T16:36:18.433Z,NitroJIT,11.0.1.10057,Curiosity GmbH,"Compiles single methods (DynamicMethod, MethodBuilder, any MethodInfo) with Nitro, a very fast JIT, inside a normal .NET 11 process. The runtime keeps using RyuJIT for everything else."
+2026-12-30T16:36:21.323Z,NitroJIT.Runtime,11.0.1.10057,Curiosity GmbH,"Nitro, a very fast JIT for .NET 11: the native library (Linux x64; experimental for Windows x64 and macOS), and its use for all methods of a process in place of RyuJIT, which compiles what Nitro does not support. To compile single methods use the package NitroJIT."
+2026-12-30T16:40:10.623Z,TYoshimura.MultiPrecision.ChebyshevInterpolation,1.0.0,T.Yoshimura,"Multivariate Chebyshev interpolation and least-squares approximation with multiprecision floating-point arithmetic. Supports polynomial, rational, and vector-valued rational fits with a shared denominator."
+2026-12-30T16:48:09.937Z,Ismcts,0.1.0,moleculemove,"Information set Monte Carlo tree search for .NET: closed loop, open loop, single observer and multiple observer ISMCTS, plus information-set-keyed variants. A C# port of Wallace-Watler/java-mcts (MIT)."
+2026-12-30T16:56:18.907Z,Novolis.Avalonia.Render,2027.0.1.327,Novolis,"Shared studio renderer: quality settings, Picture Viewer, and host contract for CAD Studio and 4D Studio."
+2026-12-30T17:01:46.587Z,Helio.Android,1.0.0,txrbo_raccoon,Android host for Helio: an activity that runs a Helio window on SDL2.
+2026-12-30T17:07:18.95Z,OpenNetPdf,0.1.0,Ashley Marques,"Bounded PDF reading, writing and document operations for .NET 10. Includes documented input and resource limits."
+2026-12-30T17:13:11.237Z,Gloaming.CommandReceipts.EntityFrameworkCore.SqlServer,0.4.0,oxface,"An EF Core mapping of the SQL Server command receipts table, for migrations only: your EF migrations create and change the table that Gloaming.CommandReceipts.SqlServer writes."
