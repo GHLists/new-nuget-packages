@@ -1,0 +1,7 @@
+created_at,package,version,authors,description
+2026-12-30T21:27:04Z,coding-kit,0.6.0,WolfieLeader,"First-party Roslyn security, reliability, and database analyzers (CK0000-CK0034) for the coding-kit C#/.NET kit."
+2026-12-30T21:34:57.643Z,Rowles.StrictMaths,1.0.0,Jordan Rowles,"Portable exp, log, sqrt, sin and cos that return the same bits on every platform."
+2026-12-30T21:34:58.843Z,Morphogenesis,1.0.0,Jordan Rowles,Reproducible two-dimensional Cellular Potts Model simulations of cells and tissues.
+2026-12-30T21:42:05.033Z,RoguelikeToolkit.DungeonGeneration,0.1.0,RoguelikeToolkit Contributors,"Seeded dungeon generator for hex maps: hexagonal rooms, corridors, doors, an entrance and an exit, with every room reachable. No engine dependency."
+2026-12-30T21:44:50.12Z,AbraIdentity.Npgsql,0.5.0,Abrissirba,"AbraIdentity's IIdentityStore and IIdentityCleanup on Postgres, with plain Npgsql commands: no EF Core, no Dapper, trim and AOT safe. The host supplies the NpgsqlDataSource and creates the tables in its own migration, from the DDL the package returns."
+2026-12-30T21:45:25.973Z,AbraTelemetry,0.1.0,Abrissirba,"OpenTelemetry for an ASP.NET Core app in one call: traces, metrics and logs over OTLP when OTEL_EXPORTER_OTLP_ENDPOINT is set, and nothing registered when it is not. Query strings are taken off every span, and the exporter is configured by the standard OTEL_* variables only."
