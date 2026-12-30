@@ -1,0 +1,4 @@
+created_at,package,version,authors,description
+2026-12-30T19:42:22.843Z,Acme.WinUI.MVVM.Plus.Templates,0.9.6,Štěpán Gorčík,Šablona aplikace WinUI 3 MVVM Plus pro dotnet new.
+2026-12-30T19:55:11.233Z,TFM.Barcodes,1.26.365.1,Two Fat Monkeys,"Barcode encoding for .NET with no dependencies: Code 128, Code 39, Code 93, EAN-13/8, UPC-A/E, Interleaved 2 of 5, ITF-14, Codabar, GS1-128 and QR, plus SVG and PNG writers."
+2026-12-30T20:03:03.33Z,Agni.Money,2.3.0,Agni contributors,"Exact amounts of money for .NET, counted in whole cents or other smallest units, with explicit rounding."
