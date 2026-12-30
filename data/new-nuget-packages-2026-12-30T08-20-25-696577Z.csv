@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2026-12-30T07:24:27.613Z,pcr.tceab96ga.file,1.0.7,XieWensheng,这是国产PCR脚本辅助库。
+2026-12-30T07:30:35.09Z,OpenDevelop.Translations,6.0.0,LeXtudio Inc. and the translators of OpenDevelop,"The terms of OpenDevelop in all its languages, for the translation projects of its add-ins."
+2026-12-30T07:46:41.737Z,Avabook.Service.Contracts,0.2.0,Avabook Contributors,Versioned HTTP/JSON contracts for the Avabook loopback service used by the Avabook CLI and MCP tooling.
+2026-12-30T07:46:53.197Z,Avabook.Service,0.2.0,Avabook Contributors,Client-side loopback HTTP service that exposes a running Avabook workbench to the Avabook CLI and MCP tooling.
+2026-12-30T07:46:55.613Z,Avabook.Mcp,0.2.0,Avabook Contributors,MCP tool layer and stdio/HTTP transport hosting for the Avabook CLI.
+2026-12-30T07:46:59.763Z,Avabook.Cli,0.2.0,Avabook Contributors,Avabook CLI for discovering running Avabook workbenches and serving the Avabook MCP tools over stdio or loopback HTTP.
+2026-12-30T08:04:47.503Z,SeliseBlocks.BillingDriver.OS,4.0.0,SeliseBlocks,"Blocks Billing Driver: billing's operations (accounts, subjects, catalog, subscriptions, usage, entitlements, invoices, payments, settings) called in-process."
+2026-12-30T08:14:11.423Z,SDL3-CS.Windows.Net,3.2.0,Eduard Gushchin,Native SDL_net runtime libraries for SDL3-CS. This package is scoped to Windows.
+2026-12-30T08:14:14.33Z,SDL3-CS.MacOS.Net,3.2.0,Eduard Gushchin,Native SDL_net runtime libraries for SDL3-CS. This package is scoped to MacOS.
+2026-12-30T08:14:17.18Z,SDL3-CS.iOS.Net,3.2.0,Eduard Gushchin,Native SDL_net runtime libraries for SDL3-CS. This package is scoped to iOS.
