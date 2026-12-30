@@ -1,0 +1,9 @@
+created_at,package,version,authors,description
+2026-12-30T08:23:54.55Z,ManagedCode.GraphRag.Sqlite,10.0.9,ManagedCode,Embedded SQLite graph storage for ManagedCode.GraphRag.
+2026-12-30T08:38:03.84Z,FrozenDataGrid.Avalonia,1.0.0-rc1,FrozenDataGrid.Avalonia,可独立引用的 Avalonia 12 原生冻结行、冻结列、多级表头、单列排序、列筛选、列布局快照与剪贴板增强 DataGrid 组合控件库。
+2026-12-30T08:39:28.613Z,TinyAsr.NET,1.0.1,SeNS,"Offline speech recognition in pure C#: a port of tinyasr. No native libraries and no dependencies, .NET Framework 4.8 included. Words with punctuation, capitals and times. Needs a model, for instance TinyAsr.NET.Models.EnRuUk."
+2026-12-30T08:39:30.943Z,TinyAsr.NET.Models.EnRuUk,1.0.1,SeNS,"English, Russian and Ukrainian model for TinyAsr.NET (34 MB), with the Silero voice activity detector. Data only."
+2026-12-30T08:43:58.4Z,Stellaegis.Secrets.SqlServer,5.1.0,FRi,"Stellaegis ISecretsProvider implementation using a SQL Server table as a self-hosted vault, the secrets encrypted in the application, with the declaration of its database for installation and verification."
+2026-12-30T08:51:39.403Z,LeXtudio.WinUISurface,0.8.0,"LeXtudio, Microsoft Corporation, nmetulev","The WinUI Surface renderer and SurfaceProvisioner from microsoft/WinAppVSCE (previewer PR 323), repackaged for the OpenDevelop WinUI designer. The Windows App SDK, WebView2 and Roslyn files it runs with are not included: they come from Microsoft's own packages. Not published or supported by Microso…"
+2026-12-30T08:52:55.343Z,SimpleAvalonia.Template,1.0.0,devforpiba,A dotnet new template for a minimal Avalonia desktop app with a text box and a button. Contains source code only.
+2026-12-30T09:01:39.117Z,OpenCAD2D.Mgd,7.0.0,Nguyen Thang,Runs C# tools written for AutoCAD in OpenCAD2D. Not affiliated with Autodesk.

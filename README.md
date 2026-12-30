@@ -12,24 +12,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 08:20 UTC
+## Latest list — 2026-12-30 09:19 UTC
 
-New packages created between 2026-12-30 07:21 UTC and 2026-12-30 08:20 UTC.
+New packages created between 2026-12-30 08:20 UTC and 2026-12-30 09:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-30T08-20-25-696577Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-30T09-19-03-887057Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-30 07:24:27 | [pcr.tceab96ga.file](https://www.nuget.org/packages/pcr.tceab96ga.file) | 1.0.7 | XieWensheng | 这是国产PCR脚本辅助库。 |
-| 2026-12-30 07:30:35 | [OpenDevelop.Translations](https://www.nuget.org/packages/OpenDevelop.Translations) | 6.0.0 | LeXtudio Inc. and the transla… | The terms of OpenDevelop in all its languages, for the translation projects of… |
-| 2026-12-30 07:46:41 | [Avabook.Service.Contracts](https://www.nuget.org/packages/Avabook.Service.Contracts) | 0.2.0 | Avabook Contributors | Versioned HTTP/JSON contracts for the Avabook loopback service used by the Avab… |
-| 2026-12-30 07:46:53 | [Avabook.Service](https://www.nuget.org/packages/Avabook.Service) | 0.2.0 | Avabook Contributors | Client-side loopback HTTP service that exposes a running Avabook workbench to t… |
-| 2026-12-30 07:46:55 | [Avabook.Mcp](https://www.nuget.org/packages/Avabook.Mcp) | 0.2.0 | Avabook Contributors | MCP tool layer and stdio/HTTP transport hosting for the Avabook CLI. |
-| 2026-12-30 07:46:59 | [Avabook.Cli](https://www.nuget.org/packages/Avabook.Cli) | 0.2.0 | Avabook Contributors | Avabook CLI for discovering running Avabook workbenches and serving the Avabook… |
-| 2026-12-30 08:04:47 | [SeliseBlocks.BillingDriver.OS](https://www.nuget.org/packages/SeliseBlocks.BillingDriver.OS) | 4.0.0 | SeliseBlocks | Blocks Billing Driver: billing's operations (accounts, subjects, catalog, subsc… |
-| 2026-12-30 08:14:11 | [SDL3-CS.Windows.Net](https://www.nuget.org/packages/SDL3-CS.Windows.Net) | 3.2.0 | Eduard Gushchin | Native SDL_net runtime libraries for SDL3-CS. This package is scoped to Windows. |
-| 2026-12-30 08:14:14 | [SDL3-CS.MacOS.Net](https://www.nuget.org/packages/SDL3-CS.MacOS.Net) | 3.2.0 | Eduard Gushchin | Native SDL_net runtime libraries for SDL3-CS. This package is scoped to MacOS. |
-| 2026-12-30 08:14:17 | [SDL3-CS.iOS.Net](https://www.nuget.org/packages/SDL3-CS.iOS.Net) | 3.2.0 | Eduard Gushchin | Native SDL_net runtime libraries for SDL3-CS. This package is scoped to iOS. |
+| 2026-12-30 08:23:54 | [ManagedCode.GraphRag.Sqlite](https://www.nuget.org/packages/ManagedCode.GraphRag.Sqlite) | 10.0.9 | ManagedCode | Embedded SQLite graph storage for ManagedCode.GraphRag. |
+| 2026-12-30 08:38:03 | [FrozenDataGrid.Avalonia](https://www.nuget.org/packages/FrozenDataGrid.Avalonia) | 1.0.0-rc1 | FrozenDataGrid.Avalonia | 可独立引用的 Avalonia 12 原生冻结行、冻结列、多级表头、单列排序、列筛选、列布局快照与剪贴板增强 DataGrid 组合控件库。 |
+| 2026-12-30 08:39:28 | [TinyAsr.NET](https://www.nuget.org/packages/TinyAsr.NET) | 1.0.1 | SeNS | Offline speech recognition in pure C#: a port of tinyasr. No native libraries a… |
+| 2026-12-30 08:39:30 | [TinyAsr.NET.Models.EnRuUk](https://www.nuget.org/packages/TinyAsr.NET.Models.EnRuUk) | 1.0.1 | SeNS | English, Russian and Ukrainian model for TinyAsr.NET (34 MB), with the Silero v… |
+| 2026-12-30 08:43:58 | [Stellaegis.Secrets.SqlServer](https://www.nuget.org/packages/Stellaegis.Secrets.SqlServer) | 5.1.0 | FRi | Stellaegis ISecretsProvider implementation using a SQL Server table as a self-h… |
+| 2026-12-30 08:51:39 | [LeXtudio.WinUISurface](https://www.nuget.org/packages/LeXtudio.WinUISurface) | 0.8.0 | LeXtudio, Microsoft Corporati… | The WinUI Surface renderer and SurfaceProvisioner from microsoft/WinAppVSCE (pr… |
+| 2026-12-30 08:52:55 | [SimpleAvalonia.Template](https://www.nuget.org/packages/SimpleAvalonia.Template) | 1.0.0 | devforpiba | A dotnet new template for a minimal Avalonia desktop app with a text box and a… |
+| 2026-12-30 09:01:39 | [OpenCAD2D.Mgd](https://www.nuget.org/packages/OpenCAD2D.Mgd) | 7.0.0 | Nguyen Thang | Runs C# tools written for AutoCAD in OpenCAD2D. Not affiliated with Autodesk. |
 
 ## Data source
 
