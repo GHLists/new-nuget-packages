@@ -12,23 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 01:19 UTC
+## Latest list — 2026-12-30 02:23 UTC
 
-New packages created between 2026-12-30 00:19 UTC and 2026-12-30 01:19 UTC.
+New packages created between 2026-12-30 01:19 UTC and 2026-12-30 02:23 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-30T01-19-43-414317Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-30T02-23-17-099169Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-30 00:23:31 | [Nox.Avalonia.Graph](https://www.nuget.org/packages/Nox.Avalonia.Graph) | 2.0.0 | Ricardo Dalarme | Node graph control in the Nox theme: nodes with ports, automatic layout, zoom,… |
-| 2026-12-30 00:36:33 | [WebSpark.DataSpark](https://www.nuget.org/packages/WebSpark.DataSpark) | 5.6.0 | Mark Hazleton,Make Bold Solut… | Load CSV data, profile its columns, filter and pivot it, and get chart-ready re… |
-| 2026-12-30 00:38:09 | [Ziarno.Usage.PostgreSql](https://www.nuget.org/packages/Ziarno.Usage.PostgreSql) | 0.3.0 | Damian Tarnowski | Usage records and budgets for Ziarno in PostgreSQL: every model call with its t… |
-| 2026-12-30 00:38:37 | [Ziarno.Usage.Sqlite](https://www.nuget.org/packages/Ziarno.Usage.Sqlite) | 0.3.0 | Damian Tarnowski | Usage records and budgets for Ziarno in a SQLite file: exact costs in each curr… |
-| 2026-12-30 00:47:49 | [Duxel.MacOS.App](https://www.nuget.org/packages/Duxel.MacOS.App) | 0.7.11 | dimohy | AppKit desktop host for Duxel on macOS using Core Text and Metal. |
-| 2026-12-30 00:50:35 | [RemoteLock](https://www.nuget.org/packages/RemoteLock) | 0.0.1 | RemoteLock | Not released yet. Don't install this. RemoteLock's SDK will be published under… |
-| 2026-12-30 01:08:01 | [DrSounds.WFC](https://www.nuget.org/packages/DrSounds.WFC) | 0.1.0 | drsounds | A Windows Forms document/view library inspired by MFC. |
-| 2026-12-30 01:12:07 | [Mjonir.Remote.Protocol](https://www.nuget.org/packages/Mjonir.Remote.Protocol) | 12.3.999-cibuild010… | Avalonia Team | Avalonia is a cross-platform UI framework for .NET providing a flexible styling… |
-| 2026-12-30 01:12:08 | [Mjonir](https://www.nuget.org/packages/Mjonir) | 12.3.999-cibuild010… | Avalonia Team | Mjonir is Dargianz's fork of Avalonia, a cross-platform UI framework for .NET. |
+| 2026-12-30 01:36:52 | [CyberEye.Saga.Lib](https://www.nuget.org/packages/CyberEye.Saga.Lib) | 4.2.0 | Ce | Package điều phối nghiệp vụ nhiều bước giữa các service (Saga), chạy trên Outbo… |
+| 2026-12-30 01:41:10 | [Transtopdf](https://www.nuget.org/packages/Transtopdf) | 0.2.0-preview | chp | 纯托管 C# 文档转 PDF 库：支持 DOCX/PPTX/XLSX、纯文本 TXT、图片（JPG/PNG 多图合一）与 Markdown，生成带字体子集裁剪… |
+| 2026-12-30 01:42:41 | [cs_puli](https://www.nuget.org/packages/cs_puli) | 0.1.0 | electroglyph | Run Loyal-Puli-1.5-30B from C# with prebuilt CUDA and Vulkan engines for Window… |
+| 2026-12-30 01:47:01 | [CacheOnCue](https://www.nuget.org/packages/CacheOnCue) | 3.0.0 | Valentin Telegin | Process-local snapshots and optional JVM prediction for .NET. |
+| 2026-12-30 01:54:06 | [GigECamera.Sdk](https://www.nuget.org/packages/GigECamera.Sdk) | 1.2.0 | GigECamera.Sdk | GigE 相机采集、二维码和指示灯识别及 WPF 操作界面。 |
+| 2026-12-30 02:12:39 | [Norvik.TpmLicensing.Net](https://www.nuget.org/packages/Norvik.TpmLicensing.Net) | 1.2.0 | Norvik Labs | TPM 2.0 licensing, offline activation, protected modules, and PIV authenticatio… |
+| 2026-12-30 02:13:21 | [Norvik.PublishBundle.Net](https://www.nuget.org/packages/Norvik.PublishBundle.Net) | 1.2.0 | Norvik Labs | Native publishing, managed protection, and hardware-backed signing for desktop… |
 
 ## Data source
 

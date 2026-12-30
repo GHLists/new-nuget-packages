@@ -1,0 +1,8 @@
+created_at,package,version,authors,description
+2026-12-30T01:36:52.267Z,CyberEye.Saga.Lib,4.2.0,Ce,"Package điều phối nghiệp vụ nhiều bước giữa các service (Saga), chạy trên Outbox/Inbox của Ce.Orm.Lib"
+2026-12-30T01:41:10.2Z,Transtopdf,0.2.0-preview,chp,纯托管 C# 文档转 PDF 库：支持 DOCX/PPTX/XLSX、纯文本 TXT、图片（JPG/PNG 多图合一）与 Markdown，生成带字体子集裁剪的 PDF，无需 Office/WPS/OnlyOffice。
+2026-12-30T01:42:41Z,cs_puli,0.1.0,electroglyph,Run Loyal-Puli-1.5-30B from C# with prebuilt CUDA and Vulkan engines for Windows and Linux x64.
+2026-12-30T01:47:01.583Z,CacheOnCue,3.0.0,Valentin Telegin,Process-local snapshots and optional JVM prediction for .NET.
+2026-12-30T01:54:06.493Z,GigECamera.Sdk,1.2.0,GigECamera.Sdk,GigE 相机采集、二维码和指示灯识别及 WPF 操作界面。
+2026-12-30T02:12:39.927Z,Norvik.TpmLicensing.Net,1.2.0,Norvik Labs,"TPM 2.0 licensing, offline activation, protected modules, and PIV authentication for Windows applications."
+2026-12-30T02:13:21.977Z,Norvik.PublishBundle.Net,1.2.0,Norvik Labs,"Native publishing, managed protection, and hardware-backed signing for desktop applications."
