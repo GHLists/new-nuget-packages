@@ -12,57 +12,42 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 05:20 UTC
+## Latest list — 2026-12-30 06:20 UTC
 
-New packages created between 2026-12-30 04:22 UTC and 2026-12-30 05:20 UTC.
+New packages created between 2026-12-30 05:20 UTC and 2026-12-30 06:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-30T05-20-46-626961Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-30T06-20-49-988162Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-30 04:23:45 | [QubitVault](https://www.nuget.org/packages/QubitVault) | 1.0.2 | Guna | QubitVault is a 100% from-scratch, pure C# Post-Quantum Cryptography (PQC) libr… |
-| 2026-12-30 04:24:47 | [Soenneker.AlphaVantage.OpenApiClientUtil](https://www.nuget.org/packages/Soenneker.AlphaVantage.OpenApiClientUtil) | 11.0.1 | Jake Soenneker | A thread-safe utility for obtaining AlphaVantage's OpenApiClient singleton. |
-| 2026-12-30 04:27:17 | [Soenneker.InteractiveBrokers.OpenApiClientUtil](https://www.nuget.org/packages/Soenneker.InteractiveBrokers.OpenApiClientUtil) | 11.0.1 | Jake Soenneker | A thread-safe utility for obtaining InteractiveBrokers's OpenApiClient singleto… |
-| 2026-12-30 04:27:58 | [Soenneker.Databento.OpenApiClientUtil](https://www.nuget.org/packages/Soenneker.Databento.OpenApiClientUtil) | 11.0.1 | Jake Soenneker | A thread-safe utility for obtaining Databento's OpenApiClient singleton. |
-| 2026-12-30 04:33:05 | [Mcp.Guards.Md](https://www.nuget.org/packages/Mcp.Guards.Md) | 1.3.1 | Framers Lab, Inc. | Zero-dependency .NET 8 policy parser, monotonic inheritance, deny_paths glob ma… |
-| 2026-12-30 04:33:06 | [Mcp.Guardrails.Md](https://www.nuget.org/packages/Mcp.Guardrails.Md) | 1.3.1 | Framers Lab, Inc. | Zero-dependency .NET 8 policy parser, monotonic inheritance, deny_paths glob ma… |
-| 2026-12-30 04:33:13 | [guards-md](https://www.nuget.org/packages/guards-md) | 1.3.1 | Framers Lab, Inc. | Zero-dependency .NET 8 policy parser, monotonic inheritance, deny_paths glob ma… |
-| 2026-12-30 04:33:15 | [guardrails-md](https://www.nuget.org/packages/guardrails-md) | 1.3.1 | Framers Lab, Inc. | Zero-dependency .NET 8 policy parser, monotonic inheritance, deny_paths glob ma… |
-| 2026-12-30 04:33:17 | [mcp-guards](https://www.nuget.org/packages/mcp-guards) | 1.3.1 | Framers Lab, Inc. | Zero-dependency .NET 8 policy parser, monotonic inheritance, deny_paths glob ma… |
-| 2026-12-30 04:33:18 | [mcp-guardrails](https://www.nuget.org/packages/mcp-guardrails) | 1.3.1 | Framers Lab, Inc. | Zero-dependency .NET 8 policy parser, monotonic inheritance, deny_paths glob ma… |
-| 2026-12-30 04:33:20 | [mcp-guards-md](https://www.nuget.org/packages/mcp-guards-md) | 1.3.1 | Framers Lab, Inc. | Zero-dependency .NET 8 policy parser, monotonic inheritance, deny_paths glob ma… |
-| 2026-12-30 04:33:22 | [mcp-guardrails-md](https://www.nuget.org/packages/mcp-guardrails-md) | 1.3.1 | Framers Lab, Inc. | Zero-dependency .NET 8 policy parser, monotonic inheritance, deny_paths glob ma… |
-| 2026-12-30 04:33:23 | [guards-core](https://www.nuget.org/packages/guards-core) | 1.3.1 | Framers Lab, Inc. | Zero-dependency .NET 8 policy parser, monotonic inheritance, deny_paths glob ma… |
-| 2026-12-30 04:33:25 | [guards-sdk](https://www.nuget.org/packages/guards-sdk) | 1.3.1 | Framers Lab, Inc. | Zero-dependency .NET 8 policy parser, monotonic inheritance, deny_paths glob ma… |
-| 2026-12-30 04:33:27 | [guardrails-core](https://www.nuget.org/packages/guardrails-core) | 1.3.1 | Framers Lab, Inc. | Zero-dependency .NET 8 policy parser, monotonic inheritance, deny_paths glob ma… |
-| 2026-12-30 04:33:28 | [guardrails-sdk](https://www.nuget.org/packages/guardrails-sdk) | 1.3.1 | Framers Lab, Inc. | Zero-dependency .NET 8 policy parser, monotonic inheritance, deny_paths glob ma… |
-| 2026-12-30 04:35:09 | [Pxoqxo.UnitTest](https://www.nuget.org/packages/Pxoqxo.UnitTest) | 1.0.0 | pxoqxo | Package Description |
-| 2026-12-30 04:35:40 | [Pxoqxo.Ext.Core](https://www.nuget.org/packages/Pxoqxo.Ext.Core) | 1.0.0 | pxoqxo | Package Description |
-| 2026-12-30 04:36:24 | [Pxoqxo.Quick](https://www.nuget.org/packages/Pxoqxo.Quick) | 1.1.0 | pxoqxo | Package Description |
-| 2026-12-30 04:37:22 | [Pxoqxo.Resolver](https://www.nuget.org/packages/Pxoqxo.Resolver) | 1.0.0 | pxoqxo | Package Description |
-| 2026-12-30 04:37:38 | [Pxoqxo.Otp2fa](https://www.nuget.org/packages/Pxoqxo.Otp2fa) | 1.0.0 | pxoqxo | Package Description |
-| 2026-12-30 04:38:00 | [Pxoqxo.PathScanner](https://www.nuget.org/packages/Pxoqxo.PathScanner) | 1.0.0 | pxoqxo | Package Description |
-| 2026-12-30 04:41:25 | [EncDotNet.S100.Addins.Alerts](https://www.nuget.org/packages/EncDotNet.S100.Addins.Alerts) | 0.33.0 | Phillip Hoff | gRPC alerts add-in adapter (AddinAlertFeed): keeps an alerts.provider.v1 add-in… |
-| 2026-12-30 04:41:27 | [EncDotNet.S100.DynamicSources.Ais.Drivers.OpenWaters](https://www.nuget.org/packages/EncDotNet.S100.DynamicSources.Ais.Drivers.OpenWaters) | 0.33.0 | Phillip Hoff | An IAisMessageSource driver for the Open Waters AIS WebSocket stream (wss://ais… |
-| 2026-12-30 04:41:29 | [EncDotNet.S100.Addins.Sdk](https://www.nuget.org/packages/EncDotNet.S100.Addins.Sdk) | 0.33.0 | Phillip Hoff | SDK for writing EncDotNet.S100 out-of-process add-ins in .NET: the socket or po… |
-| 2026-12-30 04:41:30 | [EncDotNet.S100.Addins.Position](https://www.nuget.org/packages/EncDotNet.S100.Addins.Position) | 0.33.0 | Phillip Hoff | gRPC own-ship position add-in adapter (GrpcPositionSource and PositionEndpointP… |
-| 2026-12-30 04:41:32 | [EncDotNet.S100.Addins.Sonar](https://www.nuget.org/packages/EncDotNet.S100.Addins.Sonar) | 0.33.0 | Phillip Hoff | gRPC sonar add-in adapter (GrpcSonarSource and SonarEndpointProbe) bridging out… |
-| 2026-12-30 04:41:34 | [EncDotNet.S100.Datasets.S123](https://www.nuget.org/packages/EncDotNet.S100.Datasets.S123) | 0.33.0 | Phillip Hoff | Libraries for manipulating S-100 based nautical charts. |
-| 2026-12-30 04:41:37 | [EncDotNet.S100.Addins.Sdk.Sonar](https://www.nuget.org/packages/EncDotNet.S100.Addins.Sdk.Sonar) | 0.33.0 | Phillip Hoff | The sonar.provider.v1 capability for EncDotNet.S100 add-ins written with EncDot… |
-| 2026-12-30 04:41:41 | [EncDotNet.S100.Addins.Fleet](https://www.nuget.org/packages/EncDotNet.S100.Addins.Fleet) | 0.33.0 | Phillip Hoff | gRPC fleet add-in adapter (AddinFleetFeed): keeps a fleet.provider.v1 add-in or… |
-| 2026-12-30 04:41:42 | [EncDotNet.S100.Addins.Templates](https://www.nuget.org/packages/EncDotNet.S100.Addins.Templates) | 0.33.0 | Phillip Hoff | dotnet new templates for EncDotNet.S100 out-of-process add-ins: s100-addin, an… |
-| 2026-12-30 04:41:44 | [EncDotNet.S100.Addins.Sdk.Alerts](https://www.nuget.org/packages/EncDotNet.S100.Addins.Sdk.Alerts) | 0.33.0 | Phillip Hoff | The alerts.provider.v1 capability for EncDotNet.S100 add-ins written with EncDo… |
-| 2026-12-30 04:41:45 | [EncDotNet.S100.DynamicSources.Position](https://www.nuget.org/packages/EncDotNet.S100.DynamicSources.Position) | 0.33.0 | Phillip Hoff | Multi-source own-ship positioning contracts, built-in NMEA 0183 and gpsd driver… |
-| 2026-12-30 04:41:45 | [EncDotNet.S100.Addins.Sdk.Fleet](https://www.nuget.org/packages/EncDotNet.S100.Addins.Sdk.Fleet) | 0.33.0 | Phillip Hoff | The fleet.provider.v1 capability for EncDotNet.S100 add-ins written with EncDot… |
-| 2026-12-30 04:41:48 | [EncDotNet.S100.Addins.Sdk.Position](https://www.nuget.org/packages/EncDotNet.S100.Addins.Sdk.Position) | 0.33.0 | Phillip Hoff | The position.provider.v1 capability for EncDotNet.S100 add-ins written with Enc… |
-| 2026-12-30 04:41:49 | [EncDotNet.S100.Addins.Sdk.Testing](https://www.nuget.org/packages/EncDotNet.S100.Addins.Sdk.Testing) | 0.33.0 | Phillip Hoff | Test support for EncDotNet.S100 add-ins: AddinTestHost, which runs an add-in in… |
-| 2026-12-30 04:41:52 | [EncDotNet.S100.DynamicSources.Sonar](https://www.nuget.org/packages/EncDotNet.S100.DynamicSources.Sonar) | 0.33.0 | Phillip Hoff | Real-time forward-looking sonar dynamic coverage and feature source: vessel-fra… |
-| 2026-12-30 04:41:54 | [EncDotNet.S100.Addins.Sdk.Ais](https://www.nuget.org/packages/EncDotNet.S100.Addins.Sdk.Ais) | 0.33.0 | Phillip Hoff | The ais.provider.v1 capability for EncDotNet.S100 add-ins written with EncDotNe… |
-| 2026-12-30 04:47:19 | [Du.Abp.MailKit](https://www.nuget.org/packages/Du.Abp.MailKit) | 0.2.0 | Volosoft / dusdong | Abp.MailKit |
-| 2026-12-30 05:01:10 | [Beep.Context](https://www.nuget.org/packages/Beep.Context) | 1.0.1 | Beep | Package Description |
-| 2026-12-30 05:12:52 | [XDoc.PDF.AspNet.Core.Create](https://www.nuget.org/packages/XDoc.PDF.AspNet.Core.Create) | 12.6.0 | RasterEdge | XDoc.PDF for ASP.NET Core PDF Generation Tutorials include detailed C# source c… |
-| 2026-12-30 05:12:58 | [XDoc.PDF.AspNet.Core.Generator](https://www.nuget.org/packages/XDoc.PDF.AspNet.Core.Generator) | 12.6.0 | RasterEdge | XDoc.PDF for ASP.NET Core PDF Generator Tutorials include detailed C# source co… |
-| 2026-12-30 05:13:06 | [XDoc.PDF.AspNet.Core.Print](https://www.nuget.org/packages/XDoc.PDF.AspNet.Core.Print) | 12.6.0 | RasterEdge | XDoc.PDF for ASP.NET Core Print PDF Tutorials include detailed C# source code t… |
+| 2026-12-30 05:42:23 | [Agni.Watch.Tool](https://www.nuget.org/packages/Agni.Watch.Tool) | 0.3.0 | Agni contributors | Read Agni.Web logs and monitor a local site with agniwatch. Local evaluation wi… |
+| 2026-12-30 05:46:57 | [Agni.Web](https://www.nuget.org/packages/Agni.Web) | 0.3.0 | Agni contributors | Build HTTP services with Agni 2.1.0. Local evaluation with test data only. Inde… |
+| 2026-12-30 05:46:57 | [Agni.Web.Tool](https://www.nuget.org/packages/Agni.Web.Tool) | 0.3.0 | Agni contributors | Build and manage local Agni.Web sites with agniweb. Local evaluation with test… |
+| 2026-12-30 05:46:58 | [Agni.Web.Wire](https://www.nuget.org/packages/Agni.Web.Wire) | 0.3.0 | Agni contributors | Connects Agni.Web programs to the local request server. Local evaluation with t… |
+| 2026-12-30 05:47:13 | [Re2Filtering](https://www.nuget.org/packages/Re2Filtering) | 1.0.0 | Vitaly Yakovlev (optinsoft) | Thread-safe multi-pattern regex matching based on Vectorscan. |
+| 2026-12-30 05:53:16 | [Spts.Contracts](https://www.nuget.org/packages/Spts.Contracts) | 1.0.2 | Spts.Shared | SPTS 协议模型、请求响应类型及同步、下码、回传存储接口。 |
+| 2026-12-30 05:53:18 | [Spts.Client](https://www.nuget.org/packages/Spts.Client) | 1.0.2 | Spts.Shared | SPTS HTTP 客户端、请求工厂、账号隔离、响应大小限制与可选的脱敏审计。 |
+| 2026-12-30 05:53:18 | [Spts.Workflows](https://www.nuget.org/packages/Spts.Workflows) | 1.0.2 | Spts.Shared | SPTS 增量同步、快照下码、回传、报告、关单及流式码包归档与导出。 |
+| 2026-12-30 05:53:20 | [Spts.EntityFrameworkCore](https://www.nuget.org/packages/Spts.EntityFrameworkCore) | 1.0.2 | Spts.Shared | SPTS 快照实体、同步进度与状态轮转的 Entity Framework Core 关系数据库存储实现。 |
+| 2026-12-30 05:55:41 | [Guia.TvPorInternet.PT](https://www.nuget.org/packages/Guia.TvPorInternet.PT) | 1.0.0 | BeatrizViseuMedia | Guia pratico em portugues de Portugal sobre televisao por internet: listas M3U,… |
+| 2026-12-30 05:57:50 | [RedFish.Client](https://www.nuget.org/packages/RedFish.Client) | 1.0.1.2 | Fish Li | RedFish Client |
+| 2026-12-30 06:01:47 | [ClownFish.EntityProxyGen](https://www.nuget.org/packages/ClownFish.EntityProxyGen) | 10.26.410.2 | Fish Li | ClownFish.net配套的数据实体代理类型源码生成器 |
+| 2026-12-30 06:10:55 | [Core.DapperLibrary](https://www.nuget.org/packages/Core.DapperLibrary) | 1.0.0.26364 | DapperLibrary | Package Description |
+| 2026-12-30 06:10:59 | [Core.DapperLibrary.Access](https://www.nuget.org/packages/Core.DapperLibrary.Access) | 1.0.0.26364 | DapperLibrary.Access | Package Description |
+| 2026-12-30 06:11:02 | [Core.DapperLibrary.Docker](https://www.nuget.org/packages/Core.DapperLibrary.Docker) | 1.0.0.26364 | Piero Viano | Package Description |
+| 2026-12-30 06:11:11 | [Core.DapperLibrary.Extensions.Archive](https://www.nuget.org/packages/Core.DapperLibrary.Extensions.Archive) | 1.0.0.26364 | DapperLibrary.Extensions.Arch… | Package Description |
+| 2026-12-30 06:11:14 | [Core.DapperLibrary.Extensions.DependencyInjection](https://www.nuget.org/packages/Core.DapperLibrary.Extensions.DependencyInjection) | 1.0.0.26364 | DapperLibrary.Extensions.Depe… | Package Description |
+| 2026-12-30 06:11:17 | [Core.DapperLibrary.Firebird](https://www.nuget.org/packages/Core.DapperLibrary.Firebird) | 1.0.0.26364 | DapperLibrary.Firebird | Package Description |
+| 2026-12-30 06:11:20 | [Core.DapperLibrary.Generic](https://www.nuget.org/packages/Core.DapperLibrary.Generic) | 1.0.0.26364 | DapperLibrary.Generic | Package Description |
+| 2026-12-30 06:11:26 | [Core.DapperLibrary.Installation](https://www.nuget.org/packages/Core.DapperLibrary.Installation) | 1.0.0.26364 | Piero Viano | Package Description |
+| 2026-12-30 06:11:32 | [Core.DapperLibrary.MergeUtility](https://www.nuget.org/packages/Core.DapperLibrary.MergeUtility) | 1.0.0.26364 | Piero Viano | Package Description |
+| 2026-12-30 06:11:34 | [Core.DapperLibrary.Mock](https://www.nuget.org/packages/Core.DapperLibrary.Mock) | 1.0.0.26364 | DapperLibrary.Mock | Package Description |
+| 2026-12-30 06:11:43 | [Core.DapperLibrary.Odbc](https://www.nuget.org/packages/Core.DapperLibrary.Odbc) | 1.0.0.26364 | DapperLibrary.Odbc | Package Description |
+| 2026-12-30 06:11:52 | [Core.DapperLibrary.Paradox](https://www.nuget.org/packages/Core.DapperLibrary.Paradox) | 1.0.0.26364 | DapperLibrary.Paradox | Package Description |
+| 2026-12-30 06:11:55 | [Core.DapperLibrary.Pivot](https://www.nuget.org/packages/Core.DapperLibrary.Pivot) | 1.0.0.26364 | DapperLibrary.Pivot | Package Description |
+| 2026-12-30 06:12:04 | [Core.DapperLibrary.SqlServer](https://www.nuget.org/packages/Core.DapperLibrary.SqlServer) | 1.0.0.26364 | DapperLibrary.SqlServer | Package Description |
+| 2026-12-30 06:12:07 | [Core.DapperLibrary.StatementBuilder](https://www.nuget.org/packages/Core.DapperLibrary.StatementBuilder) | 1.0.0.26364 | Piero Viano | Package Description |
+| 2026-12-30 06:12:10 | [Core.DeveloperIntelligencePlatform.Logic](https://www.nuget.org/packages/Core.DeveloperIntelligencePlatform.Logic) | 1.0.0.26356 | DeveloperIntelligencePlatform… | Package Description |
 
 ## Data source
 

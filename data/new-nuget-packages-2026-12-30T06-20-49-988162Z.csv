@@ -1,0 +1,29 @@
+created_at,package,version,authors,description
+2026-12-30T05:42:23Z,Agni.Watch.Tool,0.3.0,Agni contributors,Read Agni.Web logs and monitor a local site with agniwatch. Local evaluation with test data only. Independent security review pending.
+2026-12-30T05:46:57.027Z,Agni.Web,0.3.0,Agni contributors,Build HTTP services with Agni 2.1.0. Local evaluation with test data only. Independent security review pending.
+2026-12-30T05:46:57.62Z,Agni.Web.Tool,0.3.0,Agni contributors,Build and manage local Agni.Web sites with agniweb. Local evaluation with test data only. Independent security review pending.
+2026-12-30T05:46:58.39Z,Agni.Web.Wire,0.3.0,Agni contributors,Connects Agni.Web programs to the local request server. Local evaluation with test data only. Independent security review pending.
+2026-12-30T05:47:13.77Z,Re2Filtering,1.0.0,Vitaly Yakovlev (optinsoft),Thread-safe multi-pattern regex matching based on Vectorscan.
+2026-12-30T05:53:16.92Z,Spts.Contracts,1.0.2,Spts.Shared,SPTS 协议模型、请求响应类型及同步、下码、回传存储接口。
+2026-12-30T05:53:18.23Z,Spts.Client,1.0.2,Spts.Shared,SPTS HTTP 客户端、请求工厂、账号隔离、响应大小限制与可选的脱敏审计。
+2026-12-30T05:53:18.91Z,Spts.Workflows,1.0.2,Spts.Shared,SPTS 增量同步、快照下码、回传、报告、关单及流式码包归档与导出。
+2026-12-30T05:53:20.003Z,Spts.EntityFrameworkCore,1.0.2,Spts.Shared,SPTS 快照实体、同步进度与状态轮转的 Entity Framework Core 关系数据库存储实现。
+2026-12-30T05:55:41.283Z,Guia.TvPorInternet.PT,1.0.0,BeatrizViseuMedia,"Guia pratico em portugues de Portugal sobre televisao por internet: listas M3U, EPG XMLTV, largura de banda, Smart TV, box Android e Fire TV Stick. Pacote de conteudo sem codigo."
+2026-12-30T05:57:50.92Z,RedFish.Client,1.0.1.2,Fish Li,RedFish Client
+2026-12-30T06:01:47.553Z,ClownFish.EntityProxyGen,10.26.410.2,Fish Li,ClownFish.net配套的数据实体代理类型源码生成器
+2026-12-30T06:10:55.21Z,Core.DapperLibrary,1.0.0.26364,DapperLibrary,Package Description
+2026-12-30T06:10:59.897Z,Core.DapperLibrary.Access,1.0.0.26364,DapperLibrary.Access,Package Description
+2026-12-30T06:11:02.817Z,Core.DapperLibrary.Docker,1.0.0.26364,Piero Viano,Package Description
+2026-12-30T06:11:11.567Z,Core.DapperLibrary.Extensions.Archive,1.0.0.26364,DapperLibrary.Extensions.Archive,Package Description
+2026-12-30T06:11:14.753Z,Core.DapperLibrary.Extensions.DependencyInjection,1.0.0.26364,DapperLibrary.Extensions.DependencyInjection,Package Description
+2026-12-30T06:11:17.473Z,Core.DapperLibrary.Firebird,1.0.0.26364,DapperLibrary.Firebird,Package Description
+2026-12-30T06:11:20.303Z,Core.DapperLibrary.Generic,1.0.0.26364,DapperLibrary.Generic,Package Description
+2026-12-30T06:11:26.16Z,Core.DapperLibrary.Installation,1.0.0.26364,Piero Viano,Package Description
+2026-12-30T06:11:32.053Z,Core.DapperLibrary.MergeUtility,1.0.0.26364,Piero Viano,Package Description
+2026-12-30T06:11:34.777Z,Core.DapperLibrary.Mock,1.0.0.26364,DapperLibrary.Mock,Package Description
+2026-12-30T06:11:43.49Z,Core.DapperLibrary.Odbc,1.0.0.26364,DapperLibrary.Odbc,Package Description
+2026-12-30T06:11:52.593Z,Core.DapperLibrary.Paradox,1.0.0.26364,DapperLibrary.Paradox,Package Description
+2026-12-30T06:11:55.73Z,Core.DapperLibrary.Pivot,1.0.0.26364,DapperLibrary.Pivot,Package Description
+2026-12-30T06:12:04.36Z,Core.DapperLibrary.SqlServer,1.0.0.26364,DapperLibrary.SqlServer,Package Description
+2026-12-30T06:12:07.723Z,Core.DapperLibrary.StatementBuilder,1.0.0.26364,Piero Viano,Package Description
+2026-12-30T06:12:10.57Z,Core.DeveloperIntelligencePlatform.Logic,1.0.0.26356,DeveloperIntelligencePlatform.Logic,Package Description
