@@ -12,21 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 02:23 UTC
+## Latest list — 2026-12-30 03:20 UTC
 
-New packages created between 2026-12-30 01:19 UTC and 2026-12-30 02:23 UTC.
+New packages created between 2026-12-30 02:23 UTC and 2026-12-30 03:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-30T02-23-17-099169Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-30T03-20-49-357415Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-30 01:36:52 | [CyberEye.Saga.Lib](https://www.nuget.org/packages/CyberEye.Saga.Lib) | 4.2.0 | Ce | Package điều phối nghiệp vụ nhiều bước giữa các service (Saga), chạy trên Outbo… |
-| 2026-12-30 01:41:10 | [Transtopdf](https://www.nuget.org/packages/Transtopdf) | 0.2.0-preview | chp | 纯托管 C# 文档转 PDF 库：支持 DOCX/PPTX/XLSX、纯文本 TXT、图片（JPG/PNG 多图合一）与 Markdown，生成带字体子集裁剪… |
-| 2026-12-30 01:42:41 | [cs_puli](https://www.nuget.org/packages/cs_puli) | 0.1.0 | electroglyph | Run Loyal-Puli-1.5-30B from C# with prebuilt CUDA and Vulkan engines for Window… |
-| 2026-12-30 01:47:01 | [CacheOnCue](https://www.nuget.org/packages/CacheOnCue) | 3.0.0 | Valentin Telegin | Process-local snapshots and optional JVM prediction for .NET. |
-| 2026-12-30 01:54:06 | [GigECamera.Sdk](https://www.nuget.org/packages/GigECamera.Sdk) | 1.2.0 | GigECamera.Sdk | GigE 相机采集、二维码和指示灯识别及 WPF 操作界面。 |
-| 2026-12-30 02:12:39 | [Norvik.TpmLicensing.Net](https://www.nuget.org/packages/Norvik.TpmLicensing.Net) | 1.2.0 | Norvik Labs | TPM 2.0 licensing, offline activation, protected modules, and PIV authenticatio… |
-| 2026-12-30 02:13:21 | [Norvik.PublishBundle.Net](https://www.nuget.org/packages/Norvik.PublishBundle.Net) | 1.2.0 | Norvik Labs | Native publishing, managed protection, and hardware-backed signing for desktop… |
+| 2026-12-30 02:24:05 | [OpenAxis](https://www.nuget.org/packages/OpenAxis) | 1.1.0 | Icebound Flame LLC | C# client SDK for the OpenAxis input protocol, with geometry and diagnostics he… |
+| 2026-12-30 02:24:55 | [Muonroi.Pdf.Fonts.NotoColorEmoji](https://www.nuget.org/packages/Muonroi.Pdf.Fonts.NotoColorEmoji) | 1.0.0 | Le Anh Phi | Optional Noto Color Emoji CBDT embedded font pack (SIL OFL-1.1, ~11 MB) and IFo… |
+| 2026-12-30 02:24:57 | [Muonroi.Pdf.Fonts.NotoSansJP](https://www.nuget.org/packages/Muonroi.Pdf.Fonts.NotoSansJP) | 1.0.0 | Le Anh Phi | Optional Noto Sans JP Regular/Bold embedded font pack (SIL OFL-1.1, ~11 MB) and… |
+| 2026-12-30 02:24:58 | [Muonroi.Pdf.Fonts.NotoSansKR](https://www.nuget.org/packages/Muonroi.Pdf.Fonts.NotoSansKR) | 1.0.0 | Le Anh Phi | Optional Noto Sans KR Regular/Bold embedded font pack (SIL OFL-1.1, ~12 MB) and… |
+| 2026-12-30 02:28:15 | [ZL.Iot.Runner.Engine](https://www.nuget.org/packages/ZL.Iot.Runner.Engine) | 1.0.0 | dingyuw | Runner 采集引擎公共库：命令行解析、路径策略、单实例检测、服务宿主、健康检查、日志、标签校验等跨宿主共享能力 |
+| 2026-12-30 02:40:38 | [AlibabaCloud.SDK.Promotion20161220](https://www.nuget.org/packages/AlibabaCloud.SDK.Promotion20161220) | 1.0.0 | Alibaba Cloud | Alibaba Cloud Promotion (20161220) SDK Library for .NET |
+| 2026-12-30 02:41:55 | [ZaminSDK](https://www.nuget.org/packages/ZaminSDK) | 1.1.0 | ZaminSDK | ZaminSDK for Authentication, Database, Zamin ID and notification inboxes. |
 
 ## Data source
 
