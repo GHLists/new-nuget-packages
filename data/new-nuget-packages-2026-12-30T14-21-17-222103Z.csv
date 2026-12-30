@@ -1,0 +1,12 @@
+created_at,package,version,authors,description
+2026-12-30T13:19:27.453Z,RaCoNN.KDTrees,0.1.0,Mateusz Skarupski,Nearest-neighbor search over dense points with Euclidean or custom distances and span-based queries and results.
+2026-12-30T13:23:00.81Z,TripousJS,1.0.0,Theodoros Bebekis,"JavaScript controls, data binding, editable grids and dialogs for ASP.NET Core applications. Includes the TripousJS runtime, styles and SVG icons."
+2026-12-30T13:26:59.93Z,Pacem.Imaging,2.0.1-bernini,Cristian Merighi,"Fast managed image decoding and encoding, with no native libraries: files to RGBA pixels and back, over spans and pooled memory."
+2026-12-30T13:33:44.63Z,Componyx.Templates,1.0.0,Componyx,"A dotnet new template for web apps with Componyx.UI and Bindary, with optional sample pages: a live dashboard, a grid with a dialog, a chat and the form builder. Install with 'dotnet new install Componyx.Templates', create with 'dotnet new componyx -n MyApp'."
+2026-12-30T13:36:10.25Z,Vestigium.Helpers.Network.Elevated,1.0.0,Vestigium,Cross-platform elevated network helper for Vestigium.Helpers.Network. Runs allow-listed privileged network operations in a short-lived elevated helper process over a peer-verified local channel.
+2026-12-30T13:40:41.86Z,Nox.Avalonia.ColorPicker,2.1.0,Ricardo Dalarme,Color field and Nox theme for Avalonia.Controls.ColorPicker.
+2026-12-30T13:42:55.51Z,Ascon.Pilot.ReportCommon,26.28.1-alpha,ASCON,This package includes Reports API for FastReport
+2026-12-30T13:44:01.95Z,DragoAnt.Analyzers,1.1.0,DragoAnt,"Rules for .NET code that people and coding agents write together: each finding says what is wrong and what to do, and comes with a fix. First rule: a comment says why, or it goes."
+2026-12-30T13:45:17.71Z,Tripous.Avalon.Controls,7.26.1230.1,Theodoros Bebekis,"GroupGrid, PivotGrid and ChartControl for Avalonia. Build editable grids with grouped summaries, interactive pivot tables and charts without depending on the Tripous framework."
+2026-12-30T13:50:24.387Z,Sdcb.SQLite.Static,3.55.0,sdcb,"Statically link SQLite into .NET NativeAOT apps on Windows, Linux (glibc and musl) and macOS. Use with SQLitePCLRaw.provider.sqlite3 or direct P/Invoke."
+2026-12-30T13:56:17.017Z,LyraKit.WebView,1.0.0,Timescratch B.V.,"The Lyra editor's WebView bridge for .NET: the protocol, LyraEditorController and its models, for any WebView. LyraKit.Maui builds the MAUI control on it."
