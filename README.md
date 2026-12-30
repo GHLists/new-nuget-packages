@@ -12,27 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 15:21 UTC
+## Latest list — 2026-12-30 16:21 UTC
 
-New packages created between 2026-12-30 14:21 UTC and 2026-12-30 15:21 UTC.
+New packages created between 2026-12-30 15:21 UTC and 2026-12-30 16:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-30T15-21-44-705876Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-30T16-21-43-17557Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-30 14:23:48 | [LiteVerify.Fixtures.Containers](https://www.nuget.org/packages/LiteVerify.Fixtures.Containers) | 0.2.0 | LiteNova Solutions | Reusable Docker and Testcontainers fixture foundation for LiteVerify: cached da… |
-| 2026-12-30 14:23:51 | [LiteVerify.Fixtures.SqlServer](https://www.nuget.org/packages/LiteVerify.Fixtures.SqlServer) | 0.2.0 | LiteNova Solutions | SQL Server test fixture and database isolation for LiteVerify: shared container… |
-| 2026-12-30 14:23:53 | [LiteVerify.Fixtures.MySql](https://www.nuget.org/packages/LiteVerify.Fixtures.MySql) | 0.2.0 | LiteNova Solutions | MySQL 8.4 test fixture and database isolation for LiteVerify: single shared ser… |
-| 2026-12-30 14:23:56 | [LiteVerify.Fixtures.RabbitMq](https://www.nuget.org/packages/LiteVerify.Fixtures.RabbitMq) | 0.2.0 | LiteNova Solutions | Session-shared RabbitMQ fixture for LiteVerify: Auto/External/Container host mo… |
-| 2026-12-30 14:23:58 | [LiteVerify.Fixtures.Kafka](https://www.nuget.org/packages/LiteVerify.Fixtures.Kafka) | 0.2.0 | LiteNova Solutions | Kafka-compatible broker test fixture (Redpanda and Confluent Kafka) and per-lea… |
-| 2026-12-30 14:24:00 | [LiteVerify.Fixtures.Workspace](https://www.nuget.org/packages/LiteVerify.Fixtures.Workspace) | 0.2.0 | LiteNova Solutions | Isolated temporary directory, pre-baked git repository template, worktree, proc… |
-| 2026-12-30 14:24:02 | [LiteVerify.Fixtures.Roslyn](https://www.nuget.org/packages/LiteVerify.Fixtures.Roslyn) | 0.2.0 | LiteNova Solutions | Zero-xUnit Roslyn compilation, diagnostic analyzer, and incremental source gene… |
-| 2026-12-30 14:24:04 | [LiteVerify.Snapshots](https://www.nuget.org/packages/LiteVerify.Snapshots) | 0.2.0 | LiteNova Solutions | NativeAOT-compatible golden snapshot verification with line-ending normalizatio… |
-| 2026-12-30 14:27:09 | [Pageside.Engine](https://www.nuget.org/packages/Pageside.Engine) | 0.1.0 | staffannyren | Runs JavaScript in .NET, by turning it into .NET methods. There is no native co… |
-| 2026-12-30 14:27:09 | [Pageside.Compiler](https://www.nuget.org/packages/Pageside.Compiler) | 0.1.0 | staffannyren | Turns TypeScript, TSX and JSX into ES modules and bundles them, in C# only. |
-| 2026-12-30 14:28:34 | [Potel.Exporter.PowerShell](https://www.nuget.org/packages/Potel.Exporter.PowerShell) | 1.0.18 | Chris Hunt | OpenTelemetry exporter that keeps traces, metrics and events in memory as plain… |
-| 2026-12-30 14:30:52 | [Crater.Mesh](https://www.nuget.org/packages/Crater.Mesh) | 1.1.1 | Uverse | Fast mesh geometry: Booleans, repair, simplify, remesh, smooth, slice and measu… |
-| 2026-12-30 14:40:36 | [SpecWatch](https://www.nuget.org/packages/SpecWatch) | 0.1.0 | gmanucci | Keeps generated API clients in sync with OpenAPI contracts. |
+| 2026-12-30 15:25:46 | [XenoAtom.Interop.moltenvk](https://www.nuget.org/packages/XenoAtom.Interop.moltenvk) | 1.0.0 | Alexandre Mutel | Native libraries of MoltenVK 1.4.2 for Vulkan on macOS (Apple silicon and Intel… |
+| 2026-12-30 15:50:11 | [ImpTrax.TinyAsr.Net.Runtime](https://www.nuget.org/packages/ImpTrax.TinyAsr.Net.Runtime) | 0.1.0 | Mubasher Abadullah | Native tinyASR and TinyLid libraries for the unofficial ImpTrax.TinyAsr.Net bin… |
+| 2026-12-30 15:50:22 | [Pageside](https://www.nuget.org/packages/Pageside) | 0.2.0 | staffannyren | Pages in React or C# with JSX for ASP.NET Core. An endpoint returns a view mode… |
+| 2026-12-30 15:50:23 | [Pageside.JavaScript](https://www.nuget.org/packages/Pageside.JavaScript) | 0.2.0 | staffannyren | Pages in React for ASP.NET Core. They are rendered on the server, without Node… |
+| 2026-12-30 15:50:23 | [Pageside.CSharp](https://www.nuget.org/packages/Pageside.CSharp) | 0.2.0 | staffannyren | Pages in C# with JSX for ASP.NET Core. They are rendered on the server and run… |
+| 2026-12-30 15:50:24 | [Pageside.Headless](https://www.nuget.org/packages/Pageside.Headless) | 0.2.0 | staffannyren | Menus, dialogs, lists and other components without a look of their own, for pag… |
+| 2026-12-30 15:50:31 | [ImpTrax.TinyAsr.Net](https://www.nuget.org/packages/ImpTrax.TinyAsr.Net) | 0.1.0 | Mubasher Abadullah | Unofficial .NET binding to the Rust tinyASR engine for file and streaming speec… |
 
 ## Data source
 

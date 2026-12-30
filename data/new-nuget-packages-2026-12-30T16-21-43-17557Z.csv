@@ -1,0 +1,8 @@
+created_at,package,version,authors,description
+2026-12-30T15:25:46.683Z,XenoAtom.Interop.moltenvk,1.0.0,Alexandre Mutel,Native libraries of MoltenVK 1.4.2 for Vulkan on macOS (Apple silicon and Intel).
+2026-12-30T15:50:11.02Z,ImpTrax.TinyAsr.Net.Runtime,0.1.0,Mubasher Abadullah,Native tinyASR and TinyLid libraries for the unofficial ImpTrax.TinyAsr.Net binding.
+2026-12-30T15:50:22.813Z,Pageside,0.2.0,staffannyren,"Pages in React or C# with JSX for ASP.NET Core. An endpoint returns a view model, and it becomes a page. This is what the two have in common. Things can still change until version 1.0."
+2026-12-30T15:50:23.05Z,Pageside.JavaScript,0.2.0,staffannyren,"Pages in React for ASP.NET Core. They are rendered on the server, without Node and npm. Things can still change until version 1.0."
+2026-12-30T15:50:23.79Z,Pageside.CSharp,0.2.0,staffannyren,"Pages in C# with JSX for ASP.NET Core. They are rendered on the server and run in the browser as JavaScript, without Node and npm. Things can still change until version 1.0."
+2026-12-30T15:50:24.03Z,Pageside.Headless,0.2.0,staffannyren,"Menus, dialogs, lists and other components without a look of their own, for pages in C# and React with Pageside. Things can still change until version 1.0."
+2026-12-30T15:50:31.413Z,ImpTrax.TinyAsr.Net,0.1.0,Mubasher Abadullah,Unofficial .NET binding to the Rust tinyASR engine for file and streaming speech recognition and TinyLid language detection. Install ImpTrax.TinyAsr.Net.Runtime alongside this package.
