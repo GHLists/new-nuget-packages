@@ -12,21 +12,27 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 03:20 UTC
+## Latest list — 2026-12-30 04:22 UTC
 
-New packages created between 2026-12-30 02:23 UTC and 2026-12-30 03:20 UTC.
+New packages created between 2026-12-30 03:20 UTC and 2026-12-30 04:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-30T03-20-49-357415Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-30T04-22-46-365831Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-30 02:24:05 | [OpenAxis](https://www.nuget.org/packages/OpenAxis) | 1.1.0 | Icebound Flame LLC | C# client SDK for the OpenAxis input protocol, with geometry and diagnostics he… |
-| 2026-12-30 02:24:55 | [Muonroi.Pdf.Fonts.NotoColorEmoji](https://www.nuget.org/packages/Muonroi.Pdf.Fonts.NotoColorEmoji) | 1.0.0 | Le Anh Phi | Optional Noto Color Emoji CBDT embedded font pack (SIL OFL-1.1, ~11 MB) and IFo… |
-| 2026-12-30 02:24:57 | [Muonroi.Pdf.Fonts.NotoSansJP](https://www.nuget.org/packages/Muonroi.Pdf.Fonts.NotoSansJP) | 1.0.0 | Le Anh Phi | Optional Noto Sans JP Regular/Bold embedded font pack (SIL OFL-1.1, ~11 MB) and… |
-| 2026-12-30 02:24:58 | [Muonroi.Pdf.Fonts.NotoSansKR](https://www.nuget.org/packages/Muonroi.Pdf.Fonts.NotoSansKR) | 1.0.0 | Le Anh Phi | Optional Noto Sans KR Regular/Bold embedded font pack (SIL OFL-1.1, ~12 MB) and… |
-| 2026-12-30 02:28:15 | [ZL.Iot.Runner.Engine](https://www.nuget.org/packages/ZL.Iot.Runner.Engine) | 1.0.0 | dingyuw | Runner 采集引擎公共库：命令行解析、路径策略、单实例检测、服务宿主、健康检查、日志、标签校验等跨宿主共享能力 |
-| 2026-12-30 02:40:38 | [AlibabaCloud.SDK.Promotion20161220](https://www.nuget.org/packages/AlibabaCloud.SDK.Promotion20161220) | 1.0.0 | Alibaba Cloud | Alibaba Cloud Promotion (20161220) SDK Library for .NET |
-| 2026-12-30 02:41:55 | [ZaminSDK](https://www.nuget.org/packages/ZaminSDK) | 1.1.0 | ZaminSDK | ZaminSDK for Authentication, Database, Zamin ID and notification inboxes. |
+| 2026-12-30 03:23:14 | [CanadaBorderRoads.Mcp](https://www.nuget.org/packages/CanadaBorderRoads.Mcp) | 1.0.0 | Alexandre Konioukhov | MCP server that gives AI apps current Canada-US border waits, and road conditio… |
+| 2026-12-30 03:41:47 | [Pcr.Tceab96ga](https://www.nuget.org/packages/Pcr.Tceab96ga) | 1.6.0 | XieWensheng | 这是博日热循环仪的驱动。 |
+| 2026-12-30 04:00:07 | [Guards.Core](https://www.nuget.org/packages/Guards.Core) | 1.3.1 | Framers Lab, Inc. | Zero-dependency .NET 8 policy parser, monotonic inheritance, deny_paths glob ma… |
+| 2026-12-30 04:00:08 | [Guards.Sdk](https://www.nuget.org/packages/Guards.Sdk) | 1.3.1 | Framers Lab, Inc. | Zero-dependency .NET 8 policy parser, monotonic inheritance, deny_paths glob ma… |
+| 2026-12-30 04:00:08 | [Mcp.Guardrails](https://www.nuget.org/packages/Mcp.Guardrails) | 1.3.1 | Framers Lab, Inc. | Zero-dependency .NET 8 policy parser, monotonic inheritance, deny_paths glob ma… |
+| 2026-12-30 04:00:09 | [Guards.Md](https://www.nuget.org/packages/Guards.Md) | 1.3.1 | Framers Lab, Inc. | Zero-dependency .NET 8 policy parser, monotonic inheritance, deny_paths glob ma… |
+| 2026-12-30 04:00:09 | [Guardrails.Md](https://www.nuget.org/packages/Guardrails.Md) | 1.3.1 | Framers Lab, Inc. | Zero-dependency .NET 8 policy parser, monotonic inheritance, deny_paths glob ma… |
+| 2026-12-30 04:00:10 | [Guardrails.Sdk](https://www.nuget.org/packages/Guardrails.Sdk) | 1.3.1 | Framers Lab, Inc. | Zero-dependency .NET 8 policy parser, monotonic inheritance, deny_paths glob ma… |
+| 2026-12-30 04:00:10 | [GuardsMd](https://www.nuget.org/packages/GuardsMd) | 1.3.1 | Framers Lab, Inc. | Zero-dependency .NET 8 policy parser, monotonic inheritance, deny_paths glob ma… |
+| 2026-12-30 04:00:11 | [GuardrailsMd](https://www.nuget.org/packages/GuardrailsMd) | 1.3.1 | Framers Lab, Inc. | Zero-dependency .NET 8 policy parser, monotonic inheritance, deny_paths glob ma… |
+| 2026-12-30 04:00:11 | [Guardrails.Core](https://www.nuget.org/packages/Guardrails.Core) | 1.3.1 | Framers Lab, Inc. | Zero-dependency .NET 8 policy parser, monotonic inheritance, deny_paths glob ma… |
+| 2026-12-30 04:00:12 | [Mcp.Guards](https://www.nuget.org/packages/Mcp.Guards) | 1.3.1 | Framers Lab, Inc. | Zero-dependency .NET 8 policy parser, monotonic inheritance, deny_paths glob ma… |
+| 2026-12-30 04:05:25 | [PqcLibrary](https://www.nuget.org/packages/PqcLibrary) | 1.0.0 | Guna | A 100% from-scratch, pure C# Post-Quantum Cryptography (PQC) library implementi… |
 
 ## Data source
 

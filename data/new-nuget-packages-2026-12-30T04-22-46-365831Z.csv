@@ -1,0 +1,14 @@
+created_at,package,version,authors,description
+2026-12-30T03:23:14.553Z,CanadaBorderRoads.Mcp,1.0.0,Alexandre Konioukhov,"MCP server that gives AI apps current Canada-US border waits, and road conditions in British Columbia and Quebec, from official data. No API key needed."
+2026-12-30T03:41:47.68Z,Pcr.Tceab96ga,1.6.0,XieWensheng,这是博日热循环仪的驱动。
+2026-12-30T04:00:07.67Z,Guards.Core,1.3.1,"Framers Lab, Inc.","Zero-dependency .NET 8 policy parser, monotonic inheritance, deny_paths glob matcher, and NonBacktracking streaming secret and PII redactor for GUARDS.md 1.0."
+2026-12-30T04:00:08.22Z,Guards.Sdk,1.3.1,"Framers Lab, Inc.","Zero-dependency .NET 8 policy parser, monotonic inheritance, deny_paths glob matcher, and NonBacktracking streaming secret and PII redactor for GUARDS.md 1.0."
+2026-12-30T04:00:08.753Z,Mcp.Guardrails,1.3.1,"Framers Lab, Inc.","Zero-dependency .NET 8 policy parser, monotonic inheritance, deny_paths glob matcher, and NonBacktracking streaming secret and PII redactor for GUARDS.md 1.0."
+2026-12-30T04:00:09.34Z,Guards.Md,1.3.1,"Framers Lab, Inc.","Zero-dependency .NET 8 policy parser, monotonic inheritance, deny_paths glob matcher, and NonBacktracking streaming secret and PII redactor for GUARDS.md 1.0."
+2026-12-30T04:00:09.89Z,Guardrails.Md,1.3.1,"Framers Lab, Inc.","Zero-dependency .NET 8 policy parser, monotonic inheritance, deny_paths glob matcher, and NonBacktracking streaming secret and PII redactor for GUARDS.md 1.0."
+2026-12-30T04:00:10.4Z,Guardrails.Sdk,1.3.1,"Framers Lab, Inc.","Zero-dependency .NET 8 policy parser, monotonic inheritance, deny_paths glob matcher, and NonBacktracking streaming secret and PII redactor for GUARDS.md 1.0."
+2026-12-30T04:00:10.93Z,GuardsMd,1.3.1,"Framers Lab, Inc.","Zero-dependency .NET 8 policy parser, monotonic inheritance, deny_paths glob matcher, and NonBacktracking streaming secret and PII redactor for GUARDS.md 1.0."
+2026-12-30T04:00:11.407Z,GuardrailsMd,1.3.1,"Framers Lab, Inc.","Zero-dependency .NET 8 policy parser, monotonic inheritance, deny_paths glob matcher, and NonBacktracking streaming secret and PII redactor for GUARDS.md 1.0."
+2026-12-30T04:00:11.903Z,Guardrails.Core,1.3.1,"Framers Lab, Inc.","Zero-dependency .NET 8 policy parser, monotonic inheritance, deny_paths glob matcher, and NonBacktracking streaming secret and PII redactor for GUARDS.md 1.0."
+2026-12-30T04:00:12.37Z,Mcp.Guards,1.3.1,"Framers Lab, Inc.","Zero-dependency .NET 8 policy parser, monotonic inheritance, deny_paths glob matcher, and NonBacktracking streaming secret and PII redactor for GUARDS.md 1.0."
+2026-12-30T04:05:25.557Z,PqcLibrary,1.0.0,Guna,"A 100% from-scratch, pure C# Post-Quantum Cryptography (PQC) library implementing NIST FIPS 202 (Keccak / SHA-3 / SHAKE) and NIST FIPS 203 (ML-KEM-512, ML-KEM-768, ML-KEM-1024) with zero external or System.Security.Cryptography dependencies."
