@@ -1,0 +1,10 @@
+created_at,package,version,authors,description
+2026-12-30T00:23:31.873Z,Nox.Avalonia.Graph,2.0.0,Ricardo Dalarme,"Node graph control in the Nox theme: nodes with ports, automatic layout, zoom, pan and linking."
+2026-12-30T00:36:33.02Z,WebSpark.DataSpark,5.6.0,"Mark Hazleton,Make Bold Solutions","Load CSV data, profile its columns, filter and pivot it, and get chart-ready results on .NET 10 and .NET 11. No user interface, web framework or database required. Developed by Mark Hazleton and Make Bold Solutions."
+2026-12-30T00:38:09.727Z,Ziarno.Usage.PostgreSql,0.3.0,Damian Tarnowski,"Usage records and budgets for Ziarno in PostgreSQL: every model call with its tenant, user and cost, reports by tenant, model and day, limits shared by many instances, and removal of a user's data."
+2026-12-30T00:38:37.783Z,Ziarno.Usage.Sqlite,0.3.0,Damian Tarnowski,"Usage records and budgets for Ziarno in a SQLite file: exact costs in each currency, limits that survive a restart, and removal of a user's data."
+2026-12-30T00:47:49.983Z,Duxel.MacOS.App,0.7.11,dimohy,AppKit desktop host for Duxel on macOS using Core Text and Metal.
+2026-12-30T00:50:35.953Z,RemoteLock,0.0.1,RemoteLock,Not released yet. Don't install this. RemoteLock's SDK will be published under this name.
+2026-12-30T01:08:01.607Z,DrSounds.WFC,0.1.0,drsounds,A Windows Forms document/view library inspired by MFC.
+2026-12-30T01:12:07.253Z,Mjonir.Remote.Protocol,12.3.999-cibuild010…,Avalonia Team,"Avalonia is a cross-platform UI framework for .NET providing a flexible styling system and supporting a wide range of Operating Systems such as Windows, Linux, macOS and with experimental support for Android, iOS and WebAssembly."
+2026-12-30T01:12:08.923Z,Mjonir,12.3.999-cibuild010…,Avalonia Team,"Mjonir is Dargianz's fork of Avalonia, a cross-platform UI framework for .NET."
