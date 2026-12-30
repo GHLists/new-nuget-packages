@@ -1,0 +1,26 @@
+created_at,package,version,authors,description
+2026-12-30T18:23:14.033Z,Gridz,0.2.1,Gridzillion,"Open, calculate, query with SQL, pivot, filter, sort and save Excel, CSV and .gridz workbooks. No Excel needed. API 0.x: names may still change before 1.0."
+2026-12-30T18:33:14.297Z,Stellaegis.Administration,6.0.0,FRi,"The administration screens of an application built on the Stellaegis base — its accounts, compartments, roles and permissions — as a React application compiled into the package, which any ASP.NET Core host mounts without Node."
+2026-12-30T18:33:14.757Z,Stellaegis.Administration.Mails,6.0.0,FRi,"The mails of an application built on the Stellaegis base, in French and in English: the eight of its accounts and the invitation, sent through Stellaegis.Messaging by the relay of the platform."
+2026-12-30T18:40:36.527Z,Xakpc.WinUI.CodeEditor,1.0.0,Xakpc,"Virtualized WinUI 3 code editor with undo, line numbers and pluggable syntax highlighting."
+2026-12-30T18:46:38.363Z,BcbNet,0.1.0,BcbNet,"Cliente .NET para os dados abertos do Banco Central do Brasil (SGS, câmbio e APIs OData). Baseado no python-bcb."
+2026-12-30T18:50:38.293Z,Gpui,26.12.10057,GPUI for .NET contributors,"GPUI for .NET: a C# port of Zed's GPU-accelerated UI framework (app, windows, elements, styling, scene)."
+2026-12-30T18:50:40.857Z,Gpui.Imaging,26.12.10057,GPUI for .NET contributors,Managed PNG/JPEG/GIF/BMP/WebP decoders to premultiplied BGRA for GPUI for .NET.
+2026-12-30T18:50:43.353Z,Gpui.Layout,26.12.10057,GPUI for .NET contributors,"Flexbox, block and grid layout engine (a port of the Taffy subset GPUI uses) for GPUI for .NET."
+2026-12-30T18:50:45.793Z,Gpui.Platform,26.12.10057,GPUI for .NET contributors,"Application entry point for GPUI for .NET: picks the platform backend for the OS, plus a headless platform."
+2026-12-30T18:50:48.497Z,Gpui.Platform.Linux,26.12.10057,GPUI for .NET contributors,X11 and Wayland platform backends for GPUI for .NET.
+2026-12-30T18:50:51.023Z,Gpui.Platform.MacOS,26.12.10057,GPUI for .NET contributors,AppKit platform backend for GPUI for .NET.
+2026-12-30T18:50:53.493Z,Gpui.Platform.Windows,26.12.10057,GPUI for .NET contributors,Win32 platform backend for GPUI for .NET.
+2026-12-30T18:50:56.017Z,Gpui.Renderer.D3D11,26.12.10057,GPUI for .NET contributors,Direct3D 11 renderer for GPUI for .NET scenes (Windows).
+2026-12-30T18:50:58.5Z,Gpui.Renderer.Metal,26.12.10057,GPUI for .NET contributors,Metal renderer for GPUI for .NET scenes (macOS).
+2026-12-30T18:51:01.06Z,Gpui.Renderer.Software,26.12.10057,GPUI for .NET contributors,"SIMD CPU renderer for GPUI for .NET scenes (headless rendering, tests, fallback)."
+2026-12-30T18:51:03.65Z,Gpui.Renderer.Vulkan,26.12.10057,GPUI for .NET contributors,Vulkan renderer for GPUI for .NET scenes.
+2026-12-30T18:51:06Z,Gpui.Scheduler,26.12.10057,GPUI for .NET contributors,"Foreground/background executors, dispatchers and the deterministic test scheduler of GPUI for .NET."
+2026-12-30T18:51:08.61Z,Gpui.Svg,26.12.10057,GPUI for .NET contributors,SVG parser and renderer (icon alpha masks and BGRA images) for GPUI for .NET.
+2026-12-30T18:51:10.963Z,Gpui.Text,26.12.10057,GPUI for .NET contributors,"Platform text system over HarfBuzz.Net (font matching, fallback, shaping, rasterization) for GPUI for .NET."
+2026-12-30T18:51:13.313Z,Gpui.Util,26.12.10057,GPUI for .NET contributors,"Shared strings, pooled collections, hashing and small helpers for GPUI for .NET."
+2026-12-30T18:52:00.423Z,EComponent.Cel.QueryEngine,1.3.0,e-Component Computing LLC,"Google Common Expression Language (CEL - AIP-160) compiler, parameterized SQL translator (PostgreSQL, MySQL, SQL Server, SQLite, Oracle), EF Core IQueryable LINQ Expression Tree builder, unload-safe ConditionalWeakTable POCO graph evaluator, AIP-157 FieldMask projector, AIP-158 cursor paginator, an…"
+2026-12-30T19:01:53.25Z,ShuKit.Mathematics,1.4.1,Vincent,"ShuKit Mathematics: generic vectors and matrices (Vectors<E>, Matrix<E>) on CPU or GPU through ILGPU (Calculator from ShuKit.Hardware), with operators, in-place assignment, map functions, JSON, and algorithms (Gauss-Jordan…); a small neural network (NeuralNetwork, layers); numerical analysis (Gauss…"
+2026-12-30T19:01:54.98Z,ShuKit.Processus,1.4.1,Vincent,"ShuKit Processus: processes and their manager. EAProcess<Tin,Tout> (one life cycle: progress, cooperative pause, cancellation, clone, merge, determinism), simple, task, series, composed and parallel processes (EAPrcParallel, with a dispatcher for distributed homogeneous work), recurrent loops; EAPr…"
+2026-12-30T19:05:20.55Z,Melville.IntersectionTypes,0.2.0,"John Melville, MS, MD","Generate intersection type wrappers, which ensure a class implements a set of interfaces."
+2026-12-30T19:05:22.037Z,Melville.StreamInterfaces,0.2.0,"John Melville, MS, MD",Stream replacement class that uses multiple interfaces and intersection so that streams capabalities are expressed as interfaces and enforced by the compiler.

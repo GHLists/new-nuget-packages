@@ -12,40 +12,39 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 18:21 UTC
+## Latest list — 2026-12-30 19:22 UTC
 
-New packages created between 2026-12-30 17:21 UTC and 2026-12-30 18:21 UTC.
+New packages created between 2026-12-30 18:21 UTC and 2026-12-30 19:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-30T18-21-50-11526Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-30T19-22-07-524399Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-30 17:22:47 | [Gapotchenko.Shields.Java.Configuration](https://www.nuget.org/packages/Gapotchenko.Shields.Java.Configuration) | 2026.1.1 | Gapotchenko | Configuration module of Java Shield |
-| 2026-12-30 17:22:47 | [Gapotchenko.Shields.Java.Deployment](https://www.nuget.org/packages/Gapotchenko.Shields.Java.Deployment) | 2026.1.1 | Gapotchenko | Deployment module of Java Shield |
-| 2026-12-30 17:31:14 | [SharpLink.DynamicClient.Emit](https://www.nuget.org/packages/SharpLink.DynamicClient.Emit) | 4.1.0 | sunsi | Optional JIT-only client with collectible, locally emitted DTOs and codecs for… |
-| 2026-12-30 17:31:22 | [Bromate](https://www.nuget.org/packages/Bromate) | 0.1.0 | Bromate | Work in the browsers of the people in your Bromate workspace, from your own pro… |
-| 2026-12-30 17:31:55 | [DragoAnt.MonoRepo](https://www.nuget.org/packages/DragoAnt.MonoRepo) | 0.1.0 | DragoAnt | Cross-repository development for .NET, for AI agents and people: switch NuGet P… |
-| 2026-12-30 17:44:56 | [Kern.Realtime](https://www.nuget.org/packages/Kern.Realtime) | 0.0.1 | Kern Contributors | Multi-node SignalR realtime hub with fail-closed channel authorization, Postgre… |
-| 2026-12-30 17:44:57 | [Kern.Data](https://www.nuget.org/packages/Kern.Data) | 0.0.1 | Kern Contributors | PostgreSQL EF Core integration, startup validation, health checks, migration CL… |
-| 2026-12-30 17:44:57 | [Kern.Inertia](https://www.nuget.org/packages/Kern.Inertia) | 0.0.1 | Kern Contributors | Inertia v3 protocol middleware, composable props, Vite dev/manifest integration… |
-| 2026-12-30 17:44:58 | [Kern.Observability](https://www.nuget.org/packages/Kern.Observability) | 0.0.1 | Kern Contributors | Opt-in OpenTelemetry tracing, metrics, logging, Npgsql instrumentation, and OTL… |
-| 2026-12-30 17:44:58 | [Kern.AI](https://www.nuget.org/packages/Kern.AI) | 0.0.1 | Kern Contributors | First-party AI agent integration built on Microsoft.Extensions.AI, Microsoft.Ag… |
-| 2026-12-30 17:44:59 | [Kern.Auth](https://www.nuget.org/packages/Kern.Auth) | 0.0.1 | Kern Contributors | Multi-node cookie authentication, PostgreSQL ticket and Data Protection key sto… |
-| 2026-12-30 17:44:59 | [Kern.RateLimiting](https://www.nuget.org/packages/Kern.RateLimiting) | 0.0.1 | Kern Contributors | Multi-node ASP.NET Core RateLimiter integration backed by atomic PostgreSQL fix… |
-| 2026-12-30 17:45:00 | [Kern.Verify](https://www.nuget.org/packages/Kern.Verify) | 0.0.1 | Kern Contributors | Deterministic verification framework for Kern .NET 11 monoliths: built-in frame… |
-| 2026-12-30 17:45:00 | [Kern.Cli](https://www.nuget.org/packages/Kern.Cli) | 0.0.1 | Kern Contributors | CLI tool for scaffolding, developing, and inspecting Kern .NET 11 monolith appl… |
-| 2026-12-30 17:45:01 | [Kern.Generators](https://www.nuget.org/packages/Kern.Generators) | 0.0.1 | Kern Contributors | Roslyn incremental source generator emitting strict TypeScript declaration file… |
-| 2026-12-30 17:45:01 | [Kern.Cache](https://www.nuget.org/packages/Kern.Cache) | 0.0.1 | Kern Contributors | Multi-node HybridCache backed by a PostgreSQL L2 IDistributedCache store, in-me… |
-| 2026-12-30 17:45:02 | [Kern.Jobs](https://www.nuget.org/packages/Kern.Jobs) | 0.0.1 | Kern Contributors | Multi-node durable PostgreSQL background queues, leased workers, ticks, and rep… |
-| 2026-12-30 17:45:02 | [Kern.Core](https://www.nuget.org/packages/Kern.Core) | 0.0.1 | Kern Contributors | Core application host, single-file wiring, package extensibility, routing inspe… |
-| 2026-12-30 17:49:00 | [TUtils2.Common.Optimizer](https://www.nuget.org/packages/TUtils2.Common.Optimizer) | 0.0.1 | Tommmi | Finds a good order (permutation) of objects for a black-box evaluation function… |
-| 2026-12-30 17:56:33 | [LockWire.Result](https://www.nuget.org/packages/LockWire.Result) | 0.0.0 | LockWire | Reserved for the LockWire framework (https://lockwire.org); the package is publ… |
-| 2026-12-30 17:57:38 | [LockWire.Services](https://www.nuget.org/packages/LockWire.Services) | 0.0.0 | LockWire | Reserved for the LockWire framework (https://lockwire.org); the package is publ… |
-| 2026-12-30 18:03:03 | [Helix.Wpf.Modularity](https://www.nuget.org/packages/Helix.Wpf.Modularity) | 1.0.0 | arflisch | Split a WPF app into modules dropped in a folder: a shell that finds them when… |
-| 2026-12-30 18:03:06 | [Helix.Avalonia.Modularity](https://www.nuget.org/packages/Helix.Avalonia.Modularity) | 1.0.0 | arflisch | Split an Avalonia app into modules dropped in a folder: a shell that finds them… |
-| 2026-12-30 18:03:06 | [Helix.Modularity](https://www.nuget.org/packages/Helix.Modularity) | 1.0.0 | arflisch | Split an app into modules that a shell finds and loads at run time: a catalog w… |
-| 2026-12-30 18:03:20 | [ContentIntelligence.Optimizely.Mark](https://www.nuget.org/packages/ContentIntelligence.Optimizely.Mark) | 0.5.0 | Putte Arvfors | Content Intelligence's Matomo figures for Optimizely's AI assistant Mark: page… |
-| 2026-12-30 18:03:21 | [ContentIntelligence.Umbraco.AI](https://www.nuget.org/packages/ContentIntelligence.Umbraco.AI) | 0.5.0 | Putte Arvfors | Content Intelligence's Matomo figures for Umbraco AI's agents and the Agent Cop… |
+| 2026-12-30 18:23:14 | [Gridz](https://www.nuget.org/packages/Gridz) | 0.2.1 | Gridzillion | Open, calculate, query with SQL, pivot, filter, sort and save Excel, CSV and .g… |
+| 2026-12-30 18:33:14 | [Stellaegis.Administration](https://www.nuget.org/packages/Stellaegis.Administration) | 6.0.0 | FRi | The administration screens of an application built on the Stellaegis base — its… |
+| 2026-12-30 18:33:14 | [Stellaegis.Administration.Mails](https://www.nuget.org/packages/Stellaegis.Administration.Mails) | 6.0.0 | FRi | The mails of an application built on the Stellaegis base, in French and in Engl… |
+| 2026-12-30 18:40:36 | [Xakpc.WinUI.CodeEditor](https://www.nuget.org/packages/Xakpc.WinUI.CodeEditor) | 1.0.0 | Xakpc | Virtualized WinUI 3 code editor with undo, line numbers and pluggable syntax hi… |
+| 2026-12-30 18:46:38 | [BcbNet](https://www.nuget.org/packages/BcbNet) | 0.1.0 | BcbNet | Cliente .NET para os dados abertos do Banco Central do Brasil (SGS, câmbio e AP… |
+| 2026-12-30 18:50:38 | [Gpui](https://www.nuget.org/packages/Gpui) | 26.12.10057 | GPUI for .NET contributors | GPUI for .NET: a C# port of Zed's GPU-accelerated UI framework (app, windows, e… |
+| 2026-12-30 18:50:40 | [Gpui.Imaging](https://www.nuget.org/packages/Gpui.Imaging) | 26.12.10057 | GPUI for .NET contributors | Managed PNG/JPEG/GIF/BMP/WebP decoders to premultiplied BGRA for GPUI for .NET. |
+| 2026-12-30 18:50:43 | [Gpui.Layout](https://www.nuget.org/packages/Gpui.Layout) | 26.12.10057 | GPUI for .NET contributors | Flexbox, block and grid layout engine (a port of the Taffy subset GPUI uses) fo… |
+| 2026-12-30 18:50:45 | [Gpui.Platform](https://www.nuget.org/packages/Gpui.Platform) | 26.12.10057 | GPUI for .NET contributors | Application entry point for GPUI for .NET: picks the platform backend for the O… |
+| 2026-12-30 18:50:48 | [Gpui.Platform.Linux](https://www.nuget.org/packages/Gpui.Platform.Linux) | 26.12.10057 | GPUI for .NET contributors | X11 and Wayland platform backends for GPUI for .NET. |
+| 2026-12-30 18:50:51 | [Gpui.Platform.MacOS](https://www.nuget.org/packages/Gpui.Platform.MacOS) | 26.12.10057 | GPUI for .NET contributors | AppKit platform backend for GPUI for .NET. |
+| 2026-12-30 18:50:53 | [Gpui.Platform.Windows](https://www.nuget.org/packages/Gpui.Platform.Windows) | 26.12.10057 | GPUI for .NET contributors | Win32 platform backend for GPUI for .NET. |
+| 2026-12-30 18:50:56 | [Gpui.Renderer.D3D11](https://www.nuget.org/packages/Gpui.Renderer.D3D11) | 26.12.10057 | GPUI for .NET contributors | Direct3D 11 renderer for GPUI for .NET scenes (Windows). |
+| 2026-12-30 18:50:58 | [Gpui.Renderer.Metal](https://www.nuget.org/packages/Gpui.Renderer.Metal) | 26.12.10057 | GPUI for .NET contributors | Metal renderer for GPUI for .NET scenes (macOS). |
+| 2026-12-30 18:51:01 | [Gpui.Renderer.Software](https://www.nuget.org/packages/Gpui.Renderer.Software) | 26.12.10057 | GPUI for .NET contributors | SIMD CPU renderer for GPUI for .NET scenes (headless rendering, tests, fallback… |
+| 2026-12-30 18:51:03 | [Gpui.Renderer.Vulkan](https://www.nuget.org/packages/Gpui.Renderer.Vulkan) | 26.12.10057 | GPUI for .NET contributors | Vulkan renderer for GPUI for .NET scenes. |
+| 2026-12-30 18:51:06 | [Gpui.Scheduler](https://www.nuget.org/packages/Gpui.Scheduler) | 26.12.10057 | GPUI for .NET contributors | Foreground/background executors, dispatchers and the deterministic test schedul… |
+| 2026-12-30 18:51:08 | [Gpui.Svg](https://www.nuget.org/packages/Gpui.Svg) | 26.12.10057 | GPUI for .NET contributors | SVG parser and renderer (icon alpha masks and BGRA images) for GPUI for .NET. |
+| 2026-12-30 18:51:10 | [Gpui.Text](https://www.nuget.org/packages/Gpui.Text) | 26.12.10057 | GPUI for .NET contributors | Platform text system over HarfBuzz.Net (font matching, fallback, shaping, raste… |
+| 2026-12-30 18:51:13 | [Gpui.Util](https://www.nuget.org/packages/Gpui.Util) | 26.12.10057 | GPUI for .NET contributors | Shared strings, pooled collections, hashing and small helpers for GPUI for .NET. |
+| 2026-12-30 18:52:00 | [EComponent.Cel.QueryEngine](https://www.nuget.org/packages/EComponent.Cel.QueryEngine) | 1.3.0 | e-Component Computing LLC | Google Common Expression Language (CEL - AIP-160) compiler, parameterized SQL t… |
+| 2026-12-30 19:01:53 | [ShuKit.Mathematics](https://www.nuget.org/packages/ShuKit.Mathematics) | 1.4.1 | Vincent | ShuKit Mathematics: generic vectors and matrices (Vectors<E>, Matrix<E>) on CPU… |
+| 2026-12-30 19:01:54 | [ShuKit.Processus](https://www.nuget.org/packages/ShuKit.Processus) | 1.4.1 | Vincent | ShuKit Processus: processes and their manager. EAProcess<Tin,Tout> (one life cy… |
+| 2026-12-30 19:05:20 | [Melville.IntersectionTypes](https://www.nuget.org/packages/Melville.IntersectionTypes) | 0.2.0 | John Melville, MS, MD | Generate intersection type wrappers, which ensure a class implements a set of i… |
+| 2026-12-30 19:05:22 | [Melville.StreamInterfaces](https://www.nuget.org/packages/Melville.StreamInterfaces) | 0.2.0 | John Melville, MS, MD | Stream replacement class that uses multiple interfaces and intersection so that… |
 
 ## Data source
 
