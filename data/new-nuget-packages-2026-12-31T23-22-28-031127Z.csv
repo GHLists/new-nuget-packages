@@ -1,0 +1,35 @@
+created_at,package,version,authors,description
+2026-12-31T22:21:11.473Z,Diffodil,0.3.0,glockyco,"Find out what changed in a Unity game's code and data after an update, and which of your mods, docs and wiki pages may be out of date."
+2026-12-31T22:29:40.66Z,Fdw.Unions,2.0.0,Fdw Team,Development tools and utilities for the Fdw ecosystem.
+2026-12-31T22:31:40.707Z,Bielu.AspNetCore.Arazzo.Scalar.Runner.Aspire,3.9.0,Arkadiusz Biel,Aspire hosting helper that lets readers run Arazzo workflows from a Scalar.Aspire API Reference resource by pointing it at the @bielu/scalar-arazzo-runner bundle.
+2026-12-31T22:32:19.48Z,NetEvolve.HealthChecks.Smtp,6.0.0,"NetEvolve, samtrion","Contains HealthChecks for SMTP, based on the nuget package `MailKit`."
+2026-12-31T22:32:19.9Z,NetEvolve.HealthChecks.Typesense,6.0.0,"NetEvolve, samtrion","Contains HealthChecks for Typesense, based on the nuget package `Typesense`."
+2026-12-31T22:32:20.733Z,NetEvolve.HealthChecks.Vault,6.0.0,"NetEvolve, samtrion","Contains HealthChecks for HashiCorp Vault, based on the nuget package `VaultSharp`."
+2026-12-31T22:32:23.317Z,NetEvolve.HealthChecks.OCI.Streaming,6.0.0,"NetEvolve, samtrion","Contains HealthChecks for Oracle Cloud Infrastructure Streaming, based on the nuget package `OCI.DotNetSDK.Streaming`."
+2026-12-31T22:32:23.773Z,NetEvolve.HealthChecks.Temporal,6.0.0,"NetEvolve, samtrion","Contains HealthChecks for Temporal, based on the nuget package `Temporalio`."
+2026-12-31T22:32:24.21Z,NetEvolve.HealthChecks.AWS.KMS,6.0.0,"NetEvolve, samtrion",Contains HealthChecks for AWS Key Management Service (KMS).
+2026-12-31T22:32:25.047Z,NetEvolve.HealthChecks.Azure.IotHub,6.0.0,"NetEvolve, samtrion",Contains HealthChecks for Azure IoT Hub.
+2026-12-31T22:32:27.16Z,NetEvolve.HealthChecks.OCI.KeyManagement,6.0.0,"NetEvolve, samtrion","Contains HealthChecks for Oracle Cloud Infrastructure Key Management, based on the nuget package `OCI.DotNetSDK.Keymanagement`."
+2026-12-31T22:32:27.58Z,NetEvolve.HealthChecks.OCI.Secrets,6.0.0,"NetEvolve, samtrion","Contains HealthChecks for Oracle Cloud Infrastructure Vault Secrets, based on the nuget package `OCI.DotNetSDK.Vault`."
+2026-12-31T22:32:29.83Z,NetEvolve.HealthChecks.AWS.Kinesis,6.0.0,"NetEvolve, samtrion",Contains HealthChecks for Amazon Kinesis Data Streams.
+2026-12-31T22:32:30.273Z,NetEvolve.HealthChecks.SendGrid,6.0.0,"NetEvolve, samtrion","Contains HealthChecks for SendGrid, based on the nuget package `SendGrid`."
+2026-12-31T22:32:31.28Z,NetEvolve.HealthChecks.Azure.AppConfiguration,6.0.0,"NetEvolve, samtrion","Contains HealthChecks for Azure App Configuration, based on the nuget package `Azure.Data.AppConfiguration`."
+2026-12-31T22:32:32.107Z,NetEvolve.HealthChecks.GCP.Spanner,6.0.0,"NetEvolve, samtrion","Contains HealthChecks for Google Cloud Spanner, based on the nuget package `Google.Cloud.Spanner.Data`."
+2026-12-31T22:32:33.27Z,NetEvolve.HealthChecks.GCP.SecretManager,6.0.0,"NetEvolve, samtrion","Contains HealthChecks for Google Cloud Secret Manager, based on the nuget package `Google.Cloud.SecretManager.V1`."
+2026-12-31T22:32:36.6Z,NetEvolve.HealthChecks.Weaviate,6.0.0,"NetEvolve, samtrion","Contains HealthChecks for Weaviate, based on the nuget package `Weaviate.Client`."
+2026-12-31T22:32:38.37Z,NetEvolve.HealthChecks.Sftp,6.0.0,"NetEvolve, samtrion","Contains HealthChecks for SFTP, based on the nuget package `SSH.NET`."
+2026-12-31T22:32:40.833Z,NetEvolve.HealthChecks.OCI.Functions,6.0.0,"NetEvolve, samtrion","Contains HealthChecks for Oracle Cloud Infrastructure Functions, based on the nuget package `OCI.DotNetSDK.Functions`."
+2026-12-31T22:32:41.763Z,NetEvolve.HealthChecks.OCI.ObjectStorage,6.0.0,"NetEvolve, samtrion","Contains HealthChecks for Oracle Cloud Infrastructure Object Storage, based on the nuget package `OCI.DotNetSDK.Objectstorage`."
+2026-12-31T22:32:44.71Z,NetEvolve.HealthChecks.AWS.SecretsManager,6.0.0,"NetEvolve, samtrion",Contains HealthChecks for AWS Secrets Manager.
+2026-12-31T22:32:45.16Z,NetEvolve.HealthChecks.GCP.Storage,6.0.0,"NetEvolve, samtrion","Contains HealthChecks for Google Cloud Storage, based on the nuget package `Google.Cloud.Storage.V1`."
+2026-12-31T22:32:46.033Z,NetEvolve.HealthChecks.OCI.Notifications,6.0.0,"NetEvolve, samtrion","Contains HealthChecks for Oracle Cloud Infrastructure Notifications, based on the nuget package `OCI.DotNetSDK.Ons`."
+2026-12-31T22:32:51.04Z,NetEvolve.HealthChecks.AWS.SystemsManager,6.0.0,"NetEvolve, samtrion",Contains HealthChecks for AWS Systems Manager Parameter Store.
+2026-12-31T22:32:54.363Z,NetEvolve.HealthChecks.Azure.Files,6.0.0,"NetEvolve, samtrion",Contains HealthChecks for Azure Files.
+2026-12-31T22:32:54.813Z,NetEvolve.HealthChecks.OCI,6.0.0,"NetEvolve, samtrion",Contains HealthChecks for various Oracle Cloud Infrastructure (OCI) services.
+2026-12-31T22:32:56.19Z,NetEvolve.HealthChecks.OCI.Queue,6.0.0,"NetEvolve, samtrion","Contains HealthChecks for Oracle Cloud Infrastructure Queue, based on the nuget package `OCI.DotNetSDK.Queue`."
+2026-12-31T22:32:59.04Z,NetEvolve.HealthChecks.OCI.NoSQL,6.0.0,"NetEvolve, samtrion","Contains HealthChecks for Oracle Cloud Infrastructure NoSQL Database, based on the nuget package `OCI.DotNetSDK.Nosql`."
+2026-12-31T22:33:05.173Z,NetEvolve.HealthChecks.Azure.DigitalTwin,6.0.0,"NetEvolve, samtrion",Contains HealthChecks for Azure Digital Twins.
+2026-12-31T22:40:54.757Z,Robyn.VietnamWarStubs,0.62.0,Robyn,Compile time stub assemblies for Vietnam War
+2026-12-31T22:54:28.933Z,Vevos.Ride,1.0.0,Martin Cervinka,A foundational library for the VEVOS platform.
+2026-12-31T23:00:54.32Z,Whippoorwill.win-x64,0.1.0,Lenny Kean,Background computer-use MCP server for Windows
+2026-12-31T23:00:55.57Z,Whippoorwill,0.1.0,Lenny Kean,Background computer-use MCP server for Windows
