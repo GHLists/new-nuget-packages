@@ -1,0 +1,24 @@
+created_at,package,version,authors,description
+2026-12-31T03:19:30.29Z,HelixToolkit.Nex.Textures.SkiaSharp,1.5.0,HelixToolkit.Nex.Textures.SkiaSharp,Package Description
+2026-12-31T03:19:34.133Z,HelixToolkit.Nex.Textures.Tiff,1.5.0,HelixToolkit.Nex.Textures.Tiff,Package Description
+2026-12-31T03:24:39.277Z,Fiuu.Maui.Xdk,0.1.0,Fiuu,Fiuu Mobile XDK for .NET MAUI. Starts the native Android and iOS payment SDKs from one C# API.
+2026-12-31T03:26:15.16Z,OpenCIM.SECS.Connector,0.1.0,OpenCIM Contributors,"OpenCIM embeddable HSMS connector: framing, state machine, Select, device checks, events and reconnect."
+2026-12-31T03:26:15.817Z,OpenCIM.SECS.Contracts,0.1.0,OpenCIM Contributors,"OpenCIM SECS/HSMS shared contracts: SECS models, HSMS control messages, JSON contract and generated wire messages."
+2026-12-31T03:26:16.433Z,OpenCIM.SECS.Parser,0.1.0,OpenCIM Contributors,OpenCIM SECS SML parser/renderer and E5 item codec.
+2026-12-31T03:32:33.063Z,AtomUI.GalleryKit.Desktop.Themes.AntDesign,6.4.2,Qinware Technologies Ltd.,AntDesign token values for AtomUI.GalleryKit.Desktop.
+2026-12-31T03:32:34.613Z,AtomUI.GalleryKit.Desktop.Themes.PrimeNG,6.4.2,Qinware Technologies Ltd.,PrimeNG token values for AtomUI.GalleryKit.Desktop.
+2026-12-31T03:32:36.14Z,AtomUI.GalleryKit.Desktop.Themes.Shadcn,6.4.2,Qinware Technologies Ltd.,Shadcn token values for AtomUI.GalleryKit.Desktop.
+2026-12-31T03:33:48.557Z,dummyPkg2,1.1.0,Me,This is another dummy test nupkg.
+2026-12-31T03:39:12.413Z,Acanthus.Kaaranam.AspNetCore,1.0.0,Acanthus-Dev,"Explains why your ASP.NET Core app sent a 400, 401, 403, 404, 500 or a CORS error: the cause, the evidence and the fix."
+2026-12-31T03:39:13.01Z,Acanthus.Kaaranam.JwtBearer,1.0.0,Acanthus-Dev,"Adds JWT explanations to Kaaranam: expired tokens, wrong audience, wrong issuer and signature problems."
+2026-12-31T03:40:08.453Z,SharpES,0.1.0,Sébastien Ros,"Sharp EcmaScript (SharpES) — a high-performance ECMAScript engine for .NET 11 ported from context-dot-dev/blood-browser, featuring arena-based memory, compact NaN-boxed values, specialized register bytecode, aggressive lazy evaluation, Regine RegExp support, and an optional opt-out MicroJit tiered…"
+2026-12-31T03:48:20.057Z,AlvorKit.Lua.Native,5.5.1.1,AlvorKit.Lua.Native,"Lua 5.5.1. 1 native runtime binaries for win (x64, arm64), linux (x64, arm64), and osx (x64, arm64)."
+2026-12-31T03:48:21.223Z,AlvorKit.Lua,5.5.1.1,AlvorKit.Lua,Package Description
+2026-12-31T03:48:22.5Z,AlvorKit.Lua.Backend,5.5.1.1,AlvorKit.Lua.Backend,Package Description
+2026-12-31T03:53:51.63Z,Zizzupay,0.1.0,Zizzupay,Zizzupay API v3 SDK for .NET
+2026-12-31T04:01:21.123Z,CommunityToolkit.Aspire.Hosting.OpenSearch,17.0.2,"Microsoft.Toolkit,dotnetfoundation,Community Toolkit",OpenSearch support for Aspire.
+2026-12-31T04:01:28.717Z,CommunityToolkit.Aspire.Hosting.Traefik,17.0.2,"Microsoft.Toolkit,dotnetfoundation,Community Toolkit",An Aspire hosting integration for the Traefik Proxy reverse proxy and ingress controller.
+2026-12-31T04:01:30.68Z,CommunityToolkit.Aspire.MQTTnet,17.0.2,"Microsoft.Toolkit,dotnetfoundation,Community Toolkit","An Aspire client integration for MQTTnet, with configuration, dependency injection, and broker health checks."
+2026-12-31T04:03:59.927Z,Minimdev.ArchStudio,1.1.0,Minimdev,"Lightweight .NET Global Tool launcher for MinimDev ArchStudio (Clean Architecture & CQRS desktop scaffolder for .NET 10). Installs, launches, updates, and uninstalls ArchStudio seamlessly on Windows."
+2026-12-31T04:05:20.547Z,uCommons.Core,14.0.0,Steven Moya,"Common base for Umbraco extensions: versioned rules, history of changes, management API and backoffice forms."
+2026-12-31T04:11:44.307Z,Byo.Git.Sharp,0.32.0.1,LibGit2Sharp contributors,"LibGit2Sharp brings all the might and speed of libgit2, a native Git implementation, to the managed world of .NET"

@@ -12,29 +12,37 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 03:18 UTC
+## Latest list — 2026-12-31 04:20 UTC
 
-New packages created between 2026-12-31 02:19 UTC and 2026-12-31 03:18 UTC.
+New packages created between 2026-12-31 03:18 UTC and 2026-12-31 04:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-31T03-18-41-290601Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-31T04-20-29-387131Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-31 02:23:03 | [Fortuitous](https://www.nuget.org/packages/Fortuitous) | 1.0.0 | Daniel Cooper | Deterministic pack opening for collectible card games: author cards, sets and p… |
-| 2026-12-31 02:23:05 | [Fortuitous.Economy](https://www.nuget.org/packages/Fortuitous.Economy) | 1.0.0 | Daniel Cooper | What opening a Fortuitous pack costs: prices in your game's own currencies, and… |
-| 2026-12-31 02:23:07 | [Fortuitous.Json](https://www.nuget.org/packages/Fortuitous.Json) | 1.0.0 | Daniel Cooper | Versioned JSON content schema for Fortuitous: load and write catalogues and pac… |
-| 2026-12-31 02:23:08 | [Fortuitous.Scenarios](https://www.nuget.org/packages/Fortuitous.Scenarios) | 1.0.0 | Daniel Cooper | Drive a Fortuitous opening under stated conditions and assert what it did: scri… |
-| 2026-12-31 02:23:10 | [Fortuitous.Minting](https://www.nuget.org/packages/Fortuitous.Minting) | 1.0.0 | Daniel Cooper | Numbers the copies of limited Fortuitous cards, such as #47 of 500. An immutabl… |
-| 2026-12-31 02:23:11 | [Fortuitous.Storage](https://www.nuget.org/packages/Fortuitous.Storage) | 1.0.0 | Daniel Cooper | Save what a Fortuitous player owns, in your own EF Core DbContext: card counts,… |
-| 2026-12-31 02:23:13 | [Fortuitous.Generators](https://www.nuget.org/packages/Fortuitous.Generators) | 1.0.0 | Daniel Cooper | Compile-time constants for Fortuitous content: point it at a JSON content docum… |
-| 2026-12-31 02:27:29 | [TripleG3.P2P.Maui](https://www.nuget.org/packages/TripleG3.P2P.Maui) | 1.2.67 | Michael Puckett, II | Opt-in MAUI lifecycle integration for TripleG3.P2P. |
-| 2026-12-31 02:33:20 | [ClickToHandler.Otlp](https://www.nuget.org/packages/ClickToHandler.Otlp) | 0.2.0 | lotus0000 | Internal OTLP trace protobuf messages (opentelemetry-proto v1.5.0) shared by Cl… |
-| 2026-12-31 02:33:22 | [ClickToHandler.AspNetCore](https://www.nuget.org/packages/ClickToHandler.AspNetCore) | 0.2.0 | lotus0000 | Development-only click-to-handler integration for ASP.NET Core. Reference it in… |
-| 2026-12-31 02:33:24 | [ClickToHandler](https://www.nuget.org/packages/ClickToHandler) | 0.2.0 | lotus0000 | click-to-handler collector and viewer (local development tool). |
-| 2026-12-31 02:36:27 | [Sevencat.Puredb.Freesql](https://www.nuget.org/packages/Sevencat.Puredb.Freesql) | 1.0.0 | Sevencat | Single-assembly FreeSql provider for PureDb native files, bundling PureDb core… |
-| 2026-12-31 02:44:53 | [AtomUI.AgentDocs.Desktop](https://www.nuget.org/packages/AtomUI.AgentDocs.Desktop) | 6.4.2 | Qinware Technologies Ltd. | Offline API and component reference for AtomUI 6.4.2 for coding agents. |
-| 2026-12-31 02:48:29 | [GPAL.Runner](https://www.nuget.org/packages/GPAL.Runner) | 1.0.0 | Software Decisions, Inc. | Run a GPAL workflow without building it. Give GPAL.Runner a workflow as text an… |
-| 2026-12-31 03:05:27 | [McpSecurity.Analyzers](https://www.nuget.org/packages/McpSecurity.Analyzers) | 0.1.1 | Srinivas Bhogavalli | Build-time security checks for MCP servers written in C#: missing authorization… |
+| 2026-12-31 03:19:30 | [HelixToolkit.Nex.Textures.SkiaSharp](https://www.nuget.org/packages/HelixToolkit.Nex.Textures.SkiaSharp) | 1.5.0 | HelixToolkit.Nex.Textures.Ski… | Package Description |
+| 2026-12-31 03:19:34 | [HelixToolkit.Nex.Textures.Tiff](https://www.nuget.org/packages/HelixToolkit.Nex.Textures.Tiff) | 1.5.0 | HelixToolkit.Nex.Textures.Tiff | Package Description |
+| 2026-12-31 03:24:39 | [Fiuu.Maui.Xdk](https://www.nuget.org/packages/Fiuu.Maui.Xdk) | 0.1.0 | Fiuu | Fiuu Mobile XDK for .NET MAUI. Starts the native Android and iOS payment SDKs f… |
+| 2026-12-31 03:26:15 | [OpenCIM.SECS.Connector](https://www.nuget.org/packages/OpenCIM.SECS.Connector) | 0.1.0 | OpenCIM Contributors | OpenCIM embeddable HSMS connector: framing, state machine, Select, device check… |
+| 2026-12-31 03:26:15 | [OpenCIM.SECS.Contracts](https://www.nuget.org/packages/OpenCIM.SECS.Contracts) | 0.1.0 | OpenCIM Contributors | OpenCIM SECS/HSMS shared contracts: SECS models, HSMS control messages, JSON co… |
+| 2026-12-31 03:26:16 | [OpenCIM.SECS.Parser](https://www.nuget.org/packages/OpenCIM.SECS.Parser) | 0.1.0 | OpenCIM Contributors | OpenCIM SECS SML parser/renderer and E5 item codec. |
+| 2026-12-31 03:32:33 | [AtomUI.GalleryKit.Desktop.Themes.AntDesign](https://www.nuget.org/packages/AtomUI.GalleryKit.Desktop.Themes.AntDesign) | 6.4.2 | Qinware Technologies Ltd. | AntDesign token values for AtomUI.GalleryKit.Desktop. |
+| 2026-12-31 03:32:34 | [AtomUI.GalleryKit.Desktop.Themes.PrimeNG](https://www.nuget.org/packages/AtomUI.GalleryKit.Desktop.Themes.PrimeNG) | 6.4.2 | Qinware Technologies Ltd. | PrimeNG token values for AtomUI.GalleryKit.Desktop. |
+| 2026-12-31 03:32:36 | [AtomUI.GalleryKit.Desktop.Themes.Shadcn](https://www.nuget.org/packages/AtomUI.GalleryKit.Desktop.Themes.Shadcn) | 6.4.2 | Qinware Technologies Ltd. | Shadcn token values for AtomUI.GalleryKit.Desktop. |
+| 2026-12-31 03:33:48 | [dummyPkg2](https://www.nuget.org/packages/dummyPkg2) | 1.1.0 | Me | This is another dummy test nupkg. |
+| 2026-12-31 03:39:12 | [Acanthus.Kaaranam.AspNetCore](https://www.nuget.org/packages/Acanthus.Kaaranam.AspNetCore) | 1.0.0 | Acanthus-Dev | Explains why your ASP.NET Core app sent a 400, 401, 403, 404, 500 or a CORS err… |
+| 2026-12-31 03:39:13 | [Acanthus.Kaaranam.JwtBearer](https://www.nuget.org/packages/Acanthus.Kaaranam.JwtBearer) | 1.0.0 | Acanthus-Dev | Adds JWT explanations to Kaaranam: expired tokens, wrong audience, wrong issuer… |
+| 2026-12-31 03:40:08 | [SharpES](https://www.nuget.org/packages/SharpES) | 0.1.0 | Sébastien Ros | Sharp EcmaScript (SharpES) — a high-performance ECMAScript engine for .NET 11 p… |
+| 2026-12-31 03:48:20 | [AlvorKit.Lua.Native](https://www.nuget.org/packages/AlvorKit.Lua.Native) | 5.5.1.1 | AlvorKit.Lua.Native | Lua 5.5.1. 1 native runtime binaries for win (x64, arm64), linux (x64, arm64),… |
+| 2026-12-31 03:48:21 | [AlvorKit.Lua](https://www.nuget.org/packages/AlvorKit.Lua) | 5.5.1.1 | AlvorKit.Lua | Package Description |
+| 2026-12-31 03:48:22 | [AlvorKit.Lua.Backend](https://www.nuget.org/packages/AlvorKit.Lua.Backend) | 5.5.1.1 | AlvorKit.Lua.Backend | Package Description |
+| 2026-12-31 03:53:51 | [Zizzupay](https://www.nuget.org/packages/Zizzupay) | 0.1.0 | Zizzupay | Zizzupay API v3 SDK for .NET |
+| 2026-12-31 04:01:21 | [CommunityToolkit.Aspire.Hosting.OpenSearch](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.OpenSearch) | 17.0.2 | Microsoft.Toolkit,dotnetfound… | OpenSearch support for Aspire. |
+| 2026-12-31 04:01:28 | [CommunityToolkit.Aspire.Hosting.Traefik](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Traefik) | 17.0.2 | Microsoft.Toolkit,dotnetfound… | An Aspire hosting integration for the Traefik Proxy reverse proxy and ingress c… |
+| 2026-12-31 04:01:30 | [CommunityToolkit.Aspire.MQTTnet](https://www.nuget.org/packages/CommunityToolkit.Aspire.MQTTnet) | 17.0.2 | Microsoft.Toolkit,dotnetfound… | An Aspire client integration for MQTTnet, with configuration, dependency inject… |
+| 2026-12-31 04:03:59 | [Minimdev.ArchStudio](https://www.nuget.org/packages/Minimdev.ArchStudio) | 1.1.0 | Minimdev | Lightweight .NET Global Tool launcher for MinimDev ArchStudio (Clean Architectu… |
+| 2026-12-31 04:05:20 | [uCommons.Core](https://www.nuget.org/packages/uCommons.Core) | 14.0.0 | Steven Moya | Common base for Umbraco extensions: versioned rules, history of changes, manage… |
+| 2026-12-31 04:11:44 | [Byo.Git.Sharp](https://www.nuget.org/packages/Byo.Git.Sharp) | 0.32.0.1 | LibGit2Sharp contributors | LibGit2Sharp brings all the might and speed of libgit2, a native Git implementa… |
 
 ## Data source
 
