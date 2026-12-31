@@ -12,23 +12,27 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 17:18 UTC
+## Latest list — 2026-12-31 18:19 UTC
 
-New packages created between 2026-12-31 16:22 UTC and 2026-12-31 17:18 UTC.
+New packages created between 2026-12-31 17:18 UTC and 2026-12-31 18:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-31T17-18-52-242238Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-31T18-19-35-911968Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-31 16:25:21 | [Scheat](https://www.nuget.org/packages/Scheat) | 1.0.0 | Taiizor | Lossless compression that looks inside your files: ZIP, Office, PDF, PNG, JPEG,… |
-| 2026-12-31 16:30:19 | [AdaskoTheBeAsT.Interop.Unmanaged.Generators](https://www.nuget.org/packages/AdaskoTheBeAsT.Interop.Unmanaged.Generators) | 6.0.0 | Adam "AdaskoTheBeAsT" Plucińs… | Incremental Roslyn source generator and raw-ABI diagnostics for AdaskoTheBeAsT.… |
-| 2026-12-31 16:34:00 | [Pimitly.Encryption](https://www.nuget.org/packages/Pimitly.Encryption) | 0.0.1 | pimitly | Name reservation for Pimitly.Encryption on nuget.org. The real .NET SDK publish… |
-| 2026-12-31 16:35:12 | [Elsa.Alterations.Rebus](https://www.nuget.org/packages/Elsa.Alterations.Rebus) | 3.12.0 | Elsa Workflows Community | Provides alteration background job runners using Rebus. |
-| 2026-12-31 16:35:16 | [Elsa.Caching.Distributed.Rebus](https://www.nuget.org/packages/Elsa.Caching.Distributed.Rebus) | 3.12.0 | Elsa Workflows Community | Provides distributed caching services leveraging Rebus for transport of signals. |
-| 2026-12-31 16:35:48 | [Elsa.ServiceBus.Rebus.AzureServiceBus](https://www.nuget.org/packages/Elsa.ServiceBus.Rebus.AzureServiceBus) | 3.12.0 | Elsa Workflows Community | Provides Azure Service Bus transport configuration for Elsa's Rebus integration. |
-| 2026-12-31 16:35:48 | [Elsa.ServiceBus.Rebus.RabbitMq](https://www.nuget.org/packages/Elsa.ServiceBus.Rebus.RabbitMq) | 3.12.0 | Elsa Workflows Community | Provides RabbitMQ transport configuration for Elsa's Rebus integration. |
-| 2026-12-31 16:38:10 | [Raan03.MarkDown.Core](https://www.nuget.org/packages/Raan03.MarkDown.Core) | 1.0.0 | Raan03 | I created this project because I did not find an easy to use mark down splitter… |
-| 2026-12-31 16:39:56 | [Qodalis.Server.Plugin.Site.EfCore](https://www.nuget.org/packages/Qodalis.Server.Plugin.Site.EfCore) | 3.4.0 | Nicolae Lupei | Entity Framework Core store for the Qodalis Server site plugin: its own DbConte… |
+| 2026-12-31 17:20:58 | [EfCore.Boost.SqlServer](https://www.nuget.org/packages/EfCore.Boost.SqlServer) | 10.0.9 | Sveinn S. Erlendsson | EfCore.Boost.SqlServer supports SQL Server and Azure SQL only. It adds a Unit o… |
+| 2026-12-31 17:22:09 | [EfCore.Boost.Postgres](https://www.nuget.org/packages/EfCore.Boost.Postgres) | 10.0.9 | Sveinn S. Erlendsson | EfCore.Boost.Postgres supports PostgreSQL only. It adds a Unit of Work, reposit… |
+| 2026-12-31 17:23:01 | [EfCore.Boost.MySql](https://www.nuget.org/packages/EfCore.Boost.MySql) | 10.0.9 | Sveinn S. Erlendsson | EfCore.Boost.MySql supports MySQL only. It adds a Unit of Work, repositories, d… |
+| 2026-12-31 17:29:08 | [PRI.Essentials.CodeAnalysis](https://www.nuget.org/packages/PRI.Essentials.CodeAnalysis) | 0.1.0 | Peter Ritchie | Common code for use with code analyzers and fixes. |
+| 2026-12-31 17:35:31 | [Beskar.Cache.Server](https://www.nuget.org/packages/Beskar.Cache.Server) | 11.0.0 | Marvin Drude | High-concurrency binary cache server host over Beskar.Networking TCP, TLS, and… |
+| 2026-12-31 17:35:32 | [Beskar.Cache.Engine](https://www.nuget.org/packages/Beskar.Cache.Engine) | 11.0.0 | Marvin Drude | High-concurrency sharded in-memory cache engine with SIEVE + P2C eviction, zero… |
+| 2026-12-31 17:35:33 | [Beskar.Cache.Contracts](https://www.nuget.org/packages/Beskar.Cache.Contracts) | 11.0.0 | Marvin Drude | Lightweight zero-transport contracts, 22 inline .NET primitives, generic INumbe… |
+| 2026-12-31 17:35:33 | [Beskar.Cache.Client](https://www.nuget.org/packages/Beskar.Cache.Client) | 11.0.0 | Marvin Drude | Multiplexed, adaptive hybrid pipelining binary cache client over Beskar.Network… |
+| 2026-12-31 17:35:34 | [Beskar.Cache.Protocol](https://www.nuget.org/packages/Beskar.Cache.Protocol) | 11.0.0 | Marvin Drude | Zero-allocation binary wire protocol v1 framing and codecs for Beskar.Cache. |
+| 2026-12-31 17:48:56 | [OwlDomain.SDL3.LowLevel](https://www.nuget.org/packages/OwlDomain.SDL3.LowLevel) | 0.1.0 | OwlDomain | A package providing low-level C# bindings for SDL3. |
+| 2026-12-31 18:06:37 | [Jint.Localization](https://www.nuget.org/packages/Jint.Localization) | 4.20.0 | Sebastien Ros | Every language and the full history of every time zone for Jint, the Javascript… |
+| 2026-12-31 18:10:39 | [CronScheduler.Storage.EntityFrameworkCore](https://www.nuget.org/packages/CronScheduler.Storage.EntityFrameworkCore) | 5.2.0 | kdcllc | Saves CronScheduler job options, schedule edits and pause state with Entity Fra… |
+| 2026-12-31 18:10:41 | [CronScheduler.Storage.Sqlite](https://www.nuget.org/packages/CronScheduler.Storage.Sqlite) | 5.2.0 | kdcllc | SQLite options store for CronScheduler, built on CronScheduler.Storage.EntityFr… |
 
 ## Data source
 

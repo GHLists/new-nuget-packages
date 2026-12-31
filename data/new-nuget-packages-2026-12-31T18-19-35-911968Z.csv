@@ -1,0 +1,14 @@
+created_at,package,version,authors,description
+2026-12-31T17:20:58.837Z,EfCore.Boost.SqlServer,10.0.9,Sveinn S. Erlendsson,"EfCore.Boost.SqlServer supports SQL Server and Azure SQL only. It adds a Unit of Work, repositories, database routines, bulk operations and OData support to EF Core. This package omits the other two drivers and their dependencies. For multiple providers, use EfCore.Boost instead."
+2026-12-31T17:22:09.15Z,EfCore.Boost.Postgres,10.0.9,Sveinn S. Erlendsson,"EfCore.Boost.Postgres supports PostgreSQL only. It adds a Unit of Work, repositories, database routines, bulk operations and OData support to EF Core. This package omits the other two drivers and their dependencies. For multiple providers, use EfCore.Boost instead."
+2026-12-31T17:23:01.877Z,EfCore.Boost.MySql,10.0.9,Sveinn S. Erlendsson,"EfCore.Boost.MySql supports MySQL only. It adds a Unit of Work, repositories, database routines, bulk operations and OData support to EF Core. This package omits the other two drivers and their dependencies. For multiple providers, use EfCore.Boost instead."
+2026-12-31T17:29:08.583Z,PRI.Essentials.CodeAnalysis,0.1.0,Peter Ritchie,Common code for use with code analyzers and fixes.
+2026-12-31T17:35:31.947Z,Beskar.Cache.Server,11.0.0,Marvin Drude,"High-concurrency binary cache server host over Beskar.Networking TCP, TLS, and Memory listeners backed by ShardedCacheEngine."
+2026-12-31T17:35:32.63Z,Beskar.Cache.Engine,11.0.0,Marvin Drude,"High-concurrency sharded in-memory cache engine with SIEVE + P2C eviction, zero-alloc inline primitives, atomic generic math, double-fenced tiered L1/L2 client, and single-flight stampede protection."
+2026-12-31T17:35:33.28Z,Beskar.Cache.Contracts,11.0.0,Marvin Drude,"Lightweight zero-transport contracts, 22 inline .NET primitives, generic INumber codecs, 16,384-slot CRC-16 routing, interfaces, declarative [CacheKey]/[CacheCodec] attributes, and bundled Roslyn source generator for Beskar.Cache."
+2026-12-31T17:35:33.84Z,Beskar.Cache.Client,11.0.0,Marvin Drude,"Multiplexed, adaptive hybrid pipelining binary cache client over Beskar.Networking TCP, TLS, and Memory transports."
+2026-12-31T17:35:34.49Z,Beskar.Cache.Protocol,11.0.0,Marvin Drude,Zero-allocation binary wire protocol v1 framing and codecs for Beskar.Cache.
+2026-12-31T17:48:56.493Z,OwlDomain.SDL3.LowLevel,0.1.0,OwlDomain,A package providing low-level C# bindings for SDL3.
+2026-12-31T18:06:37.923Z,Jint.Localization,4.20.0,Sebastien Ros,"Every language and the full history of every time zone for Jint, the Javascript interpreter for .NET: Intl, toLocaleString, Date and Temporal."
+2026-12-31T18:10:39.67Z,CronScheduler.Storage.EntityFrameworkCore,5.2.0,kdcllc,"Saves CronScheduler job options, schedule edits and pause state with Entity Framework Core."
+2026-12-31T18:10:41.33Z,CronScheduler.Storage.Sqlite,5.2.0,kdcllc,"SQLite options store for CronScheduler, built on CronScheduler.Storage.EntityFrameworkCore."
