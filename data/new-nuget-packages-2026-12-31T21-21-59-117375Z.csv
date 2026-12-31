@@ -1,0 +1,14 @@
+created_at,package,version,authors,description
+2026-12-31T20:22:03.077Z,SqlTidy,0.1.0,Ashkar,Formats T-SQL code and keeps your comments.
+2026-12-31T20:26:59.907Z,WpfAttune,1.0.0,Sandor Cseri,"WPF extensions for owned dialogs, progress bars and dedicated STA worker threads."
+2026-12-31T20:28:03.117Z,Excext,1.0.0,Sandor Cseri,"Excel automation extensions for workbooks, worksheets and tables in .NET on Windows."
+2026-12-31T20:31:07.443Z,CanDbcSharp,1.0.0,Sandor Cseri,"CAN DBC parsing, data table exchange and export for .NET applications."
+2026-12-31T20:32:24.297Z,Stemplite,1.0.0,Sandor Cseri,Lightweight text template engine with reflection-based expressions and control tags.
+2026-12-31T21:01:53.95Z,Report.Core,1.0.0,BatOrshikh,"Report model, .rpt file format and engine. No UI dependency."
+2026-12-31T21:01:54.517Z,Report.Viewer,1.0.0,BatOrshikh,Report viewer control for Avalonia 11.
+2026-12-31T21:01:55.017Z,Report.Designer,1.0.0,BatOrshikh,Report designer control for Avalonia 11.
+2026-12-31T21:01:55.627Z,Report.Data.Sql,1.0.0,BatOrshikh,"Database drivers for reports: SQLite, PostgreSQL, SQL Server and MySQL."
+2026-12-31T21:01:56.16Z,Report.Rendering,1.0.0,BatOrshikh,Draws and exports reports with SkiaSharp. No UI dependency.
+2026-12-31T21:07:49.2Z,go.runtime.cgo,1.26.12.3,go2cs Authors,go.runtime.cgo (net10.0 - Release) -- C# project converted from Go source
+2026-12-31T21:08:22.27Z,moNet.Outcome,0.1.0,Michael Smith,"Outcome<TValue>: a value or a Failure, so that failing needs no exception and succeeding needs no null."
+2026-12-31T21:08:31.627Z,ForceSdr,0.1.0,shahrier,Native-AOT-friendly C#/.NET 10 port of Salesforce source-deploy-retrieve (API 68.0 baseline) with zero third-party runtime dependencies.

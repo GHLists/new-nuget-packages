@@ -12,33 +12,27 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 20:19 UTC
+## Latest list — 2026-12-31 21:21 UTC
 
-New packages created between 2026-12-31 19:22 UTC and 2026-12-31 20:19 UTC.
+New packages created between 2026-12-31 20:19 UTC and 2026-12-31 21:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-31T20-19-17-898751Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-31T21-21-59-117375Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-31 19:23:20 | [Pomme](https://www.nuget.org/packages/Pomme) | 0.1.0 | Alexandre Mutel | Objective-C runtime and Foundation bindings for .NET on macOS. |
-| 2026-12-31 19:23:25 | [Pomme.Matter](https://www.nuget.org/packages/Pomme.Matter) | 0.1.0 | Alexandre Mutel | Matter bindings for .NET on macOS. |
-| 2026-12-31 19:23:29 | [Pomme.Metal](https://www.nuget.org/packages/Pomme.Metal) | 0.1.0 | Alexandre Mutel | Metal compute and Core Graphics bindings for .NET on macOS. |
-| 2026-12-31 19:23:33 | [Pomme.AppKit](https://www.nuget.org/packages/Pomme.AppKit) | 0.1.0 | Alexandre Mutel | AppKit and related media frameworks bindings for .NET on macOS. |
-| 2026-12-31 19:23:33 | [ScriptTaskExecutor.Jint](https://www.nuget.org/packages/ScriptTaskExecutor.Jint) | 1.0.0 | Adeleh Tamaskani Zahedi | Pure .NET JavaScript execution engine for ScriptTaskExecutor powered by Jint (n… |
-| 2026-12-31 19:23:37 | [Pomme.Frameworks](https://www.nuget.org/packages/Pomme.Frameworks) | 0.1.0 | Alexandre Mutel | Additional macOS frameworks bindings for .NET on macOS. |
-| 2026-12-31 19:40:43 | [DylansTechStack.Pro.RecycleBin.Abstractions](https://www.nuget.org/packages/DylansTechStack.Pro.RecycleBin.Abstractions) | 0.107.0 | Dylan Snel | The value objects of the recycle bin: the kind of a record, the module, the cou… |
-| 2026-12-31 19:40:45 | [DylansTechStack.Pro.RecycleBin.EntityFramework](https://www.nuget.org/packages/DylansTechStack.Pro.RecycleBin.EntityFramework) | 0.107.0 | Dylan Snel | Stores the recycle bin with Entity Framework Core: the tables RecycledRecords,… |
-| 2026-12-31 19:40:48 | [DylansTechStack.Pro.RecycleBin](https://www.nuget.org/packages/DylansTechStack.Pro.RecycleBin) | 0.107.0 | Dylan Snel | A recycle bin for the records of an application. A deleted record stays in the… |
-| 2026-12-31 19:45:19 | [Eternet.IVR.Asterisk.Contracts](https://www.nuget.org/packages/Eternet.IVR.Asterisk.Contracts) | 1.0.0 | Eternet.IVR.Asterisk.Contracts | HTTP contracts for the Eternet.IVR.Asterisk Central Telefónica service. |
-| 2026-12-31 20:06:11 | [PyDotNet.Arrow](https://www.nuget.org/packages/PyDotNet.Arrow) | 2.0.0 | Zoltan Csizmadia | Apache Arrow for PyDotNet: exported C# methods take and return Apache.Arrow rec… |
-| 2026-12-31 20:10:19 | [DebridLinkSharp](https://www.nuget.org/packages/DebridLinkSharp) | 1.0.0 | MCmoderSD | Small .NET client for the Debrid-Link API v2: reads the account information, ad… |
-| 2026-12-31 20:10:32 | [UnscriptedEngine.linux-arm64](https://www.nuget.org/packages/UnscriptedEngine.linux-arm64) | 0.1.0 | Joshua Peddle | A free, MIT licensed 2D game engine for .NET with a built-in MCP server. AI age… |
-| 2026-12-31 20:10:34 | [UnscriptedEngine.linux-x64](https://www.nuget.org/packages/UnscriptedEngine.linux-x64) | 0.1.0 | Joshua Peddle | A free, MIT licensed 2D game engine for .NET with a built-in MCP server. AI age… |
-| 2026-12-31 20:10:36 | [UnscriptedEngine.osx-arm64](https://www.nuget.org/packages/UnscriptedEngine.osx-arm64) | 0.1.0 | Joshua Peddle | A free, MIT licensed 2D game engine for .NET with a built-in MCP server. AI age… |
-| 2026-12-31 20:10:38 | [UnscriptedEngine.osx-x64](https://www.nuget.org/packages/UnscriptedEngine.osx-x64) | 0.1.0 | Joshua Peddle | A free, MIT licensed 2D game engine for .NET with a built-in MCP server. AI age… |
-| 2026-12-31 20:10:40 | [UnscriptedEngine.win-arm64](https://www.nuget.org/packages/UnscriptedEngine.win-arm64) | 0.1.0 | Joshua Peddle | A free, MIT licensed 2D game engine for .NET with a built-in MCP server. AI age… |
-| 2026-12-31 20:10:42 | [UnscriptedEngine.win-x64](https://www.nuget.org/packages/UnscriptedEngine.win-x64) | 0.1.0 | Joshua Peddle | A free, MIT licensed 2D game engine for .NET with a built-in MCP server. AI age… |
-| 2026-12-31 20:10:43 | [UnscriptedEngine](https://www.nuget.org/packages/UnscriptedEngine) | 0.1.0 | Joshua Peddle | A free, MIT licensed 2D game engine for .NET with a built-in MCP server. AI age… |
+| 2026-12-31 20:22:03 | [SqlTidy](https://www.nuget.org/packages/SqlTidy) | 0.1.0 | Ashkar | Formats T-SQL code and keeps your comments. |
+| 2026-12-31 20:26:59 | [WpfAttune](https://www.nuget.org/packages/WpfAttune) | 1.0.0 | Sandor Cseri | WPF extensions for owned dialogs, progress bars and dedicated STA worker thread… |
+| 2026-12-31 20:28:03 | [Excext](https://www.nuget.org/packages/Excext) | 1.0.0 | Sandor Cseri | Excel automation extensions for workbooks, worksheets and tables in .NET on Win… |
+| 2026-12-31 20:31:07 | [CanDbcSharp](https://www.nuget.org/packages/CanDbcSharp) | 1.0.0 | Sandor Cseri | CAN DBC parsing, data table exchange and export for .NET applications. |
+| 2026-12-31 20:32:24 | [Stemplite](https://www.nuget.org/packages/Stemplite) | 1.0.0 | Sandor Cseri | Lightweight text template engine with reflection-based expressions and control… |
+| 2026-12-31 21:01:53 | [Report.Core](https://www.nuget.org/packages/Report.Core) | 1.0.0 | BatOrshikh | Report model, .rpt file format and engine. No UI dependency. |
+| 2026-12-31 21:01:54 | [Report.Viewer](https://www.nuget.org/packages/Report.Viewer) | 1.0.0 | BatOrshikh | Report viewer control for Avalonia 11. |
+| 2026-12-31 21:01:55 | [Report.Designer](https://www.nuget.org/packages/Report.Designer) | 1.0.0 | BatOrshikh | Report designer control for Avalonia 11. |
+| 2026-12-31 21:01:55 | [Report.Data.Sql](https://www.nuget.org/packages/Report.Data.Sql) | 1.0.0 | BatOrshikh | Database drivers for reports: SQLite, PostgreSQL, SQL Server and MySQL. |
+| 2026-12-31 21:01:56 | [Report.Rendering](https://www.nuget.org/packages/Report.Rendering) | 1.0.0 | BatOrshikh | Draws and exports reports with SkiaSharp. No UI dependency. |
+| 2026-12-31 21:07:49 | [go.runtime.cgo](https://www.nuget.org/packages/go.runtime.cgo) | 1.26.12.3 | go2cs Authors | go.runtime.cgo (net10.0 - Release) -- C# project converted from Go source |
+| 2026-12-31 21:08:22 | [moNet.Outcome](https://www.nuget.org/packages/moNet.Outcome) | 0.1.0 | Michael Smith | Outcome<TValue>: a value or a Failure, so that failing needs no exception and s… |
+| 2026-12-31 21:08:31 | [ForceSdr](https://www.nuget.org/packages/ForceSdr) | 0.1.0 | shahrier | Native-AOT-friendly C#/.NET 10 port of Salesforce source-deploy-retrieve (API 6… |
 
 ## Data source
 
