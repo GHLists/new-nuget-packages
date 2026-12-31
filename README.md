@@ -12,25 +12,29 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 01:22 UTC
+## Latest list — 2026-12-31 02:19 UTC
 
-New packages created between 2026-12-31 00:21 UTC and 2026-12-31 01:22 UTC.
+New packages created between 2026-12-31 01:22 UTC and 2026-12-31 02:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-31T01-22-09-328372Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-31T02-19-00-909671Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-31 00:24:11 | [Admclamb.PostgresMigrator](https://www.nuget.org/packages/Admclamb.PostgresMigrator) | 1.0.0 | admclamb | Command line for migrating and seeding a Postgres database from embedded SQL sc… |
-| 2026-12-31 00:40:21 | [CronScheduler.Dashboard](https://www.nuget.org/packages/CronScheduler.Dashboard) | 5.1.0 | kdcllc | A jobs dashboard for CronScheduler: an embedded web UI and JSON API for ASP.NET… |
-| 2026-12-31 00:40:22 | [CronScheduler.Mcp](https://www.nuget.org/packages/CronScheduler.Mcp) | 5.1.0 | kdcllc | A Model Context Protocol (MCP) server for CronScheduler: tools that let AI agen… |
-| 2026-12-31 00:40:50 | [WebSpark.Barcode](https://www.nuget.org/packages/WebSpark.Barcode) | 5.8.0 | Mark Hazleton,Make Bold Solut… | Generate barcodes and QR codes as SVG and PNG with validated inputs, automatic… |
-| 2026-12-31 00:42:41 | [EmailValidation.Sdk.FSharp](https://www.nuget.org/packages/EmailValidation.Sdk.FSharp) | 1.0.0 | email-validation.org | Official F# client for the email-validation.org email validation API: validate… |
-| 2026-12-31 00:43:48 | [Sevencat.AwauiAio](https://www.nuget.org/packages/Sevencat.AwauiAio) | 0.1.0 | Sevencat | AwAUI.Desktop.App 0.4.0 的 Windows x64 单 DLL 运行时：合并全部 AwAUI.* 托管依赖，无其他 NuGet 运行时… |
-| 2026-12-31 00:44:53 | [Credfeto.DotNet.Repo.Formatter.any](https://www.nuget.org/packages/Credfeto.DotNet.Repo.Formatter.any) | 1.5.54.4963-missing… | Mark Ridgwell | Dotnet C# source and project formatter tool |
-| 2026-12-31 00:45:00 | [Credfeto.DotNet.Repo.Tools.Cmd.any](https://www.nuget.org/packages/Credfeto.DotNet.Repo.Tools.Cmd.any) | 1.5.54.4963-missing… | Mark Ridgwell | Dotnet Repository Update tools |
-| 2026-12-31 01:03:42 | [Looah](https://www.nuget.org/packages/Looah) | 0.1.0 | Sean McCarthy | Lua 5.1 with LuaJIT's extensions for .NET: a fast interpreter, a sandboxed stan… |
-| 2026-12-31 01:03:42 | [Looah.IlTier](https://www.nuget.org/packages/Looah.IlTier) | 0.1.0 | Sean McCarthy | The optional runtime compiler of Looah: turns Lua functions that run often into… |
-| 2026-12-31 01:11:21 | [AmbesaSql.Client](https://www.nuget.org/packages/AmbesaSql.Client) | 1.0.0 | Sergi Ortiz Gómez | The .NET client of AmbesaSQL® Server, the SQL database that returns complete ob… |
+| 2026-12-31 01:28:45 | [Planter](https://www.nuget.org/packages/Planter) | 0.4.0 | Planter | A* planner over a Prolog-style fact store, searching forward or backward: STRIP… |
+| 2026-12-31 01:28:46 | [Planter.Storage](https://www.nuget.org/packages/Planter.Storage) | 0.4.0 | Planter.Storage | Storage port for Planter: the IStateStore contract, the documented state serial… |
+| 2026-12-31 01:28:46 | [Planter.Storage.Files](https://www.nuget.org/packages/Planter.Storage.Files) | 0.4.0 | Planter.Storage.Files | The file-system adapter for Planter.Storage: FileStateStore, a durable, single-… |
+| 2026-12-31 01:33:17 | [Apply.Fabric.Sync.Postgres](https://www.nuget.org/packages/Apply.Fabric.Sync.Postgres) | 0.5.0 | Apply AS | Durable Postgres stores for Apply.Fabric.Sync API write calls, per-sync advisor… |
+| 2026-12-31 01:35:51 | [IanLucas.CSM](https://www.nuget.org/packages/IanLucas.CSM) | 0.2.0 | Ian Lucas | Sends events from SwiftlyS2 and CounterStrikeSharp plugins to your platform, an… |
+| 2026-12-31 01:37:53 | [AmbesaSql.Migration](https://www.nuget.org/packages/AmbesaSql.Migration) | 1.0.0 | Sergi Ortiz Gómez | Converts the SQL of SQL Server, PostgreSQL, MySQL, MariaDB, Oracle, SQLite and… |
+| 2026-12-31 01:40:58 | [FrostNova.Core.ExcelWork.OpenXml](https://www.nuget.org/packages/FrostNova.Core.ExcelWork.OpenXml) | 0.0.1 | R.Sugishita | Excel (.xlsx) template editing for FrostNova built directly on the Open XML SDK… |
+| 2026-12-31 01:41:00 | [FrostNova.Core.ExcelWork.SharePoint](https://www.nuget.org/packages/FrostNova.Core.ExcelWork.SharePoint) | 0.0.1 | R.Sugishita | Edits Excel workbooks on SharePoint and OneDrive for Business with FrostNova.Co… |
+| 2026-12-31 01:41:04 | [FrostNova.Core.ExcelWork.SharePoint.Host](https://www.nuget.org/packages/FrostNova.Core.ExcelWork.SharePoint.Host) | 0.0.1 | R.Sugishita | Lets programs in other languages use FrostNova.Core.ExcelWork.SharePoint: reque… |
+| 2026-12-31 01:46:26 | [AntChain.SDK.OFFERS](https://www.nuget.org/packages/AntChain.SDK.OFFERS) | 1.0.0 | Ant Chain, Inc | Ant Chain OFFERS SDK Library for .NET |
+| 2026-12-31 01:53:46 | [Sundex.Scripting](https://www.nuget.org/packages/Sundex.Scripting) | 0.0.1-n202612310135… | Sundex contributors | Sundex graphics, UI and game development libraries for .NET. |
+| 2026-12-31 01:58:26 | [Xrpl.Core](https://www.nuget.org/packages/Xrpl.Core) | 1.0.0 | Chris Will, Denis Angell, Ale… | Transport and shared helpers of the XrplCSharp client libraries |
+| 2026-12-31 02:04:02 | [GdNet.ApiLandingPage](https://www.nuget.org/packages/GdNet.ApiLandingPage) | 1.26.1 | GdNet.AspNetCore.ApiLandingPa… | Package Description |
+| 2026-12-31 02:05:19 | [AnonSession](https://www.nuget.org/packages/AnonSession) | 0.3.2 | Bytewave | Provider-agnostic anonymous sessions and progressive account upgrades for .NET… |
+| 2026-12-31 02:09:01 | [Xahau](https://www.nuget.org/packages/Xahau) | 1.0.0 | Chris Will, Denis Angell, Ale… | A C# library to interact with the Xahau network |
 
 ## Data source
 
