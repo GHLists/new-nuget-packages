@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2026-12-31T08:27:36.72Z,PatrikVolka.OrchardCore.AI.Core,3.0.1.1,Patrik Volka,"Shared AI access for Orchard Core modules. Administrators manage connections to OpenAI-compatible APIs (including local LLMs), Anthropic and Google and choose the enabled models; modules call them through Microsoft.Extensions.AI, including batch processing."
+2026-12-31T08:38:25.39Z,GHL.NET,1.0.0,stuartsmithkh,"C# client for the GoHighLevel (HighLevel) API v2/v3/v4, generated with NSwag from the official highlevel-api-docs OpenAPI specs."
+2026-12-31T08:42:51.113Z,AScript.Generation,1.0.0,rockey627,Package Description
+2026-12-31T08:48:39.42Z,AlibabaCloud.SDK.Push20261118,1.0.0,Alibaba Cloud,Alibaba Cloud Push (20261118) SDK Library for .NET
+2026-12-31T08:49:37.72Z,ALTTPR.ZPackDotNet,1.0.0,kan,.NET library for managing ZPack.
+2026-12-31T08:50:05.523Z,Halyard.App,0.2.0,Paolo Ghibaudo,"Single instance for desktop apps: a second start tells the first one, with its arguments, and closes. No UI and no dependencies."
+2026-12-31T08:53:56.747Z,MarkdownRenderX.Wpf,12.1.3.10,RYCBStudio,"Markdown rendering control for WPF. Supports headings, lists, blockquotes, syntax-highlighted code blocks, images, inline HTML, GitHub-style alerts and GFM tables. WPF port of MarkdownRenderX.Avalonia with the same layout and behaviour."
+2026-12-31T08:53:57.47Z,MarkdownRenderX.Wpf.Mermaid,12.1.3.10,RYCBStudio,"Renders ```mermaid fenced code blocks as native diagrams in MarkdownRenderX.Wpf. Powered by Mermaider (pure .NET) and Svg.Skia - no WebView, no browser, no JavaScript. Supports flowcharts, sequence diagrams, class diagrams, Gantt charts and more, with light and dark themes."
+2026-12-31T08:53:58.467Z,MarkdownRenderX.Wpf.Emoji,12.1.3.10,RYCBStudio,"GitHub / GitMoji shortcode support for MarkdownRenderX.Wpf. Turns :beer:, :tada:, :+1: and ~1900 other shortcodes into native Unicode emoji - selectable text, no images, no WebView."
+2026-12-31T09:01:26.973Z,Compze.CodePolicies.Analyzers,0.1.0-beta,Lidbom Solutions AB,"Roslyn analyzers that keep your namespaces honest about what is public: internal types are in namespaces named _internal or _private, public types are not, and the compiler warns when a type is in the wrong place."

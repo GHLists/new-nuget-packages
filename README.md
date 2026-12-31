@@ -12,31 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 08:18 UTC
+## Latest list — 2026-12-31 09:18 UTC
 
-New packages created between 2026-12-31 07:21 UTC and 2026-12-31 08:18 UTC.
+New packages created between 2026-12-31 08:18 UTC and 2026-12-31 09:18 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-31T08-18-47-538995Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-31T09-18-52-896559Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-31 07:25:39 | [SimdDrawing](https://www.nuget.org/packages/SimdDrawing) | 1.0.0 | ShenYonghua | SimdDrawing 是 .NET 的纯托管中文文字与二维矢量图形绘制库，支持 Native AOT，全程不使用 Skia、ImageSharp、FreeT… |
-| 2026-12-31 07:27:55 | [DelayQ](https://www.nuget.org/packages/DelayQ) | 1.0.0 | DelayQ Contributors | Redis-backed delay queues for .NET with scheduled delivery, cancellation, retri… |
-| 2026-12-31 07:29:41 | [IToolX.Bridge.Contracts](https://www.nuget.org/packages/IToolX.Bridge.Contracts) | 0.2.4 | iToolX | Versioned native bridge capability contracts shared by iToolX hosts and shells. |
-| 2026-12-31 07:29:45 | [IToolX.Command](https://www.nuget.org/packages/IToolX.Command) | 0.2.4 | iToolX | Versioned iToolX command catalog, invocation contracts, parser, validation, and… |
-| 2026-12-31 07:29:50 | [IToolX.CommandGateway](https://www.nuget.org/packages/IToolX.CommandGateway) | 0.2.4 | iToolX | Embeddable authenticated iToolX command gateway pipeline with context leases, v… |
-| 2026-12-31 07:29:53 | [IToolX.CommandGateway.Orleans](https://www.nuget.org/packages/IToolX.CommandGateway.Orleans) | 0.2.4 | iToolX | Durable Orleans replay, trusted approval, and audit adapters for the iToolX Com… |
-| 2026-12-31 07:36:28 | [DylansTechStack.Pro.Communication.WebPush](https://www.nuget.org/packages/DylansTechStack.Pro.Communication.WebPush) | 0.101.0 | Dylan Snel | Sends the push messages of Communication to browsers with Web Push: encryption… |
-| 2026-12-31 07:40:41 | [NettyApps.Platform.Core](https://www.nuget.org/packages/NettyApps.Platform.Core) | 1.0.0 | NettyApps | NettyApps platform paketleri için minimal, domain-bağımsız çift dilli (TR/EN) y… |
-| 2026-12-31 07:40:46 | [Kern.Testing](https://www.nuget.org/packages/Kern.Testing) | 0.0.3 | Kern Contributors | Testing utilities for Kern .NET 11 monoliths: KernTestApp over WebApplicationFa… |
-| 2026-12-31 07:46:39 | [Akka.RavenDB.Common](https://www.nuget.org/packages/Akka.RavenDB.Common) | 1.5.76 | Hibernating Rhinos | The shared RavenDB document store of the Akka.NET RavenDB plugins (persistence,… |
-| 2026-12-31 07:46:51 | [Akka.RavenDB.Common.Hosting](https://www.nuget.org/packages/Akka.RavenDB.Common.Hosting) | 1.5.76 | Hibernating Rhinos | Akka.Hosting support for the shared RavenDB document store of the Akka.NET Rave… |
-| 2026-12-31 07:47:01 | [Akka.Discovery.RavenDB](https://www.nuget.org/packages/Akka.Discovery.RavenDB) | 1.5.76 | Hibernating Rhinos | RavenDB service discovery implementation for Akka.NET Discovery |
-| 2026-12-31 07:56:27 | [VisioForge.CrossPlatform.Core.Android.Adds](https://www.nuget.org/packages/VisioForge.CrossPlatform.Core.Android.Adds) | 2026.12.30 | VisioForge | Additional GStreamer plugins for VisioForge .NET SDKs on Android: WebRTC publis… |
-| 2026-12-31 07:58:10 | [DRIT.Xps](https://www.nuget.org/packages/DRIT.Xps) | 26.12.2945 | DR-IT Ltd. | DRIT.Xps is a pure-managed .NET library for reading and writing XPS and OpenXPS… |
-| 2026-12-31 07:59:06 | [NativeInvoke.Build](https://www.nuget.org/packages/NativeInvoke.Build) | 1.0.0 | NativeInvoke.Build | Package Description |
-| 2026-12-31 08:00:30 | [Ti-Soft.Avalonia.Markdown](https://www.nuget.org/packages/Ti-Soft.Avalonia.Markdown) | 0.1.0 | Artemy Sobolev | Avalonia-контрол MarkdownView — рендеринг Markdown (заголовки, абзацы, списки с… |
-| 2026-12-31 08:03:38 | [Mjonir.Templates](https://www.nuget.org/packages/Mjonir.Templates) | 0.1.0 | Dargianz | Scaffold a Mjonir app for Desktop, Browser, Android, and iOS with dotnet new mj… |
+| 2026-12-31 08:27:36 | [PatrikVolka.OrchardCore.AI.Core](https://www.nuget.org/packages/PatrikVolka.OrchardCore.AI.Core) | 3.0.1.1 | Patrik Volka | Shared AI access for Orchard Core modules. Administrators manage connections to… |
+| 2026-12-31 08:38:25 | [GHL.NET](https://www.nuget.org/packages/GHL.NET) | 1.0.0 | stuartsmithkh | C# client for the GoHighLevel (HighLevel) API v2/v3/v4, generated with NSwag fr… |
+| 2026-12-31 08:42:51 | [AScript.Generation](https://www.nuget.org/packages/AScript.Generation) | 1.0.0 | rockey627 | Package Description |
+| 2026-12-31 08:48:39 | [AlibabaCloud.SDK.Push20261118](https://www.nuget.org/packages/AlibabaCloud.SDK.Push20261118) | 1.0.0 | Alibaba Cloud | Alibaba Cloud Push (20261118) SDK Library for .NET |
+| 2026-12-31 08:49:37 | [ALTTPR.ZPackDotNet](https://www.nuget.org/packages/ALTTPR.ZPackDotNet) | 1.0.0 | kan | .NET library for managing ZPack. |
+| 2026-12-31 08:50:05 | [Halyard.App](https://www.nuget.org/packages/Halyard.App) | 0.2.0 | Paolo Ghibaudo | Single instance for desktop apps: a second start tells the first one, with its… |
+| 2026-12-31 08:53:56 | [MarkdownRenderX.Wpf](https://www.nuget.org/packages/MarkdownRenderX.Wpf) | 12.1.3.10 | RYCBStudio | Markdown rendering control for WPF. Supports headings, lists, blockquotes, synt… |
+| 2026-12-31 08:53:57 | [MarkdownRenderX.Wpf.Mermaid](https://www.nuget.org/packages/MarkdownRenderX.Wpf.Mermaid) | 12.1.3.10 | RYCBStudio | Renders ```mermaid fenced code blocks as native diagrams in MarkdownRenderX.Wpf… |
+| 2026-12-31 08:53:58 | [MarkdownRenderX.Wpf.Emoji](https://www.nuget.org/packages/MarkdownRenderX.Wpf.Emoji) | 12.1.3.10 | RYCBStudio | GitHub / GitMoji shortcode support for MarkdownRenderX.Wpf. Turns :beer:, :tada… |
+| 2026-12-31 09:01:26 | [Compze.CodePolicies.Analyzers](https://www.nuget.org/packages/Compze.CodePolicies.Analyzers) | 0.1.0-beta | Lidbom Solutions AB | Roslyn analyzers that keep your namespaces honest about what is public: interna… |
 
 ## Data source
 
