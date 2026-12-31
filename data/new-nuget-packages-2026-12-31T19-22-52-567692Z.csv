@@ -1,0 +1,15 @@
+created_at,package,version,authors,description
+2026-12-31T18:26:48Z,Ekom.Leiftur.U18,1.0.0,Vettvangur,"Sends completed orders and SMS marketing consent from Ekom to Leiftur, on Umbraco 18."
+2026-12-31T18:27:06.797Z,Ekom.Leiftur,1.0.0,Vettvangur,"Sends completed orders and SMS marketing consent from Ekom to Leiftur, on Umbraco 17."
+2026-12-31T18:27:19.913Z,Ekom.Leiftur.U19,1.0.0,Vettvangur,"Sends completed orders and SMS marketing consent from Ekom to Leiftur, on Umbraco 19."
+2026-12-31T18:31:39.307Z,Beep.DAL.Faker,1.1.1,Beep,Package Description
+2026-12-31T18:36:25.487Z,Hyperspace.Automation.Sdk,0.10.0,Hakta,Define and preview Hyperspace Automation jobs in C#.
+2026-12-31T18:38:59.233Z,ChalkQL.Sources.Oracle,0.11.0,Mark Hammond,"The ChalkQL source for Oracle Database 18c and later, through ODP.NET Core: Oracle's own dialect, empty strings and booleans as ChalkQL answers them, and discovery from ALL_TAB_COLUMNS."
+2026-12-31T18:39:49.08Z,ChalkQL.Tds,0.11.0,Mark Hammond,"ChalkQL over SQL Server's protocol (TDS), served from the host's ASP.NET Core: Excel's own SQL Server connector reaches it with nothing installed, under the host's access policy, with a second factor behind every connection."
+2026-12-31T18:59:06.423Z,MondoCore.Model.Country,1.0.0,Jim Lightfoot,A provider to search country data
+2026-12-31T19:00:27.17Z,PosInformatique.Foundations.Net.Json,1.9.0,Gilles TOURREAU,Provides a System.Text.Json converter for IP addresses.
+2026-12-31T19:00:31.473Z,PosInformatique.Foundations.Emailing.Smtp,1.9.0,Gilles TOURREAU,Provides an IEmailProvider implementation for PosInformatique.Foundations.Emailing using SMTP and MailKit.
+2026-12-31T19:00:33.513Z,PosInformatique.Foundations.Net,1.9.0,Gilles TOURREAU,Provides a strongly typed network port value.
+2026-12-31T19:03:11.227Z,Majorsilence.Media.PlayerControls,27.0.0,Majorsilence.Media.PlayerControls,"Media player control and server for dotnet. Winforms, avalonia, uno desktop controls for playback via mplayer or mpv. Server side process video files using ffmpeg."
+2026-12-31T19:09:36.22Z,ScriptTaskExecutor.Abstractions,1.0.0,Adeleh Tamaskani Zahedi,"Pure .NET abstractions, models, data type helpers, and sandboxed library loader for ScriptTaskExecutor JavaScript engines (V8, Jint)."
+2026-12-31T19:17:08.29Z,Beskar.Cache.Mqtt,11.1.0,Marvin Drude,MQTT v5.0 centralized cache invalidation publisher and subscriber adapter for Beskar.Cache built over Beskar.Mqtt.Client.

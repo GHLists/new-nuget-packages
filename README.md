@@ -12,27 +12,28 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 18:19 UTC
+## Latest list — 2026-12-31 19:22 UTC
 
-New packages created between 2026-12-31 17:18 UTC and 2026-12-31 18:19 UTC.
+New packages created between 2026-12-31 18:19 UTC and 2026-12-31 19:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-31T18-19-35-911968Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-31T19-22-52-567692Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-31 17:20:58 | [EfCore.Boost.SqlServer](https://www.nuget.org/packages/EfCore.Boost.SqlServer) | 10.0.9 | Sveinn S. Erlendsson | EfCore.Boost.SqlServer supports SQL Server and Azure SQL only. It adds a Unit o… |
-| 2026-12-31 17:22:09 | [EfCore.Boost.Postgres](https://www.nuget.org/packages/EfCore.Boost.Postgres) | 10.0.9 | Sveinn S. Erlendsson | EfCore.Boost.Postgres supports PostgreSQL only. It adds a Unit of Work, reposit… |
-| 2026-12-31 17:23:01 | [EfCore.Boost.MySql](https://www.nuget.org/packages/EfCore.Boost.MySql) | 10.0.9 | Sveinn S. Erlendsson | EfCore.Boost.MySql supports MySQL only. It adds a Unit of Work, repositories, d… |
-| 2026-12-31 17:29:08 | [PRI.Essentials.CodeAnalysis](https://www.nuget.org/packages/PRI.Essentials.CodeAnalysis) | 0.1.0 | Peter Ritchie | Common code for use with code analyzers and fixes. |
-| 2026-12-31 17:35:31 | [Beskar.Cache.Server](https://www.nuget.org/packages/Beskar.Cache.Server) | 11.0.0 | Marvin Drude | High-concurrency binary cache server host over Beskar.Networking TCP, TLS, and… |
-| 2026-12-31 17:35:32 | [Beskar.Cache.Engine](https://www.nuget.org/packages/Beskar.Cache.Engine) | 11.0.0 | Marvin Drude | High-concurrency sharded in-memory cache engine with SIEVE + P2C eviction, zero… |
-| 2026-12-31 17:35:33 | [Beskar.Cache.Contracts](https://www.nuget.org/packages/Beskar.Cache.Contracts) | 11.0.0 | Marvin Drude | Lightweight zero-transport contracts, 22 inline .NET primitives, generic INumbe… |
-| 2026-12-31 17:35:33 | [Beskar.Cache.Client](https://www.nuget.org/packages/Beskar.Cache.Client) | 11.0.0 | Marvin Drude | Multiplexed, adaptive hybrid pipelining binary cache client over Beskar.Network… |
-| 2026-12-31 17:35:34 | [Beskar.Cache.Protocol](https://www.nuget.org/packages/Beskar.Cache.Protocol) | 11.0.0 | Marvin Drude | Zero-allocation binary wire protocol v1 framing and codecs for Beskar.Cache. |
-| 2026-12-31 17:48:56 | [OwlDomain.SDL3.LowLevel](https://www.nuget.org/packages/OwlDomain.SDL3.LowLevel) | 0.1.0 | OwlDomain | A package providing low-level C# bindings for SDL3. |
-| 2026-12-31 18:06:37 | [Jint.Localization](https://www.nuget.org/packages/Jint.Localization) | 4.20.0 | Sebastien Ros | Every language and the full history of every time zone for Jint, the Javascript… |
-| 2026-12-31 18:10:39 | [CronScheduler.Storage.EntityFrameworkCore](https://www.nuget.org/packages/CronScheduler.Storage.EntityFrameworkCore) | 5.2.0 | kdcllc | Saves CronScheduler job options, schedule edits and pause state with Entity Fra… |
-| 2026-12-31 18:10:41 | [CronScheduler.Storage.Sqlite](https://www.nuget.org/packages/CronScheduler.Storage.Sqlite) | 5.2.0 | kdcllc | SQLite options store for CronScheduler, built on CronScheduler.Storage.EntityFr… |
+| 2026-12-31 18:26:48 | [Ekom.Leiftur.U18](https://www.nuget.org/packages/Ekom.Leiftur.U18) | 1.0.0 | Vettvangur | Sends completed orders and SMS marketing consent from Ekom to Leiftur, on Umbra… |
+| 2026-12-31 18:27:06 | [Ekom.Leiftur](https://www.nuget.org/packages/Ekom.Leiftur) | 1.0.0 | Vettvangur | Sends completed orders and SMS marketing consent from Ekom to Leiftur, on Umbra… |
+| 2026-12-31 18:27:19 | [Ekom.Leiftur.U19](https://www.nuget.org/packages/Ekom.Leiftur.U19) | 1.0.0 | Vettvangur | Sends completed orders and SMS marketing consent from Ekom to Leiftur, on Umbra… |
+| 2026-12-31 18:31:39 | [Beep.DAL.Faker](https://www.nuget.org/packages/Beep.DAL.Faker) | 1.1.1 | Beep | Package Description |
+| 2026-12-31 18:36:25 | [Hyperspace.Automation.Sdk](https://www.nuget.org/packages/Hyperspace.Automation.Sdk) | 0.10.0 | Hakta | Define and preview Hyperspace Automation jobs in C#. |
+| 2026-12-31 18:38:59 | [ChalkQL.Sources.Oracle](https://www.nuget.org/packages/ChalkQL.Sources.Oracle) | 0.11.0 | Mark Hammond | The ChalkQL source for Oracle Database 18c and later, through ODP.NET Core: Ora… |
+| 2026-12-31 18:39:49 | [ChalkQL.Tds](https://www.nuget.org/packages/ChalkQL.Tds) | 0.11.0 | Mark Hammond | ChalkQL over SQL Server's protocol (TDS), served from the host's ASP.NET Core:… |
+| 2026-12-31 18:59:06 | [MondoCore.Model.Country](https://www.nuget.org/packages/MondoCore.Model.Country) | 1.0.0 | Jim Lightfoot | A provider to search country data |
+| 2026-12-31 19:00:27 | [PosInformatique.Foundations.Net.Json](https://www.nuget.org/packages/PosInformatique.Foundations.Net.Json) | 1.9.0 | Gilles TOURREAU | Provides a System.Text.Json converter for IP addresses. |
+| 2026-12-31 19:00:31 | [PosInformatique.Foundations.Emailing.Smtp](https://www.nuget.org/packages/PosInformatique.Foundations.Emailing.Smtp) | 1.9.0 | Gilles TOURREAU | Provides an IEmailProvider implementation for PosInformatique.Foundations.Email… |
+| 2026-12-31 19:00:33 | [PosInformatique.Foundations.Net](https://www.nuget.org/packages/PosInformatique.Foundations.Net) | 1.9.0 | Gilles TOURREAU | Provides a strongly typed network port value. |
+| 2026-12-31 19:03:11 | [Majorsilence.Media.PlayerControls](https://www.nuget.org/packages/Majorsilence.Media.PlayerControls) | 27.0.0 | Majorsilence.Media.PlayerCont… | Media player control and server for dotnet. Winforms, avalonia, uno desktop con… |
+| 2026-12-31 19:09:36 | [ScriptTaskExecutor.Abstractions](https://www.nuget.org/packages/ScriptTaskExecutor.Abstractions) | 1.0.0 | Adeleh Tamaskani Zahedi | Pure .NET abstractions, models, data type helpers, and sandboxed library loader… |
+| 2026-12-31 19:17:08 | [Beskar.Cache.Mqtt](https://www.nuget.org/packages/Beskar.Cache.Mqtt) | 11.1.0 | Marvin Drude | MQTT v5.0 centralized cache invalidation publisher and subscriber adapter for B… |
 
 ## Data source
 
