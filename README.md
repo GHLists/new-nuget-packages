@@ -12,27 +12,50 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 21:21 UTC
+## Latest list — 2026-12-31 22:20 UTC
 
-New packages created between 2026-12-31 20:19 UTC and 2026-12-31 21:21 UTC.
+New packages created between 2026-12-31 21:21 UTC and 2026-12-31 22:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-31T21-21-59-117375Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-31T22-20-43-785129Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-31 20:22:03 | [SqlTidy](https://www.nuget.org/packages/SqlTidy) | 0.1.0 | Ashkar | Formats T-SQL code and keeps your comments. |
-| 2026-12-31 20:26:59 | [WpfAttune](https://www.nuget.org/packages/WpfAttune) | 1.0.0 | Sandor Cseri | WPF extensions for owned dialogs, progress bars and dedicated STA worker thread… |
-| 2026-12-31 20:28:03 | [Excext](https://www.nuget.org/packages/Excext) | 1.0.0 | Sandor Cseri | Excel automation extensions for workbooks, worksheets and tables in .NET on Win… |
-| 2026-12-31 20:31:07 | [CanDbcSharp](https://www.nuget.org/packages/CanDbcSharp) | 1.0.0 | Sandor Cseri | CAN DBC parsing, data table exchange and export for .NET applications. |
-| 2026-12-31 20:32:24 | [Stemplite](https://www.nuget.org/packages/Stemplite) | 1.0.0 | Sandor Cseri | Lightweight text template engine with reflection-based expressions and control… |
-| 2026-12-31 21:01:53 | [Report.Core](https://www.nuget.org/packages/Report.Core) | 1.0.0 | BatOrshikh | Report model, .rpt file format and engine. No UI dependency. |
-| 2026-12-31 21:01:54 | [Report.Viewer](https://www.nuget.org/packages/Report.Viewer) | 1.0.0 | BatOrshikh | Report viewer control for Avalonia 11. |
-| 2026-12-31 21:01:55 | [Report.Designer](https://www.nuget.org/packages/Report.Designer) | 1.0.0 | BatOrshikh | Report designer control for Avalonia 11. |
-| 2026-12-31 21:01:55 | [Report.Data.Sql](https://www.nuget.org/packages/Report.Data.Sql) | 1.0.0 | BatOrshikh | Database drivers for reports: SQLite, PostgreSQL, SQL Server and MySQL. |
-| 2026-12-31 21:01:56 | [Report.Rendering](https://www.nuget.org/packages/Report.Rendering) | 1.0.0 | BatOrshikh | Draws and exports reports with SkiaSharp. No UI dependency. |
-| 2026-12-31 21:07:49 | [go.runtime.cgo](https://www.nuget.org/packages/go.runtime.cgo) | 1.26.12.3 | go2cs Authors | go.runtime.cgo (net10.0 - Release) -- C# project converted from Go source |
-| 2026-12-31 21:08:22 | [moNet.Outcome](https://www.nuget.org/packages/moNet.Outcome) | 0.1.0 | Michael Smith | Outcome<TValue>: a value or a Failure, so that failing needs no exception and s… |
-| 2026-12-31 21:08:31 | [ForceSdr](https://www.nuget.org/packages/ForceSdr) | 0.1.0 | shahrier | Native-AOT-friendly C#/.NET 10 port of Salesforce source-deploy-retrieve (API 6… |
+| 2026-12-31 21:22:48 | [jtq](https://www.nuget.org/packages/jtq) | 0.1.2 | Nathan Coleman | A jq-style command line tool that queries and transforms JSON with JSONata. |
+| 2026-12-31 21:31:13 | [Com.Mauimazing.Wallet](https://www.nuget.org/packages/Com.Mauimazing.Wallet) | 0.1.0 | mauimazing | Apple Wallet and Google Wallet passes for .NET MAUI: add signed .pkpass files t… |
+| 2026-12-31 21:35:18 | [Lettuce.Log.ContextLogger](https://www.nuget.org/packages/Lettuce.Log.ContextLogger) | 1.0.0 | Lettuce Studios | A wrapped logger that allows for context information when logging |
+| 2026-12-31 21:38:22 | [DevKitTest](https://www.nuget.org/packages/DevKitTest) | 1.0.0 | Abimael | DevKit library for .NET |
+| 2026-12-31 21:38:22 | [Tedd.Commodore.DevTools](https://www.nuget.org/packages/Tedd.Commodore.DevTools) | 0.1.86 | Tedd Hansen | Debugger and AI tooling for the Tedd.Commodore cycle-exact Commodore 64 / 128 e… |
+| 2026-12-31 21:38:26 | [Tedd.Commodore.DevTools.Cli](https://www.nuget.org/packages/Tedd.Commodore.DevTools.Cli) | 0.1.86 | Tedd Hansen | c64dev: a headless, cycle-exact Commodore 64 / 128 with a debugger for AI agent… |
+| 2026-12-31 21:47:20 | [DarkPeak.Functional.DependencyInjection](https://www.nuget.org/packages/DarkPeak.Functional.DependencyInjection) | 2.0.0 | Andrew Jones | Dependency injection and configuration support for DarkPeak.Functional named re… |
+| 2026-12-31 21:47:21 | [DarkPeak.Functional.Logging](https://www.nuget.org/packages/DarkPeak.Functional.Logging) | 2.0.0 | Andrew Jones | Microsoft.Extensions.Logging integration for DarkPeak.Functional. Log failed Re… |
+| 2026-12-31 21:47:22 | [DarkPeak.Functional.Messaging](https://www.nuget.org/packages/DarkPeak.Functional.Messaging) | 2.0.0 | Andrew Jones | Messaging runtime for DarkPeak.Functional: hosted consumers that turn a handler… |
+| 2026-12-31 21:47:23 | [DarkPeak.Functional.Messaging.Abstractions](https://www.nuget.org/packages/DarkPeak.Functional.Messaging.Abstractions) | 2.0.0 | Andrew Jones | Abstractions for DarkPeak.Functional.Messaging: Result-returning handler and pu… |
+| 2026-12-31 21:47:23 | [DarkPeak.Functional.Messaging.AmazonSqs](https://www.nuget.org/packages/DarkPeak.Functional.Messaging.AmazonSqs) | 2.0.0 | Andrew Jones | Amazon SQS transport for DarkPeak.Functional.Messaging: long-polling consumers,… |
+| 2026-12-31 21:47:24 | [DarkPeak.Functional.Messaging.AspNet](https://www.nuget.org/packages/DarkPeak.Functional.Messaging.AspNet) | 2.0.0 | Andrew Jones | Protected ASP.NET Core operations endpoints for DarkPeak.Functional.Messaging:… |
+| 2026-12-31 21:47:25 | [DarkPeak.Functional.Messaging.AzureServiceBus](https://www.nuget.org/packages/DarkPeak.Functional.Messaging.AzureServiceBus) | 2.0.0 | Andrew Jones | Azure Service Bus transport for DarkPeak.Functional.Messaging: a receive pump w… |
+| 2026-12-31 21:47:25 | [DarkPeak.Functional.Messaging.Dapper](https://www.nuget.org/packages/DarkPeak.Functional.Messaging.Dapper) | 2.0.0 | Andrew Jones | Dapper outbox and inbox store for DarkPeak.Functional.Messaging: stage messages… |
+| 2026-12-31 21:47:26 | [DarkPeak.Functional.Messaging.EntityFramework](https://www.nuget.org/packages/DarkPeak.Functional.Messaging.EntityFramework) | 2.0.0 | Andrew Jones | Entity Framework Core outbox and inbox store for DarkPeak.Functional.Messaging:… |
+| 2026-12-31 21:47:27 | [DarkPeak.Functional.Messaging.HealthChecks](https://www.nuget.org/packages/DarkPeak.Functional.Messaging.HealthChecks) | 2.0.0 | Andrew Jones | Health checks for DarkPeak.Functional.Messaging consumers: an aggregate check a… |
+| 2026-12-31 21:47:27 | [DarkPeak.Functional.Messaging.Kafka](https://www.nuget.org/packages/DarkPeak.Functional.Messaging.Kafka) | 2.0.0 | Andrew Jones | Apache Kafka transport for DarkPeak.Functional.Messaging: consumer groups with… |
+| 2026-12-31 21:47:29 | [DarkPeak.Functional.Messaging.RabbitMQ](https://www.nuget.org/packages/DarkPeak.Functional.Messaging.RabbitMQ) | 2.0.0 | Andrew Jones | RabbitMQ transport for DarkPeak.Functional.Messaging: consumers, publishing wit… |
+| 2026-12-31 21:47:29 | [DarkPeak.Functional.OpenTelemetry](https://www.nuget.org/packages/DarkPeak.Functional.OpenTelemetry) | 2.0.0 | Andrew Jones | OpenTelemetry setup helpers for DarkPeak.Functional. Subscribe to the metrics a… |
+| 2026-12-31 21:47:30 | [DarkPeak.Functional.Storage](https://www.nuget.org/packages/DarkPeak.Functional.Storage) | 2.0.0 | Andrew Jones | A small key-based object store for DarkPeak.Functional: write, read, find, dele… |
+| 2026-12-31 21:47:31 | [DarkPeak.Functional.Storage.AzureBlobs](https://www.nuget.org/packages/DarkPeak.Functional.Storage.AzureBlobs) | 2.0.0 | Andrew Jones | Azure Blob Storage object store for DarkPeak.Functional.Storage: streaming writ… |
+| 2026-12-31 21:47:32 | [DarkPeak.Functional.Storage.S3](https://www.nuget.org/packages/DarkPeak.Functional.Storage.S3) | 2.0.0 | Andrew Jones | Amazon S3 object store for DarkPeak.Functional.Storage. Implements IObjectStore… |
+| 2026-12-31 22:01:44 | [DrawnUi.Android](https://www.nuget.org/packages/DrawnUi.Android) | 1.11.0.15 | Nick Kovalsky aka AppoMobi an… | Android host for DrawnUI: Vulkan or OpenGL canvas for .NET Android apps, side b… |
+| 2026-12-31 22:01:47 | [DrawnUi.Android.Game](https://www.nuget.org/packages/DrawnUi.Android.Game) | 1.11.0.15 | Nick Kovalsky aka AppoMobi an… | Base class for implementing a game with SkiaSharp in an Android app without MAUI |
+| 2026-12-31 22:02:01 | [DrawnUi.Blazor.Xaml](https://www.nuget.org/packages/DrawnUi.Blazor.Xaml) | 1.11.0.15 | Nick Kovalsky aka AppoMobi an… | Compiles .NET MAUI XAML with DrawnUI controls to C# while a Blazor WebAssembly… |
+| 2026-12-31 22:02:04 | [DrawnUi.iOS](https://www.nuget.org/packages/DrawnUi.iOS) | 1.11.0.15 | Nick Kovalsky aka AppoMobi an… | iOS host for DrawnUI: Metal canvas for .NET iOS apps, side by side with UIKit v… |
+| 2026-12-31 22:02:07 | [DrawnUi.iOS.Game](https://www.nuget.org/packages/DrawnUi.iOS.Game) | 1.11.0.15 | Nick Kovalsky aka AppoMobi an… | Base class for implementing a game with SkiaSharp in an iOS app without MAUI |
+| 2026-12-31 22:02:10 | [DrawnUi.MacCatalyst](https://www.nuget.org/packages/DrawnUi.MacCatalyst) | 1.11.0.15 | Nick Kovalsky aka AppoMobi an… | Mac host for DrawnUI: Metal canvas for .NET Mac Catalyst apps with mouse, track… |
+| 2026-12-31 22:02:13 | [DrawnUi.MacCatalyst.Game](https://www.nuget.org/packages/DrawnUi.MacCatalyst.Game) | 1.11.0.15 | Nick Kovalsky aka AppoMobi an… | Base class for implementing a game with SkiaSharp in a Mac app without MAUI |
+| 2026-12-31 22:02:16 | [DrawnUi.MacOS](https://www.nuget.org/packages/DrawnUi.MacOS) | 1.11.0.15 | Nick Kovalsky aka AppoMobi an… | Native macOS (AppKit) host for DrawnUI: a Metal canvas as a normal NSView, with… |
+| 2026-12-31 22:02:19 | [DrawnUi.MacOS.Game](https://www.nuget.org/packages/DrawnUi.MacOS.Game) | 1.11.0.15 | Nick Kovalsky aka AppoMobi an… | Base class for implementing a game with SkiaSharp in a native macOS app |
+| 2026-12-31 22:02:33 | [DrawnUi.Maui.MapsUi](https://www.nuget.org/packages/DrawnUi.Maui.MapsUi) | 1.11.0.15 | Nick Kovalsky aka AppoMobi an… | SkiaMapsUi DrawnUi control for .NET MAUI |
+| 2026-12-31 22:03:01 | [DrawnUi.WinUI](https://www.nuget.org/packages/DrawnUi.WinUI) | 1.11.0.15 | Nick Kovalsky aka AppoMobi an… | WinUI 3 host for DrawnUI: GPU canvas for Windows App SDK apps, side by side wit… |
+| 2026-12-31 22:03:03 | [DrawnUi.WinUI.Game](https://www.nuget.org/packages/DrawnUi.WinUI.Game) | 1.11.0.15 | Nick Kovalsky aka AppoMobi an… | Base class for implementing a game with SkiaSharp inside a WinUI 3 window |
+| 2026-12-31 22:03:06 | [DrawnUi.WinUI.Xaml](https://www.nuget.org/packages/DrawnUi.WinUI.Xaml) | 1.11.0.15 | Nick Kovalsky aka AppoMobi an… | Compiles .NET MAUI XAML with DrawnUI controls to C# while a WinUI 3 app builds:… |
+| 2026-12-31 22:03:14 | [DrawnUi.Wpf.Xaml](https://www.nuget.org/packages/DrawnUi.Wpf.Xaml) | 1.11.0.15 | Nick Kovalsky aka AppoMobi an… | Compiles .NET MAUI XAML with DrawnUI controls to C# while a WPF app builds: sam… |
 
 ## Data source
 
