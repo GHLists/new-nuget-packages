@@ -12,41 +12,36 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 13:19 UTC
+## Latest list — 2026-12-31 14:22 UTC
 
-New packages created between 2026-12-31 12:18 UTC and 2026-12-31 13:19 UTC.
+New packages created between 2026-12-31 13:19 UTC and 2026-12-31 14:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-31T13-19-08-832686Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-31T14-22-35-998494Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-31 12:21:57 | [Du.Abp.RedisCache](https://www.nuget.org/packages/Du.Abp.RedisCache) | 0.2.0 | Volosoft / dusdong | Abp.RedisCache |
-| 2026-12-31 12:22:34 | [GPU.UI.Cloud](https://www.nuget.org/packages/GPU.UI.Cloud) | 0.1.101 | Kasper Eklander | Lists that several people and devices share, for apps made with GPU.UI: live, a… |
-| 2026-12-31 12:22:35 | [GPU.UI.Testing](https://www.nuget.org/packages/GPU.UI.Testing) | 0.1.101 | Kasper Eklander | Runs an app made with GPU.UI without a screen, for tests, and has a robot use i… |
-| 2026-12-31 12:28:33 | [ContextEncDec](https://www.nuget.org/packages/ContextEncDec) | 0.1.1 | AloneCraft | 利用者が書いた文脈でレンジ符号化を行うライブラリ |
-| 2026-12-31 12:28:35 | [ContextEncDec.MemoryPack](https://www.nuget.org/packages/ContextEncDec.MemoryPack) | 0.1.1 | AloneCraft | ContextEncDec を MemoryPack のメンバーで使うための部品 |
-| 2026-12-31 12:30:49 | [SimdForms](https://www.nuget.org/packages/SimdForms) | 1.0.0 | ShenYonghua | SimdForms 是一个面向 .NET 10 的纯托管 Windows Forms 兼容窗体与控件库：不依赖 GDI+、GTK、Qt，把窗体和控件直接绘制到… |
-| 2026-12-31 12:31:14 | [AgredoApplication.WhatsNew](https://www.nuget.org/packages/AgredoApplication.WhatsNew) | 0.1.1 | Agredo | Release notes of an app, and which of them the user has not seen yet. Without a… |
-| 2026-12-31 12:31:16 | [AgredoApplication.Maui.WhatsNew](https://www.nuget.org/packages/AgredoApplication.Maui.WhatsNew) | 0.1.1 | Agredo | A “What’s new” dialog for .NET MAUI: shows the release notes once after an upda… |
-| 2026-12-31 12:32:12 | [Du.Abp.Zero.Ldap](https://www.nuget.org/packages/Du.Abp.Zero.Ldap) | 0.2.0 | Volosoft / dusdong | Abp.Zero.Ldap |
-| 2026-12-31 12:36:20 | [Ohirok.Secrets.ReqnrollPlugin](https://www.nuget.org/packages/Ohirok.Secrets.ReqnrollPlugin) | 0.0.14 | Oles Menzer (Oleksandr Menzer… | Reqnroll plugin that keeps passwords and tokens out of test results: a register… |
-| 2026-12-31 12:36:22 | [Ohirok.SharedContexts.ReqnrollPlugin](https://www.nuget.org/packages/Ohirok.SharedContexts.ReqnrollPlugin) | 0.0.14 | Oles Menzer (Oleksandr Menzer… | Reqnroll plugin for what the scenarios of a rule or a feature share, also when… |
-| 2026-12-31 12:37:09 | [Du.Abp.Extension](https://www.nuget.org/packages/Du.Abp.Extension) | 0.2.0 | dusdong | 经典 ASP.NET Boilerplate 的设置转换、后台任务与通用扩展。 |
-| 2026-12-31 12:37:13 | [Du.Abp.HtmlSanitizer](https://www.nuget.org/packages/Du.Abp.HtmlSanitizer) | 0.2.0 | Volosoft / dusdong | Abp.HtmlSanitizer |
-| 2026-12-31 12:37:18 | [Du.Abp.Serilog](https://www.nuget.org/packages/Du.Abp.Serilog) | 0.2.0 | Du / dusdong | Serilog 结构化日志集成。 |
-| 2026-12-31 12:37:29 | [Du.Abp.ZeroCore.OpenIddict](https://www.nuget.org/packages/Du.Abp.ZeroCore.OpenIddict) | 0.2.0 | Volosoft / dusdong | Abp.ZeroCore.OpenIddict |
-| 2026-12-31 12:40:00 | [DrSounds.Soulmate.Internal.App](https://www.nuget.org/packages/DrSounds.Soulmate.Internal.App) | 0.2.0 | drsounds | The installer of Soulmate, an editor for Windows. Soulmate updates itself with… |
-| 2026-12-31 12:43:19 | [Levee.Assistant](https://www.nuget.org/packages/Levee.Assistant) | 0.33.0 | rkingon | Built for agents. Governed by architecture: wrong code fails the build with the… |
-| 2026-12-31 12:45:35 | [Du.Abp.AspNetCore.OpenIddict](https://www.nuget.org/packages/Du.Abp.AspNetCore.OpenIddict) | 0.2.0 | Volosoft / dusdong | Abp.AspNetCore.OpenIddict |
-| 2026-12-31 12:45:40 | [Du.Abp.SqlSugar](https://www.nuget.org/packages/Du.Abp.SqlSugar) | 0.2.0 | dusdong | 经典 ASP.NET Boilerplate 的 SqlSugar 仓储与工作单元集成。 |
-| 2026-12-31 12:45:45 | [Du.Abp.Web.Extension](https://www.nuget.org/packages/Du.Abp.Web.Extension) | 0.2.0 | dusdong | 经典 ASP.NET Boilerplate 的路由约定、日期绑定及控制器扩展。 |
-| 2026-12-31 12:45:50 | [Du.Abp.ZeroCore.OpenIddict.EntityFrameworkCore](https://www.nuget.org/packages/Du.Abp.ZeroCore.OpenIddict.EntityFrameworkCore) | 0.2.0 | Volosoft / dusdong | Abp.ZeroCore.OpenIddict.EntityFrameworkCore |
-| 2026-12-31 12:52:28 | [Helio.Sdk](https://www.nuget.org/packages/Helio.Sdk) | 1.1.0 | txrbo_raccoon | One project for a Helio app on every target: dotnet run for the desktop, -p:Hel… |
-| 2026-12-31 12:52:51 | [Helio.Wasm](https://www.nuget.org/packages/Helio.Wasm) | 1.1.0 | txrbo_raccoon | Runs Helio apps in the browser on WebAssembly: no server, the app paints a canv… |
-| 2026-12-31 12:52:58 | [Helio.Web](https://www.nuget.org/packages/Helio.Web) | 1.1.0 | txrbo_raccoon | Serves Helio apps to browsers: the windows run on the server (ASP.NET Core) and… |
-| 2026-12-31 12:53:39 | [Du.Abp.Infrastructure](https://www.nuget.org/packages/Du.Abp.Infrastructure) | 0.2.0 | dusdong | 经典 ASP.NET Boilerplate 的租户设置、后台任务与版本服务。 |
-| 2026-12-31 13:12:19 | [DRIT.Notes](https://www.nuget.org/packages/DRIT.Notes) | 26.12.2976 | DR-IT Ltd. | DRIT.Notes is a pure-managed .NET library that reads, edits and writes Microsof… |
-| 2026-12-31 13:12:21 | [DRIT.Notes.Printing](https://www.nuget.org/packages/DRIT.Notes.Printing) | 26.12.2976 | DR-IT Ltd. | Prints OneNote pages read with DRIT.Notes through the Windows print system (Sys… |
+| 2026-12-31 13:22:50 | [ang-Crosscutting.Application.Caching](https://www.nuget.org/packages/ang-Crosscutting.Application.Caching) | 2.1.1 | anavgil | Optional query caching pipeline behavior bridging Application and Cache |
+| 2026-12-31 13:31:34 | [DylansTechStack.Pro.Secrets](https://www.nuget.org/packages/DylansTechStack.Pro.Secrets) | 0.104.0 | Dylan Snel | Secrets that the application has to read back, such as the API key of a connect… |
+| 2026-12-31 13:31:36 | [DylansTechStack.Pro.Secrets.EntityFramework](https://www.nuget.org/packages/DylansTechStack.Pro.Secrets.EntityFramework) | 0.104.0 | Dylan Snel | Stores Secrets with Entity Framework Core: the table StoredSecrets, the reposit… |
+| 2026-12-31 13:31:38 | [DylansTechStack.Pro.Secrets.DataProtection](https://www.nuget.org/packages/DylansTechStack.Pro.Secrets.DataProtection) | 0.104.0 | Dylan Snel | Encrypts the secrets of DTS Pro Secrets with ASP.NET Core Data Protection, so t… |
+| 2026-12-31 13:35:26 | [SmartEta](https://www.nuget.org/packages/SmartEta) | 0.1.1 | QubaPra | Zero-dependency, empirically tuned ETA and speed estimator for progress bars, d… |
+| 2026-12-31 13:44:48 | [PLCcomForS7.Code](https://www.nuget.org/packages/PLCcomForS7.Code) | 17.6.1 | Indi.An GmbH | Add-on package to PLCcomforS7. It reads the program blocks of Siemens SIMATIC S… |
+| 2026-12-31 13:51:25 | [Xena.Ubl21](https://www.nuget.org/packages/Xena.Ubl21) | 1.0.0 | Jakub Vrbata | Read, write and validate all 65 OASIS UBL 2.1 documents (Invoice, CreditNote, O… |
+| 2026-12-31 13:51:25 | [Xena.Ubl21.CodeLists](https://www.nuget.org/packages/Xena.Ubl21.CodeLists) | 1.0.0 | Jakub Vrbata | The 55 code lists of OASIS UBL 2.1 (currencies, countries, units of measure, pa… |
+| 2026-12-31 13:52:01 | [Xena.Ubl25.CodeLists](https://www.nuget.org/packages/Xena.Ubl25.CodeLists) | 1.0.0 | Jakub Vrbata | The 11 code lists of OASIS UBL 2.5 (currencies, countries, languages, units of… |
+| 2026-12-31 13:52:02 | [Xena.Ubl25](https://www.nuget.org/packages/Xena.Ubl25) | 1.0.0 | Jakub Vrbata | Read, write and validate all 101 OASIS UBL 2.5 documents (Invoice, CreditNote,… |
+| 2026-12-31 13:58:09 | [MintPlayer.Circuits.Spice](https://www.nuget.org/packages/MintPlayer.Circuits.Spice) | 11.0.0 | MintPlayer | Reads SPICE models and sub-circuits (PSpice's dialect) into MintPlayer.Circuits… |
+| 2026-12-31 13:58:15 | [MintPlayer.Circuits](https://www.nuget.org/packages/MintPlayer.Circuits) | 11.0.0 | MintPlayer | Simulates electronic circuits in managed code without dependencies: the operati… |
+| 2026-12-31 13:58:16 | [MintPlayer.Circuits.Models](https://www.nuget.org/packages/MintPlayer.Circuits.Models) | 11.0.0 | MintPlayer | Models of electronic parts for MintPlayer.Circuits: our own, made from the numb… |
+| 2026-12-31 13:59:01 | [Netclaw.AgentPlugins](https://www.nuget.org/packages/Netclaw.AgentPlugins) | 0.5.0 | Petabridge | Inspect Agent Plugins and Codex packages and create reproducible skills-only ZI… |
+| 2026-12-31 14:02:41 | [Stef.Kanti.Native.Linux](https://www.nuget.org/packages/Stef.Kanti.Native.Linux) | 0.0.1-preview-01 | Stef Heyenrath | Community native Kanti Tiny engine for Linux x64 (glibc), used with Stef.Kanti.… |
+| 2026-12-31 14:02:41 | [Stef.Kanti.Net](https://www.nuget.org/packages/Stef.Kanti.Net) | 0.0.1-preview-01 | Stef Heyenrath | Community .NET package for English text to speech with Kanti Tiny. |
+| 2026-12-31 14:02:41 | [Stef.Kanti.Native.Windows](https://www.nuget.org/packages/Stef.Kanti.Native.Windows) | 0.0.1-preview-01 | Stef Heyenrath | Community native Kanti Tiny engine for Windows x64, used with Stef.Kanti.Net. |
+| 2026-12-31 14:04:01 | [Kanti.Net](https://www.nuget.org/packages/Kanti.Net) | 1.0.1 | Kanti AI | A small English voice that speaks offline: text to speech (TTS) in 254 KB, engi… |
+| 2026-12-31 14:13:58 | [TNagy.AIAgents](https://www.nuget.org/packages/TNagy.AIAgents) | 0.0.0.61 | Tamas Nagy | A thin layer over Microsoft.Extensions.AI for agents and subagents: an agent ha… |
+| 2026-12-31 14:14:21 | [Xtate.Persistence.Server](https://www.nuget.org/packages/Xtate.Persistence.Server) | 0.6.0 | Sergii Artemenko | State Machine Framework |
+| 2026-12-31 14:14:25 | [Xtate.Repository.Server](https://www.nuget.org/packages/Xtate.Repository.Server) | 0.6.0 | Sergii Artemenko | State Machine Framework |
+| 2026-12-31 14:16:42 | [Xtate.Persistence.Client](https://www.nuget.org/packages/Xtate.Persistence.Client) | 0.6.0 | Sergii Artemenko | State Machine Framework |
 
 ## Data source
 
