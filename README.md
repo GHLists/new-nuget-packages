@@ -12,28 +12,33 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 19:22 UTC
+## Latest list — 2026-12-31 20:19 UTC
 
-New packages created between 2026-12-31 18:19 UTC and 2026-12-31 19:22 UTC.
+New packages created between 2026-12-31 19:22 UTC and 2026-12-31 20:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-31T19-22-52-567692Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-31T20-19-17-898751Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-31 18:26:48 | [Ekom.Leiftur.U18](https://www.nuget.org/packages/Ekom.Leiftur.U18) | 1.0.0 | Vettvangur | Sends completed orders and SMS marketing consent from Ekom to Leiftur, on Umbra… |
-| 2026-12-31 18:27:06 | [Ekom.Leiftur](https://www.nuget.org/packages/Ekom.Leiftur) | 1.0.0 | Vettvangur | Sends completed orders and SMS marketing consent from Ekom to Leiftur, on Umbra… |
-| 2026-12-31 18:27:19 | [Ekom.Leiftur.U19](https://www.nuget.org/packages/Ekom.Leiftur.U19) | 1.0.0 | Vettvangur | Sends completed orders and SMS marketing consent from Ekom to Leiftur, on Umbra… |
-| 2026-12-31 18:31:39 | [Beep.DAL.Faker](https://www.nuget.org/packages/Beep.DAL.Faker) | 1.1.1 | Beep | Package Description |
-| 2026-12-31 18:36:25 | [Hyperspace.Automation.Sdk](https://www.nuget.org/packages/Hyperspace.Automation.Sdk) | 0.10.0 | Hakta | Define and preview Hyperspace Automation jobs in C#. |
-| 2026-12-31 18:38:59 | [ChalkQL.Sources.Oracle](https://www.nuget.org/packages/ChalkQL.Sources.Oracle) | 0.11.0 | Mark Hammond | The ChalkQL source for Oracle Database 18c and later, through ODP.NET Core: Ora… |
-| 2026-12-31 18:39:49 | [ChalkQL.Tds](https://www.nuget.org/packages/ChalkQL.Tds) | 0.11.0 | Mark Hammond | ChalkQL over SQL Server's protocol (TDS), served from the host's ASP.NET Core:… |
-| 2026-12-31 18:59:06 | [MondoCore.Model.Country](https://www.nuget.org/packages/MondoCore.Model.Country) | 1.0.0 | Jim Lightfoot | A provider to search country data |
-| 2026-12-31 19:00:27 | [PosInformatique.Foundations.Net.Json](https://www.nuget.org/packages/PosInformatique.Foundations.Net.Json) | 1.9.0 | Gilles TOURREAU | Provides a System.Text.Json converter for IP addresses. |
-| 2026-12-31 19:00:31 | [PosInformatique.Foundations.Emailing.Smtp](https://www.nuget.org/packages/PosInformatique.Foundations.Emailing.Smtp) | 1.9.0 | Gilles TOURREAU | Provides an IEmailProvider implementation for PosInformatique.Foundations.Email… |
-| 2026-12-31 19:00:33 | [PosInformatique.Foundations.Net](https://www.nuget.org/packages/PosInformatique.Foundations.Net) | 1.9.0 | Gilles TOURREAU | Provides a strongly typed network port value. |
-| 2026-12-31 19:03:11 | [Majorsilence.Media.PlayerControls](https://www.nuget.org/packages/Majorsilence.Media.PlayerControls) | 27.0.0 | Majorsilence.Media.PlayerCont… | Media player control and server for dotnet. Winforms, avalonia, uno desktop con… |
-| 2026-12-31 19:09:36 | [ScriptTaskExecutor.Abstractions](https://www.nuget.org/packages/ScriptTaskExecutor.Abstractions) | 1.0.0 | Adeleh Tamaskani Zahedi | Pure .NET abstractions, models, data type helpers, and sandboxed library loader… |
-| 2026-12-31 19:17:08 | [Beskar.Cache.Mqtt](https://www.nuget.org/packages/Beskar.Cache.Mqtt) | 11.1.0 | Marvin Drude | MQTT v5.0 centralized cache invalidation publisher and subscriber adapter for B… |
+| 2026-12-31 19:23:20 | [Pomme](https://www.nuget.org/packages/Pomme) | 0.1.0 | Alexandre Mutel | Objective-C runtime and Foundation bindings for .NET on macOS. |
+| 2026-12-31 19:23:25 | [Pomme.Matter](https://www.nuget.org/packages/Pomme.Matter) | 0.1.0 | Alexandre Mutel | Matter bindings for .NET on macOS. |
+| 2026-12-31 19:23:29 | [Pomme.Metal](https://www.nuget.org/packages/Pomme.Metal) | 0.1.0 | Alexandre Mutel | Metal compute and Core Graphics bindings for .NET on macOS. |
+| 2026-12-31 19:23:33 | [Pomme.AppKit](https://www.nuget.org/packages/Pomme.AppKit) | 0.1.0 | Alexandre Mutel | AppKit and related media frameworks bindings for .NET on macOS. |
+| 2026-12-31 19:23:33 | [ScriptTaskExecutor.Jint](https://www.nuget.org/packages/ScriptTaskExecutor.Jint) | 1.0.0 | Adeleh Tamaskani Zahedi | Pure .NET JavaScript execution engine for ScriptTaskExecutor powered by Jint (n… |
+| 2026-12-31 19:23:37 | [Pomme.Frameworks](https://www.nuget.org/packages/Pomme.Frameworks) | 0.1.0 | Alexandre Mutel | Additional macOS frameworks bindings for .NET on macOS. |
+| 2026-12-31 19:40:43 | [DylansTechStack.Pro.RecycleBin.Abstractions](https://www.nuget.org/packages/DylansTechStack.Pro.RecycleBin.Abstractions) | 0.107.0 | Dylan Snel | The value objects of the recycle bin: the kind of a record, the module, the cou… |
+| 2026-12-31 19:40:45 | [DylansTechStack.Pro.RecycleBin.EntityFramework](https://www.nuget.org/packages/DylansTechStack.Pro.RecycleBin.EntityFramework) | 0.107.0 | Dylan Snel | Stores the recycle bin with Entity Framework Core: the tables RecycledRecords,… |
+| 2026-12-31 19:40:48 | [DylansTechStack.Pro.RecycleBin](https://www.nuget.org/packages/DylansTechStack.Pro.RecycleBin) | 0.107.0 | Dylan Snel | A recycle bin for the records of an application. A deleted record stays in the… |
+| 2026-12-31 19:45:19 | [Eternet.IVR.Asterisk.Contracts](https://www.nuget.org/packages/Eternet.IVR.Asterisk.Contracts) | 1.0.0 | Eternet.IVR.Asterisk.Contracts | HTTP contracts for the Eternet.IVR.Asterisk Central Telefónica service. |
+| 2026-12-31 20:06:11 | [PyDotNet.Arrow](https://www.nuget.org/packages/PyDotNet.Arrow) | 2.0.0 | Zoltan Csizmadia | Apache Arrow for PyDotNet: exported C# methods take and return Apache.Arrow rec… |
+| 2026-12-31 20:10:19 | [DebridLinkSharp](https://www.nuget.org/packages/DebridLinkSharp) | 1.0.0 | MCmoderSD | Small .NET client for the Debrid-Link API v2: reads the account information, ad… |
+| 2026-12-31 20:10:32 | [UnscriptedEngine.linux-arm64](https://www.nuget.org/packages/UnscriptedEngine.linux-arm64) | 0.1.0 | Joshua Peddle | A free, MIT licensed 2D game engine for .NET with a built-in MCP server. AI age… |
+| 2026-12-31 20:10:34 | [UnscriptedEngine.linux-x64](https://www.nuget.org/packages/UnscriptedEngine.linux-x64) | 0.1.0 | Joshua Peddle | A free, MIT licensed 2D game engine for .NET with a built-in MCP server. AI age… |
+| 2026-12-31 20:10:36 | [UnscriptedEngine.osx-arm64](https://www.nuget.org/packages/UnscriptedEngine.osx-arm64) | 0.1.0 | Joshua Peddle | A free, MIT licensed 2D game engine for .NET with a built-in MCP server. AI age… |
+| 2026-12-31 20:10:38 | [UnscriptedEngine.osx-x64](https://www.nuget.org/packages/UnscriptedEngine.osx-x64) | 0.1.0 | Joshua Peddle | A free, MIT licensed 2D game engine for .NET with a built-in MCP server. AI age… |
+| 2026-12-31 20:10:40 | [UnscriptedEngine.win-arm64](https://www.nuget.org/packages/UnscriptedEngine.win-arm64) | 0.1.0 | Joshua Peddle | A free, MIT licensed 2D game engine for .NET with a built-in MCP server. AI age… |
+| 2026-12-31 20:10:42 | [UnscriptedEngine.win-x64](https://www.nuget.org/packages/UnscriptedEngine.win-x64) | 0.1.0 | Joshua Peddle | A free, MIT licensed 2D game engine for .NET with a built-in MCP server. AI age… |
+| 2026-12-31 20:10:43 | [UnscriptedEngine](https://www.nuget.org/packages/UnscriptedEngine) | 0.1.0 | Joshua Peddle | A free, MIT licensed 2D game engine for .NET with a built-in MCP server. AI age… |
 
 ## Data source
 
