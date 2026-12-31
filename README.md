@@ -12,47 +12,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 16:22 UTC
+## Latest list — 2026-12-31 17:18 UTC
 
-New packages created between 2026-12-31 15:19 UTC and 2026-12-31 16:22 UTC.
+New packages created between 2026-12-31 16:22 UTC and 2026-12-31 17:18 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-31T16-22-44-70726Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-31T17-18-52-242238Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-31 15:20:06 | [Xena.Ubl21.Tdd.Om](https://www.nuget.org/packages/Xena.Ubl21.Tdd.Om) | 1.1.0 | Jakub Vrbata | The Peppol Tax Data Document (TDD) of Oman in .NET: typed classes of the TDD sc… |
-| 2026-12-31 15:20:07 | [Xena.Ubl21.Tdd.Vida](https://www.nuget.org/packages/Xena.Ubl21.Tdd.Vida) | 1.1.0 | Jakub Vrbata | The Peppol ViDA (VAT in the Digital Age) pilot Tax Data Document (TDD) in .NET:… |
-| 2026-12-31 15:20:07 | [Xena.Ubl21.Tdd](https://www.nuget.org/packages/Xena.Ubl21.Tdd) | 1.1.0 | Jakub Vrbata | The common part of the Peppol Tax Data Document (TDD) packages of Xena.Ubl21 (X… |
-| 2026-12-31 15:20:07 | [Xena.Ubl21.Tdd.Uae](https://www.nuget.org/packages/Xena.Ubl21.Tdd.Uae) | 1.1.0 | Jakub Vrbata | The Peppol Tax Data Document (TDD) of the United Arab Emirates in .NET: typed c… |
-| 2026-12-31 15:20:08 | [Xena.Ubl21.Tdd.Sk](https://www.nuget.org/packages/Xena.Ubl21.Tdd.Sk) | 1.1.0 | Jakub Vrbata | The Peppol Tax Data Document (TDD) of the Slovak Republic in .NET: typed classe… |
-| 2026-12-31 15:20:21 | [ServiceBusLite.Testcontainers](https://www.nuget.org/packages/ServiceBusLite.Testcontainers) | 0.3.0 | Tom Biddulph | Run a local Service Bus Lite container with Testcontainers for .NET. |
-| 2026-12-31 15:23:25 | [RiceMath.Helmholtz](https://www.nuget.org/packages/RiceMath.Helmholtz) | 0.1.2 | Kevin J. Rice | C# binding of the RiceMath Helmholtz C library. |
-| 2026-12-31 15:24:03 | [ImageFormatter.AspNetCore](https://www.nuget.org/packages/ImageFormatter.AspNetCore) | 10.0.0 | Aron Marinelli | ASP.NET Core middleware that resizes and converts images on request. |
-| 2026-12-31 15:24:03 | [ImageFormatter.Imaging](https://www.nuget.org/packages/ImageFormatter.Imaging) | 10.0.0 | Aron Marinelli | The JPEG, PNG, GIF and WebP codecs and the resizer behind ImageFormatter, in ma… |
-| 2026-12-31 15:24:03 | [ImageFormatter.Signing](https://www.nuget.org/packages/ImageFormatter.Signing) | 10.0.0 | Aron Marinelli | Sign and verify ImageFormatter addresses with rotating HMAC keys. |
-| 2026-12-31 15:24:04 | [ImageFormatter](https://www.nuget.org/packages/ImageFormatter) | 10.0.0 | Aron Marinelli | Parameters, presets, sources, caching and the processing pipeline behind ImageF… |
-| 2026-12-31 15:29:52 | [MinimalKafka.PostgreSQL](https://www.nuget.org/packages/MinimalKafka.PostgreSQL) | 0.19.0-alpha004 | Patrick Evers | MinimalKafka is a lightweight .NET library for Kafka consumers and producers wi… |
-| 2026-12-31 15:34:00 | [ShotNoTrack.Core](https://www.nuget.org/packages/ShotNoTrack.Core) | 0.2.0 | WinFunan | Core library for Shot No Track: a local-first, plausible-deniability encrypted… |
-| 2026-12-31 15:40:12 | [Nantuc.Hosting](https://www.nuget.org/packages/Nantuc.Hosting) | 0.53.0 | RomanyPe | Package Description |
-| 2026-12-31 15:40:13 | [Nantuc.Hosting.Extensions](https://www.nuget.org/packages/Nantuc.Hosting.Extensions) | 0.53.0 | RomanyPe | Package Description |
-| 2026-12-31 15:47:03 | [Hits.DataBase](https://www.nuget.org/packages/Hits.DataBase) | 1.0.0 | XQ | Lightweight ADO.NET extensions for MySQL, SQL Server and SQLite. Write SQL dire… |
-| 2026-12-31 15:48:35 | [dvlup.linux-arm64](https://www.nuget.org/packages/dvlup.linux-arm64) | 0.1.0 | dvlup | The dvlup command line: sign in, pull a skill plan, verify and submit each step. |
-| 2026-12-31 15:48:39 | [dvlup.linux-x64](https://www.nuget.org/packages/dvlup.linux-x64) | 0.1.0 | dvlup | The dvlup command line: sign in, pull a skill plan, verify and submit each step. |
-| 2026-12-31 15:48:43 | [dvlup.osx-arm64](https://www.nuget.org/packages/dvlup.osx-arm64) | 0.1.0 | dvlup | The dvlup command line: sign in, pull a skill plan, verify and submit each step. |
-| 2026-12-31 15:48:47 | [dvlup.osx-x64](https://www.nuget.org/packages/dvlup.osx-x64) | 0.1.0 | dvlup | The dvlup command line: sign in, pull a skill plan, verify and submit each step. |
-| 2026-12-31 15:48:51 | [dvlup.win-arm64](https://www.nuget.org/packages/dvlup.win-arm64) | 0.1.0 | dvlup | The dvlup command line: sign in, pull a skill plan, verify and submit each step. |
-| 2026-12-31 15:48:56 | [dvlup.win-x64](https://www.nuget.org/packages/dvlup.win-x64) | 0.1.0 | dvlup | The dvlup command line: sign in, pull a skill plan, verify and submit each step. |
-| 2026-12-31 15:48:57 | [dvlup](https://www.nuget.org/packages/dvlup) | 0.1.0 | dvlup | The dvlup command line: sign in, pull a skill plan, verify and submit each step. |
-| 2026-12-31 15:53:00 | [A2ac.Sdk](https://www.nuget.org/packages/A2ac.Sdk) | 0.1.1 | A2ac | Official .NET SDK for the A2AC Skills Marketplace and JobEscrow APIs. |
-| 2026-12-31 15:56:16 | [Anch.Workflow.Building](https://www.nuget.org/packages/Anch.Workflow.Building) | 4.1.0 | Anch | Anch.Framework library |
-| 2026-12-31 15:56:17 | [Anch.Workflow.Persistence](https://www.nuget.org/packages/Anch.Workflow.Persistence) | 4.1.0 | Anch | Anch.Framework library |
-| 2026-12-31 15:56:17 | [Anch.Workflow.Persistence.Inline](https://www.nuget.org/packages/Anch.Workflow.Persistence.Inline) | 4.1.0 | Anch | Anch.Framework library |
-| 2026-12-31 15:56:18 | [Anch.Workflow.Persistence.Memory](https://www.nuget.org/packages/Anch.Workflow.Persistence.Memory) | 4.1.0 | Anch | Anch.Framework library |
-| 2026-12-31 15:56:19 | [Anch.Workflow.States](https://www.nuget.org/packages/Anch.Workflow.States) | 4.1.0 | Anch | Anch.Framework library |
-| 2026-12-31 16:04:05 | [Danaco.Nurt](https://www.nuget.org/packages/Danaco.Nurt) | 0.1.16 | Dariusz Naharnowicz | Command shell and language where every change can be undone |
-| 2026-12-31 16:06:36 | [TesseractOCR.HOCR.Tesseract](https://www.nuget.org/packages/TesseractOCR.HOCR.Tesseract) | 1.0.0 | Kees van Spelde | Integration between TesseractOCR pages and the independent hOCR model. |
-| 2026-12-31 16:06:38 | [TesseractOCR.Barcodes.Tesseract](https://www.nuget.org/packages/TesseractOCR.Barcodes.Tesseract) | 1.0.0 | Kees van Spelde | Barcode-aware TesseractOCR workflows for SkiaSharp images. |
-| 2026-12-31 16:06:57 | [ImageFormatter.AzureBlob](https://www.nuget.org/packages/ImageFormatter.AzureBlob) | 10.0.0 | Aron Marinelli | Azure Blob Storage image source for ImageFormatter. |
+| 2026-12-31 16:25:21 | [Scheat](https://www.nuget.org/packages/Scheat) | 1.0.0 | Taiizor | Lossless compression that looks inside your files: ZIP, Office, PDF, PNG, JPEG,… |
+| 2026-12-31 16:30:19 | [AdaskoTheBeAsT.Interop.Unmanaged.Generators](https://www.nuget.org/packages/AdaskoTheBeAsT.Interop.Unmanaged.Generators) | 6.0.0 | Adam "AdaskoTheBeAsT" Plucińs… | Incremental Roslyn source generator and raw-ABI diagnostics for AdaskoTheBeAsT.… |
+| 2026-12-31 16:34:00 | [Pimitly.Encryption](https://www.nuget.org/packages/Pimitly.Encryption) | 0.0.1 | pimitly | Name reservation for Pimitly.Encryption on nuget.org. The real .NET SDK publish… |
+| 2026-12-31 16:35:12 | [Elsa.Alterations.Rebus](https://www.nuget.org/packages/Elsa.Alterations.Rebus) | 3.12.0 | Elsa Workflows Community | Provides alteration background job runners using Rebus. |
+| 2026-12-31 16:35:16 | [Elsa.Caching.Distributed.Rebus](https://www.nuget.org/packages/Elsa.Caching.Distributed.Rebus) | 3.12.0 | Elsa Workflows Community | Provides distributed caching services leveraging Rebus for transport of signals. |
+| 2026-12-31 16:35:48 | [Elsa.ServiceBus.Rebus.AzureServiceBus](https://www.nuget.org/packages/Elsa.ServiceBus.Rebus.AzureServiceBus) | 3.12.0 | Elsa Workflows Community | Provides Azure Service Bus transport configuration for Elsa's Rebus integration. |
+| 2026-12-31 16:35:48 | [Elsa.ServiceBus.Rebus.RabbitMq](https://www.nuget.org/packages/Elsa.ServiceBus.Rebus.RabbitMq) | 3.12.0 | Elsa Workflows Community | Provides RabbitMQ transport configuration for Elsa's Rebus integration. |
+| 2026-12-31 16:38:10 | [Raan03.MarkDown.Core](https://www.nuget.org/packages/Raan03.MarkDown.Core) | 1.0.0 | Raan03 | I created this project because I did not find an easy to use mark down splitter… |
+| 2026-12-31 16:39:56 | [Qodalis.Server.Plugin.Site.EfCore](https://www.nuget.org/packages/Qodalis.Server.Plugin.Site.EfCore) | 3.4.0 | Nicolae Lupei | Entity Framework Core store for the Qodalis Server site plugin: its own DbConte… |
 
 ## Data source
 

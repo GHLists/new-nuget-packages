@@ -1,0 +1,10 @@
+created_at,package,version,authors,description
+2026-12-31T16:25:21.003Z,Scheat,1.0.0,Taiizor,"Lossless compression that looks inside your files: ZIP, Office, PDF, PNG, JPEG, GIF, text, tables, pictures and sound. Fully managed, no dependencies. Reads and writes the same .scheat files as the C, Rust and Go implementations, byte for byte."
+2026-12-31T16:30:19.3Z,AdaskoTheBeAsT.Interop.Unmanaged.Generators,6.0.0,"Adam ""AdaskoTheBeAsT"" Pluciński",Incremental Roslyn source generator and raw-ABI diagnostics for AdaskoTheBeAsT.Interop.Unmanaged ([NativeApi] and [NativeExport] instance-bound unmanaged function pointer bindings).
+2026-12-31T16:34:00.06Z,Pimitly.Encryption,0.0.1,pimitly,Name reservation for Pimitly.Encryption on nuget.org. The real .NET SDK publishes as 0.1.0 from this repository.
+2026-12-31T16:35:12.72Z,Elsa.Alterations.Rebus,3.12.0,Elsa Workflows Community,Provides alteration background job runners using Rebus.
+2026-12-31T16:35:16.197Z,Elsa.Caching.Distributed.Rebus,3.12.0,Elsa Workflows Community,Provides distributed caching services leveraging Rebus for transport of signals.
+2026-12-31T16:35:48.31Z,Elsa.ServiceBus.Rebus.AzureServiceBus,3.12.0,Elsa Workflows Community,Provides Azure Service Bus transport configuration for Elsa's Rebus integration.
+2026-12-31T16:35:48.683Z,Elsa.ServiceBus.Rebus.RabbitMq,3.12.0,Elsa Workflows Community,Provides RabbitMQ transport configuration for Elsa's Rebus integration.
+2026-12-31T16:38:10.053Z,Raan03.MarkDown.Core,1.0.0,Raan03,I created this project because I did not find an easy to use mark down splitter for C#.
+2026-12-31T16:39:56.447Z,Qodalis.Server.Plugin.Site.EfCore,3.4.0,Nicolae Lupei,"Entity Framework Core store for the Qodalis Server site plugin: its own DbContext, or the entities mapped into the host's DbContext (modelBuilder.ApplyQdSite()) and created by the host's migrations"
