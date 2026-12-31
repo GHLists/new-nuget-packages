@@ -1,0 +1,111 @@
+created_at,package,version,authors,description
+2026-12-31T05:28:20.56Z,Kaze.Terminal.VT,0.1.0,Kazeterm contributors,Cross-platform terminal emulation and pseudo-terminal sessions
+2026-12-31T05:35:38.95Z,EsUtil.Feature.Annotation.AvaloniaUI,0.18.0,tomokuni,注釈（枠線・吹き出し・テキスト）の Avalonia UI 版コントロール。
+2026-12-31T05:35:41.67Z,EsUtil.Feature.Annotation.MewUI,0.18.0,tomokuni,注釈（枠線・吹き出し・テキスト）の MewUI 版コントロール。
+2026-12-31T05:35:43.18Z,EsUtil.Feature.Annotation.WinForms,0.18.0,tomokuni,注釈（枠線・吹き出し・テキスト）の WinForms 版コントロール。
+2026-12-31T05:35:44.763Z,EsUtil.Feature.Annotation.WinUI3,0.18.0,tomokuni,注釈（枠線・吹き出し・テキスト）の WinUI 3 版コントロール。
+2026-12-31T05:35:46.173Z,EsUtil.Feature.AreaSelector.AvaloniaUI,0.18.0,tomokuni,領域選択の複合コントロール（選択矩形 + 暗転マスク + ルーペ）の Avalonia UI 版コントロール。
+2026-12-31T05:35:48.54Z,EsUtil.Feature.AreaSelector.MewUI,0.18.0,tomokuni,領域選択の複合コントロール（選択矩形 + 暗転マスク + ルーペ）の MewUI 版コントロール。
+2026-12-31T05:35:49.917Z,EsUtil.Feature.AreaSelector.WinForms,0.18.0,tomokuni,領域選択の複合コントロール（選択矩形 + 暗転マスク + ルーペ）の WinForms 版コントロール。
+2026-12-31T05:35:51.423Z,EsUtil.Feature.AreaSelector.WinUI3,0.18.0,tomokuni,領域選択の複合コントロール（選択矩形 + 暗転マスク + ルーペ）の WinUI 3 版コントロール。
+2026-12-31T05:35:52.867Z,EsUtil.Feature.ColorSelector.AvaloniaUI,0.18.0,tomokuni,Avalonia UI の色選択コントロール（色名の解決・入力の検証・不透明度の編集）。
+2026-12-31T05:35:55.233Z,EsUtil.Feature.ColorSelector.MewUI,0.18.0,tomokuni,MewUI の色選択コントロール（色名の一覧・入力の検証・カラーピッカー）。
+2026-12-31T05:35:56.563Z,EsUtil.Feature.ColorSelector.WinUI3,0.18.0,tomokuni,色選択の WinUI 3 版コントロール。
+2026-12-31T05:36:00.817Z,EsUtil.Feature.ColumnPacking.AvaloniaUI,0.18.0,tomokuni,縦方向のマルチカラム配置を行う Avalonia UI のパネル（最大列高さを最小化するレイアウト計算は EsUtil.Feature.ColumnPacking.Core が単一所有する）。
+2026-12-31T05:36:03.513Z,EsUtil.Feature.ColumnPacking.MewUI,0.18.0,tomokuni,縦方向のマルチカラム配置を行う MewUI のパネル（最大列高さを最小化するレイアウト計算は EsUtil.Feature.ColumnPacking.Core が単一所有する）。
+2026-12-31T05:36:04.97Z,EsUtil.Feature.ColumnPacking.WinUI3,0.18.0,tomokuni,縦方向のマルチカラム配置を行う WinUI 3 のパネル（最大列高さを最小化するレイアウト計算は EsUtil.Feature.ColumnPacking.Core が単一所有する）。
+2026-12-31T05:36:06.373Z,EsUtil.Feature.CropView.AvaloniaUI,0.18.0,tomokuni,画像の表示と領域選択（ズームビュー + 領域選択コントロール）を組み合わせる Avalonia UI 版の複合コントロール。
+2026-12-31T05:36:08.773Z,EsUtil.Feature.CropView.MewUI,0.18.0,tomokuni,画像の表示と領域選択（ズームビュー + 領域選択コントロール）を組み合わせる MewUI 版の複合コントロール。
+2026-12-31T05:36:10.15Z,EsUtil.Feature.CropView.WinForms,0.18.0,tomokuni,画像の表示と領域選択（ズームビュー + 領域選択コントロール）を組み合わせる WinForms 版の複合コントロール。
+2026-12-31T05:36:11.55Z,EsUtil.Feature.CropView.WinUI3,0.18.0,tomokuni,画像の表示と領域選択（ズームビュー + 領域選択コントロール）を組み合わせる WinUI 3 版の複合コントロール。
+2026-12-31T05:36:12.99Z,EsUtil.Feature.Loupe.AvaloniaUI,0.18.0,tomokuni,ルーペの Avalonia UI 版コントロール。
+2026-12-31T05:36:15.393Z,EsUtil.Feature.Loupe.MewUI,0.18.0,tomokuni,ルーペの MewUI 版コントロール。
+2026-12-31T05:36:16.807Z,EsUtil.Feature.Loupe.WinForms,0.18.0,tomokuni,ルーペの WinForms 版コントロール。
+2026-12-31T05:36:18.207Z,EsUtil.Feature.Loupe.WinUI3,0.18.0,tomokuni,ルーペの WinUI 3 版コントロール。
+2026-12-31T05:36:19.87Z,EsUtil.Feature.Marquee.AvaloniaUI,0.18.0,tomokuni,マーキーの Avalonia UI 版コントロール。
+2026-12-31T05:36:22.247Z,EsUtil.Feature.Marquee.MewUI,0.18.0,tomokuni,マーキーの MewUI 版コントロール。
+2026-12-31T05:36:23.513Z,EsUtil.Feature.Marquee.WinForms,0.18.0,tomokuni,マーキーの WinForms 版コントロール。
+2026-12-31T05:36:24.783Z,EsUtil.Feature.Marquee.WinUI3,0.18.0,tomokuni,マーキーの WinUI 3 版コントロール。
+2026-12-31T05:36:26.17Z,EsUtil.Feature.StyledText.AvaloniaUI,0.18.0,tomokuni,書式付き文字列（run 単位の書式）を表示・編集する Avalonia UI 版コントロール。
+2026-12-31T05:36:28.493Z,EsUtil.Feature.StyledText.MewUI,0.18.0,tomokuni,書式付き文字列（run 単位の書式）を表示・編集する MewUI 版コントロール。
+2026-12-31T05:36:29.82Z,EsUtil.Feature.StyledText.WinForms,0.18.0,tomokuni,書式付き文字列（run 単位の書式）を表示・編集する WinForms 版コントロール。
+2026-12-31T05:36:31.137Z,EsUtil.Feature.StyledText.WinUI3,0.18.0,tomokuni,書式付き文字列（run 単位の書式）を表示・編集する WinUI 3 版コントロール。
+2026-12-31T05:36:32.49Z,EsUtil.Feature.TextRecognition.AvaloniaUI,0.18.0,tomokuni,文字認識（OCR）の結果を画像へ重ねる Avalonia UI 版コントロール。
+2026-12-31T05:36:35.92Z,EsUtil.Feature.TextRecognition.MewUI,0.18.0,tomokuni,文字認識（OCR）の結果を画像へ重ねる MewUI 版コントロール。
+2026-12-31T05:36:39.497Z,EsUtil.Feature.TextRecognition.WinForms,0.18.0,tomokuni,文字認識（OCR）の結果を画像へ重ねる WinForms 版コントロール。
+2026-12-31T05:36:40.93Z,EsUtil.Feature.TextRecognition.WinUI3,0.18.0,tomokuni,文字認識（OCR）の結果を画像へ重ねる WinUI 3 版コントロール。
+2026-12-31T05:36:42.37Z,EsUtil.Feature.Thumbnail.AvaloniaUI,0.18.0,tomokuni,サムネイル一覧の Avalonia UI 版コントロール。
+2026-12-31T05:36:44.763Z,EsUtil.Feature.Thumbnail.MewUI,0.18.0,tomokuni,サムネイル一覧の MewUI 版コントロール。
+2026-12-31T05:36:46.113Z,EsUtil.Feature.Thumbnail.WinForms,0.18.0,tomokuni,サムネイル一覧の WinForms 版コントロール。
+2026-12-31T05:36:47.517Z,EsUtil.Feature.Thumbnail.WinUI3,0.18.0,tomokuni,サムネイル一覧の WinUI 3 版コントロール。
+2026-12-31T05:36:49.883Z,EsUtil.Feature.ZoomView.AvaloniaUI,0.18.0,tomokuni,ズーム・パン可能な画像表示ビューポートの AvaloniaUI 版コントロール。
+2026-12-31T05:36:52.197Z,EsUtil.Feature.ZoomView.MewUI,0.18.0,tomokuni,ズーム・パン可能な画像表示ビューポートの MewUI 版コントロール。
+2026-12-31T05:36:53.47Z,EsUtil.Feature.ZoomView.WinForms,0.18.0,tomokuni,ズーム・パン可能な画像表示ビューポートの WinForms 版コントロール。
+2026-12-31T05:36:54.807Z,EsUtil.Feature.ZoomView.WinUI3,0.18.0,tomokuni,ズーム・パン可能な画像表示ビューポートの WinUI3 版コントロール。
+2026-12-31T05:36:56.05Z,EsUtil.Platform.AvaloniaUI,0.18.0,tomokuni,Avalonia UI と EsUtil の型（キー・幾何・色・ウィンドウ状態・画像）を相互変換するブリッジ。
+2026-12-31T05:36:58.577Z,EsUtil.Platform.MewUI,0.18.0,tomokuni,MewUI と EsUtil の型（キー・幾何・色・ウィンドウ状態・画像）を相互変換するブリッジ。
+2026-12-31T05:36:59.903Z,EsUtil.Platform.Windows,0.18.0,tomokuni,System.Drawing.Bitmap と EsUtil.Platform.Core の画像型を相互変換する Windows 専用の拡張。
+2026-12-31T05:37:01.18Z,EsUtil.Platform.WinForms,0.18.0,tomokuni,WinForms と EsUtil の型（キー・幾何・色・ウィンドウ状態・画像）を相互変換するブリッジ。
+2026-12-31T05:37:02.55Z,EsUtil.Platform.WinUI3,0.18.0,tomokuni,WinUI 3 と EsUtil の型（キー・幾何・色・ウィンドウ状態・画像）を相互変換するブリッジ。
+2026-12-31T05:45:06.55Z,M.Simple.EntityFrameworkCore.DataFiltering,1.0.0.1,Mr.Sunny,EF Core IQueryable data filtering with dynamic mappings and collection scopes.
+2026-12-31T05:58:53.017Z,AtomUI.Controls.I18n.ArSA,6.4.2,Qinware Technologies Ltd.,Static Arabic (Saudi Arabia) (ar-SA) translations for AtomUI.Controls.
+2026-12-31T05:58:53.993Z,AtomUI.Controls.I18n.DeDE,6.4.2,Qinware Technologies Ltd.,Static German (de-DE) translations for AtomUI.Controls.
+2026-12-31T05:58:54.91Z,AtomUI.Controls.I18n.EsES,6.4.2,Qinware Technologies Ltd.,Static Spanish (Spain) (es-ES) translations for AtomUI.Controls.
+2026-12-31T05:58:55.767Z,AtomUI.Controls.I18n.FrFR,6.4.2,Qinware Technologies Ltd.,Static French (fr-FR) translations for AtomUI.Controls.
+2026-12-31T05:58:56.617Z,AtomUI.Controls.I18n.ItIT,6.4.2,Qinware Technologies Ltd.,Static Italian (it-IT) translations for AtomUI.Controls.
+2026-12-31T05:58:57.47Z,AtomUI.Controls.I18n.JaJP,6.4.2,Qinware Technologies Ltd.,Static Japanese (ja-JP) translations for AtomUI.Controls.
+2026-12-31T05:58:58.34Z,AtomUI.Controls.I18n.KoKR,6.4.2,Qinware Technologies Ltd.,Static Korean (ko-KR) translations for AtomUI.Controls.
+2026-12-31T05:58:59.217Z,AtomUI.Controls.I18n.RuRU,6.4.2,Qinware Technologies Ltd.,Static Russian (ru-RU) translations for AtomUI.Controls.
+2026-12-31T05:59:00.14Z,AtomUI.Controls.I18n.TrTR,6.4.2,Qinware Technologies Ltd.,Static Turkish (tr-TR) translations for AtomUI.Controls.
+2026-12-31T05:59:00.993Z,AtomUI.Controls.I18n.ViVN,6.4.2,Qinware Technologies Ltd.,Static Vietnamese (vi-VN) translations for AtomUI.Controls.
+2026-12-31T05:59:01.89Z,AtomUI.Desktop.Controls.ColorPicker.I18n.ArSA,6.4.2,Qinware Technologies Ltd.,Static Arabic (Saudi Arabia) (ar-SA) translations for AtomUI.Desktop.Controls.ColorPicker.
+2026-12-31T05:59:02.79Z,AtomUI.Desktop.Controls.ColorPicker.I18n.DeDE,6.4.2,Qinware Technologies Ltd.,Static German (de-DE) translations for AtomUI.Desktop.Controls.ColorPicker.
+2026-12-31T05:59:03.67Z,AtomUI.Desktop.Controls.ColorPicker.I18n.EsES,6.4.2,Qinware Technologies Ltd.,Static Spanish (Spain) (es-ES) translations for AtomUI.Desktop.Controls.ColorPicker.
+2026-12-31T05:59:04.577Z,AtomUI.Desktop.Controls.ColorPicker.I18n.FrFR,6.4.2,Qinware Technologies Ltd.,Static French (fr-FR) translations for AtomUI.Desktop.Controls.ColorPicker.
+2026-12-31T05:59:05.477Z,AtomUI.Desktop.Controls.ColorPicker.I18n.ItIT,6.4.2,Qinware Technologies Ltd.,Static Italian (it-IT) translations for AtomUI.Desktop.Controls.ColorPicker.
+2026-12-31T05:59:06.41Z,AtomUI.Desktop.Controls.ColorPicker.I18n.JaJP,6.4.2,Qinware Technologies Ltd.,Static Japanese (ja-JP) translations for AtomUI.Desktop.Controls.ColorPicker.
+2026-12-31T05:59:07.357Z,AtomUI.Desktop.Controls.ColorPicker.I18n.KoKR,6.4.2,Qinware Technologies Ltd.,Static Korean (ko-KR) translations for AtomUI.Desktop.Controls.ColorPicker.
+2026-12-31T05:59:08.23Z,AtomUI.Desktop.Controls.ColorPicker.I18n.RuRU,6.4.2,Qinware Technologies Ltd.,Static Russian (ru-RU) translations for AtomUI.Desktop.Controls.ColorPicker.
+2026-12-31T05:59:09.17Z,AtomUI.Desktop.Controls.ColorPicker.I18n.TrTR,6.4.2,Qinware Technologies Ltd.,Static Turkish (tr-TR) translations for AtomUI.Desktop.Controls.ColorPicker.
+2026-12-31T05:59:10.12Z,AtomUI.Desktop.Controls.ColorPicker.I18n.ViVN,6.4.2,Qinware Technologies Ltd.,Static Vietnamese (vi-VN) translations for AtomUI.Desktop.Controls.ColorPicker.
+2026-12-31T05:59:10.98Z,AtomUI.Desktop.Controls.DataGrid.I18n.ArSA,6.4.2,Qinware Technologies Ltd.,Static Arabic (Saudi Arabia) (ar-SA) translations for AtomUI.Desktop.Controls.DataGrid.
+2026-12-31T05:59:11.883Z,AtomUI.Desktop.Controls.DataGrid.I18n.DeDE,6.4.2,Qinware Technologies Ltd.,Static German (de-DE) translations for AtomUI.Desktop.Controls.DataGrid.
+2026-12-31T05:59:12.727Z,AtomUI.Desktop.Controls.DataGrid.I18n.EsES,6.4.2,Qinware Technologies Ltd.,Static Spanish (Spain) (es-ES) translations for AtomUI.Desktop.Controls.DataGrid.
+2026-12-31T05:59:13.577Z,AtomUI.Desktop.Controls.DataGrid.I18n.FrFR,6.4.2,Qinware Technologies Ltd.,Static French (fr-FR) translations for AtomUI.Desktop.Controls.DataGrid.
+2026-12-31T05:59:14.51Z,AtomUI.Desktop.Controls.DataGrid.I18n.ItIT,6.4.2,Qinware Technologies Ltd.,Static Italian (it-IT) translations for AtomUI.Desktop.Controls.DataGrid.
+2026-12-31T05:59:15.377Z,AtomUI.Desktop.Controls.DataGrid.I18n.JaJP,6.4.2,Qinware Technologies Ltd.,Static Japanese (ja-JP) translations for AtomUI.Desktop.Controls.DataGrid.
+2026-12-31T05:59:16.24Z,AtomUI.Desktop.Controls.DataGrid.I18n.KoKR,6.4.2,Qinware Technologies Ltd.,Static Korean (ko-KR) translations for AtomUI.Desktop.Controls.DataGrid.
+2026-12-31T05:59:17.263Z,AtomUI.Desktop.Controls.DataGrid.I18n.RuRU,6.4.2,Qinware Technologies Ltd.,Static Russian (ru-RU) translations for AtomUI.Desktop.Controls.DataGrid.
+2026-12-31T05:59:18.14Z,AtomUI.Desktop.Controls.DataGrid.I18n.TrTR,6.4.2,Qinware Technologies Ltd.,Static Turkish (tr-TR) translations for AtomUI.Desktop.Controls.DataGrid.
+2026-12-31T05:59:19.043Z,AtomUI.Desktop.Controls.DataGrid.I18n.ViVN,6.4.2,Qinware Technologies Ltd.,Static Vietnamese (vi-VN) translations for AtomUI.Desktop.Controls.DataGrid.
+2026-12-31T05:59:19.933Z,AtomUI.Desktop.Controls.I18n.ArSA,6.4.2,Qinware Technologies Ltd.,Static Arabic (Saudi Arabia) (ar-SA) translations for AtomUI.Desktop.Controls.
+2026-12-31T05:59:20.803Z,AtomUI.Desktop.Controls.I18n.DeDE,6.4.2,Qinware Technologies Ltd.,Static German (de-DE) translations for AtomUI.Desktop.Controls.
+2026-12-31T05:59:21.683Z,AtomUI.Desktop.Controls.I18n.EsES,6.4.2,Qinware Technologies Ltd.,Static Spanish (Spain) (es-ES) translations for AtomUI.Desktop.Controls.
+2026-12-31T05:59:22.607Z,AtomUI.Desktop.Controls.I18n.FrFR,6.4.2,Qinware Technologies Ltd.,Static French (fr-FR) translations for AtomUI.Desktop.Controls.
+2026-12-31T05:59:23.46Z,AtomUI.Desktop.Controls.I18n.ItIT,6.4.2,Qinware Technologies Ltd.,Static Italian (it-IT) translations for AtomUI.Desktop.Controls.
+2026-12-31T05:59:24.317Z,AtomUI.Desktop.Controls.I18n.JaJP,6.4.2,Qinware Technologies Ltd.,Static Japanese (ja-JP) translations for AtomUI.Desktop.Controls.
+2026-12-31T05:59:25.167Z,AtomUI.Desktop.Controls.I18n.KoKR,6.4.2,Qinware Technologies Ltd.,Static Korean (ko-KR) translations for AtomUI.Desktop.Controls.
+2026-12-31T05:59:26.047Z,AtomUI.Desktop.Controls.I18n.RuRU,6.4.2,Qinware Technologies Ltd.,Static Russian (ru-RU) translations for AtomUI.Desktop.Controls.
+2026-12-31T05:59:26.94Z,AtomUI.Desktop.Controls.I18n.TrTR,6.4.2,Qinware Technologies Ltd.,Static Turkish (tr-TR) translations for AtomUI.Desktop.Controls.
+2026-12-31T05:59:27.76Z,AtomUI.Desktop.Controls.I18n.ViVN,6.4.2,Qinware Technologies Ltd.,Static Vietnamese (vi-VN) translations for AtomUI.Desktop.Controls.
+2026-12-31T05:59:28.597Z,AtomUI.I18n.ArSA,6.4.2,Qinware Technologies Ltd.,Aggregate Arabic (Saudi Arabia) (ar-SA) translations for official AtomUI components.
+2026-12-31T05:59:29.46Z,AtomUI.I18n.DeDE,6.4.2,Qinware Technologies Ltd.,Aggregate German (de-DE) translations for official AtomUI components.
+2026-12-31T05:59:30.37Z,AtomUI.I18n.EsES,6.4.2,Qinware Technologies Ltd.,Aggregate Spanish (Spain) (es-ES) translations for official AtomUI components.
+2026-12-31T05:59:31.27Z,AtomUI.I18n.FrFR,6.4.2,Qinware Technologies Ltd.,Aggregate French (fr-FR) translations for official AtomUI components.
+2026-12-31T05:59:32.073Z,AtomUI.I18n.ItIT,6.4.2,Qinware Technologies Ltd.,Aggregate Italian (it-IT) translations for official AtomUI components.
+2026-12-31T05:59:32.897Z,AtomUI.I18n.JaJP,6.4.2,Qinware Technologies Ltd.,Aggregate Japanese (ja-JP) translations for official AtomUI components.
+2026-12-31T05:59:33.76Z,AtomUI.I18n.KoKR,6.4.2,Qinware Technologies Ltd.,Aggregate Korean (ko-KR) translations for official AtomUI components.
+2026-12-31T05:59:34.57Z,AtomUI.I18n.RuRU,6.4.2,Qinware Technologies Ltd.,Aggregate Russian (ru-RU) translations for official AtomUI components.
+2026-12-31T05:59:35.467Z,AtomUI.I18n.TrTR,6.4.2,Qinware Technologies Ltd.,Aggregate Turkish (tr-TR) translations for official AtomUI components.
+2026-12-31T05:59:36.29Z,AtomUI.I18n.ViVN,6.4.2,Qinware Technologies Ltd.,Aggregate Vietnamese (vi-VN) translations for official AtomUI components.
+2026-12-31T06:02:44.68Z,AppUp.OwnHub,3.1.0,LyuVV,OwnHub middleware update source provider for AppUp.
+2026-12-31T06:02:45.857Z,AppUp.OwnHubMiddleware,3.1.0,LyuVV,ASP.NET Core middleware that exposes an OwnHub release API for AppUp clients.
+2026-12-31T06:03:14.37Z,AmbesaSql.Objects,1.0.0,Sergi Ortiz Gómez,".NET objects from the JSON that AmbesaSQL® returns: QueryAsync<T>, QueryStreamAsync<T> and ExecuteScalarAsync<T>, on the embedded engine or on the client of AmbesaSQL® Server."
+2026-12-31T06:08:50.13Z,Mahta.DataRetention,10.2.0,Mahta Authors,Opt-in scheduled retention of change history and messaging records.
+2026-12-31T06:08:50.877Z,Mahta.DataRetention.Abstractions,10.2.0,Mahta Authors,Shared retention settings and bounded cleanup contract for Mahta components.
+2026-12-31T06:08:51.56Z,Mahta.DataRetention.Sql,10.2.0,Mahta Authors,SQL Server coordination and batch execution for data retention.
+2026-12-31T06:08:57.967Z,Mahta.KeyValueStorage.Abstractions,10.2.0,Mahta Authors,Shared contract for storing and retrieving values by key.
+2026-12-31T06:08:58.7Z,Mahta.KeyValueStorage.Redis,10.2.0,Mahta Authors,Redis implementation of the Mahta key-value store.
+2026-12-31T06:10:34.7Z,FullCourtDefense,0.1.0,FullCourtDefense,"Checks every AI-agent tool call against your FullCourtDefense policies before it runs. .NET Framework 4.6.2 to 4.8.1 and .NET 8, 9 and 10. No other packages needed."
+2026-12-31T06:10:36.217Z,FullCourtDefense.AI,0.1.0,FullCourtDefense,"FullCourtDefense for Microsoft.Extensions.AI, the Microsoft Agent Framework and MCP tools: one line checks every tool the AI calls. Brings the FullCourtDefense package."
+2026-12-31T06:10:37.66Z,FullCourtDefense.SemanticKernel,0.1.0,FullCourtDefense,FullCourtDefense for Semantic Kernel: one line checks every function the kernel runs. Brings the FullCourtDefense package.
