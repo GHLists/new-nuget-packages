@@ -1,0 +1,18 @@
+created_at,package,version,authors,description
+2026-12-31T07:25:39.497Z,SimdDrawing,1.0.0,ShenYonghua,SimdDrawing 是 .NET 的纯托管中文文字与二维矢量图形绘制库，支持 Native AOT，全程不使用 Skia、ImageSharp、FreeType、GDI+ 等原生库：文字轮廓解析、TrueType 指令解释、覆盖率栅格化与矢量光栅化目前为纯 C# 标量实现。
+2026-12-31T07:27:55.623Z,DelayQ,1.0.0,DelayQ Contributors,"Redis-backed delay queues for .NET with scheduled delivery, cancellation, retries, pending message recovery and dead letters."
+2026-12-31T07:29:41.77Z,IToolX.Bridge.Contracts,0.2.4,iToolX,Versioned native bridge capability contracts shared by iToolX hosts and shells.
+2026-12-31T07:29:45.567Z,IToolX.Command,0.2.4,iToolX,"Versioned iToolX command catalog, invocation contracts, parser, validation, and GitCore escalation policy."
+2026-12-31T07:29:50.147Z,IToolX.CommandGateway,0.2.4,iToolX,"Embeddable authenticated iToolX command gateway pipeline with context leases, validation, approvals, idempotency, audit, and bounded public results."
+2026-12-31T07:29:53.9Z,IToolX.CommandGateway.Orleans,0.2.4,iToolX,"Durable Orleans replay, trusted approval, and audit adapters for the iToolX Command Gateway."
+2026-12-31T07:36:28.21Z,DylansTechStack.Pro.Communication.WebPush,0.101.0,Dylan Snel,Sends the push messages of Communication to browsers with Web Push: encryption with RFC 8291 and a VAPID signature with RFC 8292. The transport refuses an endpoint inside a private network. The application needs a VAPID key pair.
+2026-12-31T07:40:41.66Z,NettyApps.Platform.Core,1.0.0,NettyApps,"NettyApps platform paketleri için minimal, domain-bağımsız çift dilli (TR/EN) yerelleştirme (Localization) çekirdek kütüphanesi."
+2026-12-31T07:40:46.09Z,Kern.Testing,0.0.3,Kern Contributors,"Testing utilities for Kern .NET 11 monoliths: KernTestApp over WebApplicationFactory, isolated per-test PostgreSQL databases, FakeTimeProvider wiring, provider-agnostic ActingAsAsync authentication, scoped fake assertions (Mail, Jobs, Storage, Realtime), and Inertia response assertions."
+2026-12-31T07:46:39.453Z,Akka.RavenDB.Common,1.5.76,Hibernating Rhinos,"The shared RavenDB document store of the Akka.NET RavenDB plugins (persistence, lease and discovery)"
+2026-12-31T07:46:51.637Z,Akka.RavenDB.Common.Hosting,1.5.76,Hibernating Rhinos,Akka.Hosting support for the shared RavenDB document store of the Akka.NET RavenDB plugins
+2026-12-31T07:47:01.617Z,Akka.Discovery.RavenDB,1.5.76,Hibernating Rhinos,RavenDB service discovery implementation for Akka.NET Discovery
+2026-12-31T07:56:27.44Z,VisioForge.CrossPlatform.Core.Android.Adds,2026.12.30,VisioForge,Additional GStreamer plugins for VisioForge .NET SDKs on Android: WebRTC publishing over WHIP. Add it beside VisioForge.CrossPlatform.Core.Android.
+2026-12-31T07:58:10.1Z,DRIT.Xps,26.12.2945,DR-IT Ltd.,"DRIT.Xps is a pure-managed .NET library for reading and writing XPS and OpenXPS packages. It exposes the package, its documents and fixed pages as a model, keeps what it does not interpret (parts, relationships, content types, the XML of the sequence and documents, the bytes of unchanged pages), re…"
+2026-12-31T07:59:06.147Z,NativeInvoke.Build,1.0.0,NativeInvoke.Build,Package Description
+2026-12-31T08:00:30.47Z,Ti-Soft.Avalonia.Markdown,0.1.0,Artemy Sobolev,"Avalonia-контрол MarkdownView — рендеринг Markdown (заголовки, абзацы, списки с задачами, код, цитаты, разделители, картинки, таблицы, инлайн-форматирование и ссылки) поверх встроенного парсера Ti-Soft.Markdown. Кроссплатформенный."
+2026-12-31T08:03:38.67Z,Mjonir.Templates,0.1.0,Dargianz,"Scaffold a Mjonir app for Desktop, Browser, Android, and iOS with dotnet new mjonir.xplat."

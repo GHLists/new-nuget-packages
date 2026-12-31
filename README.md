@@ -12,31 +12,31 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 07:21 UTC
+## Latest list — 2026-12-31 08:18 UTC
 
-New packages created between 2026-12-31 06:22 UTC and 2026-12-31 07:21 UTC.
+New packages created between 2026-12-31 07:21 UTC and 2026-12-31 08:18 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-31T07-21-29-136984Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-31T08-18-47-538995Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-31 06:24:15 | [MeliBuilder.Redis](https://www.nuget.org/packages/MeliBuilder.Redis) | 1.2.6 | MercadoCommerce | Optional Redis rule loader for MeliBuilder. |
-| 2026-12-31 06:25:22 | [AmbesaSql.Data](https://www.nuget.org/packages/AmbesaSql.Data) | 1.0.0 | Sergi Ortiz Gómez | The ADO.NET provider of AmbesaSQL®, the SQL database that returns complete obje… |
-| 2026-12-31 06:41:06 | [AmbesaSql.Dapper](https://www.nuget.org/packages/AmbesaSql.Dapper) | 1.0.0 | Sergi Ortiz Gómez | Dapper support for AmbesaSQL®, the SQL database that returns complete objects a… |
-| 2026-12-31 06:43:48 | [AwAUI.Markdown](https://www.nuget.org/packages/AwAUI.Markdown) | 0.4.2 | AwAUI | Theme-agnostic streaming Markdown engine for AwAUI (StreamMark core & self-draw… |
-| 2026-12-31 06:43:49 | [AwAUI.Markdown.Mermaid](https://www.nuget.org/packages/AwAUI.Markdown.Mermaid) | 0.4.2 | AwAUI | Zero-dependency pure-C# Mermaid diagram engine (24 diagram types) for AwAUI.Mar… |
-| 2026-12-31 06:46:49 | [Usa.Smart.ComponentModel.DataAnnotations.Japanese.AspNetCore](https://www.nuget.org/packages/Usa.Smart.ComponentModel.DataAnnotations.Japanese.AspNetCore) | 3.0.0 | machi_pon | Smart data annotations japanese ASP.NET Core MVC library |
-| 2026-12-31 06:53:14 | [Auderz.Shared.Storage](https://www.nuget.org/packages/Auderz.Shared.Storage) | 1.2.9 | Alfred Obialo for Auderz Team | One contract for uploaded files, with the place they are kept chosen by configu… |
-| 2026-12-31 06:53:18 | [Auderz.Shared.Storage.AzureBlob](https://www.nuget.org/packages/Auderz.Shared.Storage.AzureBlob) | 1.2.9 | Alfred Obialo for Auderz Team | Keeps the files of Auderz.Shared.Storage in an Azure Blob Storage container, si… |
-| 2026-12-31 06:53:21 | [Auderz.Shared.Storage.S3](https://www.nuget.org/packages/Auderz.Shared.Storage.S3) | 1.2.9 | Alfred Obialo for Auderz Team | Keeps the files of Auderz.Shared.Storage in an Amazon S3 bucket, or in any stor… |
-| 2026-12-31 06:58:30 | [nextorm.pginline](https://www.nuget.org/packages/nextorm.pginline) | 1.3.1 | Alexey Shirshov | Execute Nextorm PostgreSQL queries and native transactions on embedded PostgreS… |
-| 2026-12-31 06:58:31 | [nextorm.postgres.sql](https://www.nuget.org/packages/nextorm.postgres.sql) | 1.3.1 | Alexey Shirshov | PostgreSQL SQL dialect for Nextorm, a zero-SQL ORM for .NET: supplies the Postg… |
-| 2026-12-31 07:00:18 | [AmbesaSql.EntityFrameworkCore](https://www.nuget.org/packages/AmbesaSql.EntityFrameworkCore) | 1.0.0 | Sergi Ortiz Gómez | The Entity Framework Core provider of AmbesaSQL®, the SQL database that returns… |
-| 2026-12-31 07:00:37 | [CeramicSharp.Analyzers](https://www.nuget.org/packages/CeramicSharp.Analyzers) | 1.0.44 | Frank J. Mattia | CeramicSharp configurable C# formatting analyzers and code fixes. |
-| 2026-12-31 07:05:10 | [ItsyBIT.Gwt](https://www.nuget.org/packages/ItsyBIT.Gwt) | 1.0.0 | Jocelyn Englund | Given/When/Then scenarios for pure event-sourced slices (Decide(history, comman… |
-| 2026-12-31 07:05:11 | [ItsyBIT.Decisions](https://www.nuget.org/packages/ItsyBIT.Decisions) | 1.0.0 | Jocelyn Englund | Decision: what a pure event-sourced Decide(history, command) returns: the event… |
-| 2026-12-31 07:05:12 | [ItsyBIT.Gwt.Beyond](https://www.nuget.org/packages/ItsyBIT.Gwt.Beyond) | 1.0.0 | Jocelyn Englund | Runs only the Given/When/Then scenarios a plan has, and lists the Decide/Projec… |
-| 2026-12-31 07:08:26 | [Workspace.Prettier](https://www.nuget.org/packages/Workspace.Prettier) | 3.9.6 | Prettier contributors | Pinned Prettier formatter resources for Workspace |
+| 2026-12-31 07:25:39 | [SimdDrawing](https://www.nuget.org/packages/SimdDrawing) | 1.0.0 | ShenYonghua | SimdDrawing 是 .NET 的纯托管中文文字与二维矢量图形绘制库，支持 Native AOT，全程不使用 Skia、ImageSharp、FreeT… |
+| 2026-12-31 07:27:55 | [DelayQ](https://www.nuget.org/packages/DelayQ) | 1.0.0 | DelayQ Contributors | Redis-backed delay queues for .NET with scheduled delivery, cancellation, retri… |
+| 2026-12-31 07:29:41 | [IToolX.Bridge.Contracts](https://www.nuget.org/packages/IToolX.Bridge.Contracts) | 0.2.4 | iToolX | Versioned native bridge capability contracts shared by iToolX hosts and shells. |
+| 2026-12-31 07:29:45 | [IToolX.Command](https://www.nuget.org/packages/IToolX.Command) | 0.2.4 | iToolX | Versioned iToolX command catalog, invocation contracts, parser, validation, and… |
+| 2026-12-31 07:29:50 | [IToolX.CommandGateway](https://www.nuget.org/packages/IToolX.CommandGateway) | 0.2.4 | iToolX | Embeddable authenticated iToolX command gateway pipeline with context leases, v… |
+| 2026-12-31 07:29:53 | [IToolX.CommandGateway.Orleans](https://www.nuget.org/packages/IToolX.CommandGateway.Orleans) | 0.2.4 | iToolX | Durable Orleans replay, trusted approval, and audit adapters for the iToolX Com… |
+| 2026-12-31 07:36:28 | [DylansTechStack.Pro.Communication.WebPush](https://www.nuget.org/packages/DylansTechStack.Pro.Communication.WebPush) | 0.101.0 | Dylan Snel | Sends the push messages of Communication to browsers with Web Push: encryption… |
+| 2026-12-31 07:40:41 | [NettyApps.Platform.Core](https://www.nuget.org/packages/NettyApps.Platform.Core) | 1.0.0 | NettyApps | NettyApps platform paketleri için minimal, domain-bağımsız çift dilli (TR/EN) y… |
+| 2026-12-31 07:40:46 | [Kern.Testing](https://www.nuget.org/packages/Kern.Testing) | 0.0.3 | Kern Contributors | Testing utilities for Kern .NET 11 monoliths: KernTestApp over WebApplicationFa… |
+| 2026-12-31 07:46:39 | [Akka.RavenDB.Common](https://www.nuget.org/packages/Akka.RavenDB.Common) | 1.5.76 | Hibernating Rhinos | The shared RavenDB document store of the Akka.NET RavenDB plugins (persistence,… |
+| 2026-12-31 07:46:51 | [Akka.RavenDB.Common.Hosting](https://www.nuget.org/packages/Akka.RavenDB.Common.Hosting) | 1.5.76 | Hibernating Rhinos | Akka.Hosting support for the shared RavenDB document store of the Akka.NET Rave… |
+| 2026-12-31 07:47:01 | [Akka.Discovery.RavenDB](https://www.nuget.org/packages/Akka.Discovery.RavenDB) | 1.5.76 | Hibernating Rhinos | RavenDB service discovery implementation for Akka.NET Discovery |
+| 2026-12-31 07:56:27 | [VisioForge.CrossPlatform.Core.Android.Adds](https://www.nuget.org/packages/VisioForge.CrossPlatform.Core.Android.Adds) | 2026.12.30 | VisioForge | Additional GStreamer plugins for VisioForge .NET SDKs on Android: WebRTC publis… |
+| 2026-12-31 07:58:10 | [DRIT.Xps](https://www.nuget.org/packages/DRIT.Xps) | 26.12.2945 | DR-IT Ltd. | DRIT.Xps is a pure-managed .NET library for reading and writing XPS and OpenXPS… |
+| 2026-12-31 07:59:06 | [NativeInvoke.Build](https://www.nuget.org/packages/NativeInvoke.Build) | 1.0.0 | NativeInvoke.Build | Package Description |
+| 2026-12-31 08:00:30 | [Ti-Soft.Avalonia.Markdown](https://www.nuget.org/packages/Ti-Soft.Avalonia.Markdown) | 0.1.0 | Artemy Sobolev | Avalonia-контрол MarkdownView — рендеринг Markdown (заголовки, абзацы, списки с… |
+| 2026-12-31 08:03:38 | [Mjonir.Templates](https://www.nuget.org/packages/Mjonir.Templates) | 0.1.0 | Dargianz | Scaffold a Mjonir app for Desktop, Browser, Android, and iOS with dotnet new mj… |
 
 ## Data source
 
