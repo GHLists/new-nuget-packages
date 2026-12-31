@@ -1,0 +1,12 @@
+created_at,package,version,authors,description
+2026-12-31T00:24:11.66Z,Admclamb.PostgresMigrator,1.0.0,admclamb,Command line for migrating and seeding a Postgres database from embedded SQL scripts.
+2026-12-31T00:40:21.17Z,CronScheduler.Dashboard,5.1.0,kdcllc,"A jobs dashboard for CronScheduler: an embedded web UI and JSON API for ASP.NET Core applications, protected by your authorization policy."
+2026-12-31T00:40:22.11Z,CronScheduler.Mcp,5.1.0,kdcllc,"A Model Context Protocol (MCP) server for CronScheduler: tools that let AI agents inspect and operate the jobs of an ASP.NET Core application, protected by your authorization policy."
+2026-12-31T00:40:50.693Z,WebSpark.Barcode,5.8.0,"Mark Hazleton,Make Bold Solutions","Generate barcodes and QR codes as SVG and PNG with validated inputs, automatic retail check digits and integer module sizing. Fully managed rendering on .NET 10 and .NET 11. Developed by Mark Hazleton and Make Bold Solutions."
+2026-12-31T00:42:41.427Z,EmailValidation.Sdk.FSharp,1.0.0,email-validation.org,"Official F# client for the email-validation.org email validation API: validate addresses, read credits, usage and status, run bulk jobs and verify webhooks."
+2026-12-31T00:43:48.497Z,Sevencat.AwauiAio,0.1.0,Sevencat,AwAUI.Desktop.App 0.4.0 的 Windows x64 单 DLL 运行时：合并全部 AwAUI.* 托管依赖，无其他 NuGet 运行时依赖。
+2026-12-31T00:44:53.68Z,Credfeto.DotNet.Repo.Formatter.any,1.5.54.4963-missing…,Mark Ridgwell,Dotnet C# source and project formatter tool
+2026-12-31T00:45:00.423Z,Credfeto.DotNet.Repo.Tools.Cmd.any,1.5.54.4963-missing…,Mark Ridgwell,Dotnet Repository Update tools
+2026-12-31T01:03:42.387Z,Looah,0.1.0,Sean McCarthy,"Lua 5.1 with LuaJIT's extensions for .NET: a fast interpreter, a sandboxed standard library, and source generators that expose .NET objects to scripts and compile scripts with your program. For game engines, modding and plugin hosts. Works under NativeAOT and trimming."
+2026-12-31T01:03:42.92Z,Looah.IlTier,0.1.0,Sean McCarthy,"The optional runtime compiler of Looah: turns Lua functions that run often into .NET code while they run. Where .NET can't make code at run time, as under NativeAOT, scripts stay interpreted."
+2026-12-31T01:11:21.38Z,AmbesaSql.Client,1.0.0,Sergi Ortiz Gómez,"The .NET client of AmbesaSQL® Server, the SQL database that returns complete objects as nested JSON: sessions, transactions, notifications and BLOBs over TLS, with a connection pool and the same interfaces, results and exceptions as the embedded engine."
