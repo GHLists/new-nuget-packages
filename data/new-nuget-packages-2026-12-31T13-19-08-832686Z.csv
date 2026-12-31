@@ -1,0 +1,28 @@
+created_at,package,version,authors,description
+2026-12-31T12:21:57.827Z,Du.Abp.RedisCache,0.2.0,Volosoft / dusdong,Abp.RedisCache
+2026-12-31T12:22:34.043Z,GPU.UI.Cloud,0.1.101,Kasper Eklander,"Lists that several people and devices share, for apps made with GPU.UI: live, also without a network, with sign-in and rules that the server enforces."
+2026-12-31T12:22:35.483Z,GPU.UI.Testing,0.1.101,Kasper Eklander,"Runs an app made with GPU.UI without a screen, for tests, and has a robot use it as a thousand impatient people would. It tells what is wrong, with the steps to see it again."
+2026-12-31T12:28:33.777Z,ContextEncDec,0.1.1,AloneCraft,利用者が書いた文脈でレンジ符号化を行うライブラリ
+2026-12-31T12:28:35.62Z,ContextEncDec.MemoryPack,0.1.1,AloneCraft,ContextEncDec を MemoryPack のメンバーで使うための部品
+2026-12-31T12:30:49.267Z,SimdForms,1.0.0,ShenYonghua,SimdForms 是一个面向 .NET 10 的纯托管 Windows Forms 兼容窗体与控件库：不依赖 GDI+、GTK、Qt，把窗体和控件直接绘制到像素缓冲区，再由 SDL3 窗口呈现。
+2026-12-31T12:31:14.983Z,AgredoApplication.WhatsNew,0.1.1,Agredo,"Release notes of an app, and which of them the user has not seen yet. Without any user interface."
+2026-12-31T12:31:16.317Z,AgredoApplication.Maui.WhatsNew,0.1.1,Agredo,A “What’s new” dialog for .NET MAUI: shows the release notes once after an update.
+2026-12-31T12:32:12.027Z,Du.Abp.Zero.Ldap,0.2.0,Volosoft / dusdong,Abp.Zero.Ldap
+2026-12-31T12:36:20.57Z,Ohirok.Secrets.ReqnrollPlugin,0.0.14,Oles Menzer (Oleksandr Menzerov),"Reqnroll plugin that keeps passwords and tokens out of test results: a registered value is replaced with *** in step texts, errors, output and text attachments of the Cucumber messages, the HTML report, the Ohirok report and its history, and in the output of the test runner."
+2026-12-31T12:36:22.113Z,Ohirok.SharedContexts.ReqnrollPlugin,0.0.14,Oles Menzer (Oleksandr Menzerov),"Reqnroll plugin for what the scenarios of a rule or a feature share, also when they run in parallel: [BeforeRule], [AfterRule], [BeforeFeatureOnce] and [AfterFeatureOnce] hooks, a context for each, and a Background that runs once."
+2026-12-31T12:37:09.3Z,Du.Abp.Extension,0.2.0,dusdong,经典 ASP.NET Boilerplate 的设置转换、后台任务与通用扩展。
+2026-12-31T12:37:13.957Z,Du.Abp.HtmlSanitizer,0.2.0,Volosoft / dusdong,Abp.HtmlSanitizer
+2026-12-31T12:37:18.827Z,Du.Abp.Serilog,0.2.0,Du / dusdong,Serilog 结构化日志集成。
+2026-12-31T12:37:29.003Z,Du.Abp.ZeroCore.OpenIddict,0.2.0,Volosoft / dusdong,Abp.ZeroCore.OpenIddict
+2026-12-31T12:40:00.143Z,DrSounds.Soulmate.Internal.App,0.2.0,drsounds,"The installer of Soulmate, an editor for Windows. Soulmate updates itself with it, so it is not for use in projects."
+2026-12-31T12:43:19.58Z,Levee.Assistant,0.33.0,rkingon,"Built for agents. Governed by architecture: wrong code fails the build with the fix in the error, and what the build can't see, Postgres refuses. A signed-in person's operations as Microsoft.Extensions.AI tools, for the app's own chat assistant: each call through the ordinary pipeline as that perso…"
+2026-12-31T12:45:35.84Z,Du.Abp.AspNetCore.OpenIddict,0.2.0,Volosoft / dusdong,Abp.AspNetCore.OpenIddict
+2026-12-31T12:45:40.437Z,Du.Abp.SqlSugar,0.2.0,dusdong,经典 ASP.NET Boilerplate 的 SqlSugar 仓储与工作单元集成。
+2026-12-31T12:45:45.283Z,Du.Abp.Web.Extension,0.2.0,dusdong,经典 ASP.NET Boilerplate 的路由约定、日期绑定及控制器扩展。
+2026-12-31T12:45:50.237Z,Du.Abp.ZeroCore.OpenIddict.EntityFrameworkCore,0.2.0,Volosoft / dusdong,Abp.ZeroCore.OpenIddict.EntityFrameworkCore
+2026-12-31T12:52:28.647Z,Helio.Sdk,1.1.0,txrbo_raccoon,"One project for a Helio app on every target: dotnet run for the desktop, -p:HelioTarget=web to serve it to browsers from ASP.NET Core, -p:HelioTarget=wasm to publish it as a static WebAssembly site."
+2026-12-31T12:52:51.03Z,Helio.Wasm,1.1.0,txrbo_raccoon,"Runs Helio apps in the browser on WebAssembly: no server, the app paints a canvas through the same client as Helio.Web. Bundles Noto Sans."
+2026-12-31T12:52:58.19Z,Helio.Web,1.1.0,txrbo_raccoon,Serves Helio apps to browsers: the windows run on the server (ASP.NET Core) and a canvas client paints them over a WebSocket. Bundles Noto Sans.
+2026-12-31T12:53:39.05Z,Du.Abp.Infrastructure,0.2.0,dusdong,经典 ASP.NET Boilerplate 的租户设置、后台任务与版本服务。
+2026-12-31T13:12:19.5Z,DRIT.Notes,26.12.2976,DR-IT Ltd.,"DRIT.Notes is a pure-managed .NET library that reads, edits and writes Microsoft OneNote section (.one) files, reads notebooks (.onetoc2), and exports pages to HTML and images. It reports what a save leaves out or changes through a documented warning callback, and reads untrusted files within limit…"
+2026-12-31T13:12:21.087Z,DRIT.Notes.Printing,26.12.2976,DR-IT Ltd.,"Prints OneNote pages read with DRIT.Notes through the Windows print system (System.Drawing.Printing): doc.Print(), or a PrintDocument for a print dialog or preview. Windows only. It needs exactly the same version of DRIT.Notes."
