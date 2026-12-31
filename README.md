@@ -12,36 +12,55 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 14:22 UTC
+## Latest list — 2026-12-31 15:19 UTC
 
-New packages created between 2026-12-31 13:19 UTC and 2026-12-31 14:22 UTC.
+New packages created between 2026-12-31 14:22 UTC and 2026-12-31 15:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-31T14-22-35-998494Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-31T15-19-36-035068Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-31 13:22:50 | [ang-Crosscutting.Application.Caching](https://www.nuget.org/packages/ang-Crosscutting.Application.Caching) | 2.1.1 | anavgil | Optional query caching pipeline behavior bridging Application and Cache |
-| 2026-12-31 13:31:34 | [DylansTechStack.Pro.Secrets](https://www.nuget.org/packages/DylansTechStack.Pro.Secrets) | 0.104.0 | Dylan Snel | Secrets that the application has to read back, such as the API key of a connect… |
-| 2026-12-31 13:31:36 | [DylansTechStack.Pro.Secrets.EntityFramework](https://www.nuget.org/packages/DylansTechStack.Pro.Secrets.EntityFramework) | 0.104.0 | Dylan Snel | Stores Secrets with Entity Framework Core: the table StoredSecrets, the reposit… |
-| 2026-12-31 13:31:38 | [DylansTechStack.Pro.Secrets.DataProtection](https://www.nuget.org/packages/DylansTechStack.Pro.Secrets.DataProtection) | 0.104.0 | Dylan Snel | Encrypts the secrets of DTS Pro Secrets with ASP.NET Core Data Protection, so t… |
-| 2026-12-31 13:35:26 | [SmartEta](https://www.nuget.org/packages/SmartEta) | 0.1.1 | QubaPra | Zero-dependency, empirically tuned ETA and speed estimator for progress bars, d… |
-| 2026-12-31 13:44:48 | [PLCcomForS7.Code](https://www.nuget.org/packages/PLCcomForS7.Code) | 17.6.1 | Indi.An GmbH | Add-on package to PLCcomforS7. It reads the program blocks of Siemens SIMATIC S… |
-| 2026-12-31 13:51:25 | [Xena.Ubl21](https://www.nuget.org/packages/Xena.Ubl21) | 1.0.0 | Jakub Vrbata | Read, write and validate all 65 OASIS UBL 2.1 documents (Invoice, CreditNote, O… |
-| 2026-12-31 13:51:25 | [Xena.Ubl21.CodeLists](https://www.nuget.org/packages/Xena.Ubl21.CodeLists) | 1.0.0 | Jakub Vrbata | The 55 code lists of OASIS UBL 2.1 (currencies, countries, units of measure, pa… |
-| 2026-12-31 13:52:01 | [Xena.Ubl25.CodeLists](https://www.nuget.org/packages/Xena.Ubl25.CodeLists) | 1.0.0 | Jakub Vrbata | The 11 code lists of OASIS UBL 2.5 (currencies, countries, languages, units of… |
-| 2026-12-31 13:52:02 | [Xena.Ubl25](https://www.nuget.org/packages/Xena.Ubl25) | 1.0.0 | Jakub Vrbata | Read, write and validate all 101 OASIS UBL 2.5 documents (Invoice, CreditNote,… |
-| 2026-12-31 13:58:09 | [MintPlayer.Circuits.Spice](https://www.nuget.org/packages/MintPlayer.Circuits.Spice) | 11.0.0 | MintPlayer | Reads SPICE models and sub-circuits (PSpice's dialect) into MintPlayer.Circuits… |
-| 2026-12-31 13:58:15 | [MintPlayer.Circuits](https://www.nuget.org/packages/MintPlayer.Circuits) | 11.0.0 | MintPlayer | Simulates electronic circuits in managed code without dependencies: the operati… |
-| 2026-12-31 13:58:16 | [MintPlayer.Circuits.Models](https://www.nuget.org/packages/MintPlayer.Circuits.Models) | 11.0.0 | MintPlayer | Models of electronic parts for MintPlayer.Circuits: our own, made from the numb… |
-| 2026-12-31 13:59:01 | [Netclaw.AgentPlugins](https://www.nuget.org/packages/Netclaw.AgentPlugins) | 0.5.0 | Petabridge | Inspect Agent Plugins and Codex packages and create reproducible skills-only ZI… |
-| 2026-12-31 14:02:41 | [Stef.Kanti.Native.Linux](https://www.nuget.org/packages/Stef.Kanti.Native.Linux) | 0.0.1-preview-01 | Stef Heyenrath | Community native Kanti Tiny engine for Linux x64 (glibc), used with Stef.Kanti.… |
-| 2026-12-31 14:02:41 | [Stef.Kanti.Net](https://www.nuget.org/packages/Stef.Kanti.Net) | 0.0.1-preview-01 | Stef Heyenrath | Community .NET package for English text to speech with Kanti Tiny. |
-| 2026-12-31 14:02:41 | [Stef.Kanti.Native.Windows](https://www.nuget.org/packages/Stef.Kanti.Native.Windows) | 0.0.1-preview-01 | Stef Heyenrath | Community native Kanti Tiny engine for Windows x64, used with Stef.Kanti.Net. |
-| 2026-12-31 14:04:01 | [Kanti.Net](https://www.nuget.org/packages/Kanti.Net) | 1.0.1 | Kanti AI | A small English voice that speaks offline: text to speech (TTS) in 254 KB, engi… |
-| 2026-12-31 14:13:58 | [TNagy.AIAgents](https://www.nuget.org/packages/TNagy.AIAgents) | 0.0.0.61 | Tamas Nagy | A thin layer over Microsoft.Extensions.AI for agents and subagents: an agent ha… |
-| 2026-12-31 14:14:21 | [Xtate.Persistence.Server](https://www.nuget.org/packages/Xtate.Persistence.Server) | 0.6.0 | Sergii Artemenko | State Machine Framework |
-| 2026-12-31 14:14:25 | [Xtate.Repository.Server](https://www.nuget.org/packages/Xtate.Repository.Server) | 0.6.0 | Sergii Artemenko | State Machine Framework |
-| 2026-12-31 14:16:42 | [Xtate.Persistence.Client](https://www.nuget.org/packages/Xtate.Persistence.Client) | 0.6.0 | Sergii Artemenko | State Machine Framework |
+| 2026-12-31 14:25:18 | [FeatherQR](https://www.nuget.org/packages/FeatherQR) | 2.0.0 | guitarrapc | QR Code, Micro QR and rMQR encoder, decoder and image writer for .NET, with SVG… |
+| 2026-12-31 14:25:18 | [FeatherQR.Gs1](https://www.nuget.org/packages/FeatherQR.Gs1) | 2.0.0 | guitarrapc | GS1 data for FeatherQR: the GS1 Application Identifier table generated from the… |
+| 2026-12-31 14:25:18 | [FeatherQR.SkiaSharp](https://www.nuget.org/packages/FeatherQR.SkiaSharp) | 2.0.0 | guitarrapc | SkiaSharp rendering and bitmap decoding for FeatherQR: QR Code, Micro QR and rM… |
+| 2026-12-31 14:26:06 | [Hsp.ReaSharp.RppXml](https://www.nuget.org/packages/Hsp.ReaSharp.RppXml) | 0.0.34 | Hemisphera | Parser and writer for REAPER RPPXML (.rpp) project files |
+| 2026-12-31 14:30:32 | [Hyperbee.Migrations.Providers.DynamoDB.Squash](https://www.nuget.org/packages/Hyperbee.Migrations.Providers.DynamoDB.Squash) | 4.2.1 | Stillpoint Software, Inc. | Collapses a range of old DynamoDB migrations into one with the hyperbee-migrati… |
+| 2026-12-31 14:30:33 | [Hyperbee.Migrations.Providers.SqlServer](https://www.nuget.org/packages/Hyperbee.Migrations.Providers.SqlServer) | 4.2.3 | Stillpoint Software, Inc. | Versioned, journaled SQL Server and Azure SQL migrations for .NET. Run embedded… |
+| 2026-12-31 14:30:34 | [Hyperbee.Migrations.Providers.Cassandra.Squash](https://www.nuget.org/packages/Hyperbee.Migrations.Providers.Cassandra.Squash) | 4.2.0 | Stillpoint Software, Inc. | Collapses a range of old Cassandra or ScyllaDB migrations into one with the hyp… |
+| 2026-12-31 14:30:37 | [Hyperbee.Migrations.Providers.MySql.Squash](https://www.nuget.org/packages/Hyperbee.Migrations.Providers.MySql.Squash) | 4.2.2 | Stillpoint Software, Inc. | Collapses a range of old MySQL or MariaDB migrations into one with the hyperbee… |
+| 2026-12-31 14:30:38 | [Hyperbee.Migrations.Providers.Cassandra](https://www.nuget.org/packages/Hyperbee.Migrations.Providers.Cassandra) | 4.2.0 | Stillpoint Software, Inc. | Versioned, journaled Cassandra and ScyllaDB migrations for .NET. Create and cha… |
+| 2026-12-31 14:30:39 | [Hyperbee.Migrations.Providers.DynamoDB](https://www.nuget.org/packages/Hyperbee.Migrations.Providers.DynamoDB) | 4.2.1 | Stillpoint Software, Inc. | Versioned, journaled DynamoDB migrations for .NET. Create and change tables and… |
+| 2026-12-31 14:30:40 | [Hyperbee.Migrations.Providers.MySql](https://www.nuget.org/packages/Hyperbee.Migrations.Providers.MySql) | 4.2.2 | Stillpoint Software, Inc. | Versioned, journaled MySQL and MariaDB migrations for .NET. Run embedded .sql f… |
+| 2026-12-31 14:30:41 | [Hyperbee.Migrations.Providers.SqlServer.Squash](https://www.nuget.org/packages/Hyperbee.Migrations.Providers.SqlServer.Squash) | 4.2.3 | Stillpoint Software, Inc. | Collapses a range of old SQL Server or Azure SQL migrations into one with the h… |
+| 2026-12-31 14:33:56 | [Skopka.Abstraction.Feedback.Core](https://www.nuget.org/packages/Skopka.Abstraction.Feedback.Core) | 0.3.1 | SKOPka | Feedback Core for Skopka.Abstraction. |
+| 2026-12-31 14:33:58 | [Skopka.Abstraction.Feedback.Web](https://www.nuget.org/packages/Skopka.Abstraction.Feedback.Web) | 0.3.1 | SKOPka | Feedback Web for Skopka.Abstraction. |
+| 2026-12-31 14:33:59 | [Skopka.Abstraction.Feedback.Blazor](https://www.nuget.org/packages/Skopka.Abstraction.Feedback.Blazor) | 0.3.1 | SKOPka | Feedback Blazor for Skopka.Abstraction. |
+| 2026-12-31 14:34:00 | [Skopka.Abstraction.Feedback.Maui](https://www.nuget.org/packages/Skopka.Abstraction.Feedback.Maui) | 0.3.1 | SKOPka | Feedback Maui for Skopka.Abstraction. |
+| 2026-12-31 14:34:02 | [Skopka.Abstraction.Notifications.Core](https://www.nuget.org/packages/Skopka.Abstraction.Notifications.Core) | 0.3.1 | SKOPka | User inbox, scheduled deliveries, preferences and retry policies. |
+| 2026-12-31 14:34:03 | [Skopka.Abstraction.Notifications.AspNetCore](https://www.nuget.org/packages/Skopka.Abstraction.Notifications.AspNetCore) | 0.3.1 | SKOPka | Notifications AspNetCore for Skopka.Abstraction. |
+| 2026-12-31 14:34:04 | [Skopka.Abstraction.Notifications.SignalR](https://www.nuget.org/packages/Skopka.Abstraction.Notifications.SignalR) | 0.3.1 | SKOPka | Notifications SignalR for Skopka.Abstraction. |
+| 2026-12-31 14:34:06 | [Skopka.Abstraction.Notifications.EntityFrameworkCore](https://www.nuget.org/packages/Skopka.Abstraction.Notifications.EntityFrameworkCore) | 0.3.1 | SKOPka | Transactional inbox and delivery outbox for relational EF Core providers. |
+| 2026-12-31 14:34:07 | [Skopka.Abstraction.Notifications.Web](https://www.nuget.org/packages/Skopka.Abstraction.Notifications.Web) | 0.3.1 | SKOPka | Notifications Web for Skopka.Abstraction. |
+| 2026-12-31 14:34:08 | [Skopka.Abstraction.Notifications.WebPush](https://www.nuget.org/packages/Skopka.Abstraction.Notifications.WebPush) | 0.3.1 | SKOPka | WebPush delivery channel for Skopka notifications. |
+| 2026-12-31 14:34:10 | [Skopka.Abstraction.Notifications.Email](https://www.nuget.org/packages/Skopka.Abstraction.Notifications.Email) | 0.3.1 | SKOPka | Email delivery channel for Skopka notifications. |
+| 2026-12-31 14:34:11 | [Skopka.Abstraction.Notifications.Telegram](https://www.nuget.org/packages/Skopka.Abstraction.Notifications.Telegram) | 0.3.1 | SKOPka | Telegram delivery channel for Skopka notifications. |
+| 2026-12-31 14:34:12 | [Skopka.Abstraction.Notifications.Firebase](https://www.nuget.org/packages/Skopka.Abstraction.Notifications.Firebase) | 0.3.1 | SKOPka | Firebase delivery channel for Skopka notifications. |
+| 2026-12-31 14:34:13 | [Skopka.Abstraction.Notifications.Webhook](https://www.nuget.org/packages/Skopka.Abstraction.Notifications.Webhook) | 0.3.1 | SKOPka | Webhook delivery channel for Skopka notifications. |
+| 2026-12-31 14:34:15 | [Skopka.Abstraction.Notifications.Windows](https://www.nuget.org/packages/Skopka.Abstraction.Notifications.Windows) | 0.3.1 | SKOPka | Windows delivery channel for Skopka notifications. |
+| 2026-12-31 14:40:19 | [Xena.Xsd](https://www.nuget.org/packages/Xena.Xsd) | 1.0.0 | Jakub Vrbata | A native C# implementation of W3C XML Schema (XSD) 1.1 and 1.0 validation for .… |
+| 2026-12-31 14:44:31 | [HubertRybak.Xray](https://www.nuget.org/packages/HubertRybak.Xray) | 0.1.0 | Hubert Rybak | Trace C# entry points, calls and decisions in an interactive offline HTML repor… |
+| 2026-12-31 14:50:11 | [SwitchCase.Passbolt.Sdk](https://www.nuget.org/packages/SwitchCase.Passbolt.Sdk) | 0.1.18 | Passbolt SA | Passbolt SDK — .NET bindings of the Rust SDK: GPGAuth login, resources, folders… |
+| 2026-12-31 14:51:11 | [Maxandy.WebUntis.JsonRpcOldApi](https://www.nuget.org/packages/Maxandy.WebUntis.JsonRpcOldApi) | 1.0.0 | Max Veremennikov | Unofficial .NET client for the classic WebUntis JSON-RPC API (jsonrpc.do): time… |
+| 2026-12-31 14:56:51 | [ProjektMing.Bistu.Cli](https://www.nuget.org/packages/ProjektMing.Bistu.Cli) | 2.0.0 | ProjektMing | 北京信息科技大学校园命令行客户端（bistu）：课表、成绩、考试、空教室、调查问卷、第二课堂积分、会话管理与 MCP 工具。 |
+| 2026-12-31 14:57:03 | [AG.Kommand](https://www.nuget.org/packages/AG.Kommand) | 1.0.0 | Kommand | Package Description |
+| 2026-12-31 14:57:04 | [AG.Kommand.Abstractions](https://www.nuget.org/packages/AG.Kommand.Abstractions) | 1.0.0 | Kommand.Abstractions | Package Description |
+| 2026-12-31 14:57:04 | [AG.Kommand.AspNetCore](https://www.nuget.org/packages/AG.Kommand.AspNetCore) | 1.0.0 | Kommand.AspNetCore | Package Description |
+| 2026-12-31 14:57:05 | [AG.Kommand.Blazor](https://www.nuget.org/packages/AG.Kommand.Blazor) | 1.0.0 | Kommand.Blazor | Package Description |
+| 2026-12-31 14:57:06 | [nanoFramework.Iot.Device.Atecc608](https://www.nuget.org/packages/nanoFramework.Iot.Device.Atecc608) | 1.0.1 | nanoframework | This package includes the .NET IoT Core binding Iot.Device.Atecc608 for .NET na… |
+| 2026-12-31 14:58:19 | [PdfNetStack.PdfSharp](https://www.nuget.org/packages/PdfNetStack.PdfSharp) | 1.5.0 | Jamal Abdelkhalek, JADEV | The PDFsharp 6 API (XGraphics, XFont, PdfDocument, PdfReader, XTextFormatter) i… |
+| 2026-12-31 15:05:56 | [DRIT.Pdf.Xps](https://www.nuget.org/packages/DRIT.Pdf.Xps) | 26.12.2988 | DR-IT Ltd. | XPS support for DRIT.Pdf, a plugin of DRIT.Pdf: saves a PDF document as an XPS… |
+| 2026-12-31 15:05:58 | [DRIT.Pdf.Notes](https://www.nuget.org/packages/DRIT.Pdf.Notes) | 26.12.2988 | DR-IT Ltd. | PDF export and PDF import for DRIT.Notes, a plugin of DRIT.Pdf: saves OneNote c… |
+| 2026-12-31 15:08:27 | [Xena.Xslt](https://www.nuget.org/packages/Xena.Xslt) | 1.0.0 | Jakub Vrbata | A native C# implementation of the W3C XSLT 3.0 specification on the Xena.XPath… |
 
 ## Data source
 
