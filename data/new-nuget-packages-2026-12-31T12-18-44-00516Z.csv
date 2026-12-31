@@ -1,0 +1,26 @@
+created_at,package,version,authors,description
+2026-12-31T11:19:51.213Z,shshshdy.MonoGame.Framework.OpenHarmony,3.8.3.1,MonoGame Team,The MonoGame runtime for OpenHarmony (OHOS) using Vulkan.
+2026-12-31T11:39:37.68Z,MorseLabCodec,1.0.0,Sharon Hollander,"Small International Morse code encoder and decoder (letters, digits, common punctuation) with ITU timing units."
+2026-12-31T11:40:52.997Z,OpenHarmony.NDK.Bindings,1.0.0,OpenHarmony.NDK.Bindings,Package Description
+2026-12-31T11:40:56.483Z,JobWatchTex,1.0.1,Muhammad Ehsan Mirzaei,"Records when .NET background jobs start and finish, detects late and missed runs, stores the reports in a JSON file and shows them on a paged web page."
+2026-12-31T11:43:54.76Z,WellTaut,0.0.1,Aliif Software (Waanfeetan LLC),"WellTaut rules, calculations and validation for .NET with native runtime libraries."
+2026-12-31T11:46:01.467Z,SignalR.Proximity.AspNetCore.Extensions,11.0.0,Christophe Ohl,"ASP.NET Core extensions of SignalR.Proximity, for a web application that sends typed SignalR messages, wherever the hub is: ToCurrentUser() targets the user of the web request being served, on all their connections."
+2026-12-31T11:46:31.613Z,Xena.Schematron.Peppol,1.0.0,Jakub Vrbata,"Every public Peppol BIS 3 validation, ready to run on Xena.Schematron: Billing and Self-Billing (with the CEN EN 16931 rules for UBL and CII), the Business Message Envelope, the post-award transactions (ordering, despatch, catalogue, invoice response, message level response...), Peppol Logistics an…"
+2026-12-31T11:46:32.067Z,Xena.Schematron,1.0.0,Jakub Vrbata,"A native C# ISO Schematron validator on the XPath 3.1 engine Xena.XPath. Runs schematrons of query binding xslt2, xslt3 and xpath2/3/31 directly, without generating XSLT: patterns, rules, asserts and reports, lets, phases, abstract patterns and rules, includes, diagnostics and properties, the xsl:f…"
+2026-12-31T11:56:51.217Z,I18Next.Net.EntityFrameworkCore,2.1.0,DarkLiKally,"Backend for I18Next.Net loading and storing translations in a database with Entity Framework Core, with a missing key handler adding missing keys for translation."
+2026-12-31T11:56:51.783Z,I18Next.Net.DataAnnotations,2.1.0,DarkLiKally,"Translates the DataAnnotations validation messages and display names of ASP.NET Core MVC, minimal APIs and the Validator with I18Next.Net."
+2026-12-31T11:56:52.277Z,I18Next.Net.Wpf,2.1.0,DarkLiKally,WPF integration for I18Next.Net with a markup extension whose translations update when the language or the translation files change.
+2026-12-31T11:56:53.257Z,I18Next.Net.Maui,2.1.0,DarkLiKally,.NET MAUI integration for I18Next.Net with a markup extension whose translations update when the language or the translation files change.
+2026-12-31T11:56:54.033Z,I18Next.Net.Blazor,2.1.0,DarkLiKally,"Blazor integration for I18Next.Net with a language per user, Trans and LanguageSelector components and translations preloaded for WebAssembly."
+2026-12-31T11:56:54.833Z,I18Next.Net.FluentValidation,2.1.0,DarkLiKally,Translates the validation messages and property names of FluentValidation with I18Next.Net.
+2026-12-31T11:56:55.367Z,I18Next.Net.Godot,2.1.0,DarkLiKally,"Godot 4 integration for I18Next.Net which resolves Tr(), TrN() and auto translated controls through i18next and loads the translations from the Godot file system."
+2026-12-31T11:56:56.633Z,I18Next.Net.MachineTranslation,2.1.0,DarkLiKally,"Machine translation for I18Next.Net with DeepL, Azure AI Translator or a delegate, keeping i18next placeholders, nesting and HTML intact."
+2026-12-31T11:56:57.527Z,I18Next.Net.Avalonia,2.1.0,DarkLiKally,Avalonia integration for I18Next.Net with a markup extension whose translations update when the language or the translation files change.
+2026-12-31T11:56:58.96Z,I18Next.Net.Tool,2.1.0,DarkLiKally,"The dotnet i18next command-line tool to extract, check, sort, convert, migrate and machine translate i18next translation files."
+2026-12-31T12:00:18.57Z,InTest.Cli,1.0.0,Tjay Ojo,"Generates a committed, owned MSTest, xUnit or NUnit project that exercises a deployed API over real HTTP, from its OpenAPI document."
+2026-12-31T12:00:18.97Z,InTest.Runtime.MSTest,1.0.0,Tjay Ojo,MSTest adapter for InTest-generated API integration tests. Brings in InTest.Runtime and adds the MSTest-specific TestHost and ApiTestBase types.
+2026-12-31T12:00:19.357Z,InTest.Runtime.xUnit,1.0.0,Tjay Ojo,xUnit adapter for InTest-generated API integration tests. Brings in InTest.Runtime and adds the xUnit-specific TestHost and ApiTestBase types.
+2026-12-31T12:00:19.78Z,InTest.Runtime,1.0.0,Tjay Ojo,Runtime support for InTest-generated API integration tests.
+2026-12-31T12:00:20.2Z,InTest.Runtime.NUnit,1.0.0,Tjay Ojo,NUnit adapter for InTest-generated API integration tests. Brings in InTest.Runtime and adds the NUnit-specific TestHost and ApiTestBase types.
+2026-12-31T12:05:46.407Z,Smithme.TTS.ServerManager,0.1.0,smithme-me,"The TTS Server Manager app and its command, which start and stop text-to-speech servers for other programs. The build copies them to the folder TTS.ServerManager of the output."
+2026-12-31T12:05:57.847Z,WowUI.Reporting,0.2.1,WowUI Team,"Standalone Native-AOT banded reporting engine, zero-reflection expression evaluator, multi-format PDF/XLSX/HTML/CSV/PNG exporter, ReportViewer, and visual ReportDesigner for WowUI."
