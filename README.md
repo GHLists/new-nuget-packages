@@ -12,55 +12,47 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 15:19 UTC
+## Latest list — 2026-12-31 16:22 UTC
 
-New packages created between 2026-12-31 14:22 UTC and 2026-12-31 15:19 UTC.
+New packages created between 2026-12-31 15:19 UTC and 2026-12-31 16:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2026-12-31T15-19-36-035068Z.csv)
+[Full CSV](data/new-nuget-packages-2026-12-31T16-22-44-70726Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-31 14:25:18 | [FeatherQR](https://www.nuget.org/packages/FeatherQR) | 2.0.0 | guitarrapc | QR Code, Micro QR and rMQR encoder, decoder and image writer for .NET, with SVG… |
-| 2026-12-31 14:25:18 | [FeatherQR.Gs1](https://www.nuget.org/packages/FeatherQR.Gs1) | 2.0.0 | guitarrapc | GS1 data for FeatherQR: the GS1 Application Identifier table generated from the… |
-| 2026-12-31 14:25:18 | [FeatherQR.SkiaSharp](https://www.nuget.org/packages/FeatherQR.SkiaSharp) | 2.0.0 | guitarrapc | SkiaSharp rendering and bitmap decoding for FeatherQR: QR Code, Micro QR and rM… |
-| 2026-12-31 14:26:06 | [Hsp.ReaSharp.RppXml](https://www.nuget.org/packages/Hsp.ReaSharp.RppXml) | 0.0.34 | Hemisphera | Parser and writer for REAPER RPPXML (.rpp) project files |
-| 2026-12-31 14:30:32 | [Hyperbee.Migrations.Providers.DynamoDB.Squash](https://www.nuget.org/packages/Hyperbee.Migrations.Providers.DynamoDB.Squash) | 4.2.1 | Stillpoint Software, Inc. | Collapses a range of old DynamoDB migrations into one with the hyperbee-migrati… |
-| 2026-12-31 14:30:33 | [Hyperbee.Migrations.Providers.SqlServer](https://www.nuget.org/packages/Hyperbee.Migrations.Providers.SqlServer) | 4.2.3 | Stillpoint Software, Inc. | Versioned, journaled SQL Server and Azure SQL migrations for .NET. Run embedded… |
-| 2026-12-31 14:30:34 | [Hyperbee.Migrations.Providers.Cassandra.Squash](https://www.nuget.org/packages/Hyperbee.Migrations.Providers.Cassandra.Squash) | 4.2.0 | Stillpoint Software, Inc. | Collapses a range of old Cassandra or ScyllaDB migrations into one with the hyp… |
-| 2026-12-31 14:30:37 | [Hyperbee.Migrations.Providers.MySql.Squash](https://www.nuget.org/packages/Hyperbee.Migrations.Providers.MySql.Squash) | 4.2.2 | Stillpoint Software, Inc. | Collapses a range of old MySQL or MariaDB migrations into one with the hyperbee… |
-| 2026-12-31 14:30:38 | [Hyperbee.Migrations.Providers.Cassandra](https://www.nuget.org/packages/Hyperbee.Migrations.Providers.Cassandra) | 4.2.0 | Stillpoint Software, Inc. | Versioned, journaled Cassandra and ScyllaDB migrations for .NET. Create and cha… |
-| 2026-12-31 14:30:39 | [Hyperbee.Migrations.Providers.DynamoDB](https://www.nuget.org/packages/Hyperbee.Migrations.Providers.DynamoDB) | 4.2.1 | Stillpoint Software, Inc. | Versioned, journaled DynamoDB migrations for .NET. Create and change tables and… |
-| 2026-12-31 14:30:40 | [Hyperbee.Migrations.Providers.MySql](https://www.nuget.org/packages/Hyperbee.Migrations.Providers.MySql) | 4.2.2 | Stillpoint Software, Inc. | Versioned, journaled MySQL and MariaDB migrations for .NET. Run embedded .sql f… |
-| 2026-12-31 14:30:41 | [Hyperbee.Migrations.Providers.SqlServer.Squash](https://www.nuget.org/packages/Hyperbee.Migrations.Providers.SqlServer.Squash) | 4.2.3 | Stillpoint Software, Inc. | Collapses a range of old SQL Server or Azure SQL migrations into one with the h… |
-| 2026-12-31 14:33:56 | [Skopka.Abstraction.Feedback.Core](https://www.nuget.org/packages/Skopka.Abstraction.Feedback.Core) | 0.3.1 | SKOPka | Feedback Core for Skopka.Abstraction. |
-| 2026-12-31 14:33:58 | [Skopka.Abstraction.Feedback.Web](https://www.nuget.org/packages/Skopka.Abstraction.Feedback.Web) | 0.3.1 | SKOPka | Feedback Web for Skopka.Abstraction. |
-| 2026-12-31 14:33:59 | [Skopka.Abstraction.Feedback.Blazor](https://www.nuget.org/packages/Skopka.Abstraction.Feedback.Blazor) | 0.3.1 | SKOPka | Feedback Blazor for Skopka.Abstraction. |
-| 2026-12-31 14:34:00 | [Skopka.Abstraction.Feedback.Maui](https://www.nuget.org/packages/Skopka.Abstraction.Feedback.Maui) | 0.3.1 | SKOPka | Feedback Maui for Skopka.Abstraction. |
-| 2026-12-31 14:34:02 | [Skopka.Abstraction.Notifications.Core](https://www.nuget.org/packages/Skopka.Abstraction.Notifications.Core) | 0.3.1 | SKOPka | User inbox, scheduled deliveries, preferences and retry policies. |
-| 2026-12-31 14:34:03 | [Skopka.Abstraction.Notifications.AspNetCore](https://www.nuget.org/packages/Skopka.Abstraction.Notifications.AspNetCore) | 0.3.1 | SKOPka | Notifications AspNetCore for Skopka.Abstraction. |
-| 2026-12-31 14:34:04 | [Skopka.Abstraction.Notifications.SignalR](https://www.nuget.org/packages/Skopka.Abstraction.Notifications.SignalR) | 0.3.1 | SKOPka | Notifications SignalR for Skopka.Abstraction. |
-| 2026-12-31 14:34:06 | [Skopka.Abstraction.Notifications.EntityFrameworkCore](https://www.nuget.org/packages/Skopka.Abstraction.Notifications.EntityFrameworkCore) | 0.3.1 | SKOPka | Transactional inbox and delivery outbox for relational EF Core providers. |
-| 2026-12-31 14:34:07 | [Skopka.Abstraction.Notifications.Web](https://www.nuget.org/packages/Skopka.Abstraction.Notifications.Web) | 0.3.1 | SKOPka | Notifications Web for Skopka.Abstraction. |
-| 2026-12-31 14:34:08 | [Skopka.Abstraction.Notifications.WebPush](https://www.nuget.org/packages/Skopka.Abstraction.Notifications.WebPush) | 0.3.1 | SKOPka | WebPush delivery channel for Skopka notifications. |
-| 2026-12-31 14:34:10 | [Skopka.Abstraction.Notifications.Email](https://www.nuget.org/packages/Skopka.Abstraction.Notifications.Email) | 0.3.1 | SKOPka | Email delivery channel for Skopka notifications. |
-| 2026-12-31 14:34:11 | [Skopka.Abstraction.Notifications.Telegram](https://www.nuget.org/packages/Skopka.Abstraction.Notifications.Telegram) | 0.3.1 | SKOPka | Telegram delivery channel for Skopka notifications. |
-| 2026-12-31 14:34:12 | [Skopka.Abstraction.Notifications.Firebase](https://www.nuget.org/packages/Skopka.Abstraction.Notifications.Firebase) | 0.3.1 | SKOPka | Firebase delivery channel for Skopka notifications. |
-| 2026-12-31 14:34:13 | [Skopka.Abstraction.Notifications.Webhook](https://www.nuget.org/packages/Skopka.Abstraction.Notifications.Webhook) | 0.3.1 | SKOPka | Webhook delivery channel for Skopka notifications. |
-| 2026-12-31 14:34:15 | [Skopka.Abstraction.Notifications.Windows](https://www.nuget.org/packages/Skopka.Abstraction.Notifications.Windows) | 0.3.1 | SKOPka | Windows delivery channel for Skopka notifications. |
-| 2026-12-31 14:40:19 | [Xena.Xsd](https://www.nuget.org/packages/Xena.Xsd) | 1.0.0 | Jakub Vrbata | A native C# implementation of W3C XML Schema (XSD) 1.1 and 1.0 validation for .… |
-| 2026-12-31 14:44:31 | [HubertRybak.Xray](https://www.nuget.org/packages/HubertRybak.Xray) | 0.1.0 | Hubert Rybak | Trace C# entry points, calls and decisions in an interactive offline HTML repor… |
-| 2026-12-31 14:50:11 | [SwitchCase.Passbolt.Sdk](https://www.nuget.org/packages/SwitchCase.Passbolt.Sdk) | 0.1.18 | Passbolt SA | Passbolt SDK — .NET bindings of the Rust SDK: GPGAuth login, resources, folders… |
-| 2026-12-31 14:51:11 | [Maxandy.WebUntis.JsonRpcOldApi](https://www.nuget.org/packages/Maxandy.WebUntis.JsonRpcOldApi) | 1.0.0 | Max Veremennikov | Unofficial .NET client for the classic WebUntis JSON-RPC API (jsonrpc.do): time… |
-| 2026-12-31 14:56:51 | [ProjektMing.Bistu.Cli](https://www.nuget.org/packages/ProjektMing.Bistu.Cli) | 2.0.0 | ProjektMing | 北京信息科技大学校园命令行客户端（bistu）：课表、成绩、考试、空教室、调查问卷、第二课堂积分、会话管理与 MCP 工具。 |
-| 2026-12-31 14:57:03 | [AG.Kommand](https://www.nuget.org/packages/AG.Kommand) | 1.0.0 | Kommand | Package Description |
-| 2026-12-31 14:57:04 | [AG.Kommand.Abstractions](https://www.nuget.org/packages/AG.Kommand.Abstractions) | 1.0.0 | Kommand.Abstractions | Package Description |
-| 2026-12-31 14:57:04 | [AG.Kommand.AspNetCore](https://www.nuget.org/packages/AG.Kommand.AspNetCore) | 1.0.0 | Kommand.AspNetCore | Package Description |
-| 2026-12-31 14:57:05 | [AG.Kommand.Blazor](https://www.nuget.org/packages/AG.Kommand.Blazor) | 1.0.0 | Kommand.Blazor | Package Description |
-| 2026-12-31 14:57:06 | [nanoFramework.Iot.Device.Atecc608](https://www.nuget.org/packages/nanoFramework.Iot.Device.Atecc608) | 1.0.1 | nanoframework | This package includes the .NET IoT Core binding Iot.Device.Atecc608 for .NET na… |
-| 2026-12-31 14:58:19 | [PdfNetStack.PdfSharp](https://www.nuget.org/packages/PdfNetStack.PdfSharp) | 1.5.0 | Jamal Abdelkhalek, JADEV | The PDFsharp 6 API (XGraphics, XFont, PdfDocument, PdfReader, XTextFormatter) i… |
-| 2026-12-31 15:05:56 | [DRIT.Pdf.Xps](https://www.nuget.org/packages/DRIT.Pdf.Xps) | 26.12.2988 | DR-IT Ltd. | XPS support for DRIT.Pdf, a plugin of DRIT.Pdf: saves a PDF document as an XPS… |
-| 2026-12-31 15:05:58 | [DRIT.Pdf.Notes](https://www.nuget.org/packages/DRIT.Pdf.Notes) | 26.12.2988 | DR-IT Ltd. | PDF export and PDF import for DRIT.Notes, a plugin of DRIT.Pdf: saves OneNote c… |
-| 2026-12-31 15:08:27 | [Xena.Xslt](https://www.nuget.org/packages/Xena.Xslt) | 1.0.0 | Jakub Vrbata | A native C# implementation of the W3C XSLT 3.0 specification on the Xena.XPath… |
+| 2026-12-31 15:20:06 | [Xena.Ubl21.Tdd.Om](https://www.nuget.org/packages/Xena.Ubl21.Tdd.Om) | 1.1.0 | Jakub Vrbata | The Peppol Tax Data Document (TDD) of Oman in .NET: typed classes of the TDD sc… |
+| 2026-12-31 15:20:07 | [Xena.Ubl21.Tdd.Vida](https://www.nuget.org/packages/Xena.Ubl21.Tdd.Vida) | 1.1.0 | Jakub Vrbata | The Peppol ViDA (VAT in the Digital Age) pilot Tax Data Document (TDD) in .NET:… |
+| 2026-12-31 15:20:07 | [Xena.Ubl21.Tdd](https://www.nuget.org/packages/Xena.Ubl21.Tdd) | 1.1.0 | Jakub Vrbata | The common part of the Peppol Tax Data Document (TDD) packages of Xena.Ubl21 (X… |
+| 2026-12-31 15:20:07 | [Xena.Ubl21.Tdd.Uae](https://www.nuget.org/packages/Xena.Ubl21.Tdd.Uae) | 1.1.0 | Jakub Vrbata | The Peppol Tax Data Document (TDD) of the United Arab Emirates in .NET: typed c… |
+| 2026-12-31 15:20:08 | [Xena.Ubl21.Tdd.Sk](https://www.nuget.org/packages/Xena.Ubl21.Tdd.Sk) | 1.1.0 | Jakub Vrbata | The Peppol Tax Data Document (TDD) of the Slovak Republic in .NET: typed classe… |
+| 2026-12-31 15:20:21 | [ServiceBusLite.Testcontainers](https://www.nuget.org/packages/ServiceBusLite.Testcontainers) | 0.3.0 | Tom Biddulph | Run a local Service Bus Lite container with Testcontainers for .NET. |
+| 2026-12-31 15:23:25 | [RiceMath.Helmholtz](https://www.nuget.org/packages/RiceMath.Helmholtz) | 0.1.2 | Kevin J. Rice | C# binding of the RiceMath Helmholtz C library. |
+| 2026-12-31 15:24:03 | [ImageFormatter.AspNetCore](https://www.nuget.org/packages/ImageFormatter.AspNetCore) | 10.0.0 | Aron Marinelli | ASP.NET Core middleware that resizes and converts images on request. |
+| 2026-12-31 15:24:03 | [ImageFormatter.Imaging](https://www.nuget.org/packages/ImageFormatter.Imaging) | 10.0.0 | Aron Marinelli | The JPEG, PNG, GIF and WebP codecs and the resizer behind ImageFormatter, in ma… |
+| 2026-12-31 15:24:03 | [ImageFormatter.Signing](https://www.nuget.org/packages/ImageFormatter.Signing) | 10.0.0 | Aron Marinelli | Sign and verify ImageFormatter addresses with rotating HMAC keys. |
+| 2026-12-31 15:24:04 | [ImageFormatter](https://www.nuget.org/packages/ImageFormatter) | 10.0.0 | Aron Marinelli | Parameters, presets, sources, caching and the processing pipeline behind ImageF… |
+| 2026-12-31 15:29:52 | [MinimalKafka.PostgreSQL](https://www.nuget.org/packages/MinimalKafka.PostgreSQL) | 0.19.0-alpha004 | Patrick Evers | MinimalKafka is a lightweight .NET library for Kafka consumers and producers wi… |
+| 2026-12-31 15:34:00 | [ShotNoTrack.Core](https://www.nuget.org/packages/ShotNoTrack.Core) | 0.2.0 | WinFunan | Core library for Shot No Track: a local-first, plausible-deniability encrypted… |
+| 2026-12-31 15:40:12 | [Nantuc.Hosting](https://www.nuget.org/packages/Nantuc.Hosting) | 0.53.0 | RomanyPe | Package Description |
+| 2026-12-31 15:40:13 | [Nantuc.Hosting.Extensions](https://www.nuget.org/packages/Nantuc.Hosting.Extensions) | 0.53.0 | RomanyPe | Package Description |
+| 2026-12-31 15:47:03 | [Hits.DataBase](https://www.nuget.org/packages/Hits.DataBase) | 1.0.0 | XQ | Lightweight ADO.NET extensions for MySQL, SQL Server and SQLite. Write SQL dire… |
+| 2026-12-31 15:48:35 | [dvlup.linux-arm64](https://www.nuget.org/packages/dvlup.linux-arm64) | 0.1.0 | dvlup | The dvlup command line: sign in, pull a skill plan, verify and submit each step. |
+| 2026-12-31 15:48:39 | [dvlup.linux-x64](https://www.nuget.org/packages/dvlup.linux-x64) | 0.1.0 | dvlup | The dvlup command line: sign in, pull a skill plan, verify and submit each step. |
+| 2026-12-31 15:48:43 | [dvlup.osx-arm64](https://www.nuget.org/packages/dvlup.osx-arm64) | 0.1.0 | dvlup | The dvlup command line: sign in, pull a skill plan, verify and submit each step. |
+| 2026-12-31 15:48:47 | [dvlup.osx-x64](https://www.nuget.org/packages/dvlup.osx-x64) | 0.1.0 | dvlup | The dvlup command line: sign in, pull a skill plan, verify and submit each step. |
+| 2026-12-31 15:48:51 | [dvlup.win-arm64](https://www.nuget.org/packages/dvlup.win-arm64) | 0.1.0 | dvlup | The dvlup command line: sign in, pull a skill plan, verify and submit each step. |
+| 2026-12-31 15:48:56 | [dvlup.win-x64](https://www.nuget.org/packages/dvlup.win-x64) | 0.1.0 | dvlup | The dvlup command line: sign in, pull a skill plan, verify and submit each step. |
+| 2026-12-31 15:48:57 | [dvlup](https://www.nuget.org/packages/dvlup) | 0.1.0 | dvlup | The dvlup command line: sign in, pull a skill plan, verify and submit each step. |
+| 2026-12-31 15:53:00 | [A2ac.Sdk](https://www.nuget.org/packages/A2ac.Sdk) | 0.1.1 | A2ac | Official .NET SDK for the A2AC Skills Marketplace and JobEscrow APIs. |
+| 2026-12-31 15:56:16 | [Anch.Workflow.Building](https://www.nuget.org/packages/Anch.Workflow.Building) | 4.1.0 | Anch | Anch.Framework library |
+| 2026-12-31 15:56:17 | [Anch.Workflow.Persistence](https://www.nuget.org/packages/Anch.Workflow.Persistence) | 4.1.0 | Anch | Anch.Framework library |
+| 2026-12-31 15:56:17 | [Anch.Workflow.Persistence.Inline](https://www.nuget.org/packages/Anch.Workflow.Persistence.Inline) | 4.1.0 | Anch | Anch.Framework library |
+| 2026-12-31 15:56:18 | [Anch.Workflow.Persistence.Memory](https://www.nuget.org/packages/Anch.Workflow.Persistence.Memory) | 4.1.0 | Anch | Anch.Framework library |
+| 2026-12-31 15:56:19 | [Anch.Workflow.States](https://www.nuget.org/packages/Anch.Workflow.States) | 4.1.0 | Anch | Anch.Framework library |
+| 2026-12-31 16:04:05 | [Danaco.Nurt](https://www.nuget.org/packages/Danaco.Nurt) | 0.1.16 | Dariusz Naharnowicz | Command shell and language where every change can be undone |
+| 2026-12-31 16:06:36 | [TesseractOCR.HOCR.Tesseract](https://www.nuget.org/packages/TesseractOCR.HOCR.Tesseract) | 1.0.0 | Kees van Spelde | Integration between TesseractOCR pages and the independent hOCR model. |
+| 2026-12-31 16:06:38 | [TesseractOCR.Barcodes.Tesseract](https://www.nuget.org/packages/TesseractOCR.Barcodes.Tesseract) | 1.0.0 | Kees van Spelde | Barcode-aware TesseractOCR workflows for SkiaSharp images. |
+| 2026-12-31 16:06:57 | [ImageFormatter.AzureBlob](https://www.nuget.org/packages/ImageFormatter.AzureBlob) | 10.0.0 | Aron Marinelli | Azure Blob Storage image source for ImageFormatter. |
 
 ## Data source
 

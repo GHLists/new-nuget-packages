@@ -1,0 +1,34 @@
+created_at,package,version,authors,description
+2026-12-31T15:20:06.353Z,Xena.Ubl21.Tdd.Om,1.1.0,Jakub Vrbata,"The Peppol Tax Data Document (TDD) of Oman in .NET: typed classes of the TDD schema, built on the UBL 2.1 classes of Xena.Ubl21, read and written with XML schema validation, the invoice UUID of Oman, a builder that makes the TDD of a UBL invoice or credit note, and validation by the official Schema…"
+2026-12-31T15:20:07.07Z,Xena.Ubl21.Tdd.Vida,1.1.0,Jakub Vrbata,"The Peppol ViDA (VAT in the Digital Age) pilot Tax Data Document (TDD) in .NET: typed classes of the TDD 1.0.0 and 1.1.0 schemas, built on the UBL 2.1 classes of Xena.Ubl21, read and written with XML schema validation, a builder that makes the ViDA pilot TDD 1.1.0 of a UBL invoice or credit note, a…"
+2026-12-31T15:20:07.537Z,Xena.Ubl21.Tdd,1.1.0,Jakub Vrbata,"The common part of the Peppol Tax Data Document (TDD) packages of Xena.Ubl21 (Xena.Ubl21.Tdd.Vida, .Sk, .Om, .Uae): the base of the TDD builders (build log, Peppol participant identifiers, builders of the UBL parts of a reported document), rule sets that validate a TDD by its XML schema and its off…"
+2026-12-31T15:20:07.993Z,Xena.Ubl21.Tdd.Uae,1.1.0,Jakub Vrbata,"The Peppol Tax Data Document (TDD) of the United Arab Emirates in .NET: typed classes of the TDD schema, built on the UBL 2.1 classes of Xena.Ubl21, read and written with XML schema validation, a builder that makes the TDD of a UBL invoice or credit note, and validation by the official Schematron r…"
+2026-12-31T15:20:08.537Z,Xena.Ubl21.Tdd.Sk,1.1.0,Jakub Vrbata,"The Peppol Tax Data Document (TDD) of the Slovak Republic in .NET: typed classes of the TDD schema, built on the UBL 2.1 classes of Xena.Ubl21, read and written with XML schema validation, a builder that makes the Slovak TDD 1.1.0 of a UBL invoice or credit note, and validation by the official Sche…"
+2026-12-31T15:20:21.73Z,ServiceBusLite.Testcontainers,0.3.0,Tom Biddulph,Run a local Service Bus Lite container with Testcontainers for .NET.
+2026-12-31T15:23:25.563Z,RiceMath.Helmholtz,0.1.2,Kevin J. Rice,C# binding of the RiceMath Helmholtz C library.
+2026-12-31T15:24:03.193Z,ImageFormatter.AspNetCore,10.0.0,Aron Marinelli,ASP.NET Core middleware that resizes and converts images on request.
+2026-12-31T15:24:03.49Z,ImageFormatter.Imaging,10.0.0,Aron Marinelli,"The JPEG, PNG, GIF and WebP codecs and the resizer behind ImageFormatter, in managed code. Has no public API of its own yet. Install ImageFormatter.AspNetCore."
+2026-12-31T15:24:03.78Z,ImageFormatter.Signing,10.0.0,Aron Marinelli,Sign and verify ImageFormatter addresses with rotating HMAC keys.
+2026-12-31T15:24:04.057Z,ImageFormatter,10.0.0,Aron Marinelli,"Parameters, presets, sources, caching and the processing pipeline behind ImageFormatter."
+2026-12-31T15:29:52.667Z,MinimalKafka.PostgreSQL,0.19.0-alpha004,Patrick Evers,"MinimalKafka is a lightweight .NET library for Kafka consumers and producers with minimal API-style ergonomics, middleware pipelines, built-in resilience (retry/dead-letter), correlation ID propagation, and flexible serialization support."
+2026-12-31T15:34:00.123Z,ShotNoTrack.Core,0.2.0,WinFunan,"Core library for Shot No Track: a local-first, plausible-deniability encrypted container and media storage using ML-KEM-768 (default) or ML-KEM-1024 (creation-time option), AES-256-GCM and Argon2id (standard or enhanced creation-time option). Not independently security-audited."
+2026-12-31T15:40:12.483Z,Nantuc.Hosting,0.53.0,RomanyPe,Package Description
+2026-12-31T15:40:13.547Z,Nantuc.Hosting.Extensions,0.53.0,RomanyPe,Package Description
+2026-12-31T15:47:03.05Z,Hits.DataBase,1.0.0,XQ,"Lightweight ADO.NET extensions for MySQL, SQL Server and SQLite. Write SQL directly with parameter binding, typed results, synchronous and asynchronous queries, streaming, batch writes and transactions. Choose your own database driver. The core library adds no third-party runtime package dependenci…"
+2026-12-31T15:48:35.39Z,dvlup.linux-arm64,0.1.0,dvlup,"The dvlup command line: sign in, pull a skill plan, verify and submit each step."
+2026-12-31T15:48:39.177Z,dvlup.linux-x64,0.1.0,dvlup,"The dvlup command line: sign in, pull a skill plan, verify and submit each step."
+2026-12-31T15:48:43.433Z,dvlup.osx-arm64,0.1.0,dvlup,"The dvlup command line: sign in, pull a skill plan, verify and submit each step."
+2026-12-31T15:48:47.927Z,dvlup.osx-x64,0.1.0,dvlup,"The dvlup command line: sign in, pull a skill plan, verify and submit each step."
+2026-12-31T15:48:51.877Z,dvlup.win-arm64,0.1.0,dvlup,"The dvlup command line: sign in, pull a skill plan, verify and submit each step."
+2026-12-31T15:48:56.483Z,dvlup.win-x64,0.1.0,dvlup,"The dvlup command line: sign in, pull a skill plan, verify and submit each step."
+2026-12-31T15:48:57.723Z,dvlup,0.1.0,dvlup,"The dvlup command line: sign in, pull a skill plan, verify and submit each step."
+2026-12-31T15:53:00.377Z,A2ac.Sdk,0.1.1,A2ac,Official .NET SDK for the A2AC Skills Marketplace and JobEscrow APIs.
+2026-12-31T15:56:16.54Z,Anch.Workflow.Building,4.1.0,Anch,Anch.Framework library
+2026-12-31T15:56:17.313Z,Anch.Workflow.Persistence,4.1.0,Anch,Anch.Framework library
+2026-12-31T15:56:17.977Z,Anch.Workflow.Persistence.Inline,4.1.0,Anch,Anch.Framework library
+2026-12-31T15:56:18.66Z,Anch.Workflow.Persistence.Memory,4.1.0,Anch,Anch.Framework library
+2026-12-31T15:56:19.51Z,Anch.Workflow.States,4.1.0,Anch,Anch.Framework library
+2026-12-31T16:04:05.197Z,Danaco.Nurt,0.1.16,Dariusz Naharnowicz,Command shell and language where every change can be undone
+2026-12-31T16:06:36.343Z,TesseractOCR.HOCR.Tesseract,1.0.0,Kees van Spelde,Integration between TesseractOCR pages and the independent hOCR model.
+2026-12-31T16:06:38.153Z,TesseractOCR.Barcodes.Tesseract,1.0.0,Kees van Spelde,Barcode-aware TesseractOCR workflows for SkiaSharp images.
+2026-12-31T16:06:57.797Z,ImageFormatter.AzureBlob,10.0.0,Aron Marinelli,Azure Blob Storage image source for ImageFormatter.
