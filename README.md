@@ -12,26 +12,61 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 17:19 UTC
+## Latest list — 2027-01-01 18:18 UTC
 
-New packages created between 2027-01-01 16:19 UTC and 2027-01-01 17:19 UTC.
+New packages created between 2027-01-01 17:19 UTC and 2027-01-01 18:18 UTC.
 
-[Full CSV](data/new-nuget-packages-2027-01-01T17-19-15-041449Z.csv)
+[Full CSV](data/new-nuget-packages-2027-01-01T18-18-55-642755Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2027-01-01 16:20:16 | [Doo.Logging.Sql.Common](https://www.nuget.org/packages/Doo.Logging.Sql.Common) | 0.5.0-beta | Doo工作室 | Doo.Logging shared SQL reader base: unified query/tail/follow/count logic with… |
-| 2027-01-01 16:32:06 | [Qavren.Edge.Ingestion.Rag](https://www.nuget.org/packages/Qavren.Edge.Ingestion.Rag) | 1.1.0 | Qavren Solutions LLC | Request-scoped retrieval and citations over Qavren.Edge ingestion collections. |
-| 2027-01-01 16:40:52 | [Hits.Logging](https://www.nuget.org/packages/Hits.Logging) | 1.2.0 | XQ | Hits.Logging 轻量级 .NET 日志组件，支持分类目录、结构化日志、异步批量写入和滚动归档。 |
-| 2027-01-01 16:41:19 | [Hits.Logging.Extensions.Logging](https://www.nuget.org/packages/Hits.Logging.Extensions.Logging) | 1.2.0 | XQ | 支持通过微软 DI 注入原生 Hits.Logging.Logger，并通过 Microsoft.Extensions.Logging 写入分类日志、结构化属… |
-| 2027-01-01 16:45:09 | [WJb.AI](https://www.nuget.org/packages/WJb.AI) | 1.0.0-alpha | UkrGuru | Reserved package name for future WJb.AI development. This package currently con… |
-| 2027-01-01 16:58:00 | [LiteDS.Icons](https://www.nuget.org/packages/LiteDS.Icons) | 0.0.3 | Rahman HP | 1,293 free icons for WinUI 3 in Stroke, Solid and Twotone, drawn on a 24px grid… |
-| 2027-01-01 16:59:30 | [LiteDS.Logos](https://www.nuget.org/packages/LiteDS.Logos) | 0.0.3 | Rahman HP | Brand logos as a WinUI 3 control: 1,981 brands, 2,516 logos, icon and wordmark. |
-| 2027-01-01 17:01:15 | [FSharp.Wasm.Forecast](https://www.nuget.org/packages/FSharp.Wasm.Forecast) | 0.2.8-preview | The fsharp-wasm contributors | A named driver model over months, quarters and years: formulas by row name, fol… |
-| 2027-01-01 17:04:53 | [AgredoApplication.AppBridge](https://www.nuget.org/packages/AgredoApplication.AppBridge) | 0.1.0 | Agredo | Lists that one app leaves for another app of the same developer on the same dev… |
-| 2027-01-01 17:04:54 | [AgredoApplication.Maui.AppBridge](https://www.nuget.org/packages/AgredoApplication.Maui.AppBridge) | 0.1.0 | Agredo | Lets the .NET MAUI apps of one developer leave data for each other on the same… |
-| 2027-01-01 17:09:21 | [IT.Tangdao.Bridge](https://www.nuget.org/packages/IT.Tangdao.Bridge) | 0.0.1 | liuxin | 一个通信工具类库包 |
-| 2027-01-01 17:10:30 | [Pomme.CoreServices](https://www.nuget.org/packages/Pomme.CoreServices) | 1.0.0 | Alexandre Mutel | Core Services and Security bindings for .NET on macOS. |
+| 2027-01-01 17:28:52 | [DuoPlusMarketNotes](https://www.nuget.org/packages/DuoPlusMarketNotes) | 0.1.0 | Ethan Zhang | Weekly device-isolation checklist for multi-storefront cloud-phone sellers. One… |
+| 2027-01-01 17:29:43 | [Morion.Graphics.Codecs.Avc](https://www.nuget.org/packages/Morion.Graphics.Codecs.Avc) | 1.2.0 | Morion | Standalone zero-dependency pure-managed .NET 10 NativeAOT ITU-T H.264 (AVC / av… |
+| 2027-01-01 17:29:46 | [Morion.Graphics.Codecs.Exr](https://www.nuget.org/packages/Morion.Graphics.Codecs.Exr) | 1.2.0 | Morion | Standalone zero-dependency pure-managed .NET 10 NativeAOT OpenEXR 2.0 Scanline… |
+| 2027-01-01 17:29:50 | [Morion.Graphics.Codecs.Jp2](https://www.nuget.org/packages/Morion.Graphics.Codecs.Jp2) | 1.2.0 | Morion | Standalone zero-dependency pure-managed .NET 10 NativeAOT ISO/IEC 15444-1 JPEG… |
+| 2027-01-01 17:29:55 | [Morion.Graphics.Codecs.Tiff](https://www.nuget.org/packages/Morion.Graphics.Codecs.Tiff) | 1.2.0 | Morion | Standalone zero-dependency pure-managed .NET 10 NativeAOT TIFF 6.0 and BigTIFF… |
+| 2027-01-01 17:30:00 | [Morion.Graphics.Hardware.Cuda](https://www.nuget.org/packages/Morion.Graphics.Hardware.Cuda) | 1.2.0 | Morion | Optional NativeAOT NVIDIA CUDA hardware video codec backend for Morion.Graphics… |
+| 2027-01-01 17:30:03 | [Morion.Graphics.Photo](https://www.nuget.org/packages/Morion.Graphics.Photo) | 1.2.0 | Morion | Optional pure-managed, zero-dependency NativeAOT photo editing and edge-preserv… |
+| 2027-01-01 17:30:07 | [Morion.Graphics.Views.Avalonia](https://www.nuget.org/packages/Morion.Graphics.Views.Avalonia) | 1.2.0 | Morion | Zero-unsafe Avalonia UI canvas control and WriteableBitmap bridge for Morion.Gr… |
+| 2027-01-01 17:30:09 | [Morion.Graphics.Views.Maui](https://www.nuget.org/packages/Morion.Graphics.Views.Maui) | 1.2.0 | Morion | Cross-platform .NET MAUI canvas view and zero-dependency ImageSource converter… |
+| 2027-01-01 17:30:12 | [Morion.Graphics.Views.Unity](https://www.nuget.org/packages/Morion.Graphics.Views.Unity) | 1.2.0 | Morion | Zero-dependency, NativeAOT-compatible SIMD raw texture bridge between Morion.Gr… |
+| 2027-01-01 17:38:05 | [DylansTechStack.Pro.Webhooks](https://www.nuget.org/packages/DylansTechStack.Pro.Webhooks) | 0.109.0 | Dylan Snel | Signs the body of a request with HMAC-SHA256, checks the signature or the fixed… |
+| 2027-01-01 17:38:24 | [PowerTraces.Kafka](https://www.nuget.org/packages/PowerTraces.Kafka) | 4.8.0 | PowerTraces contributors | Traces Kafka messages sent and handled with Confluent.Kafka, each in the trace… |
+| 2027-01-01 17:38:26 | [PowerTraces.Hangfire](https://www.nuget.org/packages/PowerTraces.Hangfire) | 4.8.0 | PowerTraces contributors | Traces Hangfire jobs: AddPowerTraces().AddHangfireTracing() records every run o… |
+| 2027-01-01 17:38:29 | [PowerTraces.Redis](https://www.nuget.org/packages/PowerTraces.Redis) | 4.8.0 | PowerTraces contributors | Traces Redis commands sent with StackExchange.Redis without flooding the trace:… |
+| 2027-01-01 17:41:44 | [Kern.Contrib.Admin](https://www.nuget.org/packages/Kern.Contrib.Admin) | 0.0.1 | Kern Contributors | Official kern-contrib fail-closed operational dashboard package for Kern monoli… |
+| 2027-01-01 17:48:19 | [JsonSharp.Web](https://www.nuget.org/packages/JsonSharp.Web) | 2.0.0 | Lucas Riechelmann | WebAssembly / HTML5 Canvas host bridge for rendering JsonSharp (.jui.json and C… |
+| 2027-01-01 17:48:28 | [JsonSharp.WinForms](https://www.nuget.org/packages/JsonSharp.WinForms) | 2.0.0 | Lucas Riechelmann | Embeddable WinForms Control host for rendering JsonSharp (.jui.json and C# Flue… |
+| 2027-01-01 17:48:38 | [JsonSharp.Wpf](https://www.nuget.org/packages/JsonSharp.Wpf) | 2.0.0 | Lucas Riechelmann | Embeddable WPF FrameworkElement host for rendering JsonSharp (.jui.json and C#… |
+| 2027-01-01 17:53:26 | [Synesthesia.Level](https://www.nuget.org/packages/Synesthesia.Level) | 2027.101.0 | SynesthesiaDev | Package Description |
+| 2027-01-01 17:53:27 | [Synesthesia.Localization](https://www.nuget.org/packages/Synesthesia.Localization) | 2027.101.0 | SynesthesiaDev | Localization module for the Synesthesia game engine |
+| 2027-01-01 17:53:27 | [Synesthesia.Parsers](https://www.nuget.org/packages/Synesthesia.Parsers) | 2027.101.0 | SynesthesiaDev | File parsers for the Synesthesia game engine |
+| 2027-01-01 17:53:29 | [SynesthesiaDev.Resources](https://www.nuget.org/packages/SynesthesiaDev.Resources) | 2027.101.0 | SynesthesiaDev | Bubled-in resources for the Synesthesia game engine |
+| 2027-01-01 17:56:09 | [DataverseQuery](https://www.nuget.org/packages/DataverseQuery) | 1.0.2 | Delegate | Strongly-typed QueryExpression builder for Dataverse, with a fluent builder pat… |
+| 2027-01-01 17:56:12 | [DStore](https://www.nuget.org/packages/DStore) | 0.1.18 | Kasper Eklander | An embedded SQL database written entirely in C#, for .NET 11 and Native AOT. No… |
+| 2027-01-01 17:56:13 | [DStore.Data](https://www.nuget.org/packages/DStore.Data) | 0.1.18 | Kasper Eklander | ADO.NET provider for DStore, an embedded SQL database written in C#. |
+| 2027-01-01 17:56:13 | [DStore.EntityFrameworkCore](https://www.nuget.org/packages/DStore.EntityFrameworkCore) | 0.1.18 | Kasper Eklander | Entity Framework Core provider for DStore, an embedded SQL database written in… |
+| 2027-01-01 17:56:14 | [DStore.Server](https://www.nuget.org/packages/DStore.Server) | 0.1.18 | Kasper Eklander | Serves a DStore database to PostgreSQL clients. |
+| 2027-01-01 17:57:50 | [SwilleyLabs.Atomic.Engine.Lucene](https://www.nuget.org/packages/SwilleyLabs.Atomic.Engine.Lucene) | 1.2.0 | Robert Swilley | Lucene-based indexing engine for Atomic, providing full-text search and rebuild… |
+| 2027-01-01 17:57:50 | [SwilleyLabs.Atomic.Application](https://www.nuget.org/packages/SwilleyLabs.Atomic.Application) | 1.2.0 | Robert Swilley | Application-level services and orchestration for Atomic, implementing use cases… |
+| 2027-01-01 17:57:51 | [SwilleyLabs.Atomic.Core](https://www.nuget.org/packages/SwilleyLabs.Atomic.Core) | 1.2.0 | Robert Swilley | Atomic.Core contains the foundational domain types and abstractions for Atomic… |
+| 2027-01-01 17:57:52 | [SwilleyLabs.Atomic](https://www.nuget.org/packages/SwilleyLabs.Atomic) | 1.2.0 | Robert Swilley | The atomic command: a local-first knowledge system that indexes your markdown n… |
+| 2027-01-01 18:03:12 | [Fuaran.Route](https://www.nuget.org/packages/Fuaran.Route) | 0.1.0 | Andrew J. Willshire | Every route an application serves as one row of a table held as data: a closed… |
+| 2027-01-01 18:03:13 | [Fuaran.Route.AspNetCore](https://www.nuget.org/packages/Fuaran.Route.AspNetCore) | 0.1.0 | Andrew J. Willshire | Serves a Fuaran.Route table on Kestrel. It hands the decision each request as t… |
+| 2027-01-01 18:03:13 | [Fuaran.Route.Identity](https://www.nuget.org/packages/Fuaran.Route.Identity) | 0.1.0 | Andrew J. Willshire | Gives a Fuaran.Route table on Kestrel the sessions of Fuaran.Identity: who a re… |
+| 2027-01-01 18:03:14 | [Fuaran.Route.Testing](https://www.nuget.org/packages/Fuaran.Route.Testing) | 0.1.0 | Andrew J. Willshire | For tests: a Fuaran.Transport IHttpTransport that serves a Fuaran.Route table i… |
+| 2027-01-01 18:11:49 | [VindurMarine.Can](https://www.nuget.org/packages/VindurMarine.Can) | 0.1.0 | Vindur Marine | CAN frame model for .NET 10 with standard and extended identifiers, payload byt… |
+| 2027-01-01 18:12:01 | [VindurMarine.Nmea2000](https://www.nuget.org/packages/VindurMarine.Nmea2000) | 0.1.0 | Vindur Marine | NMEA 2000 PGN encoding, decoding and fast-packet handling for .NET 10. Generate… |
+| 2027-01-01 18:12:11 | [Docent.Reranking.Local](https://www.nuget.org/packages/Docent.Reranking.Local) | 0.6.0 | iyulab | Lets docent put the first results of a search in a better order with a model in… |
+| 2027-01-01 18:12:16 | [Docent.PageReading.Local](https://www.nuget.org/packages/Docent.PageReading.Local) | 0.6.0 | iyulab | Lets docent read scanned pages and pages that are pictures inside your process,… |
+| 2027-01-01 18:12:43 | [RmlUiSharp.Direct3D11](https://www.nuget.org/packages/RmlUiSharp.Direct3D11) | 0.1.1-preview | RmlUiSharp.Direct3D11 | Direct3D 11 native renderer for RmlUiSharp on Windows. |
+| 2027-01-01 18:12:49 | [RmlUiSharp.Lua](https://www.nuget.org/packages/RmlUiSharp.Lua) | 0.1.1-preview | RmlUiSharp.Lua | RmlUiSharp scripting for Lua 5.4. Reference only one Lua package per applicatio… |
+| 2027-01-01 18:12:51 | [RmlUiSharp.Lua51](https://www.nuget.org/packages/RmlUiSharp.Lua51) | 0.1.1-preview | RmlUiSharp.Lua51 | RmlUiSharp scripting for Lua 5.1. Reference only one Lua package per applicatio… |
+| 2027-01-01 18:12:54 | [RmlUiSharp.Lua53](https://www.nuget.org/packages/RmlUiSharp.Lua53) | 0.1.1-preview | RmlUiSharp.Lua53 | RmlUiSharp scripting for Lua 5.3. Reference only one Lua package per applicatio… |
+| 2027-01-01 18:12:56 | [RmlUiSharp.Lua55](https://www.nuget.org/packages/RmlUiSharp.Lua55) | 0.1.1-preview | RmlUiSharp.Lua55 | RmlUiSharp scripting for Lua 5.5. Reference only one Lua package per applicatio… |
+| 2027-01-01 18:12:58 | [RmlUiSharp.LuaJit](https://www.nuget.org/packages/RmlUiSharp.LuaJit) | 0.1.1-preview | RmlUiSharp.LuaJit | RmlUiSharp scripting for LuaJIT. Reference only one Lua package per application. |
+| 2027-01-01 18:13:02 | [RmlUiSharp.OpenGL](https://www.nuget.org/packages/RmlUiSharp.OpenGL) | 0.1.1-preview | RmlUiSharp.OpenGL | OpenGL 2 and OpenGL 3 native renderers for RmlUiSharp. |
+| 2027-01-01 18:13:10 | [RmlUiSharp.Vulkan](https://www.nuget.org/packages/RmlUiSharp.Vulkan) | 0.1.1-preview | RmlUiSharp.Vulkan | Vulkan rendering for RmlUiSharp using host-owned devices, render passes and com… |
 
 ## Data source
 
