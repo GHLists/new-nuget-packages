@@ -12,31 +12,38 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 20:21 UTC
+## Latest list — 2027-01-01 21:21 UTC
 
-New packages created between 2027-01-01 19:22 UTC and 2027-01-01 20:21 UTC.
+New packages created between 2027-01-01 20:21 UTC and 2027-01-01 21:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2027-01-01T20-21-49-77062Z.csv)
+[Full CSV](data/new-nuget-packages-2027-01-01T21-21-44-169132Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2027-01-01 19:35:56 | [DrawnUi.Android.Add3d](https://www.nuget.org/packages/DrawnUi.Android.Add3d) | 11.0.1 | Nick Kovalsky aka AppoMobi an… | 3D models in a DrawnUI screen of an Android app, no MAUI needed: glTF scenes wi… |
-| 2027-01-01 19:36:30 | [DrawnUi.MacCatalyst.Add3d](https://www.nuget.org/packages/DrawnUi.MacCatalyst.Add3d) | 11.0.1 | Nick Kovalsky aka AppoMobi an… | 3D models in a DrawnUI screen of a .NET Mac Catalyst app, no MAUI needed: glTF… |
-| 2027-01-01 19:37:14 | [DrawnUi.MacOS.Add3d](https://www.nuget.org/packages/DrawnUi.MacOS.Add3d) | 11.0.1 | Nick Kovalsky aka AppoMobi an… | 3D models in a DrawnUI screen of a native macOS (AppKit) app, no MAUI needed: g… |
-| 2027-01-01 19:38:30 | [SeedCopilot.Mcp](https://www.nuget.org/packages/SeedCopilot.Mcp) | 0.1.0-beta | aarbla01 | One-shot, ledger-tracked content seed migrations exposed as an MCP server. |
-| 2027-01-01 19:38:31 | [DrawnUi.iOS.Add3d](https://www.nuget.org/packages/DrawnUi.iOS.Add3d) | 11.0.1 | Nick Kovalsky aka AppoMobi an… | 3D models in a DrawnUI screen of an iOS app, no MAUI needed: glTF scenes with s… |
-| 2027-01-01 19:38:45 | [SignalKNet.Core.Contracts](https://www.nuget.org/packages/SignalKNet.Core.Contracts) | 0.1.1 | SignalKNet Contributors | Configuration contracts and Signal K path matching for SignalKNet. |
-| 2027-01-01 19:44:37 | [Bielu.Microservices.Orchestrator.Gateway.Contracts](https://www.nuget.org/packages/Bielu.Microservices.Orchestrator.Gateway.Contracts) | 1.1.0 | bielu | Bielu.Microservices.Orchestrator.Gateway.Contracts - Shared models for gateway… |
-| 2027-01-01 19:44:38 | [Bielu.Microservices.Orchestrator.Gateway.Registration](https://www.nuget.org/packages/Bielu.Microservices.Orchestrator.Gateway.Registration) | 1.1.0 | bielu | Bielu.Microservices.Orchestrator.Gateway.Registration - Client library for auto… |
-| 2027-01-01 19:47:28 | [RapidClustering.KMedoids](https://www.nuget.org/packages/RapidClustering.KMedoids) | 0.1.0 | Thobias Bonnard | k-medoids clustering for large data sets, with any distance function and a memo… |
-| 2027-01-01 19:55:11 | [SignalKNet.Core.State](https://www.nuget.org/packages/SignalKNet.Core.State) | 0.1.1 | SignalKNet Contributors | Signal K state tree, source metadata and embedded metadata defaults for SignalK… |
-| 2027-01-01 19:55:13 | [SignalKNet.Core.Pipeline](https://www.nuget.org/packages/SignalKNet.Core.Pipeline) | 0.1.1 | SignalKNet Contributors | Signal K delta processing, source priorities and filtering for SignalKNet. |
-| 2027-01-01 19:55:14 | [SignalKNet.Plugin.Sdk](https://www.nuget.org/packages/SignalKNet.Plugin.Sdk) | 0.1.1 | SignalKNet Contributors | Build native .NET 10 plugins for the SignalKNet server. |
-| 2027-01-01 19:58:21 | [Snippets.SizeCatalog](https://www.nuget.org/packages/Snippets.SizeCatalog) | 1.5.1 | Snippets.SizeCatalog | Parallel file and recursive directory size inventories backed by SQLite. |
-| 2027-01-01 19:58:38 | [Snippets.SizeCatalog.Viewer](https://www.nuget.org/packages/Snippets.SizeCatalog.Viewer) | 1.5.1 | SizeCatalog.Viewer | Explore SizeCatalog SQLite inventories by device, directory and file. |
-| 2027-01-01 20:02:12 | [LiteDS.Tokens](https://www.nuget.org/packages/LiteDS.Tokens) | 0.0.3 | Rahman Haryanto | Lite Design System tokens for WinUI 3: colors and brushes in Light and Dark, sp… |
-| 2027-01-01 20:02:14 | [LiteDS.Components](https://www.nuget.org/packages/LiteDS.Components) | 0.0.3 | Rahman Haryanto | Lite Design System components for WinUI 3: the system controls in Lite colors,… |
-| 2027-01-01 20:02:16 | [LiteDS.Blocks](https://www.nuget.org/packages/LiteDS.Blocks) | 0.0.3 | Rahman Haryanto | Lite Design System blocks for WinUI 3: 110 ready screens and dialogs such as si… |
+| 2027-01-01 20:24:46 | [Markwardt.LiveAi.Speech](https://www.nuget.org/packages/Markwardt.LiveAi.Speech) | 3.0.0 | Chris Markwardt | Turns recorded speech into text with Whisper on this machine, as a companion of… |
+| 2027-01-01 20:24:46 | [Markwardt.LiveAi.Files](https://www.nuget.org/packages/Markwardt.LiveAi.Files) | 3.0.0 | Chris Markwardt | Finds, searches, lists and copies files where the commands of an AI run, as a c… |
+| 2027-01-01 20:31:02 | [rSheetDoc](https://www.nuget.org/packages/rSheetDoc) | 1.0.0-preview | RudraxLab | Forward-only .NET API that writes Excel .xlsx workbooks, CSV and JSON through t… |
+| 2027-01-01 20:31:34 | [VindurMarine.HelmBench.Abstractions](https://www.nuget.org/packages/VindurMarine.HelmBench.Abstractions) | 0.1.0 | Vindur | Version 1 device plug-in contracts for the HelmBench simulator. The host suppli… |
+| 2027-01-01 20:34:04 | [PyNet.Modules.Ansible.Posix](https://www.nuget.org/packages/PyNet.Modules.Ansible.Posix) | 3.0.0 | Roman Lytvyn | The ansible.posix collection for PyNet.Modules.Ansible: sysctl, selinux, mount… |
+| 2027-01-01 20:34:21 | [PyNet.Modules.Ansible.Crypto](https://www.nuget.org/packages/PyNet.Modules.Ansible.Crypto) | 3.8.0 | Roman Lytvyn | The community.crypto collection for PyNet.Modules.Ansible: modules and filters. |
+| 2027-01-01 20:34:39 | [PyNet.Modules.Ansible.Kubernetes](https://www.nuget.org/packages/PyNet.Modules.Ansible.Kubernetes) | 8.0.0 | Roman Lytvyn | The kubernetes.core collection for PyNet.Modules.Ansible: Helm and Kubernetes r… |
+| 2027-01-01 20:34:42 | [PyNet.Modules.Ansible.Utils](https://www.nuget.org/packages/PyNet.Modules.Ansible.Utils) | 6.1.1 | Roman Lytvyn | The ansible.utils collection for PyNet.Modules.Ansible: filters and tests. |
+| 2027-01-01 20:37:20 | [PyNet.Modules.Ansible.Cli](https://www.nuget.org/packages/PyNet.Modules.Ansible.Cli) | 2.18.20 | Roman Lytvyn | The ansible-playbook command line for .NET: runs unmodified Ansible playbooks o… |
+| 2027-01-01 20:43:20 | [Skidbladnir.Locking.Abstractions](https://www.nuget.org/packages/Skidbladnir.Locking.Abstractions) | 3.0.0 | Klabukov Erik | Locking abstractions, universal lock service and in-memory implementation |
+| 2027-01-01 20:43:21 | [Skidbladnir.Locking.MongoDB](https://www.nuget.org/packages/Skidbladnir.Locking.MongoDB) | 3.0.0 | Klabukov Erik | Distributed locking using MongoDB |
+| 2027-01-01 20:43:22 | [Skidbladnir.Locking.Redis](https://www.nuget.org/packages/Skidbladnir.Locking.Redis) | 3.0.0 | Klabukov Erik | Distributed locking using Redis and RedLock |
+| 2027-01-01 20:43:25 | [Skidbladnir.Messaging.InMemory](https://www.nuget.org/packages/Skidbladnir.Messaging.InMemory) | 3.0.0 | Skidbladnir.Messaging.InMemory | Messaging Implementation using an in-memory bus |
+| 2027-01-01 20:43:26 | [Skidbladnir.Messaging.MongoDB](https://www.nuget.org/packages/Skidbladnir.Messaging.MongoDB) | 3.0.0 | Skidbladnir.Messaging.MongoDB | Messaging Implementation using MongoDB |
+| 2027-01-01 20:45:20 | [Majorsilence.PdfWidget.FormsPdf](https://www.nuget.org/packages/Majorsilence.PdfWidget.FormsPdf) | 2.1.1 | Majorsilence | FormsPdf is a control for displaying PDF files in a Majorsilence.Forms applicat… |
+| 2027-01-01 20:51:05 | [DotnetMcp.Server](https://www.nuget.org/packages/DotnetMcp.Server) | 0.1.0 | Puneet Grover | MCP server that lets AI agents build, test, and run EF Core migrations on .NET… |
+| 2027-01-01 20:54:50 | [ikon-standalone](https://www.nuget.org/packages/ikon-standalone) | 0.0.1 | IKON | This package is empty. IKON registered its name so that nobody else can publish… |
+| 2027-01-01 20:55:32 | [WpfLinks](https://www.nuget.org/packages/WpfLinks) | 1.0.0 | rtxvrr | Draw connections between existing WPF controls using a mouse gesture and a bind… |
+| 2027-01-01 20:56:43 | [LaraSharp](https://www.nuget.org/packages/LaraSharp) | 0.1.0 | LaraSharp | Laravel-inspired application setup, routing, authentication, and migrations for… |
+| 2027-01-01 21:07:39 | [PyNet.Collections.Kubernetes.Core](https://www.nuget.org/packages/PyNet.Collections.Kubernetes.Core) | 8.0.1 | Roman Lytvyn | The kubernetes.core collection for PyNet.Modules.Ansible: Helm and Kubernetes r… |
+| 2027-01-01 21:07:53 | [FastCSharp.HealthChecks](https://www.nuget.org/packages/FastCSharp.HealthChecks) | 1.0.0 | João Pereira | Uses the health reports of FastCSharp publishers, subscribers, circuit breakers… |
+| 2027-01-01 21:14:01 | [PyNet.Collections.Ansible.Posix](https://www.nuget.org/packages/PyNet.Collections.Ansible.Posix) | 3.0.1 | Roman Lytvyn | The ansible.posix collection for PyNet.Modules.Ansible: sysctl, selinux, mount… |
+| 2027-01-01 21:14:06 | [PyNet.Collections.Ansible.Utils](https://www.nuget.org/packages/PyNet.Collections.Ansible.Utils) | 6.1.1.1 | Roman Lytvyn | The ansible.utils collection for PyNet.Modules.Ansible: filters and tests. |
+| 2027-01-01 21:16:09 | [PyNet.Collections.Community.Crypto](https://www.nuget.org/packages/PyNet.Collections.Community.Crypto) | 3.8.1 | Roman Lytvyn | The community.crypto collection for PyNet.Modules.Ansible: modules and filters. |
 
 ## Data source
 

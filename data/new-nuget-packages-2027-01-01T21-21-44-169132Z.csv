@@ -1,0 +1,25 @@
+created_at,package,version,authors,description
+2027-01-01T20:24:46.01Z,Markwardt.LiveAi.Speech,3.0.0,Chris Markwardt,"Turns recorded speech into text with Whisper on this machine, as a companion of Markwardt.LiveAi: the text can be sent to a session as a prompt. The model is downloaded the first time it is needed."
+2027-01-01T20:24:46.667Z,Markwardt.LiveAi.Files,3.0.0,Chris Markwardt,"Finds, searches, lists and copies files where the commands of an AI run, as a companion of Markwardt.LiveAi for workspaces on another machine or in a container: only what the AI gets to see goes back to the library. Started by the library, not by hand."
+2027-01-01T20:31:02.693Z,rSheetDoc,1.0.0-preview,RudraxLab,"Forward-only .NET API that writes Excel .xlsx workbooks, CSV and JSON through three engines (SpreadCheetah streaming, ClosedXML, Open XML SDK) and reads .xlsx and CSV back."
+2027-01-01T20:31:34.037Z,VindurMarine.HelmBench.Abstractions,0.1.0,Vindur,Version 1 device plug-in contracts for the HelmBench simulator. The host supplies the runtime assembly.
+2027-01-01T20:34:04.073Z,PyNet.Modules.Ansible.Posix,3.0.0,Roman Lytvyn,"The ansible.posix collection for PyNet.Modules.Ansible: sysctl, selinux, mount and synchronize."
+2027-01-01T20:34:21.13Z,PyNet.Modules.Ansible.Crypto,3.8.0,Roman Lytvyn,The community.crypto collection for PyNet.Modules.Ansible: modules and filters.
+2027-01-01T20:34:39.53Z,PyNet.Modules.Ansible.Kubernetes,8.0.0,Roman Lytvyn,The kubernetes.core collection for PyNet.Modules.Ansible: Helm and Kubernetes resource modules.
+2027-01-01T20:34:42.903Z,PyNet.Modules.Ansible.Utils,6.1.1,Roman Lytvyn,The ansible.utils collection for PyNet.Modules.Ansible: filters and tests.
+2027-01-01T20:37:20.227Z,PyNet.Modules.Ansible.Cli,2.18.20,Roman Lytvyn,"The ansible-playbook command line for .NET: runs unmodified Ansible playbooks on the PyNet.Modules.Ansible engine with the posix, general, crypto, utils and kubernetes collections built in."
+2027-01-01T20:43:20.76Z,Skidbladnir.Locking.Abstractions,3.0.0,Klabukov Erik,"Locking abstractions, universal lock service and in-memory implementation"
+2027-01-01T20:43:21.837Z,Skidbladnir.Locking.MongoDB,3.0.0,Klabukov Erik,Distributed locking using MongoDB
+2027-01-01T20:43:22.923Z,Skidbladnir.Locking.Redis,3.0.0,Klabukov Erik,Distributed locking using Redis and RedLock
+2027-01-01T20:43:25.193Z,Skidbladnir.Messaging.InMemory,3.0.0,Skidbladnir.Messaging.InMemory,Messaging Implementation using an in-memory bus
+2027-01-01T20:43:26.287Z,Skidbladnir.Messaging.MongoDB,3.0.0,Skidbladnir.Messaging.MongoDB,Messaging Implementation using MongoDB
+2027-01-01T20:45:20.323Z,Majorsilence.PdfWidget.FormsPdf,2.1.1,Majorsilence,FormsPdf is a control for displaying PDF files in a Majorsilence.Forms application.
+2027-01-01T20:51:05.33Z,DotnetMcp.Server,0.1.0,Puneet Grover,"MCP server that lets AI agents build, test, and run EF Core migrations on .NET projects, returning structured results."
+2027-01-01T20:54:50.847Z,ikon-standalone,0.0.1,IKON,This package is empty. IKON registered its name so that nobody else can publish under it.
+2027-01-01T20:55:32.807Z,WpfLinks,1.0.0,rtxvrr,Draw connections between existing WPF controls using a mouse gesture and a bindable collection.
+2027-01-01T20:56:43.08Z,LaraSharp,0.1.0,LaraSharp,"Laravel-inspired application setup, routing, authentication, and migrations for ASP.NET Core."
+2027-01-01T21:07:39.69Z,PyNet.Collections.Kubernetes.Core,8.0.1,Roman Lytvyn,The kubernetes.core collection for PyNet.Modules.Ansible: Helm and Kubernetes resource modules.
+2027-01-01T21:07:53.72Z,FastCSharp.HealthChecks,1.0.0,João Pereira,"Uses the health reports of FastCSharp publishers, subscribers, circuit breakers and pools in the health checks of .NET and ASP.NET Core."
+2027-01-01T21:14:01.52Z,PyNet.Collections.Ansible.Posix,3.0.1,Roman Lytvyn,"The ansible.posix collection for PyNet.Modules.Ansible: sysctl, selinux, mount and synchronize."
+2027-01-01T21:14:06.873Z,PyNet.Collections.Ansible.Utils,6.1.1.1,Roman Lytvyn,The ansible.utils collection for PyNet.Modules.Ansible: filters and tests.
+2027-01-01T21:16:09.007Z,PyNet.Collections.Community.Crypto,3.8.1,Roman Lytvyn,The community.crypto collection for PyNet.Modules.Ansible: modules and filters.
