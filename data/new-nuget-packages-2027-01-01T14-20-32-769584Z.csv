@@ -1,0 +1,31 @@
+created_at,package,version,authors,description
+2027-01-01T13:25:45.763Z,Beep.DAL.OM,1.0.8,Beep,Package Description
+2027-01-01T13:29:52.58Z,TSharpVision.FontDesigner,2.0.0,Lubomir Klimes,"TSharpVision Font Designer (svfd): a desktop editor for TVF bitmap fonts, with import, export, inspection and batch commands that need no window."
+2027-01-01T13:29:56.743Z,TSharpVision.ThemeDesigner,2.0.0,Lubomir Klimes,TSharpVision Theme Designer (svtd): a desktop editor with live preview for the styled GPU themes (theme.json) of TSharpVision applications.
+2027-01-01T13:32:03.89Z,D9bolic.Generator.Configuration,0.0.1,D9bolic,Roslyn source generator that materialises configuration-driven scaffolding from a declarative configuration model.
+2027-01-01T13:32:04.537Z,D9bolic.Generator.API.CRUD,0.0.1,D9bolic,"Roslyn source generator that scaffolds CRUD APIs (entities, repositories, controllers and clients) from a declarative model definition."
+2027-01-01T13:32:14.9Z,D9bolic.Holidays.Nager.API.Client,0.0.1,D9bolic,"Strongly typed .NET client for the Nager.Date public holidays REST API, generated with the D9bolic API client generator."
+2027-01-01T13:32:24.157Z,D9bolic.API.Client.Generator.Utils,0.0.1,D9bolic,Shared Roslyn and code-generation utilities for the D9bolic API client generators.
+2027-01-01T13:32:25.233Z,D9bolic.API.Client.Generator.Serialization.JSON.NewtSoft,0.0.1,D9bolic,Serialization plugin for the D9bolic API client generator that emits Newtonsoft.Json based serializers.
+2027-01-01T13:32:25.98Z,D9bolic.API.Client.Generator,0.0.1,D9bolic,"Roslyn source generator that produces strongly typed C# API clients from OpenAPI v3 documents (.client files), with Liquid templates and an extensible plugin model."
+2027-01-01T13:32:26.683Z,D9bolic.API.Client.Generator.Contracts,0.0.1,D9bolic,Shared constants and the plugin marker attribute used by D9bolic API client generators.
+2027-01-01T13:32:27.233Z,D9bolic.API.Client.Contracts,0.0.1,D9bolic,"Shared contracts for generated D9bolic API clients: request, response and middleware abstractions."
+2027-01-01T13:32:27.88Z,D9bolic.API.Client.Generator.Swagger.Flags,0.0.1,D9bolic,"Swashbuckle.AspNetCore.SwaggerGen extensions: flag-aware enum metadata, XML documentation inheritance and OpenAPI document filters."
+2027-01-01T13:32:35.093Z,D9bolic.Atlassian.Jira.Agile.API.Client,0.0.1,D9bolic,"Strongly typed .NET client for the Atlassian Jira Agile (board) REST API, generated with the D9bolic API client generator."
+2027-01-01T13:32:35.863Z,D9bolic.Atlassian.Jira.API.Client,0.0.1,D9bolic,"Strongly typed .NET client for the Atlassian Jira REST API, generated with the D9bolic API client generator."
+2027-01-01T13:41:03.75Z,iSigner.Mvc,1.0.0,Innovative Solution,"Everything an ASP.NET MVC 5 application needs to sign PDFs with iSigner: the browser script (certificate and PIN window, single and bulk signing, token login and enrolment), prepare/complete with restart handling, certificate checks against Nepal's certifying authorities, and signature stamps writt…"
+2027-01-01T13:53:38.71Z,MechFaber.Fem,0.28.0,Argentron Technologies,"Finite element analysis for .NET: stress, displacement, natural frequencies, buckling and heat of solid parts, with a mesh that refines itself where the stress is highest. The engine is in the package and runs in a process of its own. Part of the MechFaber Community project."
+2027-01-01T13:55:48.043Z,D9bolic.API.Prototyping.CRUD,0.0.1,D9bolic,"Roslyn source generator that scaffolds CRUD APIs (entities, repositories, controllers and clients) from a declarative model definition."
+2027-01-01T13:57:09.177Z,DbLive.xunit.v3,3.0.0,ZACoders,Database Deployment and Testing Framework for xunit v3 and .NET
+2027-01-01T13:58:38.02Z,HeroSD-JWT.AspNetCore,3.0.0,KoalaFacts,"ASP.NET Core integration for HeroSD-JWT. Provides authentication middleware, dependency injection extensions, and automatic JWT verification for ASP.NET Core applications using SD-JWT (Selective Disclosure for JSON Web Tokens)."
+2027-01-01T14:00:57.23Z,BinaryVibrance.Cairnel.Client,0.5.0,AtomicBlom,"Sends a game's bug reports to a Cairnel server, and how it is played if the player agrees to that. Nothing is lost while there is no connection."
+2027-01-01T14:00:57.77Z,BinaryVibrance.Cairnel.Tools,0.5.0,AtomicBlom,"Describes a version of a game and uploads it to a Cairnel server, for a deploy to do. A game's own tests can check with it that what the game records fits."
+2027-01-01T14:00:58.26Z,BinaryVibrance.Cairnel.Server,0.5.0,AtomicBlom,"The Cairnel server, for the tests of a game or of its deploy to run in their own process. To install one, see the repository."
+2027-01-01T14:00:58.803Z,BinaryVibrance.Cairnel.Format,0.5.0,AtomicBlom,"What a version of a game and a session of it hold, as Cairnel takes them: describe a version in code, and check that what a game records fits it."
+2027-01-01T14:01:35.91Z,SimpleProxy.Caching,2027.0.0,Robert Perry,Source-generated aspect-oriented programming for .NET 11
+2027-01-01T14:02:02.807Z,SimpleProxy.Diagnostics,2027.0.0,Robert Perry,Source-generated aspect-oriented programming for .NET 11
+2027-01-01T14:02:31.19Z,SimpleProxy.Logging,2027.0.0,Robert Perry,Source-generated aspect-oriented programming for .NET 11
+2027-01-01T14:02:57.83Z,SimpleProxy.UnitOfWork,2027.0.0,Robert Perry,Source-generated aspect-oriented programming for .NET 11
+2027-01-01T14:05:14.91Z,appsettings-check,1.0.0,DimitrieVatra,"Says what appsettings.Production.json really does to appsettings.json: which list entries of the base file stay, and which keys end up as a value and a section at once. Prints key names and places, never values."
+2027-01-01T14:10:16.547Z,Silmoon.Extensions.Hosting,3.1.1,SILMOON,Silmoon SDK
+2027-01-01T14:14:54.917Z,VehicleVision.PleasanterTools.DbClient,0.1.0,"PMC Co., Ltd. IT Solution Div.",プリザンターの閲覧権限を適用する読み取り専用 .NET DB クライアント
