@@ -1,0 +1,24 @@
+created_at,package,version,authors,description
+2027-01-01T18:25:33.603Z,AzideAzida.SizedByteArrayCollection,1.0.0,AzideAzida,Package Description
+2027-01-01T18:28:29.38Z,ShipMantis,0.1.0,Tamam Labs Limited Liability Co.,"The official .NET client for Mantis, a hosted backend your agent cannot break."
+2027-01-01T18:30:25.26Z,Aleator.Templates,0.8.0,Aleator contributors,"dotnet new templates for Aleator: a console application that fits a Bayesian model with NUTS, checks the chains and turns the posterior into a decision."
+2027-01-01T18:40:30.49Z,Merlin,1.0.0,bfren,Merlin library
+2027-01-01T18:41:26.463Z,NewLife.Cube.DataStudio,1.0.2027.101,新生命开发团队,数据工坊独立后端包：数据连接、数据表、字段、查询与页面元数据，以及标准页面所需的运行能力。依赖 NewLife.Cube，不依赖任何前端皮肤。
+2027-01-01T18:46:28.92Z,VindurMarine.YachtDevices,0.1.0,Vindur Marine,Yacht Devices RAW line codec for .NET 10.
+2027-01-01T18:46:34.92Z,VindurMarine.SocketCan,0.1.0,Vindur Marine,Linux SocketCAN transport for VindurMarine CAN frames.
+2027-01-01T18:46:48.44Z,VindurMarine.Nmea0183,0.1.0,Vindur Marine,"NMEA 0183 sentence parsing, formatting and marine unit conversions for .NET 10."
+2027-01-01T18:54:11.96Z,Morion.Streaming,0.1.0,Morion,"Standalone NativeAOT-compatible, zero-allocation media streaming primitives and protocol engines."
+2027-01-01T18:56:39.173Z,EonaCat.QRypto,0.0.1,EonaCat (Jeroen Saey),"Fluent, cross-platform cryptography API with post-quantum provider abstractions."
+2027-01-01T18:56:40.113Z,Nativane,0.0.1-alpha,Nativane,"Native user interfaces, written as code. This version has no code yet: the binding for C# and .NET 10 is being written."
+2027-01-01T18:56:59.247Z,EonaCat.QRypto.BouncyCastle,0.1.0,EonaCat (Jeroen Saey),Bouncy Castle post-quantum providers for EonaCat.QRypto.
+2027-01-01T19:07:05.067Z,Compze.Internals.Logging.Testing,0.82.0-alpha,Lidbom Solutions AB,"For specifications of code that logs through Compze.Internals.Logging: ILogRecorder, which records what the process logs while a specification runs, and leaves the log itself as it is."
+2027-01-01T19:11:02.357Z,ArrivaMail,0.2.1,ArrivaMail,ArrivaMail for .NET. Unlimited email addresses. Send unlimited emails. No daily limit. No monthly ceiling. Free sign-up.
+2027-01-01T19:11:34.86Z,Morion.Graphics.CV,1.0.0,Morion,"Standalone NativeAOT .NET 10 computer vision library for Morion.Graphics featuring 64-byte aligned NativeMemory CvImage<T>, zero-alloc CvSpan2D<T> & CvWorkspace, SIMD color/filtering/morphology/geometry/tensor bridge, Canny, contours, FFT MatchTemplate, Hough, Stereo BM/SGBM/WLS, 3D alignment, DIS/…"
+2027-01-01T19:11:36.167Z,Morion.Graphics.CV.Contrib,1.0.0,Morion,"Extended pure-managed NativeAOT computer vision algorithms for Morion.Graphics.CV covering XImgProc (Guided Filter, Thinning, SLIC/SLICO/LSC/SEEDS superpixels, Niblack/Sauvola/Wolf/Nick thresholding, EdgeDrawing, FastLineDetector, Anisotropic Diffusion, Ridge Detection, Adaptive Manifold, Domain Tr…"
+2027-01-01T19:11:37.477Z,Morion.Graphics.CV.Dnn.OnnxRuntime,1.0.0,Morion,"Optional ONNX Runtime DNN backend and high-level vision model facades (YuNet face detection, SFace recognition, Super-Resolution, YOLO detection) for Morion.Graphics.CV."
+2027-01-01T19:11:38.66Z,Morion.Graphics.CV.Integrations,1.0.0,Morion,"Ecosystem integration adapters bridging Morion.Graphics.CV with Morion.Graphics.Capture (cross-platform camera capture), Morion.Graphics.Video (VideoReader / StreamingIvfWriter / MjpegAviMuxer / StreamingMp4Muxer), Morion.Streaming (RTSP / HLS / RTMP), Morion.Graphics.Views.Native (cross-platform H…"
+2027-01-01T19:11:39.88Z,Morion.Graphics.CV.OpenCvCompat,1.0.0,Morion,"Optional zero-boxing, NativeAOT-compatible OpenCvSharp-style compatibility facade (Mat, MatType, Cv2) over Morion.Graphics.CV using ref-counted 64-byte aligned CvSharedNativeBlock buffers and zero-copy CvSpan2D/CvImage interop."
+2027-01-01T19:11:40.94Z,Morion.Graphics.CV.Views.Avalonia,1.0.0,Morion,"Cross-platform Avalonia UI zero-unsafe view extensions, WriteableBitmap converter, and interactive CvAvaloniaImageBox control for Morion.Graphics.CV."
+2027-01-01T19:11:42.023Z,Morion.Graphics.CV.Views.Maui,1.0.0,Morion,"Cross-platform .NET MAUI zero-unsafe view extensions, BMP32 ImageSource converter, and interactive CvMauiImageBox control for Morion.Graphics.CV."
+2027-01-01T19:11:43.167Z,Morion.Graphics.CV.Views.Unity,1.0.0,Morion,"Zero-dependency, NativeAOT-compatible SIMD texture bridge between Morion.Graphics.CV and Unity Texture2D/NativeArray buffers."
+2027-01-01T19:11:44.37Z,Morion.Graphics.CV.Views.WindowsDesktop,1.0.0,Morion,"WPF and Windows Forms zero-copy view extensions, bitmap converters, and interactive CvImageBox control for Morion.Graphics.CV."
