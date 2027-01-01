@@ -1,0 +1,16 @@
+created_at,package,version,authors,description
+2027-01-01T15:21:53.943Z,HwProbe,1.0.151,HwProbe,Package Description
+2027-01-01T15:22:31.6Z,Datalake.SSO.Windows,1.0.151,Datalake.SSO.Windows,Package Description
+2027-01-01T15:30:11.993Z,SoftBand.OpenBao,0.7.0,SoftBand,SoftBand OpenBao AppRole and Transit client.
+2027-01-01T15:31:38.687Z,dotnet-pretty,0.1.0,CSharp-RU,A native C# formatter written in Rust.
+2027-01-01T15:41:52.5Z,WordHaul.Blazor,0.1.0,Michael Gerber,"A themable daily word-guessing game for Blazor. Bring your own word list, so the answers can come from your team or trade."
+2027-01-01T15:41:53.273Z,LorryRun.Blazor,0.1.0,Michael Gerber,"A small, themable endless lorry-driving game for Blazor, with top-down and 3D views. Show it as a component, or hide it as an easter egg that opens when someone types a secret word."
+2027-01-01T15:47:37.533Z,Veiled.Net.DiscordCompat,1.0.0,Veiled Official,Zero-code-change Discord.Net HTTP and Gateway compatibility adapter for Veiled.
+2027-01-01T15:47:38.17Z,Veiled.Net,1.0.0,Veiled Official,"Official .NET 8 SDK for the Veiled Bot API v10 (REST, Raw Gateway v10 with zlib-stream, and Ed25519 Interactions)."
+2027-01-01T15:51:07.33Z,Lucinda.Storage.Sqlite,2.0.0,Lucinda Contributors,"Keeps the sessions of Lucinda in an SQLite database. Lucinda encrypts the records, and the storage makes sure that no change gets lost when the power fails, so that no key is used twice."
+2027-01-01T15:51:24.05Z,Lucinda.Storage.Browser,2.0.0,Lucinda Contributors,"Keeps the sessions of Lucinda in the IndexedDB of a browser, for Blazor WebAssembly and other .NET WebAssembly applications. Lucinda encrypts the records."
+2027-01-01T15:51:58.63Z,Lucinda.Extensions.DependencyInjection,2.0.0,Lucinda Contributors,"Registers the classes of Lucinda in the service collection of ASP.NET Core, Blazor, .NET MAUI and other applications."
+2027-01-01T15:52:15.94Z,Lucinda.BouncyCastle,2.0.0,Lucinda Contributors,"Supplies ML-KEM, ML-DSA, X25519 and Ed25519 to Lucinda on platforms where .NET does not have them: .NET 6.0 to 9.0, Linux with OpenSSL before 3.5, macOS, iOS and Android. In the browser (WebAssembly, .NET 8.0 and later) it also supplies P-384 and AES. The algorithms come from the managed BouncyCast…"
+2027-01-01T16:04:19.357Z,Tubatools.FingerprintRepair,1.0.2,图吧用户,检测并修复 Windows 指纹/生物识别设备：识别 ELAN/Goodix/Synaptics 等指纹硬件，发现错误驱动绑定，重启生物识别服务、重新扫描并纠正错绑，给出 WHQL 驱动与 BIOS/硬件排查建议。
+2027-01-01T16:06:50.04Z,Poyesh.Umbraco.ChessDiagrams,1.0.0,Poyesh Software,"Render a chess position stored in an Umbraco text property as a coordinate table, a piece list and a side-to-move announcement. Includes FEN syntax checks and board orientation. Server-side Razor rendering without scripts or external requests."
+2027-01-01T16:11:07.747Z,Doo.Logging.File,0.5.0-beta,Doo工作室,Doo.Logging File provider: batched durable text/JSON-line files with period partitioning and rollover / 面向 AI 的文件日志提供程序
