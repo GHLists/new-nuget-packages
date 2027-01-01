@@ -12,38 +12,61 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 21:21 UTC
+## Latest list — 2027-01-01 22:20 UTC
 
-New packages created between 2027-01-01 20:21 UTC and 2027-01-01 21:21 UTC.
+New packages created between 2027-01-01 21:21 UTC and 2027-01-01 22:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2027-01-01T21-21-44-169132Z.csv)
+[Full CSV](data/new-nuget-packages-2027-01-01T22-20-49-749327Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2027-01-01 20:24:46 | [Markwardt.LiveAi.Speech](https://www.nuget.org/packages/Markwardt.LiveAi.Speech) | 3.0.0 | Chris Markwardt | Turns recorded speech into text with Whisper on this machine, as a companion of… |
-| 2027-01-01 20:24:46 | [Markwardt.LiveAi.Files](https://www.nuget.org/packages/Markwardt.LiveAi.Files) | 3.0.0 | Chris Markwardt | Finds, searches, lists and copies files where the commands of an AI run, as a c… |
-| 2027-01-01 20:31:02 | [rSheetDoc](https://www.nuget.org/packages/rSheetDoc) | 1.0.0-preview | RudraxLab | Forward-only .NET API that writes Excel .xlsx workbooks, CSV and JSON through t… |
-| 2027-01-01 20:31:34 | [VindurMarine.HelmBench.Abstractions](https://www.nuget.org/packages/VindurMarine.HelmBench.Abstractions) | 0.1.0 | Vindur | Version 1 device plug-in contracts for the HelmBench simulator. The host suppli… |
-| 2027-01-01 20:34:04 | [PyNet.Modules.Ansible.Posix](https://www.nuget.org/packages/PyNet.Modules.Ansible.Posix) | 3.0.0 | Roman Lytvyn | The ansible.posix collection for PyNet.Modules.Ansible: sysctl, selinux, mount… |
-| 2027-01-01 20:34:21 | [PyNet.Modules.Ansible.Crypto](https://www.nuget.org/packages/PyNet.Modules.Ansible.Crypto) | 3.8.0 | Roman Lytvyn | The community.crypto collection for PyNet.Modules.Ansible: modules and filters. |
-| 2027-01-01 20:34:39 | [PyNet.Modules.Ansible.Kubernetes](https://www.nuget.org/packages/PyNet.Modules.Ansible.Kubernetes) | 8.0.0 | Roman Lytvyn | The kubernetes.core collection for PyNet.Modules.Ansible: Helm and Kubernetes r… |
-| 2027-01-01 20:34:42 | [PyNet.Modules.Ansible.Utils](https://www.nuget.org/packages/PyNet.Modules.Ansible.Utils) | 6.1.1 | Roman Lytvyn | The ansible.utils collection for PyNet.Modules.Ansible: filters and tests. |
-| 2027-01-01 20:37:20 | [PyNet.Modules.Ansible.Cli](https://www.nuget.org/packages/PyNet.Modules.Ansible.Cli) | 2.18.20 | Roman Lytvyn | The ansible-playbook command line for .NET: runs unmodified Ansible playbooks o… |
-| 2027-01-01 20:43:20 | [Skidbladnir.Locking.Abstractions](https://www.nuget.org/packages/Skidbladnir.Locking.Abstractions) | 3.0.0 | Klabukov Erik | Locking abstractions, universal lock service and in-memory implementation |
-| 2027-01-01 20:43:21 | [Skidbladnir.Locking.MongoDB](https://www.nuget.org/packages/Skidbladnir.Locking.MongoDB) | 3.0.0 | Klabukov Erik | Distributed locking using MongoDB |
-| 2027-01-01 20:43:22 | [Skidbladnir.Locking.Redis](https://www.nuget.org/packages/Skidbladnir.Locking.Redis) | 3.0.0 | Klabukov Erik | Distributed locking using Redis and RedLock |
-| 2027-01-01 20:43:25 | [Skidbladnir.Messaging.InMemory](https://www.nuget.org/packages/Skidbladnir.Messaging.InMemory) | 3.0.0 | Skidbladnir.Messaging.InMemory | Messaging Implementation using an in-memory bus |
-| 2027-01-01 20:43:26 | [Skidbladnir.Messaging.MongoDB](https://www.nuget.org/packages/Skidbladnir.Messaging.MongoDB) | 3.0.0 | Skidbladnir.Messaging.MongoDB | Messaging Implementation using MongoDB |
-| 2027-01-01 20:45:20 | [Majorsilence.PdfWidget.FormsPdf](https://www.nuget.org/packages/Majorsilence.PdfWidget.FormsPdf) | 2.1.1 | Majorsilence | FormsPdf is a control for displaying PDF files in a Majorsilence.Forms applicat… |
-| 2027-01-01 20:51:05 | [DotnetMcp.Server](https://www.nuget.org/packages/DotnetMcp.Server) | 0.1.0 | Puneet Grover | MCP server that lets AI agents build, test, and run EF Core migrations on .NET… |
-| 2027-01-01 20:54:50 | [ikon-standalone](https://www.nuget.org/packages/ikon-standalone) | 0.0.1 | IKON | This package is empty. IKON registered its name so that nobody else can publish… |
-| 2027-01-01 20:55:32 | [WpfLinks](https://www.nuget.org/packages/WpfLinks) | 1.0.0 | rtxvrr | Draw connections between existing WPF controls using a mouse gesture and a bind… |
-| 2027-01-01 20:56:43 | [LaraSharp](https://www.nuget.org/packages/LaraSharp) | 0.1.0 | LaraSharp | Laravel-inspired application setup, routing, authentication, and migrations for… |
-| 2027-01-01 21:07:39 | [PyNet.Collections.Kubernetes.Core](https://www.nuget.org/packages/PyNet.Collections.Kubernetes.Core) | 8.0.1 | Roman Lytvyn | The kubernetes.core collection for PyNet.Modules.Ansible: Helm and Kubernetes r… |
-| 2027-01-01 21:07:53 | [FastCSharp.HealthChecks](https://www.nuget.org/packages/FastCSharp.HealthChecks) | 1.0.0 | João Pereira | Uses the health reports of FastCSharp publishers, subscribers, circuit breakers… |
-| 2027-01-01 21:14:01 | [PyNet.Collections.Ansible.Posix](https://www.nuget.org/packages/PyNet.Collections.Ansible.Posix) | 3.0.1 | Roman Lytvyn | The ansible.posix collection for PyNet.Modules.Ansible: sysctl, selinux, mount… |
-| 2027-01-01 21:14:06 | [PyNet.Collections.Ansible.Utils](https://www.nuget.org/packages/PyNet.Collections.Ansible.Utils) | 6.1.1.1 | Roman Lytvyn | The ansible.utils collection for PyNet.Modules.Ansible: filters and tests. |
-| 2027-01-01 21:16:09 | [PyNet.Collections.Community.Crypto](https://www.nuget.org/packages/PyNet.Collections.Community.Crypto) | 3.8.1 | Roman Lytvyn | The community.crypto collection for PyNet.Modules.Ansible: modules and filters. |
+| 2027-01-01 21:22:38 | [Calango.Smoke.Cli](https://www.nuget.org/packages/Calango.Smoke.Cli) | 0.1.0 | Calango Labs | Command line for the Smoke engine. Validates and cooks game worlds and checks t… |
+| 2027-01-01 21:22:39 | [Calango.Smoke.Testing](https://www.nuget.org/packages/Calango.Smoke.Testing) | 0.1.0 | Calango Labs | Headless test sessions, input simulation, replays and scene inspection for game… |
+| 2027-01-01 21:22:49 | [Latiprimere.Scanning.Escl](https://www.nuget.org/packages/Latiprimere.Scanning.Escl) | 11.0.17-preview | Latiprimere contributors | Scan from network scanners with eSCL, without a driver, on any platform: finds… |
+| 2027-01-01 21:22:50 | [Latiprimere.CloudPrinting.Server](https://www.nuget.org/packages/Latiprimere.CloudPrinting.Server) | 11.0.17-preview | Latiprimere contributors | The cloud end of printing to an office with Latiprimere: an ASP.NET Core applic… |
+| 2027-01-01 21:22:51 | [Latiprimere.CloudPrinting.Proxy](https://www.nuget.org/packages/Latiprimere.CloudPrinting.Proxy) | 11.0.17-preview | Latiprimere contributors | The office end of printing to an office with Latiprimere: a service in the offi… |
+| 2027-01-01 21:22:53 | [Latiprimere.Scanning](https://www.nuget.org/packages/Latiprimere.Scanning) | 11.0.17-preview | Latiprimere contributors | Scanning for Latiprimere: find scanners and scan from the glass or the feeder,… |
+| 2027-01-01 21:22:54 | [Latiprimere.Dialogs.Avalonia](https://www.nuget.org/packages/Latiprimere.Dialogs.Avalonia) | 11.0.17-preview | Latiprimere contributors | A print dialog for Avalonia apps, over Latiprimere: every printer Latiprimere f… |
+| 2027-01-01 21:22:55 | [Latiprimere.Scanning.Dialogs.Avalonia](https://www.nuget.org/packages/Latiprimere.Scanning.Dialogs.Avalonia) | 11.0.17-preview | Latiprimere contributors | A scan dialog for Avalonia apps, over Latiprimere.Scanning: scan from the glass… |
+| 2027-01-01 21:31:29 | [UILayout.OpenGL](https://www.nuget.org/packages/UILayout.OpenGL) | 0.2.0 | Mike Oliphant | UILayout on OpenGL: a layout-based, cross-platform UI library for .NET, drawn o… |
+| 2027-01-01 21:34:15 | [TealSQL](https://www.nuget.org/packages/TealSQL) | 1.0.0 | bluerockface | Query CSV, TSV, JSON and Parquet files with SQL from C#. Join files, stream row… |
+| 2027-01-01 21:39:22 | [PyNet.Collections.Community.General](https://www.nuget.org/packages/PyNet.Collections.Community.General) | 14.3.1 | Roman Lytvyn | The community.general collection for PyNet.Modules.Ansible: modules and filters. |
+| 2027-01-01 21:47:37 | [Quavent.Rapido](https://www.nuget.org/packages/Quavent.Rapido) | 0.1.6 | Quavent | Create PDF reports from Rapido .qrpt files and your own objects. Banded reports… |
+| 2027-01-01 21:53:13 | [Enflow.Orchestration.CodeAnalysis.Tasks](https://www.nuget.org/packages/Enflow.Orchestration.CodeAnalysis.Tasks) | 1.0.0 | Dloquia | Generates the Azure Functions triggers for the queues, topics and blob containe… |
+| 2027-01-01 21:53:14 | [Enflow.Orchestration.Adapters.Ftp](https://www.nuget.org/packages/Enflow.Orchestration.Adapters.Ftp) | 1.0.0 | Dloquia | Uploads files from Enflow orchestrations over FTP and FTPS, and defines the sou… |
+| 2027-01-01 21:53:14 | [Enflow.Orchestration.Adapters.Sftp](https://www.nuget.org/packages/Enflow.Orchestration.Adapters.Sftp) | 1.0.0 | Dloquia | Uploads files from Enflow orchestrations over SFTP, and defines the sources tha… |
+| 2027-01-01 21:53:15 | [Enflow.Orchestration.Adapters.Tables](https://www.nuget.org/packages/Enflow.Orchestration.Adapters.Tables) | 1.0.0 | Dloquia | Azure Table Storage stores for Enflow.Orchestration: the correlation index that… |
+| 2027-01-01 21:53:15 | [Enflow.Orchestration.Adapters.Functions.Smtp](https://www.nuget.org/packages/Enflow.Orchestration.Adapters.Functions.Smtp) | 1.0.0 | Dloquia | Azure Functions for the Enflow SMTP adapter: the activity that sends an email.… |
+| 2027-01-01 21:53:16 | [Enflow.Orchestration.CodeAnalysis](https://www.nuget.org/packages/Enflow.Orchestration.CodeAnalysis) | 1.0.0 | Dloquia | A Roslyn source generator for Enflow.Orchestration. It writes a typed method fo… |
+| 2027-01-01 21:53:17 | [Enflow.Orchestration.Adapters.Functions.Blob](https://www.nuget.org/packages/Enflow.Orchestration.Adapters.Functions.Blob) | 1.0.0 | Dloquia | Azure Functions for the Enflow Blob Storage adapter: the activities that write… |
+| 2027-01-01 21:53:17 | [Enflow.Orchestration](https://www.nuget.org/packages/Enflow.Orchestration) | 1.0.0 | Dloquia | A fluent orchestration language for Azure Durable Functions. This package has t… |
+| 2027-01-01 21:53:18 | [Enflow.Orchestration.Adapters.Blob](https://www.nuget.org/packages/Enflow.Orchestration.Adapters.Blob) | 1.0.0 | Dloquia | Writes, copies, tiers and deletes Azure blobs from Enflow orchestrations. It al… |
+| 2027-01-01 21:53:19 | [Enflow.Orchestration.Adapters.StorageQueue](https://www.nuget.org/packages/Enflow.Orchestration.Adapters.StorageQueue) | 1.0.0 | Dloquia | Sends messages from Enflow orchestrations to Azure Storage queues. Latest Relea… |
+| 2027-01-01 21:53:19 | [Enflow.Orchestration.Adapters.Functions.As2](https://www.nuget.org/packages/Enflow.Orchestration.Adapters.Functions.As2) | 1.0.0 | Dloquia | Azure Functions for the Enflow AS2 adapter: the activity that sends, the endpoi… |
+| 2027-01-01 21:53:20 | [Enflow.Orchestration.Adapters.Functions.Core](https://www.nuget.org/packages/Enflow.Orchestration.Adapters.Functions.Core) | 1.0.0 | Dloquia | The Azure Functions activities, cleanup timers and recovery tools that every En… |
+| 2027-01-01 21:53:21 | [Enflow.Orchestration.Adapters.Functions.Ftp](https://www.nuget.org/packages/Enflow.Orchestration.Adapters.Functions.Ftp) | 1.0.0 | Dloquia | Azure Functions for the Enflow FTP adapter: the activity that uploads a file, a… |
+| 2027-01-01 21:53:21 | [Enflow.Orchestration.Adapters.Functions.StorageQueue](https://www.nuget.org/packages/Enflow.Orchestration.Adapters.Functions.StorageQueue) | 1.0.0 | Dloquia | Azure Functions for the Enflow Storage Queue adapter: the activity that sends,… |
+| 2027-01-01 21:53:22 | [Enflow.Orchestration.CodeAnalysis.Core](https://www.nuget.org/packages/Enflow.Orchestration.CodeAnalysis.Core) | 1.0.0 | Dloquia | The code generation behind Enflow.Orchestration.CodeAnalysis.Tasks. It reads re… |
+| 2027-01-01 21:53:22 | [Enflow.Orchestration.Adapters.Http.Blob](https://www.nuget.org/packages/Enflow.Orchestration.Adapters.Http.Blob) | 1.0.0 | Dloquia | Keeps large HTTP request and response bodies in Azure Blob Storage for the Enfl… |
+| 2027-01-01 21:53:23 | [Enflow.Orchestration.Adapters.Smtp](https://www.nuget.org/packages/Enflow.Orchestration.Adapters.Smtp) | 1.0.0 | Dloquia | Sends email from Enflow orchestrations over SMTP, with text or HTML bodies and… |
+| 2027-01-01 21:53:24 | [Enflow.Orchestration.Adapters.As2](https://www.nuget.org/packages/Enflow.Orchestration.Adapters.As2) | 1.0.0 | Dloquia | Sends AS2 (RFC 4130) messages from Enflow orchestrations: S/MIME signing and en… |
+| 2027-01-01 21:53:24 | [Enflow.Orchestration.Adapters.Http](https://www.nuget.org/packages/Enflow.Orchestration.Adapters.Http) | 1.0.0 | Dloquia | Sends messages from Enflow orchestrations over HTTP: retries, idempotency keys,… |
+| 2027-01-01 21:53:25 | [Enflow.Orchestration.Adapters.Functions.EventHub](https://www.nuget.org/packages/Enflow.Orchestration.Adapters.Functions.EventHub) | 1.0.0 | Dloquia | Azure Functions for the Enflow Event Hubs adapter: the activities that publish… |
+| 2027-01-01 21:53:26 | [Enflow.Orchestration.Adapters.ServiceBus](https://www.nuget.org/packages/Enflow.Orchestration.Adapters.ServiceBus) | 1.0.0 | Dloquia | Sends messages from Enflow orchestrations to Azure Service Bus queues and topic… |
+| 2027-01-01 21:53:26 | [SampSharp.OpenMp.Extensions.Streaming](https://www.nuget.org/packages/SampSharp.OpenMp.Extensions.Streaming) | 1.0.0-prerelease1 | Tim Potze | Streaming base for SampSharp: spatial index, distance and limit based stream-in… |
+| 2027-01-01 21:53:26 | [Enflow.Orchestration.Stores.ContractTests](https://www.nuget.org/packages/Enflow.Orchestration.Stores.ContractTests) | 1.0.0 | Dloquia | xUnit tests for authors of a custom Enflow store. Inherit a test class and supp… |
+| 2027-01-01 21:53:27 | [Enflow.Orchestration.Adapters.Functions.Sftp](https://www.nuget.org/packages/Enflow.Orchestration.Adapters.Functions.Sftp) | 1.0.0 | Dloquia | Azure Functions for the Enflow SFTP adapter: the activity that uploads a file,… |
+| 2027-01-01 21:53:27 | [Enflow.Orchestration.Adapters.Functions.ServiceBus](https://www.nuget.org/packages/Enflow.Orchestration.Adapters.Functions.ServiceBus) | 1.0.0 | Dloquia | Azure Functions for the Enflow Service Bus adapter: the activities that send, a… |
+| 2027-01-01 21:53:28 | [SampSharp.OpenMp.Extensions.Streaming.Actors](https://www.nuget.org/packages/SampSharp.OpenMp.Extensions.Streaming.Actors) | 1.0.0-prerelease1 | Tim Potze | Streamed actors for SampSharp. |
+| 2027-01-01 21:53:28 | [Enflow.Orchestration.Adapters.EventHub](https://www.nuget.org/packages/Enflow.Orchestration.Adapters.EventHub) | 1.0.0 | Dloquia | Publishes events from Enflow orchestrations to Azure Event Hubs, one at a time… |
+| 2027-01-01 21:53:29 | [Enflow.Orchestration.Adapters.Functions.Http](https://www.nuget.org/packages/Enflow.Orchestration.Adapters.Functions.Http) | 1.0.0 | Dloquia | Azure Functions for the Enflow HTTP adapter: the activity that sends, and the w… |
+| 2027-01-01 21:53:29 | [SampSharp.OpenMp.Extensions.Streaming.Areas](https://www.nuget.org/packages/SampSharp.OpenMp.Extensions.Streaming.Areas) | 1.0.0-prerelease1 | Tim Potze | Streamed areas with enter and leave events for SampSharp. |
+| 2027-01-01 21:53:31 | [SampSharp.OpenMp.Extensions.Streaming.Checkpoints](https://www.nuget.org/packages/SampSharp.OpenMp.Extensions.Streaming.Checkpoints) | 1.0.0-prerelease1 | Tim Potze | Streamed checkpoints and race checkpoints for SampSharp. |
+| 2027-01-01 21:53:32 | [SampSharp.OpenMp.Extensions.Streaming.MapIcons](https://www.nuget.org/packages/SampSharp.OpenMp.Extensions.Streaming.MapIcons) | 1.0.0-prerelease1 | Tim Potze | Streamed map icons for SampSharp. |
+| 2027-01-01 21:53:34 | [SampSharp.OpenMp.Extensions.Streaming.Objects](https://www.nuget.org/packages/SampSharp.OpenMp.Extensions.Streaming.Objects) | 1.0.0-prerelease1 | Tim Potze | Streamed objects for SampSharp. |
+| 2027-01-01 21:53:36 | [SampSharp.OpenMp.Extensions.Streaming.Pickups](https://www.nuget.org/packages/SampSharp.OpenMp.Extensions.Streaming.Pickups) | 1.0.0-prerelease1 | Tim Potze | Streamed pickups for SampSharp. |
+| 2027-01-01 21:53:37 | [SampSharp.OpenMp.Extensions.Streaming.TextLabels](https://www.nuget.org/packages/SampSharp.OpenMp.Extensions.Streaming.TextLabels) | 1.0.0-prerelease1 | Tim Potze | Streamed 3D text labels for SampSharp. |
+| 2027-01-01 22:03:14 | [FSharp.Wasm.Auth](https://www.nuget.org/packages/FSharp.Wasm.Auth) | 0.2.8-preview | The fsharp-wasm contributors | Sign-in with OAuth 2.0 and OpenID Connect (authorization code, PKCE, nonce, ID… |
 
 ## Data source
 
