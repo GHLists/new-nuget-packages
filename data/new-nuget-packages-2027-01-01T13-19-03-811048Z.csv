@@ -1,0 +1,12 @@
+created_at,package,version,authors,description
+2027-01-01T12:21:03.717Z,KYS.Library.Pdf,1.0.0,Yong Shun,Common PDF utilities made by Yong Shun.
+2027-01-01T12:21:03.953Z,KYS.Library.Excel,1.0.0,Yong Shun,Common Excel utilities made by Yong Shun.
+2027-01-01T12:21:04.197Z,KYS.Library.Qr,1.0.0,Yong Shun,Common QR utilities made by Yong Shun.
+2027-01-01T12:21:04.46Z,KYS.AspNetCore.Library,1.0.0,Yong Shun,Common ASP.NET Core utilities made by Yong Shun.
+2027-01-01T12:21:04.68Z,KYS.Library.Zip,1.0.0,Yong Shun,Common Zip utilities made by Yong Shun.
+2027-01-01T12:21:04.91Z,KYS.EFCore.Library,1.0.0,Yong Shun,Common EF Core utilities made by Yong Shun.
+2027-01-01T12:21:05.243Z,KYS.Library,1.0.0,Yong Shun,Common .NET utilities made by Yong Shun.
+2027-01-01T12:29:25.51Z,Ohtohs.Templates,1.0.0,Ohtohs,A barebones ASP.NET Core Razor Pages template without Bootstrap or jQuery.
+2027-01-01T13:03:33.47Z,NeVA_DiffChecker,1.0.0,Sanjay Pandey,"Compares two versions of a text and shows the line and word differences as HTML, side by side or inline. Keeps Indic text whole when marking changed words."
+2027-01-01T13:09:25.41Z,MechFaber.CadKernel.SolidCore,0.3.8,Argentron Technologies,"Exact solid modelling for .NET on the solidcore CAD kernel: booleans, fillets, sweeps, measurement, meshing, and STEP, IGES, STL and glTF exchange. Part of the MechFaber Community project."
+2027-01-01T13:14:01.717Z,RedisSaga,0.1.0,Matanel Gordon,"In-process .NET saga orchestration with Redis checkpoints, compensation, worker recovery, and optional S3-compatible payload storage."
