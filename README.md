@@ -12,22 +12,29 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 09:21 UTC
+## Latest list — 2027-01-01 10:20 UTC
 
-New packages created between 2027-01-01 08:19 UTC and 2027-01-01 09:21 UTC.
+New packages created between 2027-01-01 09:21 UTC and 2027-01-01 10:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2027-01-01T09-21-46-815322Z.csv)
+[Full CSV](data/new-nuget-packages-2027-01-01T10-20-38-554736Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2027-01-01 08:27:56 | [SnapApp.AspNetCore.ImageEditor](https://www.nuget.org/packages/SnapApp.AspNetCore.ImageEditor) | 1.0.0 | SnapApp | Review a screenshot before uploading it in an ASP.NET Core form. Paste, drop or… |
-| 2027-01-01 08:36:51 | [SoftwareExtravaganza.Whizbang.Central.AzureKeyVault](https://www.nuget.org/packages/SoftwareExtravaganza.Whizbang.Central.AzureKeyVault) | 0.8901.0 | Phil Carbone | Azure Key Vault for the Whizbang central service: the key encryption key every… |
-| 2027-01-01 08:37:11 | [SoftwareExtravaganza.Whizbang.Storage.AzureBlob](https://www.nuget.org/packages/SoftwareExtravaganza.Whizbang.Storage.AzureBlob) | 0.8901.0 | Phil Carbone | Azure Blob Storage for Whizbang: message body offload (claim check) and event a… |
-| 2027-01-01 08:37:18 | [SoftwareExtravaganza.Whizbang.Central.Client](https://www.nuget.org/packages/SoftwareExtravaganza.Whizbang.Central.Client) | 0.8901.0 | Phil Carbone | The Whizbang central-service client: the subject key store every service reache… |
-| 2027-01-01 08:37:20 | [SoftwareExtravaganza.Whizbang.Central](https://www.nuget.org/packages/SoftwareExtravaganza.Whizbang.Central) | 0.8901.0 | Phil Carbone | The Whizbang central service: the one place every service reaches subject keys… |
-| 2027-01-01 08:39:38 | [LuceneSharp.Analysis.Az](https://www.nuget.org/packages/LuceneSharp.Analysis.Az) | 27.1.10093 | Apache Lucene contributors an… | Azerbaijani analysis: snowball stemming analyzer with Azerbaijani stop words. |
-| 2027-01-01 08:58:15 | [SkiaUi.Maui.Charts](https://www.nuget.org/packages/SkiaUi.Maui.Charts) | 1.23.0 | Rafal Kukla | Drawn charts for SkiaUi.Maui: line, area, bar and stacked bar series with axes,… |
-| 2027-01-01 09:10:21 | [DotNetProjects.ACadSharp](https://www.nuget.org/packages/DotNetProjects.ACadSharp) | 4.0.0 | DomCr, DotNetProjects | DotNetProjects fork of ACadSharp for reading and writing DWG and DXF files, mai… |
+| 2027-01-01 09:36:22 | [Vanraso.Client](https://www.nuget.org/packages/Vanraso.Client) | 0.8.0 | Vanraso | Core transport for shipping logs and product-analytics events to a Vanraso serv… |
+| 2027-01-01 09:36:46 | [Vanraso.Extensions.Logging](https://www.nuget.org/packages/Vanraso.Extensions.Logging) | 0.8.0 | Vanraso | Microsoft.Extensions.Logging provider for Vanraso. Add with builder.Logging.Add… |
+| 2027-01-01 09:37:21 | [Vanraso.Serilog](https://www.nuget.org/packages/Vanraso.Serilog) | 0.8.0 | Vanraso | Serilog sink for Vanraso. Add with .WriteTo.Vanraso(endpoint, apiKey) — structu… |
+| 2027-01-01 09:37:39 | [Vanraso.Metrics.AspNetCore](https://www.nuget.org/packages/Vanraso.Metrics.AspNetCore) | 0.8.0 | Vanraso | Request metrics (APM) for ASP.NET Core apps on Vanraso: middleware that times e… |
+| 2027-01-01 09:38:06 | [Vanraso.BotProtection.AspNetCore](https://www.nuget.org/packages/Vanraso.BotProtection.AspNetCore) | 1.1.0 | Vanraso | Server-side Bot Protection for ASP.NET Core on Vanraso: middleware that enforce… |
+| 2027-01-01 09:51:25 | [Bellus.HybridCache](https://www.nuget.org/packages/Bellus.HybridCache) | 1.0.34 | Sanjar Rahmatov | Enterprise-grade distributed Redis caching library for microservices. Features… |
+| 2027-01-01 09:51:43 | [Bellus.HybridCache.MediatR](https://www.nuget.org/packages/Bellus.HybridCache.MediatR) | 1.0.34 | Sanjar Rahmatov | MediatR pipeline behaviors for Bellus.HybridCache. Provides automatic conventio… |
+| 2027-01-01 09:55:19 | [DiscordPresenceSharp](https://www.nuget.org/packages/DiscordPresenceSharp) | 0.2.1 | DiscordPresenceSharp | Async Discord Rich Presence over local IPC for .NET 10 and .NET 11. |
+| 2027-01-01 09:59:16 | [Spring.Scheduling.Quartz4](https://www.nuget.org/packages/Spring.Scheduling.Quartz4) | 4.0.0 | SpringSource | Spring.NET Integration with the Quartz Scheduling Library 4.x |
+| 2027-01-01 10:01:09 | [NativeOIDC](https://www.nuget.org/packages/NativeOIDC) | 1.2.0 | ProjectFlora | Windows .NET wrapper and native runtime library for NativeOIDC, a Rust OAuth 2.… |
+| 2027-01-01 10:08:37 | [Qinayiaz.HexaGen.Runtime](https://www.nuget.org/packages/Qinayiaz.HexaGen.Runtime) | 1.0.0 | HexaGen.Runtime | Package Description |
+| 2027-01-01 10:09:10 | [Qrace.Tuner](https://www.nuget.org/packages/Qrace.Tuner) | 2027.1.0 | Chalmers Next Labs AB | Superconducting qubits tuned up through qrace-control, node by node. |
+| 2027-01-01 10:09:10 | [Qrace.Control](https://www.nuget.org/packages/Qrace.Control) | 2027.1.0 | Chalmers Next Labs AB | OpenQASM 3 programs compiled for Qblox clusters, and run on them. |
+| 2027-01-01 10:09:11 | [Qrace](https://www.nuget.org/packages/Qrace) | 2027.1.0 | Chalmers Next Labs AB | Quantum circuits as OpenQASM 3 programs: built, drawn, simulated and run on bac… |
+| 2027-01-01 10:12:55 | [AquaModelLibrary.Helpers](https://www.nuget.org/packages/AquaModelLibrary.Helpers) | 1.0.0 | AquaModelLibrary.Helpers | Package Description |
 
 ## Data source
 
