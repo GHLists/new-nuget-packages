@@ -1,0 +1,30 @@
+created_at,package,version,authors,description
+2027-01-01T11:29:20.233Z,Nama.Dns.DependencyInjection,0.1.19,BenjaminAbt,Registers explicit DNS mail route checks and diagnostics for Nama with Microsoft.Extensions.DependencyInjection.
+2027-01-01T11:29:25.017Z,Nama.Testing,0.1.19,BenjaminAbt,In-memory DNS resolver and sample email addresses for offline integration tests with Nama.
+2027-01-01T11:29:26.757Z,Nama.Analyzers,0.1.19,BenjaminAbt,"C# Roslyn diagnostics for handling Nama suggestions, parsing, validator lifetimes and indeterminate results."
+2027-01-01T11:29:28.94Z,Nama.Cli,0.1.19,BenjaminAbt,"Validate and normalize email addresses, process CSV and diagnose mail domains from the command line."
+2027-01-01T11:38:08.96Z,Vifaa.SignalR,2.0.0,Isaiah Clifford Opoku,Azure SignalR Service messaging for .NET applications using Vifaa.
+2027-01-01T11:38:09.637Z,Vifaa.Core,2.0.0,Isaiah Clifford Opoku,"Shared registration, options and errors for .NET applications using Vifaa."
+2027-01-01T11:38:10.28Z,Vifaa.EventGrid,2.0.0,Isaiah Clifford Opoku,"Publish CloudEvents to Azure Event Grid topics and domains, one at a time or in batches, for .NET applications using Vifaa."
+2027-01-01T11:38:10.957Z,Vifaa.Queues,2.0.0,Isaiah Clifford Opoku,Azure Queue Storage messages and visibility management for .NET applications using Vifaa.
+2027-01-01T11:38:11.663Z,Vifaa.DataLake,2.0.0,Isaiah Clifford Opoku,"List directories, stream files and rename folders in Azure Data Lake Storage Gen2 from .NET applications using Vifaa."
+2027-01-01T11:38:12.4Z,Vifaa.ServiceBus,2.0.0,Isaiah Clifford Opoku,Azure Service Bus messaging for .NET applications using Vifaa.
+2027-01-01T11:38:13.137Z,Vifaa.WebPubSub,2.0.0,Isaiah Clifford Opoku,Azure Web PubSub group membership and broadcast messages for .NET applications using Vifaa.
+2027-01-01T11:38:13.81Z,Vifaa.EventHubs,2.0.0,Isaiah Clifford Opoku,Azure Event Hubs streaming with checkpoints for .NET applications using Vifaa.
+2027-01-01T11:38:14.59Z,Vifaa.NotificationHubs,2.0.0,Isaiah Clifford Opoku,Azure Notification Hubs push notifications for .NET applications using Vifaa.
+2027-01-01T11:38:15.293Z,Vifaa.Blobs,2.0.0,Isaiah Clifford Opoku,Blob Storage transfers and container management for .NET applications using Vifaa.
+2027-01-01T11:38:16.04Z,Vifaa.Identity,2.0.0,Isaiah Clifford Opoku,"One Microsoft Entra ID sign-in, such as a managed identity, for every Vifaa client in a .NET application."
+2027-01-01T11:38:16.707Z,Vifaa.Files,2.0.0,Isaiah Clifford Opoku,Azure Files share and directory operations for .NET applications using Vifaa.
+2027-01-01T11:38:17.373Z,Vifaa.ManagedRedis,2.0.0,Isaiah Clifford Opoku,Azure Managed Redis caching with explicit expiration for .NET applications using Vifaa.
+2027-01-01T11:38:18.13Z,Vifaa.KeyVault,2.0.0,Isaiah Clifford Opoku,Azure Key Vault secrets for .NET applications using Vifaa.
+2027-01-01T11:38:18.773Z,Vifaa.Tables,2.0.0,Isaiah Clifford Opoku,Azure Table Storage entities and transactions for .NET applications using Vifaa.
+2027-01-01T11:38:19.39Z,Vifaa.CosmosDB,2.0.0,Isaiah Clifford Opoku,Azure Cosmos DB item reads and queries for .NET applications using Vifaa.
+2027-01-01T11:52:30.71Z,Samayas.Tools.ClaudeStatusLine,1.0.0,Samayas Consulting,Samayas Tools Claude Status Line.
+2027-01-01T11:54:35.53Z,LibRed.Core,11.0.0,"Christopher Jolly, Laurents Meyer, Bubi","Native, fully managed reader/writer for the Microsoft Jet/ACE (Access MDB/ACCDB) file format: pages, tables, columns, indexes, catalog, encoding and memo/OLE fields."
+2027-01-01T11:54:35.943Z,EntityFrameworkCore.Jet.Common,11.0.0,"Christopher Jolly, Laurents Meyer, Bubi",Shared Jet/ACE provider services for the EntityFrameworkCore.Jet and EntityFrameworkCore.LibRed providers.
+2027-01-01T11:54:36.33Z,LibRed.Ado,11.0.0,"Christopher Jolly, Laurents Meyer, Bubi","ADO.NET provider over the LibRed engine: DbConnection, DbCommand, DbDataReader, DbParameter, DbTransaction and DbProviderFactory."
+2027-01-01T11:54:36.703Z,EntityFrameworkCore.LibRed,11.0.0,"Christopher Jolly, Laurents Meyer, Bubi",Entity Framework Core provider built on the LibRed ADO.NET provider and native engine.
+2027-01-01T11:54:38.013Z,LibRed.Engine,11.0.0,"Christopher Jolly, Laurents Meyer, Bubi","Query engine: plans and executes bound SQL statements (select/insert/update/delete, joins, filters, expressions) against the LibRed.Core storage layer."
+2027-01-01T11:54:38.413Z,LibRed.Sql,11.0.0,"Christopher Jolly, Laurents Meyer, Bubi","Jet/ACE SQL front end: lexer, parser, AST and binder. Has no dependency on the storage engine; binding resolves names through an injected schema abstraction."
+2027-01-01T12:06:56.897Z,Plurex,0.11.0,Plurex Technologies Ltd,The C# client of the Plurex SDK: one trading API for many exchanges and brokers.
+2027-01-01T12:14:31.127Z,AudienceAcuity.Api,1.0.0,Audience Acuity,"Client for the Audience Acuity API: identity lookups by email, phone, PII, device, IP and more, one at a time, in batches, or as CSV file uploads."
