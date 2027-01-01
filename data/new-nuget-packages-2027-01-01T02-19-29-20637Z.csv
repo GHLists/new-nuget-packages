@@ -1,0 +1,9 @@
+created_at,package,version,authors,description
+2027-01-01T01:24:22.97Z,Pomme.QuartzCore,0.3.0,Alexandre Mutel,"Quartz Core, Core Video and IOSurface bindings for .NET on macOS, without AppKit."
+2027-01-01T01:36:37.307Z,LvdouTts,1.0.0,oniemiddle,"Pure C# (net11.0) port of the lvdou-tts (绿豆 TTS) engine and its Mandarin grapheme-to-phoneme model: text to pinyin to 24 kHz speech, 11 preset voices, zero dependencies, models embedded."
+2027-01-01T01:36:38.623Z,LvdouTts.Playback.Eqx,1.0.0,oniemiddle,Playback extension for LvdouTts backed by EQXMedia's cross-platform System.Media.SoundPlayer (EQXMedia.System.Windows.Extensions.Native). Plays SynthesisResult clips from memory.
+2027-01-01T01:42:05.4Z,OSK.Petra.Audio,0.1.0,BlankDev117,"Provides an engine-agnostic system for playing audio in a game or application, such as music, sound effects and dialogue, with groups, limits, priorities, pausing, and 2D and 3D sounds that follow game entities."
+2027-01-01T01:42:05.903Z,OSK.Petra.Godot.Audio,0.1.0,BlankDev117,"Provides the Godot integration for OSK.Petra.Audio, with a node that plays the audio, resources to configure audio and groups in the inspector, and 2D and 3D sounds that follow nodes."
+2027-01-01T01:43:28.357Z,Icod.Expressions,1.0.0,Timothy J. Bruce,"Dependency-free, managed GNU and POSIX (BRE/ERE) regular expression engine for .NET strings and authoritative byte input. Captures report UTF-16 offsets for strings and source-byte offsets for raw or UTF-8 input."
+2027-01-01T01:54:26.233Z,ShipLean.Backups,0.1.1,ShipLean,"Scheduled, encrypted backups for self-hosted .NET apps: a database and its files, to S3-compatible storage or a folder, and back again."
+2027-01-01T01:54:26.93Z,ShipLean.Backups.Testing,0.1.1,ShipLean,NUnit contract tests and in-memory doubles for apps that use ShipLean.Backups: run them against your own run store and file source.

@@ -12,24 +12,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 01:20 UTC
+## Latest list — 2027-01-01 02:19 UTC
 
-New packages created between 2027-01-01 00:19 UTC and 2027-01-01 01:20 UTC.
+New packages created between 2027-01-01 01:20 UTC and 2027-01-01 02:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2027-01-01T01-20-48-896779Z.csv)
+[Full CSV](data/new-nuget-packages-2027-01-01T02-19-29-20637Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2027-01-01 00:22:34 | [JTigerNova.Web.Lib.Service.Admin.Files](https://www.nuget.org/packages/JTigerNova.Web.Lib.Service.Admin.Files) | 13.3.0 | JTiger Nova | File readers for the admin websites |
-| 2027-01-01 00:27:30 | [ScpSlModdedTestFramework.NUnit](https://www.nuget.org/packages/ScpSlModdedTestFramework.NUnit) | 0.0.1-beta | VT | NUnit tests that run inside a real SCP: Secret Laboratory server. |
-| 2027-01-01 00:27:31 | [ScpSlModdedTestFramework.Runner](https://www.nuget.org/packages/ScpSlModdedTestFramework.Runner) | 0.0.1-beta | VT | Starts an SCP: Secret Laboratory server and runs tests in it. Used by the NUnit… |
-| 2027-01-01 00:27:32 | [ScpSlModdedTestFramework.Tool](https://www.nuget.org/packages/ScpSlModdedTestFramework.Tool) | 0.0.1-beta | VT | Installs what ScpSlModdedTestFramework needs: an SCP: Secret Laboratory dedicat… |
-| 2027-01-01 00:27:33 | [ScpSlModdedTestFramework.XUnit](https://www.nuget.org/packages/ScpSlModdedTestFramework.XUnit) | 0.0.1-beta | VT | xUnit v3 tests that run inside a real SCP: Secret Laboratory server. |
-| 2027-01-01 00:27:33 | [ScpSlModdedTestFramework](https://www.nuget.org/packages/ScpSlModdedTestFramework) | 0.0.1-beta | VT | Tests inside a real SCP: Secret Laboratory server, with dummies and a real modd… |
-| 2027-01-01 00:27:34 | [ScpSlModdedTestFramework.MSTest](https://www.nuget.org/packages/ScpSlModdedTestFramework.MSTest) | 0.0.1-beta | VT | MSTest tests that run inside a real SCP: Secret Laboratory server. |
-| 2027-01-01 00:32:18 | [Odinson](https://www.nuget.org/packages/Odinson) | 1.0.0 | Zion Sati | Lightning-fast JSON for .NET. Put [Json] on a type and get the reader and write… |
-| 2027-01-01 00:55:30 | [EQXMedia.System.Drawing.Skia.Facade](https://www.nuget.org/packages/EQXMedia.System.Drawing.Skia.Facade) | 1.1.2 | Jarno Kamminga | Binary-compatible System.Drawing.Common type-forwarding facade package that red… |
-| 2027-01-01 01:04:15 | [ScpModdedRole](https://www.nuget.org/packages/ScpModdedRole) | 0.0.1-beta | VT & Omega Dev Team | New roles for SCP: Secret Laboratory, added and removed while the server runs,… |
+| 2027-01-01 01:24:22 | [Pomme.QuartzCore](https://www.nuget.org/packages/Pomme.QuartzCore) | 0.3.0 | Alexandre Mutel | Quartz Core, Core Video and IOSurface bindings for .NET on macOS, without AppKi… |
+| 2027-01-01 01:36:37 | [LvdouTts](https://www.nuget.org/packages/LvdouTts) | 1.0.0 | oniemiddle | Pure C# (net11.0) port of the lvdou-tts (绿豆 TTS) engine and its Mandarin graphe… |
+| 2027-01-01 01:36:38 | [LvdouTts.Playback.Eqx](https://www.nuget.org/packages/LvdouTts.Playback.Eqx) | 1.0.0 | oniemiddle | Playback extension for LvdouTts backed by EQXMedia's cross-platform System.Medi… |
+| 2027-01-01 01:42:05 | [OSK.Petra.Audio](https://www.nuget.org/packages/OSK.Petra.Audio) | 0.1.0 | BlankDev117 | Provides an engine-agnostic system for playing audio in a game or application,… |
+| 2027-01-01 01:42:05 | [OSK.Petra.Godot.Audio](https://www.nuget.org/packages/OSK.Petra.Godot.Audio) | 0.1.0 | BlankDev117 | Provides the Godot integration for OSK.Petra.Audio, with a node that plays the… |
+| 2027-01-01 01:43:28 | [Icod.Expressions](https://www.nuget.org/packages/Icod.Expressions) | 1.0.0 | Timothy J. Bruce | Dependency-free, managed GNU and POSIX (BRE/ERE) regular expression engine for… |
+| 2027-01-01 01:54:26 | [ShipLean.Backups](https://www.nuget.org/packages/ShipLean.Backups) | 0.1.1 | ShipLean | Scheduled, encrypted backups for self-hosted .NET apps: a database and its file… |
+| 2027-01-01 01:54:26 | [ShipLean.Backups.Testing](https://www.nuget.org/packages/ShipLean.Backups.Testing) | 0.1.1 | ShipLean | NUnit contract tests and in-memory doubles for apps that use ShipLean.Backups:… |
 
 ## Data source
 
