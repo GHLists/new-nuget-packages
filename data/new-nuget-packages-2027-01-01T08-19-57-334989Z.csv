@@ -1,0 +1,18 @@
+created_at,package,version,authors,description
+2027-01-01T07:27:06.463Z,Podargus.UI.WinForms.Core,2.0.0,Podargus,"Shared semantic design tokens, theming infrastructure, rendering helpers, animation scheduler, DPI helpers, validation contracts, and accessibility helpers for Podargus UI WinForms controls."
+2027-01-01T07:27:33.463Z,Podargus.UI.Analyzers,2.0.0,Podargus,"Roslyn analyzers for Podargus UI WinForms controls. Catches common misuses like missing Theme assignment, incorrect Style combinations, and missing accessibility attributes."
+2027-01-01T07:28:30.053Z,Podargus.UI.WinForms.Charts,2.0.0,Podargus,"Token-themed chart and gauge controls for the Podargus UI WinForms suite, including ModernGauge, ModernSpeedometer, ModernSparkline, and ModernChart."
+2027-01-01T07:28:55.243Z,Podargus.UI.WinForms.Controls,2.0.0,Podargus,"Input, navigation, feedback, dialog, overlay, and picker controls for Podargus UI WinForms applications, including buttons, toggles, text boxes, combo boxes, tabs, track bars, range sliders, progress rings, expanders, dialogs and toasts, calendars, date/time pickers, lists, trees, pagination, sideb…"
+2027-01-01T07:29:34.693Z,Podargus.UI.WinForms.Data,2.0.0,Podargus,"Data-focused controls for Podargus UI WinForms applications, including the virtualized ModernDataGridView."
+2027-01-01T07:30:18.63Z,Podargus.UI.WinForms.Media,2.0.0,Podargus,"Media-focused controls for Podargus UI WinForms applications, including the pan-and-zoom AdvancedImageViewer and the ModernImageCarousel."
+2027-01-01T07:31:01.497Z,Friendzy.Umbraco,1.0.0,Friendzy,"Your customers browse your store together with family and friends, live. The package loads Friendzy on your Umbraco website and keeps cart, checkout, sign-in and members-only pages private. One dashboard under Settings. More at getFriendzy.com."
+2027-01-01T07:31:28.523Z,AliHm.TinyAsr,0.1.0,Ali Hamidi,Offline CPU speech recognition for .NET using TinyASR and separately installed model packs.
+2027-01-01T07:31:42Z,AliHm.TinyAsr.Speakers,0.1.0,Ali Hamidi,Optional offline speaker analysis for TinyAsr.NET.
+2027-01-01T07:32:06.263Z,AliHm.TinyAsr.Models.Fa,0.1.0,Ali Hamidi,"Offline TinyASR Persian assets for AliHm.TinyAsr, including Silero VAD."
+2027-01-01T07:32:28.81Z,AliHm.TinyAsr.Models.En,0.1.0,Ali Hamidi,"Offline TinyASR English and Russian and Ukrainian assets for AliHm.TinyAsr, including Silero VAD."
+2027-01-01T07:32:51.02Z,AliHm.TinyAsr.Models.De,0.1.0,Ali Hamidi,"Offline TinyASR German and French assets for AliHm.TinyAsr, including Silero VAD."
+2027-01-01T07:33:12.293Z,AliHm.TinyAsr.Models.Ar,0.1.0,Ali Hamidi,"Offline TinyASR Arabic assets for AliHm.TinyAsr, including Silero VAD."
+2027-01-01T07:33:34.18Z,AliHm.TinyAsr.Models.It,0.1.0,Ali Hamidi,"Offline TinyASR Italian and English and Spanish and Portuguese assets for AliHm.TinyAsr, including Silero VAD."
+2027-01-01T07:33:39.93Z,AliHm.TinyAsr.Models.Lid,0.1.0,Ali Hamidi,"Offline TinyASR language detection assets for AliHm.TinyAsr, including Silero VAD."
+2027-01-01T07:45:20.28Z,BudouXSharp,0.1.0,Freeesia,"An unofficial .NET port of BudouX, the line break organizer. Splits Japanese, Chinese and Thai text into phrases."
+2027-01-01T07:52:21.63Z,Com.Mauimazing.AppUpdate,0.1.0,mauimazing,"App updates for .NET MAUI on Android, iOS, Mac Catalyst and Windows: ask Google Play, the App Store or the Microsoft Store for a newer version of your app, run an immediate or a flexible update through Google Play and the Microsoft Store, and open the page of your app in the App Store. IAppUpdater…"

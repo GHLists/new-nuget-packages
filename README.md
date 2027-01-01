@@ -12,31 +12,31 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 07:19 UTC
+## Latest list — 2027-01-01 08:19 UTC
 
-New packages created between 2027-01-01 06:21 UTC and 2027-01-01 07:19 UTC.
+New packages created between 2027-01-01 07:19 UTC and 2027-01-01 08:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2027-01-01T07-19-58-711542Z.csv)
+[Full CSV](data/new-nuget-packages-2027-01-01T08-19-57-334989Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2027-01-01 06:45:54 | [AmbesaSql](https://www.nuget.org/packages/AmbesaSql) | 1.0.0 | Sergi Ortiz Gómez | The engine of AmbesaSQL®, the SQL database that returns complete objects as nes… |
-| 2027-01-01 06:46:41 | [AmbesaSql.Storage.Disk](https://www.nuget.org/packages/AmbesaSql.Storage.Disk) | 1.0.0 | Sergi Ortiz Gómez | The storage on disk of AmbesaSQL®, the SQL database that returns complete objec… |
-| 2027-01-01 06:47:09 | [AmbesaSql.Cryptography.DotNet](https://www.nuget.org/packages/AmbesaSql.Cryptography.DotNet) | 1.0.0 | Sergi Ortiz Gómez | The cryptography of .NET for AmbesaSQL®, the SQL database that returns complete… |
-| 2027-01-01 06:47:33 | [AmbesaSql.Randomness.DotNet](https://www.nuget.org/packages/AmbesaSql.Randomness.DotNet) | 1.0.0 | Sergi Ortiz Gómez | The random values of .NET for AmbesaSQL®, the SQL database that returns complet… |
-| 2027-01-01 06:48:05 | [AmbesaSql.Gpu](https://www.nuget.org/packages/AmbesaSql.Gpu) | 1.0.0 | Sergi Ortiz Gómez | AmbesaSQL® computes the distances of its exact vector search on the GPU when it… |
-| 2027-01-01 06:48:29 | [AmbesaSql.Disk](https://www.nuget.org/packages/AmbesaSql.Disk) | 1.0.0 | Sergi Ortiz Gómez | AmbesaSQL®, the SQL database that returns complete objects as nested JSON, insi… |
-| 2027-01-01 06:48:52 | [AmbesaSql.Storage.Memory](https://www.nuget.org/packages/AmbesaSql.Storage.Memory) | 1.0.0 | Sergi Ortiz Gómez | The storage in memory of AmbesaSQL®, the SQL database that returns complete obj… |
-| 2027-01-01 06:49:22 | [AmbesaSql.Memory](https://www.nuget.org/packages/AmbesaSql.Memory) | 1.0.0 | Sergi Ortiz Gómez | AmbesaSQL®, the SQL database that returns complete objects as nested JSON, in m… |
-| 2027-01-01 06:49:44 | [AmbesaSql.Storage.Browser](https://www.nuget.org/packages/AmbesaSql.Storage.Browser) | 1.0.0 | Sergi Ortiz Gómez | The storage in the browser of AmbesaSQL®, the SQL database that returns complet… |
-| 2027-01-01 06:50:10 | [AmbesaSql.Cryptography.Browser](https://www.nuget.org/packages/AmbesaSql.Cryptography.Browser) | 1.0.0 | Sergi Ortiz Gómez | The cryptography of the browser for AmbesaSQL®, the SQL database that returns c… |
-| 2027-01-01 06:50:43 | [AmbesaSql.Browser](https://www.nuget.org/packages/AmbesaSql.Browser) | 1.0.0 | Sergi Ortiz Gómez | AmbesaSQL®, the SQL database that returns complete objects as nested JSON, insi… |
-| 2027-01-01 06:51:03 | [AmbesaSql.Users](https://www.nuget.org/packages/AmbesaSql.Users) | 1.0.0 | Sergi Ortiz Gómez | The users, roles and permissions of AmbesaSQL® Server inside an application tha… |
-| 2027-01-01 06:51:21 | [AmbesaSql.Data.Embedded](https://www.nuget.org/packages/AmbesaSql.Data.Embedded) | 1.0.0 | Sergi Ortiz Gómez | The engine of AmbesaSQL® inside the application for its ADO.NET provider, Ambes… |
-| 2027-01-01 06:52:54 | [NewCap.Net.TokenGenerator](https://www.nuget.org/packages/NewCap.Net.TokenGenerator) | 20270101.1.0 | NewCap.Net.TokenGenerator | Generate, decode, and validate NewCap FormsAuthentication-format tickets. |
-| 2027-01-01 07:01:59 | [Teppen.AspNetCore.Auth](https://www.nuget.org/packages/Teppen.AspNetCore.Auth) | 0.1.0 | IT-TEPPEN | Sign in to ASP.NET Core apps with the IT-TEPPEN auth app, and serve APIs to oth… |
-| 2027-01-01 07:08:48 | [Kadr](https://www.nuget.org/packages/Kadr) | 1.0.0 | Damian Tarnowski | Safe handling of user-uploaded photos for .NET, in pure C#: strict format allow… |
-| 2027-01-01 07:12:03 | [SECTL.Sdk](https://www.nuget.org/packages/SECTL.Sdk) | 0.1.0 | SECTL | SECTL 客户端 SDK，支持 OAuth、云存储、内容、统计、集控和软件分发。 |
+| 2027-01-01 07:27:06 | [Podargus.UI.WinForms.Core](https://www.nuget.org/packages/Podargus.UI.WinForms.Core) | 2.0.0 | Podargus | Shared semantic design tokens, theming infrastructure, rendering helpers, anima… |
+| 2027-01-01 07:27:33 | [Podargus.UI.Analyzers](https://www.nuget.org/packages/Podargus.UI.Analyzers) | 2.0.0 | Podargus | Roslyn analyzers for Podargus UI WinForms controls. Catches common misuses like… |
+| 2027-01-01 07:28:30 | [Podargus.UI.WinForms.Charts](https://www.nuget.org/packages/Podargus.UI.WinForms.Charts) | 2.0.0 | Podargus | Token-themed chart and gauge controls for the Podargus UI WinForms suite, inclu… |
+| 2027-01-01 07:28:55 | [Podargus.UI.WinForms.Controls](https://www.nuget.org/packages/Podargus.UI.WinForms.Controls) | 2.0.0 | Podargus | Input, navigation, feedback, dialog, overlay, and picker controls for Podargus… |
+| 2027-01-01 07:29:34 | [Podargus.UI.WinForms.Data](https://www.nuget.org/packages/Podargus.UI.WinForms.Data) | 2.0.0 | Podargus | Data-focused controls for Podargus UI WinForms applications, including the virt… |
+| 2027-01-01 07:30:18 | [Podargus.UI.WinForms.Media](https://www.nuget.org/packages/Podargus.UI.WinForms.Media) | 2.0.0 | Podargus | Media-focused controls for Podargus UI WinForms applications, including the pan… |
+| 2027-01-01 07:31:01 | [Friendzy.Umbraco](https://www.nuget.org/packages/Friendzy.Umbraco) | 1.0.0 | Friendzy | Your customers browse your store together with family and friends, live. The pa… |
+| 2027-01-01 07:31:28 | [AliHm.TinyAsr](https://www.nuget.org/packages/AliHm.TinyAsr) | 0.1.0 | Ali Hamidi | Offline CPU speech recognition for .NET using TinyASR and separately installed… |
+| 2027-01-01 07:31:42 | [AliHm.TinyAsr.Speakers](https://www.nuget.org/packages/AliHm.TinyAsr.Speakers) | 0.1.0 | Ali Hamidi | Optional offline speaker analysis for TinyAsr.NET. |
+| 2027-01-01 07:32:06 | [AliHm.TinyAsr.Models.Fa](https://www.nuget.org/packages/AliHm.TinyAsr.Models.Fa) | 0.1.0 | Ali Hamidi | Offline TinyASR Persian assets for AliHm.TinyAsr, including Silero VAD. |
+| 2027-01-01 07:32:28 | [AliHm.TinyAsr.Models.En](https://www.nuget.org/packages/AliHm.TinyAsr.Models.En) | 0.1.0 | Ali Hamidi | Offline TinyASR English and Russian and Ukrainian assets for AliHm.TinyAsr, inc… |
+| 2027-01-01 07:32:51 | [AliHm.TinyAsr.Models.De](https://www.nuget.org/packages/AliHm.TinyAsr.Models.De) | 0.1.0 | Ali Hamidi | Offline TinyASR German and French assets for AliHm.TinyAsr, including Silero VA… |
+| 2027-01-01 07:33:12 | [AliHm.TinyAsr.Models.Ar](https://www.nuget.org/packages/AliHm.TinyAsr.Models.Ar) | 0.1.0 | Ali Hamidi | Offline TinyASR Arabic assets for AliHm.TinyAsr, including Silero VAD. |
+| 2027-01-01 07:33:34 | [AliHm.TinyAsr.Models.It](https://www.nuget.org/packages/AliHm.TinyAsr.Models.It) | 0.1.0 | Ali Hamidi | Offline TinyASR Italian and English and Spanish and Portuguese assets for AliHm… |
+| 2027-01-01 07:33:39 | [AliHm.TinyAsr.Models.Lid](https://www.nuget.org/packages/AliHm.TinyAsr.Models.Lid) | 0.1.0 | Ali Hamidi | Offline TinyASR language detection assets for AliHm.TinyAsr, including Silero V… |
+| 2027-01-01 07:45:20 | [BudouXSharp](https://www.nuget.org/packages/BudouXSharp) | 0.1.0 | Freeesia | An unofficial .NET port of BudouX, the line break organizer. Splits Japanese, C… |
+| 2027-01-01 07:52:21 | [Com.Mauimazing.AppUpdate](https://www.nuget.org/packages/Com.Mauimazing.AppUpdate) | 0.1.0 | mauimazing | App updates for .NET MAUI on Android, iOS, Mac Catalyst and Windows: ask Google… |
 
 ## Data source
 
