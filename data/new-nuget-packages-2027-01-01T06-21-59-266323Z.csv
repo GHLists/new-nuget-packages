@@ -1,0 +1,7 @@
+created_at,package,version,authors,description
+2027-01-01T05:40:17.187Z,Sora.Sdk,0.1.0,Sora contributors,MSBuild SDK for the Sora programming language: compile .sora sources to .NET assemblies with dotnet build/run/publish/test.
+2027-01-01T05:41:13.54Z,Sora.Templates,0.1.0,Sora contributors,"dotnet new templates for the Sora programming language (sora-console, sora-classlib)."
+2027-01-01T05:55:50.133Z,EdgeMem,0.1.0,edge-mem contributors,"Lightweight, zero-LLM, CPU-first embedded agent memory library powered by a Rust core."
+2027-01-01T06:01:34.69Z,XenoAtom.Drawing.Metal,0.9.0,Alexandre Mutel,"Draws the pictures of XenoAtom.Drawing on the GPU with Metal, on Apple silicon. It needs no driver for Vulkan."
+2027-01-01T06:14:04.783Z,Tweed,1.0.0,Qulane Creative Solutions Inc.,"Tailored data access for your database. Tweed weaves your stored procedures, tables, views and functions into clean, fast C# code. For .NET 8 and later, and .NET Framework 4.6.2 and later."
+2027-01-01T06:14:06.94Z,Tweed.Cli,1.0.0,Qulane Creative Solutions Inc.,"The tweed command: generates C# from SQL Server stored procedures, tables, views and functions, for use with the Tweed package."
