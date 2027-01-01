@@ -12,44 +12,55 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 14:20 UTC
+## Latest list — 2027-01-01 15:19 UTC
 
-New packages created between 2027-01-01 13:19 UTC and 2027-01-01 14:20 UTC.
+New packages created between 2027-01-01 14:20 UTC and 2027-01-01 15:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2027-01-01T14-20-32-769584Z.csv)
+[Full CSV](data/new-nuget-packages-2027-01-01T15-19-51-646503Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2027-01-01 13:25:45 | [Beep.DAL.OM](https://www.nuget.org/packages/Beep.DAL.OM) | 1.0.8 | Beep | Package Description |
-| 2027-01-01 13:29:52 | [TSharpVision.FontDesigner](https://www.nuget.org/packages/TSharpVision.FontDesigner) | 2.0.0 | Lubomir Klimes | TSharpVision Font Designer (svfd): a desktop editor for TVF bitmap fonts, with… |
-| 2027-01-01 13:29:56 | [TSharpVision.ThemeDesigner](https://www.nuget.org/packages/TSharpVision.ThemeDesigner) | 2.0.0 | Lubomir Klimes | TSharpVision Theme Designer (svtd): a desktop editor with live preview for the… |
-| 2027-01-01 13:32:03 | [D9bolic.Generator.Configuration](https://www.nuget.org/packages/D9bolic.Generator.Configuration) | 0.0.1 | D9bolic | Roslyn source generator that materialises configuration-driven scaffolding from… |
-| 2027-01-01 13:32:04 | [D9bolic.Generator.API.CRUD](https://www.nuget.org/packages/D9bolic.Generator.API.CRUD) | 0.0.1 | D9bolic | Roslyn source generator that scaffolds CRUD APIs (entities, repositories, contr… |
-| 2027-01-01 13:32:14 | [D9bolic.Holidays.Nager.API.Client](https://www.nuget.org/packages/D9bolic.Holidays.Nager.API.Client) | 0.0.1 | D9bolic | Strongly typed .NET client for the Nager.Date public holidays REST API, generat… |
-| 2027-01-01 13:32:24 | [D9bolic.API.Client.Generator.Utils](https://www.nuget.org/packages/D9bolic.API.Client.Generator.Utils) | 0.0.1 | D9bolic | Shared Roslyn and code-generation utilities for the D9bolic API client generato… |
-| 2027-01-01 13:32:25 | [D9bolic.API.Client.Generator.Serialization.JSON.NewtSoft](https://www.nuget.org/packages/D9bolic.API.Client.Generator.Serialization.JSON.NewtSoft) | 0.0.1 | D9bolic | Serialization plugin for the D9bolic API client generator that emits Newtonsoft… |
-| 2027-01-01 13:32:25 | [D9bolic.API.Client.Generator](https://www.nuget.org/packages/D9bolic.API.Client.Generator) | 0.0.1 | D9bolic | Roslyn source generator that produces strongly typed C# API clients from OpenAP… |
-| 2027-01-01 13:32:26 | [D9bolic.API.Client.Generator.Contracts](https://www.nuget.org/packages/D9bolic.API.Client.Generator.Contracts) | 0.0.1 | D9bolic | Shared constants and the plugin marker attribute used by D9bolic API client gen… |
-| 2027-01-01 13:32:27 | [D9bolic.API.Client.Contracts](https://www.nuget.org/packages/D9bolic.API.Client.Contracts) | 0.0.1 | D9bolic | Shared contracts for generated D9bolic API clients: request, response and middl… |
-| 2027-01-01 13:32:27 | [D9bolic.API.Client.Generator.Swagger.Flags](https://www.nuget.org/packages/D9bolic.API.Client.Generator.Swagger.Flags) | 0.0.1 | D9bolic | Swashbuckle.AspNetCore.SwaggerGen extensions: flag-aware enum metadata, XML doc… |
-| 2027-01-01 13:32:35 | [D9bolic.Atlassian.Jira.Agile.API.Client](https://www.nuget.org/packages/D9bolic.Atlassian.Jira.Agile.API.Client) | 0.0.1 | D9bolic | Strongly typed .NET client for the Atlassian Jira Agile (board) REST API, gener… |
-| 2027-01-01 13:32:35 | [D9bolic.Atlassian.Jira.API.Client](https://www.nuget.org/packages/D9bolic.Atlassian.Jira.API.Client) | 0.0.1 | D9bolic | Strongly typed .NET client for the Atlassian Jira REST API, generated with the… |
-| 2027-01-01 13:41:03 | [iSigner.Mvc](https://www.nuget.org/packages/iSigner.Mvc) | 1.0.0 | Innovative Solution | Everything an ASP.NET MVC 5 application needs to sign PDFs with iSigner: the br… |
-| 2027-01-01 13:53:38 | [MechFaber.Fem](https://www.nuget.org/packages/MechFaber.Fem) | 0.28.0 | Argentron Technologies | Finite element analysis for .NET: stress, displacement, natural frequencies, bu… |
-| 2027-01-01 13:55:48 | [D9bolic.API.Prototyping.CRUD](https://www.nuget.org/packages/D9bolic.API.Prototyping.CRUD) | 0.0.1 | D9bolic | Roslyn source generator that scaffolds CRUD APIs (entities, repositories, contr… |
-| 2027-01-01 13:57:09 | [DbLive.xunit.v3](https://www.nuget.org/packages/DbLive.xunit.v3) | 3.0.0 | ZACoders | Database Deployment and Testing Framework for xunit v3 and .NET |
-| 2027-01-01 13:58:38 | [HeroSD-JWT.AspNetCore](https://www.nuget.org/packages/HeroSD-JWT.AspNetCore) | 3.0.0 | KoalaFacts | ASP.NET Core integration for HeroSD-JWT. Provides authentication middleware, de… |
-| 2027-01-01 14:00:57 | [BinaryVibrance.Cairnel.Client](https://www.nuget.org/packages/BinaryVibrance.Cairnel.Client) | 0.5.0 | AtomicBlom | Sends a game's bug reports to a Cairnel server, and how it is played if the pla… |
-| 2027-01-01 14:00:57 | [BinaryVibrance.Cairnel.Tools](https://www.nuget.org/packages/BinaryVibrance.Cairnel.Tools) | 0.5.0 | AtomicBlom | Describes a version of a game and uploads it to a Cairnel server, for a deploy… |
-| 2027-01-01 14:00:58 | [BinaryVibrance.Cairnel.Server](https://www.nuget.org/packages/BinaryVibrance.Cairnel.Server) | 0.5.0 | AtomicBlom | The Cairnel server, for the tests of a game or of its deploy to run in their ow… |
-| 2027-01-01 14:00:58 | [BinaryVibrance.Cairnel.Format](https://www.nuget.org/packages/BinaryVibrance.Cairnel.Format) | 0.5.0 | AtomicBlom | What a version of a game and a session of it hold, as Cairnel takes them: descr… |
-| 2027-01-01 14:01:35 | [SimpleProxy.Caching](https://www.nuget.org/packages/SimpleProxy.Caching) | 2027.0.0 | Robert Perry | Source-generated aspect-oriented programming for .NET 11 |
-| 2027-01-01 14:02:02 | [SimpleProxy.Diagnostics](https://www.nuget.org/packages/SimpleProxy.Diagnostics) | 2027.0.0 | Robert Perry | Source-generated aspect-oriented programming for .NET 11 |
-| 2027-01-01 14:02:31 | [SimpleProxy.Logging](https://www.nuget.org/packages/SimpleProxy.Logging) | 2027.0.0 | Robert Perry | Source-generated aspect-oriented programming for .NET 11 |
-| 2027-01-01 14:02:57 | [SimpleProxy.UnitOfWork](https://www.nuget.org/packages/SimpleProxy.UnitOfWork) | 2027.0.0 | Robert Perry | Source-generated aspect-oriented programming for .NET 11 |
-| 2027-01-01 14:05:14 | [appsettings-check](https://www.nuget.org/packages/appsettings-check) | 1.0.0 | DimitrieVatra | Says what appsettings.Production.json really does to appsettings.json: which li… |
-| 2027-01-01 14:10:16 | [Silmoon.Extensions.Hosting](https://www.nuget.org/packages/Silmoon.Extensions.Hosting) | 3.1.1 | SILMOON | Silmoon SDK |
-| 2027-01-01 14:14:54 | [VehicleVision.PleasanterTools.DbClient](https://www.nuget.org/packages/VehicleVision.PleasanterTools.DbClient) | 0.1.0 | PMC Co., Ltd. IT Solution Div. | プリザンターの閲覧権限を適用する読み取り専用 .NET DB クライアント |
+| 2027-01-01 14:20:39 | [MyIds.SharedUIs](https://www.nuget.org/packages/MyIds.SharedUIs) | 1.0.0 | MyIds | Composants Blazor partagés : FormGroup, ListViewSwitcher, ModalEditDialog, VueM… |
+| 2027-01-01 14:35:10 | [AstraFlow.Assertions.Http](https://www.nuget.org/packages/AstraFlow.Assertions.Http) | 2.7.0 | AstraFlow Contributors | JSON, media type and Problem Details assertions for HttpResponseMessage. |
+| 2027-01-01 14:35:11 | [AstraFlow.Authorization](https://www.nuget.org/packages/AstraFlow.Authorization) | 2.7.0 | AstraFlow Contributors | Explicit request and stream authorization, item filters and per-scope context. |
+| 2027-01-01 14:35:13 | [AstraFlow.Bus](https://www.nuget.org/packages/AstraFlow.Bus) | 2.7.0 | AstraFlow Contributors | Typed message dispatch, scoped consumer middleware, bounded concurrency and gra… |
+| 2027-01-01 14:35:14 | [AstraFlow.Caching](https://www.nuget.org/packages/AstraFlow.Caching) | 2.7.0 | AstraFlow Contributors | Partitioned, bounded in-process response caching and explicit invalidation for… |
+| 2027-01-01 14:35:19 | [AstraFlow.Delivery](https://www.nuget.org/packages/AstraFlow.Delivery) | 2.7.0 | AstraFlow Contributors | Explicit retry and failure routing for typed message deliveries. |
+| 2027-01-01 14:35:22 | [AstraFlow.Features](https://www.nuget.org/packages/AstraFlow.Features) | 2.7.0 | AstraFlow Contributors | Host-independent feature dispatch through the AstraFlow mediator pipeline. |
+| 2027-01-01 14:35:33 | [AstraFlow.Messaging](https://www.nuget.org/packages/AstraFlow.Messaging) | 2.7.0 | AstraFlow Contributors | Typed message publishing, consumer contracts, tracing and an in-memory delivery… |
+| 2027-01-01 14:35:34 | [AstraFlow.Messaging.Diagnostics](https://www.nuget.org/packages/AstraFlow.Messaging.Diagnostics) | 2.7.0 | AstraFlow Contributors | Payload-free message traces, operation metrics and health snapshots. |
+| 2027-01-01 14:35:36 | [AstraFlow.Messaging.Testing](https://www.nuget.org/packages/AstraFlow.Messaging.Testing) | 2.7.0 | AstraFlow Contributors | Bounded delivery observations, deterministic fault injection and asynchronous c… |
+| 2027-01-01 14:35:39 | [AstraFlow.Outbox](https://www.nuget.org/packages/AstraFlow.Outbox) | 2.7.0 | AstraFlow Contributors | Durable inbox, transactional state and leased delivery for typed messages. |
+| 2027-01-01 14:35:40 | [AstraFlow.Outbox.EntityFrameworkCore](https://www.nuget.org/packages/AstraFlow.Outbox.EntityFrameworkCore) | 2.7.0 | AstraFlow Contributors | Transactional inbox and outbox, leased relay and bounded retries for EF Core re… |
+| 2027-01-01 14:35:42 | [AstraFlow.Resilience](https://www.nuget.org/packages/AstraFlow.Resilience) | 2.7.0 | AstraFlow Contributors | Cooperative timeouts, bounded retries, exception handling and host-owned transa… |
+| 2027-01-01 14:35:43 | [AstraFlow.Scheduling](https://www.nuget.org/packages/AstraFlow.Scheduling) | 2.7.0 | AstraFlow Contributors | Delayed delivery, durable cancellation and time-controlled workers. |
+| 2027-01-01 14:35:46 | [AstraFlow.Templates](https://www.nuget.org/packages/AstraFlow.Templates) | 2.7.0 | AstraFlow Contributors | Editable .NET feature project templates for AstraFlow. |
+| 2027-01-01 14:35:49 | [AstraFlow.Testing.AspNetCore](https://www.nuget.org/packages/AstraFlow.Testing.AspNetCore) | 2.7.0 | AstraFlow Contributors | In-process HTTP endpoint testing with isolated application hosts and scoped ser… |
+| 2027-01-01 14:35:51 | [AstraFlow.Transport](https://www.nuget.org/packages/AstraFlow.Transport) | 2.7.0 | AstraFlow Contributors | RabbitMQ transport for AstraFlow with confirmed publishing, durable queues and… |
+| 2027-01-01 14:35:52 | [AstraFlow.Workflows](https://www.nuget.org/packages/AstraFlow.Workflows) | 2.7.0 | AstraFlow Contributors | Versioned saga transitions with durable receipts and outgoing messages. |
+| 2027-01-01 14:37:31 | [MapEngine](https://www.nuget.org/packages/MapEngine) | 1.0.0 | YourName | Interface-first compile-time object mapping for .NET. |
+| 2027-01-01 14:45:07 | [Foliwarp.win-x64](https://www.nuget.org/packages/Foliwarp.win-x64) | 0.1.1 | CodedByYou | In-process HTML to PDF and PNG rendering for win-x64 only. Includes the Foliwar… |
+| 2027-01-01 14:45:30 | [Foliwarp.osx-arm64](https://www.nuget.org/packages/Foliwarp.osx-arm64) | 0.1.1 | CodedByYou | In-process HTML to PDF and PNG rendering for osx-arm64 only. Includes the Foliw… |
+| 2027-01-01 14:45:41 | [Foliwarp.linux-arm64](https://www.nuget.org/packages/Foliwarp.linux-arm64) | 0.1.1 | CodedByYou | In-process HTML to PDF and PNG rendering for linux-arm64 only. Includes the Fol… |
+| 2027-01-01 14:45:50 | [Foliwarp.linux-x64](https://www.nuget.org/packages/Foliwarp.linux-x64) | 0.1.1 | CodedByYou | In-process HTML to PDF and PNG rendering for linux-x64 only. Includes the Foliw… |
+| 2027-01-01 14:46:04 | [Foliwarp](https://www.nuget.org/packages/Foliwarp) | 0.1.1 | CodedByYou | In-process HTML to PDF and PNG rendering with Foliwarp for Windows x64, Apple s… |
+| 2027-01-01 14:49:47 | [NeVAReport.Compat](https://www.nuget.org/packages/NeVAReport.Compat) | 2.0.0 | Sanjay Pandey | Support code used by NeVAReport.OpenSource. Not meant to be installed directly.… |
+| 2027-01-01 14:50:21 | [NeVAReport.OpenSource](https://www.nuget.org/packages/NeVAReport.OpenSource) | 2.0.0 | Sanjay Pandey | A banded report generator for .NET 10 with HTML and image export. A renamed bui… |
+| 2027-01-01 14:50:47 | [NeVAReport.OpenSource.Export.PdfSimple](https://www.nuget.org/packages/NeVAReport.OpenSource.Export.PdfSimple) | 2.0.0 | Sanjay Pandey | PDF export for NeVAReport.OpenSource. Based on FastReport Open Source by Fast R… |
+| 2027-01-01 14:51:09 | [NeVAReport.OpenSource.Data.MsSql](https://www.nuget.org/packages/NeVAReport.OpenSource.Data.MsSql) | 2.0.0 | Sanjay Pandey | Lets NeVAReport.OpenSource templates query Microsoft SQL Server. Based on FastR… |
+| 2027-01-01 14:51:59 | [NeVAReport.OpenSource.Web](https://www.nuget.org/packages/NeVAReport.OpenSource.Web) | 2.0.0 | Sanjay Pandey | An HTML report viewer for ASP.NET Core, for NeVAReport.OpenSource. Based on Fas… |
+| 2027-01-01 14:52:23 | [NeVA.ReportDesigner](https://www.nuget.org/packages/NeVA.ReportDesigner) | 2.0.0 | Sanjay Pandey | A report designer for ASP.NET Core MVC that you add as a View Component. It has… |
+| 2027-01-01 14:52:55 | [NeVAPDF](https://www.nuget.org/packages/NeVAPDF) | 1.2.0 | Sanjay Pandey | A PDF library for .NET 10 and ASP.NET Core. Create PDFs from code, HTML, Markdo… |
+| 2027-01-01 14:54:24 | [SecureSnapshot.NET](https://www.nuget.org/packages/SecureSnapshot.NET) | 0.1.0 | Manuel Mayer | Encrypted backups for .NET applications: single-file archives and incremental,… |
+| 2027-01-01 14:55:20 | [StdUnit.AceOutbox.Core](https://www.nuget.org/packages/StdUnit.AceOutbox.Core) | 0.1.0 | StdUnit.AceOutbox.Core | Package Description |
+| 2027-01-01 14:55:28 | [StdUnit.AceOutbox.DAL](https://www.nuget.org/packages/StdUnit.AceOutbox.DAL) | 0.1.0 | StdUnit.AceOutbox.DAL | Package Description |
+| 2027-01-01 14:55:40 | [StdUnit.AceOutbox.DAL.Sqlite](https://www.nuget.org/packages/StdUnit.AceOutbox.DAL.Sqlite) | 0.1.0 | StdUnit.AceOutbox.DAL.Sqlite | Package Description |
+| 2027-01-01 14:55:50 | [StdUnit.AceOutbox.DAL.PostgreSql](https://www.nuget.org/packages/StdUnit.AceOutbox.DAL.PostgreSql) | 0.1.0 | StdUnit.AceOutbox.DAL.Postgre… | Package Description |
+| 2027-01-01 14:56:00 | [StdUnit.AceOutbox.DAL.MySql](https://www.nuget.org/packages/StdUnit.AceOutbox.DAL.MySql) | 0.1.0 | StdUnit.AceOutbox.DAL.MySql | Package Description |
+| 2027-01-01 14:56:11 | [StdUnit.AceOutbox.WebApi](https://www.nuget.org/packages/StdUnit.AceOutbox.WebApi) | 0.1.0 | StdUnit.AceOutbox.WebApi | Package Description |
+| 2027-01-01 15:03:11 | [RmlUiSharp](https://www.nuget.org/packages/RmlUiSharp) | 0.1.0-preview | RmlUiSharp | Fluent .NET bindings for RmlUi with a Rust bridge and pluggable rendering and f… |
+| 2027-01-01 15:04:27 | [VNyan.Client](https://www.nuget.org/packages/VNyan.Client) | 0.1.0-dev1 | Agash | .NET client for VNyan: parameters, triggers, dictionaries, blend shapes, bones,… |
+| 2027-01-01 15:04:50 | [VNyan.Client.DependencyInjection](https://www.nuget.org/packages/VNyan.Client.DependencyInjection) | 0.1.0-dev1 | Agash | Registers the client of VNyan.Client in Microsoft.Extensions.DependencyInjectio… |
 
 ## Data source
 

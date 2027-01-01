@@ -1,0 +1,42 @@
+created_at,package,version,authors,description
+2027-01-01T14:20:39.723Z,MyIds.SharedUIs,1.0.0,MyIds,"Composants Blazor partagés : FormGroup, ListViewSwitcher, ModalEditDialog, VueModeSelector."
+2027-01-01T14:35:10.12Z,AstraFlow.Assertions.Http,2.7.0,AstraFlow Contributors,"JSON, media type and Problem Details assertions for HttpResponseMessage."
+2027-01-01T14:35:11.727Z,AstraFlow.Authorization,2.7.0,AstraFlow Contributors,"Explicit request and stream authorization, item filters and per-scope context."
+2027-01-01T14:35:13.223Z,AstraFlow.Bus,2.7.0,AstraFlow Contributors,"Typed message dispatch, scoped consumer middleware, bounded concurrency and graceful draining."
+2027-01-01T14:35:14.893Z,AstraFlow.Caching,2.7.0,AstraFlow Contributors,"Partitioned, bounded in-process response caching and explicit invalidation for mediator requests."
+2027-01-01T14:35:19.35Z,AstraFlow.Delivery,2.7.0,AstraFlow Contributors,Explicit retry and failure routing for typed message deliveries.
+2027-01-01T14:35:22.863Z,AstraFlow.Features,2.7.0,AstraFlow Contributors,Host-independent feature dispatch through the AstraFlow mediator pipeline.
+2027-01-01T14:35:33.21Z,AstraFlow.Messaging,2.7.0,AstraFlow Contributors,"Typed message publishing, consumer contracts, tracing and an in-memory delivery harness."
+2027-01-01T14:35:34.78Z,AstraFlow.Messaging.Diagnostics,2.7.0,AstraFlow Contributors,"Payload-free message traces, operation metrics and health snapshots."
+2027-01-01T14:35:36.4Z,AstraFlow.Messaging.Testing,2.7.0,AstraFlow Contributors,"Bounded delivery observations, deterministic fault injection and asynchronous consumer checks."
+2027-01-01T14:35:39.293Z,AstraFlow.Outbox,2.7.0,AstraFlow Contributors,"Durable inbox, transactional state and leased delivery for typed messages."
+2027-01-01T14:35:40.893Z,AstraFlow.Outbox.EntityFrameworkCore,2.7.0,AstraFlow Contributors,"Transactional inbox and outbox, leased relay and bounded retries for EF Core relational applications."
+2027-01-01T14:35:42.42Z,AstraFlow.Resilience,2.7.0,AstraFlow Contributors,"Cooperative timeouts, bounded retries, exception handling and host-owned transaction and idempotency hooks."
+2027-01-01T14:35:43.993Z,AstraFlow.Scheduling,2.7.0,AstraFlow Contributors,"Delayed delivery, durable cancellation and time-controlled workers."
+2027-01-01T14:35:46.863Z,AstraFlow.Templates,2.7.0,AstraFlow Contributors,Editable .NET feature project templates for AstraFlow.
+2027-01-01T14:35:49.693Z,AstraFlow.Testing.AspNetCore,2.7.0,AstraFlow Contributors,In-process HTTP endpoint testing with isolated application hosts and scoped service fixtures.
+2027-01-01T14:35:51.247Z,AstraFlow.Transport,2.7.0,AstraFlow Contributors,"RabbitMQ transport for AstraFlow with confirmed publishing, durable queues and manual acknowledgements."
+2027-01-01T14:35:52.88Z,AstraFlow.Workflows,2.7.0,AstraFlow Contributors,Versioned saga transitions with durable receipts and outgoing messages.
+2027-01-01T14:37:31.46Z,MapEngine,1.0.0,YourName,Interface-first compile-time object mapping for .NET.
+2027-01-01T14:45:07.52Z,Foliwarp.win-x64,0.1.1,CodedByYou,In-process HTML to PDF and PNG rendering for win-x64 only. Includes the Foliwarp managed API and one native library. Install this package alone. Choose Foliwarp for cross-platform deployment.
+2027-01-01T14:45:30.27Z,Foliwarp.osx-arm64,0.1.1,CodedByYou,In-process HTML to PDF and PNG rendering for osx-arm64 only. Includes the Foliwarp managed API and one native library. Install this package alone. Choose Foliwarp for cross-platform deployment.
+2027-01-01T14:45:41.313Z,Foliwarp.linux-arm64,0.1.1,CodedByYou,In-process HTML to PDF and PNG rendering for linux-arm64 only. Includes the Foliwarp managed API and one native library. Install this package alone. Choose Foliwarp for cross-platform deployment.
+2027-01-01T14:45:50.937Z,Foliwarp.linux-x64,0.1.1,CodedByYou,In-process HTML to PDF and PNG rendering for linux-x64 only. Includes the Foliwarp managed API and one native library. Install this package alone. Choose Foliwarp for cross-platform deployment.
+2027-01-01T14:46:04.603Z,Foliwarp,0.1.1,CodedByYou,"In-process HTML to PDF and PNG rendering with Foliwarp for Windows x64, Apple silicon and glibc Linux x64 and ARM64."
+2027-01-01T14:49:47.053Z,NeVAReport.Compat,2.0.0,Sanjay Pandey,"Support code used by NeVAReport.OpenSource. Not meant to be installed directly. Based on FastReport.Compat by Fast Reports Inc. (MIT), and not made, endorsed or supported by them."
+2027-01-01T14:50:21.047Z,NeVAReport.OpenSource,2.0.0,Sanjay Pandey,"A banded report generator for .NET 10 with HTML and image export. A renamed build of FastReport Open Source 2026.2.3 by Fast Reports Inc. (MIT). Not made, endorsed or supported by Fast Reports Inc."
+2027-01-01T14:50:47.487Z,NeVAReport.OpenSource.Export.PdfSimple,2.0.0,Sanjay Pandey,"PDF export for NeVAReport.OpenSource. Based on FastReport Open Source by Fast Reports Inc. (MIT), and not made, endorsed or supported by them."
+2027-01-01T14:51:09.117Z,NeVAReport.OpenSource.Data.MsSql,2.0.0,Sanjay Pandey,"Lets NeVAReport.OpenSource templates query Microsoft SQL Server. Based on FastReport Open Source by Fast Reports Inc. (MIT), and not made, endorsed or supported by them."
+2027-01-01T14:51:59.043Z,NeVAReport.OpenSource.Web,2.0.0,Sanjay Pandey,"An HTML report viewer for ASP.NET Core, for NeVAReport.OpenSource. Based on FastReport Open Source by Fast Reports Inc. (MIT), and not made, endorsed or supported by them."
+2027-01-01T14:52:23.84Z,NeVA.ReportDesigner,2.0.0,Sanjay Pandey,"A report designer for ASP.NET Core MVC that you add as a View Component. It has a ribbon, a design surface with rulers and guides, a field explorer, a formula editor, a table wizard and groups. Your application supplies the data, preview, save and PDF addresses."
+2027-01-01T14:52:55.153Z,NeVAPDF,1.2.0,Sanjay Pandey,"A PDF library for .NET 10 and ASP.NET Core. Create PDFs from code, HTML, Markdown and Office files, and merge, sign, redact, protect and compress existing ones. Includes fonts for Indian scripts. HTML and some scripts need Chrome or Chromium, and Office files need LibreOffice."
+2027-01-01T14:54:24.29Z,SecureSnapshot.NET,0.1.0,Manuel Mayer,"Encrypted backups for .NET applications: single-file archives and incremental, deduplicated snapshots in a local folder or any other storage you plug in. AES-256-GCM, no dependencies."
+2027-01-01T14:55:20.837Z,StdUnit.AceOutbox.Core,0.1.0,StdUnit.AceOutbox.Core,Package Description
+2027-01-01T14:55:28.653Z,StdUnit.AceOutbox.DAL,0.1.0,StdUnit.AceOutbox.DAL,Package Description
+2027-01-01T14:55:40.267Z,StdUnit.AceOutbox.DAL.Sqlite,0.1.0,StdUnit.AceOutbox.DAL.Sqlite,Package Description
+2027-01-01T14:55:50.56Z,StdUnit.AceOutbox.DAL.PostgreSql,0.1.0,StdUnit.AceOutbox.DAL.PostgreSql,Package Description
+2027-01-01T14:56:00.777Z,StdUnit.AceOutbox.DAL.MySql,0.1.0,StdUnit.AceOutbox.DAL.MySql,Package Description
+2027-01-01T14:56:11.247Z,StdUnit.AceOutbox.WebApi,0.1.0,StdUnit.AceOutbox.WebApi,Package Description
+2027-01-01T15:03:11.217Z,RmlUiSharp,0.1.0-preview,RmlUiSharp,Fluent .NET bindings for RmlUi with a Rust bridge and pluggable rendering and font engines.
+2027-01-01T15:04:27.35Z,VNyan.Client,0.1.0-dev1,Agash,".NET client for VNyan: parameters, triggers, dictionaries, blend shapes, bones, Spout2 cameras and VNyanNet through the WebSocket API plugin, and messages to the WebSocket and HTTP receivers VNyan has itself. Native AOT compatible."
+2027-01-01T15:04:50.89Z,VNyan.Client.DependencyInjection,0.1.0-dev1,Agash,Registers the client of VNyan.Client in Microsoft.Extensions.DependencyInjection.
