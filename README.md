@@ -12,29 +12,36 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 10:20 UTC
+## Latest list — 2027-01-01 11:20 UTC
 
-New packages created between 2027-01-01 09:21 UTC and 2027-01-01 10:20 UTC.
+New packages created between 2027-01-01 10:20 UTC and 2027-01-01 11:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2027-01-01T10-20-38-554736Z.csv)
+[Full CSV](data/new-nuget-packages-2027-01-01T11-20-39-124815Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2027-01-01 09:36:22 | [Vanraso.Client](https://www.nuget.org/packages/Vanraso.Client) | 0.8.0 | Vanraso | Core transport for shipping logs and product-analytics events to a Vanraso serv… |
-| 2027-01-01 09:36:46 | [Vanraso.Extensions.Logging](https://www.nuget.org/packages/Vanraso.Extensions.Logging) | 0.8.0 | Vanraso | Microsoft.Extensions.Logging provider for Vanraso. Add with builder.Logging.Add… |
-| 2027-01-01 09:37:21 | [Vanraso.Serilog](https://www.nuget.org/packages/Vanraso.Serilog) | 0.8.0 | Vanraso | Serilog sink for Vanraso. Add with .WriteTo.Vanraso(endpoint, apiKey) — structu… |
-| 2027-01-01 09:37:39 | [Vanraso.Metrics.AspNetCore](https://www.nuget.org/packages/Vanraso.Metrics.AspNetCore) | 0.8.0 | Vanraso | Request metrics (APM) for ASP.NET Core apps on Vanraso: middleware that times e… |
-| 2027-01-01 09:38:06 | [Vanraso.BotProtection.AspNetCore](https://www.nuget.org/packages/Vanraso.BotProtection.AspNetCore) | 1.1.0 | Vanraso | Server-side Bot Protection for ASP.NET Core on Vanraso: middleware that enforce… |
-| 2027-01-01 09:51:25 | [Bellus.HybridCache](https://www.nuget.org/packages/Bellus.HybridCache) | 1.0.34 | Sanjar Rahmatov | Enterprise-grade distributed Redis caching library for microservices. Features… |
-| 2027-01-01 09:51:43 | [Bellus.HybridCache.MediatR](https://www.nuget.org/packages/Bellus.HybridCache.MediatR) | 1.0.34 | Sanjar Rahmatov | MediatR pipeline behaviors for Bellus.HybridCache. Provides automatic conventio… |
-| 2027-01-01 09:55:19 | [DiscordPresenceSharp](https://www.nuget.org/packages/DiscordPresenceSharp) | 0.2.1 | DiscordPresenceSharp | Async Discord Rich Presence over local IPC for .NET 10 and .NET 11. |
-| 2027-01-01 09:59:16 | [Spring.Scheduling.Quartz4](https://www.nuget.org/packages/Spring.Scheduling.Quartz4) | 4.0.0 | SpringSource | Spring.NET Integration with the Quartz Scheduling Library 4.x |
-| 2027-01-01 10:01:09 | [NativeOIDC](https://www.nuget.org/packages/NativeOIDC) | 1.2.0 | ProjectFlora | Windows .NET wrapper and native runtime library for NativeOIDC, a Rust OAuth 2.… |
-| 2027-01-01 10:08:37 | [Qinayiaz.HexaGen.Runtime](https://www.nuget.org/packages/Qinayiaz.HexaGen.Runtime) | 1.0.0 | HexaGen.Runtime | Package Description |
-| 2027-01-01 10:09:10 | [Qrace.Tuner](https://www.nuget.org/packages/Qrace.Tuner) | 2027.1.0 | Chalmers Next Labs AB | Superconducting qubits tuned up through qrace-control, node by node. |
-| 2027-01-01 10:09:10 | [Qrace.Control](https://www.nuget.org/packages/Qrace.Control) | 2027.1.0 | Chalmers Next Labs AB | OpenQASM 3 programs compiled for Qblox clusters, and run on them. |
-| 2027-01-01 10:09:11 | [Qrace](https://www.nuget.org/packages/Qrace) | 2027.1.0 | Chalmers Next Labs AB | Quantum circuits as OpenQASM 3 programs: built, drawn, simulated and run on bac… |
-| 2027-01-01 10:12:55 | [AquaModelLibrary.Helpers](https://www.nuget.org/packages/AquaModelLibrary.Helpers) | 1.0.0 | AquaModelLibrary.Helpers | Package Description |
+| 2027-01-01 10:22:26 | [PDFStream.NET](https://www.nuget.org/packages/PDFStream.NET) | 1.1.1 | P4 Software | Silent PDF printing for .NET on Windows: print a PDF file, stream or byte array… |
+| 2027-01-01 10:25:22 | [DucDang.Platform](https://www.nuget.org/packages/DucDang.Platform) | 1.0.0 | Hanmactu712 | Unified opt-in .NET 10 application platform providing primitives, thin-host ASP… |
+| 2027-01-01 10:30:29 | [CatchGate](https://www.nuget.org/packages/CatchGate) | 0.1.0 | Ashkar | One place to catch, log and save API errors, with safe responses. |
+| 2027-01-01 10:37:22 | [AliHm.TinyAsr.Models.EnRuUk](https://www.nuget.org/packages/AliHm.TinyAsr.Models.EnRuUk) | 0.2.0 | Ali Hamidi | Offline TinyASR English and Russian and Ukrainian assets for AliHm.TinyAsr, inc… |
+| 2027-01-01 10:37:45 | [AliHm.TinyAsr.Models.FrDe](https://www.nuget.org/packages/AliHm.TinyAsr.Models.FrDe) | 0.2.0 | Ali Hamidi | Offline TinyASR French and German assets for AliHm.TinyAsr, including Silero VA… |
+| 2027-01-01 10:38:27 | [AliHm.TinyAsr.Models.EnEsItPt](https://www.nuget.org/packages/AliHm.TinyAsr.Models.EnEsItPt) | 0.2.0 | Ali Hamidi | Offline TinyASR English and Spanish and Italian and Portuguese assets for AliHm… |
+| 2027-01-01 10:38:34 | [AliHm.TinyAsr.Lid](https://www.nuget.org/packages/AliHm.TinyAsr.Lid) | 0.2.0 | Ali Hamidi | Offline TinyLID language detection with external model directories. Includes th… |
+| 2027-01-01 10:40:38 | [MasonLab.Subscriptions.Dashboard](https://www.nuget.org/packages/MasonLab.Subscriptions.Dashboard) | 0.8.0 | MasonLab | A read-only dashboard for MasonLab.Subscriptions, served by your ASP.NET Core a… |
+| 2027-01-01 10:41:01 | [Eremi.Licensing](https://www.nuget.org/packages/Eremi.Licensing) | 1.0.0 | Eremi | Licence check of the commercial Eremi components (Eremi.Pdf, Report Viewer and… |
+| 2027-01-01 10:41:02 | [Eremi.Pdf](https://www.nuget.org/packages/Eremi.Pdf) | 1.0.0 | Eremi | Eremi.Pdf: report templates, data binding, formulas and a SkiaSharp/HarfBuzz la… |
+| 2027-01-01 10:41:12 | [SharpCell.Testing](https://www.nuget.org/packages/SharpCell.Testing) | 0.14.0 | Mark Shvabenlandt | Run isolated Excel model scenarios and compare workbook revisions with upstream… |
+| 2027-01-01 10:41:13 | [SharpCell.Models](https://www.nuget.org/packages/SharpCell.Models) | 0.14.0 | Mark Shvabenlandt | Generate typed C# accessors for SharpCell workbooks from explicit cell mappings. |
+| 2027-01-01 10:42:15 | [JsonSharp.Generators](https://www.nuget.org/packages/JsonSharp.Generators) | 1.0.0 | Lucas Riechelmann | Roslyn incremental source generator compiling .jui.json views and $model bindin… |
+| 2027-01-01 10:42:33 | [JsonSharp.Core](https://www.nuget.org/packages/JsonSharp.Core) | 1.0.0 | Lucas Riechelmann | Core JSONC markup parser, Vue/Angular-style bindings, reactive State<T>, keyed… |
+| 2027-01-01 10:42:47 | [JsonSharp.Skia](https://www.nuget.org/packages/JsonSharp.Skia) | 1.0.0 | Lucas Riechelmann | GPU-accelerated SkiaSharp + Silk.NET desktop renderer, hit-tester, animations,… |
+| 2027-01-01 11:08:23 | [NetForms.WindowsForms.Design](https://www.nuget.org/packages/NetForms.WindowsForms.Design) | 0.2.0 | NetForms contributors | Design-time components, editors and services for NetForms applications and desi… |
+| 2027-01-01 11:08:28 | [NetForms.Platform.Avalonia.Desktop](https://www.nuget.org/packages/NetForms.Platform.Avalonia.Desktop) | 0.2.0 | NetForms contributors | Desktop bootstrap, windows and system integration for NetForms. |
+| 2027-01-01 11:10:04 | [ShipLean.Findings.Mcp](https://www.nuget.org/packages/ShipLean.Findings.Mcp) | 0.1.1 | ShipLean | One line in an ASP.NET Core MCP server counts which tools are called, and sends… |
+| 2027-01-01 11:13:40 | [Okisioli.Teacups.Media.Downloads](https://www.nuget.org/packages/Okisioli.Teacups.Media.Downloads) | 0.2.0 | Okisioli.Teacups.Media.Downlo… | Video downloading through yt-dlp. |
+| 2027-01-01 11:13:41 | [Okisioli.Teacups.Media.Playback](https://www.nuget.org/packages/Okisioli.Teacups.Media.Playback) | 0.3.0 | Okisioli.Teacups.Media.Playba… | Engine-neutral video playback contracts and standalone timed subtitle playback. |
+| 2027-01-01 11:13:42 | [Okisioli.Teacups.Media.Playback.LibVLC](https://www.nuget.org/packages/Okisioli.Teacups.Media.Playback.LibVLC) | 0.3.0 | Okisioli.Teacups.Media.Playba… | LibVLCSharp engine for Teacups media playback. |
+| 2027-01-01 11:13:43 | [Okisioli.Teacups.Media.Processing](https://www.nuget.org/packages/Okisioli.Teacups.Media.Processing) | 0.2.0 | Okisioli.Teacups.Media.Proces… | FFmpeg audio extraction and subtitle file conversion. |
 
 ## Data source
 

@@ -1,0 +1,23 @@
+created_at,package,version,authors,description
+2027-01-01T10:22:26.49Z,PDFStream.NET,1.1.1,P4 Software,"Silent PDF printing for .NET on Windows: print a PDF file, stream or byte array to any local or network printer in one call, with no print dialog and no Adobe Reader. Made for Windows services, background jobs and servers that print unattended. Free and open source (MIT), powered by the bundled PDF…"
+2027-01-01T10:25:22.033Z,DucDang.Platform,1.0.0,Hanmactu712,"Unified opt-in .NET 10 application platform providing primitives, thin-host ASP.NET Core pipeline, Wolverine messaging, GraphQL read host, multi-cloud storage/secrets, payments, and Vietnam e-invoicing."
+2027-01-01T10:30:29.763Z,CatchGate,0.1.0,Ashkar,"One place to catch, log and save API errors, with safe responses."
+2027-01-01T10:37:22.903Z,AliHm.TinyAsr.Models.EnRuUk,0.2.0,Ali Hamidi,"Offline TinyASR English and Russian and Ukrainian assets for AliHm.TinyAsr, including Silero VAD."
+2027-01-01T10:37:45.057Z,AliHm.TinyAsr.Models.FrDe,0.2.0,Ali Hamidi,"Offline TinyASR French and German assets for AliHm.TinyAsr, including Silero VAD."
+2027-01-01T10:38:27.653Z,AliHm.TinyAsr.Models.EnEsItPt,0.2.0,Ali Hamidi,"Offline TinyASR English and Spanish and Italian and Portuguese assets for AliHm.TinyAsr, including Silero VAD."
+2027-01-01T10:38:34.617Z,AliHm.TinyAsr.Lid,0.2.0,Ali Hamidi,Offline TinyLID language detection with external model directories. Includes the TinyASR SDK as a dependency.
+2027-01-01T10:40:38.543Z,MasonLab.Subscriptions.Dashboard,0.8.0,MasonLab,"A read-only dashboard for MasonLab.Subscriptions, served by your ASP.NET Core app. Other packages can add their own pages to it."
+2027-01-01T10:41:01.523Z,Eremi.Licensing,1.0.0,Eremi,"Licence check of the commercial Eremi components (Eremi.Pdf, Report Viewer and Designer, Scheduler): verifies the licence key offline when an app is built and never phones home. Comes with the component packages; nothing to install by hand."
+2027-01-01T10:41:02.523Z,Eremi.Pdf,1.0.0,Eremi,"Eremi.Pdf: report templates, data binding, formulas and a SkiaSharp/HarfBuzz layout and PDF engine without Avalonia - runs on a server, in a console, on the desktop and in the browser (WebAssembly)."
+2027-01-01T10:41:12.12Z,SharpCell.Testing,0.14.0,Mark Shvabenlandt,Run isolated Excel model scenarios and compare workbook revisions with upstream edits.
+2027-01-01T10:41:13.807Z,SharpCell.Models,0.14.0,Mark Shvabenlandt,Generate typed C# accessors for SharpCell workbooks from explicit cell mappings.
+2027-01-01T10:42:15.617Z,JsonSharp.Generators,1.0.0,Lucas Riechelmann,Roslyn incremental source generator compiling .jui.json views and $model bindings into zero-reflection C# builders.
+2027-01-01T10:42:33.823Z,JsonSharp.Core,1.0.0,Lucas Riechelmann,"Core JSONC markup parser, Vue/Angular-style bindings, reactive State<T>, keyed tree diffing, Flexbox/Grid/Wrap layout engine, global stylesheets, themes, and hot-reload for JsonSharp."
+2027-01-01T10:42:47.77Z,JsonSharp.Skia,1.0.0,Lucas Riechelmann,"GPU-accelerated SkiaSharp + Silk.NET desktop renderer, hit-tester, animations, shadows, and native input host for JsonSharp."
+2027-01-01T11:08:23.517Z,NetForms.WindowsForms.Design,0.2.0,NetForms contributors,"Design-time components, editors and services for NetForms applications and designer extensions."
+2027-01-01T11:08:28.22Z,NetForms.Platform.Avalonia.Desktop,0.2.0,NetForms contributors,"Desktop bootstrap, windows and system integration for NetForms."
+2027-01-01T11:10:04.903Z,ShipLean.Findings.Mcp,0.1.1,ShipLean,"One line in an ASP.NET Core MCP server counts which tools are called, and sends the counts to ShipLean in the background."
+2027-01-01T11:13:40.05Z,Okisioli.Teacups.Media.Downloads,0.2.0,Okisioli.Teacups.Media.Downloads,Video downloading through yt-dlp.
+2027-01-01T11:13:41.197Z,Okisioli.Teacups.Media.Playback,0.3.0,Okisioli.Teacups.Media.Playback,Engine-neutral video playback contracts and standalone timed subtitle playback.
+2027-01-01T11:13:42.44Z,Okisioli.Teacups.Media.Playback.LibVLC,0.3.0,Okisioli.Teacups.Media.Playback.Engines.LibVLC,LibVLCSharp engine for Teacups media playback.
+2027-01-01T11:13:43.7Z,Okisioli.Teacups.Media.Processing,0.2.0,Okisioli.Teacups.Media.Processing,FFmpeg audio extraction and subtitle file conversion.
