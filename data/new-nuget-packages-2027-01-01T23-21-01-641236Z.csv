@@ -1,0 +1,19 @@
+created_at,package,version,authors,description
+2027-01-01T22:30:02.98Z,FSharp.Wasm.Elmish,0.2.10-preview,The fsharp-wasm contributors,"The Elmish loop as data: programs with a pure update, commands and subscriptions that a host performs and a test reads. Runs under .NET and as WebAssembly GC."
+2027-01-01T22:32:24.88Z,Pushkin,0.1.0,Meerownymous,"Sends a push to a phone through the HTTP v1 API of Firebase, on iOS and Android."
+2027-01-01T22:32:58.61Z,Evergine.Bindings.SDL3,2027.1.1.1,Evergine Team,Low-level bindings for SDL 3 used in Evergine
+2027-01-01T22:33:43.427Z,Tedd.HwTopology,0.1.2,Tedd Hansen,"Hardware topology discovery and placement for .NET 10 on Windows and Linux: logical processors, physical cores, SMT, hybrid P/E-cores, L1/L2/L3 cache domains, multi-CCD (Infinity Fabric) detection, asymmetric X3D cache, NUMA nodes, processor groups above 64 CPUs, process and thread affinity, L3-con…"
+2027-01-01T22:39:48.61Z,Skan,1.1.0,Damian Tarnowski,"Reads documents from strangers and gives back text a program or a language model can use: PDF, Word, Excel, PowerPoint, OpenDocument, RTF, EPUB, HTML, CSV, XML and mail as headings, paragraphs and tables with their place on the page. Plain C#, no dependencies, a bad file is an answer and not an exc…"
+2027-01-01T22:39:52.457Z,Skan.Extensions.AI,1.1.0,Damian Tarnowski,"Tools for Microsoft.Extensions.AI that let a language model read your documents, cite them with the page, check amounts and dates before it states them, read tables as records and see tracked changes and hidden text. For PDF, Word, Excel, PowerPoint, OpenDocument, RTF, EPUB, HTML, CSV and mail, rea…"
+2027-01-01T22:39:59.587Z,Skan.Tool,1.1.0,Damian Tarnowski,"Reads PDF, Word, Excel, PowerPoint, OpenDocument, RTF, EPUB, HTML, CSV, XML and mail from the command line and gives back Markdown, text, JSON or chunks. With ""skan mcp"" it is an MCP server that lets an AI assistant read documents, find quotations with their place on the page, and see text that was…"
+2027-01-01T22:44:58.703Z,RapidClustering.Hdbscan,0.3.0,Thobias Bonnard,"HDBSCAN clustering for large data sets: it finds the number of clusters and the outliers, with any distance function and little memory."
+2027-01-01T22:48:49.897Z,Replycate,0.1.0,Meerownymous,"The refusals that most use cases share, as small objects: NoSuch, Incomplete, Unacceptable, Forbidden and Conflict."
+2027-01-01T22:52:34.897Z,Veynt.Sdk,0.1.1,Velbyr LLC,"Veynt identity, licensing, entitlements, and signed delivery for .NET."
+2027-01-01T22:59:36.613Z,KiteOut.Email,0.1.0,KiteOut,KiteOut server-side email client and webhook verification
+2027-01-01T23:11:58.497Z,Bilrost.FixedWidth.SourceGenerators,1.6.0,Bilrost,"Source generator emitting fixed-width column layout, line mapper, line writer and reader and writer factories from the Bilrost [Field] attributes."
+2027-01-01T23:12:02.78Z,Bilrost.Mapping,1.6.0,Bilrost,"Mapping attributes for Bilrost source generators: one [Field] attribute drives the CSV reader mapper, the fixed-width layout, the Excel keys, and the database parameter binder."
+2027-01-01T23:12:06.25Z,Bilrost.Excel.SourceGenerators,1.6.0,Bilrost,Source generator emitting an Excel row mapper and a reader factory from the Bilrost [Field] attributes.
+2027-01-01T23:12:06.927Z,Bilrost.Csv.SourceGenerators,1.6.0,Bilrost,Source generator emitting CSV row mappers from the Bilrost [Field] attributes.
+2027-01-01T23:12:07.847Z,Bilrost.Data.SourceGenerators,1.6.0,Bilrost,"Source generator emitting the database parameter factory, value binder, and writer factory from the Bilrost [Field] attributes."
+2027-01-01T23:12:25.753Z,SampSharp.OpenMp.Extensions.UI,1.0.0-prerelease1,Tim Potze,"Data bound user interfaces built from player text draws, for SampSharp game modes."
+2027-01-01T23:12:27.07Z,SampSharp.OpenMp.Extensions.UI.Editor,1.0.0-prerelease1,Tim Potze,In-game editor for the views of SampSharp.OpenMp.Extensions.UI. Meant for development servers.
