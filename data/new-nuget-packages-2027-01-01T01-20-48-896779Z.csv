@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2027-01-01T00:22:34.26Z,JTigerNova.Web.Lib.Service.Admin.Files,13.3.0,JTiger Nova,File readers for the admin websites
+2027-01-01T00:27:30.91Z,ScpSlModdedTestFramework.NUnit,0.0.1-beta,VT,NUnit tests that run inside a real SCP: Secret Laboratory server.
+2027-01-01T00:27:31.48Z,ScpSlModdedTestFramework.Runner,0.0.1-beta,VT,"Starts an SCP: Secret Laboratory server and runs tests in it. Used by the NUnit, xUnit and MSTest packages of ScpSlModdedTestFramework."
+2027-01-01T00:27:32.04Z,ScpSlModdedTestFramework.Tool,0.0.1-beta,VT,"Installs what ScpSlModdedTestFramework needs: an SCP: Secret Laboratory dedicated server and Anomaly (Windows, Linux)."
+2027-01-01T00:27:33.053Z,ScpSlModdedTestFramework.XUnit,0.0.1-beta,VT,xUnit v3 tests that run inside a real SCP: Secret Laboratory server.
+2027-01-01T00:27:33.563Z,ScpSlModdedTestFramework,0.0.1-beta,VT,"Tests inside a real SCP: Secret Laboratory server, with dummies and a real modded client (LabAPI and Anomaly)."
+2027-01-01T00:27:34.043Z,ScpSlModdedTestFramework.MSTest,0.0.1-beta,VT,MSTest tests that run inside a real SCP: Secret Laboratory server.
+2027-01-01T00:32:18.04Z,Odinson,1.0.0,Zion Sati,"Lightning-fast JSON for .NET. Put [Json] on a type and get the reader and writer you would have written by hand: generated C# without reflection, for any .NET 10 app, Native AOT and WebAssembly included."
+2027-01-01T00:55:30.62Z,EQXMedia.System.Drawing.Skia.Facade,1.1.2,Jarno Kamminga,"Binary-compatible System.Drawing.Common type-forwarding facade package that redirects all precompiled System.Drawing.Common type references directly to EQXMedia.System.Drawing.Skia across Windows, Linux, FreeBSD, macOS, Android, iOS, Mac Catalyst, tvOS, and WebAssembly / Browser with zero GDI+ or l…"
+2027-01-01T01:04:15.88Z,ScpModdedRole,0.0.1-beta,VT & Omega Dev Team,"New roles for SCP: Secret Laboratory, added and removed while the server runs, shared by a LabAPI plugin (net48) and a MelonLoader mod for Anomaly (net6.0)."

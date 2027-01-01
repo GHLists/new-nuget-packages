@@ -12,28 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 00:19 UTC
+## Latest list — 2027-01-01 01:20 UTC
 
-New packages created between 2026-12-31 23:22 UTC and 2027-01-01 00:19 UTC.
+New packages created between 2027-01-01 00:19 UTC and 2027-01-01 01:20 UTC.
 
-[Full CSV](data/new-nuget-packages-2027-01-01T00-19-39-576116Z.csv)
+[Full CSV](data/new-nuget-packages-2027-01-01T01-20-48-896779Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2026-12-31 23:48:55 | [StarryLive](https://www.nuget.org/packages/StarryLive) | 0.4.0 | iron-water | Cross-platform copy-on-write cloning, directory sync and content storage for .N… |
-| 2026-12-31 23:49:35 | [StarryLive.Store](https://www.nuget.org/packages/StarryLive.Store) | 0.4.0 | iron-water | Store v4 project states, atomic references, logical edits, delta composition an… |
-| 2026-12-31 23:49:57 | [BarcoderX.Licensing.Cli](https://www.nuget.org/packages/BarcoderX.Licensing.Cli) | 1.1.0 | P4 Software | bx-license: the command-line tool that shows a BarcoderX license, checks a lice… |
-| 2026-12-31 23:51:23 | [OBaseAdminPages](https://www.nuget.org/packages/OBaseAdminPages) | 27.0.40 | Oesam Technology | The admin pages that every OBase admin portal shows (AdminCP, OBaseHub Factory)… |
-| 2026-12-31 23:55:04 | [ContextEncDec.ApexPack](https://www.nuget.org/packages/ContextEncDec.ApexPack) | 0.1.2 | AloneCraft | ContextEncDec を ApexPack のメンバーで使うための部品 |
-| 2026-12-31 23:57:39 | [BarcoderX.AspNetCore](https://www.nuget.org/packages/BarcoderX.AspNetCore) | 1.1.0 | P4 Software | The server side of the BarcoderX web label editor, for your own ASP.NET Core ap… |
-| 2026-12-31 23:58:39 | [BarcoderX](https://www.nuget.org/packages/BarcoderX) | 1.1.0 | P4 Software | The BarcoderX label and barcode SDK: draws labels from a template as pictures (… |
-| 2027-01-01 00:03:20 | [Diagramma.Blazor](https://www.nuget.org/packages/Diagramma.Blazor) | 0.1.0 | trackd | A Blazor component for Mermaid diagrams. Give it Mermaid text or a diagram buil… |
-| 2027-01-01 00:03:21 | [Diagramma.Cli](https://www.nuget.org/packages/Diagramma.Cli) | 0.1.0 | trackd | The diagramma command: draws Mermaid files and the diagrams in Markdown as SVG,… |
-| 2027-01-01 00:03:22 | [Diagramma.Markdig](https://www.nuget.org/packages/Diagramma.Markdig) | 0.1.0 | trackd | Draws the Mermaid diagrams in your Markdown as SVG while Markdig writes the HTM… |
-| 2027-01-01 00:03:23 | [Diagramma.EntityFrameworkCore](https://www.nuget.org/packages/Diagramma.EntityFrameworkCore) | 0.1.0 | trackd | Turns your Entity Framework Core model into an entity relationship diagram, as… |
-| 2027-01-01 00:03:23 | [Diagramma.Editor](https://www.nuget.org/packages/Diagramma.Editor) | 0.1.0 | trackd | Read and change Mermaid diagrams from code. Find each element and its place in… |
-| 2027-01-01 00:03:24 | [Diagramma](https://www.nuget.org/packages/Diagramma) | 0.1.0 | trackd | Mermaid diagrams in .NET, as SVG, PNG or terminal output. Draw Mermaid text or… |
-| 2027-01-01 00:06:51 | [ClearUI-TagHelpers](https://www.nuget.org/packages/ClearUI-TagHelpers) | 1.0.3 | Phil Bird | Razor Tag Helpers for use with ClearUI Vue Components |
+| 2027-01-01 00:22:34 | [JTigerNova.Web.Lib.Service.Admin.Files](https://www.nuget.org/packages/JTigerNova.Web.Lib.Service.Admin.Files) | 13.3.0 | JTiger Nova | File readers for the admin websites |
+| 2027-01-01 00:27:30 | [ScpSlModdedTestFramework.NUnit](https://www.nuget.org/packages/ScpSlModdedTestFramework.NUnit) | 0.0.1-beta | VT | NUnit tests that run inside a real SCP: Secret Laboratory server. |
+| 2027-01-01 00:27:31 | [ScpSlModdedTestFramework.Runner](https://www.nuget.org/packages/ScpSlModdedTestFramework.Runner) | 0.0.1-beta | VT | Starts an SCP: Secret Laboratory server and runs tests in it. Used by the NUnit… |
+| 2027-01-01 00:27:32 | [ScpSlModdedTestFramework.Tool](https://www.nuget.org/packages/ScpSlModdedTestFramework.Tool) | 0.0.1-beta | VT | Installs what ScpSlModdedTestFramework needs: an SCP: Secret Laboratory dedicat… |
+| 2027-01-01 00:27:33 | [ScpSlModdedTestFramework.XUnit](https://www.nuget.org/packages/ScpSlModdedTestFramework.XUnit) | 0.0.1-beta | VT | xUnit v3 tests that run inside a real SCP: Secret Laboratory server. |
+| 2027-01-01 00:27:33 | [ScpSlModdedTestFramework](https://www.nuget.org/packages/ScpSlModdedTestFramework) | 0.0.1-beta | VT | Tests inside a real SCP: Secret Laboratory server, with dummies and a real modd… |
+| 2027-01-01 00:27:34 | [ScpSlModdedTestFramework.MSTest](https://www.nuget.org/packages/ScpSlModdedTestFramework.MSTest) | 0.0.1-beta | VT | MSTest tests that run inside a real SCP: Secret Laboratory server. |
+| 2027-01-01 00:32:18 | [Odinson](https://www.nuget.org/packages/Odinson) | 1.0.0 | Zion Sati | Lightning-fast JSON for .NET. Put [Json] on a type and get the reader and write… |
+| 2027-01-01 00:55:30 | [EQXMedia.System.Drawing.Skia.Facade](https://www.nuget.org/packages/EQXMedia.System.Drawing.Skia.Facade) | 1.1.2 | Jarno Kamminga | Binary-compatible System.Drawing.Common type-forwarding facade package that red… |
+| 2027-01-01 01:04:15 | [ScpModdedRole](https://www.nuget.org/packages/ScpModdedRole) | 0.0.1-beta | VT & Omega Dev Team | New roles for SCP: Secret Laboratory, added and removed while the server runs,… |
 
 ## Data source
 
