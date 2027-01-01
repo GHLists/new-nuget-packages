@@ -1,0 +1,13 @@
+created_at,package,version,authors,description
+2027-01-01T16:20:16.473Z,Doo.Logging.Sql.Common,0.5.0-beta,Doo工作室,Doo.Logging shared SQL reader base: unified query/tail/follow/count logic with dialect hooks / 面向 AI 的关系型日志读取器共享基类
+2027-01-01T16:32:06.207Z,Qavren.Edge.Ingestion.Rag,1.1.0,Qavren Solutions LLC,Request-scoped retrieval and citations over Qavren.Edge ingestion collections.
+2027-01-01T16:40:52.797Z,Hits.Logging,1.2.0,XQ,Hits.Logging 轻量级 .NET 日志组件，支持分类目录、结构化日志、异步批量写入和滚动归档。
+2027-01-01T16:41:19.517Z,Hits.Logging.Extensions.Logging,1.2.0,XQ,支持通过微软 DI 注入原生 Hits.Logging.Logger，并通过 Microsoft.Extensions.Logging 写入分类日志、结构化属性和作用域。
+2027-01-01T16:45:09.14Z,WJb.AI,1.0.0-alpha,UkrGuru,Reserved package name for future WJb.AI development. This package currently contains no functionality.
+2027-01-01T16:58:00.57Z,LiteDS.Icons,0.0.3,Rahman HP,"1,293 free icons for WinUI 3 in Stroke, Solid and Twotone, drawn on a 24px grid. Free with credit."
+2027-01-01T16:59:30.313Z,LiteDS.Logos,0.0.3,Rahman HP,"Brand logos as a WinUI 3 control: 1,981 brands, 2,516 logos, icon and wordmark."
+2027-01-01T17:01:15.047Z,FSharp.Wasm.Forecast,0.2.8-preview,The fsharp-wasm contributors,"A named driver model over months, quarters and years: formulas by row name, folds, scenarios, checks and templates for service and product companies. Runs under .NET and as WebAssembly GC."
+2027-01-01T17:04:53.74Z,AgredoApplication.AppBridge,0.1.0,Agredo,Lists that one app leaves for another app of the same developer on the same device. Without any user interface.
+2027-01-01T17:04:54.833Z,AgredoApplication.Maui.AppBridge,0.1.0,Agredo,"Lets the .NET MAUI apps of one developer leave data for each other on the same device: app groups on Apple devices, a content provider on Android, the publisher folder on Windows."
+2027-01-01T17:09:21.593Z,IT.Tangdao.Bridge,0.0.1,liuxin,一个通信工具类库包
+2027-01-01T17:10:30.29Z,Pomme.CoreServices,1.0.0,Alexandre Mutel,Core Services and Security bindings for .NET on macOS.
