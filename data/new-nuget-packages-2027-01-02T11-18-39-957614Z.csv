@@ -1,0 +1,13 @@
+created_at,package,version,authors,description
+2027-01-02T10:25:30.58Z,RSafeRouteIds,1.0.0,Rahul Shreebastav,"Encrypted, tamper-proof route IDs for .NET using Data Protection."
+2027-01-02T10:29:21.427Z,Cemiori.Typst.Native.win-x64,0.15.1,Cemiori,Native Windows x64 runtime library (static MSVC CRT) for Cemiori.Typst.Native (in-process Typst 0.15.1 C ABI / .NET P/Invoke engine).
+2027-01-02T10:29:23.723Z,Cemiori.Typst.Native.linux-x64,0.15.1,Cemiori,Native Linux x64 runtime library for Cemiori.Typst.Native (in-process Typst 0.15.1 C ABI / .NET P/Invoke engine).
+2027-01-02T10:29:26.667Z,Cemiori.Typst.Native.linux-arm64,0.15.1,Cemiori,Native Linux arm64 runtime library for Cemiori.Typst.Native (in-process Typst 0.15.1 C ABI / .NET P/Invoke engine).
+2027-01-02T10:29:28.743Z,Cemiori.Typst.Native.osx-arm64,0.15.1,Cemiori,Native macOS arm64 (Apple Silicon) runtime library for Cemiori.Typst.Native (in-process Typst 0.15.1 C ABI / .NET P/Invoke engine).
+2027-01-02T10:29:30.23Z,Cemiori.Typst.Native,0.15.1,Cemiori,"All-in-one meta-package providing prebuilt native Typst 0.15.1 compilation libraries (win-x64, linux-x64, linux-arm64, osx-arm64) for in-process .NET P/Invoke."
+2027-01-02T10:38:43.02Z,Evariops.IO.Rings.Kestrel,0.1.0,Evariops,"Kestrel on io_uring (Linux): the network connections of ASP.NET Core accepted, received and sent by the rings of Evariops.IO.Rings, requests served where their bytes arrive, and HttpClient's connections beside them. One line to add; .NET's own sockets where io_uring is not available."
+2027-01-02T10:38:43.74Z,Evariops.IO.Rings.Network,0.1.0,Evariops,"The network on io_uring (Linux), for a server of one's own: TCP connections, the files that they send, and UDP datagrams, accepted, received and sent by the rings of Evariops.IO.Rings, without ASP.NET Core."
+2027-01-02T10:38:44.44Z,Evariops.IO.Rings,0.1.0,Evariops,"The kernel's I/O rings for .NET, and files on them: async-only disk I/O on io_uring (Linux) and IoRing (Windows 11). Continuations resume on the ring thread whenever that is safe: no thread hop, no allocation per operation, nothing to tune."
+2027-01-02T10:41:59.43Z,BinaryVibrance.Cairnel.Command,0.7.0,AtomicBlom,"The command cairnel, for whoever works on a game and the programs that help them: what there is to settle about it, what is settled and why, a copy of that for the game's own repository, and its bug reports."
+2027-01-02T10:48:33.59Z,Cubicle.PublicApi,1.0.0,Fooxboy,"Клиент публичного API Cubicle для сторонних приложений и лаунчеров: вход, каталог серверов, манифесты сборок, вход на сервер."
+2027-01-02T11:11:52.397Z,SlimBridge.WinUI,1.1.0,Project Flora,The SlimBridge WinUI 3 adapter: the protocol transport on the WinRT CoreWebView2 of the WinUI 3 WebView2 control.
