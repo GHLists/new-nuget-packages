@@ -12,20 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 04:22 UTC
+## Latest list — 2027-01-02 05:19 UTC
 
-New packages created between 2027-01-02 03:22 UTC and 2027-01-02 04:22 UTC.
+New packages created between 2027-01-02 04:22 UTC and 2027-01-02 05:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2027-01-02T04-22-21-611553Z.csv)
+[Full CSV](data/new-nuget-packages-2027-01-02T05-19-44-204173Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2027-01-02 03:27:57 | [DadoxKit.Maui](https://www.nuget.org/packages/DadoxKit.Maui) | 0.2.0 | Dadoxi | Bộ control và design token dùng chung cho app .NET MAUI (Android, iOS). |
-| 2027-01-02 03:34:00 | [Zero.Ide.Addin.Sdk](https://www.nuget.org/packages/Zero.Ide.Addin.Sdk) | 0.6.0.61 | Damian Suess | Public C# contracts, helpers and MSBuild tooling for creating and packaging Zer… |
-| 2027-01-02 03:34:23 | [Zero.Ide.Addin.Templates](https://www.nuget.org/packages/Zero.Ide.Addin.Templates) | 0.6.0.61 | Damian Suess | Project templates for Zero IDE C# add-ins. |
-| 2027-01-02 03:41:20 | [UltimateDatetime](https://www.nuget.org/packages/UltimateDatetime) | 2.1.0 | Jay Dweck | Dates and times from the Big Bang to the year 100 billion, with uncertainty, le… |
-| 2027-01-02 03:54:04 | [Hand2Note.CssLint](https://www.nuget.org/packages/Hand2Note.CssLint) | 2.15.0 | Hand2Note | Compile-time rules for the CSS of a site: complex selectors, unknown properties… |
-| 2027-01-02 04:01:48 | [BekService.LocalPrice](https://www.nuget.org/packages/BekService.LocalPrice) | 1.0.0 | BEK Service Ltd | Shows your visitors an estimate of each price in their own currency. Two tags f… |
+| 2027-01-02 04:35:47 | [nugetgo.github.com.dustin.go-humanize](https://www.nuget.org/packages/nugetgo.github.com.dustin.go-humanize) | 1.1.0 | go2cs conversion | unofficial go2cs C# conversion of github.com/dustin/go-humanize v1.1.0, built o… |
+| 2027-01-02 04:36:13 | [nugetgo.github.com.Masterminds.semver.v3](https://www.nuget.org/packages/nugetgo.github.com.Masterminds.semver.v3) | 3.5.0 | go2cs conversion | unofficial go2cs C# conversion of github.com/Masterminds/semver/v3 v3.5.0, buil… |
+| 2027-01-02 04:36:14 | [nugetgo.github.com.go-viper.mapstructure.v2](https://www.nuget.org/packages/nugetgo.github.com.go-viper.mapstructure.v2) | 2.6.0 | go2cs conversion | unofficial go2cs C# conversion of github.com/go-viper/mapstructure/v2 v2.6.0, b… |
+| 2027-01-02 04:36:14 | [nugetgo.github.com.cespare.xxhash.v2](https://www.nuget.org/packages/nugetgo.github.com.cespare.xxhash.v2) | 2.3.0 | go2cs conversion | unofficial go2cs C# conversion of github.com/cespare/xxhash/v2 v2.3.0, built on… |
+| 2027-01-02 04:36:15 | [nugetgo.github.com.go-chi.chi.v5](https://www.nuget.org/packages/nugetgo.github.com.go-chi.chi.v5) | 5.5.0 | go2cs conversion | unofficial go2cs C# conversion of github.com/go-chi/chi/v5 v5.5.0, built on the… |
+| 2027-01-02 04:36:16 | [nugetgo.github.com.google.go-cmp](https://www.nuget.org/packages/nugetgo.github.com.google.go-cmp) | 0.7.0 | go2cs conversion | unofficial go2cs C# conversion of github.com/google/go-cmp v0.7.0, built on the… |
+| 2027-01-02 04:36:16 | [nugetgo.github.com.robfig.cron.v3](https://www.nuget.org/packages/nugetgo.github.com.robfig.cron.v3) | 3.0.1 | go2cs conversion | unofficial go2cs C# conversion of github.com/robfig/cron/v3 v3.0.1, built on th… |
+| 2027-01-02 04:36:17 | [nugetgo.github.com.hashicorp.golang-lru.v2](https://www.nuget.org/packages/nugetgo.github.com.hashicorp.golang-lru.v2) | 2.0.7 | go2cs conversion | unofficial go2cs C# conversion of github.com/hashicorp/golang-lru/v2 v2.0.7, bu… |
+| 2027-01-02 04:36:18 | [nugetgo.github.com.hashicorp.go-version](https://www.nuget.org/packages/nugetgo.github.com.hashicorp.go-version) | 1.9.0 | go2cs conversion | unofficial go2cs C# conversion of github.com/hashicorp/go-version v1.9.0, built… |
+| 2027-01-02 05:06:21 | [SafePath](https://www.nuget.org/packages/SafePath) | 1.0.0-rc1 | SafePath | Package Description |
 
 ## Data source
 
