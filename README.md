@@ -12,32 +12,28 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 16:19 UTC
+## Latest list — 2027-01-02 17:21 UTC
 
-New packages created between 2027-01-02 15:23 UTC and 2027-01-02 16:19 UTC.
+New packages created between 2027-01-02 16:19 UTC and 2027-01-02 17:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2027-01-02T16-19-50-829679Z.csv)
+[Full CSV](data/new-nuget-packages-2027-01-02T17-21-13-638081Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2027-01-02 15:38:00 | [FluentCMS.Plugins.ContentTypes.Admin](https://www.nuget.org/packages/FluentCMS.Plugins.ContentTypes.Admin) | 1.5.0 | FluentCMS | The admin half of the FluentCMS content types plugin: the types a user defines… |
-| 2027-01-02 15:38:05 | [FluentCMS.Plugins.ContentTypes](https://www.nuget.org/packages/FluentCMS.Plugins.ContentTypes) | 1.5.0 | FluentCMS | Content types for FluentCMS that are defined while the host runs: endpoints to… |
-| 2027-01-02 15:41:25 | [DualWriteMapper.XrmToolBox](https://www.nuget.org/packages/DualWriteMapper.XrmToolBox) | 1.0.0 | Mostafa Ali | Read-only. Builds dual-write ValueMaps from F&O enums and Dataverse choices, co… |
-| 2027-01-02 15:46:50 | [AntHelper.Authentication](https://www.nuget.org/packages/AntHelper.Authentication) | 1.0.128 | Antbuild | The one way an Ant gateway or API checks an access token of the Ant identity se… |
-| 2027-01-02 15:46:50 | [AntHelper.FinanceSync](https://www.nuget.org/packages/AntHelper.FinanceSync) | 1.0.128 | Antbuild | The neutral contract for sending a posted finance document to an outside financ… |
-| 2027-01-02 15:57:20 | [MyJetWallet.Service.AntiAbuse.Client](https://www.nuget.org/packages/MyJetWallet.Service.AntiAbuse.Client) | 2.4.0 | MyJetWallet | Package Description |
-| 2027-01-02 16:00:24 | [ReactiveUI.Uno.Unsafe](https://www.nuget.org/packages/ReactiveUI.Uno.Unsafe) | 27.1.0 | ReactiveUI and Contributors | Reflection-based ReactiveUI.Uno APIs that are not safe to trim or to compile ah… |
-| 2027-01-02 16:00:25 | [ReactiveUI.Uno.Unsafe.Reactive](https://www.nuget.org/packages/ReactiveUI.Uno.Unsafe.Reactive) | 27.1.0 | ReactiveUI and Contributors | Reflection-based ReactiveUI.Uno.Reactive APIs that are not safe to trim or to c… |
-| 2027-01-02 16:02:09 | [Loscardos.ShopeeSdk.Abstractions](https://www.nuget.org/packages/Loscardos.ShopeeSdk.Abstractions) | 1.0.0 | Loscardos | Public abstractions, configuration, token contracts, manager interfaces, and we… |
-| 2027-01-02 16:02:10 | [Loscardos.ShopeeSdk.Core](https://www.nuget.org/packages/Loscardos.ShopeeSdk.Core) | 1.0.0 | Loscardos | Core Shopee Open API signing, HTTP client, auth, token refresh, rate limiting,… |
-| 2027-01-02 16:02:10 | [Loscardos.ShopeeSdk.Extensions.DependencyInjection](https://www.nuget.org/packages/Loscardos.ShopeeSdk.Extensions.DependencyInjection) | 1.0.0 | Loscardos | ASP.NET Core dependency injection registration for the Loscardos Shopee SDK. |
-| 2027-01-02 16:02:11 | [Loscardos.ShopeeSdk.Generated](https://www.nuget.org/packages/Loscardos.ShopeeSdk.Generated) | 1.0.0 | Loscardos | Generated DTO contracts for the Loscardos Shopee Open API SDK. |
-| 2027-01-02 16:02:12 | [Loscardos.ShopeeSdk.Storage.EntityFramework](https://www.nuget.org/packages/Loscardos.ShopeeSdk.Storage.EntityFramework) | 1.0.0 | Loscardos | Entity Framework Core token storage and ASP.NET Data Protection token encryptio… |
-| 2027-01-02 16:02:35 | [Loscardos.TikTokPartnerSdk.Extensions.DependencyInjection](https://www.nuget.org/packages/Loscardos.TikTokPartnerSdk.Extensions.DependencyInjection) | 1.0.0 | Loscardos | ASP.NET Core dependency injection helpers for TikTok Partner SDK. |
-| 2027-01-02 16:02:35 | [Loscardos.TikTokPartnerSdk.Abstractions](https://www.nuget.org/packages/Loscardos.TikTokPartnerSdk.Abstractions) | 1.0.0 | Loscardos | Core abstractions for the TikTok Partner SDK runtime, auth, and generated APIs. |
-| 2027-01-02 16:02:35 | [Loscardos.TikTokPartnerSdk.Storage.EntityFramework](https://www.nuget.org/packages/Loscardos.TikTokPartnerSdk.Storage.EntityFramework) | 1.0.0 | Loscardos | Entity Framework Core token storage and token protection for TikTok Partner SDK. |
-| 2027-01-02 16:02:36 | [Loscardos.TikTokPartnerSdk.Core](https://www.nuget.org/packages/Loscardos.TikTokPartnerSdk.Core) | 1.0.0 | Loscardos | Runtime HTTP, auth, token, and generated manager implementations for TikTok Par… |
-| 2027-01-02 16:02:37 | [Loscardos.TikTokPartnerSdk.Generated](https://www.nuget.org/packages/Loscardos.TikTokPartnerSdk.Generated) | 1.0.0 | Loscardos | Committed generated DTO contracts for the TikTok Partner SDK. |
+| 2027-01-02 16:23:10 | [DotProtector.Hosting](https://www.nuget.org/packages/DotProtector.Hosting) | 0.0.1 | DotProtector | Placeholder that protects nothing. The real DotProtector.Hosting package comes… |
+| 2027-01-02 16:23:47 | [DotProtector.Licensing](https://www.nuget.org/packages/DotProtector.Licensing) | 0.0.1 | DotProtector | Placeholder that protects nothing. The real DotProtector.Licensing package come… |
+| 2027-01-02 16:24:09 | [DotProtector.MSBuild](https://www.nuget.org/packages/DotProtector.MSBuild) | 0.0.1 | DotProtector | Placeholder that protects nothing. The real DotProtector.MSBuild package comes… |
+| 2027-01-02 16:24:30 | [DotProtector.Server](https://www.nuget.org/packages/DotProtector.Server) | 0.0.1 | DotProtector | Placeholder that protects nothing. The real DotProtector.Server package comes f… |
+| 2027-01-02 16:24:40 | [manyspeech-cli.win-x64](https://www.nuget.org/packages/manyspeech-cli.win-x64) | 1.0.2 | manyeyes | For console-based speech recognition, it supports local deployment and integrat… |
+| 2027-01-02 16:24:42 | [manyspeech-cli.linux-x64](https://www.nuget.org/packages/manyspeech-cli.linux-x64) | 1.0.2 | manyeyes | For console-based speech recognition, it supports local deployment and integrat… |
+| 2027-01-02 16:24:44 | [manyspeech-cli.osx-arm64](https://www.nuget.org/packages/manyspeech-cli.osx-arm64) | 1.0.2 | manyeyes | For console-based speech recognition, it supports local deployment and integrat… |
+| 2027-01-02 16:24:45 | [manyspeech-cli](https://www.nuget.org/packages/manyspeech-cli) | 1.0.2 | manyeyes | For console-based speech recognition, it supports local deployment and integrat… |
+| 2027-01-02 16:24:51 | [DotProtector.Tool](https://www.nuget.org/packages/DotProtector.Tool) | 0.0.1 | DotProtector | Placeholder that protects nothing. The real DotProtector.Tool package comes fro… |
+| 2027-01-02 16:25:12 | [DotProtector.Updates](https://www.nuget.org/packages/DotProtector.Updates) | 0.0.1 | DotProtector | Placeholder that protects nothing. The real DotProtector.Updates package comes… |
+| 2027-01-02 16:30:33 | [AgredoApplication.Ooui.Maui.Bluetooth](https://www.nuget.org/packages/AgredoApplication.Ooui.Maui.Bluetooth) | 0.15.1-alpha | praeclarum,Agredo | Bluetooth Low Energy in the browser for Ooui.Maui apps on WebAssembly, with Web… |
+| 2027-01-02 16:37:38 | [NetCoreBackend.NArchitecture.Core.Rules](https://www.nuget.org/packages/NetCoreBackend.NArchitecture.Core.Rules) | 1.0.0 | Caner Demirkol, Contributors | Provide a condition tree that users write as data: three-valued evaluation, val… |
+| 2027-01-02 16:46:06 | [DS.Foundation.Logging.AspNetCore](https://www.nuget.org/packages/DS.Foundation.Logging.AspNetCore) | 8.5.0 | DS.Foundation.Logging.AspNetC… | Integración ASP.NET Core: Serilog con redacción global y Sentry opcional. |
+| 2027-01-02 16:55:17 | [madel.cli](https://www.nuget.org/packages/madel.cli) | 1.2.0 | Mohamed Adel | madel CLI - scaffold full-stack .NET 8/9/10 + Angular + Ionic projects with Swa… |
 
 ## Data source
 
