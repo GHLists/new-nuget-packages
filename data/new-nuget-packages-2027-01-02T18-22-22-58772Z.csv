@@ -1,0 +1,17 @@
+created_at,package,version,authors,description
+2027-01-02T17:27:56.397Z,TotpAuthSharp.Core,3.3.0,SmithSoftStudios,"TOTP codes, keys, recovery codes and setup links, without QR code images or native libraries. Add TotpAuthSharp.FeatherQR or TotpAuthSharp.ZXing for QR codes. Works on .NET 10 and .NET 11."
+2027-01-02T17:27:57.587Z,TotpAuthSharp.FeatherQR,3.3.0,SmithSoftStudios,"TOTP authentication with PNG and SVG QR codes and no native libraries: TotpAuthSharp.Core with FeatherQR. Works on .NET 10 and .NET 11, and in Blazor WebAssembly."
+2027-01-02T17:27:58.33Z,TotpAuthSharp.ZXing,3.3.0,SmithSoftStudios,TOTP authentication with PNG QR codes from ZXing.Net and no native libraries: TotpAuthSharp.Core with ZXing.Net. Works on .NET 10 and .NET 11.
+2027-01-02T17:29:31.403Z,AspDeck.Snippers.Harsh,0.8.0,AspDeck.Snippers,The rules of AspDeck for the style of an app and its routes. Breaking one fails the build. AspDeck.Snippers.Tolerant has the same rules and warns.
+2027-01-02T17:29:33.083Z,AspDeck.Snippers.Tolerant,0.8.0,AspDeck.Snippers,The rules of AspDeck for the style of an app and its routes. Breaking one is a warning. AspDeck.Snippers.Harsh has the same rules and fails the build.
+2027-01-02T17:29:34.68Z,AspDeck.Templates,0.8.0,AspDeck.Templates,dotnet new aspdeck-agents adds an AGENTS.md to a project. It tells a coding agent how to write a web app with AspDeck.
+2027-01-02T17:41:37.207Z,Xlinx,0.4.0,The xlinx authors,"The xlinx protocol for a device and for an app, as state machines without a network"
+2027-01-02T17:41:37.87Z,Xlinx.Driver,0.4.0,The xlinx authors,Makes xlinx devices out of hardware that doesn't speak xlinx
+2027-01-02T17:41:38.527Z,Xlinx.Mqtt,0.4.0,The xlinx authors,Brings an xlinx device or app to a broker
+2027-01-02T17:58:35.813Z,Fuaran.DB.SchemaChange,0.12.0,Andrew J. Willshire,"Fuaran.DB.SchemaChange — a schema change planned as data, with the effect of every step stated before it runs: a declared schema (tables, columns in the engine's own type text, keys, indexes, constraints, extensions, declared renames and retirements), a schema as an engine reported it, their compar…"
+2027-01-02T17:58:37.317Z,Fuaran.DB.Store,0.12.0,Andrew J. Willshire,"Fuaran.DB.Store — a stream store over PostgreSQL and SQL Server, meeting the Fuaran.StreamStore port: an event table the dataset model declares append-only, written through the one admitted append and read through ordinary checked pipelines. Claims keyed append, and the feed where the table is keye…"
+2027-01-02T17:59:28.463Z,ihui.ai,0.1.0,IHUI AI,IHUI AI .NET SDK for integrating with the IHUI AI Agent platform.
+2027-01-02T18:02:47.21Z,HandyAgentFramework.Reranking,1.0.0,HandyAgentFramework.Reranking,Package Description
+2027-01-02T18:06:23.143Z,Yotei.Tools.NStd20,0.8.0,mbarbac@hotmail.com,Yotei Common Tools for NET Standard 2.0 environments.
+2027-01-02T18:09:30.22Z,Muzzle.Maui,0.1.0,Mr. Squirrely,"Muzzle for .NET MAUI: the cozy, pastel design system of Muzzle.Theme for mobile apps. Light and Dark themes with Coral, Lavender, Mint or Peach accents switchable at runtime, soft elevation shadows, jelly press feedback, and styles for the stock MAUI controls, plus the same vector icon pack."
+2027-01-02T18:10:05.99Z,Atomtick.RoslynAnalyzer,1.0.0,Atomtick.RoslynAnalyzer,Package Description
