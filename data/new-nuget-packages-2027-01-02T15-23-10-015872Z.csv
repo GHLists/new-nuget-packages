@@ -1,0 +1,12 @@
+created_at,package,version,authors,description
+2027-01-02T14:26:28.903Z,Switchyard.Desktop.osx-arm64,0.1.0,Pekka Ylenius,"Desktop app for Switchyard: the local gateways of all your projects in one window and in the menu bar or tray. Start and stop them, switch services between local and remote, build, restart and read logs."
+2027-01-02T14:26:32.22Z,Switchyard.Desktop.osx-x64,0.1.0,Pekka Ylenius,"Desktop app for Switchyard: the local gateways of all your projects in one window and in the menu bar or tray. Start and stop them, switch services between local and remote, build, restart and read logs."
+2027-01-02T14:26:36.44Z,Switchyard.Desktop.win-arm64,0.1.0,Pekka Ylenius,"Desktop app for Switchyard: the local gateways of all your projects in one window and in the menu bar or tray. Start and stop them, switch services between local and remote, build, restart and read logs."
+2027-01-02T14:26:40.837Z,Switchyard.Desktop.win-x64,0.1.0,Pekka Ylenius,"Desktop app for Switchyard: the local gateways of all your projects in one window and in the menu bar or tray. Start and stop them, switch services between local and remote, build, restart and read logs."
+2027-01-02T14:26:41.913Z,Switchyard.Desktop,0.1.0,Pekka Ylenius,"Desktop app for Switchyard: the local gateways of all your projects in one window and in the menu bar or tray. Start and stop them, switch services between local and remote, build, restart and read logs."
+2027-01-02T14:30:46.95Z,TransportBy.Client,0.2.0,perdub,.NET gRPC client library for the transport-by.app (by.iba.transport v5.8.1.3) v1.AvmMobile API.
+2027-01-02T14:31:00.913Z,FSharpWasmRuntime.Secrets,0.2.13-preview,The fsharp-wasm contributors,The browser cipher of FSharp.Wasm.Secrets: Web Crypto under the key of a vault. Needs the fsharp-wasm compiler.
+2027-01-02T14:36:07.483Z,SendR.Core,1.0.0,CptPhenomeno,Request/handler dispatcher for .NET built on Microsoft.Extensions.DependencyInjection.
+2027-01-02T14:42:00.83Z,NPlug.UI,1.0.0.381,Alexandre Mutel,Official XenoAtom.UI integration package for building rich GPU-accelerated VST3 plugin editors with NPlug. The associated VST3 version is: 3.8.1.
+2027-01-02T14:55:44.803Z,FastCoreApi.Template.Api,1.0.1,lds2013,FastCore 动态 API 项目模板（原生 AOT 友好）。安装后执行 dotnet new fastcoreapi 创建新项目。
+2027-01-02T14:58:56.12Z,Myrmex,0.1.0,Tore Aursand,HTML metadata and main-content extraction library. Accepts HTML and an optional source URL and returns a structured extraction result.
