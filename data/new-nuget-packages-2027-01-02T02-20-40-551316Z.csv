@@ -1,0 +1,16 @@
+created_at,package,version,authors,description
+2027-01-02T01:25:25.09Z,AdvanceDynamic.Pdf,1.0.0,Advance Dynamic,"Creates, reads and changes PDF files without native dependencies: HTML, DOCX, XLSX and PPTX to PDF, PDF to DOCX and XLSX, text extraction, forms, digital signatures, encryption and PDF/A."
+2027-01-02T01:25:27.153Z,AdvanceDynamic.Pdf.Rdlc,1.0.0,Advance Dynamic,Renders RDLC report definitions to PDF with AdvanceDynamic.Pdf. Fully managed.
+2027-01-02T01:40:48.23Z,Starlings.Models.PaddleOcr,0.6.0,StarlingHq,"0.6.0 Linux x64 CPU only. PP-OCRv5 mobile text detection and recognition on ONNX Runtime (the official PaddlePaddle ONNX exports PaddlePaddle/PP-OCRv5_mobile_det_onnx, revision e6f4fa85, and PaddlePaddle/PP-OCRv5_mobile_rec_onnx, revision ed152b8b): the DB text detector with owned post-processing (…"
+2027-01-02T01:51:29.847Z,Hecate.Particles,2027.1.0-preview,Bruno Sales,"Fire, smoke, rain, and other effects described by data, with a simulation that repeats."
+2027-01-02T01:51:30.54Z,Hecate.Audio,2027.1.0-preview,Bruno Sales,"Sounds in groups with volumes and positions, and music that fades, mixed into one stereo stream."
+2027-01-02T01:51:31.22Z,Hecate.Network,2027.1.0-preview,Bruno Sales,"Binary messages over WebSocket for the servers and the clients of games, with limits on size, queue, and silence."
+2027-01-02T01:51:31.847Z,Hecate.Assets,2027.1.0-preview,Bruno Sales,"Loads glTF binary models and animations, TrueType fonts, PNG images, color tables, WAV sounds, and OGG music."
+2027-01-02T01:51:32.39Z,Hecate.Core,2027.1.0-preview,Bruno Sales,"Easing, linear colors, rays, signals, and a fixed-step clock for games."
+2027-01-02T01:51:33.02Z,Hecate.Animation,2027.1.0-preview,Bruno Sales,"Skeletons, clips, and blending for 3D games, and the frames of an image."
+2027-01-02T01:51:33.773Z,Hecate.Engine,2027.1.0-preview,Bruno Sales,"Joins the modules of Hecate to the Roxy ECS: transforms, mesh renderers, cameras, and the extraction of a frame from a World."
+2027-01-02T01:51:34.56Z,Hecate.UI,2027.1.0-preview,Bruno Sales,"Screens composed from C# functions, text, and images, as rectangles that any renderer can draw."
+2027-01-02T01:51:35.143Z,Hecate.Input,2027.1.0-preview,Bruno Sales,"Keyboard, mouse, and controller state, and the actions that players can bind to them, independent of the platform."
+2027-01-02T01:51:35.86Z,Hecate.Graphics,2027.1.0-preview,Bruno Sales,"Direct3D 12 renderer on SDL GPU for 3D games seen from above, with shadows, point lights, fog, and depth of field. Runs on Windows x64."
+2027-01-02T01:51:36.407Z,Hecate.Platform,2027.1.0-preview,Bruno Sales,"Window, events, controllers, and the output of the sound, on SDL3. Runs on Windows x64."
+2027-01-02T02:05:24.513Z,GameNet.Core,1.0.0,jzx,跨平台游戏网络底层（C ABI 原生库 + C# P/Invoke 封装），支持可靠有序、不可靠与广播传输。
