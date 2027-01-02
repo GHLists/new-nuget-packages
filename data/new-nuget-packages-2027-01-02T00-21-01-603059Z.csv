@@ -1,0 +1,8 @@
+created_at,package,version,authors,description
+2027-01-01T23:22:12.09Z,Eluvion.Pushkin,0.5.0,Meerownymous,"Sends a push to a phone as a step of an Eluvion use case, through Pushkin."
+2027-01-01T23:26:48.607Z,DCoding.Xml.Cli,1.4.0,d-coding,Community command-line tool for checking and running XSLT and XQuery.
+2027-01-01T23:39:49.263Z,Alethic.AspNetCore.SystemWeb,1.0.0,Jerome Haltom,"Serves classic ASP.NET (System.Web) applications from an ASP.NET Core host, on Kestrel or HTTP.sys, in-process and without IIS, on .NET 10 and .NET Framework 4.8. On .NET 10 the .NET Framework runtime is loaded into the same process to run System.Web."
+2027-01-02T00:05:53.927Z,KlutzyNinja.Retrocore,0.1.0,Jeremy W Kuhne,"Retrocore's debug host and command line: retrocore build builds a project's retrocore.json targets for retro machines, with the SDK's ROM sources."
+2027-01-02T00:10:50.793Z,G9Speech,0.1.0,Iman Kari,"Speech to text inside any .NET program, on this machine and with no network: Persian, English and 71 more languages, told apart by themselves."
+2027-01-02T00:10:53.85Z,G9Speech.AspNetCore,0.1.0,Iman Kari,"Your own speech server with one line: G9Speech behind the OpenAI transcription format, and a mirror of its language packages."
+2027-01-02T00:15:09.253Z,Okisioli.Teacups.UI.Themes.Avalonia,0.1.0,Okisioli,"Opt-in styling for Avalonia Fluent applications, with rounded controls and a lightweight shared design language."

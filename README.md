@@ -12,32 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 23:21 UTC
+## Latest list — 2027-01-02 00:21 UTC
 
-New packages created between 2027-01-01 22:20 UTC and 2027-01-01 23:21 UTC.
+New packages created between 2027-01-01 23:21 UTC and 2027-01-02 00:21 UTC.
 
-[Full CSV](data/new-nuget-packages-2027-01-01T23-21-01-641236Z.csv)
+[Full CSV](data/new-nuget-packages-2027-01-02T00-21-01-603059Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2027-01-01 22:30:02 | [FSharp.Wasm.Elmish](https://www.nuget.org/packages/FSharp.Wasm.Elmish) | 0.2.10-preview | The fsharp-wasm contributors | The Elmish loop as data: programs with a pure update, commands and subscription… |
-| 2027-01-01 22:32:24 | [Pushkin](https://www.nuget.org/packages/Pushkin) | 0.1.0 | Meerownymous | Sends a push to a phone through the HTTP v1 API of Firebase, on iOS and Android. |
-| 2027-01-01 22:32:58 | [Evergine.Bindings.SDL3](https://www.nuget.org/packages/Evergine.Bindings.SDL3) | 2027.1.1.1 | Evergine Team | Low-level bindings for SDL 3 used in Evergine |
-| 2027-01-01 22:33:43 | [Tedd.HwTopology](https://www.nuget.org/packages/Tedd.HwTopology) | 0.1.2 | Tedd Hansen | Hardware topology discovery and placement for .NET 10 on Windows and Linux: log… |
-| 2027-01-01 22:39:48 | [Skan](https://www.nuget.org/packages/Skan) | 1.1.0 | Damian Tarnowski | Reads documents from strangers and gives back text a program or a language mode… |
-| 2027-01-01 22:39:52 | [Skan.Extensions.AI](https://www.nuget.org/packages/Skan.Extensions.AI) | 1.1.0 | Damian Tarnowski | Tools for Microsoft.Extensions.AI that let a language model read your documents… |
-| 2027-01-01 22:39:59 | [Skan.Tool](https://www.nuget.org/packages/Skan.Tool) | 1.1.0 | Damian Tarnowski | Reads PDF, Word, Excel, PowerPoint, OpenDocument, RTF, EPUB, HTML, CSV, XML and… |
-| 2027-01-01 22:44:58 | [RapidClustering.Hdbscan](https://www.nuget.org/packages/RapidClustering.Hdbscan) | 0.3.0 | Thobias Bonnard | HDBSCAN clustering for large data sets: it finds the number of clusters and the… |
-| 2027-01-01 22:48:49 | [Replycate](https://www.nuget.org/packages/Replycate) | 0.1.0 | Meerownymous | The refusals that most use cases share, as small objects: NoSuch, Incomplete, U… |
-| 2027-01-01 22:52:34 | [Veynt.Sdk](https://www.nuget.org/packages/Veynt.Sdk) | 0.1.1 | Velbyr LLC | Veynt identity, licensing, entitlements, and signed delivery for .NET. |
-| 2027-01-01 22:59:36 | [KiteOut.Email](https://www.nuget.org/packages/KiteOut.Email) | 0.1.0 | KiteOut | KiteOut server-side email client and webhook verification |
-| 2027-01-01 23:11:58 | [Bilrost.FixedWidth.SourceGenerators](https://www.nuget.org/packages/Bilrost.FixedWidth.SourceGenerators) | 1.6.0 | Bilrost | Source generator emitting fixed-width column layout, line mapper, line writer a… |
-| 2027-01-01 23:12:02 | [Bilrost.Mapping](https://www.nuget.org/packages/Bilrost.Mapping) | 1.6.0 | Bilrost | Mapping attributes for Bilrost source generators: one [Field] attribute drives… |
-| 2027-01-01 23:12:06 | [Bilrost.Excel.SourceGenerators](https://www.nuget.org/packages/Bilrost.Excel.SourceGenerators) | 1.6.0 | Bilrost | Source generator emitting an Excel row mapper and a reader factory from the Bil… |
-| 2027-01-01 23:12:06 | [Bilrost.Csv.SourceGenerators](https://www.nuget.org/packages/Bilrost.Csv.SourceGenerators) | 1.6.0 | Bilrost | Source generator emitting CSV row mappers from the Bilrost [Field] attributes. |
-| 2027-01-01 23:12:07 | [Bilrost.Data.SourceGenerators](https://www.nuget.org/packages/Bilrost.Data.SourceGenerators) | 1.6.0 | Bilrost | Source generator emitting the database parameter factory, value binder, and wri… |
-| 2027-01-01 23:12:25 | [SampSharp.OpenMp.Extensions.UI](https://www.nuget.org/packages/SampSharp.OpenMp.Extensions.UI) | 1.0.0-prerelease1 | Tim Potze | Data bound user interfaces built from player text draws, for SampSharp game mod… |
-| 2027-01-01 23:12:27 | [SampSharp.OpenMp.Extensions.UI.Editor](https://www.nuget.org/packages/SampSharp.OpenMp.Extensions.UI.Editor) | 1.0.0-prerelease1 | Tim Potze | In-game editor for the views of SampSharp.OpenMp.Extensions.UI. Meant for devel… |
+| 2027-01-01 23:22:12 | [Eluvion.Pushkin](https://www.nuget.org/packages/Eluvion.Pushkin) | 0.5.0 | Meerownymous | Sends a push to a phone as a step of an Eluvion use case, through Pushkin. |
+| 2027-01-01 23:26:48 | [DCoding.Xml.Cli](https://www.nuget.org/packages/DCoding.Xml.Cli) | 1.4.0 | d-coding | Community command-line tool for checking and running XSLT and XQuery. |
+| 2027-01-01 23:39:49 | [Alethic.AspNetCore.SystemWeb](https://www.nuget.org/packages/Alethic.AspNetCore.SystemWeb) | 1.0.0 | Jerome Haltom | Serves classic ASP.NET (System.Web) applications from an ASP.NET Core host, on… |
+| 2027-01-02 00:05:53 | [KlutzyNinja.Retrocore](https://www.nuget.org/packages/KlutzyNinja.Retrocore) | 0.1.0 | Jeremy W Kuhne | Retrocore's debug host and command line: retrocore build builds a project's ret… |
+| 2027-01-02 00:10:50 | [G9Speech](https://www.nuget.org/packages/G9Speech) | 0.1.0 | Iman Kari | Speech to text inside any .NET program, on this machine and with no network: Pe… |
+| 2027-01-02 00:10:53 | [G9Speech.AspNetCore](https://www.nuget.org/packages/G9Speech.AspNetCore) | 0.1.0 | Iman Kari | Your own speech server with one line: G9Speech behind the OpenAI transcription… |
+| 2027-01-02 00:15:09 | [Okisioli.Teacups.UI.Themes.Avalonia](https://www.nuget.org/packages/Okisioli.Teacups.UI.Themes.Avalonia) | 0.1.0 | Okisioli | Opt-in styling for Avalonia Fluent applications, with rounded controls and a li… |
 
 ## Data source
 
