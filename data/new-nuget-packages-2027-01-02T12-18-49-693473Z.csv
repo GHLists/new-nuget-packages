@@ -1,0 +1,5 @@
+created_at,package,version,authors,description
+2027-01-02T11:44:07.28Z,SCADALGERIA,0.1.0,SCADALGERIA,Connect a device to SCADALGERIA: send values and receive commands.
+2027-01-02T11:44:07.28Z,Scadalgeria,0.1.0,SCADALGERIA,Connect a device to SCADALGERIA: send values and receive commands.
+2027-01-02T11:57:31.56Z,Andalus.Cryptography.GoogleKms,0.0.3,Filipe Toscano,"Google KMS provider for Andalus, enabling RSA and ECDSA signing operations backed by Google KMS keys."
+2027-01-02T12:09:00.78Z,Jxls.Npoi.Reader,5.0.0,Jxls.Net Contributors,"Pure-managed reverse Excel data reader for Jxls.Net (Jxls.Npoi): extract strongly-typed POCOs from .xlsx/.xls files via JXLS template auto-inference, attributes, or fluent mapping with per-cell validation errors."

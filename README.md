@@ -12,26 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 11:18 UTC
+## Latest list — 2027-01-02 12:18 UTC
 
-New packages created between 2027-01-02 10:21 UTC and 2027-01-02 11:18 UTC.
+New packages created between 2027-01-02 11:18 UTC and 2027-01-02 12:18 UTC.
 
-[Full CSV](data/new-nuget-packages-2027-01-02T11-18-39-957614Z.csv)
+[Full CSV](data/new-nuget-packages-2027-01-02T12-18-49-693473Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2027-01-02 10:25:30 | [RSafeRouteIds](https://www.nuget.org/packages/RSafeRouteIds) | 1.0.0 | Rahul Shreebastav | Encrypted, tamper-proof route IDs for .NET using Data Protection. |
-| 2027-01-02 10:29:21 | [Cemiori.Typst.Native.win-x64](https://www.nuget.org/packages/Cemiori.Typst.Native.win-x64) | 0.15.1 | Cemiori | Native Windows x64 runtime library (static MSVC CRT) for Cemiori.Typst.Native (… |
-| 2027-01-02 10:29:23 | [Cemiori.Typst.Native.linux-x64](https://www.nuget.org/packages/Cemiori.Typst.Native.linux-x64) | 0.15.1 | Cemiori | Native Linux x64 runtime library for Cemiori.Typst.Native (in-process Typst 0.1… |
-| 2027-01-02 10:29:26 | [Cemiori.Typst.Native.linux-arm64](https://www.nuget.org/packages/Cemiori.Typst.Native.linux-arm64) | 0.15.1 | Cemiori | Native Linux arm64 runtime library for Cemiori.Typst.Native (in-process Typst 0… |
-| 2027-01-02 10:29:28 | [Cemiori.Typst.Native.osx-arm64](https://www.nuget.org/packages/Cemiori.Typst.Native.osx-arm64) | 0.15.1 | Cemiori | Native macOS arm64 (Apple Silicon) runtime library for Cemiori.Typst.Native (in… |
-| 2027-01-02 10:29:30 | [Cemiori.Typst.Native](https://www.nuget.org/packages/Cemiori.Typst.Native) | 0.15.1 | Cemiori | All-in-one meta-package providing prebuilt native Typst 0.15.1 compilation libr… |
-| 2027-01-02 10:38:43 | [Evariops.IO.Rings.Kestrel](https://www.nuget.org/packages/Evariops.IO.Rings.Kestrel) | 0.1.0 | Evariops | Kestrel on io_uring (Linux): the network connections of ASP.NET Core accepted,… |
-| 2027-01-02 10:38:43 | [Evariops.IO.Rings.Network](https://www.nuget.org/packages/Evariops.IO.Rings.Network) | 0.1.0 | Evariops | The network on io_uring (Linux), for a server of one's own: TCP connections, th… |
-| 2027-01-02 10:38:44 | [Evariops.IO.Rings](https://www.nuget.org/packages/Evariops.IO.Rings) | 0.1.0 | Evariops | The kernel's I/O rings for .NET, and files on them: async-only disk I/O on io_u… |
-| 2027-01-02 10:41:59 | [BinaryVibrance.Cairnel.Command](https://www.nuget.org/packages/BinaryVibrance.Cairnel.Command) | 0.7.0 | AtomicBlom | The command cairnel, for whoever works on a game and the programs that help the… |
-| 2027-01-02 10:48:33 | [Cubicle.PublicApi](https://www.nuget.org/packages/Cubicle.PublicApi) | 1.0.0 | Fooxboy | Клиент публичного API Cubicle для сторонних приложений и лаунчеров: вход, катал… |
-| 2027-01-02 11:11:52 | [SlimBridge.WinUI](https://www.nuget.org/packages/SlimBridge.WinUI) | 1.1.0 | Project Flora | The SlimBridge WinUI 3 adapter: the protocol transport on the WinRT CoreWebView… |
+| 2027-01-02 11:44:07 | [SCADALGERIA](https://www.nuget.org/packages/SCADALGERIA) | 0.1.0 | SCADALGERIA | Connect a device to SCADALGERIA: send values and receive commands. |
+| 2027-01-02 11:44:07 | [Scadalgeria](https://www.nuget.org/packages/Scadalgeria) | 0.1.0 | SCADALGERIA | Connect a device to SCADALGERIA: send values and receive commands. |
+| 2027-01-02 11:57:31 | [Andalus.Cryptography.GoogleKms](https://www.nuget.org/packages/Andalus.Cryptography.GoogleKms) | 0.0.3 | Filipe Toscano | Google KMS provider for Andalus, enabling RSA and ECDSA signing operations back… |
+| 2027-01-02 12:09:00 | [Jxls.Npoi.Reader](https://www.nuget.org/packages/Jxls.Npoi.Reader) | 5.0.0 | Jxls.Net Contributors | Pure-managed reverse Excel data reader for Jxls.Net (Jxls.Npoi): extract strong… |
 
 ## Data source
 
