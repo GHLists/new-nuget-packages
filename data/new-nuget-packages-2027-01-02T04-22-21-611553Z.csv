@@ -1,0 +1,7 @@
+created_at,package,version,authors,description
+2027-01-02T03:27:57.663Z,DadoxKit.Maui,0.2.0,Dadoxi,"Bộ control và design token dùng chung cho app .NET MAUI (Android, iOS)."
+2027-01-02T03:34:00.213Z,Zero.Ide.Addin.Sdk,0.6.0.61,Damian Suess,"Public C# contracts, helpers and MSBuild tooling for creating and packaging Zero IDE add-ins."
+2027-01-02T03:34:23.073Z,Zero.Ide.Addin.Templates,0.6.0.61,Damian Suess,Project templates for Zero IDE C# add-ins.
+2027-01-02T03:41:20.203Z,UltimateDatetime,2.1.0,Jay Dweck,"Dates and times from the Big Bang to the year 100 billion, with uncertainty, leap seconds, time zones and historical calendars"
+2027-01-02T03:54:04.403Z,Hand2Note.CssLint,2.15.0,Hand2Note,"Compile-time rules for the CSS of a site: complex selectors, unknown properties and values, and screen widths that Screens.css doesn't have become errors of the build"
+2027-01-02T04:01:48.613Z,BekService.LocalPrice,1.0.0,BEK Service Ltd,"Shows your visitors an estimate of each price in their own currency. Two tags for your Umbraco templates, daily reference rates, no account and no tracking. Free."

@@ -12,22 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 03:22 UTC
+## Latest list — 2027-01-02 04:22 UTC
 
-New packages created between 2027-01-02 02:20 UTC and 2027-01-02 03:22 UTC.
+New packages created between 2027-01-02 03:22 UTC and 2027-01-02 04:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2027-01-02T03-22-46-251492Z.csv)
+[Full CSV](data/new-nuget-packages-2027-01-02T04-22-21-611553Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2027-01-02 02:26:45 | [Outer.ResultPattern](https://www.nuget.org/packages/Outer.ResultPattern) | 1.0.0 | OuterWolf | A small, allocation-free Result pattern for controlled errors only (validation,… |
-| 2027-01-02 02:26:46 | [Outer.ResultPattern.AspNetCore](https://www.nuget.org/packages/Outer.ResultPattern.AspNetCore) | 1.0.0 | OuterWolf | Turns the results of Outer.ResultPattern into HTTP responses, for Minimal APIs… |
-| 2027-01-02 02:34:56 | [Jxls.Npoi.Pdf](https://www.nuget.org/packages/Jxls.Npoi.Pdf) | 4.0.0 | Jxls.Net Contributors | Pure-managed, cross-platform Excel-to-PDF export extension for Jxls.Net (Jxls.N… |
-| 2027-01-02 02:34:57 | [Jxls.Npoi.Barcodes](https://www.nuget.org/packages/Jxls.Npoi.Barcodes) | 4.0.0 | Jxls.Net Contributors | Cross-platform QR code rendering extension (jx:qr) for Jxls.Net (Jxls.Npoi), po… |
-| 2027-01-02 02:35:03 | [Jxls.Cli](https://www.nuget.org/packages/Jxls.Cli) | 4.0.0 | Jxls.Net Contributors | Command-line tool (jxls) for validating and filling JXLS Excel templates in CI/… |
-| 2027-01-02 02:36:43 | [Platform.Maui.Web.WebOS](https://www.nuget.org/packages/Platform.Maui.Web.WebOS) | 0.9.8-beta | aritchie,redth | LG webOS TV apps from Platform.Maui.Web: the remote (arrows move focus, OK pres… |
-| 2027-01-02 02:43:10 | [secpac](https://www.nuget.org/packages/secpac) | 1.1.4 | Aarham | Manage API keys, database URLs, tokens, and runtime flags from a structured .se… |
-| 2027-01-02 02:47:35 | [MazeFile.MF2.Argon2id](https://www.nuget.org/packages/MazeFile.MF2.Argon2id) | 1.0.0 | MobtaSF | Argon2id password-based 32-byte key derivation for MazeFile.MF2. Provides a sta… |
+| 2027-01-02 03:27:57 | [DadoxKit.Maui](https://www.nuget.org/packages/DadoxKit.Maui) | 0.2.0 | Dadoxi | Bộ control và design token dùng chung cho app .NET MAUI (Android, iOS). |
+| 2027-01-02 03:34:00 | [Zero.Ide.Addin.Sdk](https://www.nuget.org/packages/Zero.Ide.Addin.Sdk) | 0.6.0.61 | Damian Suess | Public C# contracts, helpers and MSBuild tooling for creating and packaging Zer… |
+| 2027-01-02 03:34:23 | [Zero.Ide.Addin.Templates](https://www.nuget.org/packages/Zero.Ide.Addin.Templates) | 0.6.0.61 | Damian Suess | Project templates for Zero IDE C# add-ins. |
+| 2027-01-02 03:41:20 | [UltimateDatetime](https://www.nuget.org/packages/UltimateDatetime) | 2.1.0 | Jay Dweck | Dates and times from the Big Bang to the year 100 billion, with uncertainty, le… |
+| 2027-01-02 03:54:04 | [Hand2Note.CssLint](https://www.nuget.org/packages/Hand2Note.CssLint) | 2.15.0 | Hand2Note | Compile-time rules for the CSS of a site: complex selectors, unknown properties… |
+| 2027-01-02 04:01:48 | [BekService.LocalPrice](https://www.nuget.org/packages/BekService.LocalPrice) | 1.0.0 | BEK Service Ltd | Shows your visitors an estimate of each price in their own currency. Two tags f… |
 
 ## Data source
 
