@@ -12,18 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 12:18 UTC
+## Latest list — 2027-01-02 13:22 UTC
 
-New packages created between 2027-01-02 11:18 UTC and 2027-01-02 12:18 UTC.
+New packages created between 2027-01-02 12:18 UTC and 2027-01-02 13:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2027-01-02T12-18-49-693473Z.csv)
+[Full CSV](data/new-nuget-packages-2027-01-02T13-22-50-245361Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2027-01-02 11:44:07 | [SCADALGERIA](https://www.nuget.org/packages/SCADALGERIA) | 0.1.0 | SCADALGERIA | Connect a device to SCADALGERIA: send values and receive commands. |
-| 2027-01-02 11:44:07 | [Scadalgeria](https://www.nuget.org/packages/Scadalgeria) | 0.1.0 | SCADALGERIA | Connect a device to SCADALGERIA: send values and receive commands. |
-| 2027-01-02 11:57:31 | [Andalus.Cryptography.GoogleKms](https://www.nuget.org/packages/Andalus.Cryptography.GoogleKms) | 0.0.3 | Filipe Toscano | Google KMS provider for Andalus, enabling RSA and ECDSA signing operations back… |
-| 2027-01-02 12:09:00 | [Jxls.Npoi.Reader](https://www.nuget.org/packages/Jxls.Npoi.Reader) | 5.0.0 | Jxls.Net Contributors | Pure-managed reverse Excel data reader for Jxls.Net (Jxls.Npoi): extract strong… |
+| 2027-01-02 12:19:41 | [TraceScout](https://www.nuget.org/packages/TraceScout) | 27.1.0 | vlytvynchyk | A password of yours was misused: has someone been on this Windows PC, and how c… |
+| 2027-01-02 12:49:33 | [EarthBlend3D.Core](https://www.nuget.org/packages/EarthBlend3D.Core) | 1.0.241 | EarthBlend3D | Core scene, mesh, and geometry types and CPU-side algorithms for EarthBlend3D. |
+| 2027-01-02 12:49:53 | [EarthBlend3D.Rendering](https://www.nuget.org/packages/EarthBlend3D.Rendering) | 1.0.241 | EarthBlend3D | DirectX 12 renderer for EarthBlend3D on Windows x64, with embedded HLSL shaders… |
+| 2027-01-02 12:50:02 | [EarthBlend3D.Wpf](https://www.nuget.org/packages/EarthBlend3D.Wpf) | 1.0.241 | EarthBlend3D | Interactive DirectX 12 viewport for WPF, with 3D elements, cameras, lights and… |
+| 2027-01-02 12:50:11 | [EarthBlend3D.Importers](https://www.nuget.org/packages/EarthBlend3D.Importers) | 1.0.241 | EarthBlend3D | Load OBJ and MTL, static glTF 2.0 and GLB models into EarthBlend3D scenes on Wi… |
+| 2027-01-02 12:53:57 | [Arc56.Generated.nuts-and-bolts-dev.algonaut](https://www.nuget.org/packages/Arc56.Generated.nuts-and-bolts-dev.algonaut) | 1.0.1.2027010212 | nuts-and-bolts-dev | Generated ARC-56 Algorand smart-contract clients for nuts-and-bolts-dev/algonau… |
+| 2027-01-02 12:58:07 | [Dvali.Orm.Authorization](https://www.nuget.org/packages/Dvali.Orm.Authorization) | 1.0.0 | Daviti Dvali | Registration, login and password reset endpoints with roles and JWT for ASP.NET… |
+| 2027-01-02 13:01:35 | [getread](https://www.nuget.org/packages/getread) | 0.1.0 | getread | Official getread email API client for .NET. |
+| 2027-01-02 13:05:27 | [AbacusBusinessSoftware.ServiceManagement](https://www.nuget.org/packages/AbacusBusinessSoftware.ServiceManagement) | 0.2.4 | ABACUS | ABACUS Service Management SDK module for .NET. |
+| 2027-01-02 13:09:42 | [MetadataExtractor.Cli](https://www.nuget.org/packages/MetadataExtractor.Cli) | 2.10.0 | Drew Noakes | Read metadata from files on the command line. |
 
 ## Data source
 

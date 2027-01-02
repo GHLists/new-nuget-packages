@@ -1,0 +1,11 @@
+created_at,package,version,authors,description
+2027-01-02T12:19:41.303Z,TraceScout,27.1.0,vlytvynchyk,"A password of yours was misused: has someone been on this Windows PC, and how could it have leaked? Shows where passwords were typed, what starts with Windows, who signed in and which programs ran, in plain words or as JSON. It only reads, never reads a password and doesn't use the network."
+2027-01-02T12:49:33.677Z,EarthBlend3D.Core,1.0.241,EarthBlend3D,"Core scene, mesh, and geometry types and CPU-side algorithms for EarthBlend3D."
+2027-01-02T12:49:53.153Z,EarthBlend3D.Rendering,1.0.241,EarthBlend3D,"DirectX 12 renderer for EarthBlend3D on Windows x64, with embedded HLSL shaders and GPU resource management."
+2027-01-02T12:50:02.767Z,EarthBlend3D.Wpf,1.0.241,EarthBlend3D,"Interactive DirectX 12 viewport for WPF, with 3D elements, cameras, lights and materials on Windows x64."
+2027-01-02T12:50:11.267Z,EarthBlend3D.Importers,1.0.241,EarthBlend3D,"Load OBJ and MTL, static glTF 2.0 and GLB models into EarthBlend3D scenes on Windows x64. Includes DDS image reading."
+2027-01-02T12:53:57.97Z,Arc56.Generated.nuts-and-bolts-dev.algonaut,1.0.1.2027010212,nuts-and-bolts-dev,Generated ARC-56 Algorand smart-contract clients for nuts-and-bolts-dev/algonaut.
+2027-01-02T12:58:07.26Z,Dvali.Orm.Authorization,1.0.0,Daviti Dvali,"Registration, login and password reset endpoints with roles and JWT for ASP.NET Core, stored with Dvali.Orm in SQL Server or PostgreSQL."
+2027-01-02T13:01:35.303Z,getread,0.1.0,getread,Official getread email API client for .NET.
+2027-01-02T13:05:27.38Z,AbacusBusinessSoftware.ServiceManagement,0.2.4,ABACUS,ABACUS Service Management SDK module for .NET.
+2027-01-02T13:09:42.54Z,MetadataExtractor.Cli,2.10.0,Drew Noakes,Read metadata from files on the command line.
