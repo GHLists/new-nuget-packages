@@ -1,0 +1,19 @@
+created_at,package,version,authors,description
+2027-01-02T15:38:00.29Z,FluentCMS.Plugins.ContentTypes.Admin,1.5.0,FluentCMS,"The admin half of the FluentCMS content types plugin: the types a user defines at run time, their fields and what a change does, in the admin."
+2027-01-02T15:38:05.857Z,FluentCMS.Plugins.ContentTypes,1.5.0,FluentCMS,"Content types for FluentCMS that are defined while the host runs: endpoints to create, change, retire, delete, export and import them."
+2027-01-02T15:41:25.983Z,DualWriteMapper.XrmToolBox,1.0.0,Mostafa Ali,"Read-only. Builds dual-write ValueMaps from F&O enums and Dataverse choices, compares F&O entity fields with Dataverse columns, and finds entity names. Signs in to F&O like a browser, with no app registration."
+2027-01-02T15:46:50.147Z,AntHelper.Authentication,1.0.128,Antbuild,"The one way an Ant gateway or API checks an access token of the Ant identity server: signature, issuer, time, kind of token, allowed applications, live connections."
+2027-01-02T15:46:50.757Z,AntHelper.FinanceSync,1.0.128,Antbuild,"The neutral contract for sending a posted finance document to an outside finance system: the document, its rules, and what a runner and a connector say to each other. No reference to any finance system and no dependency."
+2027-01-02T15:57:20.883Z,MyJetWallet.Service.AntiAbuse.Client,2.4.0,MyJetWallet,Package Description
+2027-01-02T16:00:24.497Z,ReactiveUI.Uno.Unsafe,27.1.0,ReactiveUI and Contributors,"Reflection-based ReactiveUI.Uno APIs that are not safe to trim or to compile ahead of time, such as WinRTAppDataDriverUnsafe."
+2027-01-02T16:00:25.88Z,ReactiveUI.Uno.Unsafe.Reactive,27.1.0,ReactiveUI and Contributors,"Reflection-based ReactiveUI.Uno.Reactive APIs that are not safe to trim or to compile ahead of time, such as WinRTAppDataDriverUnsafe."
+2027-01-02T16:02:09.333Z,Loscardos.ShopeeSdk.Abstractions,1.0.0,Loscardos,"Public abstractions, configuration, token contracts, manager interfaces, and webhook contracts for the Loscardos Shopee SDK."
+2027-01-02T16:02:10.037Z,Loscardos.ShopeeSdk.Core,1.0.0,Loscardos,"Core Shopee Open API signing, HTTP client, auth, token refresh, rate limiting, and ERP-critical API managers."
+2027-01-02T16:02:10.767Z,Loscardos.ShopeeSdk.Extensions.DependencyInjection,1.0.0,Loscardos,ASP.NET Core dependency injection registration for the Loscardos Shopee SDK.
+2027-01-02T16:02:11.58Z,Loscardos.ShopeeSdk.Generated,1.0.0,Loscardos,Generated DTO contracts for the Loscardos Shopee Open API SDK.
+2027-01-02T16:02:12.31Z,Loscardos.ShopeeSdk.Storage.EntityFramework,1.0.0,Loscardos,Entity Framework Core token storage and ASP.NET Data Protection token encryption for the Loscardos Shopee SDK.
+2027-01-02T16:02:35.09Z,Loscardos.TikTokPartnerSdk.Extensions.DependencyInjection,1.0.0,Loscardos,ASP.NET Core dependency injection helpers for TikTok Partner SDK.
+2027-01-02T16:02:35.55Z,Loscardos.TikTokPartnerSdk.Abstractions,1.0.0,Loscardos,"Core abstractions for the TikTok Partner SDK runtime, auth, and generated APIs."
+2027-01-02T16:02:35.977Z,Loscardos.TikTokPartnerSdk.Storage.EntityFramework,1.0.0,Loscardos,Entity Framework Core token storage and token protection for TikTok Partner SDK.
+2027-01-02T16:02:36.427Z,Loscardos.TikTokPartnerSdk.Core,1.0.0,Loscardos,"Runtime HTTP, auth, token, and generated manager implementations for TikTok Partner SDK."
+2027-01-02T16:02:37.053Z,Loscardos.TikTokPartnerSdk.Generated,1.0.0,Loscardos,Committed generated DTO contracts for the TikTok Partner SDK.
