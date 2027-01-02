@@ -12,24 +12,27 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 13:22 UTC
+## Latest list — 2027-01-02 14:22 UTC
 
-New packages created between 2027-01-02 12:18 UTC and 2027-01-02 13:22 UTC.
+New packages created between 2027-01-02 13:22 UTC and 2027-01-02 14:22 UTC.
 
-[Full CSV](data/new-nuget-packages-2027-01-02T13-22-50-245361Z.csv)
+[Full CSV](data/new-nuget-packages-2027-01-02T14-22-57-731143Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2027-01-02 12:19:41 | [TraceScout](https://www.nuget.org/packages/TraceScout) | 27.1.0 | vlytvynchyk | A password of yours was misused: has someone been on this Windows PC, and how c… |
-| 2027-01-02 12:49:33 | [EarthBlend3D.Core](https://www.nuget.org/packages/EarthBlend3D.Core) | 1.0.241 | EarthBlend3D | Core scene, mesh, and geometry types and CPU-side algorithms for EarthBlend3D. |
-| 2027-01-02 12:49:53 | [EarthBlend3D.Rendering](https://www.nuget.org/packages/EarthBlend3D.Rendering) | 1.0.241 | EarthBlend3D | DirectX 12 renderer for EarthBlend3D on Windows x64, with embedded HLSL shaders… |
-| 2027-01-02 12:50:02 | [EarthBlend3D.Wpf](https://www.nuget.org/packages/EarthBlend3D.Wpf) | 1.0.241 | EarthBlend3D | Interactive DirectX 12 viewport for WPF, with 3D elements, cameras, lights and… |
-| 2027-01-02 12:50:11 | [EarthBlend3D.Importers](https://www.nuget.org/packages/EarthBlend3D.Importers) | 1.0.241 | EarthBlend3D | Load OBJ and MTL, static glTF 2.0 and GLB models into EarthBlend3D scenes on Wi… |
-| 2027-01-02 12:53:57 | [Arc56.Generated.nuts-and-bolts-dev.algonaut](https://www.nuget.org/packages/Arc56.Generated.nuts-and-bolts-dev.algonaut) | 1.0.1.2027010212 | nuts-and-bolts-dev | Generated ARC-56 Algorand smart-contract clients for nuts-and-bolts-dev/algonau… |
-| 2027-01-02 12:58:07 | [Dvali.Orm.Authorization](https://www.nuget.org/packages/Dvali.Orm.Authorization) | 1.0.0 | Daviti Dvali | Registration, login and password reset endpoints with roles and JWT for ASP.NET… |
-| 2027-01-02 13:01:35 | [getread](https://www.nuget.org/packages/getread) | 0.1.0 | getread | Official getread email API client for .NET. |
-| 2027-01-02 13:05:27 | [AbacusBusinessSoftware.ServiceManagement](https://www.nuget.org/packages/AbacusBusinessSoftware.ServiceManagement) | 0.2.4 | ABACUS | ABACUS Service Management SDK module for .NET. |
-| 2027-01-02 13:09:42 | [MetadataExtractor.Cli](https://www.nuget.org/packages/MetadataExtractor.Cli) | 2.10.0 | Drew Noakes | Read metadata from files on the command line. |
+| 2027-01-02 13:47:24 | [foundry-media.win-x64](https://www.nuget.org/packages/foundry-media.win-x64) | 1.0.0 | Justin Yoo | MCP server that generates images and videos with Microsoft Foundry and converts… |
+| 2027-01-02 13:47:26 | [foundry-media.win-arm64](https://www.nuget.org/packages/foundry-media.win-arm64) | 1.0.0 | Justin Yoo | MCP server that generates images and videos with Microsoft Foundry and converts… |
+| 2027-01-02 13:47:28 | [foundry-media.osx-x64](https://www.nuget.org/packages/foundry-media.osx-x64) | 1.0.0 | Justin Yoo | MCP server that generates images and videos with Microsoft Foundry and converts… |
+| 2027-01-02 13:47:30 | [foundry-media.osx-arm64](https://www.nuget.org/packages/foundry-media.osx-arm64) | 1.0.0 | Justin Yoo | MCP server that generates images and videos with Microsoft Foundry and converts… |
+| 2027-01-02 13:47:32 | [foundry-media.linux-x64](https://www.nuget.org/packages/foundry-media.linux-x64) | 1.0.0 | Justin Yoo | MCP server that generates images and videos with Microsoft Foundry and converts… |
+| 2027-01-02 13:47:34 | [foundry-media.linux-arm64](https://www.nuget.org/packages/foundry-media.linux-arm64) | 1.0.0 | Justin Yoo | MCP server that generates images and videos with Microsoft Foundry and converts… |
+| 2027-01-02 13:47:35 | [foundry-media](https://www.nuget.org/packages/foundry-media) | 1.0.0 | Justin Yoo | MCP server that generates images and videos with Microsoft Foundry and converts… |
+| 2027-01-02 14:00:21 | [EFArtisan](https://www.nuget.org/packages/EFArtisan) | 0.1.1 | alihmaidi1 | Extension methods for Entity Framework Core, inspired by Laravel Eloquent. |
+| 2027-01-02 14:03:30 | [FSharp.Wasm.Nav](https://www.nuget.org/packages/FSharp.Wasm.Nav) | 0.2.13-preview | The fsharp-wasm contributors | Where the focus is, as data: a place is a path of steps, with enter, leave, jum… |
+| 2027-01-02 14:06:28 | [GraphEssentialsX.Exchange](https://www.nuget.org/packages/GraphEssentialsX.Exchange) | 1.1.0 | Przemyslaw Klys | Typed Exchange Online administration, authentication and governed writes for Gr… |
+| 2027-01-02 14:12:36 | [Dsh.NtfsOffline](https://www.nuget.org/packages/Dsh.NtfsOffline) | 0.5.2 | forestbat | DeepSeek Harness Sharp Dsh.NtfsOffline module. |
+| 2027-01-02 14:14:06 | [Nativane.Drawing](https://www.nuget.org/packages/Nativane.Drawing) | 0.0.1-alpha | Nativane | The canvas of Nativane for C#: charts, ratings and diagrams, drawn by the appli… |
+| 2027-01-02 14:15:23 | [A5Soft.Http.Logging.Dal](https://www.nuget.org/packages/A5Soft.Http.Logging.Dal) | 1.0.0 | A5Soft.Http.Logging.Dal | Stores A5Soft.Http request logs in a database through A5Soft.DAL, one database… |
 
 ## Data source
 

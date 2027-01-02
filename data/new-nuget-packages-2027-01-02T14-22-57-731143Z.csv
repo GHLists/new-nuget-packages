@@ -1,0 +1,14 @@
+created_at,package,version,authors,description
+2027-01-02T13:47:24.45Z,foundry-media.win-x64,1.0.0,Justin Yoo,MCP server that generates images and videos with Microsoft Foundry and converts text and speech with Azure Speech.
+2027-01-02T13:47:26.333Z,foundry-media.win-arm64,1.0.0,Justin Yoo,MCP server that generates images and videos with Microsoft Foundry and converts text and speech with Azure Speech.
+2027-01-02T13:47:28.37Z,foundry-media.osx-x64,1.0.0,Justin Yoo,MCP server that generates images and videos with Microsoft Foundry and converts text and speech with Azure Speech.
+2027-01-02T13:47:30.427Z,foundry-media.osx-arm64,1.0.0,Justin Yoo,MCP server that generates images and videos with Microsoft Foundry and converts text and speech with Azure Speech.
+2027-01-02T13:47:32.573Z,foundry-media.linux-x64,1.0.0,Justin Yoo,MCP server that generates images and videos with Microsoft Foundry and converts text and speech with Azure Speech.
+2027-01-02T13:47:34.627Z,foundry-media.linux-arm64,1.0.0,Justin Yoo,MCP server that generates images and videos with Microsoft Foundry and converts text and speech with Azure Speech.
+2027-01-02T13:47:35.94Z,foundry-media,1.0.0,Justin Yoo,MCP server that generates images and videos with Microsoft Foundry and converts text and speech with Azure Speech.
+2027-01-02T14:00:21.27Z,EFArtisan,0.1.1,alihmaidi1,"Extension methods for Entity Framework Core, inspired by Laravel Eloquent."
+2027-01-02T14:03:30.253Z,FSharp.Wasm.Nav,0.2.13-preview,The fsharp-wasm contributors,"Where the focus is, as data: a place is a path of steps, with enter, leave, jump, back and forward, a check against the data and a link by names. Runs under .NET and as WebAssembly GC."
+2027-01-02T14:06:28.073Z,GraphEssentialsX.Exchange,1.1.0,Przemyslaw Klys,"Typed Exchange Online administration, authentication and governed writes for GraphEssentialsX."
+2027-01-02T14:12:36.083Z,Dsh.NtfsOffline,0.5.2,forestbat,DeepSeek Harness Sharp Dsh.NtfsOffline module.
+2027-01-02T14:14:06.98Z,Nativane.Drawing,0.0.1-alpha,Nativane,"The canvas of Nativane for C#: charts, ratings and diagrams, drawn by the application. This version has no code yet: the first usable one comes with the binding for C# and .NET 10."
+2027-01-02T14:15:23.29Z,A5Soft.Http.Logging.Dal,1.0.0,A5Soft.Http.Logging.Dal,"Stores A5Soft.Http request logs in a database through A5Soft.DAL, one database (file) per month."
