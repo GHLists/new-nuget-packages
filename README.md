@@ -12,16 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 06:20 UTC
+## Latest list — 2027-01-02 07:19 UTC
 
-New packages created between 2027-01-02 05:19 UTC and 2027-01-02 06:20 UTC.
+New packages created between 2027-01-02 06:20 UTC and 2027-01-02 07:19 UTC.
 
-[Full CSV](data/new-nuget-packages-2027-01-02T06-20-47-439422Z.csv)
+[Full CSV](data/new-nuget-packages-2027-01-02T07-19-17-005435Z.csv)
 
 | Created (UTC) | Package | Version | Authors | Description |
 | :------------ | :------ | :------ | :------ | :---------- |
-| 2027-01-02 05:28:44 | [ISL.NetFramework.Auditing](https://www.nuget.org/packages/ISL.NetFramework.Auditing) | 1.0.0 | ISL.com | Central, fully-managed audit log for ISL backend services: the star-schema audi… |
-| 2027-01-02 05:37:51 | [JonjubNet.Formulas](https://www.nuget.org/packages/JonjubNet.Formulas) | 6.0.0 | Onuar Jiménez | Fórmulas de mercado de un solo paso para .NET: operaciones aritméticas, descrip… |
+| 2027-01-02 06:27:11 | [Pebble.Json](https://www.nuget.org/packages/Pebble.Json) | 0.0.1 | Sverre Winkelmans | Explicit, allocation-conscious F# JSON codecs backed by System.Text.Json. |
+| 2027-01-02 06:27:13 | [Pebble.Json.Oxpecker](https://www.nuget.org/packages/Pebble.Json.Oxpecker) | 0.0.1 | Sverre Winkelmans | Oxpecker integration for explicit Pebble.Json codecs. |
+| 2027-01-02 06:50:06 | [AJut.UX.Gtk](https://www.nuget.org/packages/AJut.UX.Gtk) | 2.5.0 | AJ Badarni | C# / dotnet 10 / GTK 4 (Linux) controls & utility library, created by AJ Badarni |
 
 ## Data source
 
